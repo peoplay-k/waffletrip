@@ -24,6 +24,13 @@
 
 ## 베트남
 
+### 다낭의 관광 가치 사슬에 지역 특색을 접목시키기.
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: DNO - 11월 28일 오전, 다낭 문화체육관광국은 호이아나 리조트 & 골프(두이 응이아 면)에서 "2026 지역 문화의 정수 - 다낭의 음식과 숙박 경험 속 문화적 접점" 프로그램을 개최했습니다.
+    https://www.vietnam.vn/ko/dua-tinh-hoa-ban-dia-vao-chuoi-gia-tri-du-lich-da-nang
+  - vietnam.vn: VHO - 단순히 시원한 음료를 넘어, 지역 농산물로 만든 음료는 문화적 이야기를 전달하고, 경험을 풍부하게 하며, 친환경 관광을 촉진하는 새로운 길을 열어줍니다.
+    https://www.vietnam.vn/ko/danh-thuc-huong-vi-ban-dia-tao-dau-an-rieng-cho-du-lich-da-nang
+
 ### 다낭은 DAP, DAP1, DAP2 도시 및 해안 관광 단지 조성 사업을 재개합니다.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
   - vietnam.vn: VHO - 논누옥 해변 지역에 약 39헥타르 규모로 조성되는 DAP, DAP1, DAP2 도시 및 해안 관광 복합단지 사업이 법적, 계획적, 재정적 문제들이 단계적으로 해결됨에 따라 재개되었습니다. 이 프로젝트는 다낭의 관광 및 서비스 산업 발전에 기여하고, 고품질 투자 자본을 유치할 
@@ -50,11 +57,6 @@
   - 트래비: 뉴월드 호텔 & 리조트가 연말연시를 맞아 다이닝을 중심으로 한 시즌 캠페인 ‘리유니언 테이블(The Reunion Table)’을 선보인다. 다가오는 연말, 함께 식사하고 이야기를 나누는 시간을 통해 가족과 친구, 세대와 지역을 잇는다는 취지다.
     https://www.travie.com/news/articleView.html?idxno=56251
 
-### 푸꾸옥은 약 270만 명의 해외 관광객을 맞이하여 2026년 목표치를 초과 달성했습니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 2026년 안장성의 관광 부문은 연간 계획을 초과 달성하여 270만 명 이상의 해외 관광객을 포함하여 약 2,800만 명의 방문객을 맞이할 것으로 예상됩니다.
-    https://www.vietnam.vn/ko/phu-quoc-don-gan-2-7-trieu-khach-quoc-te-vuot-ke-hoach-nam-2026
-
 ## 라오스
 
 ### 라오스 유적 복원부터 XR 관광까지…문화유산 국제협력, 자립·활용에 방점
@@ -68,6 +70,11 @@
 - 매체 1곳 · 한국경제
   - 한국경제: 제주 여행 인기 시들해졌다는데…항공권 구하기 힘든 이유 [신용현의 트래블랩], 내국인 관광객 감소에도 항공편 만석 행렬 항공 좌석 공급 감소 폭이 관광객 감소율 웃돌아
     https://www.hankyung.com/article/202611274731g
+
+### [날씨] 새벽까지 충남·호남·제주 눈비‥서해안·남해안·제주 강풍특보
+- 매체 1곳 · MBC 뉴스
+  - MBC 뉴스: 오늘 전국에 강한 바람이 불었고, 서해상에서는 서쪽 지방을 중심으로 눈비가 내리고 있습니다. 이 눈비는 내일 새벽까지 이어지겠고, 서해안과 남해안, 제주도에는 내일 아침까지 매우 ...
+    https://imnews.imbc.com/replay/2026/nwdesk/article/6869358_37004.html
 
 ### 제주서 강풍피해 속출…패널에 사람 깔리고 항공·해상교통 차질
 - 매체 1곳 · 연합뉴스
@@ -83,11 +90,6 @@
 - 매체 1곳 · 뉴시스
   - 뉴시스: [제주=뉴시스] 우장호 기자 = 지난 8월 서귀포시 제주국제컨벤션센터(ICC 제주)에 구글과 알리바바, 마이크로소프트 등 기업 관계자와 인공지능(AI) 연구자 3500여명이 모였다. 1998년 창립 이후 한국에서 처음 열린 데이터마이닝·AI 분야 국제학술대회 ‘ACM SIGKDD 202
     https://www.newsis.com/view/NISX20261128_0003887109
-
-### 중화권 편중넘어 세계로…제주관광 '질적변화' 승부수
-- 매체 1곳 · 뉴시스
-  - 뉴시스: [제주=뉴시스] 우장호 기자 = 특정 국가에 치우친 제주 외국인 관광 시장의 구조를 바꾸려는 시도가 이어지고 있다. 직항 노선 유무에 따라 입도객 수가 크게 흔들리던 기존 방식에서 벗어나 글로벌 환승 공항 마케팅, 특수목적관광(SIT), 해외 배움여행 등으로 체류 기간과 소비를 늘리는 
-    https://www.newsis.com/view/NISX20261128_0003887096
 
 ## 일본
 
@@ -210,10 +212,10 @@
   - 충청뉴스라인: [충청뉴스라인 장영선 기자] 충남 보령시가 내년에 열리는 ‘제30회 보령머드축제’의 정체성과 상징성을 알릴 공식 포스터 디자인을 공모한다. ​보령시는 26일 이 같은 계획을 밝히고 다음 달 18일 오후 6시까지 대한민국 국민(개인 또는 팀)을 대상으로 공모전 접수를 진행한다고 밝혔다.
     http://www.ccnewsline.co.kr/news/articleView.html?idxno=119689
 
-### 부산광역시 관광협회 '제53회 관광의 날 기념식' 성료
-- 매체 1곳 · 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’
-  - 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’: 부산광역시 관광협회가 창립 63주년을 맞아 지역 관광산업의 발전 성과를 돌아보고 글로벌 관광도시로서 부산의 경쟁력 강화를 위한 새로운 도약을 다짐했다. 관광협회는 지난 26일 해운대구 웨스틴조선 부산호텔에서 국내외 관광업계 관계자 200여 명이 참석한 가운데 ‘제53회 관광의 날 기념식
-    https://www.jeonmae.co.kr/news/articleView.html?idxno=1316748
+### 경주 양남 주상절리 파도소리길, 연간 28만 명 찾는 1.7km 해안 트레킹 명소
+- 매체 1곳 · 여행레저신문
+  - 여행레저신문: 경주 양남 주상절리 파도소리길은 희귀한 부채꼴 주상절리와 몽돌해변을 만나는 1.7km 해안 산책로다. 무료 전망대에서 동해의 절경을 감상하고 문무대왕릉까지 둘러볼 수 있는 경주 여행 명소로, 지질유산과 이용 정보를 소개한다.
+    https://thetravelnews.co.kr/2026/11/gyeongju-yangnam-columnar-joints-coastal-trail/
 
 ## 여행업계
 
@@ -462,6 +464,16 @@
   - 국제뉴스: (광명=국제뉴스) 윤은중 기자 = 광명시가 서울역사박물관, 연세대학교와 함께 경산 정원용과 회동 정씨 가문의 역사를 조명하는 특별전 '사대부본색 정원용'을 개최한다. 이번 특별전은 오는 12월 18일부터 2027년 3월 28일까지 서울역사박물관에서 열린다.
     https://www.gukjenews.com/news/articleView.html?idxno=3765654
 
+### [stage] "다솜이와 약속 지켰다"…김혜경 여사, 블라인드오케스트라 찾아
+- 매체 1곳 · cpbc News
+  - cpbc News: 한 달 전 초대가아름다운 만남으로 이어졌다. 김혜경 여사는25일인천문화예술회관에서 열린 '고3 수험생을 위한 혜광블라인드오케스트라가 전하는 선물' 공연에 참석해 단원들을 격려하고고3 학생들에게 응원을 전했다.
+    https://news.cpbc.co.kr/article/1177289
+
+### [stage] [포토] 추위도 녹인 포켓몬 덕후들의 열기...30주년 오케스트라 인산인해
+- 매체 1곳 · 월요신문
+  - 월요신문: 포켓몬코리아가 포켓몬 30주년을 기념해 28~29일 양일간 서울 여의도 KBS홀에서 매일 오후 2시·7시 총 4회에 걸쳐 오케스트라 공연 'Pokémon The
+    https://www.wolyo.co.kr/news/articleView.html?idxno=321180
+
 ### [stage] 4분 만에 6000석 매진…포켓몬 30주년 오케스트라, 팬들과 추억 나눈다
 - 매체 1곳 · 플레이포럼
   - 플레이포럼: 포켓몬과 함께한 30년의 시간이 오케스트라 음악으로 다시 펼쳐진다. 1996년 ‘포켓몬스터 레드·그린’에서 시작해 최신작 ‘Pokémon LEGENDS Z-A(포
@@ -482,25 +494,17 @@
   - artworldnews: 사진가 유소피아의 두 번째 개인전 「천년의 숨」이 2026년 11월 23일부터 30일까지 서울 종로구 인사동 두고갤러리에서 개최된다. 이번 전시는 카라꽃을 주요 소
     https://www.artworldnews.co.kr/news/articleView.html?idxno=6260
 
-### [stage] 낯선 땅의 노동자, 소설로 꿈을 쓰다…연극 '소설의 목적'
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: (서울=연합뉴스) 권지현 기자 = "나라도, 아내도, 자식도 잃었고 하는 게 없으니 기억할 것도 없을 것이고. 꿈꿀 것도 없고 상상할 것도 없고.
-    https://www.yna.co.kr/view/AKR20261127158600005
-
-### [stage] 꿈의 오케스트라, 배움에서 무대로…김대진 "'다음'은 희망"
-- 매체 1곳 · 뉴시스
-  - 뉴시스: [서울=뉴시스]김주희 기자 = '꿈의 오케스트라'가 아동·청소년의 지속적인 음악 활동을 지원하기 위한 새로운 교육 모델을 선보인다. 기존 단원들이 전문 음악가들과 함께 연습하고 무대에 서는 경험을 통해 음악적 역량을 키우고 진로를 탐색할 수 있도록 돕는 심화 교육 과정이다.
-    https://www.newsis.com/view/NISX20261127_0003885647
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 34개 확인, 사진 줄 4개)
+(자유 이용 사진: 이름 후보 35개 확인, 사진 줄 2개)
 
-### 🔥 화제(매체 24곳) [movie] ‘폭설’ 10일 연속 1위·60만명 돌파 [11월 27일 영화 박스오피스]
+### 🔥 화제(매체 38곳) [movie] ‘폭설’ 10일 연속 1위·60만명 돌파 [11월 27일 영화 박스오피스]
 - 매체 2곳 · ER 이코노믹리뷰 · 여론조사에 강한 신문- 천지일보  ← 여러 곳이 썼다
   - ER 이코노믹리뷰: ‘폭설’이 10일 연속 박스오피스 1위를 지키며 누적 관객 60만명을 돌파했다. 개봉 3일차를 맞은 ‘헥스: 마녀왕국’은 관객이 전날보다 18.6% 증가하며 3위에 올랐다.
     https://www.econovill.com/news/articleView.html?idxno=758770
   - 여론조사에 강한 신문- 천지일보: [천지일보=홍보영 기자] 배우 김윤석과 구교환이 주연한 영화 ‘폭설(감독 홍의정·박선우)’이 개봉 이후 10일 연속 박스오피스 정상을 지켰다. 28일 영화진흥위원회 영화관입장권 통합전산망에 따르면 ‘폭설’은 전날 하루 동안 4만 5925명의 관객을 동원해 박스오피스 1위에 올랐다.
     https://www.newscj.com/news/articleView.html?idxno=3452835
+  - ER 이코노믹리뷰: ‘폭설’이 11일 연속 박스오피스 1위를 지키며 누적 관객 70만명을 돌파했다. ‘헥스: 마녀왕국’은 ‘슬픈 열대’를 제치고 2위로 올라섰다.
+    https://www.econovill.com/news/articleView.html?idxno=758779
 
 ### 🔥 화제(매체 3곳) [startrip] 영화 ’폭설’, 캐나다서 리메이크…홍의정 감독 다시 연출
 - 매체 2곳 · 연합뉴스 · 연합뉴스TV  ← 여러 곳이 썼다
@@ -515,20 +519,34 @@
   - 다이어리포인트: 넷플릭스가 11월 27일 ‘천천히 강렬하게’ 공식 예고편을 공개했다. 송혜교·공유가 주연을 맡은 이 시리즈는 12월 11일 오후 5시 넷플릭스에서 공개된다.
     https://www.diarypoint.com/news/articleView.html?idxno=7664
 
+### [drama] 독기 빼러 갔다가 승부욕 폭발…홍진경·서인영의 ‘산독기 프로젝트’ 안방 상륙
+- 매체 1곳 · 메디컬투데이
+  - 메디컬투데이: [mdtoday = 김동신 기자] 독기를 내려놓겠다며 떠난 여행에서 오히려 남다른 승부욕을 드러낸 네 여자의 도전기가 안방극장을 찾아간다. 홍진경, 서인영, 이선빈
+    https://www.mdtoday.co.kr/news/articleView.html?idxno=628216
+
 ### [startrip] '청룡' 오정세, 40주 만에 '니가 좋아'로 1위 "당당한 립싱크"
 - 매체 1곳 · iMBC 연예
 - 사진(자유 이용, 오정세): `![오정세 · 사진 K-POPIT 케이팝잇 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/0/05/Oh_Jung-se_in_November_2024.png)`
   - iMBC 연예: 만년 2등 가수 '와일드 씽' 최성곤이 '청룡영화상'에서 40주 만에 1위를 차지했다. 25일 KBS홀에서 '제47회 청룡영화상' 시상식이 열렸다.
     https://enews.imbc.com/News/RetrieveNewsInfo/526079
 
+### [startrip] 제68회 대학문학상 시 부문 가작 수상 소감
+- 매체 1곳 · 대학신문
+  - 대학신문: 영화와 문학, 이미지와 내러티브 사이를 횡단하며 적지 않은 멜랑콜리의 시간들을 지나온 것 같다. 이제는 이것들이 내게 어떤 의미가 있는지 명확히 하는 일이 어렵지 않으며 중요하지도 않은 것처럼 느껴진다.
+    http://www.snunews.com/news/articleView.html?idxno=35873
+
 ### [startrip] ‘빌보드 정상’ 에이티즈, 2027 월드투어 유럽 개최지 확정
 - 매체 1곳 · iMBC 연예
   - iMBC 연예: 그룹 에이티즈(ATEEZ)가 내년 3월 31일(현지 시각)부터 유럽 투어를 시작한다. 소속사 KQ엔터테인먼트는 27일 공식 SNS 채널을 통해 에이티즈의 2027 월드투어 '제로 투 올(ZERO TO ALL)' 유럽 투어 포스터를 공개했다.
     https://enews.imbc.com/News/RetrieveNewsInfo/526355
 
+### [startrip] ‘공감요정’ 아이들 미연, 2년 만에 ‘연애남매2’ MC 컴백
+- 매체 1곳 · iMBC 연예
+  - iMBC 연예: 그룹 i-dle (아이들) 멤버 미연이 '연애남매2' MC로 2년 만에 컴백했다. 미연은 11월 27일 첫 공개된 웨이브(Wavve) 오리지널 연애 리얼리티 프로그램 '연애남매2' MC로 출연해 유쾌한 에너지를 전했다.
+    https://enews.imbc.com/News/RetrieveNewsInfo/526350
+
 ### [startrip] 청룡영화상 여우주연상 전도연, 우아한 메이크업의 한 끗은?
 - 매체 1곳 · 하퍼스 바자 코리아
-- 사진(자유 이용, 전도연): `![전도연 · 사진 Republic of Korea · CC BY-SA 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/8/83/Jeon_Do-yeon_Press_Conference_for_%27Possible_Love%27_%28crop%29.jpg)`
   - 하퍼스 바자 코리아: 전도연부터 정호연, 모모, 장원영까지. 깨끗한 피부에 화룡점정을 찍는 엣지 있는 ‘점’.
     https://www.harpersbazaar.co.kr/article/1913939
 
@@ -536,22 +554,6 @@
 - 매체 1곳 · OBS경인TV
   - OBS경인TV: 【앵커】마블 영화의 강력한 히어로가섬세한 첼리스트로 변신했습니다. 할리우드 배우 페드로 파스칼의변신이 돋보이는 와일본에서 시리즈 역대 최고 흥행 기록을 세운극장판 짱구는 못말려의 새로운 이야기를 소개합니다.
     https://www.obsnews.co.kr/news/articleView.html?idxno=1545321
-
-### [movie] 영화 ‘폭설’, 개봉 3주차 릴레이 GV 추가 확정, 이상민·장항준 감독 참석
-- 매체 1곳 · 프레임리스
-  - 프레임리스: 영화 이 개봉 3주차를 맞아 추가 릴레이 관객과의 대화(GV) 일정을 확정했다. (감독 홍의정·박선우, 출연 김윤석·구교환·박수영·노윤서, 제작 ㈜루이스픽쳐스, 제
-    https://www.frame-less.co.kr/news/articleView.html?idxno=6246
-
-### [startrip] '관객 떼창' 지휘한 마에스트로 조용필…"신청곡 너무 많아"
-- 매체 1곳 · 연합뉴스
-- 사진(자유 이용, 조용필): `![조용필 · 사진 acrofan.com · CC BY-SA 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/3/36/Cho_Yong-pil_from_acrofan.jpg)`
-  - 연합뉴스: (서울=연합뉴스) 이태수 기자 = '이제 그 해답이 사랑이라면, 나는 이 세상 모든 것들을 사랑하겠네∼'
-    https://www.yna.co.kr/view/AKR20261128030900005
-
-### [startrip] 살사와 서커스의 화려한 만남…콜롬비아 카르파 델리리오 공연
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: 살사와 서커스의 화려한 만남…콜롬비아 카르파 델리리오 공연
-    https://www.yna.co.kr/view/IPT20261128000001365?section=gallery/index
 
 ---
 거리 114건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
@@ -563,65 +565,65 @@
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
 (검색어 34개 · 고른 영상 15개)
 
-## 오정세(Oh Jung-se) 축하공연 〈♬ 니가 좋아〉 [제47회 청룡영화상 시상식] | KBS 261125 방송
-- 채널 KBS Entertain · 조회수 2,452,670회 · 3일 전
-- `@youtube jLUDunDtSTY` · https://www.youtube.com/watch?v=jLUDunDtSTY
-
 ## [15화 예고] "억울하게 죽은 거잖아 당신 때문에!" 절규하는 김유정😭 구국단과 박진영의 운명은?
-- 채널 tvN DRAMA · 조회수 999,268회 · 6일 전
+- 채널 tvN DRAMA · 조회수 1,051,321회 · 6일 전
 - `@youtube EbhLvwbcJTs` · https://www.youtube.com/watch?v=EbhLvwbcJTs
 
 ## HANHAE, Moon Se Yoon - Love Again (feat. ZENA of RESCENE) | Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 755,038회 · 5일 전
+- 채널 1theK Live - 원더케이 라이브 · 조회수 766,877회 · 5일 전
 - `@youtube mXveasS7ZRY` · https://www.youtube.com/watch?v=mXveasS7ZRY
 
-## [제47회 청룡영화상] 김원준 - Show (쇼) + 최성곤 (오정세) - 니가 좋아 [제47회 청룡영화상 시상식] | KBS 261125 방송
-- 채널 KBS Entertain · 조회수 688,623회 · 2일 전
-- `@youtube YrRXgg_E-0s` · https://www.youtube.com/watch?v=YrRXgg_E-0s
-
-## 정우성-이정재, 결국 결별…10년 만에 갈라섰다 [투데이 '픽'/iMBC연예뉴스]
-- 채널 iMBC연예 · 조회수 508,636회 · 1일 전
-- `@youtube oBdfCbILwbY` · https://www.youtube.com/watch?v=oBdfCbILwbY
-
 ## [14화 예고] 진선규를 향한 김유정X박진영의 반격 시작🔥 사토VS후쿠다VS김승억 🐶싸움도 시작!
-- 채널 tvN DRAMA · 조회수 441,274회 · 7일 전
+- 채널 tvN DRAMA · 조회수 443,672회 · 7일 전
 - `@youtube PRfV3IPNddA` · https://www.youtube.com/watch?v=PRfV3IPNddA
 
-## [라이어 9회 예고] ＂누가 민준호를 죽였을까요?', MBC 261127 방송
-- 채널 MBCdrama · 조회수 350,661회 · 7일 전
-- `@youtube raQmrxZiCtw` · https://www.youtube.com/watch?v=raQmrxZiCtw
-
 ## 천천히 강렬하게 | 공식 예고편 | 넷플릭스
-- 채널 Netflix Korea 넷플릭스 코리아 · 조회수 345,382회 · 1일 전
+- 채널 Netflix Korea 넷플릭스 코리아 · 조회수 365,536회 · 1일 전
 - `@youtube S-RAaQZHpws` · https://www.youtube.com/watch?v=S-RAaQZHpws
 
-## [무전기 티저] 침묵을 깬 무전 신호📻 모든 것이 바뀐 과거, 그리고 현재의 시간이 다시 흐르기 시작했다 #두번째시그널 EP.0
-- 채널 tvN DRAMA · 조회수 309,492회 · 5일 전
-- `@youtube 8l0kW8eDyvo` · https://www.youtube.com/watch?v=8l0kW8eDyvo
+## [라이어 9회 예고] ＂누가 민준호를 죽였을까요?', MBC 261127 방송
+- 채널 MBCdrama · 조회수 351,516회 · 7일 전
+- `@youtube raQmrxZiCtw` · https://www.youtube.com/watch?v=raQmrxZiCtw
+
+## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
+- 채널 tvN DRAMA · 조회수 349,387회 · 0일 전
+- `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
 
 ## 기프트 | 공식 예고편 | 넷플릭스
-- 채널 Netflix Korea 넷플릭스 코리아 · 조회수 279,343회 · 4일 전
+- 채널 Netflix Korea 넷플릭스 코리아 · 조회수 280,195회 · 4일 전
 - `@youtube PRwZMVdfH0E` · https://www.youtube.com/watch?v=PRwZMVdfH0E
 
-## [최종화 예고] 의식불명에 빠진 임시완X설인아, 모든 것을 끝내고 두 사람은 서로의 구원이 될 수 있을까❤️‍🩹 #나의유죄인간 EP.12
-- 채널 tvN DRAMA · 조회수 272,471회 · 5일 전
-- `@youtube kY7dJB1Rjso` · https://www.youtube.com/watch?v=kY7dJB1Rjso
-
-## 청정원 인기스타상 - 박지훈·박지현·오정세·신민아 [제47회 청룡영화상 시상식] | KBS 261125 방송
-- 채널 KBS Entertain · 조회수 269,494회 · 3일 전
-- `@youtube hzmXS8BkPjw` · https://www.youtube.com/watch?v=hzmXS8BkPjw
-
 ## ［34회 예고］아저씨가 너무너무 미안해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 268,625회 · 6일 전
+- 채널 KBS Drama · 조회수 278,853회 · 6일 전
 - `@youtube DrmtMqgE-qw` · https://www.youtube.com/watch?v=DrmtMqgE-qw
 
-## 미국에서 20년 만에 한국 돌아왔더니 모든게 바뀌었다. 집 하나만 있고 수입은 없는 노부부 현실｜백세부자｜#골라듄다큐
-- 채널 EBSDocumentary (EBS 다큐) · 조회수 235,050회 · 2일 전
-- `@youtube 2kxvKa6Bq3k` · https://www.youtube.com/watch?v=2kxvKa6Bq3k
+## [최종화 예고] 의식불명에 빠진 임시완X설인아, 모든 것을 끝내고 두 사람은 서로의 구원이 될 수 있을까❤️‍🩹 #나의유죄인간 EP.12
+- 채널 tvN DRAMA · 조회수 273,049회 · 5일 전
+- `@youtube kY7dJB1Rjso` · https://www.youtube.com/watch?v=kY7dJB1Rjso
 
 ## [5화 선공개] 독수리처럼 훨훨 날아보거라  [문무] | KBS 261128 방송
-- 채널 KBS Drama · 조회수 201,213회 · 1일 전
+- 채널 KBS Drama · 조회수 214,588회 · 1일 전
 - `@youtube QqZKH38AbkI` · https://www.youtube.com/watch?v=QqZKH38AbkI
+
+## [34화 선공개] 이상한 아저씨가 나타났어요 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 204,435회 · 1일 전
+- `@youtube OUyQs0TguCQ` · https://www.youtube.com/watch?v=OUyQs0TguCQ
+
+## [5화 예고] 연개소문은 소문처럼 미친자 더이까 [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 145,975회 · 6일 전
+- `@youtube 9F89mwO3ohw` · https://www.youtube.com/watch?v=9F89mwO3ohw
+
+## [라이어 10회 예고] ＂민준호 안 죽였어요＂, MBC 261128 방송
+- 채널 MBCdrama · 조회수 142,443회 · 1일 전
+- `@youtube xEHJFQZexI0` · https://www.youtube.com/watch?v=xEHJFQZexI0
+
+## [66화 예고] 정말 내 친엄마라고? [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 129,346회 · 3일 전
+- `@youtube k9bmhcoG0TM` · https://www.youtube.com/watch?v=k9bmhcoG0TM
+
+## [가족관계증명서 89회 예고] ＂너희 엄마 죗값은 네가 치르는 게 맞아＂, MBC 261126 방송
+- 채널 MBCdrama · 조회수 127,364회 · 3일 전
+- `@youtube ZAMZVvbHTDI` · https://www.youtube.com/watch?v=ZAMZVvbHTDI
 
 
 
@@ -817,5 +819,3 @@ EBS 사장 후보 이사회 최종심사 대상자는 다음과 같다. (가나�
 [나눔 0700] 열두 살 민선이의 네잎클로버 (11월 28일 오전 11시 25분, EBS1)
 목록
 
----
-수집 실패: MBC 목록: timed out

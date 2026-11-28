@@ -5,15 +5,18 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "넷플릭스 '천천히 강렬하게', 12월 11일 공개…송혜교·공유 주연, 노희경 작가"
+title: 넷플릭스 '천천히 강렬하게', 12월 11일 공개…송혜교·공유 주연, 노희경 작가
 source_name: ''
 source_url: ''
-summary: 넷플릭스 시리즈 '천천히 강렬하게'가 12월 11일 오후 5시 공개된다. 넷플릭스는 27일 공식 예고편을 올렸다. 송혜교와 공유가 주연을 맡고 노희경 작가가 쓴다.
+summary: 넷플릭스 시리즈 '천천히 강렬하게'가 12월 11일 오후 5시 공개된다. 넷플릭스는 27일 공식 예고편을 올렸다. 송혜교와 공유가
+  주연을 맡고 노희경 작가가 쓴다.
 sources:
-  - https://www.diarypoint.com/news/articleView.html?idxno=7664
-  - https://ent.sbs.co.kr/news/article.do?article_id=E10010325128
-  - https://www.youtube.com/watch?v=S-RAaQZHpws
-status: approved
+- https://www.diarypoint.com/news/articleView.html?idxno=7664
+- https://ent.sbs.co.kr/news/article.do?article_id=E10010325128
+- https://www.youtube.com/watch?v=S-RAaQZHpws
+status: published
+published_id: c-1dca694ba280b0b99a9b7e688b3640513d01e02f
+published_on: '2026-11-29'
 ---
 넷플릭스 시리즈 '천천히 강렬하게'가 12월 11일 오후 5시 공개된다.
 송혜교와 공유가 주연을 맡았다.

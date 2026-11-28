@@ -4,13 +4,16 @@ channel: travel
 region: vietnam
 section: news
 kind: 해설
-title: "푸꾸옥, 올해 해외 관광객 270만 명 넘겨 연간 목표 초과"
+title: 푸꾸옥, 올해 해외 관광객 270만 명 넘겨 연간 목표 초과
 source_name: ''
 source_url: ''
-summary: 안장성 관광 부문이 올해 연간 계획을 넘어섰다. 해외 관광객은 270만 명 이상으로 집계됐다. 전체 방문객은 약 2,800만 명에 이를 것으로 예상된다.
+summary: 안장성 관광 부문이 올해 연간 계획을 넘어섰다. 해외 관광객은 270만 명 이상으로 집계됐다. 전체 방문객은 약 2,800만 명에
+  이를 것으로 예상된다.
 sources:
-  - https://www.vietnam.vn/ko/phu-quoc-don-gan-2-7-trieu-khach-quoc-te-vuot-ke-hoach-nam-2026
-status: approved
+- https://www.vietnam.vn/ko/phu-quoc-don-gan-2-7-trieu-khach-quoc-te-vuot-ke-hoach-nam-2026
+status: published
+published_id: c-93db0a2dd21ad7dad9998b65208abe09ff570e00
+published_on: '2026-11-29'
 ---
 푸꾸옥이 올해 해외 관광객 270만 명 이상을 맞아 연간 목표를 넘어섰다.
 안장성 관광 부문은 올해 계획한 수치를 모두 웃돌았다.

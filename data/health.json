@@ -442,14 +442,16 @@
     },
     {
       "date": "2026-11-29",
-      "collected": 3568,
-      "published": 104,
-      "ours": 2,
+      "collected": 3439,
+      "published": 156,
+      "ours": 7,
       "failed_sources": [
         "guam_pdn",
+        "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
+        "saipan_tribune",
         "thailand_bangkokpost_travel"
       ]
     }

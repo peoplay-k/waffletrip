@@ -5,14 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS2 '사랑이 온다' 35회, 무진의 청혼에 흔들리는 규림…걸려 온 한 통의 전화"
+title: KBS2 '사랑이 온다' 35회, 무진의 청혼에 흔들리는 규림…걸려 온 한 통의 전화
 source_name: ''
 source_url: ''
-summary: "KBS2 주말드라마 '사랑이 온다'가 29일 밤 8시 35회를 방송한다. 무진은 규림 가족에게 결혼을 허락해 달라고 청한다. 기쁨도 잠시, 규림에게 걸려 온 전화가 마음을 흔든다."
+summary: KBS2 주말드라마 '사랑이 온다'가 29일 밤 8시 35회를 방송한다. 무진은 규림 가족에게 결혼을 허락해 달라고 청한다. 기쁨도
+  잠시, 규림에게 걸려 온 전화가 마음을 흔든다.
 sources:
-  - https://program.kbs.co.kr/2tv/drama/loveonthemenu
-  - https://www.youtube.com/watch?v=Zq8LqsYq-Jg
-status: approved
+- https://program.kbs.co.kr/2tv/drama/loveonthemenu
+- https://www.youtube.com/watch?v=Zq8LqsYq-Jg
+status: published
+published_id: c-98a5d602f359a1954df46238230e640f13e1161a
+published_on: '2026-11-29'
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 사랑이 온다 | 회차 · 35회

@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS2 대하드라마 '문무' 6회 '거인의 발걸음'…늪에 빠진 백제군, 붙잡히는 법민"
+title: KBS2 대하드라마 '문무' 6회 '거인의 발걸음'…늪에 빠진 백제군, 붙잡히는 법민
 source_name: ''
 source_url: ''
-summary: "KBS2 대하드라마 '문무'가 29일 밤 9시 20분 6회 '거인의 발걸음'을 방송한다. 의자왕은 기세를 몰아 신라를 멸망시키려 한다. 법민과 설오유 일행은 늪 함정으로 맞서지만 수세에 몰린다."
+summary: KBS2 대하드라마 '문무'가 29일 밤 9시 20분 6회 '거인의 발걸음'을 방송한다. 의자왕은 기세를 몰아 신라를 멸망시키려 한다.
+  법민과 설오유 일행은 늪 함정으로 맞서지만 수세에 몰린다.
 sources:
-  - https://program.kbs.co.kr/2tv/drama/munmu
-status: approved
+- https://program.kbs.co.kr/2tv/drama/munmu
+status: published
+published_id: c-41bd960d25d1cb8f2e3345d1b45c38ad1dd73f1f
+published_on: '2026-11-29'
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 문무 | 회차 · 6회
