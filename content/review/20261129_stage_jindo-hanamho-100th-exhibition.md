@@ -5,14 +5,17 @@ category: stage
 region: ''
 section: news
 kind: 해설
-title: "진도군립남도전통미술관, 장전 하남호 탄생 100주년 특별전 열어"
+title: 진도군립남도전통미술관, 장전 하남호 탄생 100주년 특별전 열어
 source_name: ''
 source_url: ''
-summary: 진도군립남도전통미술관이 장전 하남호 선생의 탄생 100주년 특별전을 연다. 전시는 11월 28일부터 2027년 2월 28일까지 이어진다. 붓길로 이어 온 백 년의 작업을 돌아보는 자리다.
+summary: 진도군립남도전통미술관이 장전 하남호 선생의 탄생 100주년 특별전을 연다. 전시는 11월 28일부터 2027년 2월 28일까지 이어진다.
+  붓길로 이어 온 백 년의 작업을 돌아보는 자리다.
 sources:
 - https://www.theleader.co.kr/news/articleView.html?idxno=12457
 - http://www.xn--vg1bjkn41b4ga219dh6e.kr/52978
-status: approved
+status: published
+published_id: c-51065a5ae7fb0e9d93a0d14fad141b8f69e516cc
+published_on: '2026-11-29'
 ---
 진도군립남도전통미술관이 장전 하남호 선생의 탄생 100주년을 기려 특별전을 연다.
 

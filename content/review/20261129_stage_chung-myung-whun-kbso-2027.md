@@ -5,13 +5,16 @@ category: stage
 region: ''
 section: news
 kind: 해설
-title: "정명훈·정경화 남매, 내년 KBS교향악단 무대서 두 차례 호흡"
+title: 정명훈·정경화 남매, 내년 KBS교향악단 무대서 두 차례 호흡
 source_name: ''
 source_url: ''
-summary: 정명훈과 정경화가 내년 KBS교향악단 무대에서 두 번 함께 연주한다. 1월에는 정명훈이 지휘하고 정경화가 브루흐 바이올린 협주곡을 맡는다. 3월에는 정명훈이 피아노를 치며 베토벤 삼중 협주곡을 선보인다.
+summary: 정명훈과 정경화가 내년 KBS교향악단 무대에서 두 번 함께 연주한다. 1월에는 정명훈이 지휘하고 정경화가 브루흐 바이올린 협주곡을
+  맡는다. 3월에는 정명훈이 피아노를 치며 베토벤 삼중 협주곡을 선보인다.
 sources:
 - https://www.segye.com/newsView/20261127507275
-status: approved
+status: published
+published_id: c-d06eb062f20af26a49a8a10e9410a0550854bb1f
+published_on: '2026-11-29'
 ---
 정명훈·정경화 남매가 내년 KBS교향악단 무대에서 두 차례 함께 선다.
 

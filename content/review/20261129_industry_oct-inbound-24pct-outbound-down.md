@@ -4,14 +4,16 @@ channel: travel
 region: industry
 section: data
 kind: 해설
-title: "10월 방한 외래관광객 215만 명, 24% 늘었다…해외 나간 한국인은 1.4% 감소"
+title: 10월 방한 외래관광객 215만 명, 24% 늘었다…해외 나간 한국인은 1.4% 감소
 source_name: ''
 source_url: ''
-summary: 10월 방한 외래관광객은 215만 5791명으로 전년 같은 달보다 24.0% 늘었다. 같은 달 국민 해외관광객은 1.4% 줄었다. 1~10월 누적 방한객은 이미 지난해 연간 방한객을 넘어섰다.
+summary: 10월 방한 외래관광객은 215만 5791명으로 전년 같은 달보다 24.0% 늘었다. 같은 달 국민 해외관광객은 1.4% 줄었다.
+  1~10월 누적 방한객은 이미 지난해 연간 방한객을 넘어섰다.
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72833
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500833
-status: approved
+status: duplicate
+duplicate_of: 20261127_industry_oct-inbound-216m-outbound-down.md
 ---
 들어오는 관광객은 빠르게 늘고, 나가는 관광객은 주춤하고 있다. 10월 한국관광통계가 두 흐름의 간격을 숫자로 보여 줬다.
 

@@ -5,15 +5,18 @@ category: movie
 region: ''
 section: news
 kind: 해설
-title: "'폭설', 11일 연속 박스오피스 1위…누적 관객 70만 명 돌파"
+title: '''폭설'', 11일 연속 박스오피스 1위…누적 관객 70만 명 돌파'
 source_name: ''
 source_url: ''
-summary: "영화 '폭설'이 11일 연속 박스오피스 1위를 지키며 누적 관객 70만 명을 넘겼다. 10일째 되던 27일 60만 명을 돌파한 데 이어 하루 만에 70만 명 고지에 올랐다. '헥스: 마녀왕국'은 '슬픈 열대'를 제치고 2위로 올라섰다."
+summary: '영화 ''폭설''이 11일 연속 박스오피스 1위를 지키며 누적 관객 70만 명을 넘겼다. 10일째 되던 27일 60만 명을 돌파한
+  데 이어 하루 만에 70만 명 고지에 올랐다. ''헥스: 마녀왕국''은 ''슬픈 열대''를 제치고 2위로 올라섰다.'
 sources:
 - https://www.econovill.com/news/articleView.html?idxno=758779
 - https://www.econovill.com/news/articleView.html?idxno=758770
 - https://www.newscj.com/news/articleView.html?idxno=3452835
-status: approved
+status: published
+published_id: c-130c23b8e0f1a6cda47368d501b4266bc3c6dcef
+published_on: '2026-11-29'
 ---
 영화 '폭설'이 11일 연속 박스오피스 정상을 지켰다. 누적 관객은 70만 명을 넘었다.
 

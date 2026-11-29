@@ -77,30 +77,32 @@
 
 ## 제주
 
-### 제주 찾는 관광약자 190만명…무장애 관광, 새 경쟁력으로
+### 항공기 64편 멈추고 시설물에 1명 다쳐…제주 강풍 피해 속출
+- 매체 2곳 · 제주의소리 · 제주일보  ← 여러 곳이 썼다
+  - 제주의소리: 제주에 순간풍속 초속 30m가 넘는 강풍이 몰아치면서 항공기 64편이 결항하고 시설물 피해가 잇따랐다. 제주시 이호일동에서는 바람에 날아온 패널에 깔린 1명이 병원으로 이송됐다.
+    https://www.jejusori.net/news/articleView.html?idxno=508774
+  - 제주일보: 지난 28일부터 29일 오전 사이 제주 곳곳에서 초속 20m 이상 강풍이 불면서 크고 작은 피해가 잇따랐다. 강풍 특보 및 급변풍 특보가 발효된 28일 제주국제공항에는 오후부터 항공편이 줄줄이 취소됐다.
+    http://www.jejunews.com/news/articleView.html?idxno=2229126
+
+### 제주도휠체어농구단, 2026 KWBL리그 챔피언결정전 우승
 - 매체 1곳 · 제주일보
-  - 제주일보: 제주를 찾는 관광약자가 연간 약 190만명에 이르는 것으로 추정되면서 무장애 관광이 제주 관광의 새로운 경쟁력으로 떠오르고 있다. 장애인과 고령자뿐 아니라 임산부, 영유아 동반 가족 등 누구나 불편없이 여행할 수 있는 환경을 만드는 것이 관광의 질을 높이는 과제로 주목받고 있다.
-    http://www.jejunews.com/news/articleView.html?idxno=2229109
+  - 제주일보: 제주특별자치도 휠체어농구단(단장 부형종, 이하 제주)이 올 시즌 KWBL휠체어농구리그 챔피언에 등극했다. 제주는 지난 27일부터 28일까지 춘천시 호반체육관에서 열린 ‘2026 KWBL 휠체어농구리그’ 챔피언결정전)에서 춘천타이거즈를 2-0(1차전 74-63, 2차전 68-63)으로 격
+    http://www.jejunews.com/news/articleView.html?idxno=2229131
 
-### 제주 친환경 여행 캠페인 ‘줍젠’ 올해 8회 운영…1천여 명 참여
+### 정부, 고수온 피해 양식어가 802곳에 155억원 지원
 - 매체 1곳 · 제주일보
-  - 제주일보: 제주 친환경 여행 캠페인 ‘줍젠’이 올해 8차례 운영돼 도민과 관광객 1000여 명이 참여했다. 제주특별자치도와 제주도관광협회는 지난 27일 비양도 환경정화 활동을 끝으로 올해 줍젠 일정을 마무리했다고 29일 밝혔다.
-    http://www.jejunews.com/news/articleView.html?idxno=2229108
+  - 제주일보: 정부가 올여름 고수온과 산소부족 물덩어리로 피해를 입은 양식 어가 802곳에 재난지원금 155억원을 지원한다. 해양수산부는 어업재해대책심의위원회 심의·의결을 거쳐 고수온 피해 어가에 대한 재난지원금 지급을 결정했다고 29일 밝혔다.
+    http://www.jejunews.com/news/articleView.html?idxno=2229127
 
-### "벌써 135만명 왔다"…제주도, 中 관광객 모시기 팔 걷었다 - 머니투데이
-- 매체 1곳 · 머니투데이
-  - 머니투데이: 제주 관광업계가 '1등 손님'인 중국인 관광객을 확대하기 위해 중국과의 협력을 강화한다. 29일 제주관광공사에 따르면 문성종 제주관광공사 사장은 지난 27일 주제주중국총영사관을 방문해 진건군 총영사를 만났다.
-    https://www.mt.co.kr/culture/2026/11/29/2026112909414091118
+### 공론조사냐 주민투표냐…제2공항 '도민 의견수렴 방식' 논의 본격화
+- 매체 1곳 · 제주일보
+  - 제주일보: 제주 제2공항 갈등조정협의회(위원장 김학린)는 30일 제2공항 예정지인 서귀포시 성산읍 일대를 방문하고, 전문가 워크숍과 제3차 회의를 연이어 개최한다. 이날 협의회는 제2공항 예정지를 찾아 입지 여건을 살펴보고, 제주지방항공청 관계자로부터 사업 추진 상황에 대한 설명을 듣는다.
+    http://www.jejunews.com/news/articleView.html?idxno=2229116
 
-### [게시판] 조선호텔앤리조트, 서울·부산·제주서 김장 나눔
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: ▲ 조선호텔앤리조트는 서울과 부산, 제주에서 각 지역 소외계층을 위해 임직원이 참여하는 '다정다감 김장 나눔' 활동을 펼쳤다고 밝혔다. 지난 2...
-    https://www.yna.co.kr/view/AKR20261129014300030
-
-### 제주공항 강풍특보 해제에 운항 정상화...어제 83편 결항
-- 매체 1곳 · YTN
-  - YTN: 강풍특보로 차질을 빚었던 제주국제공항의 항공기 운항이 오늘(29일) 정상을 되찾았습니다. 항공기상청은 오전 7시를 기해 제주공항에 내려졌던 강풍특보를 해제했으며, 급변풍 특보도 오전 11시쯤 해제될 예정입니다.
-    https://www.ytn.co.kr/_ln/0115_202611290819576111
+### 찬바람 속 맨발걷기
+- 매체 1곳 · 제주일보
+  - 제주일보: 29일 제주시 삼양해수욕장을 찾은 시민들이 찬바람을 맞으며 맨발걷기 운동을 하고 있다. 고봉수 기자
+    http://www.jejunews.com/news/articleView.html?idxno=2229112
 
 ## 일본
 
@@ -308,7 +310,7 @@
   - 트래비: 버진애틀랜틱을 타고 런던으로 향한다면 항공권 가격과 비행시간 외에도 살펴볼 것이 꽤 많다. 마일리지 적립처를 달리하는 것만으로 다음 여행의 항공권을 마련할 수 있고, 런던을 거점으로 여행의 범위를 유럽은 물론 북미와 아프리카까지 넓힐 수 있다.
     https://www.travie.com/news/articleView.html?idxno=56265
 
-## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 37건)
+## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 36건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
@@ -319,7 +321,7 @@
 - [2026-11-27·여행업계] KATA, 창립 35주년 총회서 내년 청사진 확정
   한국여행업협회(KATA)가 창립 35주년 정기총회를 열고 2027년 사업계획과 예산안을 확정했다. KATA는 11월 25일 롯데호텔에서 제35기 정기총회를 열었다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500834
-- [2026-11-27·여행업계] 엇갈린 10월, 나가는 한국인 줄고 오는 외국인 늘고
+- ✅ [2026-11-27·여행업계] 엇갈린 10월, 나가는 한국인 줄고 오는 외국인 늘고
   10월 국민 해외관광객은 전년 동월보다 1.4% 줄었다. 반면 방한 외래관광객은 24% 늘며 1~10월 누적 방한객은 이미 지난해 연간 방한객을 넘어섰다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500833
 - [2026-11-26·여행업계] 방한 중국인 단체관광객 무비자 1년 연장, 한국인 중국행 비자는?
@@ -595,64 +597,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## [15화 예고] "억울하게 죽은 거잖아 당신 때문에!" 절규하는 김유정😭 구국단과 박진영의 운명은?
-- 채널 tvN DRAMA · 조회수 1,058,515회 · 6일 전
+- 채널 tvN DRAMA · 조회수 1,066,098회 · 6일 전
 - `@youtube EbhLvwbcJTs` · https://www.youtube.com/watch?v=EbhLvwbcJTs
 
 ## HANHAE, Moon Se Yoon - Love Again (feat. ZENA of RESCENE) | Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 776,890회 · 5일 전
+- 채널 1theK Live - 원더케이 라이브 · 조회수 791,485회 · 6일 전
 - `@youtube mXveasS7ZRY` · https://www.youtube.com/watch?v=mXveasS7ZRY
 
 ## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
-- 채널 tvN DRAMA · 조회수 448,946회 · 1일 전
+- 채널 tvN DRAMA · 조회수 543,327회 · 1일 전
 - `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
 
 ## [14화 예고] 진선규를 향한 김유정X박진영의 반격 시작🔥 사토VS후쿠다VS김승억 🐶싸움도 시작!
-- 채널 tvN DRAMA · 조회수 444,000회 · 7일 전
+- 채널 tvN DRAMA · 조회수 444,213회 · 7일 전
 - `@youtube PRfV3IPNddA` · https://www.youtube.com/watch?v=PRfV3IPNddA
 
-## [라이어 9회 예고] ＂누가 민준호를 죽였을까요?', MBC 261127 방송
-- 채널 MBCdrama · 조회수 351,785회 · 7일 전
-- `@youtube raQmrxZiCtw` · https://www.youtube.com/watch?v=raQmrxZiCtw
-
 ## [무전기 티저] 침묵을 깬 무전 신호📻 모든 것이 바뀐 과거, 그리고 현재의 시간이 다시 흐르기 시작했다 #두번째시그널 EP.0
-- 채널 tvN DRAMA · 조회수 311,279회 · 5일 전
+- 채널 tvN DRAMA · 조회수 312,184회 · 6일 전
 - `@youtube 8l0kW8eDyvo` · https://www.youtube.com/watch?v=8l0kW8eDyvo
 
 ## ［34회 예고］아저씨가 너무너무 미안해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 282,645회 · 6일 전
+- 채널 KBS Drama · 조회수 286,398회 · 6일 전
 - `@youtube DrmtMqgE-qw` · https://www.youtube.com/watch?v=DrmtMqgE-qw
 
 ## [최종화 예고] 의식불명에 빠진 임시완X설인아, 모든 것을 끝내고 두 사람은 서로의 구원이 될 수 있을까❤️‍🩹 #나의유죄인간 EP.12
-- 채널 tvN DRAMA · 조회수 273,327회 · 5일 전
+- 채널 tvN DRAMA · 조회수 273,568회 · 5일 전
 - `@youtube kY7dJB1Rjso` · https://www.youtube.com/watch?v=kY7dJB1Rjso
 
-## [주필산 전투 스페셜 예고] 너를 살려줄 수 있는 건 저 하늘이 아니라 연개소문이다 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 245,941회 · 3일 전
-- `@youtube D67Mc2yLNvs` · https://www.youtube.com/watch?v=D67Mc2yLNvs
-
-## 지수, 블랙핑크 월드투어에서 만난 ‘블링크’ 이서진 덕분에 흡족한 미소↗ (ft. 사진)
-- 채널 SBS Entertainment · 조회수 216,184회 · 1일 전
-- `@youtube -oGctOZTqXM` · https://www.youtube.com/watch?v=-oGctOZTqXM
+## [5화 선공개] 독수리처럼 훨훨 날아보거라  [문무] | KBS 261128 방송
+- 채널 KBS Drama · 조회수 224,526회 · 1일 전
+- `@youtube QqZKH38AbkI` · https://www.youtube.com/watch?v=QqZKH38AbkI
 
 ## [34화 선공개] 이상한 아저씨가 나타났어요 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 206,853회 · 1일 전
+- 채널 KBS Drama · 조회수 208,828회 · 1일 전
 - `@youtube OUyQs0TguCQ` · https://www.youtube.com/watch?v=OUyQs0TguCQ
 
-## [5화 예고] 연개소문은 소문처럼 미친자 더이까 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 146,766회 · 6일 전
-- `@youtube 9F89mwO3ohw` · https://www.youtube.com/watch?v=9F89mwO3ohw
+## [35화 선공개] 저 김규서 아니고 한규서입니다 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 186,203회 · 0일 전
+- `@youtube lqPSZuJdoE4` · https://www.youtube.com/watch?v=lqPSZuJdoE4
+
+## [12월 1일 예고] “너무 무서워요” 김우빈, ‘지원군’ 양현민과 함께 쓰는 성장 스토리★
+- 채널 SBS Entertainment · 조회수 170,193회 · 4일 전
+- `@youtube UbBWBLZzpK0` · https://www.youtube.com/watch?v=UbBWBLZzpK0
 
 ## [라이어 10회 예고] ＂민준호 안 죽였어요＂, MBC 261128 방송
-- 채널 MBCdrama · 조회수 143,424회 · 1일 전
+- 채널 MBCdrama · 조회수 144,277회 · 1일 전
 - `@youtube xEHJFQZexI0` · https://www.youtube.com/watch?v=xEHJFQZexI0
 
-## [66화 예고] 정말 내 친엄마라고? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 129,670회 · 3일 전
-- `@youtube k9bmhcoG0TM` · https://www.youtube.com/watch?v=k9bmhcoG0TM
+## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 140,312회 · 1일 전
+- `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
 
-## [가족관계증명서 89회 예고] ＂너희 엄마 죗값은 네가 치르는 게 맞아＂, MBC 261126 방송
-- 채널 MBCdrama · 조회수 127,321회 · 3일 전
-- `@youtube ZAMZVvbHTDI` · https://www.youtube.com/watch?v=ZAMZVvbHTDI
+## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 136,520회 · 1일 전
+- `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
+
+## [66화 예고] 정말 내 친엄마라고? [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 130,287회 · 3일 전
+- `@youtube k9bmhcoG0TM` · https://www.youtube.com/watch?v=k9bmhcoG0TM
 
 
 
