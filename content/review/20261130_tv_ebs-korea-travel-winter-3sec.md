@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '한국기행' 겨울, 3초 전…정읍 솜틀집에서 속초 대방어까지"
+title: EBS '한국기행' 겨울, 3초 전…정읍 솜틀집에서 속초 대방어까지
 source_name: ''
 source_url: ''
-summary: EBS1 '한국기행'이 30일부터 12월 4일까지 평일 밤 9시 35분 '겨울, 3초 전'을 방송한다. 1부는 정읍 솜틀집과 함양 목화밭을 찾는다. 2부는 속초 대방어 철을 따라간다.
+summary: EBS1 '한국기행'이 30일부터 12월 4일까지 평일 밤 9시 35분 '겨울, 3초 전'을 방송한다. 1부는 정읍 솜틀집과 함양
+  목화밭을 찾는다. 2부는 속초 대방어 철을 따라간다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005681230
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005681230
+status: published
+published_id: c-94609b67e08fd3cf529616995fc1f8eaa9555d09
+published_on: '2026-11-30'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 편 · 겨울, 3초 전

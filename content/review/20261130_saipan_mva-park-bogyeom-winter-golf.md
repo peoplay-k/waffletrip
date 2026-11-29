@@ -4,16 +4,19 @@ channel: travel
 region: saipan
 section: news
 kind: 보도자료
-title: "마리아나관광청, 박보겸 프로와 함께하는 사이판 겨울 골프 상품 출시"
+title: 마리아나관광청, 박보겸 프로와 함께하는 사이판 겨울 골프 상품 출시
 source_name: ''
 source_url: ''
-summary: 마리아나관광청이 KLPGA 메이저 챔피언 박보겸 프로와 함께하는 사이판 골프 상품을 내놓는다. 12월 4박 5일 일정이다. 54홀 라운드에 '박보겸을 이겨라' 도전이 더해진다.
+summary: 마리아나관광청이 KLPGA 메이저 챔피언 박보겸 프로와 함께하는 사이판 골프 상품을 내놓는다. 12월 4박 5일 일정이다. 54홀
+  라운드에 '박보겸을 이겨라' 도전이 더해진다.
 sources:
-  - https://www.bizwnews.com/news/articleView.html?idxno=152791
-  - https://www.gukjenews.com/news/articleView.html?idxno=3760139
-  - https://www.erounews.kr/news/articleView.html?idxno=5727
-  - https://www.ajunews.com/view/20261123133804017
-status: approved
+- https://www.bizwnews.com/news/articleView.html?idxno=152791
+- https://www.gukjenews.com/news/articleView.html?idxno=3760139
+- https://www.erounews.kr/news/articleView.html?idxno=5727
+- https://www.ajunews.com/view/20261123133804017
+status: published
+published_id: c-c7170df3ec017ab346919257de79408a862fa33a
+published_on: '2026-11-30'
 ---
 마리아나관광청이 사이판 겨울 골프 상품을 선보였다.
 한국여자프로골프(KLPGA) 투어 메이저 대회 우승자 박보겸 프로가 함께한다.

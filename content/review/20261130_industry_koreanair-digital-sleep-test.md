@@ -4,16 +4,18 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "대한항공, 조종사·객실승무원 대상 스마트폰 디지털 수면검사 도입"
+title: 대한항공, 조종사·객실승무원 대상 스마트폰 디지털 수면검사 도입
 source_name: ''
 source_url: ''
-summary: 대한항공이 조종사와 객실승무원, 정비 인력에게 스마트폰 기반 디지털 수면검사를 도입했다. 식약처 허가를 받은 수면무호흡 선별 의료기기를 쓴다. 승무원 건강관리에 이 기기를 쓰는 것은 항공업계 처음이다.
+summary: 대한항공이 조종사와 객실승무원, 정비 인력에게 스마트폰 기반 디지털 수면검사를 도입했다. 식약처 허가를 받은 수면무호흡 선별 의료기기를
+  쓴다. 승무원 건강관리에 이 기기를 쓰는 것은 항공업계 처음이다.
 sources:
-  - http://www.ttlnews.com/news/articleView.html?idxno=3166514
-  - https://www.yna.co.kr/view/AKR20261126035400003
-  - https://m.sedaily.com/amparticle/20119281
-  - https://www.asiae.co.kr/article/2026112609313530062
-status: approved
+- http://www.ttlnews.com/news/articleView.html?idxno=3166514
+- https://www.yna.co.kr/view/AKR20261126035400003
+- https://m.sedaily.com/amparticle/20119281
+- https://www.asiae.co.kr/article/2026112609313530062
+status: duplicate
+duplicate_of: 20261127_industry_koreanair-digital-sleep-test.md
 ---
 대한항공이 임직원 수면 건강 관리에 디지털 검사를 들였다.
 스마트폰으로 수면 상태를 점검하는 방식이다.

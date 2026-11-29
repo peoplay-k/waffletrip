@@ -4,17 +4,19 @@ channel: travel
 region: industry
 section: flight
 kind: 해설
-title: "에어로케이, 청주~타이베이 하루 2회 증편…청주~삿포로는 취항 2년에 32만 명"
+title: 에어로케이, 청주~타이베이 하루 2회 증편…청주~삿포로는 취항 2년에 32만 명
 source_name: ''
 source_url: ''
-summary: 에어로케이항공이 27일부터 청주~타이베이 노선을 주 7회에서 14회로 늘렸다. 28일 취항 2주년을 맞은 청주~삿포로 노선은 누적 이용객 32만 명을 넘었다. 삿포로는 이번 겨울 하루 최대 4회 뜬다.
+summary: 에어로케이항공이 27일부터 청주~타이베이 노선을 주 7회에서 14회로 늘렸다. 28일 취항 2주년을 맞은 청주~삿포로 노선은 누적
+  이용객 32만 명을 넘었다. 삿포로는 이번 겨울 하루 최대 4회 뜬다.
 sources:
-  - https://www.news-home.co.kr/news/articleView.html?idxno=80454
-  - https://www.mobilitypost.co.kr/news/articleView.html?idxno=4790
-  - https://www.ccdn.co.kr/news/articleView.html?idxno=1114009
-  - https://www.kcilbo.com/articles/2026112744439
-  - https://www.econovill.com/news/articleView.html?idxno=758649
-status: approved
+- https://www.news-home.co.kr/news/articleView.html?idxno=80454
+- https://www.mobilitypost.co.kr/news/articleView.html?idxno=4790
+- https://www.ccdn.co.kr/news/articleView.html?idxno=1114009
+- https://www.kcilbo.com/articles/2026112744439
+- https://www.econovill.com/news/articleView.html?idxno=758649
+status: duplicate
+duplicate_of: 20261127_japan_aerok-cheongju-sapporo-2nd-anniv.md
 ---
 청주국제공항을 거점으로 하는 에어로케이항공이 노선을 넓힌다.
 타이베이는 늘리고, 삿포로는 2주년을 맞았다.

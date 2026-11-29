@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '세계테마기행' 톈산 로드, 키르기스스탄 독수리 사냥꾼과 초원의 결혼식"
+title: EBS '세계테마기행' 톈산 로드, 키르기스스탄 독수리 사냥꾼과 초원의 결혼식
 source_name: ''
 source_url: ''
-summary: EBS1 '세계테마기행'이 30일부터 12월 3일까지 매일 저녁 8시 40분 '톈산 로드, 천 개의 삶'을 방송한다. 성우 김국진이 키르기스스탄 톈산 산맥을 따라 걷는다. 1부는 독수리 사냥꾼과 초원의 결혼식을 만난다.
+summary: EBS1 '세계테마기행'이 30일부터 12월 3일까지 매일 저녁 8시 40분 '톈산 로드, 천 개의 삶'을 방송한다. 성우 김국진이
+  키르기스스탄 톈산 산맥을 따라 걷는다. 1부는 독수리 사냥꾼과 초원의 결혼식을 만난다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005681243
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005681243
+status: published
+published_id: c-419a4876112a6d12463b0e8ad6a12b517b66bd30
+published_on: '2026-11-30'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 편 · 톈산 로드, 천 개의 삶
