@@ -7,15 +7,17 @@ kind: 해설
 title: 전주김장문화축제 700팀 참여…김장 재료 18톤
 source_name: ''
 source_url: ''
-summary: 제8회 전주김장문화축제가 27~29일 전주월드컵경기장 만남의 광장에서 열렸다. 700팀이 참여해 전주산 농산물로 김치를 담갔다. 김장 재료 18톤이 제공됐고 외국인 유학생도 체험에 나섰다.
+summary: 제8회 전주김장문화축제가 27~29일 전주월드컵경기장 만남의 광장에서 열렸다. 700팀이 참여해 전주산 농산물로 김치를 담갔다. 김장
+  재료 18톤이 제공됐고 외국인 유학생도 체험에 나섰다.
 sources:
 - https://www.ajunews.com/view/20261129154039851
 - http://www.jeollailbo.com/news/articleView.html?idxno=818134
 - http://m.jlmaeil.com/view.php?idx=308159
 - http://www.jeollailbo.com/news/articleView.html?idxno=818170
-status: approved
+status: published
+published_id: c-4034eb7b05a0a21c545ffcf8402f8a49b4687765
+published_on: '2026-11-30'
 ---
-
 전주에서 김장 축제가 열렸다.
 제8회 전주김장문화축제가 성황리에 마무리됐다.
 
