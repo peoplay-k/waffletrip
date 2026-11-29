@@ -4,18 +4,20 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "문체부·관광공사, 'K-의료관광' 데이터 세미나…부산·제주 소비 150% 넘게 증가"
+title: 문체부·관광공사, 'K-의료관광' 데이터 세미나…부산·제주 소비 150% 넘게 증가
 source_name: ''
 source_url: ''
-summary: 문체부와 한국관광공사가 26일 서울 코엑스에서 'K-의료관광' 데이터 세미나를 열었다. 올해 1~9월 외국인 의료관광 소비액은 부산이 150.6%, 제주가 157.6% 늘었다. 지난해 방한 외국인 5명 중 1명은 미용·치료·검진을 이용했다.
+summary: 문체부와 한국관광공사가 26일 서울 코엑스에서 'K-의료관광' 데이터 세미나를 열었다. 올해 1~9월 외국인 의료관광 소비액은 부산이
+  150.6%, 제주가 157.6% 늘었다. 지난해 방한 외국인 5명 중 1명은 미용·치료·검진을 이용했다.
 sources:
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=72847
-  - https://www.ittimes.com/news/articleView.html?idxno=88189
-  - https://www.newspim.com/news/view/20261126001168
-  - https://www.traveltimes.co.kr/news/articleView.html?idxno=500731
-status: approved
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=72847
+- https://www.ittimes.com/news/articleView.html?idxno=88189
+- https://www.newspim.com/news/view/20261126001168
+- https://www.traveltimes.co.kr/news/articleView.html?idxno=500731
+status: published
+published_id: c-92fdd8c32fa1de1cf0e673f9c4c96a48f7260827
+published_on: '2026-11-30'
 ---
-
 문화체육관광부와 한국관광공사가 방한 의료관광객의 이동과 소비를 분석한 결과를 공개했다.
 올해 1~9월 부산과 제주의 외국인 의료관광 소비액은 지난해 같은 기간보다 각각 150% 넘게 늘었다.
 

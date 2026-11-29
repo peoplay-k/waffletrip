@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS2 '욕망의 덫' 68회, 정선의 장학사업 무산시킨 미란…영훈 외도 증거 쫓던 정선이 마주한 진실"
+title: KBS2 '욕망의 덫' 68회, 정선의 장학사업 무산시킨 미란…영훈 외도 증거 쫓던 정선이 마주한 진실
 source_name: ''
 source_url: ''
-summary: KBS2 일일드라마 '욕망의 덫' 68회가 30일 저녁 7시 50분 방송된다. 미란은 계획대로 정선의 장학사업을 무산시키고, 은설은 무너진 정선 곁을 지킨다. 정선은 영훈의 외도 증거를 쫓다 믿기 어려운 진실과 마주한다.
+summary: KBS2 일일드라마 '욕망의 덫' 68회가 30일 저녁 7시 50분 방송된다. 미란은 계획대로 정선의 장학사업을 무산시키고, 은설은
+  무너진 정선 곁을 지킨다. 정선은 영훈의 외도 증거를 쫓다 믿기 어려운 진실과 마주한다.
 sources:
-  - https://program.kbs.co.kr/2tv/drama/yokmang
-status: approved
+- https://program.kbs.co.kr/2tv/drama/yokmang
+status: published
+published_id: c-473ca16f973e87e831c6bf1f1309bd7410828d06
+published_on: '2026-11-30'
 ---
-
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 욕망의 덫 | 회차 · 68회
 > 방송 · 2026년 11월 30일(월) 저녁 7시 50분

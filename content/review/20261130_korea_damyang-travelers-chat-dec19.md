@@ -4,17 +4,19 @@ channel: travel
 region: korea
 section: news
 kind: 보도자료
-title: "담양군문화재단, 12월 19일 해동문화예술촌서 '여행자들의 수다' 개최"
+title: 담양군문화재단, 12월 19일 해동문화예술촌서 '여행자들의 수다' 개최
 source_name: ''
 source_url: ''
-summary: 담양군문화재단이 12월 19일 오후 4시 해동문화예술촌 오색동에서 '여행자들의 수다'를 연다. 담양 주민과 여행자가 일상과 여행 경험을 나누는 자리다. 참가자는 30명을 모집한다.
+summary: 담양군문화재단이 12월 19일 오후 4시 해동문화예술촌 오색동에서 '여행자들의 수다'를 연다. 담양 주민과 여행자가 일상과 여행 경험을
+  나누는 자리다. 참가자는 30명을 모집한다.
 sources:
-  - https://www.jnilbo.com/news/articleView.html?idxno=90000086842
-  - http://www.jntimes.kr/news/articleView.html?idxno=94199
-  - https://www.news21tongsin.co.kr/news/311260
-status: approved
+- https://www.jnilbo.com/news/articleView.html?idxno=90000086842
+- http://www.jntimes.kr/news/articleView.html?idxno=94199
+- https://www.news21tongsin.co.kr/news/311260
+status: published
+published_id: c-6b44f4d99e8ea6722468a55c66b7153e34759adf
+published_on: '2026-11-30'
 ---
-
 담양군문화재단이 12월 19일 해동문화예술촌 오색동에서 주민과 여행자가 이야기를 나누는 '여행자들의 수다'를 연다.
 담양의 일상과 여행 경험을 함께 나누는 소통 행사다.
 

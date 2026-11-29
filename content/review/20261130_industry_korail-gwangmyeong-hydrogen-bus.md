@@ -4,17 +4,19 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "코레일, 광명역~인천공항 6770번 공항버스에 수소버스 투입"
+title: 코레일, 광명역~인천공항 6770번 공항버스에 수소버스 투입
 source_name: ''
 source_url: ''
-summary: 한국철도공사가 광명역~인천국제공항 6770번 공항버스에 27일부터 수소버스를 투입한다. 기존 경유버스를 친환경 수소버스로 바꾸는 것이다. 코레일은 이용객 편의와 탄소중립을 함께 내세웠다.
+summary: 한국철도공사가 광명역~인천국제공항 6770번 공항버스에 27일부터 수소버스를 투입한다. 기존 경유버스를 친환경 수소버스로 바꾸는 것이다.
+  코레일은 이용객 편의와 탄소중립을 함께 내세웠다.
 sources:
-  - http://www.ikld.kr/news/articleView.html?idxno=344973
-  - https://www.newsis.com/view/NISX20261126_0003884651
-  - https://www.efnews.co.kr/news/articleView.html?idxno=134345
-status: approved
+- http://www.ikld.kr/news/articleView.html?idxno=344973
+- https://www.newsis.com/view/NISX20261126_0003884651
+- https://www.efnews.co.kr/news/articleView.html?idxno=134345
+status: published
+published_id: c-668293b090f40126f9da9e18c860c9daa9a38faa
+published_on: '2026-11-30'
 ---
-
 한국철도공사(코레일)가 광명역과 인천국제공항을 오가는 공항버스에 수소버스를 들인다.
 기존 경유버스가 친환경 차량으로 바뀐다.
 

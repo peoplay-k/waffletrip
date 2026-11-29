@@ -4,18 +4,19 @@ channel: travel
 region: guam
 section: news
 kind: 보도자료
-title: "괌정부관광청, 대한항공·여행사 10곳과 겨울 공동 프로모션"
+title: 괌정부관광청, 대한항공·여행사 10곳과 겨울 공동 프로모션
 source_name: ''
 source_url: ''
-summary: 괌정부관광청이 대한항공과 국내 여행사 10곳과 겨울 공동 프로모션에 나선다. 연말 성수기와 겨울방학 수요를 겨냥해 인천~괌 노선 활성화가 목표다. 괌은 인천에서 비행시간이 약 4시간이다.
+summary: 괌정부관광청이 대한항공과 국내 여행사 10곳과 겨울 공동 프로모션에 나선다. 연말 성수기와 겨울방학 수요를 겨냥해 인천~괌 노선 활성화가
+  목표다. 괌은 인천에서 비행시간이 약 4시간이다.
 sources:
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=72834
-  - http://www.newsroad.co.kr/news/articleView.html?idxno=68535
-  - https://enter.etoday.co.kr/news/view/305823
-  - http://www.bizwnews.com/news/articleView.html?idxno=153561
-status: approved
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=72834
+- http://www.newsroad.co.kr/news/articleView.html?idxno=68535
+- https://enter.etoday.co.kr/news/view/305823
+- http://www.bizwnews.com/news/articleView.html?idxno=153561
+status: duplicate
+duplicate_of: 20261127_guam_gvb-koreanair-10-agencies-winter.md
 ---
-
 괌정부관광청이 대한항공, 국내 주요 여행사 10곳과 손잡고 겨울 시즌 공동 프로모션에 나선다.
 연말 성수기와 겨울방학 수요를 겨냥해 인천~괌 노선을 살리겠다는 취지다.
 
