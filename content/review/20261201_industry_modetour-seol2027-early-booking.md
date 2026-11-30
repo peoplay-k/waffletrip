@@ -4,16 +4,19 @@ channel: travel
 region: industry
 section: data
 kind: 해설
-title: "모두투어, 2027년 설 연휴 예약 공개…일본이 32.6%로 1위"
+title: 모두투어, 2027년 설 연휴 예약 공개…일본이 32.6%로 1위
 source_name: ''
 source_url: ''
-summary: 모두투어가 2027년 설 연휴 해외여행 예약 동향을 공개했다. 일본이 32.6%로 1위다. 일본·동남아 합산 64.3%, 일본·동남아·중국은 약 78%다.
+summary: 모두투어가 2027년 설 연휴 해외여행 예약 동향을 공개했다. 일본이 32.6%로 1위다. 일본·동남아 합산 64.3%, 일본·동남아·중국은
+  약 78%다.
 sources:
-  - http://www.ttlnews.com/news/articleView.html?idxno=3167527
-  - http://www.kdfnews.com/news/articleView.html?idxno=191596
-  - https://www.newsinside.kr/news/articleView.html?idxno=5060366
-  - https://www.discoverynews.kr/news/articleView.html?idxno=1108221
-status: approved
+- http://www.ttlnews.com/news/articleView.html?idxno=3167527
+- http://www.kdfnews.com/news/articleView.html?idxno=191596
+- https://www.newsinside.kr/news/articleView.html?idxno=5060366
+- https://www.discoverynews.kr/news/articleView.html?idxno=1108221
+status: published
+published_id: c-d31e51a9e6b509b76670de9f0a0fa3e0637a6a59
+published_on: '2026-12-01'
 ---
 내년 설 연휴 해외여행 예약에서 일본이 가장 앞섰다. 일본과 동남아, 중국 같은 근거리가 전체의 약 78%를 차지한다.
 

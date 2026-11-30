@@ -10,11 +10,6 @@
   - 트래블데일리: 괌정부관광청은 연말 성수기 및 겨울방학 시즌을 맞아 대한항공 및 국내 주요 여행사 10곳과 함께 겨울철 괌 여행 수요 확대를 위한 공동 프로모션을 진행한다. 이번 프로모션은 참여 여행사들의 모객을 지원하고 인천–괌 노선 활성화를 도모하기 위해 마련됐다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72834
 
-### 괌 호텔 최대 79% 할인, 11월 30일 예약 마감
-- 매체 1곳 · 여행픽
-  - 여행픽: 괌 대표 호텔 5곳이 최대 79% 할인하는 '괌 가을 페이백' 공동 프로모션을 11월 30일까지 예약받는다. 예약은 이달 말까지지만 투숙은 내년 3월까지 가능해,
-    https://www.thetrippick.com/news/articleView.html?idxno=4681
-
 ## 하와이
 
 ### Hawaii’s largest tourism groups to merge in January
@@ -31,6 +26,13 @@
   - Hawaii News Now: Officials have not yet confirmed whether the earthquake poses a tsunami threat to Hawaii.
     https://www.hawaiinewsnow.com/2026/11/30/no-tsunami-threat-hawaii-following-m75-earthquake-near-alaska/
 
+### Atlantis Adventures boat removed from Fort DeRussy Beach
+- 매체 2곳 · Hawaii News Now · KHON2  ← 여러 곳이 썼다
+  - Hawaii News Now: The Kapena shuttle boat that ran aground at Fort DeRussy Beach was relocated Sunday morning.
+    https://www.hawaiinewsnow.com/2026/11/29/atlantis-adventures-boat-removed-fort-derussy-beach/
+  - KHON2: The Atlantis Adventures shuttle boat Kapena was successfully removed from Fort DeRussy Beach on Sunday morning and towed to Keehi Marine Center for inspection a
+    https://www.khon2.com/local-news/kapena-shuttle-boat-removed/
+
 ## 베트남
 
 ### 하노이시는 5개 도시철도 노선에 184조 VND를 투자할 계획입니다.
@@ -40,25 +42,25 @@
   - vietnam.vn: 하노이시는 5개 도시철도 노선 투자에 필요한 총 자본금 184조 1000억 동 중 최대 121조 7000억 동을 2027년에 채권 발행을 통해 조달할 계획이며, 이를 위해 중기 공공투자 계획을 조정하여 핵심 사업에 자원을 우선적으로 투입할 예정이다.
     https://www.vietnam.vn/ko/ha-noi-du-kien-phat-hanh-121-700-ty-dong-trai-phieu-dau-tu-5-tuyen-duong-sat-do-thi
 
-### 호치민시, 숙박업체 대상 외국인 ‘임시거주신고’ 5대 유의사항 발표…하룻밤도 예외 없어
-- 매체 1곳 · 인사이드비나
-  - 인사이드비나: 올 들어 베트남 호치민시를 방문하는 외국인 관광객이 급증하고 있는 가운데 도시 이민 당국은 외국인의 투숙 시 하룻밤만 묵어도 규정대로 임시거주신고를 해야한다며 관
-    https://www.insidevina.com/news/articleView.html?idxno=44623
+### 눈과 입이 즐거운 베트남 호찌민 더 리베리 사이공 호텔과 Lys 레스토랑
+- 매체 1곳 · 에스콰이어 코리아
+  - 에스콰이어 코리아: 한파를 뒤로하고 따뜻한 베트남 호찌민으로 떠나는 미식 여행. 럭셔리한 객실에서의 휴식부터 미쉐린 스타 레스토랑, 개성 있는 프렌치 다이닝까지.
+    https://www.esquirekorea.co.kr/article/1913922
 
-### 다낭, 지역 문화유산 관광 접목…이스탄불 직항 유치 추진
-- 매체 1곳 · 베트남 교민잡지 ! 씬짜오 베트남
-  - 베트남 교민잡지 ! 씬짜오 베트남: 베트남 중부 도시 다낭(Đà Nẵng)이 지역 문화유산을 관광 자원으로 활용하는 행사를 열고, 이스탄불 직항 노선 유치를 추진하는 등 외국인 관광객 유치에 본격 나섰다. 다낭시 문화체육관광국은 음식 관광을 핵심 전략으로 삼아 지역 특산물과 전통 공예를 호텔·리조트와 연계하는 작업을…
-    https://chaovietnam.co.kr/195886/
+### 타임스퀘어에서 바라본 호치민 시의 인상적인 모습.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 미국 뉴욕, 호주 멜버른, 독일 베를린의 LED 스크린에 투영된 호치민 시의 이미지가 연말 시즌 동안 관광객들을 끌어들이고 있습니다.
+    https://www.vietnam.vn/ko/hinh-anh-tp-hcm-an-tuong-giua-quang-truong-thoi-dai
 
-### 62층서 즐기는 럭셔리…베트남 부유층이 찾는 '구름 위 특급호텔' [현장+]
-- 매체 1곳 · 한국경제
-  - 한국경제: 62층서 즐기는 럭셔리…베트남 부유층이 찾는 '구름 위 특급호텔' [현장+], 하노이 최고층 호텔 인터컨티넨탈 랜드마크72 가보니 359개 전 객실 파노라마 전망 300m 상공서 즐기는 스테이크와 칵테일 신차 발표회부터 국제회의까지 미식&middot;사교&middot;비즈니스 아우르는 
-    https://www.hankyung.com/article/202611307581i
+### “부옌탕롱”: 하노이에서 전통을 새로운 문화 및 관광 경험으로 재탄생시키다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 탕롱 황성이라는 배경 속에서 공연 예술, 음식, 전통 의상 체험을 결합한 LOALOA 쇼의 "Vu Yen Thang Long" 프로그램은 문화유산의 가치를 탐구하는 새로운 방식을 제시합니다.
+    https://www.vietnam.vn/ko/vu-yen-thang-long-dua-di-san-vao-trai-nghiem-van-hoa-du-lich-moi-cua-ha-noi
 
-### 해외는 일·베트남, 국내는 글램핑·대전…연말 여행 키워드 '실속'
-- 매체 1곳 · 미디어펜
-  - 미디어펜: [미디어펜=김견희 기자] 연말·겨울 여행 성수기를 앞두고 여행 소비가 접근성과 체감 가성비가 높은 단거리·실속형으로 재편되고 있다. 고물가 기조에 유류할증료 상승까지 겹치면서 장거
-    https://www.mediapen.com/news/view/1141134
+### 호치민시 국제 마라톤 대회는 연말 스포츠 관광의 하이라이트를 장식합니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 제9회 테크콤뱅크 호치민시 국제 마라톤은 베트남 최고의 스포츠 행사일 뿐만 아니라 모든 시민, 관광객 및 가족에게 문화, 관광 및 특별한 경험을 선사하는 행사입니다.
+    https://www.vietnam.vn/ko/marathon-quoc-te-tp-ho-chi-minh-tao-diem-nhan-du-lich-the-thao-dip-cuoi-nam
 
 ## 제주
 
@@ -117,12 +119,17 @@
   - 애드뉴스인천: 일본 오사카 도톤보리에서 두 팔을 들어 올린 채 관광객들을 맞이해 온 ‘글리코 사인’이 12년 만에 교체된다. 현재의 광고판은 30일을 마지막으로 운영을 종료하며
     https://www.addnewsin.com/news/articleView.html?idxno=64223
 
-### 일본 여행 갈 때 조심하세요… 길거리서 일부러 어깨 들이받는 ‘부츠카리족’ 기승
-- 매체 1곳 · 동아일보
-  - 동아일보: 일본 도심 길거리나 지하철역에서 행인에게 고의로 어깨를 부딪친 뒤 모른 척 지나가는 이른바 ‘부츠카리족’이 심각한 사회문제로 떠오르고 있다. 30일 일본 요미우리신문에 따르면 최근 일본 소셜네트워크서비스(SNS)에서는 보행 중 낯선 사람에게 의도적으로 부딪혀 다치거나 …
-    https://www.donga.com/news/Inter/article/all/20261130/135116058/1
+### “오사카 왔는데 글리코상이 없다?”…‘인증 명소’ 내년 봄 새 모습 공개
+- 매체 1곳 · 매일경제
+  - 매일경제: 일본 오사카를 찾는 관광객들의 필수 인증사진 명소인 글리코 광고판이 새 단장을 위해 한동안 폐쇄된다. 30일 제과업체 에자키 글리코의 엑스(X)에 따르면 도톤보리 중심부에 설치된 글리코 광고판은 보수·교체 작업을 위해 다음 달 1일부터 가림막에 가려진다.
+    https://www.mk.co.kr/news/world/12221822
 
 ## 태국
+
+### 태국 찾은 관광객 2,810만명…한국인 102만 명 ‘5위’
+- 매체 1곳 · 아세안익스프레스
+  - 아세안익스프레스: 올해 태국을 찾은 한국인 관광객이 102만 명을 넘어섰다. 국가별 방문객 순위에서 한국은 5위를 기록했으며, 중국·말레이시아·인도·러시아에 이어 주요 관광시장으로 자리잡았다.
+    https://www.aseanexpress.co.kr/news/article.html?no=13298
 
 ### 아코르 CEO, "푸꾸옥이 태국의 모든 관광객을 빼앗아 갈 것"이라고 밝혀.
 - 매체 1곳 · vietnam.vn
@@ -144,13 +151,6 @@
   - vietnam.vn: (HTV) - 2026 파타야 국제 불꽃놀이 축제가 11월 27일과 28일 태국에서 개최됩니다. 일본, 핀란드, 말레이시아, 이탈리아, 필리핀 팀이 참가하는 이번 축제에서는 화려한 불꽃놀이와 함께 해변에서 펼쳐지는 문화 공연 및 다양한 엔터테인먼트 프로그램이 진행될 예정입니다.
     https://www.vietnam.vn/ko/pattaya-ruc-sang-voi-le-hoi-phao-hoa-quoc-te
 
-### Record-Breaking 71,435 Runners Take Over Bangkok as Amazing Thailand Marathon 2026 Delivers Photo Finishes and 2-Billion-Baht Boost
-- 매체 2곳 · SportPlus.sg · TAT Newsroom  ← 여러 곳이 썼다
-  - SportPlus.sg: The 9th Amazing Thailand Marathon Bangkok 2026 wrapped up with a record 71,435 runners from 92 countries, dramatic photo finishes, and a 2-billion-baht tourism 
-    https://sportplus.sg/blogs/news/record-breaking-71-435-runners-take-over-bangkok-as-amazing-thailand-marathon-2026-delivers-photo-finishes-and-2-billion-baht-boost
-  - TAT Newsroom: Amazing Thailand Marathon Bangkok 2026 recorded 71,435 registrations, including 8,972 international runners, and generated an estimated 2.3 billion Baht in econ
-    https://www.tatnews.org/2026/11/amazing-thailand-marathon-bangkok-2026-sets-new-registration-record/
-
 ## 대만
 
 ### 대만 진먼 下. 붉은 벽돌집이 가지런히 늘어선 마을
@@ -169,11 +169,13 @@
     https://www.newstravel.co.kr/news/article.html?no=28297
 
 ### EVA Air to launch nonstop Taipei–New Delhi flights Tuesday
-- 매체 2곳 · Focus Taiwan - CNA English News · Taiwan News  ← 여러 곳이 썼다
+- 매체 3곳 · Focus Taiwan - CNA English News · Taipei Times · Taiwan News  ← 여러 곳이 썼다
   - Taiwan News: 
     https://www.taiwannews.com.tw/en/news/6482668
   - Focus Taiwan - CNA English News: The long-awaited resumption of direct flights between Taiwan and India is expected to deepen exchanges between the two economies and unlock opportunities across
     https://focustaiwan.tw/politics/202611300014
+  - Taipei Times: 
+    https://www.taipeitimes.com/News/taiwan/archives/2026/12/01/2003868683
 
 ## 국내
 
@@ -502,6 +504,13 @@
   - 중부일보 - 경기·인천의 든든한 친구: 경기지역 곳곳에서 연말을 맞아 한 해를 마무리하는 공연들이 열린다. 안산과 용인, 성남, 평택의 공연장에서는 가족이 함께 즐길 작품과 장르별 특색을 살린 무대가 12월 내내 이어진다.
     https://www.joongboo.com/news/articleView.html?idxno=363743996
 
+### [stage] 신세계百, 장 줄리앙 개인전 개최…가족 일상 담은 작품 70여점 전시
+- 매체 2곳 · 아시아경제 · 파이낸셜포스트
+  - 아시아경제: 신세계백화점이 세계적인 현대 미술 작가 장 줄리앙(Jean Jullien)의 개인전을 열고 고객들에게 색다른 문화·예술 경.
+    https://www.asiae.co.kr/article/2026113021362557555
+  - 파이낸셜포스트: 신세계백화점이 프랑스 현대미술 작가 장 줄리앙(Jean Jullien) 개인전 'LUGO'를 개최한다고 1일 밝혔다. 전시는 오는 3일부터 내년 1월5일까지 서울
+    https://www.financialpost.co.kr/news/articleView.html?idxno=304104
+
 ### [stage] 꿈의 오케스트라 ‘인천 서해’...연말 수놓는 성장의 선율
 - 매체 1곳 · 기호일보
   - 기호일보: 인천시 서해구 아동·청소년들이 한 해 동안 갈고닦은 연주 실력으로 연말 무대를 채운다. 인천서해구문화재단은 12월 5일 오후 3시 인천서해구문화회관 대공연장에서
@@ -526,23 +535,20 @@
   - 일요시사: [일요시사 취재2팀] 김성화 기자 = 영풍문고가 국립현대미술관 서울에서 개최되는 ‘읽기의 기술’ 전시를 공식 후원한다고 30일 밝혔다. 이번 후원은 기술과 매체의 변화에 따라 확장되어 온 ‘읽기’의 의미를 조명하는 전시 취지에 공감해 이뤄졌다.
     https://ilyosisa.co.kr/mobile/article.html?no=259240
 
+### [stage] 당림미술관, 이종무 화백 회고전 ‘오래 그린 세계’展 개최
+- 매체 2곳 · 뉴스와이어 · 아산데일리
+  - 뉴스와이어: 당림미술관은 2026년 12월 3일부터 31일까지 당림 이종무 화백 회고전 ‘오래 그린 세계’를 개최한다. 당림 이종무(棠林 李種武, 1916~2003)가 평생에 걸쳐 구축한 회화세계를 조명하는 동시에 그가 남긴 사진과 문서, 육필기록 등 다양한 아카이브 자료를 통해
+    https://www.newswire.co.kr/newsRead.php?no=1047697
+  - 아산데일리: [아산데일리=박진석 기자] 당림미술관이 오는 12월 3일부터 31일까지 당림 이종무 화백의 예술 세계와 생애를 조명하는 회고전 ‘오래 그린 세계’를 연다. 이번 전시는 이종무(1916~2003)가 평생 구축한 회화 세계를 돌아보는 동시에 사진, 문서, 메모, 육필 기록 등 다양한 아카이
+    https://asandaily.kr/View.aspx?No=4335306
+
 ### [stage] 피아니스트 캉토로프·루간스키, 내달 나란히 내한 리사이틀
 - 매체 1곳 · 연합뉴스
   - 연합뉴스: (서울=연합뉴스) 조윤희 기자 = 프랑스 피아니스트 알렉상드르 캉토로프와 러시아 피아니스트 니콜라이 루간스키가 다음 달 서울에서 각각 2년 만에. ..
     https://www.yna.co.kr/view/AKR20261130108400005
 
-### [stage] 우주 그려낸 몸짓, 객석의 '우리' 비추다…발레 '디 어스: 어스'
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: (서울=연합뉴스) 권지현 기자 = 경쾌한 음악이 흐르는 가운데 악장의 주제인 '수성'에 맞춰 파란 옷을 입은 무용수가 가벼운 발놀림으로 수성을 ...
-    https://www.yna.co.kr/view/AKR20261130079500005
-
-### [stage] 군산근대역사박물관, 기증 특별전 ‘잘 간직하고 싶어서’ 개최
-- 매체 1곳 · 전북제일신문
-  - 전북제일신문: [전북제일신문] 군산근대역사박물관은 2026년 12월 1일부터 2027년 3월 28일까지 박물관 3층 기획전시실에서 기증 특별전 ‘군산, 잘 간직하고 싶어서’를
-    https://www.jbjnews.com/news/articleView.html?idxno=332627
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 33개 확인, 사진 줄 2개)
+(자유 이용 사진: 이름 후보 33개 확인, 사진 줄 3개)
 
 ### 🔥 화제(매체 26곳) [music] 에이티즈, 美 ‘빌보드 200’ 1위·‘핫 100’ 90위..메인 차트 동시 석권
 - 매체 1곳 · 조선일보
@@ -562,14 +568,16 @@
   - 국제신문: 김윤석 구교환 주연의 ‘폭설’이 2주 연속 주말 박스오피스 정상에 올랐다. 30일 영화관입장권 통합전산망에 따르면, ‘폭설’은 지난 주말(27~29일) 동안.
     https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261201.22016009740
 
-### 🔥 화제(매체 4곳) [movie] 전주국제영화제·전북은행, 독립영화 무료 정기 상영회 개최
-- 매체 3곳 · 전북도민일보 · 전북중앙 · 투데이안  ← 여러 곳이 썼다
+### 🔥 화제(매체 7곳) [movie] 전주국제영화제·전북은행, 독립영화 무료 정기 상영회 개최
+- 매체 4곳 · 전북도민일보 · 전북의소리 · 전북중앙 · 투데이안  ← 여러 곳이 썼다
   - 투데이안: -봉준호·홍상수 감독 작품 등 한국 독립영화 10편 선보여-12월 4일부터 9주간 매주 금·토요일 JB문화공간서 무료 상영[투데이안] 전주국제영화제가 전북은행과 손잡고 지역 관객을 위한 독립영화 정기 상영회를 개최한다.
     https://www.todayan.com/news/articleView.html?idxno=638930
   - 전북도민일보: 전주국제영화제가 전북은행과 함께 독립영화 정기 상영회 ‘JEONJU IFF×JB 시네마 산책’을 개최한다. 12월 4일부터 내년 2월 13일까지 9주간 매주 금·토요일 오후 2시 전주 JB문화공간 3층 JB객석에서 진행되며, 총 18회 상영을 모두 무료로 관람할 수 있다.
     http://www.domin.co.kr/news/articleView.html?idxno=1577411
   - 전북중앙: 전주국제영화제는 전북은행과 독립영화 정기 상영회 ‘JEONJU IFF×JB 시네마 산책’을 개최한다. 이번 상영회는 4일부터 2월 13일까지 매주 금토 오후 2시 JB문화공간 3층 JB객석에서 총18회 무료로 상영된다.
     https://www.jjn.co.kr/news/articleView.html?idxno=1058703
+  - 전북의소리: 전주국제영화제(공동 집행위원장 민성욱·정준호)가 전북은행과 함께 독립영화 정기 상영회 ‘JEONJU IFF × JB 시네마 산책’을 개최한다고 30일 밝혔다. 이번 상영회는 지난 10월 2일 전주국제영화제조직위원회와 전북은행이 독립영화 유통 활성화 및 지역 문화 접근성 향상을 위해 체결
+    https://www.jbsori.com/news/articleView.html?idxno=18280
 
 ### 🔥 화제(매체 3곳) [movie] 수지·이진욱 주연 '실조찬' 12월 30일 개봉…이별의 얼굴 포스터 공개
 - 매체 1곳 · 스페셜타임스
@@ -603,6 +611,7 @@
 
 ### [movie] 임영웅 영화 `아임 히어로 더 스타디움 2` 10만 관객 눈앞…한국 공연 실황 영화의 지평 넓힌다
 - 매체 1곳 · 매일신문
+- 사진(자유 이용, 임영웅): `![임영웅 · 사진 구전녹용 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/2/2a/Lim_Young-woong_in_an_ad_for_%EA%B5%AC%EC%A0%84%EB%85%B9%EC%9A%A9_%28June_2020%29_%28cropped%29.jpg)`
   - 매일신문: '임영웅 아임 히어로 더 스타디움2' 포스터. CJ ENM...
     https://www.imaeil.com/page/view/2026112916140441358
 
@@ -617,64 +626,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## NAYEON “BOY” M/V
-- 채널 JYP Entertainment · 조회수 4,134,812회 · 4일 전
+- 채널 JYP Entertainment · 조회수 4,258,679회 · 4일 전
 - `@youtube QrxDetnioXA` · https://www.youtube.com/watch?v=QrxDetnioXA
 
 ## HANHAE, Moon Se Yoon - Love Again (feat. ZENA of RESCENE) | Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 867,493회 · 7일 전
+- 채널 1theK Live - 원더케이 라이브 · 조회수 875,011회 · 7일 전
 - `@youtube mXveasS7ZRY` · https://www.youtube.com/watch?v=mXveasS7ZRY
 
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 397,628회 · 0일 전
+- 채널 tvN DRAMA · 조회수 551,295회 · 1일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
-## [최종화 예고] 의식불명에 빠진 임시완X설인아, 모든 것을 끝내고 두 사람은 서로의 구원이 될 수 있을까❤️‍🩹 #나의유죄인간 EP.12
-- 채널 tvN DRAMA · 조회수 275,598회 · 7일 전
-- `@youtube kY7dJB1Rjso` · https://www.youtube.com/watch?v=kY7dJB1Rjso
+## [주필산 전투 스페셜 예고] 너를 살려줄 수 있는 건 저 하늘이 아니라 연개소문이다 [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 324,511회 · 4일 전
+- `@youtube D67Mc2yLNvs` · https://www.youtube.com/watch?v=D67Mc2yLNvs
 
 ## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 212,987회 · 1일 전
+- 채널 KBS Drama · 조회수 222,989회 · 1일 전
 - `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
 
+## KIIRAS - OVER U | Dance Society | Performance | 4K
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 174,314회 · 2일 전
+- `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
+
 ## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 171,249회 · 2일 전
+- 채널 KBS Drama · 조회수 171,910회 · 2일 전
 - `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
 
 ## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 168,117회 · 2일 전
+- 채널 KBS Drama · 조회수 168,241회 · 2일 전
 - `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
 
-## KIIRAS - OVER U | Dance Society | Performance | 4K
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 164,875회 · 2일 전
-- `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
-
 ## [가족관계증명서 91회 예고] ＂지후 씨 원래 이런 놈이었어?＂, MBC 261130 방송
-- 채널 MBCdrama · 조회수 156,388회 · 3일 전
+- 채널 MBCdrama · 조회수 158,585회 · 3일 전
 - `@youtube 2S7xxp88yqM` · https://www.youtube.com/watch?v=2S7xxp88yqM
 
+## 매진인데 빈자리 속출…시외버스 예매 확대 서명운동 시작 / KBS 2026.11.30.
+- 채널 KBS충북 · 조회수 152,970회 · 0일 전
+- `@youtube 2zs3fe41pXw` · https://www.youtube.com/watch?v=2zs3fe41pXw
+
 ## [66화 예고] 정말 내 친엄마라고? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 150,175회 · 5일 전
+- 채널 KBS Drama · 조회수 152,123회 · 5일 전
 - `@youtube k9bmhcoG0TM` · https://www.youtube.com/watch?v=k9bmhcoG0TM
 
 ## [라이어 10회 예고] ＂민준호 안 죽였어요＂, MBC 261128 방송
-- 채널 MBCdrama · 조회수 145,817회 · 3일 전
+- 채널 MBCdrama · 조회수 146,415회 · 3일 전
 - `@youtube xEHJFQZexI0` · https://www.youtube.com/watch?v=xEHJFQZexI0
 
 ## [Playlist] 힙합은 기세다. YG HIPHOP ARCHIVE | 1997-2026
-- 채널 YG ENTERTAINMENT · 조회수 138,536회 · 4일 전
+- 채널 YG ENTERTAINMENT · 조회수 140,363회 · 4일 전
 - `@youtube u33Nma8tW5A` · https://www.youtube.com/watch?v=u33Nma8tW5A
 
 ## [가족관계증명서 89회 예고] ＂너희 엄마 죗값은 네가 치르는 게 맞아＂, MBC 261126 방송
-- 채널 MBCdrama · 조회수 133,539회 · 5일 전
+- 채널 MBCdrama · 조회수 135,171회 · 5일 전
 - `@youtube ZAMZVvbHTDI` · https://www.youtube.com/watch?v=ZAMZVvbHTDI
 
 ## [가족관계증명서 90회 예고] ＂절대 들키지 마라~＂, MBC 261127 방송
-- 채널 MBCdrama · 조회수 129,068회 · 4일 전
+- 채널 MBCdrama · 조회수 129,554회 · 4일 전
 - `@youtube -DCuXlERHcE` · https://www.youtube.com/watch?v=-DCuXlERHcE
-
-## [68화 예고] 너, 어디까지 알고 있는 거야? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 116,922회 · 3일 전
-- `@youtube LH4vQAY456M` · https://www.youtube.com/watch?v=LH4vQAY456M
 
 
 
@@ -702,6 +711,41 @@
 - 사진(자유 이용, 출연자 설정환): `![설정환 · 사진 NewsInStar · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/%EC%84%A4%EC%A0%95%ED%99%98_%EB%B0%B0%EC%9A%B0.jpg)`
 
 69회 은설은 마침내 정선과 서로를 알아본 뒤 미란에게 선전포고를 하고, 미란은 국철을 청마에 끌어들여 맞불을 놓는다. 한편 은설이 건넨 사진 한 장에 정선의 오랜 기억이 깨어나는데...
+
+## MBC 다큐:너머 — 12/01 21:00 방송
+- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37004
+- 보도자료 제목: [다큐:너머] ‘안녕,피터팬’ 2부 내일(1일) 화요일 밤 9시 방송...“나는 가도, 아들만은 살아서 지구에 남기고 싶다”
+
+MBC [다큐:너머] ‘안녕,피터팬’ 2부 내일(1일) 화요일 밤 9시 방송...“나는 가도, 아들만은 살아서 지구에 남기고 싶다”
+- 방송 : 내일(1일) 화요일 밤 9시
+지난 3월과 7월, MBC<실화탐사대〉를 통해 방송돼 큰 반향을 불러왔던 ‘피터팬 아빠’의 이야기를 그린 <다큐;너머> ‘안녕,피터팬’ 2부가 내일(1일) 화요일 밤 9시 방송된다. 2부작 특집 ‘안녕, 피터팬’은 말기 간암으로 시한부 선고를 받고도 홀로 남을 중증 자폐성 장애 아들의 보금자리를 찾아야 했던 故 전경철 씨의 마지막 여정 6개월과 그 안에서 일어난 기적 같은 변화를 밀착해 기록한 다큐멘터리다.
+지난 24일 방송된 ‘안녕, 피터팬’ 1부에서 말기 간암으로 시한부 선고를 받은 아버지 전경철 씨는 홀로 남을 중증 자폐성 장애 아들을 돌봐줄 시설을 찾아 달라는 간절한 호소를 전했다.〈실화탐사대> 방송 17일 만에 아들이 지낼 곳을 찾으며 부자의 이야기는 해피엔딩을 맞은 듯했다. 그러나 아버지에게는 아직 이루고 싶은 꿈이 남아 있었는데... 내일(1일) 방송하는 2부는 아들과 다시 만난 하룻밤, 그리고 세상의 모든 ‘피터팬’의 존엄을 지키는 일에 자신의 모든 생을 쏟아부은 아버지의 마지막 여정을 담았다.
+▶ ‘제 마감 전에 한 번은 더 봐야 하지 않겠어요?’
+자신의 마지막을 준비하는 동안에도 전경철 씨가 간절히 바란 것은 아들과 하룻밤을 보내는 일이었다. 그 간절한 마음이 전해진 것일까? 아들과 하룻밤을 함께할 기회가 찾아왔다.
+전경철 씨는 수학여행을 앞둔 아이처럼 설레는 마음으로 손수 만든 음식과 아들이 좋아하는 것들을 챙겼다. 멀리서부터 눈에 들어온 것은 한층 건강해진 아들의 모습. 아들과 처음으로 함께한 캠핑에서 전경철 씨는 아빠표 돼지갈비와 부대찌개를 아들에게 마음껏 먹였다. 그리고 어쩌면 마지막일지도 모르는 아들의 이른 생일 파티를 하며 즐거운 시간을 보냈다.
+▶ ‘피터팬 아빠’ 별세 후 23일 만에 모인 7억 3천만 원
+아들과 꿈같은 하룻밤을 보내고 돌아온 전경철 씨는 자신의 마지막 꿈에 몰두한다. 아들과 같은 중증 발달장애인들이 부모 없이도 존엄하고 안전하게 살아갈 수 있는 공동체 마을, ‘네버랜드’를 만드는 것. 그 첫걸음인 피터팬 재단 설립을 위해 기업에 제안서를 보내고, 설립 추진위원회를 꾸리기 시작했다.
+나날이 쇠약해지는 몸으로도 일을 놓지 못했던 ‘피터팬’ 아빠. 그러던 중 기적처럼 그의 꿈에 동참하겠다는 이들이 나타났다. 재단 설립이 구체화되자 ‘현실 동화 탈고 직전’이라며 기뻐했던 전경철 씨. 하지만 지난 9월 5일, 끝내 꿈의 완성을 보지 못한 채 세상을 떠났다. 전경철 씨가 꿈꾸던 세상의 모든 '피터팬'을 위한 21세기 동화 '네버랜드' 는 과연 현실이 될 수 있을까?
+MBC의 새 다큐멘터리 시리즈〈다큐:너머>는 깊이 있는 취재와 시선으로 MBC 다큐멘터리의 전통을 이어가는 새로운 시리즈다. MBC〈다큐:너머〉‘안녕, 피터팬’ 2부는 내일(1일) 화요일 밤 9시 방송된다.//
+
+## MBC PD수첩 — 12/01 22:00 방송
+- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37008
+- 보도자료 제목: [PD수첩] ‘축소된 내란-대법원과 사라진 단죄의 시간’
+
+* 방송 : 12월 1일(화) 밤 10시
+대법원이 12·3 내란에 대한 첫 판단에서 한덕수 전 국무총리의 원심판결을 깼다. 대법원 전원합의체는 지난 11월 19일 9대 3의 의견으로 원심판결 중 유죄 부분을 파기하고 사건을 서울고등법원으로 돌려보냈다. 1심에서 징역 23년, 2심에서 징역 15년을 선고받은 한 전 총리는 다시 파기환송심 법정에 선다.
+대법원의 판결을 두고 연일 비판 여론이 들끓고 있다. 정치권에서는 조희대 대법원장 탄핵론이 불거졌고, 법원 안에서도 현직 판사들의 비판이 이어졌다. 대법원의 판결은 왜 이토록 거센 반발을 불렀을까. <PD수첩>은 계엄 2주년을 맞아 계엄 당일 대법원의 행적과 이후 이어진 내란 재판의 궤적을 좇았다.
+- “한덕수가 계엄 막으려 했을 수도”...대법원이 열어준 ‘내란 면죄부’
+한 전 총리의 혐의는 크게 세 가지다. 계엄 선포 전 국무회의 심의 외관을 만드는 데 관여한 일, 계엄 선포 뒤 국무위원들에게 서명을 종용한 일, 주요 기관 봉쇄와 특정 언론사 단전·단수 조치의 이행방안을 논의한 일이다.
+1·2심은 세 가지 행위 모두 유죄로 판단했다. 그러나 대법원 다수의견은 계엄 선포 전 국무회의 관련 행위에 대해서는 국헌문란 목적이 입증되지 않았다며 무죄 취지로 판단했다. 국무회의 심의를 건의한 것이 계엄을 막기 위한 행동이었을 가능성도 배제할 수 없다는 이유였다. 국헌문란의 가능성을 인식한 것만으로는 부족하고, 그 실현을 지향하거나 최소한 결과를 용인하려는 의사까지 입증돼야 한다고 봤다. 이를 두고 사실상 한 전 총리에게 면죄부를 준 무리한 해석이라는 비판이 나온다. 류영재 판사는 “적법해 보이면 적법해 보일수록 속여먹을 수 있다”고 지적했다.
+또한, 대법원 다수의견은 대통령실 CCTV가 확보되기 전 헌재 탄핵심판 당시의 판단을 근거로 들었다. 하지만 이후 형사재판에서 공개된 CCTV는 1·2심 유죄 판단의 근거가 됐다. 그렇다면 계엄의 밤, 대통령실 CCTV에는 한 전 총리의 어떤 행적이 담겨 있었을까. <PD수첩>은 판결문과 CCTV 영상을 통해 계엄 당일 한 전 총리의 행적을 시간대별로 재구성했다.
+- 현직 판사들 “계엄의 밤 대법원 침묵은 무책임했다”
+2024년 12월 4일 0시 33분, 국회에서 계엄군과 시민들이 대치하던 시각 채널A에서 ‘대법원이 계엄 상황의 형사재판 관할을 검토 중’이라는 속보가 전해졌다. 13분 뒤 조선일보를 통해 ‘대법원이 긴급 심야 간부회의를 열고 계엄사령관의 지시와 비상계엄 매뉴얼에 따라 대응을 마련한다’는 보도가 이어졌다. 위헌적인 포고령이 발령됐지만, 대법원은 계엄이 해제될 때까지 아무런 입장도 내놓지 않았다.
+현직 판사들은 그날 밤 사법부의 대응을 어떻게 기억하고 있을까. <PD수첩>이 만난 김도균 부장판사는 “삼권이면 입법·행정·사법인데 법원은 뭐 하고 있는 겁니까”라며 “비상계엄 국면에서 법원은 너무도 무력했고 또 무책임했다”고 말했다. 또 다른 부장판사는 “헌법과 기본권의 최후의 보루, 수호 기관이라면서 제일 먼저 ‘이것은 위헌적이다’라고 선언하셨어야 했다”며 당시 대법원장의 대응이 미흡했다고 지적했다. 조희대 대법원장은 최근 국정감사에서도 계엄사의 인력 파견 요청을 거부했다며 의혹을 부인했다. 그날 밤 대법원에서는 어떤 회의가 열렸고, 무슨 이야기가 오갔을까. <PD수첩>은 대법원에 계엄 당일의 행적을 직접 물었다.
+- 이재명 상고심엔 9일, 내란 재판엔 ‘하세월’
+<PD수첩>이 만난 현직 판사들이 공통으로 짚은 건 내란 재판 곳곳에서 이어진 이례적인 절차였다. 한 전 총리 사건은 접수 넉 달여 만에야 첫 합의기일이 잡혔고, 구속 만료 전날로 예정됐던 두 번째 합의기일은 갑자기 선고기일로 바뀌었다. 아예 멈춰 선 재판도 있다. 최상목 전 경제부총리의 1심 재판은 대법원이 반년 가까이 재판부 기피 신청에 결론을 내지 않으면서 9개월째 제자리다. 내년 2월 법관 인사로 재판장이 바뀌면 “사실 기피 신청 인용”이나 다름없다는 지적도 나온다.
+지난해 이재명 당시 대선 후보의 상고심을 9일 만에 선고하며 ‘지연된 정의는 정의가 아니다’라고 썼던 대법원. 일각에서는 재판 일정에 정치적 의도가 개입된 것 아니냐는 의혹까지 제기된다. 좀처럼 공개적으로 입장을 드러내지 않는 판사 사회 내부에서도 대법원의 판단과 재판 진행을 둘러싼 문제 제기가 나오고 있다. <PD수첩>은 현직 판사에게서 제공받은 법원 내부망 글을 통해, 좀처럼 바깥에 드러나지 않는 판사 사회의 속사정을 공개한다.
+2년 전 겨울, 시민들은 계엄군을 막기 위해 국회 앞으로 달려갔다. 그러나 광장이 요구했던 내란에 대한 단죄도, 사법부가 다짐한 헌법 수호도 아직 갈 길이 멀다. 사법부가 스스로 신뢰를 훼손했다는 비판과 정치적 압박이 사법부 독립을 위협한다는 반론이 맞서는 지금, 사법부가 증명해야 할 신뢰의 기준은 무엇일까. MBC <PD수첩> ‘축소된 내란-대법원과 사라진 단죄의 시간’
 
 ## EBS 방송일자 — 12/01 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005687197
@@ -804,10 +848,32 @@ EBS는 오는 12월 1일(화) 밤 10시 50분, 학교 밖 청소년과 쉬었음
 현관으로 들어서면 바로 나오는 화장실. 욕실과 화장실을 분리해 사용하는 일본의 주거 문화를 반영한 것은 물론, 마당 일을 하다가도 신발을 벗지 않고 편리하게 이용할 수 있도록 했다.
 집 안으로 들어서면 아담하지만 알차게 구성된 공간이 펼쳐진다. 집의 규모에 맞게 부엌도 작게 만들고 후드마저 과감히 없앴다. 집 안에 머무르기보다 가족들이 자연스럽게 마당으로 나와 자연을 즐기도록 유도
 
+## MBC ? — 12/01 방송
+- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37000
+- 보도자료 제목: 2026 MBC FM4U 패밀리데이 ‘킹스 오브 라디오(Kings of Radio)’  ‘패밀리데이’ 12월 1일(화) 단 하루, 8인의 ‘킹’이 마이크를 바꿔 든다!
+
+2026 MBC FM4U 패밀리데이 ‘킹스 오브 라디오(Kings of Radio)’
+‘패밀리데이’ 12월 1일(화) 단 하루, 8인의 ‘킹’이 마이크를 바꿔 든다!
+MBC라디오가 MBC 창사 65주년을 맞아 12월 1일 화요일 ‘2026 MBC FM4U 패밀리데이’ 특집 방송을 진행한다.
+2003년부터 이어진 ‘MBC FM4U 패밀리데이’는 매년 FM4U 채널의 라디오 진행자들이 서로의 프로그램을 바꾸어 진행하며 청취자들에게 새로운 즐거움과 특별한 시간을 선사해온 전통 있는 특집 방송이다. 라디오 팬들 사이에서는 ‘1년에 단 하루, DJ가 바뀌는 날’로도 불린다. 올해는 ‘킹스 오브 라디오(Kings of Radio)’를 타이틀로 내걸었다. 진행, 음악, 작사, 코미디 등 각 분야를 대표하는 최고(‘킹’)의 DJ들이 하루 동안 서로의 자리를 바꿔 앉아 낯선 시간대와 프로그램을 책임진다는 콘셉트다. 포스터에는 DJ 8인이 각자의 프로그램에 어울리는 ‘왕실 이름’을 달고 등장해 눈길을 끈다.
+흔들림 없는 출근길, 오전 9시부터 ‘왕좌’ 교체
+오전 7시 ‘굿모닝FM 강지영입니다’는 강지영 아나운서가 프로그램을 맡은 지 얼마 되지 않은 만큼 자리를 옮기지 않고 ‘지영 드 모닝’으로 기존 그대로 청취자들의 출근길을 연다. 본격적인 자리 바꾸기는 오전 9시부터 이어진다.
+상쾌한 오전, ‘이나 스토리아’·‘상순 느긋하르’
+오전 9시 ‘오늘아침’에서는 평소 밤 8시 ‘별이 빛나는 밤에’를 이끄는 김이나가 ‘이나 스토리아’로 변신한다. 밤의 감성을 어루만져 온 김이나가 아침 생방송에서 보여줄 한층 밝고 상쾌한 진행이 기대를 모은다. 오전 11시 ‘안녕하세요’는 ‘완벽한 하루’의 DJ 이상순이 ‘상순 느긋하르’로 맡아, 차분하고 감각적인 선곡으로 오전 시간의 여운을 남긴다.
+정오의 스페셜 DJ, ‘윤주 루나리아’
+정오 ‘정오의 희망곡’에는 옥상달빛 김윤주가 스페셜 DJ로 합류해 ‘윤주 루나리아’로 나선다. 특유의 솔직하고 유쾌한 입담으로 낮 시간대에 활력을 불어넣을 예정이다.
+색다른 오후, ‘윤상 앤토니우스’·‘문세 드 앙코르’
+오후 2시 ‘두시의 데이트’에서는 ‘오늘아침’의 DJ 윤상이 ‘윤상 앤토니우스’로 나서, 깊이 있는 음악 이야기와 차분한 진행을 에너지 넘치는 오후 시간대로 옮겨 놓는다. 오후 4시 ‘완벽한 하루’는 ‘안녕하세요’의 이문세가 ‘문세 드 앙코르’로 바통을 이어받아 노련한 진행과 특유의 따뜻한 목소리로 나른한 오후를 채운다.
+퇴근길과 밤의 빅매치, ‘영미 아슬란’·‘철수 폰 로큰롤’
+오후 6시에는 ‘두시의 데이트’의 안영미가 MBC의 대표 팝 프로그램 ‘음악캠프’ 일일 DJ로 나서 ‘영미 아슬란’으로 파격 변신한다. 거침없고 유쾌한 매력이 강점인 안영미가 퇴근길 청취자들과 어떤 케미스트리를 만들어낼지 귀추가 주목된다. 밤 8시 대미는 MBC 라디오의 터줏대감 배철수가 ‘철수 폰 로큰롤’로 장식한다. 평소 오후 6시 ‘음악캠프’에서 팝의 정수를 들려주는 배철수가 ‘별이 빛나는 밤에’ DJ로 나서 밤 시간대 청취자들과 어떤 음악과 이야기를 나눌지 기대감이 높다.
+“각 분야 ‘킹’ 총출동, 완성도 높은 하루”
+MBC라디오 측은 “각 분야에서 ‘킹’이라 불릴 만한 DJ들이 총출동해, 익숙한 목소리가 낯선 시간대에 찾아가는 색다른 재미와 완성도 높은 하루를 준비했다”며 “연말을 앞두고 라디오 앞에 앉는 청취자들에게 특별한 선물이 되길 바란다”고 전했다.
+15시간 생방송… FM 91.9MHz·‘mini’·‘므흐즈’로 만난다
+12월 1일(화) 오전 7시부터 밤 10시까지 15시간 동안 진행되는 ‘2026 MBC FM4U 패밀리데이’는 수도권 FM 91.9 MHz를 비롯해 전국 각 지역 MBC FM4U 주파수와 MBC 스마트라디오 애플리케이션 ‘미니(mini)’를 통해 실시간 청취할 수 있다. 이날 방송은 스마트라디오 ‘미니’와 유튜브 채널 ‘므흐즈(Mhz)’에서 보이는 라디오로도 함께할 수 있다.
+
 ## SBS 틈만나면, — 12/01 방송
 - 출처: SBS 보도자료(예능) · https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9459
 - 보도자료 제목: [SBS 틈만나면,] 김우빈, 역대급 게임알못, 초긴장, 노승부욕! “게임 잘 못 하고, 긴장 많이 해”
-- 사진(자유 이용, 출연자 김우빈): `![김우빈 · 사진 K-POPIT 케이팝잇 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/a/ac/Kim_Woo-bin_in_2026.png)`
 
 유재석X유연석 SBS <틈만나면,>
 SBS ‘틈만나면,’ 김우빈, “게임 잘 못하고, 긴장 많이 해”
@@ -848,4 +914,4 @@ Copyright © SBS & SBSi. All rights reserved.
 무단 전재, 재배포 및 AI학습 이용 금지
 
 ---
-수집 실패: SBS 편성표: Expecting value: line 1 column 1 (char 0) / SBS 편성표: Expecting value: line 1 column 1 (char 0) / MBC 목록: timed out
+수집 실패: SBS 편성표: Expecting value: line 1 column 1 (char 0) / SBS 편성표: Expecting value: line 1 column 1 (char 0)
