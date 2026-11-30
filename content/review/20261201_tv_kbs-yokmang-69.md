@@ -8,12 +8,14 @@ kind: 해설
 title: KBS2 '욕망의 덫' 69회, 미란에게 선전포고한 은설…깨어난 정선의 기억
 source_name: ''
 source_url: ''
-summary: KBS2 일일드라마 '욕망의 덫' 69회가 1일 저녁 7시 50분 방송된다. 정선과 서로를 알아본 은설이 미란에게 선전포고를 한다. 미란은 국철을 청마에 끌어들여 맞불을 놓는다.
+summary: KBS2 일일드라마 '욕망의 덫' 69회가 1일 저녁 7시 50분 방송된다. 정선과 서로를 알아본 은설이 미란에게 선전포고를 한다.
+  미란은 국철을 청마에 끌어들여 맞불을 놓는다.
 sources:
 - https://program.kbs.co.kr/2tv/drama/yokmang
-status: approved
+status: published
+published_id: c-8496fdef56db1841fb14f58b471f474613080ffc
+published_on: '2026-12-01'
 ---
-
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 욕망의 덫 | 회차 · 69회
 > 방송 · 2026년 12월 1일(화) 저녁 7시 50분

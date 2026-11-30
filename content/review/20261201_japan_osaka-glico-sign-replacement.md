@@ -7,13 +7,15 @@ kind: 해설
 title: 오사카 도톤보리 '글리코 광고판' 12년 만에 교체…내년 봄 새 모습
 source_name: ''
 source_url: ''
-summary: 오사카 도톤보리의 명물 '글리코 광고판'이 12년 만에 교체된다. 지금 광고판은 30일을 끝으로 운영을 마쳤고 12월 1일부터 가림막에 가려진다. 새 광고판은 내년 봄 공개된다.
+summary: 오사카 도톤보리의 명물 '글리코 광고판'이 12년 만에 교체된다. 지금 광고판은 30일을 끝으로 운영을 마쳤고 12월 1일부터 가림막에
+  가려진다. 새 광고판은 내년 봄 공개된다.
 sources:
 - https://www.mk.co.kr/news/world/12221822
 - https://www.addnewsin.com/news/articleView.html?idxno=64223
-status: approved
+status: published
+published_id: c-7481242681e7c85ee693b19ec52bf1c17f2084bf
+published_on: '2026-12-01'
 ---
-
 오사카에 가도 한동안 '글리코상'을 볼 수 없다.
 도톤보리의 글리코 광고판이 새 단장에 들어간다.
 
