@@ -5,14 +5,17 @@ category: movie
 region: ''
 section: news
 kind: 해설
-title: "영화 '실조찬', 12월 30일 개봉…수지·이진욱 '이별의 얼굴' 포스터 공개"
+title: 영화 '실조찬', 12월 30일 개봉…수지·이진욱 '이별의 얼굴' 포스터 공개
 source_name: ''
 source_url: ''
-summary: 영화 '실연당한 사람들을 위한 일곱 시 조찬모임'이 12월 30일 개봉한다. 수지와 이진욱의 상반된 이별 감정을 담은 포스터 2종이 공개됐다. 동명 소설이 원작이다.
+summary: 영화 '실연당한 사람들을 위한 일곱 시 조찬모임'이 12월 30일 개봉한다. 수지와 이진욱의 상반된 이별 감정을 담은 포스터 2종이
+  공개됐다. 동명 소설이 원작이다.
 sources:
 - https://www.specialtimes.co.kr/news/articleView.html?idxno=491749
 - https://enews.imbc.com/News/RetrieveNewsInfo/526477
-status: approved
+status: published
+published_id: c-652e171ef016a055ebc5ca1ade369f0b61463f3d
+published_on: '2026-11-30'
 ---
 영화 '실연당한 사람들을 위한 일곱 시 조찬모임'(이하 '실조찬')이 12월 30일 개봉한다.
 

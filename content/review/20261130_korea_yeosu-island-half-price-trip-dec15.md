@@ -4,15 +4,18 @@ channel: travel
 region: korea
 section: news
 kind: 해설
-title: "여수시, '전남광주 섬 반값여행' 12월 15일까지 연장"
+title: 여수시, '전남광주 섬 반값여행' 12월 15일까지 연장
 source_name: ''
 source_url: ''
-summary: 여수시가 '전남광주 섬 반값여행' 기간을 12월 15일까지 늘렸다. 타 지역 관광객이 지정 10개 섬에서 쓴 경비의 50%를 돌려준다. 겨울 비수기 섬 관광과 지역 소비를 살리려는 사업이다.
+summary: 여수시가 '전남광주 섬 반값여행' 기간을 12월 15일까지 늘렸다. 타 지역 관광객이 지정 10개 섬에서 쓴 경비의 50%를 돌려준다.
+  겨울 비수기 섬 관광과 지역 소비를 살리려는 사업이다.
 sources:
 - https://www.newsis.com/view/NISX20261130_0003888459
 - https://www.fnnews.com/news/202611301153554992
 - https://www.polinews.co.kr/news/articleView.html?idxno=749571
-status: approved
+status: published
+published_id: c-6dec0c6797431a65b7e14b8ff3b83c8b17b6844b
+published_on: '2026-11-30'
 ---
 여수시가 '전남광주 섬 반값여행' 사업을 12월 15일까지 연장한다. 섬을 찾은 관광객의 여행 경비 절반을 돌려주는 사업이다.
 

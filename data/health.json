@@ -573,13 +573,12 @@
     },
     {
       "date": "2026-11-30",
-      "collected": 3280,
-      "published": 643,
-      "ours": 20,
+      "collected": 3378,
+      "published": 958,
+      "ours": 24,
       "failed_sources": [
         "guam_pdn",
         "guam_post",
-        "kota_nst",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",

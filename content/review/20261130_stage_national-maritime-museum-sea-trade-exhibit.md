@@ -5,13 +5,16 @@ category: stage
 region: ''
 section: news
 kind: 보도자료
-title: "국립해양박물관, 12월 1일부터 '바닷길이 바꾼 세계' 기획전"
+title: 국립해양박물관, 12월 1일부터 '바닷길이 바꾼 세계' 기획전
 source_name: ''
 source_url: ''
-summary: 해양수산부와 국립해양박물관이 '바닷길이 바꾼 세계' 기획전을 연다. 주제는 유럽과 동아시아의 해상무역이다. 12월 1일부터 내년 2월 28일까지 2층 기획전시실에서 볼 수 있다.
+summary: 해양수산부와 국립해양박물관이 '바닷길이 바꾼 세계' 기획전을 연다. 주제는 유럽과 동아시아의 해상무역이다. 12월 1일부터 내년 2월
+  28일까지 2층 기획전시실에서 볼 수 있다.
 sources:
 - https://www.mt.co.kr/index.php/economy/2026/11/30/2026113008253953826
-status: approved
+status: published
+published_id: c-189532f026f8d710f00539f9b6412694801ca0a3
+published_on: '2026-11-30'
 ---
 국립해양박물관이 12월 1일 기획전 '바닷길이 바꾼 세계 : 유럽과 동아시아의 해상무역'을 연다.
 
