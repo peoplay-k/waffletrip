@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '건축탐구 집' 사랑도 촌집도 국경은 없다, 익산 프랑스 부부의 파란 집"
+title: EBS '건축탐구 집' 사랑도 촌집도 국경은 없다, 익산 프랑스 부부의 파란 집
 source_name: ''
 source_url: ''
-summary: EBS1 '건축탐구 집'이 12월 1일 밤 9시 55분 '사랑도 촌집도 국경은 없다'를 방송한다. 익산의 옛 도정공장 옆 집과 횡성의 빨간 집을 찾아간다.
+summary: EBS1 '건축탐구 집'이 12월 1일 밤 9시 55분 '사랑도 촌집도 국경은 없다'를 방송한다. 익산의 옛 도정공장 옆 집과 횡성의
+  빨간 집을 찾아간다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005681273
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005681273
+status: published
+published_id: c-4926fbf461fd0d1a83bc2a766d3309a01e3818d9
+published_on: '2026-12-01'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 건축탐구 집 | 편 · 사랑도 촌집도 국경은 없다

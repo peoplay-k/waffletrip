@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS 특집 다큐 '청춘, 경로의 재구성' 5부, 유럽에서 찾은 청년의 '빈칸'"
+title: EBS 특집 다큐 '청춘, 경로의 재구성' 5부, 유럽에서 찾은 청년의 '빈칸'
 source_name: ''
 source_url: ''
-summary: EBS1이 12월 1일 밤 10시 50분 특집 다큐 '청춘, 경로의 재구성' 마지막 편 '청년, 기꺼이 빈칸'을 방송한다. 오스트리아와 덴마크의 청년 지원 현장을 찾아간다.
+summary: EBS1이 12월 1일 밤 10시 50분 특집 다큐 '청춘, 경로의 재구성' 마지막 편 '청년, 기꺼이 빈칸'을 방송한다. 오스트리아와
+  덴마크의 청년 지원 현장을 찾아간다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005681284
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005681284
+status: published
+published_id: c-6e371fff056dd2ed8a7c26eafb970aa9247ebc70
+published_on: '2026-12-01'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 청춘, 경로의 재구성 | 편 · 5부 '청년, 기꺼이 빈칸'

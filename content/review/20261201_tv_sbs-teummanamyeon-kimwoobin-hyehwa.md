@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "SBS '틈만나면,' 김우빈·양현민, 혜화에서 '게임알못' 대결"
+title: SBS '틈만나면,' 김우빈·양현민, 혜화에서 '게임알못' 대결
 source_name: ''
 source_url: ''
-summary: SBS '틈만나면,'이 12월 1일 밤 9시 배우 김우빈과 양현민을 틈친구로 맞아 혜화를 찾는다. 김우빈은 게임을 못한다며 긴장을 호소한다. 지난 22일 방송은 최고 시청률 6.3%를 기록했다.
+summary: SBS '틈만나면,'이 12월 1일 밤 9시 배우 김우빈과 양현민을 틈친구로 맞아 혜화를 찾는다. 김우빈은 게임을 못한다며 긴장을
+  호소한다. 지난 22일 방송은 최고 시청률 6.3%를 기록했다.
 sources:
-  - https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9459
-status: approved
+- https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9459
+status: published
+published_id: c-639a640cc7e8b2ebd0779ba83bba9bf5a4063c46
+published_on: '2026-12-01'
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 틈만나면, | 출연 · 유재석, 유연석, 김우빈, 양현민
