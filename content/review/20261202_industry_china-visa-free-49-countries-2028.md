@@ -4,15 +4,18 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "중국, 한국 등 49개국 무비자 입국 2028년 말까지 연장"
+title: 중국, 한국 등 49개국 무비자 입국 2028년 말까지 연장
 source_name: ''
 source_url: ''
-summary: 중국이 한국을 포함한 49개국 대상 무비자 입국을 2028년 12월 31일까지 연장한다. 올해 말 만료를 한 달 앞두고 나온 결정이다. 한국인은 관광 등의 목적이면 최장 30일까지 비자 없이 머문다.
+summary: 중국이 한국을 포함한 49개국 대상 무비자 입국을 2028년 12월 31일까지 연장한다. 올해 말 만료를 한 달 앞두고 나온 결정이다.
+  한국인은 관광 등의 목적이면 최장 30일까지 비자 없이 머문다.
 sources:
-  - https://www.traveltimes.co.kr/news/articleView.html?idxno=500861
-  - https://www.joongang.co.kr/article/25483628
-  - https://www.hankyung.com/article/2026120128097
-status: approved
+- https://www.traveltimes.co.kr/news/articleView.html?idxno=500861
+- https://www.joongang.co.kr/article/25483628
+- https://www.hankyung.com/article/2026120128097
+status: published
+published_id: c-8ce58c687c1263a77eaae97abe015dabe14fa87d
+published_on: '2026-12-02'
 ---
 중국이 한국을 포함한 49개국에 적용하는 일방향 무비자 입국 정책을 2028년 말까지 연장한다. 한국인은 관광 등의 목적으로 중국을 찾을 때 최장 30일까지 비자 없이 머물 수 있다.
 

@@ -7,11 +7,14 @@ kind: 해설
 title: 인천~뉴어크 노선 탑승률 86.2%…공급 늘렸는데도 한 달 새 5.4%p 상승
 source_name: ''
 source_url: ''
-summary: 인천~뉴어크 노선의 10월 평균 탑승률이 86.2%로 집계됐다. 9월 80.8%보다 5.4%p 올랐다. 운항 편수가 늘었는데도 승객이 더 찼다.
+summary: 인천~뉴어크 노선의 10월 평균 탑승률이 86.2%로 집계됐다. 9월 80.8%보다 5.4%p 올랐다. 운항 편수가 늘었는데도 승객이
+  더 찼다.
 sources:
-  - https://www.traveltimes.co.kr/news/articleView.html?idxno=500837
-  - https://www.tournews21.com/news/articleView.html?idxno=149341
-status: approved
+- https://www.traveltimes.co.kr/news/articleView.html?idxno=500837
+- https://www.tournews21.com/news/articleView.html?idxno=149341
+status: published
+published_id: c-f7d0e6837a4c6d33dd5df0c34083533eab39b245
+published_on: '2026-12-02'
 ---
 인천에서 미국 뉴어크로 가는 노선의 탑승률이 운항 편수를 늘린 뒤에도 오름세를 보였다. 10월 평균 탑승률은 86.2%다.
 

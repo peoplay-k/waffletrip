@@ -7,12 +7,15 @@ kind: 보도자료
 title: 한진트래블, 일본 우베·도쿠시마행 대한항공 직항 전세기 운영
 source_name: ''
 source_url: ''
-summary: 한진트래블이 2027년 겨울과 설 연휴에 일본 우베·도쿠시마로 가는 대한항공 직항 전세기를 띄운다. 정기 직항이 없는 소도시 노선이다. 우베는 온천과 미식, 도쿠시마는 예술과 자연이 주제다.
+summary: 한진트래블이 2027년 겨울과 설 연휴에 일본 우베·도쿠시마로 가는 대한항공 직항 전세기를 띄운다. 정기 직항이 없는 소도시 노선이다.
+  우베는 온천과 미식, 도쿠시마는 예술과 자연이 주제다.
 sources:
-  - https://www.seoul.co.kr/news/life/travel-news/2026/12/01/20261201500105
-  - https://www.discoverynews.kr/news/articleView.html?idxno=1108199
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=72841
-status: approved
+- https://www.seoul.co.kr/news/life/travel-news/2026/12/01/20261201500105
+- https://www.discoverynews.kr/news/articleView.html?idxno=1108199
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=72841
+status: published
+published_id: c-e3bbfa2f2fe4e88a00585b9c972fc9cf8d7349a8
+published_on: '2026-12-02'
 ---
 한진트래블이 내년 1~2월 겨울 시즌과 설 연휴에 일본 소도시 우베와 도쿠시마로 가는 대한항공 직항 전세기를 운영한다. 두 곳 모두 정기 직항편이 없는 노선이다.
 
