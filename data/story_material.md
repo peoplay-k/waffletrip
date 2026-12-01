@@ -22,6 +22,13 @@
   - 이로운뉴스: [이로운뉴스 : 허승규 국장]신혼여행 전문 여행사 허니문리조트는 세계적인 엔터테인먼트 그룹 태양의 서커스(Cirque du Soleil, 태양의 서커스 엔터테인먼
     https://www.erounews.kr/news/articleView.html?idxno=5812
 
+### First Alert Forecast: Wet, breezy trade winds all week and beyond
+- 매체 1곳 · Hawaii News Now  ← 여러 곳이 썼다
+  - Hawaii News Now: Expect more of the same, meaning wet trade winds with windward/mauka showers frequently spreading leeward. The winds are in the breezy category today and will b
+    https://www.hawaiinewsnow.com/2026/11/30/first-alert-forecast-wet-breezy-trade-winds-all-week/
+  - Hawaii News Now: A mid to upper-level low pressure trough sits to our west and is both creating some instability aloft AND pulling up tropical moisture from the south and dumpin
+    https://www.hawaiinewsnow.com/2026/12/01/first-alert-forecast-strong-wet-trade-winds-with-us-through-weekend/
+
 ### Qantas cuts seats by 25 per cent on Paris, Hawaii and Bali flights for 7 days
 - 매체 2곳 · Qantas Newsroom · The Australian  ← 여러 곳이 썼다
   - The Australian: 
@@ -54,15 +61,15 @@
   - 뉴스트래블: [뉴스트래블=정국환 기자] 베트남 푸꾸옥이 2027년 아시아태평양경제협력체(APEC) 정상회의 개최를 앞두고 국제행사와 비즈니스 교류 거점으로 주목받는 가운데, 풀만 푸꾸옥 비치 리조트가 MICE 시장 공략에 나섰다. 푸꾸옥 남서부 바이쯔엉 해변에 자리한 이 리조트는 약 500㎡ 규모의
     https://www.newstravel.co.kr/news/article.html?no=28304
 
-### 베트남 푸꾸옥, 외래관광객 급증세…11월 기준 240만 명 전년동기比 51%↑
-- 매체 1곳 · 인사이드비나
-  - 인사이드비나: 올 들어 베트남 남부의 대표적인 휴양섬 푸꾸옥을 찾는 외국인 관광객이 큰 폭의 증가세를 보이고 있다. 푸꾸옥을 관할하는 안장성(An Giang) 관광국에 따르면,
-    https://www.insidevina.com/news/articleView.html?idxno=44636
-
-### 2026년 제6회 호치민 관광 주간에 호치민 시를 만나보세요.
+### 40만 명이 넘는 승객이 노이바이 공항을 경유했지만, 관광객은 900명에 불과했습니다. 하노이시는 최대 72시간 이내에 입국 절차를 완료할 수 있는 신속 입국 시스템 도입을 검토 중입니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: (단찌신문) - 음식 축제와 국제 마라톤부터 문화, 예술, 해변 관광 활동에 이르기까지, 호치민시 관광 주간 2026은 연말을 맞아 매력적인 경험들을 선사합니다.
-    https://www.vietnam.vn/ko/kham-pha-tphcm-qua-tuan-le-du-lich-lan-thu-6-nam-2026
+  - vietnam.vn: (CLO) 매년 약 40만 명의 해외 관광객이 노이바이 공항을 경유하지만, 수도 하노이를 관광하는 관광객 수는 약 900명에 불과합니다. 12월 1일 열린 학술 회의에서 하노이시 지도자들과 전문가들은 이러한 잠재적 관광객 유입을 활용하기 위해 최대 72시간의 유연한 입국 메커니즘과 14
+    https://www.vietnam.vn/ko/hon-400-000-khach-qua-canh-noi-bai-nhung-chi-900-nguoi-di-tour-ha-noi-tinh-co-che-nhap-canh-nhanh-toi-da-72-gio
+
+### 노이바이-자빈 공항 연결 개통을 앞두고 하노이시는 환승객 유치 방안을 모색하고 있다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: TPO - 자빈 공항의 개항 준비와 2026년 첫 9개월 동안 노이바이 공항을 경유하는 승객 수가 41만 2천 명을 넘어설 것으로 예상되는 가운데, 하노이시는 항공 인프라를 수도권 도심 지역과 연결하고 비자 및 절차상의 병목 현상을 해소하여 이러한 관광객 유입을 관광 성장의 새로운 원동
+    https://www.vietnam.vn/ko/don-dau-ket-noi-san-bay-noi-bai-gia-binh-ha-noi-tim-loi-giai-giu-chan-khach-trung-chuyen
 
 ## 라오스
 
@@ -154,30 +161,32 @@
 
 ## 태국
 
-### [D-BIZ 글로벌 뉴스] 선푸콕항공, 다낭∼인천·방콕 국제선 내년 1월 15일 취항
-- 매체 1곳 · 데일리비즈온
-  - 데일리비즈온: [다낭(베트남)=데일리비즈온] 베트남 선그룹 계열 선푸콕항공(SPA)이 다낭을 거점으로 서울 인천과 방콕 수바르나부미를 잇는 국제 노선을 내년 1월 15일부터 매
-    https://www.dailybizon.com/news/articleView.html?idxno=72537
-
 ### 몽키트래블, 연말 태국 골프여행 골프텔과 픽업 차량 할인혜택
 - 매체 1곳 · 머니투데이
   - 머니투데이: 이번 프로모션 혜택은 골프텔 특별 할인, 골프장 왕복 픽업 차량 할인, 골프텔 사진 리뷰 추가 적립 등 세 가지로 구성됐다. 먼저 기획전에 포함된 방콕, 파타야, 치앙마이 지역 골프텔 상품은 최대 10%, 최대 12만 원까지 할인된 가격에 예약할 수 있다.
     https://www.mt.co.kr/industry/2026/12/01/2026120110015169477
 
-### 다낭, 방콕 직항편 운항 개시로 국제 연결성 확대
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 태국의 국영 항공사인 타이항공은 12월 1일 방콕-다낭 직항 노선을 공식 개설하여 매일 두 차례 왕복 항공편을 운항하며, 다낭과 태국을 연결하는 새로운 노선을 개설했을 뿐만 아니라 방콕을 경유하여 유럽과 호주 등 장거리 시장으로의 연결편을 제공하게 되었습니다.
-    https://www.vietnam.vn/ko/da-nang-khai-truong-duong-bay-thang-bangkok-mo-rong-ket-noi-quoc-te
-
-### 타이항공이 23년 만에 방콕-다낭 노선을 재개합니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: DNVN - 타이항공은 12월 1일 방콕-다낭 직항 노선을 재개하여 하루 2회 왕복 항공편을 운항하며, 방콕을 경유하여 다낭과 태국, 그리고 유럽과 호주 등 장거리 노선을 연결하는 새로운 노선을 개설했습니다.
-    https://www.vietnam.vn/ko/thai-airways-mo-lai-duong-bay-bangkok-da-nang-sau-23-nam
-
 ### 아코르 CEO, "푸꾸옥이 태국의 모든 관광객을 빼앗아 갈 것"이라고 밝혀.
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: 아코르 그룹의 한 임원은 푸꾸옥이 비용 효율성과 항공편 연결성을 고려할 때, 일반적으로 태국을 선택하는 관광객들을 끌어들일 수 있을 것이라고 말했다.
     https://www.vietnam.vn/ko/sep-accor-phu-quoc-sap-lay-het-khach-du-lich-cua-thai-lan
+
+### 태국은 베트남 관광 산업의 급속한 성장에 뒤처질 것을 우려하고 있다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 2026년 첫 10개월 동안 태국의 관광 산업은 2,540만 명의 해외 관광객을 맞이했으며, 베트남은 1,950만 명을 기록하여 불과 590만 명의 차이를 보였습니다.
+    https://www.vietnam.vn/ko/thai-lan-lo-hut-hoi-truoc-toc-do-tang-truong-cua-du-lich-viet-nam
+
+### 글로벌에프엠, 태국 호텔·외식산업 전시회 호레카 2027 참가기업 모집
+- 매체 1곳 · 피플게이트
+  - 피플게이트: 
+    https://www.peoplegate.co.kr/2026/12/news-thaifex-horec-asia-2027-thailand-exhibition-globalfm.html
+
+### Sun PhuQuoc Airways launches first international routes from Da Nang to Seoul and Bangkok
+- 매체 2곳 · DagangNews - Berita Bisnes Anda · Tuoi tre news  ← 여러 곳이 썼다
+  - DagangNews - Berita Bisnes Anda: DA NANG, VIETNAM – Media OutReach Newswire – 1 December 2026 – Sun PhuQuoc Airways (SPA), the airline of Sun Group, has opened ticket sales for its first two in
+    https://www.dagangnews.com/article/english/sun-phuquoc-airways-launches-first-international-routes-da-nang-seoul-and-bangkok-78607
+  - Tuoi tre news: Thai Airways&apos; new Bangkok-Da Nang route, with two daily round-trip flights, is expected to bring more European and Australian tourists to the central Vietn
+    https://news.tuoitre.vn/thai-airways-officially-launches-direct-bangkok-da-nang-route-103261201162724231.htm
 
 ## 대만
 
@@ -185,11 +194,6 @@
 - 매체 1곳 · 디일렉(THE ELEC)
   - 디일렉(THE ELEC): 하나에어로다이내믹스가 대만 에버그린항공우주와 첫 거래에 성공했다. 하나에어로다이내믹스는 대만의 항공기 수리·유지보수(MRO) 기업인 에버그린항공우주로부터 보잉의 차
     https://www.thelec.kr/news/articleView.html?idxno=66132
-
-### 제주공항 입항 국제선 64% 중국발… 대만·일본 노선도 급성장
-- 매체 1곳 · 파이낸셜뉴스
-  - 파이낸셜뉴스: 올해 제주국제공항에 들어온 검역 대상 항공기의 63.6%가 중국발인 것으로 나타났다. 국제선 여객이 2년 연속 역대 최대 실적을 경신한 가운데 대만·일본·싱가포르 노선도 빠르게 성장하고 있다.
-    https://www.fnnews.com/news/202612011056006419
 
 ### 대만 출국 1,802만 명 돌파… 단기 체류·대형 공연 특수가 시장 흔들어
 - 매체 1곳 · 뉴스트래블
@@ -207,6 +211,13 @@
     https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOV3JaZzFmVURwamdRMUNZX2VXWVZCR2FBc1JxNW4tQ000dFFoZUxrbEpLT0dVTFFUczFOZWkwTTQ4ZWxOWl9td1o0OHVCQ0lxRnIxVlM0YTc?oc=5
   - Focus Taiwan - CNA English News: Taiwan's two railway companies will provide extra train services during the upcoming five-day New Year holiday period to meet increased travel demand.
     https://focustaiwan.tw/society/202612010007
+
+### New Taipei-Delhi flights to unlock bilateral opportunities: Indian envoy
+- 매체 2곳 · Focus Taiwan - CNA English News · Taipei Times  ← 여러 곳이 썼다
+  - Focus Taiwan - CNA English News: The long-awaited resumption of direct flights between Taiwan and India is expected to deepen exchanges between the two economies and unlock opportunities across
+    https://focustaiwan.tw/politics/202611300014
+  - Taipei Times: 
+    https://www.taipeitimes.com/News/taiwan/archives/2026/12/01/2003868683
 
 ## 국내
 
@@ -232,6 +243,15 @@
   - 충청뉴스: [충청뉴스 박영환 기자] 태안군이 지역에서 쓴 여행 경비의 절반을 모바일 상품권으로 돌려주는 ‘태안 반값여행’의 올해 마지막 참가 신청을 오는 3일부터 받는다. 군은 반값여행 누리집에서 예산이 소진될 때까지 사전 신청을 받으며, 승인된 참가자의 여행과 지출은 이달 7일부터 31일까지 인
     https://www.ccnnews.co.kr/news/articleView.html?idxno=418748
 
+### 부산관광공사, 외국인 크리에이터와 웰니스 관광 홍보…SNS 조회수 5만8027회
+- 매체 3곳 · 국토일보 · 에너지뉴스 · 펜앤마이크  ← 여러 곳이 썼다
+  - 국토일보: 
+    https://www.ikld.kr/news/articleView.html?idxno=345182
+  - 에너지뉴스: 부산관광공사가 전 세계 크리에이터들과 손잡고 금정산국립공원과 아홉산숲, 온천 등 부산을 대표하는 웰니스 관광자원을 해외 시장에 알리며 외국인 잠재 관광객들의 높은
+    https://www.2news.co.kr/news/articleView.html?idxno=34365
+  - 펜앤마이크: 부산관광공사는 서울관광재단이 운영하는 '글로벌하이킹메이트(Global Hiking Mate)'와 협력해 지난 7월 1일부터 10월 25일까지 부산 웰니스 관광 온라인 홍보를 진행했다고 30일 밝혔다. 글로벌하이킹메이트는 전 세계 32개국 크리에이터 100명으로 구성된 홍보단이다.
+    https://www.pennmike.com/news/articleView.html?idxno=133115
+
 ### 부산 동래구, ‘제4회 온천천 빛 축제’ 12월 18일 개막
 - 매체 2곳 · 국토일보 · 영남연합뉴스 / 연합환경뉴스  ← 여러 곳이 썼다
   - 영남연합뉴스 / 연합환경뉴스: [영남연합뉴스 / 연합환경뉴스 강창훈 기자] 부산 동래구는 오는 12월 18일부터 온천천에서 ‘제4회 온천천 빛 축제’를 개최한다고 밝혔다. 매년 방문객이 증가하
@@ -245,13 +265,6 @@
     https://weekly.hankooki.com/news/articleView.html?idxno=7196632
   - 투데이충남: [보령] 홍순만 기자 = 보령시가 몽골 기업인들에게 지역 관광지를 소개하고, 몽골 관광객을 유치하는 방안을 논의했다. 양측은 관광을 비롯해 보령과 몽골의 경제 교
     https://www.todaychungnam.net/news/articleView.html?idxno=481828
-
-### 여수시, 섬 반값여행 연장과 섬섬여수페이 20% 할인 시행
-- 매체 2곳 · 로컬엠 · 지이코노미  ← 여러 곳이 썼다
-  - 로컬엠: 전남광주 여수시는 관광객의 섬 여행 경비 50%를 환급하는 ‘전남광주 섬 반값여행’ 사업을 12월 15일까지 연장한다. 타 지역 거주 관광객이 여수시가 지정한 10개 섬을 방문해 사용한 경비의 50%를 모바일 여수사랑상품권으로 돌려받는 제도다.
-    https://www.localm.kr/bbs/board.php?bo_table=news&wr_id=5273
-  - 지이코노미: 지이코노미 김정훈 기자 | 여수시가 2026여수세계섬박람회에 보내준 시민들의 성원에 보답하고 연말 지역경제에 활력을 불어넣기 위해 지역화폐 특별할인과 섬 반값여행을 이어간다. 여수시에 따르면 오는 2일 오전 9시부터 카드형 여수사랑상품권인 섬섬여수페이의 충전할인 10%와 결제할인 10%
-    https://www.geconomy.co.kr/news/article.html?no=326353
 
 ## 여행업계
 
@@ -326,6 +339,15 @@
   - ㅍㅍㅅㅅ PPSS: (PPSS 강현빈 인턴기자) 서울시가 외국인 관광객이 국내 휴대전화 번호나 은행 계좌 없이도 본인인증부터 결제, 부가가치세 환급까지 이용할 수 있는 통합 결제 서
     https://www.ppss.kr/news/articleView.html?idxno=324125
 
+### 모두투어, 2027년 1분기 해외여행 예약 전년 동기比 28.7% 증가… 한·중 비중 동남아 추월
+- 매체 3곳 · 디스커버리뉴스(DISCOVERYNEWS) · 로이슈 · 열린뉴스통신  ← 여러 곳이 썼다
+  - 디스커버리뉴스(DISCOVERYNEWS): [디스커버리뉴스=정기환 기자] 내년 1분기 출발 해외여행 예약이 전년 같은 시점보다 늘어나면서 동계 성수기 이후 설 연휴와 봄 시즌까지 이어지는 조기 예약 흐름이 포착됐다. 모두투어는 지난달 말 기준 2027년 1분기 출발 해외여행 예약 실적이 전년 동기 대비 28.7% 증가했다고 밝혔
+    https://www.discoverynews.kr/news/articleView.html?idxno=1108372
+  - 열린뉴스통신: (서울=열린뉴스통신) 박소연 기자 = 겨울방학과 오는 2월 이어지는 장기 연휴를 앞두고 이른 시점부터 항공권과 해외 패키지 상품을 선점하려는 여행객들의 발길이 분주해지고 있다. 모두투어는 지난 11월 말 기준 2027년 1분기 출발 해외여행 모객 건수가 전년 같은 기간보다 28.7% 늘
+    https://www.onews.tv/news/articleView.html?idxno=292941
+  - 로이슈: 모두투어의 내년 1분기 출발 해외여행 예약이 전년 동기 대비 28.7% 늘었다. 겨울방학과 설 연휴를 앞두고 조기 예약이 증가한 가운데 일본과 중국을 중심으로 여행 목적지가 다변화하는 양상을 보였다.
+    https://www.lawissue.co.kr/view.php?ud=20261201141055216204ead0791_12
+
 ### 신라 이어 신세계도 소송…인천공항 2000억대 위약금 공방
 - 매체 3곳 · 서울파이낸스 · 아시아투데이 · 자본시장뉴스  ← 여러 곳이 썼다
   - 아시아투데이: 신라면세점에 이어 신세계면세점도 인천국제공항공사를 상대로 1000억원대 부당이득반환 청구 소송을 제기했다. 두 업체의 위약금 반환 청구액은 총 2000억원을 넘어섰다.
@@ -341,13 +363,6 @@
     https://www.pijournal.co.kr/news/articleView.html?idxno=169025
   - 트래블데일리: 한국관광공사는 12월 1일 서울 중구 하이커 그라운드에서 ‘2026 대한민국 관광공모전(사진 부문)’ 시상식을 개최하고 오는 26일까지 수상작 전시회를 운영한다. 올해로 54회를 맞는 ‘대한민국 관광공모전(사진 부문)’은 ‘당신의 시선으로 그려가는 대한민국 여행지도’를 슬로건으로 지역 
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72876
-
-### 제주항공, 차별화된 여행 선택지 넓힌다
-- 매체 2곳 · 비즈트리뷴 · 트래블데일리  ← 여러 곳이 썼다
-  - 트래블데일리: 제주항공이 차별화된 노선 개발과 지방공항발 국제선 확대를 통해 고객들에게 다양한 여행 기회를 제공하고 여행 편의성을 높이고 있다. 제주항공은 오는 12월 17일 부산~마닐라 노선에 주 5회(월·화·목·금·토요일) 일정으로 운항을 시작한다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72865
-  - 비즈트리뷴: 국내 저비용항공사(LCC)들이 노선 경쟁력을 높이기 위해 차별화된 국제선 발굴에 나서는 가운데 제주항공이 단독 노선과 지방공항발 국제선 확대를 통해 시장 경쟁력 강화에 나서고 있다. 기존 주요 관광 노선과 차별화된 목적지를 확보해 여행객 수요를 선점하고 신규 수익 기반을 마련하려는 전략
-    https://www.biztribune.co.kr/news/articleView.html?idxno=363513
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 38건)
 
@@ -555,6 +570,11 @@
   - 부산일보: 
     https://www.busan.com/view/busan/view.php?code=2026113010254492411
 
+### [stage] 장 줄리앙 개인전 'LUGO', 내일 신세계갤러리 청담서 개막…70여점
+- 매체 1곳 · 유스연합
+  - 유스연합: 프랑스 현대미술 작가 장 줄리앙의 개인전 'LUGO'가 내일(12월 3일) 서울 강남구 분더샵 청담 신세계갤러리에서 막을 올린다. 신세계백화점은 1일 이번 전시가 내년 1월 5일까지 이어지며 회화 40여 점과 입체 조각 30여 점 등 모두 70여 점을 선보인다고 밝혔다.
+    https://www.youthassembly.kr/news/1057806
+
 ### [stage] 경산시립박물관, ‘삽살개의 오랜 이야기’ 특별전 열어… 역사와 문화 조명
 - 매체 1곳 · 문화뉴스
   - 문화뉴스: (더쎈뉴스 / The CEN News) 허성호 기자 경산시립박물관은 지난 11월 30일 오후 2시 ‘복슬복슬, 시간을 건너 -삽살개의 오랜 이야기-’를 주제로 한 2026 경산시립박물관 특별기획전 개막식을 열고 시민들에게 전시의 본격적인 시작을 알렸다.
@@ -565,13 +585,17 @@
   - 경기신문: 크리스마스 시즌의 대명사로 불리는 발레가 현대적인 감각을 입고 김포 관객들을 찾아온다. 김포문화재단은 오는 24일부터 25일 양일간 김포아트홀에서 크리스마스 특별기획공연 발레 '호두까기 인형'을 무대에 올린다고 밝혔다.
     https://www.kgnews.co.kr/news/article.html?no=922036
 
-### [stage] 금난새와 함께하는 연말 클래식…`두시 데이트` 올해 마지막 공연
-- 매체 1곳 · 매일신문
-  - 매일신문: 금난새의 두시데이트 포스터(12월). 대구문화예술진흥원.
-    https://www.imaeil.com/page/view/2026120111420473023
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 37개 확인, 사진 줄 0개)
+
+### 🔥 화제(매체 25곳) [movie] [주말 영화 박스오피스] ‘폭설’ 2주 연속 정상…‘듄’ 시리즈 완결 ‘듄: 파트 3’ 예매 1위
+- 매체 3곳 · 국제신문 · 에너지뉴스 · 톱스타뉴스  ← 여러 곳이 썼다
+  - 국제신문: 김윤석 구교환 주연의 ‘폭설’이 2주 연속 주말 박스오피스 정상에 올랐다. 30일 영화관입장권 통합전산망에 따르면, ‘폭설’은 지난 주말(27~29일) 동안.
+    https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261201.22016009740
+  - 톱스타뉴스: 영화 ‘폭설’이 연일 박스오피스 1위를 차지하며 관객들의 관심을 이어가고 있다. 개봉 이후 꾸준한 관객 동원력을 보이며 경쟁작들을 제치고 정상 자리를 지키는 가운데, 입소문을 타고 흥행 열기를 더하고 있다.
+    https://www.topstarnews.net/news/articleView.html?idxno=16289247
+  - 에너지뉴스: 김윤석·구교환 주연의 미스터리 드라마 영화 '폭설'이 개봉 이후 2주간 박스오피스 왕좌를 굳건히 지키며 90만 관객 돌파를 눈앞에 뒀다. 2일 뉴스1과 영화진흥위원
+    https://www.2news.co.kr/news/articleView.html?idxno=34528
 
 ### 🔥 화제(매체 21곳) [startrip] ‘올해의 그룹’은 BTS…빌보드 사상 첫 3회 정상, 헌트릭스·캣츠아이도 뒤이어
 - 매체 1곳 · JTBC 뉴스
@@ -583,12 +607,14 @@
   - 뉴스핌: [서울=뉴스핌] 최문선 기자 = 그룹 방탄소년단(BTS)이 3년 9개월 만의 완전체 복귀작 '아리랑'으로 미국 빌보드 2026년 연말 결산 차트 주요 부문 정상에 오르며 글로벌 음악 시장에서 독보적인 존재감을 입증했다. 미국 음악 전문 매체 빌보드가 지난달 30
     https://www.newspim.com/news/view/20261201001037
 
-### 🔥 화제(매체 13곳) [movie] [주말 영화 박스오피스] ‘폭설’ 2주 연속 정상…‘듄’ 시리즈 완결 ‘듄: 파트 3’ 예매 1위
-- 매체 2곳 · 국제신문 · 톱스타뉴스  ← 여러 곳이 썼다
-  - 국제신문: 김윤석 구교환 주연의 ‘폭설’이 2주 연속 주말 박스오피스 정상에 올랐다. 30일 영화관입장권 통합전산망에 따르면, ‘폭설’은 지난 주말(27~29일) 동안.
-    https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261201.22016009740
-  - 톱스타뉴스: 영화 ‘폭설’이 연일 박스오피스 1위를 차지하며 관객들의 관심을 이어가고 있다. 개봉 이후 꾸준한 관객 동원력을 보이며 경쟁작들을 제치고 정상 자리를 지키는 가운데, 입소문을 타고 흥행 열기를 더하고 있다.
-    https://www.topstarnews.net/news/articleView.html?idxno=16289247
+### 🔥 화제(매체 7곳) [music] 스트레이 키즈, K팝 최초 美 빌보드 연말 차트 ‘톱 앨범 세일즈 아티스트’ 1위
+- 매체 3곳 · SBS 뉴스 · 브레이크뉴스 · 이투데이  ← 여러 곳이 썼다
+  - 브레이크뉴스: 브레이크뉴스 박동제 기자= 그룹 스트레이 키즈가 K-팝 아티스트 최초로 미국 빌보드 연말 차트 ‘톱 앨범 세일즈 아티스트’ 정상에 올랐다. 1일 소속사
+    http://breaknews.com/1255718
+  - SBS 뉴스: 그룹 스트레이 키즈는 케이팝 아티스트 최초로 톱 앨범 세일즈 아티스트 1위에 올랐습니다. 또 월드 앨범 아티스트 분야에서는 2023년부터 2026년까지 4년 연속 1위를 차지했습니다.
+    https://news.sbs.co.kr/news/endPage.do?news_id=N1008872637
+  - 이투데이: ▲(사진제공=JYP엔터테인먼트)그룹 스트레이 키즈(Stray Kids)가 미국 빌보드 연말 차트 톱 앨범 세일즈 아티스트 1위에 올랐다. K팝 아티스트 최초 기
+    https://www.etoday.co.kr/news/view/2655272
 
 ### 🔥 화제(매체 6곳) [music] 방탄소년단, 美 빌보드 연말 '톱 듀오/그룹' 역대 최초 3회 1위
 - 매체 3곳 · 뉴시스 · 아시아투데이 · 조선일보  ← 여러 곳이 썼다
@@ -598,11 +624,6 @@
     https://www.asiatoday.co.kr/kn/view.php?key=20261201010000066
   - 조선일보: 방탄소년단이 2026 빌보드 연말 결산 차트 4개 부문에서 1위를 기록하며 글로벌 정상의 입지를 재확인했습니다. 정규 앨범 아리랑의 성공과 함께 주요 차트 상위권을 휩쓸며 그룹과 멤버 개개인의 음악적 성과를 증명했습니다.
     https://www.chosun.com/entertainments/music/2026/12/01/HAZDGNBUHEZDSODBGZSDIMRUGI/
-
-### 🔥 화제(매체 4곳) [music] 스트레이 키즈, K팝 최초 美 빌보드 연말 차트 ‘톱 앨범 세일즈 아티스트’ 1위
-- 매체 1곳 · 브레이크뉴스
-  - 브레이크뉴스: 브레이크뉴스 박동제 기자= 그룹 스트레이 키즈가 K-팝 아티스트 최초로 미국 빌보드 연말 차트 ‘톱 앨범 세일즈 아티스트’ 정상에 올랐다. 1일 소속사
-    http://breaknews.com/1255718
 
 ### 🔥 화제(매체 3곳) [movie] 제주다양성영화 지원작, 잇따른 개봉 소식
 - 매체 2곳 · 제주도민일보 · 지금제주  ← 여러 곳이 썼다
@@ -638,7 +659,7 @@
     https://twaslnews1.twaslnews.com/8596287/
 
 ---
-거리 116건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 117건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -648,63 +669,63 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## NAYEON “BOY” M/V
-- 채널 JYP Entertainment · 조회수 4,724,475회 · 5일 전
+- 채널 JYP Entertainment · 조회수 4,741,985회 · 5일 전
 - `@youtube QrxDetnioXA` · https://www.youtube.com/watch?v=QrxDetnioXA
 
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 757,979회 · 1일 전
+- 채널 tvN DRAMA · 조회수 759,097회 · 1일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
-## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
-- 채널 tvN DRAMA · 조회수 662,780회 · 3일 전
-- `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
-
 ## 매진인데 빈자리 속출…시외버스 예매 확대 서명운동 시작 / KBS 2026.11.30.
-- 채널 KBS충북 · 조회수 654,148회 · 1일 전
+- 채널 KBS충북 · 조회수 663,838회 · 1일 전
 - `@youtube 2zs3fe41pXw` · https://www.youtube.com/watch?v=2zs3fe41pXw
 
+## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
+- 채널 tvN DRAMA · 조회수 663,090회 · 3일 전
+- `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
+
 ## 새 얼굴의 등장! 기다렸던 그 가족이 온다! [가족계획 시즌2] 메인 예고편
-- 채널 쿠팡플레이 Coupang Play · 조회수 427,757회 · 1일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 434,648회 · 1일 전
 - `@youtube yuoliDipGJQ` · https://www.youtube.com/watch?v=yuoliDipGJQ
 
 ## [68회 선공개] 김우빈, 버스 안에서 당황하게 만든 불편함의 연속↘ (ft. 대단한 사람)
-- 채널 SBS Entertainment · 조회수 388,627회 · 1일 전
+- 채널 SBS Entertainment · 조회수 391,115회 · 1일 전
 - `@youtube YOikwEdgAZ8` · https://www.youtube.com/watch?v=YOikwEdgAZ8
 
 ## [2026 BIGHIT MUSIC GLOBAL AUDITION] 🌟 Message From #CORTIS
-- 채널 HYBE LABELS · 조회수 301,514회 · 7일 전
+- 채널 HYBE LABELS · 조회수 301,689회 · 7일 전
 - `@youtube 7DEfcJ1kzGg` · https://www.youtube.com/watch?v=7DEfcJ1kzGg
 
 ## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 256,983회 · 2일 전
+- 채널 KBS Drama · 조회수 257,470회 · 2일 전
 - `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
 
 ## KIIRAS - OVER U | Dance Society | Performance | 4K
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 230,809회 · 3일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 232,379회 · 3일 전
 - `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
 
 ## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 176,489회 · 3일 전
+- 채널 KBS Drama · 조회수 176,596회 · 3일 전
 - `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
 
 ## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
-- 채널 MBCdrama · 조회수 171,350회 · 1일 전
+- 채널 MBCdrama · 조회수 171,637회 · 1일 전
 - `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
 
 ## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 170,887회 · 3일 전
+- 채널 KBS Drama · 조회수 170,983회 · 3일 전
 - `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
 
 ## [가족관계증명서 91회 예고] ＂지후 씨 원래 이런 놈이었어?＂, MBC 261130 방송
-- 채널 MBCdrama · 조회수 165,792회 · 4일 전
+- 채널 MBCdrama · 조회수 165,848회 · 4일 전
 - `@youtube 2S7xxp88yqM` · https://www.youtube.com/watch?v=2S7xxp88yqM
 
 ## [66화 예고] 정말 내 친엄마라고? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 161,828회 · 6일 전
+- 채널 KBS Drama · 조회수 161,914회 · 6일 전
 - `@youtube k9bmhcoG0TM` · https://www.youtube.com/watch?v=k9bmhcoG0TM
 
 ## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 148,111회 · 1일 전
+- 채널 KBS Drama · 조회수 148,390회 · 1일 전
 - `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
 
 
@@ -729,6 +750,7 @@ KBS1 <황신혜의 같이 삽시다> 싱글즈, 3040 산악회와 은빛 억새�
 ## KBS2 일일드라마 욕망의 덫 · 70회 — 12/02 19:50 방송
 - 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/yokmang
 - 보도자료 제목: [일일드라마 욕망의 덫] 12월 2일 예고편 / 19:50 방송
+- 유튜브 예고(공식 KBS Drama): `@youtube 7kmowznm0R8` — [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
 - 사진(자유 이용, 출연자 설정환): `![설정환 · 사진 NewsInStar · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/%EC%84%A4%EC%A0%95%ED%99%98_%EB%B0%B0%EC%9A%B0.jpg)`
 
 70회 은설은 정선의 자리를 되찾기 위해 해라의 빈틈을 노릴 증거를 모으고, 석진은 아버지가 남긴 수첩 속 흔적을 쫓는다. 그러던 중 해라는 영훈과 맞닥뜨린 국철 때문에 복잡한 감정에 휩싸이는데...
@@ -752,7 +774,7 @@ KBS1 <황신혜의 같이 삽시다> 싱글즈, 3040 산악회와 은빛 억새�
 [261201] 서장훈의 이웃집 백만장자 스틸컷 (1).jpg
 [261201] 서장훈의 이웃집 백만장자 스틸컷 (2).jpg
 [261201] 서장훈의 이웃집 백만장자 스틸컷.zip이전글
-이전 게시글이 없습니다.다음글
+[위대한 수업, 그레이트 마인즈] 린다 콜리 '헌법의 역사' (12월 4일 ~ 12월 10일 평일 밤 11시 45분, EBS1)다음글
 법학 교수들마저 동료보다 AI의 답변에 높은 평가! EBS '다큐프라임 - AI 사피엔스'
 목록
 
@@ -811,36 +833,6 @@ EBS FM <정경의 클래식 클래식> 수요 초대석, 클라리네티스트 �
 EBS 12월 영화 라인업다음글
 인간의 7년을 뒤집은 AI의 90분! EBS 다큐프라임 - AI 사피엔스 2부 방송
 목록
-
-## EBS 지식채널e — 12/02 방송
-- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005687160
-- 보도자료 제목: [지식채널e] 특집 4부작 ‘그것에 대하여 3부, 4부' (12월 1일 ~ 12월 2일 밤 12시 45분, EBS1)
-
-부모가 검색창에 끝내 쓰지 못한 두 글자
-아이의 마음 위기 앞에 선 부모에게 건네는 네 편의 이야기
-서울특별시교육청과 함께하는
-EBS <지식채널e> 특집 4부작 ‘그것에 대하여’
-- 청소년의 생명 위기 앞에서 부모가 알아야 할 것들을 네 편에 담은 부모 인식 개선 특집
-- 스스로 세상을 떠난 청소년 36명 중 80% 이상이 사망 전 가족에게 경고 신호를 보냈지만, 부모의 절반은 아이가 학교생활에 만족했다고 답했다.
-- 15~18세 청소년 10명 중 7명(69.2%)은 위로와 고민 상담 등 정서적 목적으로 AI를 이용한다.(보건복지부·한국보건사회연구원, 2026)
-- “물어보면 오히려 자극하지 않을까?” 부모의 망설임에 답하는 미국 하버드대 연구팀의 실험(2026)
-- 나비 5,000장으로 침묵을 깬 호주의 작은 도시, 그리고 지금 우리 곁에서 도움을 청할 수 있는 곳
-- 자문·출연: 홍현주 한림대성심병원 정신건강의학과 교수, 이동훈 성균관대 교육학과 교수
-* 방송일시: 2026년 12월 1일(화), 12월 2일(수) 밤 12시 45분, EBS1
-EBS(사장 김유열)는 서울특별시교육청과 함께 제작한 <지식채널e> 특집 4부작 ‘그것에 대하여’ 3부 ‘당신은 언제 기다리고 언제 물어야 하는가’와 4부 ‘당신은 혼자가 아니다’를 각각 12월 1일(화)과 2일(수) 밤 12시 45분에 EBS 1TV에서 방송한다.
-<지식채널e> '그것에 대하여‘는 청소년의 생명 위기를 가장 가까이에서 마주하면서도 가장 늦게 알아차리기 쉬운 사람, 부모를 위한 특집이다. 네 편에 걸쳐 국내외 연구와 실제 기록을 따라가며, 아이가 보내는 신호를 어떻게 읽고, 언제 묻고, 누구에게 도움을 청해야 하는지를 이야기한다.
-3부 ‘당신은 언제 기다리고 언제 물어야 하는가’ : 12월 1일 (화)
-- 묻는 것을 두려워하지 않기
-3부는 수영장에서 시작한다. 레인 끝에서 엄마가 기다리는 가운데 헤엄치던 아이가 문득 멈춰 선다. 엄마는 아이가 잠시 쉬는 줄 알지만, 안전요원은 물속으로 뛰어든다. 가까이 있다고 해서 모두 알아차릴 수 있는 것은 아니고, 아이는 도움이 필요해도 도와달라고 말하지 못할 수 있다.
-열일곱 살 딸을 떠나보낸 송지영 작가는 책 《널 보낼 용기》(2025)에서 개입과 기다림 사이에서 흔들리던 시간을 돌아보며 “도와야 할 때와 물러서야 할 때를 구분하지 못했다”고 적었다. 달라진 아이 앞에서 부모는 망설인다. 지켜봐야 할까, 도와야 할까. 혹시 그것을 생각하는지 물어봐도 될까.
-2026년 발표된 미국 하버드대 연구팀의 실험은 이 망설임에 하나의 답을 준다. 청소년 700명을 두 집단으로 나눠 한쪽에는 그것에 대한 생각과 경험을, 다른 쪽에는 분노나 위험 행동에 대해 익명 설문으로 물었다. 그 결과 그것에 대해 질문을 받은 아이들에게서 그것을 바라는 마음이나 충동이 더 커지지 않았다. 홍현주 교수가 어떤 변화가 보일 때 먼저 물어야 하는지, 어떻게 묻고 어떻게 반응해야 하는지, 그리고 기다리지 말고 곧바로 도움을 요청해야 하는 순간은 언제인지를 구체적으로 짚는다.
-마지막으로 그것을 생각하거나 경험한 15~24세 37명에게 무엇이 도움이 되었는지 물은 이동훈 교수 연구팀의 연구(2024)를 소개한다. 아이들이 가장 중요하게 꼽은 것은 경제적 안정도, 만족스러운 학교생활도 아닌 관계, 그중에서도 ‘변하려는 부모의 의지’였다.
-4부 ‘당신은 혼자가 아니다’ : 12월 2일 (수)
-- 침묵을 깬 사람들
-호주 남동부, 머레이강을 사이에 둔 올버리-워동가. 2011년 열다섯 살 딸 메리를 떠나보낸 베이커 부부의 이야기를 실은 지역 신문은 독자들에게 한 가지를 제안했다. 이제 침묵을 깨고, 신문에 인쇄된 나비 그림을 오려 이름을 적어 보내 달라는 것. 얼마 뒤 신문사 유리창은 5,000장에 가까운 나비로 채워졌다. 주민들의 바람은 아이들이 마음이 힘들 때 찾아갈 수 있는 청소년 정신건강센터 ‘헤드스페이스(headspace)’를 지역에 여는 것이었고, 2015년 그 바람이 이루어졌다.
-2025년 OECD 보고서에 모범 사례로 실린 네덜란드의 또래 상담 단체 ‘이즈(@ease)’도 소개한다. 12~25세 청소년과 청년 누구나 예약 없이, 이름을 밝히지 않고도 훈련된 또래 상담가와 무료로 이야기를 나눌 수 있는 곳이다.
-그리고 시선은 우리 곁으로 돌아온다. 학교 안 상담실인 위(Wee) 클래스, 아이와 부모 모두 도움을 청할 수 있는 청소년상담 1388, 청소년 모바일 상담 ‘다 들어줄 개’, 비슷한 어려움을 겪은 청소년이 훈련을 거쳐 또래의 이야기를 듣는 멘탈헬스코리아의 ‘피어 스페셜리스트’까지. 홍현주·이동훈 교수는 부모 혼자 판단하고 해결하려 하기보다 학교와 전문 기관의 도움으로 이어 주는 것 또한 부모의 중요한 역할이라고 강조한다. 아이를 지키는 일은 어렵지만, 부모는 혼자가 아니다.
-EBS <지식채널e> 특집 4부작 ‘그것에 대하여’는 오는 12월 1
 
 ## SBS 영재발굴단 더 사이언티스트 — 12/02 방송
 - 출처: SBS 보도자료(교양) · https://programs.sbs.co.kr/special/sbspr/board/65176?cmd=view&board_no=31321

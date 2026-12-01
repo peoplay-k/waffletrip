@@ -8,12 +8,14 @@ kind: 해설
 title: KBS1 '같이 삽시다' 384회, 3040 산악회와 명성산 억새밭 오른다
 source_name: ''
 source_url: ''
-summary: KBS1 '황신혜의 같이 삽시다' 384회가 2일 저녁 7시 40분 방송된다. 싱글즈가 3040 산악회와 함께 은빛 억새로 이름난 명성산 등산에 나선다. 맨발 산행과 '랜덤 비빔밥'이 기다린다.
+summary: KBS1 '황신혜의 같이 삽시다' 384회가 2일 저녁 7시 40분 방송된다. 싱글즈가 3040 산악회와 함께 은빛 억새로 이름난
+  명성산 등산에 나선다. 맨발 산행과 '랜덤 비빔밥'이 기다린다.
 sources:
 - https://program.kbs.co.kr/1tv/enter/livetogether
-status: approved
+status: published
+published_id: c-e88efd57093d660f498c6c249de29f5603e6156a
+published_on: '2026-12-02'
 ---
-
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 황신혜의 같이 삽시다 | 회차 · 384회
 > 방송 · 2026년 12월 2일(수) 저녁 7시 40분
