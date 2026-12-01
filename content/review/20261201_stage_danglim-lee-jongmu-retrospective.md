@@ -5,14 +5,17 @@ category: stage
 region: ''
 section: news
 kind: 보도자료
-title: "당림미술관, 이종무 화백 회고전 '오래 그린 세계' 12월 3일 개막"
+title: 당림미술관, 이종무 화백 회고전 '오래 그린 세계' 12월 3일 개막
 source_name: ''
 source_url: ''
-summary: "당림미술관이 이종무 화백 회고전 '오래 그린 세계'를 12월 3일부터 31일까지 연다. 이종무는 1916년에 태어나 2003년에 세상을 떠난 화가다. 회화와 함께 사진·문서·육필 기록도 나온다."
+summary: 당림미술관이 이종무 화백 회고전 '오래 그린 세계'를 12월 3일부터 31일까지 연다. 이종무는 1916년에 태어나 2003년에 세상을
+  떠난 화가다. 회화와 함께 사진·문서·육필 기록도 나온다.
 sources:
-  - https://www.newswire.co.kr/newsRead.php?no=1047697
-  - https://asandaily.kr/View.aspx?No=4335306
-status: approved
+- https://www.newswire.co.kr/newsRead.php?no=1047697
+- https://asandaily.kr/View.aspx?No=4335306
+status: published
+published_id: c-1de4d6d561d99d60a6f822d4e7b9ad51738431c2
+published_on: '2026-12-01'
 ---
 당림미술관이 당림 이종무(1916~2003) 화백의 회고전 '오래 그린 세계'를 연다. 전시는 12월 3일부터 31일까지 열린다.
 

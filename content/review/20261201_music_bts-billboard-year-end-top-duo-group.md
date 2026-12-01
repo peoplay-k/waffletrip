@@ -5,14 +5,17 @@ category: music
 region: ''
 section: news
 kind: 해설
-title: "방탄소년단, 빌보드 연말 '톱 듀오/그룹' 역대 최초 세 번째 1위"
+title: 방탄소년단, 빌보드 연말 '톱 듀오/그룹' 역대 최초 세 번째 1위
 source_name: ''
 source_url: ''
-summary: "방탄소년단이 미국 빌보드 연말 결산 '톱 듀오/그룹' 부문에서 1위에 올랐다. 이 부문 1위가 세 번째로, 역대 최초 기록이다. 완전체로 돌아온 첫해에 거둔 성과다."
+summary: 방탄소년단이 미국 빌보드 연말 결산 '톱 듀오/그룹' 부문에서 1위에 올랐다. 이 부문 1위가 세 번째로, 역대 최초 기록이다. 완전체로
+  돌아온 첫해에 거둔 성과다.
 sources:
-  - https://mobile.newsis.com/view.html?id=NISX20261201_0003889707
-  - https://www.asiatoday.co.kr/kn/view.php?key=20261201010000066
-status: approved
+- https://mobile.newsis.com/view.html?id=NISX20261201_0003889707
+- https://www.asiatoday.co.kr/kn/view.php?key=20261201010000066
+status: published
+published_id: c-595ee57abe924d32688d77269a456f02c0c5bfe4
+published_on: '2026-12-01'
 ---
 그룹 방탄소년단이 미국 빌보드 연말 결산 차트에서 새 기록을 세웠다. '톱 듀오/그룹' 부문 1위에 올라, 이 부문 정상을 세 차례 차지한 첫 사례가 됐다.
 

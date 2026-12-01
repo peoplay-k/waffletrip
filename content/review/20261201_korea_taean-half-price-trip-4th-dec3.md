@@ -4,15 +4,18 @@ channel: travel
 region: korea
 section: news
 kind: 해설
-title: "태안군, 올해 마지막 '태안 반값여행' 4차 신청 12월 3일 시작"
+title: 태안군, 올해 마지막 '태안 반값여행' 4차 신청 12월 3일 시작
 source_name: ''
 source_url: ''
-summary: "태안군이 올해 마지막 '태안 반값여행' 4차 신청을 12월 3일부터 받는다. 1~3차는 모두 조기 마감됐다. 신청은 예산이 떨어질 때까지 공식 누리집에서 받는다."
+summary: 태안군이 올해 마지막 '태안 반값여행' 4차 신청을 12월 3일부터 받는다. 1~3차는 모두 조기 마감됐다. 신청은 예산이 떨어질
+  때까지 공식 누리집에서 받는다.
 sources:
-  - https://www.anewsa.com/detail.php?number=3223096
-  - https://www.cinpnews.kr/news/article.html?no=724057
-  - https://www.goodmorningcc.com/news/articleView.html?idxno=456867
-status: approved
+- https://www.anewsa.com/detail.php?number=3223096
+- https://www.cinpnews.kr/news/article.html?no=724057
+- https://www.goodmorningcc.com/news/articleView.html?idxno=456867
+status: published
+published_id: c-48182fb415181a00bd5011a14fff2a0a6290d623
+published_on: '2026-12-01'
 ---
 충남 태안군이 올해 마지막 '태안 반값여행' 참가자를 모집한다. 4차 사전 신청은 12월 3일부터 시작한다.
 

@@ -5,15 +5,18 @@ category: movie
 region: ''
 section: news
 kind: 해설
-title: "'폭설', 개봉 12일 만에 80만 관객 돌파…주말 박스오피스 2주 연속 1위"
+title: '''폭설'', 개봉 12일 만에 80만 관객 돌파…주말 박스오피스 2주 연속 1위'
 source_name: ''
 source_url: ''
-summary: "영화 '폭설'이 개봉 12일 만에 누적 관객 80만 명을 넘었다. 11월 29일 하루 관객은 8만 5781명이었다. 주말 박스오피스에서도 2주 연속 정상을 지켰다."
+summary: 영화 '폭설'이 개봉 12일 만에 누적 관객 80만 명을 넘었다. 11월 29일 하루 관객은 8만 5781명이었다. 주말 박스오피스에서도
+  2주 연속 정상을 지켰다.
 sources:
-  - https://www.econovill.com/news/articleView.html?idxno=758837
-  - https://www.addnewsin.com/news/articleView.html?idxno=64222
-  - https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261201.22016009740
-status: approved
+- https://www.econovill.com/news/articleView.html?idxno=758837
+- https://www.addnewsin.com/news/articleView.html?idxno=64222
+- https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261201.22016009740
+status: published
+published_id: c-f4986b9287c7a50ef114aceaeca9105bbc28b3b3
+published_on: '2026-12-01'
 ---
 영화 '폭설'이 개봉 12일 만에 누적 관객 80만 명을 넘었다. 박스오피스 1위 자리도 계속 지키고 있다.
 
