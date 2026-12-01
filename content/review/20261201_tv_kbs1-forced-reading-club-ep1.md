@@ -8,12 +8,14 @@ kind: 해설
 title: KBS1 '억지로 독서 클럽' 첫 방송…첫 책주인은 장한나
 source_name: ''
 source_url: ''
-summary: KBS1 새 프로그램 '억지로 독서 클럽'이 1일 저녁 7시 40분 첫 방송된다. 첫 '책주인'인 예술의전당 장한나 사장이 릴케의 『젊은 시인에게 보내는 편지』를 건넨다. 한예리, 정상훈, 원소윤과 시민 회원들이 책 한 권으로 수다를 나눈다.
+summary: KBS1 새 프로그램 '억지로 독서 클럽'이 1일 저녁 7시 40분 첫 방송된다. 첫 '책주인'인 예술의전당 장한나 사장이 릴케의
+  『젊은 시인에게 보내는 편지』를 건넨다. 한예리, 정상훈, 원소윤과 시민 회원들이 책 한 권으로 수다를 나눈다.
 sources:
 - https://program.kbs.co.kr/1tv/culture/ukjiro_reading
-status: approved
+status: published
+published_id: c-490077bb826972e13d0a5cb8beb5179fe77107c7
+published_on: '2026-12-01'
 ---
-
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 억지로 독서 클럽 | 회차 · 1기
 > 방송 · 2026년 12월 1일(화) 저녁 7시 40분

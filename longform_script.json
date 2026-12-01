@@ -15,7 +15,7 @@
       ],
       "count": 17,
       "photos": [
-        "assets/photos/vietnam/n_PEO_7109_f136ec.webp",
+        "assets/photos/vietnam/n_PEO_6585_ff8ec7.webp",
         "assets/photos/jeju/DSC01484.webp"
       ]
     }
@@ -102,7 +102,7 @@
     "region": "vietnam",
     "count": 3,
     "narration": "베트남 소식입니다.",
-    "photo": "assets/photos/vietnam/n_PEO_0203_26fc42.webp"
+    "photo": "assets/photos/vietnam/n_PEO_2833_171db2.webp"
   },
   {
     "kind": "story",
@@ -112,7 +112,7 @@
     "summary": "글로벌 호텔그룹 아코르의 한 임원이 베트남 푸꾸옥이 태국 관광객을 끌어올 수 있다고 말했다. 비용 효율과 항공편 연결을 이유로 들었다. 가격에 민감한 여행객 사이에서 푸꾸옥이 태국의 새 경쟁자로 떠오르고 있다",
     "outlet": "",
     "narration": "글로벌 호텔그룹 아코르의 한 임원이 베트남 푸꾸옥이 태국 관광객을 끌어올 수 있다고 말했다. 비용 효율과 항공편 연결을 이유로 들었다.",
-    "photo": "assets/photos/vietnam/n_PEO_0005_0a1de2.webp"
+    "photo": "assets/photos/vietnam/n_PEO_0018_260e6c.webp"
   },
   {
     "kind": "story",
@@ -122,7 +122,7 @@
     "summary": "다낭이 '스마트 트래블 아시아 2026 베스트 인 트래블' 설문에서 두 부문 10위 안에 들었다. 해외 독자들이 뽑은 아시아 최고의 휴양지 6위다. 아시아에서 회의를 열기 좋은 도시로는 4위에 올랐다",
     "outlet": "",
     "narration": "다낭이 '스마트 트래블 아시아 2026 베스트 인 트래블' 설문에서 두 부문 10위 안에 들었다. 해외 독자들이 뽑은 아시아 최고의 휴양지 6위다.",
-    "photo": "assets/photos/vietnam/n_PEO_6570_3563b8.webp"
+    "photo": "assets/photos/vietnam/PEO_3317.webp"
   },
   {
     "kind": "story",
@@ -132,7 +132,7 @@
     "summary": "베트남 관광 공식 웹사이트 vietnam.travel이 10월 36만 7050회 방문을 기록했다. 태국을 제치고 동남아시아 관광 웹사이트 순위 2위에 올랐다. 베트남 관광 마케팅의 새 이정표로 평가됐다",
     "outlet": "",
     "narration": "베트남 관광 공식 웹사이트 vietnam.travel이 10월 36만 7050회 방문을 기록했다. 태국을 제치고 동남아시아 관광 웹사이트 순위 2위에 올랐다.",
-    "photo": "assets/photos/vietnam/PEO_3322.webp"
+    "photo": "assets/photos/vietnam/n_PEO_6574_a57e72.webp"
   },
   {
     "kind": "section",
@@ -213,6 +213,15 @@
     "kind": "story",
     "n": 1,
     "total": 3,
+    "headline": "제주 교육여행객 14.3% 줄었다…'수학여행 성지'에 내년 걱정까지",
+    "summary": "올해 1~9월 제주를 찾은 교육여행객이 1년 전보다 14.3% 줄었다. 전체 관광객은 늘었지만 교육여행 시장만 거꾸로 움츠러들었다. 내년 수요를 걱정하는 목소리도 커지고 있다",
+    "outlet": "",
+    "narration": "올해 1~9월 제주를 찾은 교육여행객이 1년 전보다 14.3% 줄었다. 전체 관광객은 늘었지만 교육여행 시장만 거꾸로 움츠러들었다."
+  },
+  {
+    "kind": "story",
+    "n": 2,
+    "total": 3,
     "headline": "강정항 크루즈터미널, 외국인 상대 택시 호객·바가지 기승",
     "summary": "서귀포 강정항 크루즈터미널에서 외국인 관광객을 상대로 한 택시 호객과 바가지요금이 되풀이되고 있다. 일부 택시 운전자는 터미널 출구 근처에서 관광지 사진과 요금표, 외국어 안내판을 들고 '택시 투어'를 권한다. 제주관광 이미지를 흐린다는 지적이 나온다",
     "outlet": "",
@@ -220,7 +229,7 @@
   },
   {
     "kind": "story",
-    "n": 2,
+    "n": 3,
     "total": 3,
     "headline": "제주 초속 30m 강풍…항공기 64편 결항, 패널에 깔린 1명 병원행",
     "summary": "제주에 순간풍속 초속 30m가 넘는 강풍이 불어 항공기 64편이 결항했다. 제주시 이호일동에서는 바람에 날아온 패널에 1명이 깔려 병원으로 옮겨졌다. 한라산에는 대설주의보가 내려졌다",
@@ -228,21 +237,12 @@
     "narration": "제주에 순간풍속 초속 30m가 넘는 강풍이 불어 항공기 64편이 결항했다. 제주시 이호일동에서는 바람에 날아온 패널에 1명이 깔려 병원으로 옮겨졌다."
   },
   {
-    "kind": "story",
-    "n": 3,
-    "total": 3,
-    "headline": "회의가 곧 관광…ICC 제주에 AI 학회 3500명, 제주 MICE 넓어진다",
-    "summary": "지난 8월 제주국제컨벤션센터에 구글·알리바바·마이크로소프트 관계자와 AI 연구자 3500여 명이 모였다. 데이터마이닝·AI 국제학술대회 'ACM SIGKDD 2026'이 한국에서 처음 열렸다. 제주 MICE가 국제회의와 기업 행사로 외연을 넓히고 있다",
-    "outlet": "",
-    "narration": "지난 8월 제주국제컨벤션센터에 구글·알리바바·마이크로소프트 관계자와 AI 연구자 3500여 명이 모였다. 데이터마이닝·AI 국제학술대회 'ACM SIGKDD 2026'이 한국에서 처음 열렸다."
-  },
-  {
     "kind": "section",
     "name": "괌",
     "region": "guam",
     "count": 2,
     "narration": "괌 소식입니다.",
-    "photo": "assets/photos/guam/guam_govt_building.webp"
+    "photo": "assets/photos/guam/n_PEO_3437_8da181.webp"
   },
   {
     "kind": "story",
@@ -262,7 +262,7 @@
     "summary": "투어비스가 괌정부관광청과 겨울 괌 기획전을 열었다. 수능을 마친 수험생과 학부모를 겨냥한 테마형 프로모션이다. 연말과 겨울방학 가족 휴양 수요를 반영해 짰다",
     "outlet": "",
     "narration": "투어비스가 괌정부관광청과 겨울 괌 기획전을 열었다. 수능을 마친 수험생과 학부모를 겨냥한 테마형 프로모션이다.",
-    "photo": "assets/photos/guam/n_PEO_3345_970075.webp"
+    "photo": "assets/photos/guam/n_PEO_8238_be82f3.webp"
   },
   {
     "kind": "title",

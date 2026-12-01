@@ -7,12 +7,14 @@ kind: 해설
 title: 롯데관광개발, 400억 출자…제주 드림타워 해외 VIP 잡기
 source_name: ''
 source_url: ''
-summary: 롯데관광개발이 나인앤컴퍼니 인수 사모펀드에 400억 원을 출자한다. 제주 드림타워 복합리조트의 해외 카지노 VIP 고객을 끌어오기 위해서다. 카지노·호텔에 K뷰티 의료시설과 프리미엄 레저시설을 더해 체류형 관광을 만든다는 전략이다.
+summary: 롯데관광개발이 나인앤컴퍼니 인수 사모펀드에 400억 원을 출자한다. 제주 드림타워 복합리조트의 해외 카지노 VIP 고객을 끌어오기
+  위해서다. 카지노·호텔에 K뷰티 의료시설과 프리미엄 레저시설을 더해 체류형 관광을 만든다는 전략이다.
 sources:
 - https://www.mk.co.kr/news/business/12221990
-status: approved
+status: published
+published_id: c-3a87c0245a0325c51a0f37c33eec42400c493ba6
+published_on: '2026-12-01'
 ---
-
 제주 드림타워가 해외 VIP 손님을 겨냥해 판을 키운다.
 
 ## 무엇을
