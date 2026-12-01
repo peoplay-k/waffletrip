@@ -40,25 +40,29 @@
   - vietnam.vn: 12월 1일, 하노이시 국회 대표단은 "베트남 환승객 활용 - 하노이의 기회와 해결책"이라는 주제로 워크숍을 개최했습니다.
     https://www.vietnam.vn/ko/ha-noi-bien-loi-the-trung-chuyen-hang-khong-thanh-dong-luc-phat-trien-du-lich
 
+### 하노이는 환승객을 활용하여 관광 산업을 발전시키고 있습니다.
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 12월 1일 오전, 국회, 인민위원회, 하노이시 인민위원회 대표단은 "항공 운송의 이점을 활용하여 하노이 관광 개발 기회 확대"라는 주제로 학술 세미나를 개최했습니다.
+    https://www.vietnam.vn/ko/ha-noi-khai-thac-nguon-khach-qua-canh-de-phat-trien-du-lich
+  - vietnam.vn: 노이바이 국제공항을 통한 환승 흐름을 활용하는 것은 특화된 관광 상품 개발, 산업 연계 촉진, 그리고 수도권 서비스 경제의 추가 수익 창출을 위한 기회를 열어주고 있습니다.
+    https://www.vietnam.vn/ko/ha-noi-tim-du-dia-tang-truong-du-lich-tu-dong-khach-trung-chuyen-hang-khong
+
+### 풀만 푸꾸옥 비치 리조트, 국제회의의 최적화된 해변 마이스(MICE) 명소
+- 매체 2곳 · 뉴스트래블 · 뉴시스  ← 여러 곳이 썼다
+  - 뉴시스: 풀만 푸꾸옥 비치 리조트, 국제회의의 최적화된 해변 마이스(MICE) 명소
+    https://www.newsis.com/view/ALSX20261201_0000008401
+  - 뉴스트래블: [뉴스트래블=정국환 기자] 베트남 푸꾸옥이 2027년 아시아태평양경제협력체(APEC) 정상회의 개최를 앞두고 국제행사와 비즈니스 교류 거점으로 주목받는 가운데, 풀만 푸꾸옥 비치 리조트가 MICE 시장 공략에 나섰다. 푸꾸옥 남서부 바이쯔엉 해변에 자리한 이 리조트는 약 500㎡ 규모의
+    https://www.newstravel.co.kr/news/article.html?no=28304
+
 ### 베트남 푸꾸옥, 외래관광객 급증세…11월 기준 240만 명 전년동기比 51%↑
 - 매체 1곳 · 인사이드비나
   - 인사이드비나: 올 들어 베트남 남부의 대표적인 휴양섬 푸꾸옥을 찾는 외국인 관광객이 큰 폭의 증가세를 보이고 있다. 푸꾸옥을 관할하는 안장성(An Giang) 관광국에 따르면,
     https://www.insidevina.com/news/articleView.html?idxno=44636
 
-### 수도 하노이는 교통의 중심지이자 매력적인 여행지입니다.
+### 2026년 제6회 호치민 관광 주간에 호치민 시를 만나보세요.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 12월 1일 오전에 개최된 과학 세미나 "항공 운송의 이점 활용 - 하노이 관광 개발 기회 확대"는 여러 문제점을 명확히 하고 하노이를 국가 3대 관광 성장 거점 중 하나로 만드는 데 중요한 의견을 제시했습니다.
-    https://www.vietnam.vn/ko/thu-do-ha-noi-noi-ket-noi-va-diem-dung-chan-hap-dan
-
-### 2026년 다낭 호텔 접수원 경연대회에서 1등은 누가 차지했을까요?
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: VHO - 본 대회는 뛰어난 전문 기술과 경험을 갖춘 접수 직원들을 표창하는 기회인 동시에, 인적 자원의 질을 향상시키고 다낭을 전문적이고 친절한 관광지로 만드는 데 기여하는 자리입니다.
-    https://www.vietnam.vn/ko/ai-gianh-giai-nhat-hoi-thi-le-tan-khach-san-da-nang-2026
-
-### 풀만 푸꾸옥 비치 리조트, 국제회의의 최적화된 해변 마이스(MICE) 명소
-- 매체 1곳 · 뉴시스
-  - 뉴시스: 풀만 푸꾸옥 비치 리조트, 국제회의의 최적화된 해변 마이스(MICE) 명소
-    https://www.newsis.com/view/ALSX20261201_0000008401
+  - vietnam.vn: (단찌신문) - 음식 축제와 국제 마라톤부터 문화, 예술, 해변 관광 활동에 이르기까지, 호치민시 관광 주간 2026은 연말을 맞아 매력적인 경험들을 선사합니다.
+    https://www.vietnam.vn/ko/kham-pha-tphcm-qua-tuan-le-du-lich-lan-thu-6-nam-2026
 
 ## 라오스
 
@@ -134,17 +138,19 @@
   - 시사경제신문: [시사경제신문=김상복 기자] 경북문화관광공사(사장 김남일)는 일본 관광 소비 트렌드 변화에 맞춰 일본 스타와 경북 관광을 접목한 ‘팬투어리즘(Fan Tourism)’ 마케팅을 본격 추진하고 있다. 최근 일본에서는 자신이 좋아하는 인물이나 콘텐츠를 응원하는 ‘오시카츠(推し活, 최애 활동)
     https://www.sisanews.kr/news/articleView.html?idxno=127339
 
+### 경북문화관광공사, ‘팬투어리즘’ 공략…일본 팬덤을 경북 여행으로
+- 매체 2곳 · 경북매일 · 이로운넷  ← 여러 곳이 썼다
+  - 이로운넷: 이로운넷 = 김혜정 기자 일본의 팬덤 문화와 한국 여행을 결합한 새로운 관광 전략이 경북에서 본격화하고 있다. 유명 인물에 대한 팬들의 관심을 실제 여행으로 연결하고, 지역 음식과 문화 체험을 더해 관광객 유입 경로를 넓히는 방식이다.
+    https://www.eroun.net/news/articleView.html?idxno=97172
+  - 경북매일: 일본의 팬덤 문화와 미식 콘텐츠를 경북 관광에 접목한 새로운 관광마케팅이 주목받고 있다. 단순히 유명 관광지를 소개하는 방식에서 벗어나 일본 관광객이 좋아하는 스타와 음식 등 관심사를 여행 동기로 연결하는 이른바 ‘팬투어리즘(Fan Tourism)’이 경북 관광의 새로
+    https://www.kbmaeil.com/article/20261201500429
+
 ### 경북도, 일본 주요 여행사 관계자 초청 팸투어…일본 관광시장 공략
 - 매체 2곳 · NSP통신 · 경북도민일보  ← 여러 곳이 썼다
   - NSP통신: 경상북도는 한국관광공사와 함께 지난 29일부터 30일까지 1박 2일 일정으로 일본여행업협회(JATA) 해외여행추진위원회 방문단을 안동으로 초청해 팸투어를 진행했다. 이번 팸투어는 일본 여행업계 관계자들이 경북의 전통문화와 관광자원을 직접 체험하고 이를 경북 관광상품 개발로 연계하기 위해
     https://www.nspna.com/news/?mode=view&newsid=838444
   - 경북도민일보: 경북관광고사가 일본의 팬덤 문화와 미식 콘텐츠를 활용한 관광상품을 운영하며 일본 관광시장 공략에 나섰다. 1일경북문화관광공사에 따르면 일본 관광객의 여행 수요가
     https://www.hidomin.com/news/articleView.html?idxno=731834
-
-### 라쿠텐 트래블, 일본 숙소 조식 랭킹 발표
-- 매체 1곳 · 트래블데일리
-  - 트래블데일리: 라쿠텐 트래블이 2026년 일본 조식 인기 숙소 랭킹을 발표하고 대표 정기 프로모션인 4분기 슈퍼세일과 연계한 특가 숙소 및 예약 혜택을 선보인다. 이번 랭킹은 2025년 10월 6일부터 2026년 10월 5일까지 라쿠텐 트래블에 등록된 일본 전역의 숙소를 대상으로 실제 투숙객이 남긴 
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72872
 
 ## 태국
 
@@ -158,6 +164,11 @@
   - 머니투데이: 이번 프로모션 혜택은 골프텔 특별 할인, 골프장 왕복 픽업 차량 할인, 골프텔 사진 리뷰 추가 적립 등 세 가지로 구성됐다. 먼저 기획전에 포함된 방콕, 파타야, 치앙마이 지역 골프텔 상품은 최대 10%, 최대 12만 원까지 할인된 가격에 예약할 수 있다.
     https://www.mt.co.kr/industry/2026/12/01/2026120110015169477
 
+### 다낭, 방콕 직항편 운항 개시로 국제 연결성 확대
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 태국의 국영 항공사인 타이항공은 12월 1일 방콕-다낭 직항 노선을 공식 개설하여 매일 두 차례 왕복 항공편을 운항하며, 다낭과 태국을 연결하는 새로운 노선을 개설했을 뿐만 아니라 방콕을 경유하여 유럽과 호주 등 장거리 시장으로의 연결편을 제공하게 되었습니다.
+    https://www.vietnam.vn/ko/da-nang-khai-truong-duong-bay-thang-bangkok-mo-rong-ket-noi-quoc-te
+
 ### 타이항공이 23년 만에 방콕-다낭 노선을 재개합니다.
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: DNVN - 타이항공은 12월 1일 방콕-다낭 직항 노선을 재개하여 하루 2회 왕복 항공편을 운항하며, 방콕을 경유하여 다낭과 태국, 그리고 유럽과 호주 등 장거리 노선을 연결하는 새로운 노선을 개설했습니다.
@@ -167,11 +178,6 @@
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: 아코르 그룹의 한 임원은 푸꾸옥이 비용 효율성과 항공편 연결성을 고려할 때, 일반적으로 태국을 선택하는 관광객들을 끌어들일 수 있을 것이라고 말했다.
     https://www.vietnam.vn/ko/sep-accor-phu-quoc-sap-lay-het-khach-du-lich-cua-thai-lan
-
-### 태국은 베트남 관광 산업의 급속한 성장에 뒤처질 것을 우려하고 있다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 2026년 첫 10개월 동안 태국의 관광 산업은 2,540만 명의 해외 관광객을 맞이했으며, 베트남은 1,950만 명을 기록하여 불과 590만 명의 차이를 보였습니다.
-    https://www.vietnam.vn/ko/thai-lan-lo-hut-hoi-truoc-toc-do-tang-truong-cua-du-lich-viet-nam
 
 ## 대만
 
@@ -233,19 +239,19 @@
   - 국토일보: [국토일보 김정임 기자] 부산 동래구가 온천천 산책로에 해양생물과 바닷속 풍경을 소재로 한 빛 조형물을 설치하고 겨울축제를 개최한다. 동래구는 오는 18일부터 내년 2월 10일까지 '제4회 온천천 빛 축제'를 개최한다고 밝혔다.
     http://www.ikld.kr/news/articleView.html?idxno=345251
 
+### 보령시, 몽골 기업인 27명과 관광·경제 교류 논의
+- 매체 2곳 · 주간한국 · 투데이충남  ← 여러 곳이 썼다
+  - 주간한국: [대전충청본부 = 주간한국 임덕철 기자] 충남 보령시가 몽골 현지 기업인 단체(BNI) 방문단과 관광객 유치 및 경제 분야 교류 증진 방안을 논의했다. 1일 시청 중회의실에서 연 환영 간담회에는 몽골 기업인 등 27명이 자리했다.
+    https://weekly.hankooki.com/news/articleView.html?idxno=7196632
+  - 투데이충남: [보령] 홍순만 기자 = 보령시가 몽골 기업인들에게 지역 관광지를 소개하고, 몽골 관광객을 유치하는 방안을 논의했다. 양측은 관광을 비롯해 보령과 몽골의 경제 교
+    https://www.todaychungnam.net/news/articleView.html?idxno=481828
+
 ### 여수시, 섬 반값여행 연장과 섬섬여수페이 20% 할인 시행
 - 매체 2곳 · 로컬엠 · 지이코노미  ← 여러 곳이 썼다
   - 로컬엠: 전남광주 여수시는 관광객의 섬 여행 경비 50%를 환급하는 ‘전남광주 섬 반값여행’ 사업을 12월 15일까지 연장한다. 타 지역 거주 관광객이 여수시가 지정한 10개 섬을 방문해 사용한 경비의 50%를 모바일 여수사랑상품권으로 돌려받는 제도다.
     https://www.localm.kr/bbs/board.php?bo_table=news&wr_id=5273
   - 지이코노미: 지이코노미 김정훈 기자 | 여수시가 2026여수세계섬박람회에 보내준 시민들의 성원에 보답하고 연말 지역경제에 활력을 불어넣기 위해 지역화폐 특별할인과 섬 반값여행을 이어간다. 여수시에 따르면 오는 2일 오전 9시부터 카드형 여수사랑상품권인 섬섬여수페이의 충전할인 10%와 결제할인 10%
     https://www.geconomy.co.kr/news/article.html?no=326353
-
-### 여수 섬 여행 반값 오는 12월 15일까지 연장
-- 매체 2곳 · 광주in · 아시아투데이  ← 여러 곳이 썼다
-  - 광주in: 여수의 섬 여행객에게 여행 경비의 절반을 돌려주는 ‘전남광주 섬 반값여행’이 오는 12월 15일까지 연장된다. 섬 관광의 계절적 한계를 넘어 관광객 유입을 이어가고 지역 소비를 촉진하기 위한 조치다.
-    https://www.gwangjuin.com/news/articleView.html?idxno=269028
-  - 아시아투데이: 전남광주 여수시를 찾는 관광객들이 겨울철에도 여수의 섬을 부담 없이 즐길 수 있도록 ‘전남광주 섬 반값여행’ 여행 기간이 오는 15일까지 연장된다. 1일 여수시에 따르면 ‘전남광주 섬 반값여행’은 타 지역 거주 관광객이 여수시 지정 10개 섬을 여행하며 사용한 경비의.
-    https://www.asiatoday.co.kr/kn/view.php?key=20261201010000100
 
 ## 여행업계
 
@@ -500,12 +506,23 @@
 
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
+### [stage] 신세계百, 장 줄리앙 개인전 개최…가족 일상 담은 작품 70여점 전시
+- 매체 3곳 · 서울파이낸스 · 아시아경제 · 파이낸셜포스트
+  - 아시아경제: 신세계백화점이 세계적인 현대 미술 작가 장 줄리앙(Jean Jullien)의 개인전을 열고 고객들에게 색다른 문화·예술 경.
+    https://www.asiae.co.kr/article/2026113021362557555
+  - 파이낸셜포스트: 신세계백화점이 프랑스 현대미술 작가 장 줄리앙(Jean Jullien) 개인전 'LUGO'를 개최한다고 1일 밝혔다. 전시는 오는 3일부터 내년 1월5일까지 서울
+    https://www.financialpost.co.kr/news/articleView.html?idxno=304104
+  - 서울파이낸스: [서울파이낸스 박소다 기자] 신세계백화점은 3일부터 내년 1월 5일까지 서울 강남구 분더샵 청담 신세계갤러리에서 프랑스 현대미술 작가 장 줄리앙의 개인전 'LUG
+    https://www.seoulfn.com/news/articleView.html?idxno=644433
+
 ### [stage] 대구콘서트하우스, ‘김봄소리&BBC 필하모닉 오케스트라’ 개최
-- 매체 2곳 · 대구일보 · 연합뉴스
+- 매체 3곳 · 대구일보 · 시사뉴스 · 연합뉴스
   - 대구일보: 대구콘서트하우스는 2026 명연주시리즈의 마지막 무대로 오는 16일 오후 7시 30분 그랜드홀에서 바이올리니스트 김봄소리와 BBC 필하모닉 오케스트라의 공연을 선보인다. 세계 무대에서 활발히 활동하는 바이올리니스트 김봄소리와 핀란드 출신의 지휘자 욘 스토르고르스, 100년이 넘는 역사
     https://www.idaegu.com/news/articleView.html?idxno=667401
   - 연합뉴스: (대구=연합뉴스) 한무선 기자 = 대구콘서트하우스는 오는 16일 오후 7시 30분 그랜드홀에서 바이올리니스트 김봄소리와 BBC 필하모닉 오케스트. ..
     https://www.yna.co.kr/view/AKR20261201086900053
+  - 시사뉴스: [시사뉴스 하정수 기자] 대구콘서트하우스는 오는 12월 16일(수) 오후 7시 30분 그랜드홀에서 2026 명연주시리즈의 마지막 무대로 바이올리니스트 김봄소리와 BBC 필하모닉 오케스트라의 공연을 선보인다. 세계 무대에서 활발히 활동하는 바이올리니스트 김봄소리와 핀란드 출신의 지휘자 욘
+    https://www.sisa-news.com/news/article.html?no=280415
 
 ### [stage] 포켓몬 오케스트라, 4분 만에 6천석 매진…신작 테마 국내 첫 연주
 - 매체 2곳 · 국제뉴스 · 디스이즈게임
@@ -527,13 +544,6 @@
     https://www.webeconomy.co.kr/news/articleView.html?idxno=2398096
   - 모닝투데이: 
     http://www.morningtoday.co.kr/132956
-
-### [stage] 신세계百, 장 줄리앙 개인전 개최…가족 일상 담은 작품 70여점 전시
-- 매체 2곳 · 아시아경제 · 파이낸셜포스트
-  - 아시아경제: 신세계백화점이 세계적인 현대 미술 작가 장 줄리앙(Jean Jullien)의 개인전을 열고 고객들에게 색다른 문화·예술 경.
-    https://www.asiae.co.kr/article/2026113021362557555
-  - 파이낸셜포스트: 신세계백화점이 프랑스 현대미술 작가 장 줄리앙(Jean Jullien) 개인전 'LUGO'를 개최한다고 1일 밝혔다. 전시는 오는 3일부터 내년 1월5일까지 서울
-    https://www.financialpost.co.kr/news/articleView.html?idxno=304104
 
 ### [stage] 꿈의 오케스트라 ‘인천 서해’...연말 수놓는 성장의 선율
 - 매체 1곳 · 기호일보
@@ -638,64 +648,64 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## NAYEON “BOY” M/V
-- 채널 JYP Entertainment · 조회수 4,599,044회 · 5일 전
+- 채널 JYP Entertainment · 조회수 4,724,475회 · 5일 전
 - `@youtube QrxDetnioXA` · https://www.youtube.com/watch?v=QrxDetnioXA
 
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 722,089회 · 1일 전
+- 채널 tvN DRAMA · 조회수 757,979회 · 1일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
 ## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
-- 채널 tvN DRAMA · 조회수 655,167회 · 3일 전
+- 채널 tvN DRAMA · 조회수 662,780회 · 3일 전
 - `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
 
 ## 매진인데 빈자리 속출…시외버스 예매 확대 서명운동 시작 / KBS 2026.11.30.
-- 채널 KBS충북 · 조회수 563,595회 · 1일 전
+- 채널 KBS충북 · 조회수 654,148회 · 1일 전
 - `@youtube 2zs3fe41pXw` · https://www.youtube.com/watch?v=2zs3fe41pXw
 
+## 새 얼굴의 등장! 기다렸던 그 가족이 온다! [가족계획 시즌2] 메인 예고편
+- 채널 쿠팡플레이 Coupang Play · 조회수 427,757회 · 1일 전
+- `@youtube yuoliDipGJQ` · https://www.youtube.com/watch?v=yuoliDipGJQ
+
+## [68회 선공개] 김우빈, 버스 안에서 당황하게 만든 불편함의 연속↘ (ft. 대단한 사람)
+- 채널 SBS Entertainment · 조회수 388,627회 · 1일 전
+- `@youtube YOikwEdgAZ8` · https://www.youtube.com/watch?v=YOikwEdgAZ8
+
 ## [2026 BIGHIT MUSIC GLOBAL AUDITION] 🌟 Message From #CORTIS
-- 채널 HYBE LABELS · 조회수 300,349회 · 7일 전
+- 채널 HYBE LABELS · 조회수 301,514회 · 7일 전
 - `@youtube 7DEfcJ1kzGg` · https://www.youtube.com/watch?v=7DEfcJ1kzGg
 
 ## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 249,622회 · 2일 전
+- 채널 KBS Drama · 조회수 256,983회 · 2일 전
 - `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
 
 ## KIIRAS - OVER U | Dance Society | Performance | 4K
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 218,700회 · 3일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 230,809회 · 3일 전
 - `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
 
-## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 170,097회 · 3일 전
-- `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
+## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 176,489회 · 3일 전
+- `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
 
 ## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
-- 채널 MBCdrama · 조회수 167,869회 · 1일 전
+- 채널 MBCdrama · 조회수 171,350회 · 1일 전
 - `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
 
+## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 170,887회 · 3일 전
+- `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
+
 ## [가족관계증명서 91회 예고] ＂지후 씨 원래 이런 놈이었어?＂, MBC 261130 방송
-- 채널 MBCdrama · 조회수 164,815회 · 4일 전
+- 채널 MBCdrama · 조회수 165,792회 · 4일 전
 - `@youtube 2S7xxp88yqM` · https://www.youtube.com/watch?v=2S7xxp88yqM
 
 ## [66화 예고] 정말 내 친엄마라고? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 160,196회 · 6일 전
+- 채널 KBS Drama · 조회수 161,828회 · 6일 전
 - `@youtube k9bmhcoG0TM` · https://www.youtube.com/watch?v=k9bmhcoG0TM
 
-## [라이어 10회 예고] ＂민준호 안 죽였어요＂, MBC 261128 방송
-- 채널 MBCdrama · 조회수 147,458회 · 4일 전
-- `@youtube xEHJFQZexI0` · https://www.youtube.com/watch?v=xEHJFQZexI0
-
-## [Playlist] 힙합은 기세다. YG HIPHOP ARCHIVE | 1997-2026
-- 채널 YG ENTERTAINMENT · 조회수 144,462회 · 5일 전
-- `@youtube u33Nma8tW5A` · https://www.youtube.com/watch?v=u33Nma8tW5A
-
 ## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 142,817회 · 1일 전
+- 채널 KBS Drama · 조회수 148,111회 · 1일 전
 - `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
-
-## [가족관계증명서 89회 예고] ＂너희 엄마 죗값은 네가 치르는 게 맞아＂, MBC 261126 방송
-- 채널 MBCdrama · 조회수 138,944회 · 6일 전
-- `@youtube ZAMZVvbHTDI` · https://www.youtube.com/watch?v=ZAMZVvbHTDI
 
 
 
@@ -719,7 +729,6 @@ KBS1 <황신혜의 같이 삽시다> 싱글즈, 3040 산악회와 은빛 억새�
 ## KBS2 일일드라마 욕망의 덫 · 70회 — 12/02 19:50 방송
 - 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/yokmang
 - 보도자료 제목: [일일드라마 욕망의 덫] 12월 2일 예고편 / 19:50 방송
-- 유튜브 예고(공식 KBS Drama): `@youtube 7kmowznm0R8` — [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
 - 사진(자유 이용, 출연자 설정환): `![설정환 · 사진 NewsInStar · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/%EC%84%A4%EC%A0%95%ED%99%98_%EB%B0%B0%EC%9A%B0.jpg)`
 
 70회 은설은 정선의 자리를 되찾기 위해 해라의 빈틈을 노릴 증거를 모으고, 석진은 아버지가 남긴 수첩 속 흔적을 쫓는다. 그러던 중 해라는 영훈과 맞닥뜨린 국철 때문에 복잡한 감정에 휩싸이는데...
@@ -877,17 +886,6 @@ Copyright © SBS & SBSi. All rights reserved.
 EBS <왔다! 내 손주> ‘흥생흥사! 미국 흥부자 패밀리가 떴다!’는 오는 12월 3일 (목) 밤 9시 55분 EBS 1TV에서 방송되며, EBS 홈페이지에서 다시 볼 수 있다.
 *관련 사진은 EBS 기관 홈페이지(about.ebs.co.kr)-사이버홍보실-하이라이트, 해당 방송
 
-## MBC ? — 12/03 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37007
-- 보도자료 제목: 탐사기획 [스트레이트] ‘내란의 역습…법정에서 의회까지’
-
-* 방송 : 11월 29일(일) 저녁 8시 30분
-2024년 12월 3일 밤, 윤석열 정권의 친위쿠데타를 막아선 시민들의 함성이 국회 앞을 가득 채웠다. 그리고 2년. 내란 척결은 이루어졌을까. <스트레이트>는 지난 2년간 군·경 지휘부와 사법부, 정치권에서 벌어진 일들을 추적했고, 반성 대신 불복으로 향하는 현장을 들여다봤다.
-반성 없는 모습은 곳곳에서 확인된다. 계엄 해제안 가결 직전인 2024년 12월 4일 새벽, ‘여론조사꽃’ 건물에 진입한 특전사 병력을 지휘한 유선민 예비역 중령은 <스트레이트>가 단독 입수한 징계처분서에서 당시 “대가리를 깨서라도 막아라”라고 지시했다는 부하들의 증언이 확인됐다. 이후 진상 조사 과정에서는 부하들에게 증언을 번복하도록 압박하고 인사상 불이익까지 준 것으로 드러났다. 정직 1개월 징계를 받고 전역한 그는 현재 극우 성향 유튜브 등에 출연해 계엄에 동조한 군인은 ‘참군인’, 명령을 거부한 군인은 ‘소인배’라고 주장하고 있다.
-법정에서도 내란 가담자들에 대한 판단이 흔들리고 있다. 선관위 서버실을 장악한 고동희 전 정보사 계획처장을 비롯해, 내란중요임무종사 혐의로 1심 선고를 받은 군인 20명 가운데 절반이 무죄를 선고받았다. 재판부의 공통된 판단은 ‘국헌문란 목적에 대한 인식이 불충분하다’는 것이다. 이른바 ‘조희대 대법원’이 한덕수 전 총리의 계엄 전 국무회의 소집에 무죄 취지로 파기환송 한 이유 중 하나도 이와 같았다. 이런 법원 판단은 내란 관련 징계를 받은 군경 고위 간부들의 ‘불복’을 뒷받침 해주고 있다. <스트레이트>가 내란 관련 징계자 명단을 단독 입수해 분석한 결과, 징계받은 군·경 지휘관급 72명 중 징계에 승복한 사람은 곽종근 전 특전사령관 1명뿐이었다. 나머지 71명은 모두 불복했고, 징계를 받은 뒤 주요 보직으로 옮긴 사례도 확인됐다.
-정치권의 태도 역시 돌변했다. 계엄 직후 사과문을 냈던 국민의힘은 계엄이 곧 내란은 아니라는 입장을 고수하고 있고, 극우 성향 인사들을 잇따라 영입했다. <스트레이트>가 탄핵 반대 집회 및 성명 관련 보도 2만5천여 건과 6·3지방선거 출마자 명단을 전수 조사한 결과, 이른바 ‘윤어게인’ 전력이 있는 출마자는 162명이었다. 이 중 147명이 국민의힘 공천을 받았고, 절반을 넘긴 88명이 당선됐다.
-오늘 29일 일요일, 저녁 8시 30분 방송되는 MBC 탐사기획 <스트레이트>는 변명 뒤에 숨어 반격에 나선 내란 가담 세력을 추적하고, 사법부 신뢰도 등을 포함한 ‘내란 2년, 대국민 여론조사’ 결과도 함께 공개한다.
-
 ## SBS 특집 다큐 — 12/03 방송
 - 출처: SBS 보도자료(교양) · https://programs.sbs.co.kr/special/sbspr/board/65176?cmd=view&board_no=31325
 - 보도자료 제목: [SBS 특집 다큐] 국회 CCTV 최초 공개… SBS ‘그날’, 12·3 비상계엄 밤 계엄군 막아선 시민들의 증언
@@ -915,4 +913,4 @@ Copyright © SBS & SBSi. All rights reserved.
 무단 전재, 재배포 및 AI학습 이용 금지
 
 ---
-수집 실패: SBS 편성표: Expecting value: line 1 column 1 (char 0) / SBS 편성표: Expecting value: line 1 column 1 (char 0)
+수집 실패: SBS 편성표: Expecting value: line 1 column 1 (char 0) / SBS 편성표: Expecting value: line 1 column 1 (char 0) / MBC 목록: timed out

@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '서장훈의 이웃집 백만장자', 페이스트리로 연 매출 400억 최세호 편"
+title: EBS '서장훈의 이웃집 백만장자', 페이스트리로 연 매출 400억 최세호 편
 source_name: ''
 source_url: ''
-summary: EBS '서장훈의 이웃집 백만장자'가 페이스트리 브랜드 대표 최세호를 만난다. 18평 골목 빵집에서 전국 '45개 매장'으로 키웠다. 2일 밤 9시 55분 방송된다.
+summary: EBS '서장훈의 이웃집 백만장자'가 페이스트리 브랜드 대표 최세호를 만난다. 18평 골목 빵집에서 전국 '45개 매장'으로 키웠다.
+  2일 밤 9시 55분 방송된다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005692661
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005692661
+status: published
+published_id: c-cc825929660132d0f431263858ae45bc3318f65a
+published_on: '2026-12-02'
 ---
-
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 서장훈의 이웃집 백만장자
 > 방송 · 2026년 12월 2일(수) 밤 9시 55분

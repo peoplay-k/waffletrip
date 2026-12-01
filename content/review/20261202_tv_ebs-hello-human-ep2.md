@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS 다큐 '안녕, 휴먼' 2부, AI가 직접 쓴 '인간은 왜 저를 만든 거죠?'"
+title: EBS 다큐 '안녕, 휴먼' 2부, AI가 직접 쓴 '인간은 왜 저를 만든 거죠?'
 source_name: ''
 source_url: ''
-summary: EBS 다큐 '안녕, 휴먼' 2부가 2일 저녁 6시 50분 방송된다. 원고와 구성을 AI가 직접 썼다. 구텐베르크·다빈치 등 '네 명의 창조자'가 디지털로 복원돼 등장한다.
+summary: EBS 다큐 '안녕, 휴먼' 2부가 2일 저녁 6시 50분 방송된다. 원고와 구성을 AI가 직접 썼다. 구텐베르크·다빈치 등 '네
+  명의 창조자'가 디지털로 복원돼 등장한다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005689649
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005689649
+status: published
+published_id: c-7e34f3389fa98cbfda161cd7c86adda383c4a693
+published_on: '2026-12-02'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 안녕, 휴먼 | 회차 · 2부
 > 방송 · 2026년 12월 2일(수) 저녁 6시 50분
