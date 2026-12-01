@@ -113,10 +113,10 @@
   - 트래블데일리: ◆진에어, 국내선 제철코어 프로모션 및 할인 이벤트 진에어가 연말을 맞아 국내외로 떠나는 여행객을 위해 국내선 특가와 국제선 부가서비스 할인 혜택을 선보인다. 먼저 12월 13일까지 진행되는 ‘12월 제철코어 국내선 특집’은 ‘제철’과 ‘코어(Core)’의 합성어인 ‘제철코어’를 테마로
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72869
 
-### [오늘의 날씨] 전국 차차 흐려져…제주 늦은 오후부터 비
-- 매체 1곳 · 한국면세뉴스
-  - 한국면세뉴스: 수요일인 2일은 수도권과 강원도가 구름이 많다가 아침부터 차차 흐려지겠다. 그 밖의 지역은 가끔 구름이 많다가 밤부터 흐려지겠다.
-    http://www.kdfnews.com/news/articleView.html?idxno=191674
+### [오늘 날씨] 동해안 매우 건조…서울·제주 5~20mm 비, 일교차 15도 안팎
+- 매체 1곳 · 문화뉴스
+  - 문화뉴스: (더쎈뉴스 / The CEN News 이수현 기자) 오늘 동해안을 중심으로 건조특보가 이어지는 가운데 밤부터 전국 곳곳에 비가 내릴 전망이다.
+    https://www.mhns.co.kr/news/articleView.html?idxno=771309
 
 ## 일본
 
@@ -190,6 +190,11 @@
 
 ## 대만
 
+### 아이들 슈화, 대만 관광홍보대사 활약…현지 팬들 티켓팅 성공 응원
+- 매체 1곳 · 스포츠월드
+  - 스포츠월드: 그룹 아이들(i-dle)의 슈화가 팬들의 콘서트 티켓팅 성공을 기원하며 대만 타오위안의 이색 관광 명소를 알렸다. 2년 연속 타오위안 관광홍보대사로 활동 중인 슈화는 최근 타오위안시 관광여행국 공식 SNS를 통해 공개된 ‘슈슈투어’ 영상에서 여행 가이드로 변신했다.
+    https://www.sportsworldi.com/newsView/20261202503051
+
 ### 하나에어로, 대만 에버그린에 보잉 777X 치공구 공급
 - 매체 1곳 · 디일렉(THE ELEC)
   - 디일렉(THE ELEC): 하나에어로다이내믹스가 대만 에버그린항공우주와 첫 거래에 성공했다. 하나에어로다이내믹스는 대만의 항공기 수리·유지보수(MRO) 기업인 에버그린항공우주로부터 보잉의 차
@@ -211,13 +216,6 @@
     https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOV3JaZzFmVURwamdRMUNZX2VXWVZCR2FBc1JxNW4tQ000dFFoZUxrbEpLT0dVTFFUczFOZWkwTTQ4ZWxOWl9td1o0OHVCQ0lxRnIxVlM0YTc?oc=5
   - Focus Taiwan - CNA English News: Taiwan's two railway companies will provide extra train services during the upcoming five-day New Year holiday period to meet increased travel demand.
     https://focustaiwan.tw/society/202612010007
-
-### New Taipei-Delhi flights to unlock bilateral opportunities: Indian envoy
-- 매체 2곳 · Focus Taiwan - CNA English News · Taipei Times  ← 여러 곳이 썼다
-  - Focus Taiwan - CNA English News: The long-awaited resumption of direct flights between Taiwan and India is expected to deepen exchanges between the two economies and unlock opportunities across
-    https://focustaiwan.tw/politics/202611300014
-  - Taipei Times: 
-    https://www.taipeitimes.com/News/taiwan/archives/2026/12/01/2003868683
 
 ## 국내
 
@@ -252,19 +250,19 @@
   - 펜앤마이크: 부산관광공사는 서울관광재단이 운영하는 '글로벌하이킹메이트(Global Hiking Mate)'와 협력해 지난 7월 1일부터 10월 25일까지 부산 웰니스 관광 온라인 홍보를 진행했다고 30일 밝혔다. 글로벌하이킹메이트는 전 세계 32개국 크리에이터 100명으로 구성된 홍보단이다.
     https://www.pennmike.com/news/articleView.html?idxno=133115
 
+### 부산 불꽃·록 축제에 대선주조 5억원 보탠다
+- 매체 2곳 · 문화뉴스 · 연합뉴스  ← 여러 곳이 썼다
+  - 문화뉴스: [더쎈뉴스 / The CEN News] 대선주조가 부산불꽃축제와 부산국제록페스티벌 등 지역 축제에 5억원을 후원한다. 부산시는 2일 오후 5시 50분 시청에서 전재수 시장과 조우현 대선주조 사장 등이 참석한 가운데 후원금 전달식을 연다고 밝혔다.
+    https://www.mhns.co.kr/news/articleView.html?idxno=771315
+  - 연합뉴스: (부산=연합뉴스) 김선호 기자 = 부산시는 대선주조, 부산축제조직위원회와 2일 오후 시청 의전실에서 2026년 부산 지역축제 발전 후원금 전달식. ..
+    https://www.yna.co.kr/view/AKR20261202022900051
+
 ### 부산 동래구, ‘제4회 온천천 빛 축제’ 12월 18일 개막
 - 매체 2곳 · 국토일보 · 영남연합뉴스 / 연합환경뉴스  ← 여러 곳이 썼다
   - 영남연합뉴스 / 연합환경뉴스: [영남연합뉴스 / 연합환경뉴스 강창훈 기자] 부산 동래구는 오는 12월 18일부터 온천천에서 ‘제4회 온천천 빛 축제’를 개최한다고 밝혔다. 매년 방문객이 증가하
     https://www.ynyonhapnews.com/news/articleView.html?idxno=80096
   - 국토일보: [국토일보 김정임 기자] 부산 동래구가 온천천 산책로에 해양생물과 바닷속 풍경을 소재로 한 빛 조형물을 설치하고 겨울축제를 개최한다. 동래구는 오는 18일부터 내년 2월 10일까지 '제4회 온천천 빛 축제'를 개최한다고 밝혔다.
     http://www.ikld.kr/news/articleView.html?idxno=345251
-
-### 보령시, 몽골 기업인 27명과 관광·경제 교류 논의
-- 매체 2곳 · 주간한국 · 투데이충남  ← 여러 곳이 썼다
-  - 주간한국: [대전충청본부 = 주간한국 임덕철 기자] 충남 보령시가 몽골 현지 기업인 단체(BNI) 방문단과 관광객 유치 및 경제 분야 교류 증진 방안을 논의했다. 1일 시청 중회의실에서 연 환영 간담회에는 몽골 기업인 등 27명이 자리했다.
-    https://weekly.hankooki.com/news/articleView.html?idxno=7196632
-  - 투데이충남: [보령] 홍순만 기자 = 보령시가 몽골 기업인들에게 지역 관광지를 소개하고, 몽골 관광객을 유치하는 방안을 논의했다. 양측은 관광을 비롯해 보령과 몽골의 경제 교
-    https://www.todaychungnam.net/news/articleView.html?idxno=481828
 
 ## 여행업계
 
@@ -369,15 +367,30 @@
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
 
-- [2026-12-02·여행업계] 교원투어, 서동혁 신임 사업대표 선임…계열사 간 시너지 강화
+- [2026-12-02·여행업계] “환불해달라고도 하시고”…마운자로 열풍에 속타는 여행사들
+  일본 마운자로 원정 구매 열풍의 불똥이 여행업계로 튀고 있다. 의약품 구매를 목적으로 한 일본 여행 수요가 늘었지만, 현지 호텔의 의약품 수령 거부를 이유로 여행 상품 환불을 요구하거나 패키지여행 중 개별 행동을 요청하는 사례도 나타나고 있다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500851
+- ✅ [2026-12-02·여행업계] 교원투어, 서동혁 신임 사업대표 선임…계열사 간 시너지 강화
   교원투어가 서동혁 신임 사업대표 체제에 돌입한다. 교원라이프와의 사업 시너지를 확대하는 동시에 여행사업 경쟁력 강화에 속도를 낼 전망이다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500862
 - [2026-12-02·여행업계] 누가 어디서 돈 쓰나... 관광객 소비 동선 분석 확대
   한국관광공사가 관광객의 소비와 이동 특성을 세분화해 지역별 유치 전략 수립을 지원한다. 의료관광객의 지역별 소비 특성을 분석한 데 이어, 내년에는 관광객 유형과
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500838
+- [2026-12-02·여행업계] 한국인 발길 늘어난 스페인…2027년엔 소도시로 넓힌다
+  스페인이 2027년 개기일식과 산티아고 순례길 성년을 앞세워 한국 시장 확대에 나선다. 대도시와 여름 성수기에 몰린 관광 수요를 내륙과 북부, 비수기로 넓히고 지출 규모가 큰 한국 여행객을 핵심 고객으로 삼는다는 전략이다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500850
 - [2026-12-02·국내] 관광협회중앙회, 내년 국내여행 활성화에 힘 싣는다
   한국관광협회중앙회가 내년 국내여행 수요 확대와 관광취약계층 지원, 관광공제사업 활성화에 나선다. 한국관광협회중앙회는 11월 26일 한국프레스센터에서 2026년도 제
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500858
+- [2026-12-02·여행업계] ‘진짜 한국인처럼 살아보기’…김해에서 시작하는 체류형 한류 여행
+  관광·MICE 전문 벤처기업 케이브릿지인터내셔널이 12월부터 경남 김해한옥체험관에서 외국인 대상 체류형 한류 체험 프로그램 ‘진짜 한국인처럼 살아보기(KEV·K-Culture Education Village)’를 정기 운영한다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500857
+- [2026-12-02·여행업계] 서울시관광협회, 회원사 경영 안정부터 신규 관광상품 개발까지 지원
+  서울시관광협회가 내년 회원사의 경영 안정과 권익 보호에 힘을 싣는다. 국내외 관광 네트워크 확대를 통해 회원사의 사업 기회 창출도 지원한다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500853
+- [2026-12-02·일본] 겨울 문턱에도 굿샷! 가고시마는 지금 골프 천국
+  일본 규슈 남단 가고시마의 골프장에서 뜻밖의 풍경을 만났다. 앞서 라운딩하는 골퍼 4명은 모두 나이 지긋한 어르신들이었다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500765
 - ✅ [2026-12-01·여행업계] 중국, 한국 등 49개국 무비자 2028년 말까지 연장
   중국이 한국을 포함한 49개국에 대한 일방향 무비자 정책을 2028년 12월 31일까지 연장한다. 올해 말 만료를 한 달 앞두고 나온 결정이다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500861
@@ -423,7 +436,7 @@
 - [2026-11-30·여행업계] 업무 지시 불이행, 회사가 할 수 있는 대처법은?
   상사의 업무 지시를 반복적으로 거부하거나 정당한 이유 없이 업무를 수행하지 않는 근로자로 인해 어려움을 겪는 기업이 있다. 이러한 행동이 지속되면 다른 직원들의 업무 부담이 늘고 조직 질서에도 영향을 미칠 수 있다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500773
-- [2026-11-30·여행업계] 융프라우철도, 쉴트호른반 주식 공개매수…과반 지분 확보 추진
+- ✅ [2026-11-30·여행업계] 융프라우철도, 쉴트호른반 주식 공개매수…과반 지분 확보 추진
   스위스 융프라우철도(Jungfraubahn Holding AG)가 쉴트호른 케이블카 운영사 쉴트호른반(Schilthornbahn AG)의 과반 지분 확보에 나섰다. 융프라우철도는 11월 24일 쉴트호른반 주식을 주당 1,800스위스프랑에 공개매수한다고 발표했다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500848
 - [2026-11-27·여행업계] AI 키우는 국내 OTA 자회사…운영 책임자 영입 배경은? [주간 여행산업 동향]
@@ -504,20 +517,6 @@
 - [2026-11-23·여행업계] [기자수첩] 검색창 밖의 만남
   11월 12~15일 일산 킨텍스에서 열린 ‘트래블쇼 2026 시즌2’에서 일본 고치현 관계자와 이야기를 나누는 사이 몇몇 관람객이 부스로 다가왔다. 고치는 아직 한국 직항편이 없어 한국 여행객에게는 낯선 지역이다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500741
-- [2026-11-23·여행업계] 한류 30년, 소비를 넘어 공감과 창조의 허브로
-  1992년 아시아의 작은 문화적 물결로 시작된 '한류(Hallyu)'가 어느덧 30년의 성장을 거쳐 전 세계인의 일상을 채우는 거대한 글로벌 무브먼트로 자리 잡았다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500737
-- ✅ [2026-11-23·일본] 부관훼리 타고 규슈로, 겨울에도 파크골프
-  부관훼리가 겨울철 일본 규슈 파크골프 패키지를 출시하고 여행사와 함께 판매에 나선다. 한파와 구장 휴장으로 국내 라운딩이 어려워지는 시기에 맞춰 50~70대 시니어와 파크골프 동호회·단체를 겨냥했다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500769
-- [2026-11-23·여행업계] 바다 건너온 문화가 만든 진먼의 풍경
-  중국 푸젠성 연안에 자리한 진먼(금문도)은 오래전부터 해상 교통과 무역의 거점이었다. 특히 19세기 중반 이후 생계를 위해 싱가포르와 필리핀, 인도네시아 등 동남아시아로 떠나는 주민들이 늘었다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500767
-- ✅ [2026-11-23·태국] 푸껫, 운항은 그대로인데 여객 35% 줄어 탑승률 50%
-  인천-푸껫 노선의 9월 평균 탑승률이 전월 대비 26.6%p 하락했다. 한국교통연구원의 9월 항공통계 자료에 따르면, 대한항공과 아시아나항공이 운항하는 인천-푸껫 노선의 평균 탑승률은 8월 77.2%에서 9월 50.6%로 내렸다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500766
-- [2026-11-22·여행업계] 취항 1년 만에 LA까지 가는 항공사…마일리지 적립도 시작 [주간 여행 산업 동향]
-  https://news.google.com/rss/articles/CBMickFVX3lxTE1vOERKT05yRGNwUWdidEozOC0wV1ZWWm9HSk1oY0FteGZmTzUtQXpLME9tMXpsdHlrbjBCd0RWOVRpZTBUdzU4SUdsbDhTUWxJNEZyVUNrN3Z3Nkk1SnAzQXRGZkM0TTdnYl9mSFgtS2pPdw?oc=5
 
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
@@ -538,6 +537,13 @@
     https://www.yna.co.kr/view/AKR20261201086900053
   - 시사뉴스: [시사뉴스 하정수 기자] 대구콘서트하우스는 오는 12월 16일(수) 오후 7시 30분 그랜드홀에서 2026 명연주시리즈의 마지막 무대로 바이올리니스트 김봄소리와 BBC 필하모닉 오케스트라의 공연을 선보인다. 세계 무대에서 활발히 활동하는 바이올리니스트 김봄소리와 핀란드 출신의 지휘자 욘
     https://www.sisa-news.com/news/article.html?no=280415
+
+### [stage] 포켓몬코리아, 포켓몬 30주년 기념 오케스트라 공연 성료
+- 매체 2곳 · 게임뷰 · 엑스포츠뉴스
+  - 게임뷰: 포켓몬코리아(대표 임재범, 이하 포켓몬코리아)는 포켓몬 30주년 기념 오케스트라 공연 ‘Pokémon The Orchestra: 꿈과 모험, 그리고 만남의 기적’
+    https://www.gamevu.co.kr/news/articleView.html?idxno=62699
+  - 엑스포츠뉴스: (엑스포츠뉴스 이정범 기자) 포켓몬 30년의 음악을 담은 오케스트라 공연이 약 6,000명의 관객에게 특별한 연말연시 음악 선물을 선사했다. 11월 30일 포켓몬코리아와 플래직은 포켓몬 30주년 기념 오케스트라 공연 '포켓몬 디 오케스트라(Pokémon The Orchestra): 꿈과
+    https://www.xportsnews.com/article/2224879
 
 ### [stage] 포켓몬 오케스트라, 4분 만에 6천석 매진…신작 테마 국내 첫 연주
 - 매체 2곳 · 국제뉴스 · 디스이즈게임
@@ -579,11 +585,6 @@
 - 매체 1곳 · 문화뉴스
   - 문화뉴스: (더쎈뉴스 / The CEN News) 허성호 기자 경산시립박물관은 지난 11월 30일 오후 2시 ‘복슬복슬, 시간을 건너 -삽살개의 오랜 이야기-’를 주제로 한 2026 경산시립박물관 특별기획전 개막식을 열고 시민들에게 전시의 본격적인 시작을 알렸다.
     https://www.mhns.co.kr/news/articleView.html?idxno=771251
-
-### [stage] 김포아트홀, 발레 '호두까기 인형' 특별무대 오른다
-- 매체 1곳 · 경기신문
-  - 경기신문: 크리스마스 시즌의 대명사로 불리는 발레가 현대적인 감각을 입고 김포 관객들을 찾아온다. 김포문화재단은 오는 24일부터 25일 양일간 김포아트홀에서 크리스마스 특별기획공연 발레 '호두까기 인형'을 무대에 올린다고 밝혔다.
-    https://www.kgnews.co.kr/news/article.html?no=922036
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 37개 확인, 사진 줄 0개)
@@ -669,64 +670,79 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## NAYEON “BOY” M/V
-- 채널 JYP Entertainment · 조회수 4,741,985회 · 5일 전
+- 채널 JYP Entertainment · 조회수 4,745,406회 · 5일 전
 - `@youtube QrxDetnioXA` · https://www.youtube.com/watch?v=QrxDetnioXA
+  NAYEON “BOY” M/V 🖥️ Listen [NA-sty] 🖥️ http://nayeon.lnk.to/NAsty TWICE Official Shop: https://TWICE.lnk.to/Shop TWICE Official YouTube: http://www.youtube.com/c/TWICE TWICE Official Facebook: http://www.facebook.com/JYPETWICE TWICE Official X(Twitter): http://www.twitter.com/JYPETWICE TWICE Official TikTok : https://www.tiktok.com/@twice_tiktok_official TWICE Official Instagram: http://www.instagram.com/TWICETAGRAM TWICE Official Homepage: http://TWICE.jype.com TWICE Official FANS: https://jypf
 
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 759,097회 · 1일 전
+- 채널 tvN DRAMA · 조회수 759,589회 · 1일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
+  티빙에서 스트리밍 : https://tving.onelink.me/xHqC/ii9qteps "무전은 다시 시작될 거예요" 시그널, 그 두 번째 이야기 tvN 〈두번째 시그널〉 12/7 [월] 밤 10시 첫 방송 #tvN #두번째시그널 #SignalPart2 #즐거움엔20tvN #스트리밍은TVING #티빙에서스트리밍
 
 ## 매진인데 빈자리 속출…시외버스 예매 확대 서명운동 시작 / KBS 2026.11.30.
-- 채널 KBS충북 · 조회수 663,838회 · 1일 전
+- 채널 KBS충북 · 조회수 668,074회 · 1일 전
 - `@youtube 2zs3fe41pXw` · https://www.youtube.com/watch?v=2zs3fe41pXw
+  [앵커] 빈 좌석이 있지만 승객을 태우지 않는 시외버스가 있습니다. 괴산에서 증평을 거쳐 서울로 가는 노선인데요. 지역별로 좌석을 할당하면서 이 같은 일이 반복되고 있습니다. 함영구 기자입니다. [리포트] 서울로 향하는 시외버스가 터미널로 들어옵니다. 하나둘 승객이 탑승하고 버스가 출발 준비를 합니다. 그런데, 30분 전까지 매진이었던 버스 좌석은 절반 정도가 비어 있습니다. ["(자리가 많이 비어서 올라가나요?) 네 그런 경우 있고요. 한 50% 정도 보시면 될 거 같아요."] 괴산을 출발해 증평을 거쳐 서울로 향하는 이 버스 노선의 경우, 전체 좌석 28석 가운데 24석이 괴산에 우선 배정되면서 경유지에서는 빈자리여도 예매할 수 없는 것입니다. [육미숙/증평군 증평읍 : "인터넷으로도 안돼서 증평 터미널로 예약을 하려고 해도 안되고, 그래서 청주로 나가고 그러는데..."] 빈 좌석 운행에 버스회사 수익은 감소하고 있습니다. [시외버스업체 관계자 : "좌석 공유를 안 하게 되면 수
 
 ## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
-- 채널 tvN DRAMA · 조회수 663,090회 · 3일 전
+- 채널 tvN DRAMA · 조회수 663,207회 · 3일 전
 - `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
-
-## 새 얼굴의 등장! 기다렸던 그 가족이 온다! [가족계획 시즌2] 메인 예고편
-- 채널 쿠팡플레이 Coupang Play · 조회수 434,648회 · 1일 전
-- `@youtube yuoliDipGJQ` · https://www.youtube.com/watch?v=yuoliDipGJQ
+  티빙에서 스트리밍 : https://tving.onelink.me/xHqC/30a78d6f 밀정이 된 경성 최고의 소매치기와 조선총독부의 엘리트 통역관이 적의 심장부에서 마주하며 벌어지는 100일간의 첩보 로맨스 tvN 20주년 특별기획 〈100일의 거짓말〉 11/29 [일] 밤 9:10 최종화 | tvN #100일의거짓말 #100DaysofDeception #tvN #20주년특별기획 #김유정 #박진영 #김현주 #이무생 #진선규 #즐거움엔20tvN #스트리밍은TVING #티빙에서스트리밍
 
 ## [68회 선공개] 김우빈, 버스 안에서 당황하게 만든 불편함의 연속↘ (ft. 대단한 사람)
-- 채널 SBS Entertainment · 조회수 391,115회 · 1일 전
+- 채널 SBS Entertainment · 조회수 392,586회 · 1일 전
 - `@youtube YOikwEdgAZ8` · https://www.youtube.com/watch?v=YOikwEdgAZ8
+  예 능 | 틈만 나면, 68회 본방송 | 12월 1일 화요일 밤 9시 #틈만나면 #김우빈 #유연석 Copyright ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지
 
 ## [2026 BIGHIT MUSIC GLOBAL AUDITION] 🌟 Message From #CORTIS
-- 채널 HYBE LABELS · 조회수 301,689회 · 7일 전
+- 채널 HYBE LABELS · 조회수 301,746회 · 7일 전
 - `@youtube 7DEfcJ1kzGg` · https://www.youtube.com/watch?v=7DEfcJ1kzGg
+  [2026 BIGHIT MUSIC GLOBAL AUDITION] 🌟 Message From #CORTIS It's finally time to show your infinite potential. 📍 Application Period: Sep 14 – Dec 5, 2026 📍 Eligibility: Males born in 2008 or later 📍 Category: Show us who you are in any category of your choice – even just a single photo is enough to apply! 📍 Online Audition: Apply now 📍 On-site Audition: We’re coming to meet you! - Upcoming cities: Taipei, Seoul Become the star of BIGHIT MUSIC's next chapter right now. 🔗 www.bighitaudition.com #BI
 
 ## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 257,470회 · 2일 전
+- 채널 KBS Drama · 조회수 257,581회 · 2일 전
 - `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
+  한결(윤하빈)은 갑자기 친부모에게 가겠다며 고집을 피우기 시작하고, 규림(안희연)은 이대로 보낼 수 없다며 완강하게 막아선다. 그런 두 사람을 마음 아프게 지켜보던 무진(하석진)은 현범(양대혁)을 직접 만나러 가는데... 한편, 희나(정보민)의 상태를 알게 된 규오(배윤규)는 다시 한번 희나를 찾아간다. Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wav
 
 ## KIIRAS - OVER U | Dance Society | Performance | 4K
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 232,379회 · 3일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 233,007회 · 3일 전
 - `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
+  KIIRAS - OVER U | 키라스 | Dance Society | 댄스 소사이어티 | Performance | 4K #키라스#KIIRAS#OVER_U#댄스소사이어티#DanceSociety#New1theKOriginal#1theK#원더케이#원더케이오리지널 K-POP Wonderland, 1theK K-POP의 모든 즐거움이 여기에, 다양한 원더케이 오리지널 컨텐츠를 만나보세요! K-POP Wonderland, 1theK All the joys of K-pop here! 1theK has a wide variety of Original Content ▶1theK YouTube https://www.youtube.com/1theK ▶1theK Originals YouTube https://www.youtube.com/1theKOriginals ▶1theK Live YouTube https://www.youtube.com/@1theKLive ▶1theK Instagram https:/
 
 ## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 176,596회 · 3일 전
+- 채널 KBS Drama · 조회수 176,645회 · 3일 전
 - `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
+  [6화 예고] 연개소문 대장군은 어디 있는가? Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [문무] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/munmu/ ＃이현욱 ＃장혁 ＃문무 600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마 문무, Sword & Silence 이현욱, 장혁, 김강우, 박성웅, 정웅인 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
 ## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
-- 채널 MBCdrama · 조회수 171,637회 · 1일 전
+- 채널 MBCdrama · 조회수 171,727회 · 1일 전
 - `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
+  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
 
 ## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 170,983회 · 3일 전
+- 채널 KBS Drama · 조회수 170,997회 · 3일 전
 - `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
+  해정(최우정)은 노골적으로 한결(윤하빈)에게 접근해 오고, 그 때문에 한결이 불안해하자 무진(하석진)은 한결을 안심시키는 한편, 석중(류승수)을 비롯한 규림 가족들에게 규림과의 결혼을 허락해 달라고 한다. 무진이 왜 그랬는지 알 것 같은 규림(안희연)은 무진의 청혼을 고맙게 받아들이지만, 설렘과 기쁨도 잠시, 규림에게 걸려온 한 통의 전화가 그녀의 마음을 헤집어 놓는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://
 
 ## [가족관계증명서 91회 예고] ＂지후 씨 원래 이런 놈이었어?＂, MBC 261130 방송
-- 채널 MBCdrama · 조회수 165,848회 · 4일 전
+- 채널 MBCdrama · 조회수 165,752회 · 4일 전
 - `@youtube 2S7xxp88yqM` · https://www.youtube.com/watch?v=2S7xxp88yqM
+  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
 
 ## [66화 예고] 정말 내 친엄마라고? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 161,914회 · 6일 전
+- 채널 KBS Drama · 조회수 161,948회 · 6일 전
 - `@youtube k9bmhcoG0TM` · https://www.youtube.com/watch?v=k9bmhcoG0TM
+  [66화 예고] 정말 내 친엄마라고? Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [욕망의 덫] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/yokmang/pc/index.html ＃장서희 ＃전혜원 ＃욕망의덫 살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극 욕망의 덫, A Trap Called Desire 장서희, 전혜원, 설정환, 주새벽, 윤해영, 유태웅 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
 ## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 148,390회 · 1일 전
+- 채널 KBS Drama · 조회수 148,497회 · 1일 전
 - `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
+  은설은 마침내 정선과 서로를 알아본 뒤 미란에게 선전포고를 하고, 미란은 국철을 청마에 끌어들여 맞불을 놓는다. 한편 은설이 건넨 사진 한 장에 정선의 오랜 기억이 깨어나는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [욕망의 덫] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/yokmang/pc/index.html ＃장서희 ＃전혜원 ＃욕망의덫 살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극 욕망의 덫, A Trap Called Desire 장서희, 전혜원, 설정환, 주새벽, 윤해영, 유태웅 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.
+
+## [라이어 10회 예고] ＂민준호 안 죽였어요＂, MBC 261128 방송
+- 채널 MBCdrama · 조회수 147,795회 · 4일 전
+- `@youtube xEHJFQZexI0` · https://www.youtube.com/watch?v=xEHJFQZexI0
+  #라이어 #유연석 #서현진 ★★★More clips are available★★★ iMBC https://program.imbc.com/ThePerfectLie ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
 
 
 
@@ -750,7 +766,6 @@ KBS1 <황신혜의 같이 삽시다> 싱글즈, 3040 산악회와 은빛 억새�
 ## KBS2 일일드라마 욕망의 덫 · 70회 — 12/02 19:50 방송
 - 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/yokmang
 - 보도자료 제목: [일일드라마 욕망의 덫] 12월 2일 예고편 / 19:50 방송
-- 유튜브 예고(공식 KBS Drama): `@youtube 7kmowznm0R8` — [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
 - 사진(자유 이용, 출연자 설정환): `![설정환 · 사진 NewsInStar · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/%EC%84%A4%EC%A0%95%ED%99%98_%EB%B0%B0%EC%9A%B0.jpg)`
 
 70회 은설은 정선의 자리를 되찾기 위해 해라의 빈틈을 노릴 증거를 모으고, 석진은 아버지가 남긴 수첩 속 흔적을 쫓는다. 그러던 중 해라는 영훈과 맞닥뜨린 국철 때문에 복잡한 감정에 휩싸이는데...
@@ -878,6 +893,17 @@ Copyright © SBS & SBSi. All rights reserved.
 EBS <왔다! 내 손주> ‘흥생흥사! 미국 흥부자 패밀리가 떴다!’는 오는 12월 3일 (목) 밤 9시 55분 EBS 1TV에서 방송되며, EBS 홈페이지에서 다시 볼 수 있다.
 *관련 사진은 EBS 기관 홈페이지(about.ebs.co.kr)-사이버홍보실-하이라이트, 해당 방송
 
+## MBC ? — 12/03 방송
+- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37007
+- 보도자료 제목: 탐사기획 [스트레이트] ‘내란의 역습…법정에서 의회까지’
+
+* 방송 : 11월 29일(일) 저녁 8시 30분
+2024년 12월 3일 밤, 윤석열 정권의 친위쿠데타를 막아선 시민들의 함성이 국회 앞을 가득 채웠다. 그리고 2년. 내란 척결은 이루어졌을까. <스트레이트>는 지난 2년간 군·경 지휘부와 사법부, 정치권에서 벌어진 일들을 추적했고, 반성 대신 불복으로 향하는 현장을 들여다봤다.
+반성 없는 모습은 곳곳에서 확인된다. 계엄 해제안 가결 직전인 2024년 12월 4일 새벽, ‘여론조사꽃’ 건물에 진입한 특전사 병력을 지휘한 유선민 예비역 중령은 <스트레이트>가 단독 입수한 징계처분서에서 당시 “대가리를 깨서라도 막아라”라고 지시했다는 부하들의 증언이 확인됐다. 이후 진상 조사 과정에서는 부하들에게 증언을 번복하도록 압박하고 인사상 불이익까지 준 것으로 드러났다. 정직 1개월 징계를 받고 전역한 그는 현재 극우 성향 유튜브 등에 출연해 계엄에 동조한 군인은 ‘참군인’, 명령을 거부한 군인은 ‘소인배’라고 주장하고 있다.
+법정에서도 내란 가담자들에 대한 판단이 흔들리고 있다. 선관위 서버실을 장악한 고동희 전 정보사 계획처장을 비롯해, 내란중요임무종사 혐의로 1심 선고를 받은 군인 20명 가운데 절반이 무죄를 선고받았다. 재판부의 공통된 판단은 ‘국헌문란 목적에 대한 인식이 불충분하다’는 것이다. 이른바 ‘조희대 대법원’이 한덕수 전 총리의 계엄 전 국무회의 소집에 무죄 취지로 파기환송 한 이유 중 하나도 이와 같았다. 이런 법원 판단은 내란 관련 징계를 받은 군경 고위 간부들의 ‘불복’을 뒷받침 해주고 있다. <스트레이트>가 내란 관련 징계자 명단을 단독 입수해 분석한 결과, 징계받은 군·경 지휘관급 72명 중 징계에 승복한 사람은 곽종근 전 특전사령관 1명뿐이었다. 나머지 71명은 모두 불복했고, 징계를 받은 뒤 주요 보직으로 옮긴 사례도 확인됐다.
+정치권의 태도 역시 돌변했다. 계엄 직후 사과문을 냈던 국민의힘은 계엄이 곧 내란은 아니라는 입장을 고수하고 있고, 극우 성향 인사들을 잇따라 영입했다. <스트레이트>가 탄핵 반대 집회 및 성명 관련 보도 2만5천여 건과 6·3지방선거 출마자 명단을 전수 조사한 결과, 이른바 ‘윤어게인’ 전력이 있는 출마자는 162명이었다. 이 중 147명이 국민의힘 공천을 받았고, 절반을 넘긴 88명이 당선됐다.
+오늘 29일 일요일, 저녁 8시 30분 방송되는 MBC 탐사기획 <스트레이트>는 변명 뒤에 숨어 반격에 나선 내란 가담 세력을 추적하고, 사법부 신뢰도 등을 포함한 ‘내란 2년, 대국민 여론조사’ 결과도 함께 공개한다.
+
 ## SBS 특집 다큐 — 12/03 방송
 - 출처: SBS 보도자료(교양) · https://programs.sbs.co.kr/special/sbspr/board/65176?cmd=view&board_no=31325
 - 보도자료 제목: [SBS 특집 다큐] 국회 CCTV 최초 공개… SBS ‘그날’, 12·3 비상계엄 밤 계엄군 막아선 시민들의 증언
@@ -905,4 +931,4 @@ Copyright © SBS & SBSi. All rights reserved.
 무단 전재, 재배포 및 AI학습 이용 금지
 
 ---
-수집 실패: SBS 편성표: Expecting value: line 1 column 1 (char 0) / SBS 편성표: Expecting value: line 1 column 1 (char 0) / MBC 목록: timed out
+수집 실패: SBS 편성표: Expecting value: line 1 column 1 (char 0) / SBS 편성표: Expecting value: line 1 column 1 (char 0)

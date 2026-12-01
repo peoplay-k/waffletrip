@@ -572,16 +572,18 @@
     },
     {
       "date": "2026-12-02",
-      "collected": 3532,
-      "published": 327,
-      "ours": 23,
+      "collected": 3517,
+      "published": 365,
+      "ours": 30,
       "failed_sources": [
         "guam_pdn",
         "guam_post",
+        "kota_nst",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
-        "thailand_bangkokpost_travel"
+        "thailand_bangkokpost_travel",
+        "weather"
       ]
     }
   ]

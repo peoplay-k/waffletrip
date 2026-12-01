@@ -8,12 +8,14 @@ kind: 해설
 title: SBS '영재발굴단 더 사이언티스트' 첫 방송…IQ 152 백승인·3세 멘사 이은우
 source_name: ''
 source_url: ''
-summary: SBS '영재발굴단 더 사이언티스트'가 2일 밤 10시 20분 첫 방송된다. IQ 152의 백승인과 3세에 멘사에 가입한 천문학 영재 이은우가 나온다. 미미미누와 미미가 영재들을 만난다.
+summary: SBS '영재발굴단 더 사이언티스트'가 2일 밤 10시 20분 첫 방송된다. IQ 152의 백승인과 3세에 멘사에 가입한 천문학 영재
+  이은우가 나온다. 미미미누와 미미가 영재들을 만난다.
 sources:
 - https://programs.sbs.co.kr/special/sbspr/board/65176?cmd=view&board_no=31321
-status: approved
+status: published
+published_id: c-be7faa2c9e404bb995fa93a29d64164b05853f11
+published_on: '2026-12-02'
 ---
-
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 영재발굴단 더 사이언티스트 | 회차 · 1회
 > 방송 · 2026년 12월 2일(수) 밤 10시 20분
