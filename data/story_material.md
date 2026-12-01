@@ -10,6 +10,11 @@
   - 트래블데일리: 괌정부관광청은 연말 성수기 및 겨울방학 시즌을 맞아 대한항공 및 국내 주요 여행사 10곳과 함께 겨울철 괌 여행 수요 확대를 위한 공동 프로모션을 진행한다. 이번 프로모션은 참여 여행사들의 모객을 지원하고 인천–괌 노선 활성화를 도모하기 위해 마련됐다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72834
 
+### 최미나수·프니엘·인탁·휴닝바히에 뭉쳤다…'여행하기 딱 좋은 괌' 첫 방송
+- 매체 1곳 · SBS Biz
+  - SBS Biz: 방송인 최미나수와 비투비 프니엘, 피원하모니 인탁, 케플러 휴닝바히에가 괌에서 특별한 여행을 떠납니다. 이들 네 사람은 오는 27일 SBS NEX에서 첫 방송되는 여행 리얼리티 예능 '여행하기 딱 좋은 괌'에 출연해 괌의 다양한 매력을 소개합니다.
+    https://biz.sbs.co.kr/article/20000348880
+
 ## 하와이
 
 ### 훌라·라이브 음악·아크로바틱을 한 무대에서.. '태양의 서커스 아우아나'가 하와이 여행 일정에 오르는 이유
@@ -47,6 +52,15 @@
 
 ## 베트남
 
+### 항공 교통의 이점을 활용하여 하노이 관광 산업을 발전시키겠습니다.
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 12월 1일 오전, 국회, 인민위원회, 하노이시 인민위원회 대표단은 "항공 운송의 이점을 활용하여 하노이 관광 개발 기회 확대"라는 주제로 학술 세미나를 개최했습니다.
+    https://www.vietnam.vn/ko/phat-huy-loi-the-trung-chuyen-hang-khong-nham-phat-trien-du-lich-ha-noi
+  - vietnam.vn: 12월 1일 오전, 하노이에서 국회, 인민위원회, 하노이시 인민위원회 대표단은 "항공 운송의 이점을 활용하여 하노이 관광 개발 기회 확대"라는 주제로 학술 세미나를 개최했습니다.
+    https://www.vietnam.vn/ko/ha-noi-phat-huy-loi-the-trung-chuyen-hang-khong-mo-rong-co-hoi-phat-trien
+  - vietnam.vn: 12월 1일, 하노이시 국회 대표단은 "베트남 환승객 활용 - 하노이의 기회와 해결책"이라는 주제로 워크숍을 개최했습니다.
+    https://www.vietnam.vn/ko/ha-noi-bien-loi-the-trung-chuyen-hang-khong-thanh-dong-luc-phat-trien-du-lich
+
 ### 하노이시는 5개 도시철도 노선에 184조 VND를 투자할 계획입니다.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
   - vietnam.vn: 하노이시는 개발 투자에 자원을 우선적으로 투입하여 5개 도시철도 노선에 184조 VND를 배정했습니다.
@@ -54,25 +68,20 @@
   - vietnam.vn: 하노이시는 5개 도시철도 노선 투자에 필요한 총 자본금 184조 1000억 동 중 최대 121조 7000억 동을 2027년에 채권 발행을 통해 조달할 계획이며, 이를 위해 중기 공공투자 계획을 조정하여 핵심 사업에 자원을 우선적으로 투입할 예정이다.
     https://www.vietnam.vn/ko/ha-noi-du-kien-phat-hanh-121-700-ty-dong-trai-phieu-dau-tu-5-tuyen-duong-sat-do-thi
 
-### 투오이 트레 신문사는 다낭의 브랜드를 세계적으로 알리기 위한 커뮤니케이션 전략에 관한 세미나를 개최했습니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 12월 2일 오전 7시, 다낭시 문화체육관광국과 투오이 트레 신문사가 공동으로 주최하는 '다낭 브랜드의 글로벌 포지셔닝을 위한 커뮤니케이션 전략 워크숍'이 다낭시에서 개최됩니다.
-    https://www.vietnam.vn/ko/bao-tuoi-tre-to-chuc-hoi-thao-chien-luoc-truyen-thong-dinh-vi-thuong-hieu-da-nang-tren-toan-cau
+### 베트남 푸꾸옥, 외래관광객 급증세…11월 기준 240만 명 전년동기比 51%↑
+- 매체 1곳 · 인사이드비나
+  - 인사이드비나: 올 들어 베트남 남부의 대표적인 휴양섬 푸꾸옥을 찾는 외국인 관광객이 큰 폭의 증가세를 보이고 있다. 푸꾸옥을 관할하는 안장성(An Giang) 관광국에 따르면,
+    https://www.insidevina.com/news/articleView.html?idxno=44636
 
-### 다낭시는 2026년 우수 관광 가이드 경연대회를 개최할 예정입니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 문화체육관광부는 "2026년 다낭시 우수 관광 가이드 경연대회" 규정을 발표했습니다. 본 대회는 2026년 12월 31일까지 유효한 가이드 자격증을 소지하고 현재 다낭시에서 활동 중인 국내외 관광 가이드라면 누구나 참가할 수 있습니다.
-    https://www.vietnam.vn/ko/da-nang-to-chuc-hoi-thi-huong-dan-vien-du-lich-gioi-nam-2026
+### 풀만 푸꾸옥 비치 리조트, 국제회의의 최적화된 해변 마이스(MICE) 명소
+- 매체 1곳 · 뉴시스
+  - 뉴시스: 풀만 푸꾸옥 비치 리조트, 국제회의의 최적화된 해변 마이스(MICE) 명소
+    https://www.newsis.com/view/ALSX20261201_0000008401
 
-### 서양 관광객들은 하노이에서 라오까이까지 8시간 기차 여행을 체험하기 위해 450만 VND를 지출합니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: (단찌신문) - 영국-캐나다인 부부가 최근 하노이에서 라오까이까지 야간 열차 여행을 즐겼다. 이들은 약 450만 VND의 비용으로 미니 호텔 객실과 같은 편의시설을 갖춘 더블 침대 객실을 선택했다.
-    https://www.vietnam.vn/ko/khach-tay-chi-4-5-trieu-trai-nghiem-8-tieng-tren-chuyen-tau-ha-noi-lao-cai
-
-### 푸꾸옥 특별경제구역을 국제 관광 및 서비스 성장의 중심지로 지정합니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 안장성은 국제 국경 관문 및 섬들과의 연결성을 강화하는 데 유리한 입지를 활용하고, 푸꾸옥 경제특구를 국제 관광 및 서비스 성장의 중심지로 육성해야 합니다.
-    https://www.vietnam.vn/ko/xac-dinh-dac-khu-phu-quoc-la-cuc-tang-truong-ve-du-lich-dich-vu-quoc-te
+### 푸꾸옥 리조트 부동산, APEC 이후 과제 직면
+- 매체 1곳 · 베트남 교민잡지 ! 씬짜오 베트남
+  - 베트남 교민잡지 ! 씬짜오 베트남: 2027년 APEC 개최가 푸꾸옥(Phú Quốc) 부동산 시장에 활력을 불어넣을 것으로 기대되지만, 전문가들은 행사 종료 후 유동성 문제와 운영 효율성에 대한 우려도 제기하고 있다. 현재 푸꾸옥에는 총 321개 투자 프로젝트가 진행 중이며, 2027~2030년 사이 고급 객실 약…
+    https://chaovietnam.co.kr/196021/
 
 ## 라오스
 
@@ -81,7 +90,19 @@
   - 경충일보: 사진:1일 충북 괴산군이 라오스 라오 플라자 호텔에서 라오스 노동사회복지부와 외국인 계절근로자 도입 업무협약을 맺었다. 사진은 송인헌 괴산군수가 협약장에.
     https://www.kcilbo.com/articles/2026120137348
 
+### 문화체육관광부는 라오스의 제51회 국경일을 진심으로 축하합니다 - 국제협력부
+- 매체 1곳 · Vietnam.vn
+  - Vietnam.vn: 
+    https://news.google.com/rss/articles/CBMirAFBVV95cUxNSk5KU2JNNExDVGJxRWtLU1h2SDByVVFhb3ZCRnMtUUxDLU1DNHdoNVJKSmo5Skd5VVZZQndFU3hTbmVDRU1iaWhpU0c5eGtFM1oxUDJocUVjRWdvZTNSTEJiNWhYYjdkLV8zWkVBYmZHM19jU3prLXlVeXRLbnVBZ1RjR2ZZYkZPUm44MHVRMmtJd1luUUtjaWx0WG81dzdpUzJWd0NxZDJnV1M1?oc=5
+
 ## 제주
+
+### 진에어, 제주행 항공권 2만원대 특가…국제선 부가서비스도 할인
+- 매체 2곳 · 여행레저신문 · 인더뉴스  ← 여러 곳이 썼다
+  - 인더뉴스: 인더뉴스 김용운 기자ㅣ진에어가 연말 여행객을 대상으로 제주행 항공권을 2만원대부터 판매하는 국내선 특가 행사를 진행합니다. 국제선 이용객에게는 사전 좌석 지정과 수하물, 기내식 등 부가서비스 할인 쿠폰을 제공합니다.
+    https://www.inthenews.co.kr/news/article.html?no=95263
+  - 여행레저신문: 진에어 국내선 특가가 12월 13일까지 진행된다. 청주발 제주행은 편도 총액 2만9400원부터이며 무료 위탁수하물 15kg이 포함된다.
+    https://thetravelnews.co.kr/2026/12/jinair-december-domestic-flight-sale/
 
 ### 제주관광공사, 중국총영사관과 건전한 관광문화 확산 나선다
 - 매체 2곳 · 시사의창 · 제주의소리  ← 여러 곳이 썼다
@@ -90,27 +111,33 @@
   - 제주의소리: 제주관광공사와 주제주중국총영사관이 제주관광 활성화와 안전하고 질서 있는 관광환경 조성을 위해 손을 맞잡았다. 제주관광공사(사장 문성종)는 27일 주제주중국총영사관을 방문해 진건군(陳建軍) 총영사와 환담을 갖고, 제주와 중국 간 관광 교류 확대 및 상호 협력 방안을 논의했다.
     https://www.jejusori.net/news/articleView.html?idxno=508787
 
+### 제주 녹차밭, 해무 짙은 삼천포대교… 2026 관광공모전 사진부문 시상
+- 매체 1곳 · 한국일보
+  - 한국일보: 한국관광공사는 2026 대한민국 관광공모전 사진 부문 시상식을 개최하고, 디지털카메라·드론·스마트폰 부문 등 총 96점을 선정했다. 대상은 오설록의 봄이 수상했으며, 수상작은 서울과 부산에서 전시된다.
+    https://www.hankookilbo.com/news/article/A2026120111110004628
+
+### 제주4.3 일반재판 피해자 1800명 달해
+- 매체 1곳 · 제주일보
+  - 제주일보: 제주4·3사건에서 일반재판 피해자는 약 1800명으로 집계됐다. 제주4·3도민연대(대표 양동윤)는 1일 제주시 아스타호텔에서 4·3 일반재판 피해자 실태조사 보고회를 열었다.
+    http://www.jejunews.com/news/articleView.html?idxno=2229181
+
 ### [사설] 제주도민 항공 이동권 보장, 정부는 ‘나 몰라라’
 - 매체 1곳 · 제주일보
   - 제주일보: 정부가 제주도민의 항공 이동권 보장과 항공료 운임 지원을 담은 제주특별법 개정안에 반대 입장을 표명, 국회 통과가 사실상 어렵게 됐다. 본보 보도(1일자 1면)에 따르면 더불어민주당 문대림(제주시갑)·김성범(서귀포시) 의원이 발의한 제주특별법 개정안이 최근 국회 행정안전위원회 법안심사소
     http://www.jejunews.com/news/articleView.html?idxno=2229174
 
-### 2035 탄소중립 목표 뒷받침하는 평범한 제주도민들의 힘
-- 매체 1곳 · 제주의소리
-  - 제주의소리: 혹독한 무더위, 때를 가리지 않는 소나기, 사계절을 무색케 하는 날씨 등 여러 형태로 나타나는 기후변화는, 이제 기후위기라는 개념으로 자리매김하며 현실로 다가왔다. 남쪽 끝 제주섬은 대한민국에서 기후위기를 가장 먼저 맞이하는 장소인 동시에, ‘2035 탄소중립’의 목표를 가장 먼저 실현
-    https://www.jejusori.net/news/articleView.html?idxno=508814
-
-### ‘호텔 문 닫는데’ 제주 숙박업소 첫 8000곳 돌파
-- 매체 1곳 · 제주의소리
-  - 제주의소리: 내국인 관광객 감소 흐름 속에서도 농어촌민박이 늘면서 제주지역 숙박업소가 사상 처음 8000개소를 넘어섰다. 객실도 역대 최다를 기록하며 8만실에 근접했다.
-    https://www.jejusori.net/news/articleView.html?idxno=508839
-
-### 제주 제2공항 찬성단체 “예정지 주민 여론수렴 가산점 줘야”
-- 매체 1곳 · 제주의소리
-  - 제주의소리: 제주 제2공항 범도민 추진위원회(이하 추진위)는 1일 오전 제주도의회 도민카페에서 기자회견을 열고 그동안 반대해 왔던 제2공항 갈등조정협의회에 적극 대응해 나가겠다고 주장했다. 그러면서 도민 여론 수렴 시 예정지인 성산읍 주민들에 대한 가산점이 필수라고 주장했다.
-    https://www.jejusori.net/news/articleView.html?idxno=508831
-
 ## 일본
+
+### 경북문화관광공사, 일본 관광객 유치 다변화…팬덤·미식 콘텐츠 활용
+- 매체 4곳 · 경북일보 · 뉴스핌 · 신아일보 · 쿠키뉴스  ← 여러 곳이 썼다
+  - 신아일보: 경북문화관광공사가 관광명소 중심의 기존 홍보 방식에서 벗어나 일본 관광객의 취향과 관심사를 반영한 체험형 관광상품으로 해외 관광시장 공략에 나섰다. 공사는 일본에서
+    https://www.shinailbo.co.kr/news/articleView.html?idxno=5089883
+  - 경북일보: 경북문화관광공사가 단순 명소 관람 위주의 기존 단체 관광에서 벗어나 일본의 팬덤 문화와 미식을 결합한 ‘콘텐츠 투어리즘’으로 외래 관광객 유치 전략을 대전환한다. 자신이 좋아하는 스타나 콘텐츠를 응원하는 일본의 ‘오시카츠(최애 활동)’ 소비 트렌드를 여행 상품으로 정교하게 설계해 경북을
+    https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092799
+  - 뉴스핌: [경북종합=뉴스핌] 남효선 기자 = 경북문화관광공사(공사)가 일본에서 확산 중인 '오시카츠(推し活, 최애 활동)' 문화를 관광과 연결한 '팬투어리즘(Fan Tourism)' 마케팅에 속도를 내고 있다. 좋아하는 스타를 따라 여행지를 고르는 일본 관광객의 소비 성향을 겨
+    https://www.newspim.com/news/view/20261201001330
+  - 쿠키뉴스: 
+    https://www.kukinews.com/article/view/kuk202612010120
 
 ### 2027년 설 연휴 해외여행 예약 1위는 일본 32.6%…모두투어, 조기 예약 프로모션
 - 매체 3곳 · TTL뉴스 · 뉴스인사이드 · 한국면세뉴스  ← 여러 곳이 썼다
@@ -142,12 +169,17 @@
   - 디스커버리뉴스(DISCOVERYNEWS): [디스커버리뉴스=정기환 기자] 내년 2월 설 연휴 기간 해외여행 예약 데이터 분석 결과, 일본·동남아·중국 등 비행시간이 짧은 근거리 지역이 전체 예약의 약 78%를 차지하며 강세를 보이는 것으로 나타났다. 모두투어는 2027년 설 연휴를 앞두고 자사 예약 데이터 분석 결과와 연휴 기간
     https://www.discoverynews.kr/news/articleView.html?idxno=1108221
 
-### 경북문화관광공사, 콘텐츠 중심 관광마케팅으로 일본시장 공략
-- 매체 1곳 · 프레시안
-  - 프레시안: 일본 스타·한국 음식 전문가 칼럼니스트 동행 상품 운영. ..
-    https://www.pressian.com/pages/articles/2026120117155662571
-
 ## 태국
+
+### 몽키트래블, 연말 태국 골프여행 골프텔과 픽업 차량 할인혜택
+- 매체 1곳 · 머니투데이
+  - 머니투데이: 이번 프로모션 혜택은 골프텔 특별 할인, 골프장 왕복 픽업 차량 할인, 골프텔 사진 리뷰 추가 적립 등 세 가지로 구성됐다. 먼저 기획전에 포함된 방콕, 파타야, 치앙마이 지역 골프텔 상품은 최대 10%, 최대 12만 원까지 할인된 가격에 예약할 수 있다.
+    https://www.mt.co.kr/industry/2026/12/01/2026120110015169477
+
+### 타이항공이 23년 만에 방콕-다낭 노선을 재개합니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: DNVN - 타이항공은 12월 1일 방콕-다낭 직항 노선을 재개하여 하루 2회 왕복 항공편을 운항하며, 방콕을 경유하여 다낭과 태국, 그리고 유럽과 호주 등 장거리 노선을 연결하는 새로운 노선을 개설했습니다.
+    https://www.vietnam.vn/ko/thai-airways-mo-lai-duong-bay-bangkok-da-nang-sau-23-nam
 
 ### 아코르 CEO, "푸꾸옥이 태국의 모든 관광객을 빼앗아 갈 것"이라고 밝혀.
 - 매체 1곳 · vietnam.vn
@@ -163,16 +195,6 @@
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: 베트남 관광 마케팅이 새로운 이정표를 세웠습니다. 웹사이트 vietnam.travel이 2026년 10월 367,050회 방문을 기록하며 태국을 제치고 동남아시아 2위에 올랐습니다.
     https://www.vietnam.vn/ko/viet-nam-vuot-thai-lan-tren-bang-xep-hang-website-du-lich
-
-### 파타야는 국제 불꽃놀이 축제로 눈부시게 빛납니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: (HTV) - 2026 파타야 국제 불꽃놀이 축제가 11월 27일과 28일 태국에서 개최됩니다. 일본, 핀란드, 말레이시아, 이탈리아, 필리핀 팀이 참가하는 이번 축제에서는 화려한 불꽃놀이와 함께 해변에서 펼쳐지는 문화 공연 및 다양한 엔터테인먼트 프로그램이 진행될 예정입니다.
-    https://www.vietnam.vn/ko/pattaya-ruc-sang-voi-le-hoi-phao-hoa-quoc-te
-
-### 태국은 베트남 관광 산업의 급속한 성장에 뒤처질 것을 우려하고 있다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 2026년 첫 10개월 동안 태국의 관광 산업은 2,540만 명의 해외 관광객을 맞이했으며, 베트남은 1,950만 명을 기록하여 불과 590만 명의 차이를 보였습니다.
-    https://www.vietnam.vn/ko/thai-lan-lo-hut-hoi-truoc-toc-do-tang-truong-cua-du-lich-viet-nam
 
 ## 대만
 
@@ -199,12 +221,12 @@
 ### 가오슝여행 야경부터 아침 산책까지! 용호탑야경, 가오슝야시장(베이징오리·옥수수·편의점) & 85빌딩 풍경 | 김군의 여행스케치
 - 매체 1곳 · 뷰타임즈
   - 뷰타임즈: 
-    https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tbHQtRGJlN3UxYkFfaDVwcG9UVHR1Y0RwLXd1cGQ3TlVodzZCdjJubWZYc3oxOGx0MDE0SGNZRTRYZVlJbDE4RnNfUWQtcE1keG1wSXJ1d3RCNlnSAWBBVV95cUxQNU95elpDRFVnTGs0VF9SUjlOcHRVYVNWQUFrb1hTekFhaklXMkljbVFZaEhONy00bUJWU24xZHl0dlhmcjJYNExfU2dhM3lncjAtVVpiVVVnUWQxM21TUWk?oc=5
+    https://view.mk.co.kr/trip-food/article/303170/
 
 ## 국내
 
 ### [축제] 양평빙송어축제
-- 매체 8곳 · 국토일보 · 남해안신문 · 뉴스1 · 뉴시스 · 스페셜타임스 · 영남연합뉴스 / 연합환경뉴스 · 투어코리아 · 한스경제  ← 여러 곳이 썼다
+- 매체 9곳 · 국토일보 · 남해안신문 · 뉴스1 · 뉴시스 · 스페셜타임스 · 영남연합뉴스 / 연합환경뉴스 · 제천단양뉴스 · 투어코리아 · 한스경제  ← 여러 곳이 썼다
   - 스페셜타임스: 양평빙송어축제가 2026년 12월 5일 ~ 2027년 3월 7일 봉상2리 일원에서 열린다. 행사장 주소는 경기도 양평군 곱다니길 55-2 봉상2리 일원이다.
     https://www.specialtimes.co.kr/news/articleView.html?idxno=491351
   - 뉴스1: 
@@ -275,12 +297,12 @@
 - 매체 4곳 · 브레이크뉴스 · 여행레저신문 · 핀포인트뉴스 · 한스경제  ← 여러 곳이 썼다
   - 핀포인트뉴스: 여행·여가 플랫폼 여기어때가 이순신 장군을 소재로 한 겨울 브랜드 캠페인과 함께 무료 크루즈 여행 이벤트를 진행한다. 여기어때는 겨울 여행 성수기를 맞아 배우 김윤석이 출연한 브랜드 캠페인 영상을 공개하고 지중해·북미·동남아 등 3개 권역의 크루즈 여행권을 증정하는 프로모션을 진행한다고
     https://www.pinpointnews.co.kr/news/articleView.html?idxno=509857
-  - 여행레저신문: 
-    https://news.google.com/rss/articles/CBMiekFVX3lxTE5oQW56aWxjZkVTcjNlWi1NdzJBazhSbm1tNlFxcDNpb2NwTDR3RFRDNUtSdlROME94Vjg2YkpTNU1NempYWFZFY2tuNXhxb190bHRxT3N6Z1dYaC1yZFZySXJCTXRBVFhVMjd6UWVsa0pITGROS3FSTWJB?oc=5
-  - 브레이크뉴스: 
-    https://news.google.com/rss/articles/CBMiQkFVX3lxTE1TR1RrTTllVWFoTjFrdTlWUjk5X29sVFZYZDNZbXZYMFRjcHJQY3M4OFFrWl9OQWFhemJhY0NIajVjdw?oc=5
-  - 한스경제: 
-    https://news.google.com/rss/articles/CBMia0FVX3lxTE1GRzV3VHpHcTBzejEyZk11aWxmT3BCb2VZRXFOYkNQNW9QNUhKSFN0Q01Da1JRWmVtNXVJUl9HbUtsRVRlMFdzaWJQZno3T25pUlRlR00xTWRlTlJPTEFoQWVNdUxZYWZ2YXNn0gFvQVVfeXFMUFFXclNjbU96cFVVa0xsakZDRTVXRmZoY2ZOTldneUxkNGhlUDU4dGYwWU1mMVlJN3JKYjEzYzEtYURYTmQ5clRMNjBIY2kwRk4zWWlQUWhBYnZsUVJSbzdZWjltZ1ZuZDZOQXVrRzFv?oc=5
+  - 여행레저신문: 여기어때 무료 크루즈 여행 이벤트가 2027년 1월 7일까지 진행된다. 지중해, 북미, 동남아 중 원하는 여행지를 선택해 매일 응모할 수 있다.
+    https://thetravelnews.co.kr/2026/12/yeogi-free-cruise-winter-campaign/
+  - 브레이크뉴스: 여행·여가 플랫폼 여기어때가 겨울 브랜드 캠페인 영상을 공개하고, 3대륙 크루즈 무료 여행 기회를 주는 이벤트를 진행한다고 1일 밝혔다. 이번 겨울 캠
+    http://breaknews.com/1255603
+  - 한스경제: | 서울=한스경제 김진영 기자 | 여기어때가 겨울 성수기를 맞아 브랜드 캠페인 영상을 공개하고 3대륙 무료 크루즈 여행 프로모션을 진행한다고 1일 밝혔다. 이번 겨울 브랜드 캠페인은 ‘이순신 장군’을 소재로 삼았다.
+    http://www.hansbiz.co.kr/news/articleView.html?idxno=888872
 
 ### [르포] 압록강변 가림막·호텔 예약중단…'김정은 방중설'에 단둥 촉각(종합)
 - 매체 3곳 · MBC 뉴스 · 세계일보 · 연합뉴스  ← 여러 곳이 썼다
@@ -302,32 +324,14 @@
   - 호텔앤레스토랑: 한국관광공사는 지난달 27일, 최근 4개년(2022.7.~2026.6.) 외국인 카드결제 데이터 전수 분석을 토대로 방한관광객을 ▲한류 ▲의료 ▲럭셔리 ▲일반관광객 등 네 가지 유형으로 나누고, 유형별 소비 여정 및 재방문 특성 분석 결과를 발표했다.
     https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22613
 
-### 특징주, 덕산하이메탈-우주항공산업(누리호/인공위성 등) 테마 상승세에 5.6% ↑
-- 매체 2곳 · 매일경제 · 매일경제 마켓  ← 여러 곳이 썼다
-  - 매일경제 마켓: 26일 우주항공산업(누리호/인공위성 ...
-    https://stock.mk.co.kr/news/view/1206278
-  - 매일경제: 01일 우주항공산업(누리호/인공위성 등) 테마가 전일 대비 3.25% 상승하면서 강세를 보이는 가운데 관련주로 주목받고 있는 비츠로테크(042370)가 전일 대비 1.86% 상승하며 급등하고 있다. 비츠로테크는 전력산업용 차단기, 개폐기 및 플라즈마 제조업체로 알려져 있다.
-    https://www.mk.co.kr/news/stock/12222395
-  - 매일경제 마켓: 
-    https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YcHNJZGVrcGRyQjR0eVQ0ckZHTHpLSTZBSUgwTUdKNkQ4ZV9yNEdab3o3RG1keG5uMldyOWZqc0FvWjFPakt2XzFEUl8za1FnYmc?oc=5
-
 ### 한국관광공사, 대한민국 관광공모전 사진 수상작 전시
 - 매체 3곳 · 뉴스트래블 · 에너지경제신문 · 연합뉴스  ← 여러 곳이 썼다
   - 뉴스트래블: [뉴스트래블=손현미 기자] 전국 각지의 관광지를 새로운 시선으로 담아낸 사진 작품 96점이 서울과 부산에서 관람객을 만난다. 한국관광공사는 1일 서울 중구 하이커 그라운드에서 ‘2026 대한민국 관광공모전(사진 부문)’ 시상식을 열고, 26일까지 수상작 전시회를 진행한다.
     https://www.newstravel.co.kr/news/article.html?no=28303
-  - 연합뉴스: 
-    https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aS29jUXVfZ2NiTGNyRFBNRENfYV9pSEtsbmJVZDFWd0pwalF6Y2NFOWtHOUQxU0xya3h4bzV2NjhucDZ4bGJRMmM0Y2hGaU9NT09SVTVaeFdzNU3SAWBBVV95cUxOWFpRbWdVS01zRjF4Tk9yY0V3VFBLQWU3TU9mSTludWM4NXk4dXU1ZkVhLVY0NDhFV0dXSEhuZzZCWHRLeUotS0NjS1R6RC1kUDJSazVtd1R0MktPNHI2Z1o?oc=5
-  - 에너지경제신문: 
-    https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aRXgzSmM4eFNGSkFES1hFaENPM1pxaVBEUkVFVWxmYmx5ajI2bzlnc0ZMZFo5bDhndGF3UkM3TDZWRW1DQURlSV9qZzUtZVVobTNrMUdxOXBjV3M3UUk1dlNB?oc=5
-
-### 신라 이어 신세계도 소송…인천공항 2000억대 위약금 공방
-- 매체 3곳 · 서울파이낸스 · 아시아투데이 · 자본시장뉴스  ← 여러 곳이 썼다
-  - 아시아투데이: 신라면세점에 이어 신세계면세점도 인천국제공항공사를 상대로 1000억원대 부당이득반환 청구 소송을 제기했다. 두 업체의 위약금 반환 청구액은 총 2000억원을 넘어섰다.
-    https://www.asiatoday.co.kr/kn/view.php?key=20261130010011808
-  - 자본시장뉴스: 
-    https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XaGJ5OHFTWjZJS0E2bWlTejdMUnZ3eDlBVzRxNTV5QW1EOWhYcEdJZnZoeTdBUEhJMXhtMXR0YmxZX2pRZ005eHBDaGxPclR0OF9KODhwdHFOY0VUdm4xUkoyb0JHazg?oc=5
-  - 서울파이낸스: 
-    https://news.google.com/rss/articles/CBMiakFVX3lxTE1maE1vTkpKQmtlRlhxaGw2WnVPYlBGZGV3Qmw5UTJyNXhNd2I4amw4UlJkbGlUZ2VoUE1tY3daRDNMRWVQZmo4MDE0QlQ1N1pHUFR3Zl9RQ3RfeF9Qb0ltZllFY2tQOHJhNUE?oc=5
+  - 연합뉴스: (서울=연합뉴스) 이상서 기자 = 한국관광공사는 1일 서울 중구 하이커 그라운드에서 '2026 대한민국 관광공모전' 시상식을 열고, 오는 26일. ..
+    https://www.yna.co.kr/view/AKR20261201044300030
+  - 에너지경제신문: 한국관광공사는 1일 서울 중구 하이커 그라운드에서 `2026 대한민국 관광공모전(사진 부문)` 시상식을 열었다. 출품작 7071점 가운데 96점이 수상작으로 뽑혔다.
+    http://www.ekn.kr/web/view.php?key=20261201020567325
 
 ### “어디냐보다 내 취향이 먼저”…2027년 관광 트렌드 ‘F.R.A.M.I.N.G.’
 - 매체 3곳 · 여론조사에 강한 신문- 천지일보 · 한스경제 · 헤럴드경제  ← 여러 곳이 썼다
@@ -335,8 +339,35 @@
     https://biz.heraldcorp.com/article/10953496
   - 여론조사에 강한 신문- 천지일보: [천지일보=최치선 여행전문기자] 유명 관광지를 찾아다니던 여행이 달라지고 있다. 이제는 인공지능(AI)이 여행 일정을 짜고, 여행자는 자신의 취향에 따라 목적지를 선택한다.
     https://www.newscj.com/news/articleView.html?idxno=3453244
-  - 한스경제: 
-    https://news.google.com/rss/articles/CBMibEFVX3lxTFAwbURlT2p6SmpxWW9BTUVpUEVjUjdubGxuQV9sYkpYUHdWSVRHb3NBN0VLS2dsYjhlOXdnYUVzeHUyajVCSmpNSmxTckF4dC1Pd253Qm9uNjAzSzlqYU5QMEEzM2djbHR5LU9YRNIBb0FVX3lxTE5kNHVRUVpVUmtkM0xUVHFqSDdCSWdDcXNOdFBSd2I0WkJXaFA2ZUQ2VUVkbVBvVmVBcVVhX2hOVWNWblNnZktULXVNLUhfN0lyYW5LSVl1MzZwYkE3d0N4TWVhZE14eURvLXVxcFVZUQ?oc=5
+  - 한스경제: | 서울=한스경제 박종민 기자 | 한국관광공사가 최근 열린 ‘제3회 요즘, 한국관광 데이터 세미나’에서 2027년 관광 트렌드를 발표해 눈길을 끈다. 내년 관광 트렌드는 ‘F.R.A.M.I.N.G.’이다.
+    https://www.hansbiz.co.kr/news/articleView.html?idxno=889095
+
+### 신라 이어 신세계도 소송…인천공항 2000억대 위약금 공방
+- 매체 3곳 · 서울파이낸스 · 아시아투데이 · 자본시장뉴스  ← 여러 곳이 썼다
+  - 아시아투데이: 신라면세점에 이어 신세계면세점도 인천국제공항공사를 상대로 1000억원대 부당이득반환 청구 소송을 제기했다. 두 업체의 위약금 반환 청구액은 총 2000억원을 넘어섰다.
+    https://www.asiatoday.co.kr/kn/view.php?key=20261130010011808
+  - 자본시장뉴스: 인천국제공항 면세점 사업권을 내려놓은 대형 면세점들이 이미 낸 위약금을 돌려 달라며 잇달아 법정으로 향하고 있다. 높은 고정 임대료를 견디지 못하고 철수한 뒤 위
+    https://www.jabon.co.kr/news/articleView.html?idxno=9456
+  - 서울파이낸스: [서울파이낸스 박소다 기자] 인천국제공항 면세점 사업권을 반납한 업체들이 이미 납부한 위약금을 돌려받기 위해 잇따라 소송을 제기하고 있다. 신라면세점에 이어 신세
+    https://www.seoulfn.com/news/articleView.html?idxno=644449
+
+### 충북, 비수도권 첫 광역버스 도입…보은·옥천~청주공항 잇는다
+- 매체 3곳 · 뉴스1 · 뉴스핌 · 충청매일  ← 여러 곳이 썼다
+  - 뉴스핌: [청주=뉴스핌] 백운학 기자 =충북도가 보은과 옥천에서 청주공항을 연결하는 광역버스 도입을 추진한다. 충북도는 비수도권 처음으로 지역 여건에 맞춘 충북형 광역버스 체계를 마련하고 2027년 7월 운행 개시를 목표로 2개 노선 도입을 추진한다고 1일 밝혔다.
+    https://www.newspim.com/news/view/20261201000282
+  - 뉴스1: 
+    https://www.news1.kr/local/sejong-chungbuk/6372102
+  - 충청매일: 
+    https://news.google.com/rss/articles/CBMiakFVX3lxTFBSWDlpX0dUb3ZpVUI3NHVuNUk2M0ZrR19OLVJFb0tCS2t4NXhhR1dFeFl2aUN3SUd4THZjMkwtRGxDQ0U1blNlZ1h1RG54ZWk4cnNGbVJpY20wa256bzF0Y2NMREU2bVdwYlE?oc=5
+
+### 특징주, 덕산하이메탈-우주항공산업(누리호/인공위성 등) 테마 상승세에 5.6% ↑
+- 매체 2곳 · 매일경제 · 매일경제 마켓  ← 여러 곳이 썼다
+  - 매일경제 마켓: 26일 우주항공산업(누리호/인공위성 ...
+    https://stock.mk.co.kr/news/view/1206278
+  - 매일경제: 01일 우주항공산업(누리호/인공위성 등) 테마가 전일 대비 3.25% 상승하면서 강세를 보이는 가운데 관련주로 주목받고 있는 비츠로테크(042370)가 전일 대비 1.86% 상승하며 급등하고 있다. 비츠로테크는 전력산업용 차단기, 개폐기 및 플라즈마 제조업체로 알려져 있다.
+    https://www.mk.co.kr/news/stock/12222395
+  - 매일경제 마켓: 01일 우주항공산업(누리호/인공위성 ...
+    https://stock.mk.co.kr/news/view/1208801
 
 ### 관광공사가 꼽은 2027 관광트렌드는 ‘F.R.A.M.I.N.G.’
 - 매체 3곳 · S저널 · 강원도민일보 · 뉴스1  ← 여러 곳이 썼다
@@ -347,20 +378,14 @@
   - S저널: 한국관광공사가 2027년 관광 트렌드로 ‘F.R.A.M.I.N.G.’을 제시했다. 여행자가 정해진 방식보다 자신의 취향과 상황에 맞춰 여행 기준을 직접 설계하는
     https://www.s-journal.co.kr/news/articleView.html?idxno=45807
 
-### 하나투어, 2027년 5월 부산 출발 한·중·일 크루즈 출시… 8만 5천 톤급 전세선 투입
-- 매체 3곳 · ER 이코노믹리뷰 · 여행레저신문 · 한국면세뉴스  ← 여러 곳이 썼다
-  - 여행레저신문: 하나투어가 2027년 5월 7일 부산에서 출발해 후쿠오카와 상하이를 돌아오는 5박 6일 크루즈를 출시했다. 8만 5천 톤급 아도라 메디테라니아호를 투입하며 파크골프·트레킹 테마 여행과 최대 50만 원 할인 혜택을 제공한다.
-    https://thetravelnews.co.kr/2026/11/hanatour-busan-japan-china-cruise-2027/
-  - 한국면세뉴스: 하나투어가 내년 5월 부산항을 거점으로 한국과 중국, 일본을 잇는 크루즈 전세선을 운영한다. 하나투어는 가정의 달 가족 단위 여행 수요를 겨냥해 한·중·일 3개국 크루즈 전세선 상품을 출시했다.
-    http://www.kdfnews.com/news/articleView.html?idxno=191615
-  - ER 이코노믹리뷰: 하나투어가 2027년 5월 부산에서 출발하는 한·중·일 3개국 크루즈 전세선 상품을 출시했다고 30일 밝혔다. 하나투어가 이번에 선보인 전세선 패키지는 가정의 달인 5월 효도와 가족여행 수요에 초점을 맞춰 기획된 것이다.
-    https://www.econovill.com/news/articleView.html?idxno=758865
-
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 39건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
 
+- [2026-12-01·여행업계] 중국, 한국 등 49개국 무비자 2028년 말까지 연장
+  중국이 한국을 포함한 49개국에 대한 일방향 무비자 정책을 2028년 12월 31일까지 연장한다. 올해 말 만료를 한 달 앞두고 나온 결정이다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500861
 - [2026-12-01·여행업계] 외국인 환자 200만 명…의료관광, ‘병원 밖 소비’가 과제
   외국인 환자 200만명 시대를 맞은 의료관광이 병원 밖 체류와 소비를 넓히는 과제를 안게 됐다. 의료소비는 빠르게 증가하고 있지만 쇼핑·숙박 등으로 연결되는 양상은 지역마다 달랐다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500843
@@ -507,9 +532,6 @@
 - ✅ [2026-11-20·여행업계] 방일 한국인 첫 1,000만 명까지 70만 명…11월 돌파 유력
   올해 10월까지 일본을 찾은 한국인은 929만8,400명으로 집계됐다. 사상 첫 연간 1,000만 명 달성까지 남은 인원은 70만1,600명이다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500747
-- [2026-11-20·여행업계] 커피 받고 퀴즈 풀고, 광화문서 만난 말레이시아
-  말레이시아관광청이 서울 광화문에서 '말레이시아 방문의 해'를 알리는 거리 이벤트를 열었다. 말레이시아관광청은 ‘2026-2027 말레이시아 방문의 해’를 맞아 11월 13일 서울 광화문 동아일보 앞에서 기념 이벤트를 진행했다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500753
 
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
@@ -542,12 +564,26 @@
   - 애드뉴스인천: 서해구 아동·청소년들이 한 해 동안 갈고닦은 연주 실력을 선보이는 오케스트라 공연이 열린다. 인천서해구문화재단은 오는 12월 5일 오후 3시 인천서해구문화회관 대공
     https://www.addnewsin.com/news/articleView.html?idxno=64204
 
+### [stage] 국립해양박물관, '유럽과 동아시아의 해상무역' 기획 전시 개최 - 머니투데이
+- 매체 2곳 · 머니투데이 · 부산일보
+  - 머니투데이: 해양수산부가 올해 12월 1일부터 내년 2월 28일까지 국립해양박물관 2층 기획전시실에서 '바닷길이 바꾼 세계 : 유럽과 동아시아의 해상무역'이라는 주제로 기획 전시를 개최한다고 30일 밝혔다.
+    https://www.mt.co.kr/index.php/economy/2026/11/30/2026113008253953826
+  - 부산일보: 
+    https://www.busan.com/view/busan/view.php?code=2026113010254492411
+
 ### [stage] 대구콘서트하우스, ‘김봄소리&BBC 필하모닉 오케스트라’ 개최
 - 매체 2곳 · 대구일보 · 연합뉴스
   - 대구일보: 대구콘서트하우스는 2026 명연주시리즈의 마지막 무대로 오는 16일 오후 7시 30분 그랜드홀에서 바이올리니스트 김봄소리와 BBC 필하모닉 오케스트라의 공연을 선보인다. 세계 무대에서 활발히 활동하는 바이올리니스트 김봄소리와 핀란드 출신의 지휘자 욘 스토르고르스, 100년이 넘는 역사
     https://www.idaegu.com/news/articleView.html?idxno=667401
   - 연합뉴스: (대구=연합뉴스) 한무선 기자 = 대구콘서트하우스는 오는 16일 오후 7시 30분 그랜드홀에서 바이올리니스트 김봄소리와 BBC 필하모닉 오케스트. ..
     https://www.yna.co.kr/view/AKR20261201086900053
+
+### [stage] 경기문화재단 전곡선사박물관, 오스트로네시아 의복 전시 개최
+- 매체 2곳 · 모닝투데이 · 웹이코노미
+  - 웹이코노미: 전곡선사박물관은 2026년 12월 1일부터 2027년 3월 31일까지 오스트로네시아와 대만 원주민족의 의복문화를 소개하는 전시를 연다. 이번 전시에서는 나무껍질과
+    https://www.webeconomy.co.kr/news/articleView.html?idxno=2398096
+  - 모닝투데이: 
+    http://www.morningtoday.co.kr/132956
 
 ### [stage] 용인문화재단 연말 공연 풍성
 - 매체 2곳 · 경기도민일보 미디어 · 매일신문
@@ -577,18 +613,8 @@
   - 충청도민일보: [충청도민일보 노헌호 기자] = 충북 음성군립 청소년오케스트라가 한 해 동안 갈고닦은 음악적 기량을 선보이며 지역 주민들에게 아름다운 선율과 감동을 전한다. 음성군
     https://www.dominilbo.com/news/articleView.html?idxno=284029
 
-### [stage] 국립해양박물관, '유럽과 동아시아의 해상무역' 기획 전시 개최 - 머니투데이
-- 매체 1곳 · 머니투데이
-  - 머니투데이: 해양수산부가 올해 12월 1일부터 내년 2월 28일까지 국립해양박물관 2층 기획전시실에서 '바닷길이 바꾼 세계 : 유럽과 동아시아의 해상무역'이라는 주제로 기획 전시를 개최한다고 30일 밝혔다.
-    https://www.mt.co.kr/index.php/economy/2026/11/30/2026113008253953826
-
-### [stage] 영풍문고, 국립현대미술관 ‘읽기의 기술’ 전시 후원
-- 매체 1곳 · 일요시사
-  - 일요시사: [일요시사 취재2팀] 김성화 기자 = 영풍문고가 국립현대미술관 서울에서 개최되는 ‘읽기의 기술’ 전시를 공식 후원한다고 30일 밝혔다. 이번 후원은 기술과 매체의 변화에 따라 확장되어 온 ‘읽기’의 의미를 조명하는 전시 취지에 공감해 이뤄졌다.
-    https://ilyosisa.co.kr/mobile/article.html?no=259240
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 36개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 35개 확인, 사진 줄 2개)
 
 ### 🔥 화제(매체 26곳) [music] 에이티즈, 美 ‘빌보드 200’ 1위·‘핫 100’ 90위..메인 차트 동시 석권
 - 매체 1곳 · 조선일보
@@ -640,10 +666,18 @@
 
 ### 🔥 화제(매체 4곳) [movie] 수지·이진욱 주연 '실조찬' 12월 30일 개봉…이별의 얼굴 포스터 공개
 - 매체 2곳 · SBS 뉴스 · 스페셜타임스  ← 여러 곳이 썼다
+- 사진(자유 이용, 이진욱): `![이진욱 · 사진 dramax iHQ · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/4/4e/%EB%93%9C%EB%9D%BC%EB%A7%A5%EC%8A%A4_%EA%B5%BF%EB%B0%94%EC%9D%B4%EB%AF%B8%EC%8A%A4%ED%84%B0%EB%B8%94%EB%9E%99_ID_-_%EC%9D%B4%EC%A7%84%EC%9A%B1.jpg)`
   - 스페셜타임스: 영화 '실연당한 사람들을 위한 일곱 시 조찬모임'이 오는 12월 30일 개봉을 앞두고 수지와 이진욱의 상반된 이별 감정을 담은 '이별의 얼굴' 포스터 2종을 공개했다. 동명 소설을 원작으로 한 이 작품은 헤어짐의 상처를 안고 모인 조찬모임에서 사강(수지)과 지훈(이진욱)이 뒤바뀐 이별
     https://www.specialtimes.co.kr/news/articleView.html?idxno=491749
   - SBS 뉴스: [다들 마음껏 슬퍼하기 위해서 그곳에 갔는지도 모르겠어요. ] 가수이자 배우 수지 씨가 새 영화 '실연당한 사람들을 위한 일곱 시 조찬모임'을 통해 관객과 만납니다.
     https://news.sbs.co.kr/news/endPage.do?news_id=N1008870938
+
+### 🔥 화제(매체 3곳) [movie] 제주다양성영화 지원작, 잇따른 개봉 소식
+- 매체 2곳 · 제주도민일보 · 지금제주  ← 여러 곳이 썼다
+  - 제주도민일보: [제주도민일보 김선화 기자] 제주콘텐츠진흥원(원장 강민부)의 ‘제주다양성영화 제작지원 공모사업’ 지원작 ‘고래의 바다’(감독 이정준)가 오는 2일 전국 극장에서
+    https://www.jejudomin.co.kr/news/articleView.html?idxno=402938
+  - 지금제주: 제주콘텐츠진흥원(원장 강민부)의 ‘제주다양성영화 제작지원 공모사업’ 지원작 (감독 이정준)가 12월 2일 전국 극장에서 개봉한다. 올해 , , 에 이어 네 번째 지원작 개봉으로, 기획개발부터 제작, 후반작업, 유통·배급까지 이어지는 단계별 지원이 실제 개봉 성과를 이어지고 있다는 평가다
+    https://www.jigeumjeju.com/news/articleView.html?idxno=118590
 
 ### 🔥 화제(매체 3곳) [drama] 웨이브, 2027년 콘텐츠 라인업 공개
 - 매체 2곳 · bnt뉴스 · 핀포인트뉴스  ← 여러 곳이 썼다
@@ -652,13 +686,8 @@
   - 핀포인트뉴스: 웨이브가 인기 오리지널 콘텐츠의 후속 시즌과 다양한 장르의 신작을 앞세워 콘텐츠 경쟁력 강화에 나선다. 웨이브는 연말부터 2027년까지 이어지는 주요 콘텐츠 라인업을 1일 공개했다.
     https://www.pinpointnews.co.kr/news/articleView.html?idxno=510019
 
-### 🔥 화제(매체 3곳) [movie] ‘듄’ 전편 다시 달릴 시간…‘듄: 파트 3’ 개봉 전 특별관
-- 매체 1곳 · 맥스무비닷컴
-  - 맥스무비닷컴: ‘듄: 파트 3’의 국내 개봉을 앞두고 전작 두 편이 특별관에서 다시 관객을 만난다. CGV와 메가박스, 롯데시네마가 IMAX와 돌비 시네마, 광음시네마를 통해
-    https://www.maxmovie.com/news/articleView.html?idxno=503246
-
 ---
-거리 117건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 119건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -668,63 +697,63 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## NAYEON “BOY” M/V
-- 채널 JYP Entertainment · 조회수 4,474,874회 · 4일 전
+- 채널 JYP Entertainment · 조회수 4,533,470회 · 4일 전
 - `@youtube QrxDetnioXA` · https://www.youtube.com/watch?v=QrxDetnioXA
 
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 655,550회 · 1일 전
+- 채널 tvN DRAMA · 조회수 692,551회 · 1일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
 ## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
-- 채널 tvN DRAMA · 조회수 648,789회 · 2일 전
+- 채널 tvN DRAMA · 조회수 651,965회 · 2일 전
 - `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
 
 ## [2026 BIGHIT MUSIC GLOBAL AUDITION] 🌟 Message From #CORTIS
-- 채널 HYBE LABELS · 조회수 299,485회 · 7일 전
+- 채널 HYBE LABELS · 조회수 299,899회 · 7일 전
 - `@youtube 7DEfcJ1kzGg` · https://www.youtube.com/watch?v=7DEfcJ1kzGg
 
-## [68회 선공개] 김우빈, 버스 안에서 당황하게 만든 불편함의 연속↘ (ft. 대단한 사람)
-- 채널 SBS Entertainment · 조회수 266,059회 · 0일 전
-- `@youtube YOikwEdgAZ8` · https://www.youtube.com/watch?v=YOikwEdgAZ8
-
 ## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 238,014회 · 1일 전
+- 채널 KBS Drama · 조회수 243,880회 · 1일 전
 - `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
 
 ## KIIRAS - OVER U | Dance Society | Performance | 4K
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 202,970회 · 3일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 208,955회 · 3일 전
 - `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
 
+## 새 얼굴의 등장! 기다렸던 그 가족이 온다! [가족계획 시즌2] 메인 예고편
+- 채널 쿠팡플레이 Coupang Play · 조회수 206,085회 · 0일 전
+- `@youtube yuoliDipGJQ` · https://www.youtube.com/watch?v=yuoliDipGJQ
+
 ## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 173,077회 · 2일 전
+- 채널 KBS Drama · 조회수 174,093회 · 2일 전
 - `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
 
 ## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 169,540회 · 2일 전
+- 채널 KBS Drama · 조회수 169,587회 · 2일 전
 - `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
 
 ## [가족관계증명서 91회 예고] ＂지후 씨 원래 이런 놈이었어?＂, MBC 261130 방송
-- 채널 MBCdrama · 조회수 161,863회 · 3일 전
+- 채널 MBCdrama · 조회수 162,796회 · 4일 전
 - `@youtube 2S7xxp88yqM` · https://www.youtube.com/watch?v=2S7xxp88yqM
 
 ## [66화 예고] 정말 내 친엄마라고? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 156,240회 · 5일 전
+- 채널 KBS Drama · 조회수 158,103회 · 6일 전
 - `@youtube k9bmhcoG0TM` · https://www.youtube.com/watch?v=k9bmhcoG0TM
 
+## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
+- 채널 MBCdrama · 조회수 155,806회 · 1일 전
+- `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
+
 ## [라이어 10회 예고] ＂민준호 안 죽였어요＂, MBC 261128 방송
-- 채널 MBCdrama · 조회수 146,809회 · 3일 전
+- 채널 MBCdrama · 조회수 147,257회 · 3일 전
 - `@youtube xEHJFQZexI0` · https://www.youtube.com/watch?v=xEHJFQZexI0
 
 ## [Playlist] 힙합은 기세다. YG HIPHOP ARCHIVE | 1997-2026
-- 채널 YG ENTERTAINMENT · 조회수 142,901회 · 5일 전
+- 채널 YG ENTERTAINMENT · 조회수 143,675회 · 5일 전
 - `@youtube u33Nma8tW5A` · https://www.youtube.com/watch?v=u33Nma8tW5A
 
-## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
-- 채널 MBCdrama · 조회수 142,330회 · 1일 전
-- `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
-
 ## [가족관계증명서 89회 예고] ＂너희 엄마 죗값은 네가 치르는 게 맞아＂, MBC 261126 방송
-- 채널 MBCdrama · 조회수 137,807회 · 5일 전
+- 채널 MBCdrama · 조회수 138,291회 · 6일 전
 - `@youtube ZAMZVvbHTDI` · https://www.youtube.com/watch?v=ZAMZVvbHTDI
 
 
@@ -739,14 +768,6 @@
 - 보도자료 제목: [억지로 독서 클럽] 1기 / 2026년 12월 01일 19:40 방송
 
 억지로 독서 클럽 – 1기-방송 : 12월 1일 (화) 저녁 7시 40분 KBS1TV "나도 저 수다에 끼고 싶다!" 구경만 하던 그 자리, 이번엔 당신 차례독서 경력 무관! 책 얘기로 신나게 떠들 사람 구함. KBS에서 열리는 특별한 독서 모임보는 방송에서 함께하는 방송으로! KBS, 독서 프로그램의 공식을 깨다!<억지로 독서 클럽>이 시청자를 화면 속으로 초대한다. 참여 조건은 단 하나, ‘책잡이’가 억지로 쥐여 준 책 한 권을 읽어 오는 것! 끝까지 못 읽어도, 책의 내용에 공감하지 않아도 괜찮다. 책 한 권을 공통분모 삼아 책에 대한 감상부터 각자의 취향과 고민, 인생 이야기까지 나누는 곳. 정답도 정해진 감상도 없는 자유로운 책 수다가 펼쳐진다.‘책임자’ 한예리, ‘책잡이’ 정상훈, ‘책풀이’ 원소윤을 비롯해 책을 추천한 ‘책주인’과 시민 회원들까지! 책 한 권으로 모인 이들의 독서 모임이 오는 12월 1일 시작된다.■예술의전당 사장 장한나와 함께하는 첫 번째 독서 클럽! 책 읽는 방법도 남다르다?! 장한나 사장의 독특한 독서 습관 공개열한 살에 세계 클래식계를 놀라게 한 첼로 신동에서 세계적인 지휘자로, 32년간 세계 무대를 누벼 온 음악가 장한나. 올해 예술의전당 역대 최연소이자 첫 음악인 출신 여성 사장으로 취임한 그가 <억지로 독서 클럽>의 첫 번째 ‘책주인(게스트)’으로 함께한다.음악만큼이나 책을 사랑한다는 장한나가 1기 회원들에게 건넨 책은 라이너 마리아 릴케의 『젊은 시인에게 보내는 편지』. 자신의 길을 고민하는 한 청년에게 릴케가 건넨 편지를 엮은 책이다. 10대에 이미 세계적인 첼리스트로 명성을 얻었지만, 또 다른 꿈을 품고 새로운 길을 고민했던 장한나 사장. 그 무렵 만난 릴케의 책은 그에게 깊은 울림을 주었다는데. 과연 어떤 문장이 장한나 사장의 마음을 움직였을까?이날 독서 클럽에서는 장한나 사장의 요즘 이야기도 들어 볼 수 있다. 음악가에서 ‘사장님’이 된 후 달라진 일상은 물론, 책을 읽는 방법부터 남다르다는 장한나만의 독서 습관도 공개된다.■ "릴케를 아십니까?" 책 들고 거리에 나타난 수상한(?) ‘책잡이’ 독서 클럽 회원을 잡아라! ‘책잡이’ 정상훈의 첫 영업독서 클럽은 만들었지만, 정작 회원이 없다면?! 독서 클럽의 성패는 ‘책잡이’ 정상훈의 영업력에 달렸다!1기 회원을 모집하기 위해 책이 가득 든 가방을 메고 서울 홍제천과 연희동 일대로 나선 ‘책잡이’ 정상훈. 그에게 주어진 임무는 길에서 만난 시민들에게 책을 권하고, 일주일 뒤 열리는 독서 클럽 회원으로 초대하는 것. 책을 선물하는 것도 모자라 읽어 오라는 정상훈의 다소 수상(?)하고 억지스러운 영업에 시민들은 과연 어떤 반응을 보였을까?‘책잡이’ 정상훈의 고군분투 첫 회원 모집기가 공개된다.■독서 클럽 1기. 그래서 몇 명 왔어요? 일주일 뒤, 드디어 확인하는 ‘책잡이’ 정상훈의 첫 영업 결과! 거리에서 책을 받아 간 시민 중 과연 몇 명이나 독서 클럽을 찾아왔을까?“글을 쓰지 못할 바에야 죽음을 택할 것인지 생각해 보세요.”-라이너 마리아 릴케, 『젊은 시인에게 보내는 편지』 15p장한나 사장이 고른 릴케의 한 문장에서 시작된 이야기. 나에게도 포기할 수 없을 만큼 좋아하는 일이 있을까? 잘하는 일과 좋아하는 일 중 무엇을 선택해야 할까? 예술의전당 장한나 사장부터 각기 다른 삶을 살아온 시민 회원들까지, 저마다의 생각과 경험을 풀어놓는다.책 한 권을 핑계 삼아 모인 사람들의 거침없는 수다가 펼쳐지는 곳! <억지로 독서 클럽> 1기는 12월 1일 화요일 저녁 7시 40분 KBS 1TV에서 방송된다.
-
-## KBS2 일일드라마 욕망의 덫 · 69회 — 12/01 19:50 방송
-- 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/yokmang
-- 보도자료 제목: [일일드라마 욕망의 덫] 12월 1일 예고편 / 19:50 방송
-- 유튜브 예고(공식 KBS Drama): `@youtube vgIiUqDtJ40` — [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 사진(자유 이용, 출연자 설정환): `![설정환 · 사진 NewsInStar · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/%EC%84%A4%EC%A0%95%ED%99%98_%EB%B0%B0%EC%9A%B0.jpg)`
-
-69회 은설은 마침내 정선과 서로를 알아본 뒤 미란에게 선전포고를 하고, 미란은 국철을 청마에 끌어들여 맞불을 놓는다. 한편 은설이 건넨 사진 한 장에 정선의 오랜 기억이 깨어나는데...
 
 ## MBC 다큐:너머 — 12/01 21:00 방송
 - 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37004
@@ -874,6 +895,7 @@ MBC라디오 측은 “각 분야에서 ‘킹’이라 불릴 만한 DJ들이 �
 ## SBS 틈만나면, — 12/01 방송
 - 출처: SBS 보도자료(예능) · https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9459
 - 보도자료 제목: [SBS 틈만나면,] 김우빈, 역대급 게임알못, 초긴장, 노승부욕! “게임 잘 못 하고, 긴장 많이 해”
+- 사진(자유 이용, 출연자 김우빈): `![김우빈 · 사진 K-POPIT 케이팝잇 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/a/ac/Kim_Woo-bin_in_2026.png)`
 
 유재석X유연석 SBS <틈만나면,>
 SBS ‘틈만나면,’ 김우빈, “게임 잘 못하고, 긴장 많이 해”
@@ -898,6 +920,13 @@ Copyright © SBS & SBSi. All rights reserved.
 - 보도자료 제목: [인간극장] 12월 2일 예고편 / 7시 50분 방송
 
 환갑의 신혼 일기방송일 : 2026년 11월 30일(월) ~ 12월 4일(금) / 오전 7:50~8:25방송매체 : KBS1-TV보도자료 문의 : 조윤서 취재작가 (02-782-8222)깨소금 내 진동하는 집이 있다!아내는 아침이면 남편 좋아하는 갈치구이에 뜨끈한 계란탕을 끓이고,남편은 눈 뜨자마자 혈압부터 잰다가수 나미애(61) 씨와 김인효(70) 씨는 이제 결혼 1년 차 신혼부부다. 스무 살에 데뷔했지만, 무명 가수로 활동해 온 나미애 씨 그런 딸에게 엄마는 매니저였고 든든한 버팀목이었다. 평생 엄마와 살겠다고 마음먹은 미애 씨는몇 해 전 치매가 찾아온 엄마를 돌보며 지내고 있었다. 그런데 그 남자가 나타났다! 늘 웃는 얼굴의 작곡가 인효 씨~신곡 녹음을 하면서 살짝살짝 손끝이 스칠 때마다 짜릿하고 묘한 기분, 사랑이었다. 알고 보니 첫 만남은 20년 전으로 거슬러 올라간다는데한 지역 방송국 가요제에서 심사위원과 초대 가수로 만난 두 사람.인효 씨는 노래 잘하는 그 가수에게 언젠가 곡을 주고 싶었단다.스치듯 지나친 만남이었는데, 돌고 돌아 부부가 되었으니, 이런 게 운명 아닐까? 그렇게 미애 씨는 환갑에 처음 웨딩드레스를 입었다.‘그냥 연애만 하지 늦은 나이에 결혼까지 하나’라는 이들도 있었지만이상하게 인효 씨와는 자연스럽게 결혼에 이르렀다.딸의 웨딩드레스 입은 모습에 가장 행복해한 사람은 엄마였다남편의 결혼 조건은 무조건 장모님과 함께 사는 것~!그리하여, 신혼집에는 아흔다섯 장모님과 칠십의 사랑꾼 김 서방, 환갑의 신부가 된 딸이 함께 살고 있다. 퇴근길, 아이스크림을 사 들고 가는 인효 씨실버타운에나 갈 거라 생각했는데 알콩달콩 ‘골드타운’에 살고 있단다. 마흔여덟 한창나이에 뇌경색으로 쓰러져 몸 오른쪽을 움직일 수 없었던 인효 씨,이 악물고 재활한 끝에 일상생활이 가능해졌지만 결혼은 생각도 못 했었다.그런데 사랑에 용감한 미애 씨를 만나 38년 만에 재혼을 했다.‘내 여자’, ‘내 남자’가 되어 달콤한 신혼.엄마와 둘이 다니던 행사를 이젠 셋이 다니고일 때문에 부산에 갈 때면 인효 씨의 아들, 딸, 며느리까지 총출동 한다는데...알콩달콩 써 내려가는 환갑의 신혼일기늦게 만나 더 소중한 사랑 이야기가 펼쳐진다.# 가수 나미애, 환갑에 새신부가 되다아침에 눈 뜨면 혈압부터 재는 인효(70) 씨.정상혈압이 나오면 부부가 환호하는데, 여느 신혼집과는 사뭇 다른 풍경이다.한편, 아홉 살 어린 아내 미애 (61) 씨는 오늘도 뜨끈한 ‘사랑탕’을 끓여내는데 비 오는 밤, 우산 없이 비닐 봉투를 쓰고 분리수거를 해도 웃음이 난다.그뿐인가, 사랑의 도시락을 싸 들고 남편의 사무실을 찾아가는 미애 씨,부부는 작년 9월 결혼한 깨 쏟는 신혼이다.칠십의 사랑꾼과 애교 많은 환갑의 신부 그리고 귀여운 장모님 이렇게 셋이 신혼집에서 함께 살기 시작했다. 모닝커피도 함께, 퇴근 후에는 셋이 아이스크림을 먹는데간혹 인효 씨에게 김 서방인지 윤 서방인지 몇 번을 물으시면서도 사위의 기타 연주에 옛노래를 흥얼거리는 아흔다섯 장모님까지...특별한 신혼 일기가 펼쳐진다작곡가 남편과 가수 아내의 만남- 노래가 사랑의 오작교가 되었다. 20년 전 한 지역 방송국 가요제에서 심사위원과 가수로 스치듯 만났다는 두 사람..인효 씨는 노래 잘하는 그 가수에게 언젠가 곡을 만들어 주고 싶었다는데...세월이 흘러 운명처럼 다시 만난 두 사람.그렇게 사랑했고, 결혼까지 골인했다!# 엄마뿐인 그녀에게 찾아온 '내 남자' 스무 살에 가수로 데뷔한 후, 그녀의 인생에는 엄마와 노래뿐이었다.언니들과 동생이 결혼하면서 ‘나는 엄마와 살아야겠구나’ 다짐했단다.긴 무명 생활, 2014년 한 트로트 경연대회에서 우승을 거머쥐었지만, 그것도 반짝...코로나19 때는 노래 부를 곳마저 없었다. 그즈음, 버팀목이던 엄마에게 치매가 찾아왔다. 절박한 심정으로 개인 방송을 시작해 노래를 부르며 24시간 내내 엄마를 돌보며 지낸 미애 씨. 사랑은, 결혼은 생각도 안 했는데 작곡가 인효 씨에게 받은 곡 ‘내 남자’와 함께 진짜 사랑이 찾아왔다 늘 웃는 얼굴의 그 남자, 미애 씨의 여린 마음을 알아봐 주고 자꾸만 웃게 만들었다. ‘장모님을 모시고 살자’ 먼저 말해주었을 때, 이 남자다 싶었다.사실, 인효 씨에게도 결혼은 어려웠다. 일찍 이혼하고 남매를 키워 낸 인효 씨, 마흔여덟 한창나이에 뇌경색으로 쓰러졌다. 고향 부산의 광안리 모래사장을 힘이 없어 휙휙 돌아가는 발목으로 내딛고, 산을 오르며 이 악물고 재활했다. 어느 정도 몸이 움직인다 싶었을 때, 서울로 와 작곡 활동을 이어갔다.그럭저럭 몸은 움직이게 됐지만 누군가를 만난다는 건 생각도 못 했다. 나중에 실버타운에 가려 했는데~늘 멀리서 바라만 보던 가수 나미애 씨가 내 여자가 되었다.# 그 남자 작곡, 그 여자 노래 "우리들의 늦사랑"환갑의 신부가 된 미애 씨. 결혼식장에서 ‘아들딸 낳고 잘살겠습니다’ 선언했는데~정말 아들딸에
+
+## KBS2 일일드라마 욕망의 덫 · 70회 — 12/02 19:50 방송
+- 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/yokmang
+- 보도자료 제목: [일일드라마 욕망의 덫] 12월 2일 예고편 / 19:50 방송
+- 유튜브 예고(공식 KBS Drama): `@youtube 7kmowznm0R8` — [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
+
+70회 은설은 정선의 자리를 되찾기 위해 해라의 빈틈을 노릴 증거를 모으고, 석진은 아버지가 남긴 수첩 속 흔적을 쫓는다. 그러던 중 해라는 영훈과 맞닥뜨린 국철 때문에 복잡한 감정에 휩싸이는데...
 
 ## EBS 방송일자 — 12/02 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005692661
