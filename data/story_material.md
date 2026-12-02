@@ -40,25 +40,29 @@
   - vietnam.vn: 다낭시 문화체육관광국은 12월 2일 오후, 2027년 다낭 새해 축제와 2026년 말 및 2027년 초 관광객 유치 계획을 발표했습니다.
     https://www.vietnam.vn/ko/da-nang-cong-bo-le-hoi-chao-nam-moi-da-nang-2027
 
+### 하노이시는 시외버스 노선을 옌소 버스터미널로 이전하는 방안을 검토 중이다.
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 하노이시 건설국은 옌소 버스터미널 주식회사의 제안을 검토한 결과를 하노이 인민위원회에 보고하고, 동시에 2026년부터 2030년까지 해당 지역 버스터미널의 시외 여객 운송 활동을 조직 및 배치하는 계획을 제안했습니다.
+    https://www.vietnam.vn/ko/ha-noi-tinh-toan-dieu-chuyen-cac-tuyen-van-tai-lien-tinh-ve-ben-xe-yen-so
+  - vietnam.vn: 하노이시는 2026-2027년 기간 동안 탄찌대교를 통과하거나 적절한 노선 및 교통 연결망을 갖춘 모든 시외 여객버스를 옌소 버스터미널로 이전하는 것을 우선적으로 추진할 계획입니다.
+    https://www.vietnam.vn/ko/ha-noi-de-xuat-dieu-toan-bo-xe-khach-lien-tinh-qua-cau-thanh-tri-ve-ben-xe-yen-so
+
+### 2027년 APEC 회의를 앞두고 푸꾸옥 국제공항에 안정적인 전력 인프라를 구축합니다.
+- 매체 2곳 · Vietnam.vn · vietnam.vn  ← 여러 곳이 썼다
+  - Vietnam.vn: 
+    https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDROQkxjSWRFR3dfamN3OHRuWHpSclQ4ZnYxUlo5Y3BMeVRBWHhpTW9rM2V5WjFvLWpaaE41eVBTU3RrbzJVV2NlUzluaG92eG1QbGxFTEZNVUEwbUJ6MjNaOXZ5V1k3Wl9vM2xSTjg2Wk1mN211OVltNkZYT05uMl81YldldjJwMVNEYTJaVkFTWlhCUVUyaG9HaWxCa3FWRGw3Qkg2TDNvRmlBTjcyUVpxTQ?oc=5
+  - vietnam.vn: ABB는 썬 그룹과 협력하여 푸꾸옥 국제공항 확장 프로젝트 1단계에서 T2 터미널과 VIP 터미널의 핵심 전력 시스템을 공급했습니다. 이 프로젝트는 APEC 2027 정상회의를 지원하고 베트남의 국제 연결성을 강화하는 데 중요한 역할을 할 것입니다.
+    https://www.vietnam.vn/ko/abb-cung-cap-giai-phap-ha-tang-dien-tin-cay-cho-san-bay-phu-quoc-huong-toi-apec-2027
+
 ### 2026년 다낭은 1,980만 명의 숙박 관광객을 맞이하여 74조 VND 이상의 수익을 창출할 것으로 예상됩니다.
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: 2026년 다낭시는 약 1,980만 명의 숙박 관광객을 맞이하여 숙박, 음식 및 여행 서비스에서 74조 VND 이상의 수익을 올릴 것으로 예상됩니다.
     https://www.vietnam.vn/ko/nam-2026-da-nang-don-19-8-trieu-luot-khach-luu-tru-doanh-thu-dat-hon-74-000-ty-dong
 
-### 다낭은 아시아에서 가장 매력적인 관광지로 발돋움하는 것을 목표로 하고 있습니다.
+### 연말 우기에 다낭이 관광객들에게 매력적인 이유는 무엇일까요?
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 시 당위원회는 2026년 8월 22일자 정치국 결의안 제26-NQ/TW호를 이행하기 위한 행동 계획 제132-CTr/TU호를 2026년 10월 16일자로 발표했습니다. 이 결의안은 베트남 관광을 새로운 시대의 핵심 경제 부문으로 발전시키는 것을 목표로 합니다.
-    https://www.vietnam.vn/ko/da-nang-dat-muc-tieu-tro-thanh-diem-den-du-lich-hap-dan-hang-dau-chau-a
-
-### 다낭 관광: 화창한 날씨를 기다리지 마세요.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 다낭은 단순히 바다의 매력에만 의존하지 않고, 날씨에 덜 좌우되는 관광 상품과 체험 프로그램을 개발하기 위해 노력하고 있습니다. 정부와 관광업계는 연말 성수기에 다낭의 매력을 더욱 높이기 위해 협력하고 있습니다.
-    https://www.vietnam.vn/ko/du-lich-da-nang-khong-doi-troi-nang
-
-### 호치민시는 2026년 음식 영상 제작 공모전 수상자들에게 시상했습니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: (실무 보고) - 12월 2일, 호치민시 관광국은 "호치민시 - 미식 체험, 세계 각국의 이야기"라는 주제로 개최된 2026년도 영상 제작 공모전 시상식을 열었습니다.
-    https://www.vietnam.vn/ko/tphcm-trao-giai-cuoc-thi-sang-tao-video-clip-ve-am-thuc-nam-2026
+  - vietnam.vn: (단찌신문) - 연말을 맞아 다낭은 날씨에 덜 영향을 받는 실내 관광 상품들을 대거 선보이는 한편, 2027년 새해를 맞이하기 위한 다양한 축제, 음식 행사, 엔터테인먼트 프로그램을 준비하고 있다.
+    https://www.vietnam.vn/ko/da-nang-co-gi-hap-dan-du-khach-trong-mua-mua-cuoi-nam
 
 ## 라오스
 
@@ -199,11 +203,6 @@
   - 스포츠월드: 그룹 아이들(i-dle)의 슈화가 팬들의 콘서트 티켓팅 성공을 기원하며 대만 타오위안의 이색 관광 명소를 알렸다. 2년 연속 타오위안 관광홍보대사로 활동 중인 슈화는 최근 타오위안시 관광여행국 공식 SNS를 통해 공개된 ‘슈슈투어’ 영상에서 여행 가이드로 변신했다.
     https://www.sportsworldi.com/newsView/20261202503051
 
-### 에어로케이, 27일부터 청주~타이베이 하루 2회 뜬다
-- 매체 1곳 · 충청매일
-  - 충청매일: 청주국제공항을 거점으로 하는 에어로케이항공이 27일부터 청주~타이베이 노선을 하루 2회 운항한다. 이날부터 청주~타이베이 노선은 매일 오전편과 오후편 두 차례 운항되며, 운항 횟수도 주 7회에서 주 14회로 늘었다.
-    https://www.ccdn.co.kr/news/articleView.html?idxno=1113622
-
 ### 대만여행 시작! 티웨이항공 인천타이중 노선 기내 분위기부터 타이중공항 도착 후기 | 김군의 여행스케치
 - 매체 1곳 · 뷰타임즈
   - 뷰타임즈: 
@@ -243,19 +242,19 @@
   - 파이낸셜뉴스: 부산관광공사는 지난 1일 벡스코에서 열린 '2026 BDIA 페스티벌'에서 '2026년 디지털 인재양성 유공' 기관 부문 부산광역시장 표창을 수상했다고 2일 밝혔다. 이번 표창은 부산지역 AI·디지털 인재양성과 역량 강화에 기여한 기관에 수여된다.
     https://www.fnnews.com/news/202612021838018050
 
+### 대선주조(주), 부산대표축제 후원금 전달
+- 매체 2곳 · 디트NEWS24 · 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’  ← 여러 곳이 썼다
+  - 디트NEWS24: 부산시는 대선주조㈜, 부산축제조직위원회와 함께 2일 오후 시청 의전실에서 ‘2026년 부산 지역축제 발전 후원금 전달식’을 개최한다고 밝혔다. 대선주조㈜는 후원금 5억 원을 전달한다.
+    https://www.dtnews24.com/news/articleView.html?idxno=817944
+  - 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’: 부산시는 2일 시청 7층 의전실에서 대선주조㈜, 부산축제조직위원회와 함께 ‘2026년 부산 지역축제 발전 후원금 전달식’을 개최한다고 밝혔다. 이날 행사에는 전재수 부산시장과 조우현 대선주조㈜ 사장 등이 참석할 예정이다.
+    https://www.jeonmae.co.kr/news/articleView.html?idxno=1318465
+
 ### 부산관광공사, AI·데이터 기반 관광 혁신… 부산시장 표창 수상
 - 매체 2곳 · 브릿지경제 · 아이뉴스24  ← 여러 곳이 썼다
   - 브릿지경제: 부산관광공사가 인공지능(AI)과 데이터 기반의 업무환경 구축 및 관광서비스 개선 성과를 인정받아 부산시장 표창을 수상했다. 부산관광공사는 지난 1일 벡스코에서 열린 ‘2026 BDIA 페스티벌’에서 디지털 인재양성 유공 기관 부문 부산시장 표창을 받았다고 2일 밝혔다.
     https://www.viva100.com/article/20261202501431
   - 아이뉴스24: AI 교육 수료자 목표 대비 115% 달성 비짓부산패스 42만7000건 분석&hellip;관광서비스 개선 활용 인공지능(AI)과 관광데이터를 활용한 업무 혁신이 부산 관광산업의 경쟁력 강화로 이어지고 있다.
     http://www.inews24.com/view/2033030
-
-### '미리크리스마스' 전주세계소리축제 무대 고창으로…5일 개최
-- 매체 2곳 · 투데이안 · 프레시안  ← 여러 곳이 썼다
-  - 프레시안: 전주세계소리축제가 전북 고창에서 국악 공연과 크리스마스 체험을 결합한 겨울 축제를 선보인다. 전주세계소리축제 사무국은 고창군과 함께 오는 5일 낮 12시부터 오후 9시까지 고창문화의전당과 고창읍성 잔디마당에서 '2026 찾아가는 소리축제, 소리효과 Vol.1 고창.
-    https://www.pressian.com/pages/articles/2026120215203536486
-  - 투데이안: -유태평양·고창농악보존회 등 지역 예술인 참여-공연·플리마켓·체험 프로그램 결합한 겨울 문화예술 축제[투데이안] 전주세계소리축제가 오는 5일 고창문화의전당과 고창읍성 잔디마당 일원에서 고창군과 함께 ‘2026 찾아가는 소리축제, 소리효과 Vol.1 고창 미리크리스마스’를 개최한다.
-    http://www.todayan.com/news/articleView.html?idxno=639187
 
 ## 여행업계
 
@@ -343,7 +342,7 @@
   - 머니투데이: [이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습니다. ] UNIST(울산과학기술원)는 실험실창업혁신단이 지원한 4개 팀이 전국 청년 딥테크 창업경진대회에서 상을 받았다고 2일 밝혔다.
     https://www.mt.co.kr/future/2026/12/02/2026120209380344620
 
-## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 39건)
+## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 38건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
@@ -360,7 +359,7 @@
 - [2026-12-03·일본] 일본 공항서 줄 안 서도 될까…한국인 전용 심사대 상설화 건의
   한국에서 일본 입국심사를 미리 마치고 출국할 수 있게 될까. 한국과 일본 경제계가 양국 국민 전용 입국심사대 상설화와 사전 입국심사제 도입을 건의했다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500852
-- [2026-12-03·여행업계] 세계 최고 마이스 도시 12년 연속 서울…내년 대형 행사에만 2만4,000명
+- ✅ [2026-12-03·여행업계] 세계 최고 마이스 도시 12년 연속 서울…내년 대형 행사에만 2만4,000명
   서울이 12년 연속 ‘세계 최고의 마이스(MICE) 도시’로 선정됐다. 국제회의 개최 실적에서도 아시아 1위를 기록한 가운데 내년 상반기에는 중국 암웨이 포상관광과 국제로봇자동화 학술대회 등 두 행사에만 2만4,000명이 참가할 예정이어서 관광 연관 산업에도 긍정적인 효과가 기대된다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500864
 - [2026-12-03·여행업계] 네이버부터 면세점까지…‘한국방문의 해’ 성공에 힘 모은다
@@ -566,7 +565,7 @@
     https://www.imaeil.com/page/view/2026120210110317553
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 38개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 38개 확인, 사진 줄 0개)
 
 ### 🔥 화제(매체 33곳) [music] 빌보드 연말 결산 차트까지 휩쓴 K팝 그룹들의 빛나는 성과
 - 매체 1곳 · Billboard Korea
@@ -582,6 +581,13 @@
 - 매체 1곳 · 에너지뉴스
   - 에너지뉴스: 김윤석·구교환 주연의 미스터리 드라마 영화 '폭설'이 개봉 이후 2주간 박스오피스 왕좌를 굳건히 지키며 90만 관객 돌파를 눈앞에 뒀다. 2일 뉴스1과 영화진흥위원
     https://www.2news.co.kr/news/articleView.html?idxno=34528
+
+### 🔥 화제(매체 5곳) [startrip] 이창동에 한국어로 “제발요”…에미상 배우의 ‘러브콜’
+- 매체 2곳 · 연합뉴스 · 한겨레  ← 여러 곳이 썼다
+  - 한겨레: 미국 독립영화 시상식에서 이창동 감독을 향해 또렷한 한국어로 “제발요”를 외치며 적극적으로 ‘러브콜’을 보낸 미국 배우가 화제다. 이 일은 1일 오전(한국시각) 미국 뉴욕 치프라니 월스트리트에서 열린 제36회 고담필름어워즈에서 이 감독의 ‘가능한 사랑’이 국제장편영화상
+    https://www.hani.co.kr/arti/international/international_general/1290153.html
+  - 연합뉴스: (로스앤젤레스=연합뉴스) 김경윤 특파원 = 미국 영화 시상식에서 에미상과 골든글로브상을 수상한 할리우드 배우가 이창동 감독을 향해 한국어로 '러. ..
+    https://www.yna.co.kr/view/AKR20261203004700075
 
 ### 🔥 화제(매체 4곳) [startrip] '트루먼 쇼' 피터 위어의 초기 걸작, 51년 만에 국내 개봉
 - 매체 2곳 · 문화뉴스 · 연합뉴스  ← 여러 곳이 썼다
@@ -606,7 +612,6 @@
 
 ### 🔥 화제(매체 4곳) [startrip] 손석구 '푸른길' 넷플릭스 비영어권 쇼 1위...공개 2주 만에 정상
 - 매체 1곳 · YTN
-- 사진(자유 이용, 손석구): `![손석구 · 사진 Marie Claire Korea · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/9e/20220801_Son_Seok-koo_%EC%86%90%EC%84%9D%EA%B5%AC_Marie_Claire_Korea_%281%29.jpg)`
   - YTN: 손석구 주연의 범죄 스릴러물 '푸른길'이 넷플릭스 비영어권 쇼 부문에서 시청 순위 1위에 올랐습니다. 지난달 20일 공개된 '푸른길'은 첫 주 7위로 출발해 공개 2주 차에 정상에 올랐습니다.
     https://www.ytn.co.kr/_ln/0106_202612020939391616
 
@@ -622,13 +627,8 @@
   - JTBC 뉴스: 방탄소년단(BTS)이 3년 9개월 만의 완전체 복귀작 ‘아리랑(ARIRANG)’으로 2026년 미국 빌보드 연말 결산 차트 4개 부문 정상을 차. ..
     https://news.jtbc.co.kr/article/NB12330708
 
-### 🔥 화제(매체 3곳) [drama] 티빙 휩쓴 "100일의 거짓말"…종영까지 6주 연속 종합 1위
-- 매체 1곳 · 스포츠월드
-  - 스포츠월드: 티빙 기존 인기작과 신규 콘텐츠의 동반 흥행 흐름이 이어졌다. 종영을 앞둔 드라마들이 장기간 차트 상위권을 지킨 가운데, 새롭게 공개된 오리지널 시리즈와 예능 프로그램도 빠르게 순위권에 진입했다.
-    https://www.sportsworldi.com/newsView/20261202505241
-
 ---
-거리 116건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 115건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -637,65 +637,65 @@
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
 (검색어 33개 · 고른 영상 15개)
 
+## NAYEON “BOY” M/V
+- 채널 JYP Entertainment · 조회수 5,092,765회 · 6일 전
+- `@youtube QrxDetnioXA` · https://www.youtube.com/watch?v=QrxDetnioXA
+
+## PLAVE X RIIZE 'Lowkey' MV
+- 채널 SMTOWN · 조회수 1,693,402회 · 2일 전
+- `@youtube e5CWgZVzsvQ` · https://www.youtube.com/watch?v=e5CWgZVzsvQ
+
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 804,572회 · 2일 전
+- 채널 tvN DRAMA · 조회수 807,238회 · 2일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
 ## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
-- 채널 tvN DRAMA · 조회수 674,783회 · 4일 전
+- 채널 tvN DRAMA · 조회수 675,934회 · 4일 전
 - `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
 
+## [주필산 전투 스페셜 예고] 너를 살려줄 수 있는 건 저 하늘이 아니라 연개소문이다 [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 388,141회 · 6일 전
+- `@youtube D67Mc2yLNvs` · https://www.youtube.com/watch?v=D67Mc2yLNvs
+
 ## KIIRAS - OVER U | Dance Society | Performance | 4K
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 283,176회 · 4일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 287,180회 · 4일 전
 - `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
 
 ## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 275,618회 · 3일 전
+- 채널 KBS Drama · 조회수 276,419회 · 3일 전
 - `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
 
 ## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 181,281회 · 4일 전
+- 채널 KBS Drama · 조회수 181,561회 · 4일 전
 - `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
 
 ## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
-- 채널 MBCdrama · 조회수 179,753회 · 2일 전
+- 채널 MBCdrama · 조회수 179,964회 · 2일 전
 - `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
 
 ## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 171,801회 · 4일 전
+- 채널 KBS Drama · 조회수 171,809회 · 4일 전
 - `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
 
 ## [가족관계증명서 91회 예고] ＂지후 씨 원래 이런 놈이었어?＂, MBC 261130 방송
-- 채널 MBCdrama · 조회수 168,261회 · 5일 전
+- 채널 MBCdrama · 조회수 168,523회 · 5일 전
 - `@youtube 2S7xxp88yqM` · https://www.youtube.com/watch?v=2S7xxp88yqM
 
 ## [66화 예고] 정말 내 친엄마라고? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 166,315회 · 7일 전
+- 채널 KBS Drama · 조회수 166,416회 · 7일 전
 - `@youtube k9bmhcoG0TM` · https://www.youtube.com/watch?v=k9bmhcoG0TM
 
 ## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 155,773회 · 2일 전
+- 채널 KBS Drama · 조회수 155,652회 · 2일 전
 - `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
 
 ## [Playlist] 힙합은 기세다. YG HIPHOP ARCHIVE | 1997-2026
-- 채널 YG ENTERTAINMENT · 조회수 150,784회 · 6일 전
+- 채널 YG ENTERTAINMENT · 조회수 151,378회 · 6일 전
 - `@youtube u33Nma8tW5A` · https://www.youtube.com/watch?v=u33Nma8tW5A
 
 ## [라이어 10회 예고] ＂민준호 안 죽였어요＂, MBC 261128 방송
-- 채널 MBCdrama · 조회수 148,517회 · 5일 전
+- 채널 MBCdrama · 조회수 148,573회 · 5일 전
 - `@youtube xEHJFQZexI0` · https://www.youtube.com/watch?v=xEHJFQZexI0
-
-## [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 144,424회 · 1일 전
-- `@youtube 7kmowznm0R8` · https://www.youtube.com/watch?v=7kmowznm0R8
-
-## [가족관계증명서 90회 예고] ＂절대 들키지 마라~＂, MBC 261127 방송
-- 채널 MBCdrama · 조회수 134,803회 · 6일 전
-- `@youtube -DCuXlERHcE` · https://www.youtube.com/watch?v=-DCuXlERHcE
-
-## [68화 예고] 너, 어디까지 알고 있는 거야? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 129,270회 · 5일 전
-- `@youtube LH4vQAY456M` · https://www.youtube.com/watch?v=LH4vQAY456M
 
 
 

@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'한국인의 밥상' 781회, 충남 종가의 오래된 문을 열다"
+title: '''한국인의 밥상'' 781회, 충남 종가의 오래된 문을 열다'
 source_name: ''
 source_url: ''
-summary: "KBS1 '한국인의 밥상' 781회가 3일 저녁 7시 40분 충남 종가를 찾아간다. 아산 외암마을, 논산 명재고택, 예산 추사 고택의 밥상을 소개한다. 프리젠터는 최수종이다."
+summary: KBS1 '한국인의 밥상' 781회가 3일 저녁 7시 40분 충남 종가를 찾아간다. 아산 외암마을, 논산 명재고택, 예산 추사 고택의
+  밥상을 소개한다. 프리젠터는 최수종이다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/table
-status: approved
+- https://program.kbs.co.kr/1tv/culture/table
+status: published
+published_id: c-19972971961aacb5459076b757ba4992b02ce5f4
+published_on: '2026-12-03'
 ---
-
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 한국인의 밥상 | 회차 · 781회
 > 방송 · 2026년 12월 3일(목) 저녁 7시 40분

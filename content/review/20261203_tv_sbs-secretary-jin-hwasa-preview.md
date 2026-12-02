@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "SBS '비서진' 화사 편 선공개, 이서진·김광규 '할아버지 호칭' 소동"
+title: SBS '비서진' 화사 편 선공개, 이서진·김광규 '할아버지 호칭' 소동
 source_name: ''
 source_url: ''
-summary: "SBS '무엇이든 해줄지니 - 비서진'이 4일 방송되는 'my 스타' 화사 편 선공개 영상을 공개했다. 화사와 이서진은 'Good Goodbye' 무대를 함께 꾸민다. 김광규는 5년 만에 만난 화사를 두고 이서진과 호칭 논쟁을 벌인다."
+summary: SBS '무엇이든 해줄지니 - 비서진'이 4일 방송되는 'my 스타' 화사 편 선공개 영상을 공개했다. 화사와 이서진은 'Good
+  Goodbye' 무대를 함께 꾸민다. 김광규는 5년 만에 만난 화사를 두고 이서진과 호칭 논쟁을 벌인다.
 sources:
-  - https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9469
-status: approved
+- https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9469
+status: published
+published_id: c-8697568f94fb065eb77455b76ddbbe270ea5b03e
+published_on: '2026-12-03'
 ---
-
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 무엇이든 해줄지니 - 비서진
 > 방송 · 2026년 12월 4일(금) 밤 11시 10분
