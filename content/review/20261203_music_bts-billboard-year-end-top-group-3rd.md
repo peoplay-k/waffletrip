@@ -5,18 +5,19 @@ category: music
 region: ''
 section: news
 kind: 해설
-title: "방탄소년단, 빌보드 연말 결산 4개 부문 1위…'톱 듀오/그룹' 역대 최초 3회"
+title: 방탄소년단, 빌보드 연말 결산 4개 부문 1위…'톱 듀오/그룹' 역대 최초 3회
 source_name: ''
 source_url: ''
-summary: "방탄소년단이 미국 빌보드 2026년 연말 결산 차트 4개 부문에서 1위에 올랐다. '톱 듀오/그룹' 1위는 세 번째로 역대 최초 기록이다. 3년 9개월 만의 완전체 복귀작 '아리랑'이 성과를 이끌었다."
+summary: 방탄소년단이 미국 빌보드 2026년 연말 결산 차트 4개 부문에서 1위에 올랐다. '톱 듀오/그룹' 1위는 세 번째로 역대 최초 기록이다.
+  3년 9개월 만의 완전체 복귀작 '아리랑'이 성과를 이끌었다.
 sources:
-  - https://mobile.newsis.com/view.html?id=NISX20261201_0003889707
-  - https://www.newspim.com/news/view/20261201001037
-  - https://www.chosun.com/entertainments/music/2026/12/01/HAZDGNBUHEZDSODBGZSDIMRUGI/
-  - https://news.jtbc.co.kr/article/NB12330730
-status: approved
+- https://mobile.newsis.com/view.html?id=NISX20261201_0003889707
+- https://www.newspim.com/news/view/20261201001037
+- https://www.chosun.com/entertainments/music/2026/12/01/HAZDGNBUHEZDSODBGZSDIMRUGI/
+- https://news.jtbc.co.kr/article/NB12330730
+status: duplicate
+duplicate_of: 20261201_music_bts-billboard-year-end-top-duo-group.md
 ---
-
 방탄소년단이 미국 빌보드가 발표한 2026년 연말 결산 차트에서 4개 부문 1위를 차지했다. 이 가운데 '톱 듀오/그룹' 1위는 세 번째로, 이 부문에서 세 차례 정상에 오른 것은 역대 처음이다.
 
 빌보드는 지난달 30일 연말 결산 차트를 공개했다. 방탄소년단은 3년 9개월 만의 완전체 복귀작인 정규 앨범 '아리랑'으로 주요 부문 정상에 올랐다. 완전체로 돌아온 첫해에 거둔 성과다.

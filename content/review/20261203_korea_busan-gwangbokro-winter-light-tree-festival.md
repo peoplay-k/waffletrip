@@ -4,17 +4,19 @@ channel: travel
 region: korea
 section: news
 kind: 해설
-title: "부산 중구, 4일부터 59일간 '광복로 겨울빛 트리 축제' 개최"
+title: 부산 중구, 4일부터 59일간 '광복로 겨울빛 트리 축제' 개최
 source_name: ''
 source_url: ''
-summary: "부산 중구가 4일부터 내년 1월 31일까지 '2026 광복로 겨울빛 트리 축제 & 산복하늘 빛의 거리'를 연다. 무대는 광복로와 산복도로 일대다. 대형 트리와 빛 조형물, 거리 공연이 59일간 이어진다."
+summary: 부산 중구가 4일부터 내년 1월 31일까지 '2026 광복로 겨울빛 트리 축제 & 산복하늘 빛의 거리'를 연다. 무대는 광복로와 산복도로
+  일대다. 대형 트리와 빛 조형물, 거리 공연이 59일간 이어진다.
 sources:
-  - https://www.newsis.com/view/NISX20261201_0003890482
-  - https://www.globalnewsagency.kr/news/articleView.html?idxno=508298
-  - https://www.ftimes.kr/news/articleView.html?idxno=41487
-status: approved
+- https://www.newsis.com/view/NISX20261201_0003890482
+- https://www.globalnewsagency.kr/news/articleView.html?idxno=508298
+- https://www.ftimes.kr/news/articleView.html?idxno=41487
+status: published
+published_id: c-32911f116e7d5d1bab97c366d99d532bdddd3711
+published_on: '2026-12-03'
 ---
-
 부산 중구가 4일부터 광복로와 산복도로 일대에서 겨울 빛 축제를 연다. 축제는 내년 1월 31일까지 59일간 이어지며, 대형 트리와 빛 조형물로 원도심 야경을 꾸민다.
 
 부산 중구는 1일 '2026 광복로 겨울빛 트리 축제 & 산복하늘 빛의 거리'를 12월 4일(금)부터 2027년 1월 31일(일)까지 연다고 밝혔다. 중구가 매년 여는 지역 대표 겨울 관광축제다.

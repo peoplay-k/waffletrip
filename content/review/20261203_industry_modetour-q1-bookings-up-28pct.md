@@ -4,17 +4,19 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "모두투어, 내년 1분기 해외여행 예약 28.7% 증가…일본·중국 비중 확대"
+title: 모두투어, 내년 1분기 해외여행 예약 28.7% 증가…일본·중국 비중 확대
 source_name: ''
 source_url: ''
-summary: "모두투어의 내년 1분기 출발 해외여행 예약이 지난해 같은 시점보다 28.7% 늘었다. 일본과 중국 비중이 커지며 동남아 휴양지에 쏠렸던 수요가 나뉘고 있다. 유럽과 미주 등 중장거리 비중도 높아졌다."
+summary: 모두투어의 내년 1분기 출발 해외여행 예약이 지난해 같은 시점보다 28.7% 늘었다. 일본과 중국 비중이 커지며 동남아 휴양지에 쏠렸던
+  수요가 나뉘고 있다. 유럽과 미주 등 중장거리 비중도 높아졌다.
 sources:
-  - https://www.newsinside.kr/news/articleView.html?idxno=5061037
-  - https://weekly.hankooki.com/news/articleView.html?idxno=7196655
-  - http://www.kdfnews.com/news/articleView.html?idxno=191642
-status: approved
+- https://www.newsinside.kr/news/articleView.html?idxno=5061037
+- https://weekly.hankooki.com/news/articleView.html?idxno=7196655
+- http://www.kdfnews.com/news/articleView.html?idxno=191642
+status: published
+published_id: c-9207858ea8fa9bd5088d42396d15603ce4db3924
+published_on: '2026-12-03'
 ---
-
 모두투어는 내년 1분기 출발 해외여행 예약이 전년 같은 시점보다 28.7% 늘었다고 밝혔다. 일본과 중국 비중이 커지면서 동남아 휴양지에 집중됐던 수요가 여러 방면으로 나뉘는 흐름이다.
 
 모두투어는 1일 지난 11월 말 기준 예약 현황을 공개했다. 내년 1월부터 3월까지 출발하는 해외여행 예약이 두 자릿수 증가율을 기록했다. 회사는 겨울방학과 설 연휴, 3월 봄 여행 수요가 예약을 이끌었다고 설명했다.

@@ -4,17 +4,19 @@ channel: travel
 region: thailand
 section: news
 kind: 보도자료
-title: "태국관광청, 방콕 재방문객 겨냥 '다시 사랑에 빠지다' 홍보 영상 2편 공개"
+title: 태국관광청, 방콕 재방문객 겨냥 '다시 사랑에 빠지다' 홍보 영상 2편 공개
 source_name: ''
 source_url: ''
-summary: "태국관광청이 2일 방콕 홍보 영상 2편을 공개했다. 주제는 '다시 사랑에 빠지다(Falling for You Again)'다. 낮과 밤 두 가지 일정으로 이미 방콕을 다녀온 여행객에게 새 동선을 제안한다."
+summary: 태국관광청이 2일 방콕 홍보 영상 2편을 공개했다. 주제는 '다시 사랑에 빠지다(Falling for You Again)'다. 낮과
+  밤 두 가지 일정으로 이미 방콕을 다녀온 여행객에게 새 동선을 제안한다.
 sources:
-  - http://www.ttlnews.com/news/articleView.html?idxno=3168541
-  - http://www.onews.tv/news/articleView.html?idxno=293031
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=72894
-status: approved
+- http://www.ttlnews.com/news/articleView.html?idxno=3168541
+- http://www.onews.tv/news/articleView.html?idxno=293031
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=72894
+status: published
+published_id: c-8d411119abe4bc0538cc6d415cef75765887bc32
+published_on: '2026-12-03'
 ---
-
 태국관광청이 방콕을 여러 번 찾은 한국인 여행객을 겨냥한 홍보 영상 두 편을 내놨다. 낮과 밤으로 나눈 일정을 통해 익숙한 도시의 새로운 얼굴을 보여 주는 영상이다.
 
 태국관광청은 2일 '다시 사랑에 빠지다(Falling for You Again)'를 주제로 만든 방콕 홍보 영상 2편을 공개했다. 이미 방콕을 다녀간 여행객도 매번 다른 모습을 만날 수 있다는 점을 내세웠다.

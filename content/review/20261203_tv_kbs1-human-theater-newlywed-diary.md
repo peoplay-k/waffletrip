@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'인간극장' 4부 '환갑의 신혼 일기', 가수 나미애·작곡가 김인효 부부의 신혼"
+title: '''인간극장'' 4부 ''환갑의 신혼 일기'', 가수 나미애·작곡가 김인효 부부의 신혼'
 source_name: ''
 source_url: ''
-summary: "KBS1 '인간극장'이 11월 30일부터 12월 4일까지 '환갑의 신혼 일기'를 방송한다. 결혼 1년 차인 가수 나미애 씨와 작곡가 김인효 씨 부부의 일상을 담는다. 3일은 오전 7시 50분에 방송된다."
+summary: KBS1 '인간극장'이 11월 30일부터 12월 4일까지 '환갑의 신혼 일기'를 방송한다. 결혼 1년 차인 가수 나미애 씨와 작곡가
+  김인효 씨 부부의 일상을 담는다. 3일은 오전 7시 50분에 방송된다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/human
-status: approved
+- https://program.kbs.co.kr/1tv/culture/human
+status: published
+published_id: c-0cde866862dacf019d27ae9bcb32a94e4f448c9b
+published_on: '2026-12-03'
 ---
-
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 편성 · 5부작 중 4일 차
 > 방송 · 2026년 12월 3일(목) 오전 7시 50분

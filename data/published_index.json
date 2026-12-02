@@ -439,6 +439,7 @@
     "0341277f0b29da8d0b0391465656d03b20ab0b0c",
     "03440b07372c9e1dd2d4f19d3103ee33fd6cabbc",
     "03448fcd9dc3de27c40fd1cfaaf801aa8280548c",
+    "034492c4ecbb58f156089dd41b2c8cf39d4989b9",
     "0348447793754e7ad9d813ea4087804520b5c4eb",
     "03495192612693b4bac37ef8c19e738b09041cfa",
     "034b4e8fa06c091dcb57dfad3ff0843cad5b6606",
@@ -1188,6 +1189,7 @@
     "08b103e41e4e7013108f3efd93020200b221d45a",
     "08b10e8f5ea136286c8fe3522fb644fb72cb1810",
     "08b1fe834dc59edb7445a589609dfd4bc5624bf8",
+    "08b36cb7e03d89b0da90eeb2071ce7e4725d064c",
     "08b38c0ee8994d02588db0df1ba216d9193b446b",
     "08b4d73125bf6708b765519868a9b5a63b34f9c1",
     "08b5a5a2421961cc288b9ab6b97430d79cca40aa",
@@ -1490,6 +1492,7 @@
     "0ac3eb55b101ef8f0cbb013921bf8cbf75fbd5f5",
     "0ac424b1c5fdedbfdc5b794fb97e81cf9b40beae",
     "0ac6998081143b9bf9f034b2c327e329042886e5",
+    "0ac80a2af08e3da245b5e29b96d23323478c47f7",
     "0aca0c8557ee530dab3a1c36a18350b78be979e9",
     "0acb3284d95e422b7034c2a8408c69bf604ff143",
     "0acd92cd8fa22723d49e957107737fc89ecea3bd",
@@ -1540,6 +1543,7 @@
     "0b2a44d1a53e3548fd58fc4ed28ea710abb99639",
     "0b2b3497157c38567815c6aa139eb654ce1f256e",
     "0b2c86915c2d6d3addd1943ab309d1887eb435d7",
+    "0b2ec1ad04fba388617f4f4435a9346aa96a6122",
     "0b2f88b8ba3bc685e0fc2d8214768bb53e931431",
     "0b3084e0de34e945e2f428f7b4fc08abe13f43ac",
     "0b3112e1f8343670e8d1e6fbe7915993689408e6",
@@ -2953,6 +2957,7 @@
     "15c12efa83e6204045b59bb1d5617f940e6ed0cd",
     "15c1c44148e0fc70628a4900bc60674ac9b99a49",
     "15c28a09e23b8721cc8d82eac6a03f7bde9a98a6",
+    "15c305759edd40774b2c357c174597e286191e0b",
     "15c4ede70da50b4d0dec1c6c74d2c2f38239cb91",
     "15c5209a0cbc1c0e4680896ea43be00d0ac94c60",
     "15c6f4685558954160b42e3881ae865e03d55e14",
@@ -3214,6 +3219,7 @@
     "17a9405f2c8448ac6de5613e5a738dd297470712",
     "17aaf2c8bfb8cdaee0da260b9c2bdb426e64731f",
     "17ac8b94595b8ea4b6fc333275d170a460fe8d10",
+    "17adf1b1f29a3a5de560e20640900b4093ac537e",
     "17af7fa2293706cb2512d056b1b3c54a7da48b17",
     "17b0b0bb92adba898d524068667e7c8d405af2ef",
     "17b6532ac37184a374de027c0fa78f998bdf0ba9",
@@ -3685,6 +3691,7 @@
     "1b194f20ee1130cc7772f63883bb16c2132747b9",
     "1b198426dc4a9f4ae117ff17b120256bb535dc15",
     "1b1af790083f98ff57b14ca82a51f82742c9ec28",
+    "1b1bf2c86fd3bf604d34b0ef7968c90cb216c03c",
     "1b1d0bcb4749843fa8ad05e8abec9a5ec4976015",
     "1b1da85d6f14db5bf21aae02e2ca9a65e583fe6d",
     "1b1e32736b0f2d1f4f6d63fd99e3cc3f0053dc18",
@@ -3906,6 +3913,7 @@
     "1c79d2e67c585227a163c041280a3c9bf55db803",
     "1c7aaa0ef25e94acef5d827756d7b26bbfb84340",
     "1c7dd183008830b010e0ef0caacd654caa2f6506",
+    "1c8086cad00c80566a261335cbe1a3cd8c3e3efe",
     "1c80e46e960206ac2fd15476f0cec1efe4b7caf5",
     "1c843fa69d8d3c52a0b8f922f7214751b23670d3",
     "1c882a8ba8ecefbc6250612768a0de817fec103f",
@@ -4106,6 +4114,7 @@
     "1dec2d2c668b7b073c5c86d73c968d3eb6d958d9",
     "1dec4bc49faada410becd492e422449b7d300990",
     "1decb8c78fe14d3c36ae9948244b49a9f47420d9",
+    "1df328e87fac79a45956fe24660d38915e065767",
     "1df3e44fda215bfe8d559dbe1c75389ff08f36ad",
     "1df4929730abda373df6787304242a095ee8d085",
     "1df5138f1124275c60e82753e88ea8240bd914d4",
@@ -4167,6 +4176,7 @@
     "1e55f5451acb21e33311016640ef6044c21a8035",
     "1e577a4430bb18d35c5a27358ed0d5add73b61e0",
     "1e57e54030ff1be2a763a870431bd3932519f55c",
+    "1e593356f7c6c878d609d023eb5715a3511ecb15",
     "1e59bb91e725da5e0fb71e3b6366a8f4c6aed6ee",
     "1e5b56f84814136f7d8e8e64c78bf3eef9c450ba",
     "1e5d0517869a37bf699dda56b093b34aaac920bc",
@@ -4253,6 +4263,7 @@
     "1ef474f59b975cb7ddabfde07b79b384d795167d",
     "1ef816981893e4f8a9684f985375c3a513db3ab1",
     "1efc8784374d2b705f53b9612d00543574f0dd53",
+    "1efd89207dbe0be942f1a85affc7df327faf9667",
     "1f002eac17275f01d0f08d45beab96580c3894d9",
     "1f012761311b14062dd71a9fda79ef2d6844adcb",
     "1f02b974add6d314dfce62a2e3ccc53064fbcfa6",
@@ -4513,6 +4524,7 @@
     "20eb9e97a93ae7b650546e8b1f50ee661c306b12",
     "20ebbe0c80e69eb83629b255209d7b2efebdc916",
     "20ec06392e2055a9bd524098fec1a452ae55f563",
+    "20ec290ee8c10a2521d01d726cb939c338c59bf8",
     "20ecfb85fa9bead8af4ebd4601f01abad8209ad5",
     "20eef3bc84ee301940caf8d4438e935becc45a6d",
     "20ef5a2ddc6850af3dba8e5505e70cf4e3c3738c",
@@ -5882,6 +5894,7 @@
     "2b095679aedb7b7353d5d25ca7e8274c9d380952",
     "2b0cb83cb35cbb5e4d7e47bccbc0cdd045443ebb",
     "2b104d5c5e5134cdae5e60b580c4a7e565769466",
+    "2b109747b35fc2276799e75219f4febf6415dabf",
     "2b1453f3597ff0e6db439b2115281ed524e8d3d4",
     "2b148335bb03154633a813a8fcc9b7d49bf0017b",
     "2b181d2437cb1cd047e011493d941aaa88069e2f",
@@ -6157,6 +6170,7 @@
     "2d2955a1031965aa763e4b06d588e14a408a17d0",
     "2d29e8ef0ab94cb690e19cb65c20a9a18e38aa7d",
     "2d2a232764aa25eee1e211bec28318e04080e58e",
+    "2d2ab14aaef14c925c72640fffbde6619c5a2b95",
     "2d2bc3766ac8d2ef4669c695de3bfe66dcb66d98",
     "2d2c60372ef2593d94531f196cacb38039de47f7",
     "2d2cf5c0682c61db310853d3ed88d65b8d90e096",
@@ -6296,6 +6310,7 @@
     "2e2ec8e623c60f2eb6fdbe17ee5e45c6cb394553",
     "2e36c3d5d902ba2674e36d9244a3be39c5279590",
     "2e373ebce887b812b010f877ede79cec7a51dd7d",
+    "2e3770a1b61c99ce153caf01c6ccb8ca5a84459b",
     "2e379bd567080e3a970541cb86d26c0b76b7d97e",
     "2e383d289850c0763dad875627ff0c56d6bace3c",
     "2e388b903a86d1f8eeb5a3ef67b3d1e4de84c2b1",
@@ -7006,6 +7021,7 @@
     "32d06fc9a755aa92ebdaa678809c94e481481432",
     "32d08b0959defaa63927866c91bc244f0677e8c4",
     "32d1a0854546e19e8ba3f304a31f9202ed799054",
+    "32dc53f939538d972fc2de268a79e2f7d41e065c",
     "32e19bb28bc2f3ded74fee9f9d71428a0f31e45b",
     "32e3b5911fc9d8a573c481c332467c2e5d1b7919",
     "32e465d9ed491d06be56d84d5486612e9a4339a8",
@@ -9027,6 +9043,7 @@
     "41b10d0616fee353c04ca66d3b0064bcebef21c8",
     "41b2922955400c4ee1aad58b352b010c096f5f7f",
     "41b32108109a76f2f2109f8209bfb2d51e862f0a",
+    "41b6336fca1458cd02d52a20733848a5c10a501b",
     "41b8e5b4dbe0d55fe3d792e7bdad26082b4e6ba0",
     "41bb1d05fe4e7af9e32e6da027129d5043028cd5",
     "41bc0f6454554cd30e0aa59485d00a4878783d91",
@@ -9110,6 +9127,7 @@
     "425b5902fdd01a146b05d67b0579eae771a77924",
     "425d1982b64031f4b1b8068776158fb3d225f944",
     "425e3c81a5ddab07c2c518f09dfeca00b38df28c",
+    "425f698e22cdc2b220fc81d6aa290f5b289ba2dd",
     "4261d716cd8944cb393d1145088735e99819a2d2",
     "426276df6f337c46283ddbc1c3dabd6cfbb7f16f",
     "42638c84a93855b34dc661014335f33ecc739a12",
@@ -9268,6 +9286,7 @@
     "4384595169ba77b36799d48260132b68ba8ded4b",
     "43848b0062c2ce1f4a17457b3b47b146403f6240",
     "43856704519e35eeb92d9722695c198e67f261db",
+    "438772457d50322c38e378d9c6d6cccbb9d421f5",
     "4388a8d88fefe089e1ba65b200a0a0243545f8ce",
     "438cff83de9a5599268af36c687c833c0c82d831",
     "438d2cd64cbdb2794730f31b107e73830ab11050",
@@ -10153,6 +10172,7 @@
     "4a09ac3c75d6578f61b0a848f7028e798d998194",
     "4a0adf90fd80df4cf42181b4c283e49e766c8e50",
     "4a0bf11a60790db13ea207fde8290c9efd31506c",
+    "4a10ce958cc68a0d3b5464967d158419ae628a88",
     "4a115a2ca6296d853f5e8a228c11a614832668d0",
     "4a1360bf9179b5eb9ebbdda4336572feaba57556",
     "4a13792d7e5d2b5ae6dbb77e859ba9a3475f58e9",
@@ -10293,6 +10313,7 @@
     "4b1f68073eddc4de521c4fcfacd3c1b86ab397c3",
     "4b203d3d9cad7770488d280a354ae270f43a8a92",
     "4b206b10e4ba6d8b6eaec5fbb4de4b180fd75bd6",
+    "4b2198de4aa95e6656d4d3d75606b9946078439d",
     "4b221bb862ac63b75239867287ece4bca313a75d",
     "4b2356fe757b50b81255691deb49350e13893c28",
     "4b29d9449f4f9caab1ae415950d5668effd2cee1",
@@ -12579,6 +12600,7 @@
     "5be3e1c4d307388496a2c1a67cae84e368ed181e",
     "5be5747b68252ec1507a85cf52809afd65d46e40",
     "5be5da0294f1004c1c22199ff9a59b4f057695b4",
+    "5be800683f3a220758eea5ba9270bbd22eec95df",
     "5be94d8136e8ca99f8c790a2c2fceb5a3012f643",
     "5beceda78f23b17b73f08e95895ac872e5ad4d5c",
     "5bed2c486d5d1266db3a028d0b23f36d8eb64e18",
@@ -12700,6 +12722,7 @@
     "5ce52a2b16952d9cd64b31bca5a108f7c9cea429",
     "5ce55dae7c31327f17e4bc2b28847695e6f26687",
     "5ce64a5d8202f1e7008bed4de75b55edce57a9f7",
+    "5ce7b4ffc1d25558f3d6169d641a6ca2232849ab",
     "5ceaf2b09fc0f73b6b3f666d369ea85951c84ac2",
     "5ced3ab0cf597831d35c3746874e21c7481596d2",
     "5cefbe6a2e7034d98f50d7b7a5e835f086e9f800",
@@ -13482,6 +13505,7 @@
     "626083f74b304c43e878dcf5a10594bb153024df",
     "6260bcb5691c44e685e9b01a6eef9859f807964f",
     "626131fda3072f4f8f5131c7d36f2afe52f68bf9",
+    "62629fbbeb51ac36ef6a94d4a1b4956a43c4da54",
     "62638aac5c5d63cbaf9c13d1559767fbc88c03c7",
     "62645ad746388d67e91515fa1e30874fc6cdd7f9",
     "6266054d0ee40c5eae2308af73b368f40f375520",
@@ -13534,6 +13558,7 @@
     "62a66a0f05c3e77af652a10f40e0ce5816bc78d3",
     "62a9bb28981fdf09666b903085a7568f1f675722",
     "62a9e8807dc74429447521dd2af1169b615fa7ce",
+    "62ada7d01497cee7f6cf38911777d4fbaa257955",
     "62ae2eaaf3882f5e9f6554d4ece1d3cc33b9c116",
     "62aedf1269e354edaa84ac68c8ffb9ffd093a341",
     "62afdf1b5acd9f0fc5f62f5e4b18d53e513f8922",
@@ -15263,6 +15288,7 @@
     "6ed8f9c0d363365ba9b91f7fae8dc7c9a393b446",
     "6edcf7dae0a5c7578f7bdacea53bcaf21b6659d3",
     "6edd91d3d6275bccd4848b2de1ec65ac4f884bad",
+    "6eddc1175ddaa95dc16f3e5af83960259e7f5188",
     "6ede30d1517ba92303deff44fbba1bfa46ebdec7",
     "6edeb2c0857dc5eacadd4f3bb05560674fe737a8",
     "6ee061a081ef72408648d91bc94f77bebe755f17",
@@ -15766,6 +15792,7 @@
     "72ce51a0ddae3ccb997a8422ba5cad23cae03403",
     "72d0c582d9cdba12ed1bbe18d881752e4b09e63c",
     "72d0c7c7ce6c329e2c099f571b67f9cfe74f394f",
+    "72d2b2142b5c32b5ae776b1f6d6f58aea8c8fddd",
     "72d41a6bdb55c082633ee7b7ffe90dc565278e41",
     "72d59d0dfc794a6abe7d2759ec7a627c45ed6592",
     "72d5ef3af83581f35e251a8202832ce980df2e1c",
@@ -16108,6 +16135,7 @@
     "7541637fcc6ede7fcc225a80d1e568f2df370fa9",
     "7548fd2ec84e6cf81f2510b19d0097539b381151",
     "7549176d91520f9992d202722dcc4c91eed1c4a8",
+    "754a73a892a7dc3a6fa73329aae814b3d3e73d48",
     "754ca4dde97156605f3777874ef38f0d429fcbb9",
     "754d1bec1496501eb68d0d37ada00d8152d86da0",
     "754f8afb05034ff0461c0d8620a503775cca31a3",
@@ -16176,6 +16204,7 @@
     "75a25d97a619d2a36018c5c3291995b8314c0db3",
     "75a312afc16e46eff170505d54baf2c088544e54",
     "75a6b36b3d3f833cc83e04db6aae943997a1458c",
+    "75a7ce04cb5f0afe8d627779ea266429bb9b0fa5",
     "75a7ede4170f90c78cb53bbada601e85bb689542",
     "75a8371281a1a590907b1dceb81cae904771f8df",
     "75a8d8f60fb63d31ee95c8228434d9780d3161e1",
@@ -16612,6 +16641,7 @@
     "78d0bdc231d0f86805c6f7796fa787a73b87d2a7",
     "78d4a9706d5d41385c1283da150def838de1b9bc",
     "78d5a7eeabb95287509ccfc983e21e626f105f44",
+    "78d77c2ba508020621ef7fe68ddd6335476634cd",
     "78d9fc0de0bb9325923f47d0644c8f0bd3b976d8",
     "78dd60328ebd0bfcc34314f15e3e186a6a6561e5",
     "78e2547f860ae9f6514fc8ae815f9d3413a77251",
@@ -16998,6 +17028,7 @@
     "7b7e48034218cf56f9c813b54f1ea9431c75e4e7",
     "7b7ecbb90986b2c72379ca50349b438508f54b15",
     "7b7fff25a150d72bb5d169da848aad34de952e8a",
+    "7b84ca35f817d6ef4c5968933a3aacdd0d1b9849",
     "7b8560b976b7441fa9024ad9fe0c3234f3dc40d7",
     "7b864013ff1df778a9729ca742f7aaab39bef8b4",
     "7b871275e94bad165e8e44714809231b363e374a",
@@ -18070,6 +18101,7 @@
     "838b7b8add626e704069712b7ff4fc8faf6f7db1",
     "838bb7c3f752111b1fad85e61111af021d023cec",
     "838c4719385d8329d9ca34f437ec9d4def0d47b3",
+    "838c6c40c1e1c869523f56cbff65f76c0c2852f6",
     "8392050ab082db5fc2cd62b3e137985c678455f6",
     "83943076699120e695464cca0dafb19484878f35",
     "839463e7fc841bb8dbb3545c5babddd96411810c",
@@ -18570,6 +18602,7 @@
     "876ad5d1f8a063597078d30b45dbbf0ec7f2fb2e",
     "876cd0f1e196ff317ef603dab233939d0b915d41",
     "876e0ae778768fa69ea7c32c209070ced36341eb",
+    "876fa592f3268b9a6a9adfdfce36fd5b777ae92c",
     "8776d93035f6a785244430c32ef20cd46c025e0c",
     "8779de45b0e47c0133fb1d706a470979e65e06cf",
     "8779faaa357b56ff9df6e76f5b5bcad3c86cfb0f",
@@ -18645,6 +18678,7 @@
     "88077061c9d7234de764d57a76d3c9f707cb0638",
     "88079cc2641211768284ec96812a69bda8521732",
     "8807c7182f7b3d9a5cc91d5dfb8322c6acdf9774",
+    "8809fa5f5a4e7256df73a96dfb3cca730206466a",
     "880de3d9bec349dd6297127aaa2ed701aefaee46",
     "880fcbd8dda8cc58c5a0d5d89ae9bbbed0468e79",
     "8810726edb2e16a6f0b35c3421280a8391196f7b",
@@ -20373,6 +20407,7 @@
     "953a9d6dc757ce4b065154373410a68dd461a45c",
     "953b691e31fa3c4710a984b288b292a71491994d",
     "953bdb2bf16e246cacdbe808b55f7d13c74dfc18",
+    "953cf0cb7dd484b6e3b02962636473fdfd608a87",
     "953da8cf5b7e9ff208afb8c35d45741dce61e994",
     "953f802a3eec2318a34ab1aee6e00ccf5721f340",
     "95406030d14224d4429c3447e60d04faf7a6299f",
@@ -20415,6 +20450,7 @@
     "9593de5178195f9ee2d8ccd0a64e6f727d466cde",
     "9594bebcd4d53d51726603957f468f808fac16a9",
     "9596bbd738589886a19144a8f06289c3153efcef",
+    "9598f4cca9b29e4f7dde9531119e6474c6155809",
     "959be2cd4fc0b0ca4ba9bd92992415fd422ac5fd",
     "959bebf9cd51a3dcf6b45e5be9e391ec3d83e983",
     "959eda8a042390e489682b6dc57dd7646fd7f2c2",
@@ -21142,6 +21178,7 @@
     "9ad3e044d0297adff15f6e9d8aca8e7fd1fb4b08",
     "9ad3efea2e57c572555c73f2499988d84d46efcc",
     "9ad4e399acdfd5de884e0ea32317ec91a68c10dd",
+    "9adbff56a311d6b5755c895f358df535bdfdb8e9",
     "9adc1ca93626196b2999b18eab22fa9676bea194",
     "9adce9b66ba6480eba1cb35d9b12ff66653642f0",
     "9addee8d9a7d00db49b811afcaaba335e0212e72",
@@ -21462,6 +21499,7 @@
     "9d3e1b728f0accde267f84aeaa4a533dba025119",
     "9d409d4b2e28d18c4afc22ef3206778e70fbb526",
     "9d40df6ecf92175bce5f6adb218b1eea627b1ded",
+    "9d431bb8586bc74dff8d165045daa801a35a9bd8",
     "9d432a0d31d2d1cc2adf8f5e557499e8585b29a4",
     "9d49d8aaaf2398bb21c010a768113934656712a6",
     "9d4fae241b182312912543ba563e726f42361ba9",
@@ -21500,6 +21538,7 @@
     "9d94dac1720a6dda282f1ed42ec4686a840e2adc",
     "9d9e4a9a8137712e7fdd2b350a28e0a8e8c0df7e",
     "9d9fab6bda04e408ac2d7c455e9f19fe16b38eda",
+    "9da0d0e3b40f8802cbba1d0a7908b898205096c7",
     "9da10e90918083cd0c15134abf384a45702890c2",
     "9da24e215ad5b9e8cec4b7514c8009c0026d4c94",
     "9da31d473b6f84ab67b1b8c265929ea8c3915a57",
@@ -21514,6 +21553,7 @@
     "9dafa972cbb0a7fbf1816fe559859effc2f8beb5",
     "9db1f242792bfd47b81c23273eaae03cd349beb0",
     "9db44596639231d6fb4930ee2cb2e794eb8a3b33",
+    "9db4b06e05115c48845effea1aa1aab0764eff78",
     "9db5ac05019a4d7fab466165734336ff577e6296",
     "9db8da5d419762b7f95eaeb93291e6b39c0bad28",
     "9dbbcd2254a4620e85910f304ce62bbb06f867e0",
@@ -21712,6 +21752,7 @@
     "9ef9530edc238a9c5e798c5510382f7c3c79b5c2",
     "9ef953745b99b2222aee012619c11e1e1440f049",
     "9efc94d8850c9c139c831304eaef8a08c1cff21d",
+    "9efc9b5fd309d3867b0cbc1100f32088399b4e3c",
     "9efd889804a9fea8a4aa20a991bf7284b466f923",
     "9efe5ffe14dcbac51dad70f3ff3d416ec0ca1c6a",
     "9efeb3496cf5f8d018e706ab629fe6d0cdc8f1d8",
@@ -21994,6 +22035,7 @@
     "a0d697a8089adb45b4b97ad4808025a9feeda1ea",
     "a0d81f1e218ec785d676b99fd1ad790029ac8dc7",
     "a0d8cc38f33f96d6152426818feb49dfedb7bbf1",
+    "a0dbbc03f6b70772e79092177bfd57a53c34c10b",
     "a0dc7adde38b20a00875de7c940fd0dab00f2234",
     "a0dec8c9910eea54a4b2697a740d3ca6d3b87bb0",
     "a0e395adc3cd89984fc32cc0c4c1a272c173c724",
@@ -22743,6 +22785,7 @@
     "a658867ae98f844cbdec0530aa83dc7f7c31c945",
     "a65e5bcb2290588c2db2b0a473eac044ae2ab02b",
     "a65f5410164521c4aaa138ccd1461a7fc72a2a1a",
+    "a661a245554b860cce52fe3569348f444b379ffc",
     "a662fb42a7cd9def47d2190ad4114a942969e0d0",
     "a665f2a535a1f64e54553ed5cbfb075224cbbecf",
     "a666089bcf74116385856f568f625e5b7d7aee08",
@@ -22898,6 +22941,7 @@
     "a782be8f6c29728fae34454ef526618cf939d092",
     "a7875dc81f17af16e6e7e7c0e7d434936e280142",
     "a78b8db15ae3323a8678916910c8e3a3d72d2428",
+    "a78d5daf17004a9f13a6cc6e69efe2acf3d67883",
     "a78dd28844549a0f82693324676b57fcfb7d40e7",
     "a78e923a5c8210ff54308f01f3b57a952e675730",
     "a78f6a879b0074ac58b1109dd428007bb33920bf",
@@ -24008,6 +24052,7 @@
     "af61e8a485d95bc6034e1202074d4d86a29c836c",
     "af621c4efbe31b4fef6e4623ce716956daf456b2",
     "af62a839d91ab9cbe04d4f56126456ac87c62986",
+    "af63741ac361f4c852ea1c1d9e46b3dc7d7e6286",
     "af63c5c22a9b8bfcd3425edf950bfe870c9d18eb",
     "af6426b7c8b4287173030affed37031ab8ce641a",
     "af64521fda6defa6a77b65bc188d9ba0227ec223",
@@ -24062,6 +24107,7 @@
     "afaebf6c5b2953a05c1dade5db6e5b2469fc87bb",
     "afaed62fa09beb18534167071a15f691e7643232",
     "afaf658007ac31ccc96c0886673e487dabea3357",
+    "afafa4bfaca589c6e576d67ae931527c2c5ecada",
     "afb0f0e00933d3b1b8cca0199e5d34dec5062456",
     "afb15613fa04da0bc53a7d251cc7c429c62e4ac9",
     "afb1d56990dbbea70dc2f7c9f80aaf3e6f68b8c0",
@@ -24306,6 +24352,7 @@
     "b18249f96e8a04857465496dfb19a31f16c257ac",
     "b1846f57da8ecb8279ef68f6d3e9ed9d134af690",
     "b186a2db8a0dc89b8c682f920ccb85498d014d3d",
+    "b18a95c55b4b807b3e9ee6d30a598e05de0cae61",
     "b18af0f322124e260e02f825d916c734aa8b1a04",
     "b18bece7790ecaf8867133193dfbb1d685a8a172",
     "b18bfc2319104a5641aa979a15296f8912922f19",
@@ -24464,6 +24511,7 @@
     "b290475b2ffcaf5f73eab4d39ae0bc81ad37d90a",
     "b2942719b2dbbf8a24662b638c8fa60fbdd3f596",
     "b297be9d276ad399827f029eb18c8b923256968b",
+    "b299be994d2d48aeec3e3664e6cbc8ee7aa86f30",
     "b29f9fcb6a59c88a2e1e3968436cc022f891c031",
     "b29fbeb506209d3e7d1be1870a645f1035ca2b32",
     "b2a0a2db8378a37b9614c3a311b2f6243800637c",
@@ -24792,6 +24840,7 @@
     "b4df65e4910087a08633ed9b0f8323e9f5669b96",
     "b4e01331ac0c1cd9d2b80a1b005fb444a6f8ae8b",
     "b4e1584c063b7980917fd5005df55f36c0e39e7a",
+    "b4e18efcb462d9c76913282b441169eabe618a4f",
     "b4e5678edf51ddb4bd5ce1bf17e739d67b70c2da",
     "b4e6312c4b6a540355840380140aa5d4b0bffcae",
     "b4e70aa4673004948c17797a35b6fc2811668b64",
@@ -24919,6 +24968,7 @@
     "b5e10a945704c5054cd37809e9f2aa13014853d2",
     "b5e15a6ca4ffad458366598f1bb009560e261119",
     "b5e3306305e2fc1eb3b02429e61316ae89dfcf55",
+    "b5e8d5343ac7eb904d1abd6dc88ebe04935248d2",
     "b5ea6fd03a3376360c1043fff609e004a7e921b7",
     "b5ed8dbe23de46243e92f8ee49dd379fe9919bb9",
     "b5f1e29841316b9338a9295c288697e7a0c522e1",
@@ -26338,6 +26388,7 @@
     "c-0c9c86d1c232fce358e42ff8b744d5237441d5f9",
     "c-0cc23faafb162aedee286e4fe98488674e151733",
     "c-0cc8b4fde6945eb138986941ac986a72fb960097",
+    "c-0cde866862dacf019d27ae9bcb32a94e4f448c9b",
     "c-0d059f716e6f9009d5efb11ba9bece9059e4a4f3",
     "c-0db5aa3b565b4242327697be229e4a49b3363e7b",
     "c-0df028821c7e3f73dbb4ad36c76cb961c32c2a8e",
@@ -26518,6 +26569,7 @@
     "c-31f48bb4851e888fd431c1ae057b7820e74dccf1",
     "c-31f8e25fab24f655739ded514f91d95be40210d8",
     "c-327e8f8f385e38e8f3cd7d1a7f9afc3b4ba360c8",
+    "c-32911f116e7d5d1bab97c366d99d532bdddd3711",
     "c-32d98028fd55669bef0ef050f63efd4d96371130",
     "c-332a4fde7ffcee89b07ab08e00a41b92142a66e4",
     "c-33f63adc53a9993e91ae0cd631efb1ab37277e9b",
@@ -26962,6 +27014,7 @@
     "c-8ce58c687c1263a77eaae97abe015dabe14fa87d",
     "c-8d1a1f93b0f7221e3af2292338e83e5ceb76befc",
     "c-8d2eada633bb32bb32ac1fed2bd3d6698efd4c60",
+    "c-8d411119abe4bc0538cc6d415cef75765887bc32",
     "c-8da26db36210d0196270b5171e2bfeb302513b57",
     "c-8ddf056788aeb5d9ca5299a9888a7241ff85d541",
     "c-8de3e7882a66660e88c5b90036f82daa075a0b80",
@@ -26994,6 +27047,7 @@
     "c-916ec1456439c8f504f3c071f4dde19ffa854615",
     "c-91b9466a157a495a4d406e9f01bd28dde125e041",
     "c-91e94a81d3d76fce8295bcf74715c32cdcb3ce42",
+    "c-9207858ea8fa9bd5088d42396d15603ce4db3924",
     "c-92d830243078dac09898cd855a5829e504ebe605",
     "c-92fdd8c32fa1de1cf0e673f9c4c96a48f7260827",
     "c-932655b37a656ce65444bb120952bdc667974358",
@@ -29306,6 +29360,7 @@
     "cce11855fa3cef3a05607217f9c7d0ca55344db7",
     "cce29436b6347f706c146d6c792663bac3666279",
     "cce323602905e6460c173e8e6e276d51737b5a30",
+    "cce454b3d12713047000f9664e069df3a27b8702",
     "cce846a149a3cff2e48696eb6d5f1354e4cd7fdc",
     "ccea872b959bf5d780795b80767ffad2ff8bf931",
     "ccedfd385ab291c3f4a4ff44e481094d41825bde",
@@ -29363,6 +29418,7 @@
     "cd405a663b8628a0b2286dbb8bae4d2a51118d51",
     "cd412f2c41fb8d965a2ae4c8aa2d48790161c918",
     "cd445a0023580eea9e1c698694413697f07566a6",
+    "cd445dab526919a449fa61f102b311524cc66e44",
     "cd45459e8d6213c7bba0ceb04f8c27b1d7d164b1",
     "cd45e647f7d9a2b35ea0c0d7b9851123c5e27981",
     "cd467c6007be17d41e6be3dc94012c3364fa4d4e",
@@ -29499,6 +29555,7 @@
     "ce54893198393240798fa51d1d8bd3c5fa83662d",
     "ce5602d8230b462d8cfe8990dfbd5b96c403e213",
     "ce57e75421f067fa03840165861c5eae0dce5577",
+    "ce580da1950d023745986d696d236a7fcbea259a",
     "ce58ddabb9a6b008b9fb743a81dae764033bdaef",
     "ce5d42be6dc102e8d5f48b1b45513f6924856617",
     "ce5d91dbf1fa69bd5dd3728ca15f23f75384ac9a",
@@ -30173,6 +30230,7 @@
     "d3352fa066e81f1ffec1c484d3535824639029b1",
     "d335df78721aab80bbe66a17eb96e5d6ef49e3e1",
     "d3363b6ad54a20976709710a6f4a7ac5c9f268ba",
+    "d33721446410ab02aed08dea11e55a4409698723",
     "d33733f44e9a10284d2c97779732b30ed0ef998d",
     "d3373a39ab3feab512333ff13f8410b6ea47d7a4",
     "d3386505cfd27d2b01af0e1a1b9ef39f1b5fd378",
@@ -30742,6 +30800,7 @@
     "d728bc20ac46503a94a984f290cdf143819fcbe0",
     "d72a298fcc837eb1060120f72f2bd1c818aa3935",
     "d72aac289c3d6f06e2e94aebda53ef5d68cda32f",
+    "d732f7e26c4eca0d4d2ccc5cadb4d2f080099c1d",
     "d7358f23882609b765f593a6a3c6afe540fb79d8",
     "d73653b4e6b68f439cf5564fcc1bdc1eee0ec76a",
     "d736c3b46f9f25ab886d8efd78c9c6c0fd85e319",
@@ -30892,6 +30951,7 @@
     "d82d6a9aad25b76e3310c6efab25ee610dfdaabe",
     "d8307a954caae2197d77bd69153783b77302b238",
     "d832d3b6269d4a8555da6dc3cf425faa9d911421",
+    "d8332da83b2e8edd662b6a08fc7ea0180cf4b7e3",
     "d8342098973ccb229ba603498fb242e71c924f79",
     "d83431dc67ef8102273c9b0e171fed76d3277295",
     "d8352c2acc42bfd8c9abfbc5448f36a0cd063926",
@@ -31052,6 +31112,7 @@
     "d91b1aef5368676a49f3e00ff17e319c867c43be",
     "d91c1dd6789c8b743594465d1d18e8004cba9607",
     "d91d4bdc0fdbf79ebc6049be90c9bd5b901c6ae8",
+    "d91ff3dc9377b751e54f95b033808859b6d288dd",
     "d9219f023d01b48e923d4cf38e80861fd481dbfe",
     "d922044e4828f9e7d0ea0772313f667ae67e11da",
     "d92246a47ef3607f4b90099cffd3be35b2aae209",
@@ -31219,6 +31280,7 @@
     "da3959ce423af73def01c6efa994618ba9f56bca",
     "da3c2191640cc4d146b27ec9fd97dfb60255afb1",
     "da409195bea0b3b740c618e6b358432b16decd92",
+    "da4230500235c70b8ec679468b769ec4db9abaec",
     "da43a026ead3c49e5ffc0c07b8a86e2e3a451e2f",
     "da45a46c92f71176dc048ccecb1a979b00f6242b",
     "da45a5d836f4363cf138bdcdf6903e65d1cd1aa3",
@@ -32018,6 +32080,7 @@
     "e0191da28b1f2aa38d4abd499a1f93cbfa15f711",
     "e01a22fdbc86ddb65bac00e9151afb00ab81bb6f",
     "e01a5dae948e6ed944aa7aade48cd1fa37def319",
+    "e01b32d026d59b0e2cea380175146f110880f628",
     "e01b776c41d81a160609795d970fe1797ffb9987",
     "e0228e02af20c9ec5e0fbe7e380e1dea6dd5275a",
     "e0229b49af8676bf1e44f95b3c640e3c21681a08",
@@ -32359,6 +32422,7 @@
     "e2638901c6708c02cad45906f628324a10322ae6",
     "e263bdc10268e3199437a55b9f27a87286c5cf15",
     "e26435f7002887ace9fefaac01a048f39c424601",
+    "e266543413805d2157e527d85d4ee801488d569c",
     "e26ac4f0925d657392e5fc0163aa5e2461973c49",
     "e26b3b41d9f5e1dd968fcdf3176f91e242284357",
     "e26caeba15bd64d62a97d8841c15afce07da4922",
@@ -32427,6 +32491,7 @@
     "e2d623f78c33cfcc94b3d004dfb7b31f757bcd46",
     "e2d79eac1a1d16db6c033c40ab8ba6f526e9ca63",
     "e2dbbeb71ff3d885bc739731479355a257c88a54",
+    "e2dc2230afc0eca84c0aa2ff008ec72949ef356a",
     "e2deed4ffbb973db38d8e831293d6ff19c1e6e11",
     "e2df19caf914ba0abaaac2b80e065b15457acf32",
     "e2e20435818c2c80452f80784f0e2f43b15a769d",
@@ -33881,6 +33946,7 @@
     "edb253a2adddaa5d431f70960f02bbe5fdde1b62",
     "edb6ea8959adc5ad3c4b291502b44acf63ec5b14",
     "edb9dc862bf3bec71b2a889fb91c39053cf29999",
+    "edba2cea381205d93acb5f90dcae38ba663ad0cd",
     "edbaf0ad94014549a5d5c196fb1143dfbf2277be",
     "edbf0ce9677230c13792e489f8d09b12572c01eb",
     "edc085a90e27e0b32bfdcc6f80142fa0838cfe9d",
@@ -35157,6 +35223,7 @@
     "f71acc493693846b1e7f55a5b577b64b7bf254b7",
     "f71b9d670ac6255f8c6d377839d82a57831c4dea",
     "f71bfe32c499eb738e8b577965c1b0cab2ba2c26",
+    "f71db9e3a1caa941e1587d6e967ae7430696435a",
     "f7203d65fea6ded97eefb5c475460c7ce1a051ba",
     "f7210df916d66bfa49a11702920a222072467a08",
     "f722650557753b3ca3b240216d701a05a16c6c16",
@@ -35944,6 +36011,7 @@
     "fca185bafb11333d55a4b3465650659db139fac8",
     "fca3dc85c5a5c352ba75beb110f41045e848c517",
     "fca5d94e746d8d38729c2d53b453da3e0c5987ad",
+    "fca6ac3e6efe9eb5eba23f5eabc539170904eb18",
     "fca8334cf9ba79e80ea7070e52bc20b102ba0adf",
     "fca8758fa6749f28d3ee30ee555bf0f48afab156",
     "fcaa6e9a409e8ff06cf3d497ab0b30235e2be19f",
@@ -36287,6 +36355,7 @@
     "ff1b4d86afc82b91d7c56e6f5572f4ff9857505a",
     "ff1eb4e7aa7cdfae87bd738bb7e06c802db41b2b",
     "ff20cac74b2c80d51923401c3b3a59657141d80d",
+    "ff21093339f96a72ca78dddf527836b1749cd56a",
     "ff2abce0626f5783c6b57a0f7048e81ae5e9fbc1",
     "ff2c7789baf5e5b9fae0c65c6a17e4291aeccbba",
     "ff2d4f60386a5aa4a2b0adb0fa80284c3f1b6d07",
@@ -36404,3576 +36473,6 @@
     "ffffde8b78675bbfde57688b100a1a805c16f2a5"
   ],
   "recent": [
-    {
-      "id": "c-eb58be316b2088639d3023c64c8c01f03353e4cb",
-      "title": "아고다, 'AI 어시스턴트' 21개 시장으로 확대…대화로 여행 계획부터 예약까지",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "C"
-    },
-    {
-      "id": "c-2eabaa7c05cf1f8662794bd8fffe16180fb0d5b5",
-      "title": "단양구경시장, '마늘과 드라큘라' 핼러윈 축제 마무리…6일 야시장 이어져",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "C"
-    },
-    {
-      "id": "c-832f23a4507e50bdab3736b3449fca7dcc9bfa14",
-      "title": "지방공항 외국인 입국 324만 명, 1~9월 37% 늘어",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "C"
-    },
-    {
-      "id": "c-18a2e25c1a5c80d9f82402fbba7c3872241bc297",
-      "title": "'극장판 치이카와: 인어 섬의 비밀' 2일 연속 박스오피스 1위, 누적 249만 명",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "C"
-    },
-    {
-      "id": "c-8381a5f38413df2eea7f94d3579e4e0b265bd92a",
-      "title": "태국, 항공 출국세 도입 잠정 연기…호텔·숙박업체 폐업은 40% 넘게 늘어",
-      "date": "2026-11-02",
-      "region": "thailand",
-      "grade": "C"
-    },
-    {
-      "id": "c-ac01378645083822f6899b58f200f29aee6f6fac",
-      "title": "EBS 'AI 고전, 역사를 바꾼 100책' 플라톤 '국가' 편, 2일 밤 12시 5분 시작",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "C"
-    },
-    {
-      "id": "c-41a376a7e8ecaae8ef2f7b2c5201149a8861c065",
-      "title": "EBS '클래스e' 정세희 교수의 '달리는 뇌는 늙지 않는다', 2일 새벽 1강",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "C"
-    },
-    {
-      "id": "26bddae5ffc1fa49f5d89b7dbb048ee74b4703af",
-      "title": "11월 2일 여행 데이터 — 태국 35°C",
-      "date": "2026-11-02",
-      "region": "guam",
-      "grade": "C"
-    },
-    {
-      "id": "65a18157092f5a5a919ef75ae764bf4a7ef8e789",
-      "title": "오늘의 환율 — 1 USD",
-      "date": "2026-11-02",
-      "region": "guam",
-      "grade": "A"
-    },
-    {
-      "id": "a665f2a535a1f64e54553ed5cbfb075224cbbecf",
-      "title": "오늘의 환율 — 1 USD",
-      "date": "2026-11-02",
-      "region": "saipan",
-      "grade": "A"
-    },
-    {
-      "id": "b8a7670785ed8dcc50df121a1b6f593660f65381",
-      "title": "오늘의 환율 — 1 USD",
-      "date": "2026-11-02",
-      "region": "hawaii",
-      "grade": "A"
-    },
-    {
-      "id": "219a6f71206d9fdb16d97ed45199a8fa76c48d87",
-      "title": "오늘의 환율 — 100 VND",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "A"
-    },
-    {
-      "id": "f37591ed2afd5b2771c2b0fa6a44f39ef7a6e686",
-      "title": "오늘의 환율 — 1 MYR",
-      "date": "2026-11-02",
-      "region": "kota",
-      "grade": "A"
-    },
-    {
-      "id": "dc09339fee43855f77c7315b85ea7689b1440fae",
-      "title": "오늘의 환율 — 100 LAK",
-      "date": "2026-11-02",
-      "region": "laos",
-      "grade": "A"
-    },
-    {
-      "id": "9a8c0a904e4f33c535ee3edc114796c3f0cadd4d",
-      "title": "오늘의 환율 — 100 JPY",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "A"
-    },
-    {
-      "id": "995160823c9c2bfc12a0cb082bfdbf71988b91bf",
-      "title": "오늘의 환율 — 1 THB",
-      "date": "2026-11-02",
-      "region": "thailand",
-      "grade": "A"
-    },
-    {
-      "id": "592a4722a49c73948a2f53f56206137a1a989cc2",
-      "title": "오늘의 환율 — 1 TWD",
-      "date": "2026-11-02",
-      "region": "taiwan",
-      "grade": "A"
-    },
-    {
-      "id": "9a94d99698d356c015b23e1d7adb79b034347a5b",
-      "title": "오늘의 날씨 — 하갓냐",
-      "date": "2026-11-02",
-      "region": "guam",
-      "grade": "A"
-    },
-    {
-      "id": "4ec2cfdd88f6c84dc21ff29f191ba7cffc6c3c28",
-      "title": "오늘의 날씨 — 사이판",
-      "date": "2026-11-02",
-      "region": "saipan",
-      "grade": "A"
-    },
-    {
-      "id": "04d1d074c0a81536844eca5bac1dc29a7e2e2c1f",
-      "title": "오늘의 날씨 — 호놀룰루",
-      "date": "2026-11-02",
-      "region": "hawaii",
-      "grade": "A"
-    },
-    {
-      "id": "d26b316ee940c9d12decdf07537d282927c282ec",
-      "title": "오늘의 날씨 — 다낭",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "A"
-    },
-    {
-      "id": "24707d86a4c54da0e8945d889f7e7dbf317620a5",
-      "title": "오늘의 날씨 — 코타키나발루",
-      "date": "2026-11-02",
-      "region": "kota",
-      "grade": "A"
-    },
-    {
-      "id": "7b21389bfdb21def3b26926e4ba7e3caa7d724b2",
-      "title": "오늘의 날씨 — 비엔티안",
-      "date": "2026-11-02",
-      "region": "laos",
-      "grade": "A"
-    },
-    {
-      "id": "08676b0fc0db603e7dc89bf4ba33deca8d8d265c",
-      "title": "오늘의 날씨 — 제주",
-      "date": "2026-11-02",
-      "region": "jeju",
-      "grade": "A"
-    },
-    {
-      "id": "e0326e189b83fae5240088c84591683e6db663ff",
-      "title": "오늘의 날씨 — 오사카",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "A"
-    },
-    {
-      "id": "55d9d4761c199b18f5a33dba50bb645078a02f48",
-      "title": "오늘의 날씨 — 방콕",
-      "date": "2026-11-02",
-      "region": "thailand",
-      "grade": "A"
-    },
-    {
-      "id": "bd45a032e5d24a7ac98a1c1ff16dbc9ebdd20c47",
-      "title": "오늘의 날씨 — 타이베이",
-      "date": "2026-11-02",
-      "region": "taiwan",
-      "grade": "A"
-    },
-    {
-      "id": "2946758bdd14a76202652ae033f2016779c249cb",
-      "title": "도쿄의 비밀 정원부터 싱가포르 열대 우림까지…아시아 여행의 새 얼굴들",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "b8cd607373871e7f5fb13f742e18cb14a56499d7",
-      "title": "“평창 고랭지 김장축제 오늘 국회서 미리 만나요”",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "aee34ff54f5e2b4287ba1598b76cd9a91ea967aa",
-      "title": "동해 도째비골 스카이밸리, 지역관광개발사업 평가 ‘대상’",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "2414621c8075904c87bef0d657beb7e568397751",
-      "title": "인추협 ‘사랑의 일기 세계대회’ 시상식, 공주 마을축제서 첫 개최…어린이 8명 수상",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "973a333bb34e514e8ce6bc10d9a54097e6ea079b",
-      "title": "일본 여행 주의보…74년 만에 바뀐 면세 제도, 모르면 환급 못 받아",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "330882ed02c0239a230d35d76f129d0917a991ea",
-      "title": "[뉴스포털1 속초 기획] 데이터로 도시를 혁신하다… 속초시, 관광 데이터 표준화로 ‘스마트·콤팩트 시티’ 도약",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "4c82042996405a5b6c78c0d375f144ca99556948",
-      "title": "PIC 사이판, 겨울방학 맞아 '아카데믹 펀 스쿨링' 프로모션",
-      "date": "2026-11-02",
-      "region": "saipan",
-      "grade": "B"
-    },
-    {
-      "id": "2ec9ad9bc5efc826e7d13050bebb4d2ff1bf8350",
-      "title": "경주 APEC 정상회의 1년, 기념관 개관·야간 러닝 등 축제",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "da01445de63235324216279fa83360a950063faa",
-      "title": "서울 관악구 봉천역 인근 숙소에서 불‥16명 대피",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "945a4e153803fffd8bc6c78e4232d5a780450e2a",
-      "title": "[쇼츠] 사실상 항공모함?…中 \"스텔스 무인기 이착륙 성공\"",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "8926cfdf25bcd4464c0ed8d216a430c974c644da",
-      "title": "\"여행 오면 기본 +5kg 맞죠?\"…효민, 이탈리아서 털어놓은 솔직한 ‘체중 증가’ 고백",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "987744aeff1b910412e1658f5ba1612cdf811cd0",
-      "title": "다비치 이해리, 이모 된다..동생들과 ‘태교여행’ 떠나 “축하해” (이해리해리)",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "583ee3738c786e42b22a366f1c5d1a2d6c19308c",
-      "title": "고유가·공급 과잉 겹친 태국 호텔업계, 폐업 42% 급증… 경영난 심화",
-      "date": "2026-11-02",
-      "region": "thailand",
-      "grade": "B"
-    },
-    {
-      "id": "e3234d3aedbaae1e6ba2a1a22539317cd0101605",
-      "title": "Thailand targets THB4 trillion in tourism revenue under new draft plan",
-      "date": "2026-11-02",
-      "region": "thailand",
-      "grade": "B"
-    },
-    {
-      "id": "2efaa942e72c33a723af2d11d59708b7122cb669",
-      "title": "[AI신곡] 아일릿·라이즈·아이브·블랙핑크 지수 등…10월 마지막 주 신곡",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "03aa838f7edd121564a69fcf8559edd9f2adcee7",
-      "title": "“과자 하나 먹어도 면세 취소?”…日 쇼핑, 이젠 공항서 세금 환급",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "1bb7b66a84c942dc0a682ae5f9d75b999d71700b",
-      "title": "옛 냉동창고가 감성 쉼터로…'11월 경남픽'이 추천하는 가을 여행",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "b12723514ff94aac9f1a21e0b4e167da7aed4adc",
-      "title": "속초 도리원 농악, 강원민속예술축제서 공로상 수상 > 뉴스데스크",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "dc54583e2562d62456c298a2e6bbf3585edd0fbc",
-      "title": "인도 영화 개봉 및 발매 예정 라인업 (2026년 11월)｜インド映画タイムズ",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "c39bc845b297d8c0e809f05f22e95ce3020de4d4",
-      "title": "‘이 나라’ 과일 유명한데…“발톱 파내던 칼로 손질” 관광객 ‘경악’ [월드픽]",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "4bd6b4a48d2e542a887e5463684dbc26562291f7",
-      "title": "화성시, 우주항공산업 추진단 출범…대한민국 ‘우주 지상관문’ 꿈꾼다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "4335925ba3405b7fb96e37bdd44e977c26e1bc81",
-      "title": "영화 ‘욕쟁이 할머니’ 시사회서 성공 응원",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "b331e81597157987b612637740b7cbb99fea17cd",
-      "title": "파키스탄, 대만 항공사 영공 통과 제한 논란…당국은 통과 허가",
-      "date": "2026-11-02",
-      "region": "taiwan",
-      "grade": "B"
-    },
-    {
-      "id": "aa1abfc3a9283399d2dc276da50522076e7481dd",
-      "title": "나에게로 떠나는 여행_캐나다 토론토에 뜬 '미스터 트로트'",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "b33876ca0b177b9ca62a7ad54e5635ea2197d10c",
-      "title": "“가족여행 수요 잡는다”…교원투어 ‘여행이지’, ‘아이와 함께 떠나는 겨울여행’ 기획전 마련",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "a9b0ef0b9b6d4c1ceb50b8f0c4080352670beca8",
-      "title": "[오늘의 그래픽] 허니문 명세서 '800만원' 기본…유럽·숙소·미식에 안 아낀다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "2dec47ef076e16e780e2cc1b22692214e1bf2d77",
-      "title": "'스타상' 골프 미래 양윤서 \"LPGA·KLPGA·올림픽까지 도전하고파... 장수 골퍼 될 것\" [2026 퓨처스 스타대상]",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "543a5882035880efe7c7ed56fff64337cf2f4ac9",
-      "title": "모두투어·라스베이거스 관광청, 전국 5개 도시 로드쇼…대리점 246명 참석 예정",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "368d1ae522cfa6052eef9a0c01b9c726f3919573",
-      "title": "출렁다리 있는 논산 탑정호, 200억 호텔도 짓는다",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "9d6e05f427d9bebb34ea5f50b592d5ca9ca8217c",
-      "title": "세븐틴 정한X조슈아, 초동 80만장 돌파…한터 주간차트 1위",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "e158318301574f8c4c9a9301bd893d45565b2997",
-      "title": "'11월 5일 컴백' 언차일드, '빛' 퍼포먼스 공개…강렬 독개구리맛",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "039b8dc20da9bed8652581a0b08001295768083a",
-      "title": "김장훈, 격렬비열도 공연 기상악화로 불발⋯\"11월 재도전\"",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "e1d778ac44983545f1104739d6bb23c2f3771f1c",
-      "title": "화성시, 우주항공산업 추진단 출범한다…전문가 60명 참여",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "e43e7a41e7321cc0821a48c996fc0455a50fdbd8",
-      "title": "빅뱅 콘서트 이후 하노이-호치민 노선 항공권이 매진되었으며, 가격은 약 600만 VND에 달합니다.",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "B"
-    },
-    {
-      "id": "7a7207eaef5b128937c8e3e469f8c7eeea5e0b2c",
-      "title": "'K팝 솔로 퀸' 트와이스 나연, 11월 20일 솔로 컴백…새 싱글 'NA-sty' 발매",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "c-6c3373260fa1afbc224a276af69f3157b0f02c15",
-      "title": "제주항공, 차세대 B737-8 14호기 도입…기단 현대화 속도",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "C"
-    },
-    {
-      "id": "c-fbf2055cb0ffacadd22b281fc66a07834fa723dc",
-      "title": "에어로케이, 청주-마쓰야마 정기노선 내년 1월 2일 취항",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "C"
-    },
-    {
-      "id": "c-32d98028fd55669bef0ef050f63efd4d96371130",
-      "title": "동해 도째비골 스카이밸리, 지역관광개발사업 평가 '대상' 수상",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "C"
-    },
-    {
-      "id": "c-d7dc46fe8a9c38f06269fda6fcdf76eec4489d0e",
-      "title": "플레이브, 빌보드 200 31위…자체 최고 순위 경신",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "C"
-    },
-    {
-      "id": "c-efc7553fb27721a762823e0df8fafe11a944f028",
-      "title": "EBS '지식채널e' 11월 2~4일, 유레카의 도구부터 고기능 우울까지 4편",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "C"
-    },
-    {
-      "id": "ae60116ef5945796a5dd4d04af6b555311422335",
-      "title": "\"레저부터 휴식까지\" 롯데온, 소노호텔앤리조트와 함께 기획전 진행",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "ff682d20ea0495c52dd9be329f1c53f7c2ebd966",
-      "title": "후티 반군, 사우디 아람코·항공업계 위협…\"영공 이용 말라\"",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "f24c6bc476d2c5bcef3aec6cb20696b876d074d1",
-      "title": "박수현 충남지사, 홍성글로벌바비큐페스티벌 현장 행보…축제 열기 속 민심 살폈다",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "6fe7030245ee64d889fe374dac1b997d62fb76dd",
-      "title": "“태안의 생존이 걸렸다”…윤희신 군수, 지방시대위원회 찾아 지역소멸 돌파구 찾는다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "375fd31f67c17dcb84ad0a8bfea5bd85fe33e5ff",
-      "title": "“10년 숙원 언제까지 미룰 것인가”…이나영·최대성, 용수골~남간정사 연결도로 해법 찾는다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "58603cbb4757b52ff079994ffe129e110d177633",
-      "title": "“위험물 차량 연쇄 폭발에도 시민 안전 지킨다”…허태정 대전시장, 재난대응 총력 점검",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "41ae10fedfb2f05b1a726aced447d9b1ae4111e4",
-      "title": "박수현 충남도지사, 하늘에서 재선충병 확산 막는다…충남 산림 지키기 ‘총력전’",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "d16bea2dd03861269eaf64636aac8a97444a8e6d",
-      "title": "화성특례시의회, 제3회 의장기 족구대회 개최…동호인 화합 다져",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "fe1a84828482fe15efed076d022b80f1bed918be",
-      "title": "“행정수도 세종 완성, 국가균형발전 판 바꾼다”…세종서 대전환 해법 찾는다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "aad484c1c005719c4fbbedc41b4ca6e6883ba321",
-      "title": "“월세 10만원에 내 집 같은 보금자리”…공주 계룡면 공동생활홈 입주자 모집",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "4a747b2de412bea1887e66edcce6523b803d79e3",
-      "title": "“가로림만의 생태적 가치, 세계가 인정했다”…서산갯벌 세계자연유산 인증서 획득",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "12fb2bd56964fa15a2c54c98ddf08450af458259",
-      "title": "세종시의회 경제문화위, 농업 현장 전격 점검…“농업 발전 해법 현장에서 찾는다”",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "1179430dd10de34155ff85f849dba224f6948f64",
-      "title": "편삼범·최광선 충남도의원, 도민 삶 바꾸는 조례 혁신…재난 치유·체육진흥 안전망 구축",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "e08716f80c47959377d75f2e8328b6a6ac147a51",
-      "title": "“논산 딸기, 세계를 향해 뛴다”…2027 세계딸기산업엑스포 성공 개최에 지역사회 힘 모았다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "47cc7dadb968b9c742756a4c1a6d1bc2c7f5ec3d",
-      "title": "“농촌 환경 지키고 농심 살린다”…강병수·이은정, 영농폐기물 수거·농촌일손돕기 구슬땀",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "447bb4cedb9ce3649641fed7f2089ef603832fea",
-      "title": "“소나무 13만 9천그루 감염…충남 산림 비상”…조철기 충남도의회 의장, 항공예찰 현장점검·긴급 방제 총력 주문",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "7c78a4e9302a018c68e725d5e37fae4d845ee495",
-      "title": "[기자수첩] “7억 4천만원을 버리고 4천만원을 얻었다”… 공주시의 '신속집행', 누구를 위한 속도전인가",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "1c43c92fda184a96050e37566c1bc79fd7e53519",
-      "title": "‘서울만’으론 부족하다…방한여행, 지방으로 넓어지는 동선",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "38244f92643debe009f663dfb33ecd941a7adfc8",
-      "title": "일본 간 한국인 벌써 826만 명…사상 첫 1,000만 명 언제 찍을까?",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "8ea258109fbc2f2d1f6471a1ae9b41c36522c83e",
-      "title": "“MICE 예산 줄어드는데”…국회·업계, 지속적 투자 촉구",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "9a8382dd29cf386ef331a20c7a448bc5ee62d5d5",
-      "title": "하늘로, 땅속으로… 이 풍경은 못 참지",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "62cc20a50f3ccdc5cb8bfcde76d82154666aae09",
-      "title": "초밥도 복싱도, 현지에서 해볼게요!",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "58b3a346b236d3b772127784cf175d22ad3729eb",
-      "title": "라스베이거스, 미식·스포츠·체험형 엔터테인먼트로 콘텐츠 확장",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "260e2433d116e5dd449cc0b84eca70708535650b",
-      "title": "동해 도째비골 스카이밸리, 전국 지역관광개발 우수사례 ‘대상’…누적 방문객 200만명",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "458baadf1f23530dc51f75577b1c7116136678f0",
-      "title": "겨울 해외 골프 성수기 앞두고…단독 총판 골프장 공급 확대",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "0076ed33b82c83dce1b60f16a31ba544c3a96e32",
-      "title": "학생이 떠난 캠퍼스, 관광지가 될 수 있을까 [고성호의 관광 개발 이야기]",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "3eb3f3a3f29374c72c61058dc6f920acc8fb2a1e",
-      "title": "[기자수첩] AI의 빈틈을 노려라",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "f9866c858b75c5300ed51ebaecac11c5eb4fdef3",
-      "title": "임금 체불 신고를 막는 연차 수당 계산 방법",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "d86f6a17d2087727aee49eb80f6842ba954dd9d1",
-      "title": "제주-싱가포르, 운항 확대에도 탑승률 85%대 진입",
-      "date": "2026-11-02",
-      "region": "jeju",
-      "grade": "B"
-    },
-    {
-      "id": "7f5af860ef8ca4e2752ef89d87f6930f3d9f963a",
-      "title": "Japan festival blesses pets in rite usually for children",
-      "date": "2026-11-02",
-      "region": "taiwan",
-      "grade": "B"
-    },
-    {
-      "id": "9265d31f50460f160ef66d6fa15c759d5efeee0f",
-      "title": "\"겨울 여행 상품 모았다\"…롯데온, '소노페스타 ON' 기획전 개최",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "c9cbb01d81b2efdd5d3b8b2fb6d53bd5148c7355",
-      "title": "Small business spotlight: Shaka Vibz brings island style to Oahu markets",
-      "date": "2026-11-02",
-      "region": "hawaii",
-      "grade": "B"
-    },
-    {
-      "id": "6e3c0b8da592ec5c590a49d4f3078f14749b8073",
-      "title": "Hoʻoulu Lāhui receives $500,000 from OHA to support education",
-      "date": "2026-11-02",
-      "region": "hawaii",
-      "grade": "B"
-    },
-    {
-      "id": "e3356b0ee2117e6f2bab9c79794c29b44dd06247",
-      "title": "車·항공 등 노린 ‘해킹 공격’ 올해만 23건…기간산업 셧다운 우려",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "f5d719a9221d35b64c1d8505028aa0144c534fa6",
-      "title": "“해상풍력과 농수산업·관광 육성, 진도에 신바람 불게 할 것 ”",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "3a145ced9eac12d12c68e43d259633633cad12a4",
-      "title": "부산불꽃축제 11월 7일 저녁 7시…광안대교 2일부터 통제",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "04d9a3b9d667cd6d4ec515e2909a320fd5d20227",
-      "title": "Benesse House, Naoshima, Japan – Hotel Review",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "42c9dd9a5e5fb567d750efda6b07e97b9b0fdcd9",
-      "title": "Japan Hotel REIT Investment (TSE:8985) Has A Fresh Update, So What Is Drawing Attention?",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "dcb8c3e65a84e9cb8595fac44672c8d6571593e1",
-      "title": "First Alert Forecast: Cloudy with showers thru midday, then drier air settling in",
-      "date": "2026-11-02",
-      "region": "hawaii",
-      "grade": "B"
-    },
-    {
-      "id": "1020ed8628d1dada99a3ece48eee44dcd46bcb5d",
-      "title": "Malaysians can choose 5- or 10-year passport validity from Nov 2",
-      "date": "2026-11-02",
-      "region": "kota",
-      "grade": "B"
-    },
-    {
-      "id": "2e3a9e66c5e096481a65d972744c81b257f86b04",
-      "title": "경주 APEC 감동, 관광자산으로…정상회의 기념관 문 열었다",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "66088daff6167fc8975ac2a7a6340297e6fdf697",
-      "title": "제28회 단양온달문화축제, 고구려의 기상 속에서 성황리에 개최",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "c321c92ced592f72c356c1be5fe16df966433a84",
-      "title": "경주시, 경주 APEC의 영광을 다시 한번…기념관 문 열고 보문호반 축제 열기",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "e00399ad23dbd1d9073a956da6cb24cab079d4d9",
-      "title": "푸꾸옥 항구 운영",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "B"
-    },
-    {
-      "id": "3dafc44951cd9923c0be81b32220dd5f3a00ff58",
-      "title": "[오늘의 강원 뉴스] 원주 반계리 은행나무 축제 절정 외",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "06f5a68bc0fd081b13ec2141f3d5b7d8f442380f",
-      "title": "베트남항공 호치민발 독일행 항공편이 파키스탄에 착륙해야 했습니다.",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "B"
-    },
-    {
-      "id": "6963f1cb99357c5380c2414dbb4322ca57c261b9",
-      "title": "Ghouls ‘n Gamblin’ fundraiser at Hilton Waikiki Beach Resort & Spa",
-      "date": "2026-11-02",
-      "region": "hawaii",
-      "grade": "B"
-    },
-    {
-      "id": "5ab37d576170f2c76b8b71ba0a1d0cfa27358740",
-      "title": "파리바게뜨, 필리핀 마닐라에 두 번째 공항 매장 오픈",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "58c0d994c371d59674eb62df554f45c30c01cb2f",
-      "title": "영화 '듄: 파트3', 12월 16일 한국에서 최초 개봉",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "1cea9b305a2038fd334a5e88b3426dbe5e71b769",
-      "title": "토탈셋, 첫 패밀리 콘서트 개최..진성→이수연 총출동",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "da70fa8f1349d526854cb80a3108fc23174af395",
-      "title": "진성준 비자 거부에 \"미국 이익 최우선\"",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "93fe6dc516612d6500ab9f76e02cefd3dab224f4",
-      "title": "5 flights delayed after runway subsidence at Bangkok airport",
-      "date": "2026-11-02",
-      "region": "thailand",
-      "grade": "B"
-    },
-    {
-      "id": "61a0c4c4ae7d8890c91ecbdf446b081e328d4a73",
-      "title": "Vietnamsese-Chinese comradeship, friendship on display at Hồ Chí Minh Museum",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "B"
-    },
-    {
-      "id": "c87281b65752a959b6f8ed9a24b78289fd20578a",
-      "title": "'독도 순직 소방항공대원 7주기 기억하는 날' 가져... 중앙119구조본부, 순직 소방항공대원 7주기 추모날(데이) 개최",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "ef2c2c36199405cfbab5d61a6d013b19305daa4e",
-      "title": "\"가마 카체이싱에 조선 좀비 출연?\"…'거장항준' 장항준, 조정석과 '왕사남2' 역대급 허풍 토크",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "fcdd8c77bc38feb1f26f553b88eed2e16819d2fe",
-      "title": "\"SM 캐스팅 되는 거 아냐?\"..쉬젠카이, 기대감 속 오늘(29일) 첫방[언더커버 셰프]",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "440a06d7dc0d6be88103fc6719616cdbda17963e",
-      "title": "강남, 괌 여행 중 물에 빠진 여성 구조…\"발 안 닿아\" 아찔 [소셜in]",
-      "date": "2026-11-02",
-      "region": "guam",
-      "grade": "B"
-    },
-    {
-      "id": "e49aa086aff31fbe795bb41a0c237078c40abe33",
-      "title": "신안보 기업 538곳 첫 선정…AI 145곳·우주항공 115곳",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "39aeffb86008a367c066888775d982423eafefea",
-      "title": "여기어때 춘천 숙소 최대 3만원 할인 늦가을 여행 지원",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "22f6988d983c6fe883963672fcad5a449a6467fe",
-      "title": "김재원X강유석, '대답이 안될 땐 감독님 찬스' #최종면접 #FinalInterview",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "2d33b22d10d1eae45a4a86c325d661c607585a15",
-      "title": "사운독, 페스티벌 관객 반응 데이터化.. 공연 마케팅 '성과 측정' 넓힌다",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "3a4f7a0f448eb77932b3690e0ffad5ac56d35b84",
-      "title": "베리즈, 아이브 컴백 기념 '다이브 캐꾸대회' 연다",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "c3dd18aca6313d3791d83b2071e64631e8972087",
-      "title": "TWS(투어스) '수고했어요, 컴백 준비 파이팅!' [★영상]",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "c-1600c84cabb93448882f2f7e5836e14d885a7714",
-      "title": "파라타항공, 인천공항 체크인 K구역 이전…12월 양양~상하이 취항",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "C"
-    },
-    {
-      "id": "c-6f296d3d36836a93cf7f80c12f9e0677b390813d",
-      "title": "법무부, 제주 무비자 불법체류 232명 적발…'출도 사전확인 시스템' 마련",
-      "date": "2026-11-02",
-      "region": "jeju",
-      "grade": "C"
-    },
-    {
-      "id": "c-2b15b2e15d099b8cb2a86d31755998d37e1ab82d",
-      "title": "제주 공식 여행멤버십 '나우다' 개편, 배지·미션챌린지·다국어 서비스 도입",
-      "date": "2026-11-02",
-      "region": "jeju",
-      "grade": "C"
-    },
-    {
-      "id": "c-1f4051de69ee48a117e4bbffc52ca03cc84eee7e",
-      "title": "트와이스 나연, 11월 20일 솔로 싱글 'NA-sty' 발매…라잇썸은 6일 일본 싱글",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "C"
-    },
-    {
-      "id": "971051123ecf05adf2f912890cebcef35dccbc5e",
-      "title": "강릉시, 관광·복지·현장행정 아우르며 도시 경쟁력 높인다",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "acef5437c262e796a82ef1d83c63f7ae61d2ad11",
-      "title": "시흥화폐 ‘시루’ 모바일 결제 시 5% 캐시백",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "a0f0833153f37180d77c37946f7591f86084d58b",
-      "title": "여수 시전동 주민자치회, 주민이 만들고 주민이 나누는 마을축제",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "445566855a653540f12527c9c1820799c5f6266a",
-      "title": "부산의 밤하늘을 수놓을 화려한 불꽃의 향연… ‘제21회 부산불꽃축제’ 개최",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "7ab5887a8cfc6bcc234368a891d774e20fb818ee",
-      "title": "\"차라리 면세 포기할래\"…일본 여행 갔다 커진 불만",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "46a9ea1cddc999107435e852beac58848a715676",
-      "title": "부산관광공사, 서부산 관광 자문위원 7명 새로 위촉",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "6c3c72202b6fe11940958cc897503bd382716f71",
-      "title": "태백시, 동절기 노숙인 보호대책 추진",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "7149cf6b9e0e69e0b0af9afa115d96a90e1f6621",
-      "title": "'믿듣보' 온유, 단독 콘서트 'ONEW THE LIVE' 성료… 2027년 2월 컴백 기습 예고",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "90f8c7b325b7ad4f811032fab2709a0006ed444e",
-      "title": "\"5000달러 받아서 한국 여행? 어림없다\"… 트럼프 '미국 우선 소비령'",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "0d0a92f619be3437d3cace3caebd1eaada86a6df",
-      "title": "대리기사 불러 호텔로…\"절대 못 잡아\" 특이한 수법",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "41adc207d15c95e4b575f6503c115feb053f2791",
-      "title": "태안군, ‘2026 태안거리축제’ 성황리 마쳐",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "a9c4efa9ad124cb0c3f415b291937fccd29f2360",
-      "title": "'솔로 20주년' 손호영, 5년 만의 단독 콘서트 'HORIZON' 성료… 신곡 무대 최초 공개",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "ea1f1d8654030706fd4f087641286639e9ec178c",
-      "title": "日 방일 외국인 대상 새 면세제도 시행… 출국 때 세금 환급해 불법 전매 방지",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "e53dd173f94df546ba740938958794973fc7676a",
-      "title": "외국인 관광객 ‘지방공항 직행’ 늘었다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "b74e967b3b5cba2920be135ffa9d7b73878a2d47",
-      "title": "수원소품샵투어 행리단길 데이트코스 이대로 5곳 | 다빛의 다 빛나는 순간",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "c85ef5d6141f87265391894e71754f051cb2db01",
-      "title": "서강준X안은진, 결국 10년 연애 끝 이별..'너다연' 2.4% 종영",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "4cd37c6cf0debee464de44995a2742de72ac3055",
-      "title": "경북문화관광공사, 미식. 야경 결합한 관광상품 `경주 누들패스` 첫 출시",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "875b582c210bd98dae6667e90e07aa00c2b7110f",
-      "title": "Malaysia Airlines' systems untouched by data breach",
-      "date": "2026-11-02",
-      "region": "kota",
-      "grade": "B"
-    },
-    {
-      "id": "8480795837769d5a9efa857a068022237e55d6e1",
-      "title": "85만 관객 홀렸다! 방탄소년단, 남미 투어 5개 도시 14회 완벽 매진 '大성황'",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "901d04e2e527d7fe009fc11e4182c8385502778f",
-      "title": "11월? 머라이어 캐리 '캐롤 연금' 시즌 시작이지!…\"때가 왔다\"인스타서 개막 선언",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "9ee0a81bb83c31a81614a6a3b733b275c89e44ae",
-      "title": "Nine dead in small plane crash near Trump's Florida home",
-      "date": "2026-11-02",
-      "region": "kota",
-      "grade": "B"
-    },
-    {
-      "id": "c4653e5c533baa13745f673833d49e2d7f658d7a",
-      "title": "안동에서 시작하는 소비축제, 「제2회 코리아 그랜드 페스티벌」 개막",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "cc487624961b10d1eba8de7f31a25c888b09e843",
-      "title": "Arsenal ride out Liverpool storm to top Premier League",
-      "date": "2026-11-02",
-      "region": "kota",
-      "grade": "B"
-    },
-    {
-      "id": "06da03648015e74783f331cbe1081879c2717a65",
-      "title": "지역 주민·관광객 약 2만 명 참여…태안거리축제 안전사고 없이 마무리",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "c8cf074ab2537298d0427f6fe77ed60d5c9fd523",
-      "title": "[잇슈 컬처] 미 아카데미 박물관, 박해일 특별 상영회 개최",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "c3040428bb0f50b9213d56f28a8e756f29241f36",
-      "title": "‘You Can See Everything,’ 'Clayface' lead sleepy Halloween weekend at box office",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "6cf592a3b6e95e26b0ee2b68cddf181cdd6a006e",
-      "title": "FEAST Summit brings business, agriculture and tourism leaders to the table",
-      "date": "2026-11-02",
-      "region": "hawaii",
-      "grade": "B"
-    },
-    {
-      "id": "a0a33557b9dbf992b1ed7ec35efb36cc5ccae50a",
-      "title": "[잇슈 컬처] ‘치이카와’ 250만 관객 돌파…브래드 피트 신작도 제쳐",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "a910f5e10afca9f445415627ec2ce8ca52a9625c",
-      "title": "Thailand launches 100-baht travel deals to attract weekday tourists from December 15",
-      "date": "2026-11-02",
-      "region": "thailand",
-      "grade": "B"
-    },
-    {
-      "id": "a892b9429e7d3995b99da96282395d5765ab3baf",
-      "title": "김지연 \"'너에게 다이브'로 많이 성장, 행복한 기억\" 종영 소감",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "b2ace6b1614c05e1934c4c7f7ceb4afc4ed6dc5e",
-      "title": "강력 태풍 ‘인파’ 방향 또 틀었다…‘일본행’ 발표에도 ‘긴장’ [지금뉴스]",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "724b8e18410a8710ac6fd2e48aeecdebbca2a658",
-      "title": "[주말풍경] BTS는 빌보드서, 울릉도는 무대서…가을 섬 울린 ‘아리랑’",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "9fe800c2dadf1cba34d9f24984951605fd0330a8",
-      "title": "Mouton Cadet Moments Jazz Festival 3.0 @ JW Marriott Hotel Hanoi",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "B"
-    },
-    {
-      "id": "9f2d689c8a98ff4db089cb6f5fd651effa17c9f9",
-      "title": "달랏의 중부 고원 징은 관광객들을 매료시킨다.",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "B"
-    },
-    {
-      "id": "a23ff673ec445499bafcd6bf47c62140a5675416",
-      "title": "TK신공항 민항 사업비 2.7조 분담 확정… 국토부·공항공사 분담",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "2ca540a209520949ba9b5d428a91fda8163f3708",
-      "title": "중국 겨울여행 장가계 20.9%·칭다오 17.2%⋯샤먼 예약 52% 증가",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "7b93a257ed648ad0ca8aa21fbe2cac7cbaf0007e",
-      "title": "\"울릉도 여행 중 감금·강매\"…유튜브 영상 퍼지자 법적대응 꺼냈다 [지금이뉴스]",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "569933ded24dc6191a68ae3092c206354a667e97",
-      "title": "[가요소식] 엔플라잉, 12월 24∼26일 크리스마스 콘서트",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "3766a806c5143fd8ae99e3066727482d20c7eeef",
-      "title": "지역 무대서 우수 공연을…예술경영지원센터 유통지원사업",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "8340596049851b4db8b929c64fde39e2fa35aadb",
-      "title": "울산학춤보존회, 11월 1일 정기공연…이예 선생 재조명",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "2b97543eeaf639401e1417c8dd9009a8f5dc2884",
-      "title": "취재진과 인사하는 최휘영 문화체육관광부 장관",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "c751f7e3426e8b7479fe8128a52a013d18ddb0da",
-      "title": "카약에 플라이보드 쇼까지…31일 동대문구 수상스포츠 축제",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "2947f678471ae32db3d6e0c1dc43248f50a72b85",
-      "title": "[가요소식] 박기영, 내달 단독 콘서트 '포레스트'",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "406f8a8fd3c13b17827d4a2e8e3d953de8d824eb",
-      "title": "'바람바람바람' 김범룡, 크리스마스이브에 디너콘서트",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "aedf3d61fb3cdeaf745f5658e113cbe1edfbe768",
-      "title": "시그니엘 부산 외국인 투숙객 43% 증가…글로벌 호텔상 잇단 수상",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "f28e4edbb2003de9c830b020d8b71bf1c4382182",
-      "title": "숙소 예약 내역 털렸다…놀유니버스, 고객·임직원 '개인정보 유출' 사태 사과",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "107e7902c297e6bf1695c28291b6eae9c5c0fa36",
-      "title": "뮤지컬 '이등병의 편지', 성민·황보·김정훈·박휘순 캐스팅",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "ca2b4b76ca79a4b5feaadc90bd01fa1de6fcdd9c",
-      "title": "한국인 해외여행, 美·유럽 대신 아시아로…日 39% 1위",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "90775798a565dd383da2dc2b0fdffc68a6c9e19c",
-      "title": "외국인 환자 200만명 시대…K-의료관광 성장 해법, 데이터 찾는다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "913cb0b53634d311b04cf9f9c0c625513c934402",
-      "title": "“두바이 찍고 유럽·아프리카로”…에미레이트항공, 부산에 깃발 꽂았다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "58603a450c190dd8da952f353abc657f207ab8c5",
-      "title": "군위문화관광재단, 2026 군위 바비큐 축제 ‘성료’…가을 대표 미식 축제로 자리매김",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "d8889f2f4cfb6f4058435db743ab0d726d134f48",
-      "title": "이번엔 누들패스!…경북문화관광공사, 누들패스 출시",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "208a0c1fbf917e92886f77638744cf02401735b7",
-      "title": "춘천지역 9개 어린이집 아이·가족 위한 ‘동화나라 축제’ 개최",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "f8b6c17f3654fdf81145e8bea49b966eecab7f68",
-      "title": "[라이프 트렌드] 겨울 여행 기획전·호텔 회화전 진행",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "b45b879ddb248aa94f7acb24ce1b4461347a6cf0",
-      "title": "Japan-Supported Grand Egyptian Museum Marks 1st Anniversary",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "49d25cfa8ba81835453448afbf021723b849d41d",
-      "title": "‘골당TV X-라이브’, 2일 첫 방송..첫 게스트 레인보우 출신 오승아·조현영",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "2e5f809da02b31fd3db6f784f0869f144a38d733",
-      "title": "동해안 최고의 가자미 축제, 제20회 영덕 물가자미축제 6일 개최",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "fddd9ff240c6d9c45faafc169d98cd7ba09395ca",
-      "title": "6개 대륙 국제선 무료 와이파이 구축…델타항공, 디지털 여행 강화",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "85a0d2c72e91c334a96ec05323cbc59c2a67b850",
-      "title": "별 보고 음악 듣는 ‘3천 년 전으로의 여행’ 속초서 열려",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "9445af6e6f7c8c949267f205f478b396255bb315",
-      "title": "[가요소식] 트레저, 오늘 신곡 '쇼크'…\"기세 보여드릴 것\"",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "1a0fdb8ef55f0bb3df98f653d5d975aa7efa8bbb",
-      "title": "‘극장판 치이카와’ 258만명 돌파 1위…‘하트 오브 비스트’ 2위 [11월 1일 영화 박스오피스]",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "041f7a5fbc3fa6b24fe638b532de370a10db98c8",
-      "title": "'낮에는 차 없는 거리, 밤에는 시장 맥주?국수 축제…태안 원도심 하루 종일 들썩' 사람이 머무는 거리의 힘 증명한 2026 태안 거리축제",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "8e6a29a410bdd4a4d1b097dbf6c4895ec94325e7",
-      "title": "전남대 여수캠퍼스, 섬박람회 AI 교육·하화도 로컬 스토리랩 운영",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "4828c6c5c886a6ab33a95d27a4045bc6adad6a80",
-      "title": "속초해수욕장서 7일 맨발걷기…버스킹·체험 행사",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "06b849c843a1f560b08c40d97a6b8369048375c7",
-      "title": "[포토뉴스]‘2026 속초 별별 문화유산 여행’ 성료",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "e7143098e79da007b925dda5b1cf6c05a736ded2",
-      "title": "“광안리·흰여울마을이 에코백과 키링에 쏙”…부산 광복로에 캐릭터 여행 팝업스토어",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "cc7d59edd43838706f2a1362478b0463928450ef",
-      "title": "“부산서 두바이까지 7000㎞ 직항 뜰까”…에미레이트항공 부산 상륙, 김해공항 최장거리 노선 유치 시동",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "21f91e752ad2829ccdb706a5802f3d891e07aade",
-      "title": "조선호텔앤리조트, 2027년 서울·여수 호텔 2곳 연다…외형확장 속도",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "124e0436f85075ac5543d6c33fb7c134f22886b8",
-      "title": "'억새 물결' 충주 비내섬 축제 7일 개막…\"올해는 ESG\"",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "c360cafa7eaf5f00489e0c579d5e502a49322471",
-      "title": "울산문화관광재단 '울산 스타트업 페스타' 연계 쇼케이스 개최",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "2e2e07db8418b495ac0d8d1e2d5d71a925862d63",
-      "title": "[부산소식] 관광공사, 서부산관광 자문위원 7명 위촉 등",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "d75a8ea0ccddf7b1f941bd3dafcb4b6d040d82e7",
-      "title": "BTS, 남미 5개 도시서 14회 공연 매진…85만3천명 동원",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "92ebeebce44eec893a22bc182bf043cb1111dc90",
-      "title": "부산관광공사, \"서부산관광 성장이 부산경제의 동력\"",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "145a15bd40982b1952c468e76f75ea259f2107d6",
-      "title": "횡성군, 관광지 이용료 반값…11월 할인",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "7756b16a042ee514364709e16067e1c2ce1cfaf4",
-      "title": "[서천소식]제2대 문화관광재단 대표·비상임 이사공모 등",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "76d6489a120dc700c07b8ce8b1f9487a30c4d836",
-      "title": "갑을장유병원, '2026 김해 의생명축제 with 의료박람회' 참가",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "8d9409452aa28bddb3a8fb3fb2ba0e7b8eb171e7",
-      "title": "노랑풍선, 해외여행 수하물 지연 대응…추적∙보상 서비스 추진",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "7a59d72349f3094d31e7abe3d0d50ef152fb3d19",
-      "title": "외국인 환자 어디서 뭐할까…빅데이터로 짚는 K-의료관광",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "48a89c9cd99d3f1a9ac966d4d76abe32093c4539",
-      "title": "\"겨울휴가 계획 세워볼까\"…교원투어 고객감사제",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "c46d0fc34fed492a60d77d58388c56fc1ba01d7d",
-      "title": "공주반포초, '2026 미소지기 꿈나무 축제' 성료",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "fa63d8c53cb4d6e10638c005e5c277123a3937a9",
-      "title": "정명근 화성시장 “사람과 동물이 함께 행복한 도시”…반려동물 행복나눔 축제",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "3fb9ff004d5ba692847953b5fa2949012a47172d",
-      "title": "이기형 김포시장, 지페어 참관... “김포 기업의 판로개척이 곧 김포경제의 성장”",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "38dfc374810a8810ff009d79d67558d23d57baea",
-      "title": "파주 문산도서관서 9일간 실감형 콘텐츠 선보여…관객 움직임 반응하는 AI 기술 주목",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "7561e7aecbd8c9dbdefdb4187044698b9722524f",
-      "title": "경찰, 부산불꽃축제 암표·자릿세 집중단속",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "8435a72a4f7d6d691d14d010ab7bc39d33777a2e",
-      "title": "교원투어 여행이지, 27일까지 '고객 감사제' 진행",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "3de84c0cb567630eb1643479465574f7076a6b9e",
-      "title": "조선호텔, 내년에 종로·여수에 신규호텔 오픈",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "8d97372e18a78aefac40a767f559cc1b61230386",
-      "title": "데이터로 읽는 K의료관광…2027년 관광 트렌드도 공개",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "7280cd51f4be8359472557ba01196ab2e9d4f204",
-      "title": "인천공항, ‘AI 수하물 모니터링’ 도입...고장 징후 사전 예측",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "ba3b25af9f7e0dfc9af69386c8388476131b64db",
-      "title": "부산 축제장 주변 음식점 위생위반 41건…불꽃축제까지 특별점검",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "f0a35a86d6b9affa52baea6769a1a6f0d09def41",
-      "title": "TS, '항공의 날' 국무총리 표창…예방 중심 안전관리 공로",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "1622647049b04b3c40acee426da2fe8db76fb87a",
-      "title": "21돌 맞은 부산불꽃축제, 오는 7일 막 올린다",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "9f9631b3c140e16f301f54122c9ba65bb28d2873",
-      "title": "천안시, 방송작가 초청 지역 관광명소 '팸투어'",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "d49bf776ffb49cba0742c2f68e6411cb04e48544",
-      "title": "태안 원도심, 낮엔 거리축제·밤엔 시장축제 ‘북적’",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "361ec13624099170e4c3aecb2ec9174439b59b15",
-      "title": "에어로케이, 도야마발 일본인 관광객 153명 태우고 청주 입국… 일본 지방도시 인바운드 이어간다",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "f607a344aef7dfaf6c38d1168dcb8d4c28ab72dc",
-      "title": "한화호텔앤드리조트, 객실 어메니티 교체…'그로운 알케미스트' 도입",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "316bfe69760037b68eff2cd777fc5bab4ed5af17",
-      "title": "공항·거리 메운 APEC 물결…시진핑, 선전서 미·중 외교 승부수",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "04235cc3c148bcbd919d8e132f647967cf777337",
-      "title": "화성특례시, 합창으로 캐나다 버나비시와 우정…민간 문화교류 확대",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "59edd05c322e2fe352e0838d03e09f75600a8544",
-      "title": "\"제 고향에 오신 걸 환영\"…예술의전당 무대서 관객과 만난 장한나",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "d0f230c744a81ceffb5bb4d1b0d1e63c1a740654",
-      "title": "부산~두바이 7천㎞ 직항길 열리나…에미레이트항공 부산지점 개소",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "c85e754edaff1e3527ad357331b897938894501a",
-      "title": "\"영화속 장면이 여행지로\"…홍콩관광청, ‘홍콩 굿테이크’ 캠페인 공개",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "6623e60dbae1d609fb776f9621e9b314fd5b54d0",
-      "title": "신라모노그램 하노이, 국제행사 ‘VIF 2027’ 꿰찼다…MICE 시장 선점 속도",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "B"
-    },
-    {
-      "id": "f25ab0744b5401968003e08d30d3f65b3c00b027",
-      "title": "‘속초 별별 문화유산여행’ 성료… 국가유산 새로운 매력 발견",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "a46fd6bb4b959bd5e2cf8d93873c8e785c979d8c",
-      "title": "“해외여행도 안가고 모은 5억인데”…주식투자 ‘-3억’ 인증한 직장인",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "773a760c451dca05953988003e0eb3f2ef2b4628",
-      "title": "해외여행 망설였다면 지금…트리니티항공, 항공권 할인에 쿠폰까지",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "297bed95619e0a02b483bc558c74a6a7d7b81200",
-      "title": "젬스톤이앤엠, god·핑클 등 음악·공연 IP 넘어 영상사업 확장",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "c98c983773abee2fd8985284642d4baff9db2740",
-      "title": "김주형, PGA 투어 멕시코 오픈 합계 18언더파 공동 6위…시즌 5번째 톱10",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "32456eb6ad8be0c74d42f8d2c63636aa25235efc",
-      "title": "이상일 용인시장, \"어린이 통학권·안전 강화…기흥·수지구 보호구역 정비",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "953f802a3eec2318a34ab1aee6e00ccf5721f340",
-      "title": "김포, 구래동 거리 축제 성료... \"놀이와 예술이 가득한 축제의 장으로\"",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "4ec3276ef17259c875a0253f7b7a394b6cba02c9",
-      "title": "현대해상 '트래블패스365 해외여행보험' 출시…1년 내내 보장",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "a3f42b90fc857d0776db7d12ff624065e095f32d",
-      "title": "버려진 고무·폐그물이 작품으로…부산 6개 구가 전시장 된다",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "330d4b3b61177bff6bcfee28e08188a9879194a4",
-      "title": "부산~광저우 직항 열린다… 에어부산 신규 노선 취항",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "04404cb25cce23e1f3314ffd8b6bddbb9be5a3b4",
-      "title": "태안거리축제 2만여 명 방문…전통시장까지 이어진 원도심 활기",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "f27d057ac87d8f418cac1020b85a845bb64d5fc1",
-      "title": "웃으며 이별한 서강준·안은진…'너 말고 다른 연애' 2.4% 종영",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "0286cdacc05eb34f6a3c095995e3187546cdb69b",
-      "title": "2천 명 농업인 한자리에… 평창 최대 농업축제 열기 뜨거웠다",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "0a27b7079156eafedb5b5b72143c0be82054768c",
-      "title": "충주 비내섬서 7~8일 가을 생태관광축제…억새 속 힐링",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "29be51b04d83fab56425a259c399c95f06c0a5ef",
-      "title": "뮤지컬 라흐마니노프, 인천서 공연",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "5c3b45095ed5f06f81ce1f9c5c194c0fd5d258e6",
-      "title": "인천시, 올해 오존주의보 발령 15일 수준... 평균은 증가세",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "85aac63b171d5ca2b405bd133e7bab68a16b2f4b",
-      "title": "청년미래센터, 가족돌봄청년 취업 역량 높인다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "c4be5fac1aefa81185a0ec3090f89b60e3f9b01e",
-      "title": "공주시, ‘제2회 차문화축제’ 성황리 개최",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "914b641374f79801587776a08e4aa8012b61850b",
-      "title": "연상호 '실낙원' 15만 돌파…스톡홀름국제영화제 초청 쾌거",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "9ca28eb5b1f6e7f4be1f0bfd436b19628509b5b3",
-      "title": "[르포] ‘수도권 러브 콜’ 청주공항·에어로케이, ‘접근성 개선’에 달린 지속 성장 가능성",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "572f891cf86ca6c2887eb7caed670345ef6ab5e6",
-      "title": "에어부산 부산~광저우 노선 신규 취항…3일부터 프로모션",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "e02905fc84c8e2f159a4b773ecbe3f85189c4ad0",
-      "title": "조선호텔앤리조트, 내년 호텔 2곳 오픈…2030년 국내 14개 거점 구축",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "f007e7c0e542c59adaffef14c11478130157f384",
-      "title": "조선호텔, 종로·여수에 신규 호텔 개점…기존 호텔 경쟁력 강화",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "e1d11db369086d6bde12a13155148b7e9a092f6e",
-      "title": "‘인천~선전’ 잇는 파라타항공…APEC 비즈니스 수요 기대↑",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "85696cb2cab5d5898eb37388730b777182379394",
-      "title": "“국내 호텔부터 해외 휴양지까지”···11번가, ‘그랜드십일절’ 개최",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "2e40c888f6c6bd1fb445fd55f1ccb91e26a0b315",
-      "title": "한국관광공사, 데이터로 K-의료관광의 성장 기회와 과제 짚는다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "2444d79fc85a21e348af84561717752f3a09597f",
-      "title": "제주항공, 고객 상담 역량 강화로 편의성 증대",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "3ca2c5bfd373f9fa155173fd51d104b9a7afa0e5",
-      "title": "현대글로비스, 수입 자체특송통관장 승인 획득…\"항공물류 사업 확대\"",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "12710a6437eca5b408908d1af107da48b9cebf12",
-      "title": "A2O 라이트, 데뷔곡 '니온'으로 음악방송 8관왕",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "6ba2c6879db661b4a5836edaf98e530ef9df004e",
-      "title": "'1박 2일' 여수 여행서 금화 분열…치열한 눈치 싸움",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "e248da70f7148615555c950cbfc0bf59f433643d",
-      "title": "인천시, 노후계획도시 주민대표 기준 수립",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "9c9ba1db85e3af3579b4f6ff4105d7d057877384",
-      "title": "영월군, 돌봄 자원에 한식 해외망 접목…의료관광 활성화 협약",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "434fce6bbc82c4068ffa9baa5ae51f0acbb09d22",
-      "title": "“2028 G20 정상회의, 이제는 인천!”... 인천시, 택시에 G20 홍보 스티커 부착",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "5ab4d673ab3b3728edf63f37e4ea5d0436052ab5",
-      "title": "영광군, 착한가격업소 영광사랑카드 결제 캐시백 5% 추가 제공",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "09b710b746af30ece118de45eb7594aacd5bcbf3",
-      "title": "[S리뷰] '1박 2일’ 여수 여행, 금화 앞에서 드러난 멤버들의 속내",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "f988f0a1ba84bbfc3e0ef1043c1126b26925c14d",
-      "title": "조선호텔앤리조트, 내년 종로·여수 신규 호텔 2곳 오픈…서비스 고도화",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "c80e525a46895391ba71ce6e4e001247b19b362b",
-      "title": "'아침마당' 조정래 감독, 10년 만 '귀향' 재개봉 이유 \"끝나지 않은 숙제\"",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "7553f696d75c25b482b7591ec5ffca7d8d3560d1",
-      "title": "호텔 침구 집에서도…CJ온스타일, 반얀트리·워커힐과 손잡았다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "c97847fbc96cb8595184279060a6d0259e3ac010",
-      "title": "서울관광재단-남대문시장상인회, 관광 활성화 ‘맞손’",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "31b44637196a3f8b2b4495856a808ef9fae5ae05",
-      "title": "서울관광재단, 남대문시장상인회와 맞손… 광화문 마켓서 관광 홍보",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "c60da454730a38b0550291be0e43d023a643c310",
-      "title": "박서함, '너에게 다이브' 종영…10대부터 30대까지 아우른 천의 얼굴",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "671b4afd0d845531df1ca1c4a042f4364673324d",
-      "title": "부산시, 부산~두바이 직항노선 유치 나선다…중장거리 항공망 확대 구상",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "487b678d6f368611cd075ec7d8997e11da3f6739",
-      "title": "한국 의료관광 어디까지 왔나…데이터로 진단하는 ‘요즘 관광’",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "96950385dcda0b18805f1460a358a6d928b4c105",
-      "title": "\"프리미엄 호텔부터 휴양지까지\" 11번가, 여행상품 특가 판매",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "fcbdc550cee42ddce34b8a45727a24a85ca0b699",
-      "title": "해외여행, 아시아 비중 74.3%로 확대…일본·중국 방문 늘어",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "b499649b2870795d8da67771c17e2852fd17262b",
-      "title": "\"호텔에 펼쳐진 빛의 풍경\" 롯데호텔 울산, 장태묵 작가 회화 전시",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "e14ac04b6c0904ff165e67c196c5000f369529be",
-      "title": "손석구·박보영, 강형철 신작 '너와 함께라면' 출연…촬영 돌입",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "8bee05ed365e159bc387752fd7781a2f8138a83c",
-      "title": "레쥬 골프 예능 ‘골당TV X-라이브’, 오늘 첫 방송…시청자 참여로 경기 판도 바뀐다",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "6a2cb0238a99d3871fad1bae4e7956cffe7c204f",
-      "title": "[제주 24시] 제주관광공사, 일본 마케팅‧팸투어로 크루즈 관광객 유치⋯해녀문화 체험 기항 프로그램 진행",
-      "date": "2026-11-02",
-      "region": "jeju",
-      "grade": "B"
-    },
-    {
-      "id": "0db9cabcbec422e63ff2007848c5127c65d0870d",
-      "title": "에어프레미아, 좌석 18석 줄여 공간 넓혔다…이코노미 간격 33인치로 - 머니투데이",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "314d20f72d0ec14559dec68622611ba406e45f8c",
-      "title": "관광공사, 코엑스서 '데이터 세미나'…의료관광 활성화 등 논의",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "f8e148d93b40fc516fa49307945472ff143b47cd",
-      "title": "강원관광재단, 속초해수욕장에서 ‘2026 맨발걷기, 속초’ 개최",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "ca179bb3165063976dd21769e5078670006b9c06",
-      "title": "‘영월군민의 날’ 2일 개최...오후 5시 영월 스포츠파크 실내체육관",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "89e98a3f61690ce0b5663ccbcef9c65a3a079bf5",
-      "title": "트리니티항공 '11월 더블 혜택 프로모션'…최대 25%↓",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "a3dfa6d4e92424d4259c91b3e1738cb77271d87b",
-      "title": "해남미남축제 첫날 7만명 방문…먹거리 판매 활기",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "ec0cbb4e9c94e65d31c0da16d935bd4cad6e9e21",
-      "title": "부산, 아이와 가족 행복축제 개최",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "15779d50f41d03acd784bb5fa0145bc45b8a6ec5",
-      "title": "이재용, 日 패키징 연구거점 점검…소재·장비 협력 논의",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "4de1f05bdf112f97f5a4b283d26a7852c0af5e16",
-      "title": "조선호텔앤리조트, 신규 호텔 오픈 본격 확대·경쟁력 강화로 성장 가속",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "436339a9f284f998592dfaf74f1906e8cca3db99",
-      "title": "여행가는 가을, 교통·숙박 할인받고 떠나요! - 전체 | 카드/한컷 | 멀티미디어",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "795d8537c0857f4fbf584bfeb7456c324df78305",
-      "title": "CJ온스타일, 워커힐 침구 7일 출시…호텔 협업 확대",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "1dfea963ed527ecafa59ebfdfdfe2530aaa84383",
-      "title": "김우빈 주연 드라마 ‘기프트’, 12월 5일 첫 방송…4인 4색 야구 신념 캐릭터 포스터 공개",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "e0126b998cc870724ef240ccc9ee3a0184871d2f",
-      "title": "11번가, 호텔 숙박 24만원대 판매…호텔 거래액 75%↑",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "ac3bcd7c8135f708cfddfa83502da534ce2b6f4a",
-      "title": "아이슬란드 온천 명소 블루라군, 1억유로 IPO 추진…관광 호황 겨냥",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "45506c751e44e5b6cdf16a5a6711eb598f41e33c",
-      "title": "부산불꽃축제, 7일 광안리·이기대·동백섬 밤하늘 수놓는다",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "6319f39ee79890f2ce71873b0558a03772df000d",
-      "title": "‘속초 해변 맨발걷기’이번 주 토요일 개최",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "02f630bb6125fa9f4deaa9e3a20f27edffef3d6b",
-      "title": "\"유럽 가느니 차라리\"…한국인 10명 중 4명 몰린 여행지",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "424dc0826701701ae37fc78351e76448e26b66fc",
-      "title": "과일 썰다가 발톱에 '쓱쓱'…태국여행 중 충격 장면",
-      "date": "2026-11-02",
-      "region": "thailand",
-      "grade": "B"
-    },
-    {
-      "id": "35f7d116093b45bc7cfcc6fb2f31a6ec8d0b9a38",
-      "title": "[NC박스오피스] 대작 없는 극장가...'치이카와' 주말 22만, 1위 독주",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "30a25d9d4bc0e95d43909f09a37749aaefcb07e7",
-      "title": "필리핀항공, 위탁수하물 제외 운임 '이코노미 슈퍼세이버' 도입",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "f0d046faf8d2b0ae8e97ba8b49a048db6ea9470e",
-      "title": "한국인이 사랑하는 여행지는…2년새 아시아 늘고 유럽·북미↓",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "b0c28b3459e99771b3ce803332b48b0b29a9286e",
-      "title": "\"광안리 밤바다에 불꽃이 내린다\"…7일 '제21회 부산불꽃축제'",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "280af9ada03f183405b998bb39e55786ae665439",
-      "title": "[북극항로, 강원의 준비를 묻다 ②] 동해 물류안보·묵호 관광…항만별 통합전략 필요",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "021e7fe82f9295dafcf14cd6e59eb69e39bbc2bf",
-      "title": "속초 바다 맨발로 걷고, 교실에서 음악 꿈 키우고…강원 문화·관광 자산의 새로운 가치",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "979de23e7b8958c16033b0245d7517cac9355967",
-      "title": "경북문화관광공사, 경주 미식·야경 한번에 즐기는 ‘경주 누들패스’출시",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "d73e4e966c451e541d6ca1fa4899f98999f74dc5",
-      "title": "‘신인감독 김연경2’ 4주 연속 2054 시청률 일요 예능 1위",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "83f8da0ac1cfd8e0ed645f30cc5c5ed27c859d90",
-      "title": "'2세트 내주고 벼랑 끝' 김연경 감독, 폭발했다 \"경기 끝나고 훈련 또 할 거야\" (김경2)",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "6762c60bc6015635ceeebd2c688bb7e99fb29677",
-      "title": "“호텔결혼식 축의금은 20만원? 하객이 왜 식대 신경 써야 하나”…당신 생각은[사연잇슈]",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "2ea8469a4b7fde8b3a7bed2718bad4558aa1507c",
-      "title": "워커힐 호텔, ‘더뷔페’ 리뉴얼 3주년",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "d198e4d491fcc200421c33a78b9ff4100f462ff0",
-      "title": "'전역 후 첫 단독 콘서트' 김재환, '여백:餘白' 성료",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "d36c2e36f8e4ac37f602994aeea3debab522f8ac",
-      "title": "고양시, 항공우주과학고·지축지구 고교 신설 추진…교육현안 해법 모색",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "1c518cc46fd5736eca54a99fbaebb3c1d24c90dc",
-      "title": "베트남 관광 살아났다... 빈그룹 빈펄, 하노이·호찌민 근교 대형 개발 박차",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "B"
-    },
-    {
-      "id": "032d666d03e0d9de1b4ebed9536a2d3a4775420b",
-      "title": "[KMI 공동기획] 수산업·관광업 위기의 울릉도…섬의 질적 성장 전략 필요",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "de784f84d0a5eee965251d87df9095f0a0360f39",
-      "title": "“저가 경쟁 끝났다” 프리미엄 좌석 40% 늘린 항공사 정체",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "d6cacf97cc087b785a7ea8f8cf0cd4c027655d7a",
-      "title": "버려진 땅에 뿌리내린 예술",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "95db4b538b0c53cf79514e2efe6c1565325b2de7",
-      "title": "해외에서 일정 짜는 단계부터 국내 차편 예약까지, 글로벌 OTA 연계 추진하는 올고에어",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "c9a246e13dea65b8fdf9f394f833c819b027c62f",
-      "title": "Phu Quoc welcomes sunny season with beachfront festivities",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "B"
-    },
-    {
-      "id": "bc83c5af33405862a6794f4bcc1b379b1284a4d3",
-      "title": "Imperious Alcaraz crushes dogged De Minaur in Vienna final",
-      "date": "2026-11-02",
-      "region": "kota",
-      "grade": "B"
-    },
-    {
-      "id": "78bfac93ea8c1752e7ba853cf0c56712c13f3331",
-      "title": "경주책인축제 성황리 마무리…책으로 하나 된 시민들",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "478df5518ce43b68ebee67996d905cfe7a41b955",
-      "title": "Long-distance flights can interfere with the internal clocks of seabirds",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "dca93cc71e99f003e6ac603f6ae3b57820b1a45a",
-      "title": "서울·부산 출발 ‘남도한바퀴’ 여수 관광·먹거리 수록",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "942d255e8103b492b2dbe4235687092c01851ce8",
-      "title": "112년 헤리티지의 승부수… 조선호텔, 종로·여수 품고 전국 영토 넓힌다",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "5670e69e079b88ae3d32bc6382907012ff7f63da",
-      "title": "The Strategic Implications of the New China-Laos Military Facility",
-      "date": "2026-11-02",
-      "region": "laos",
-      "grade": "B"
-    },
-    {
-      "id": "cfd75153de2dfc9819354ecc14ca4de754a655c5",
-      "title": "광안대교 수놓는 25인치 불꽃… 부산불꽃축제 7일 개막",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "cbe3415c67d046aedd349c8d35744a0508703c0e",
-      "title": "경찰, 부산불꽃축제 암표매매, 자리 장사 집중 단속",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "6250cca14bf8cca4727b52b478a0a4d25e9ef754",
-      "title": "이스타항공 임직원 국무총리·국토부장관 표창…항공안전 인프라 구축",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "59574dadbfa5b4f339681992334af8a8f44aba79",
-      "title": "호텔신라, 'DF1 철수가 곧 증익, 다음은 호텔' 증권사 발표에 강세",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "e97f6512d31d5771cd0265ec4a2632aa536dba6f",
-      "title": "부산서 열린 아시아 금융의 축제, ‘ASEAN+3 채권시장 국제포럼’ 개막 > 뉴스",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "eee2b1e448991d155b2d505b799f192545fa6a0a",
-      "title": "숫자가 보여주는 미래 여행길… 한국관광공사, 관광 데이터 세미나 연다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "fd4b4f8209dd10c7d7867d3eb5bf56ec6c34f159",
-      "title": "제21회 부산불꽃축제 7일 팡파르…‘부산의 꿈’ 밤하늘에 수놓는다",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "dbc7bcb9018c67bd0d955e21dbc9cf9a3c061c08",
-      "title": "Kalimaran festival celebrates Murut heritage, strengthens ties with other communities",
-      "date": "2026-11-02",
-      "region": "kota",
-      "grade": "B"
-    },
-    {
-      "id": "b35bb7be06206764fb8b7b94f320c9b28a43a85f",
-      "title": "트레저, 오늘(2일) 컴백..'SHOCK' 중독성 준비 完",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "e85dffbae38c1c8efe7472bd9070ebbedca23854",
-      "title": "조선호텔, 여수 ‘라마다 프라자’ 인수…호남권 첫 진출",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "135a0350a18ee76a25e3986e29c0c8f56d64478c",
-      "title": "트리니티항공, 11월 항공권 최대 25% 할인",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "e713862e32f19360b775dcb3f9a5181f3cc8591d",
-      "title": "[캐치트래블] 연말 여행객 잡아라…숙박·패키지 특가전 봇물",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "82f6e23655b790b761812c612a533e6d9b0d2099",
-      "title": "관광버스에서 들려온 심상치 않은 음악 소리?",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "afa8dfa19ec5b477b0854fb1db2a1879dce60d10",
-      "title": "'우리들의발라드' 이예지→송지우 톱6, 팬콘 출격…롯데호텔 한류 홍보모델",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "0036f7b93ba5e3cbd8532d68ca5b957902b73ad4",
-      "title": "에어부산, 부산∼광저우 신규 취항 기념 할인 행사",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "4d4b1559fe8bf1be44e115953a3b1a361d8e6e96",
-      "title": "(사)공주여성농업인센터, 작품발표회 및 한마음축제 개최",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "33b7d436172166d88a5bcdf0d524fb17114bd08e",
-      "title": "'걸리버 여행기' 300주년 판본…소인국 넘어 네 차례 여행의 풍자 복원",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "e50759c26851150495d36b53720929e984a9dcff",
-      "title": "에어부산, 부산-광저우 신규 취항 특가… 편도 14만9900원부터",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "5c9857be243ed15b29455e2d7f6a27b2c332d704",
-      "title": "13시간 美 비행 중에도 인터넷 무료…델타항공 와이파이 확대",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "55ed59782d07707bd83488e7f8db9ebc0fb9358e",
-      "title": "익산군산축협, 익산 국화축제 한우 시식행사 호응",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "e94c31462e5b887eac18fef833dbe2926a8c6372",
-      "title": "'다크 나이트'부터 '연지구'까지…홍콩 영화 촬영지 100곳 여행한다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "661ea5bba36d080cf0576290ea54af2fcfea0aa0",
-      "title": "호텔 만족도 가르는 샴푸·보디워시…한화리조트, 어메니티 싹 바꿨다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "67340b9824e49a60e1ec645e25716b68c9a4b437",
-      "title": "하노이 관광 명물 된 롯데몰…3년 만에 `1조 클럽` 입성",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "B"
-    },
-    {
-      "id": "3db333be882c7922a1a5a7ad77e92e3fbc91df7a",
-      "title": "제주항공, 고객 문의 처리 20%↑…AI 도입 등 상담사 효율성 높여",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "ce1b802a345ace90d947bfb4a77cfa6240b9f7f0",
-      "title": "일본 찾는 한국인 늘었다⋯해외여행도 가까운 곳으로",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "9bd877075b08f435311d9549871468a92e11086f",
-      "title": "현대글로비스, 인천공항 특송 수입통관장 승인…항공 물류 허브 구축",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "fb01a77de5c8bec1cf74e19d39b5e5dc8d32f8f1",
-      "title": "안동산림항공관리소, 대구광역시 산불진화 교육·훈련 실시",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "54d80a9d2fcfbee63f54b3bd86256c6f2e85aec9",
-      "title": "U.K. tries to map out impact of extreme weather on public services",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "579187a6fbae1d39daa7289f65a2492234a3af5d",
-      "title": "에어부산, 부산~광저우 6년 만에 재개…12월 2일 첫 운항",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "d5028c0eb751478aadc9e1dc7da1a5bf239a82f7",
-      "title": "인추협 공주, 사랑의 일기 세계대회로 지역 축제의 장 열다",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "34fcf0e364b21617aa29d1c9318e4ef8433d1c7e",
-      "title": "프리즘(PRIZM), 제7회 ‘체크인 갈라’ 개최…8개 호텔의 풍경 담은 연말 호캉스 선보여",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "ca42ac4dba643b380accc6b413a4ed7b87b3f33e",
-      "title": "11번가, 그랜드십일절서 호텔·해외여행 단독 특가…국내숙박 거래액 75%↑",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "b2bec59e107ff3b7fa07f3ba77286e9081f32caf",
-      "title": "“한국인이 사랑한 여행지는”…고물가·강달러에 해외여행 지도 개편",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "00a5a1cb985af637f1abc75d204f61309a4a1213",
-      "title": "Frankfurt cruise to 3-1 home win over Hamburg",
-      "date": "2026-11-02",
-      "region": "kota",
-      "grade": "B"
-    },
-    {
-      "id": "49ba1a4b69df65bdcb6d8199b4d58321bd85a99d",
-      "title": "Sabah to closely monitor project on Mount Kinabalu",
-      "date": "2026-11-02",
-      "region": "kota",
-      "grade": "B"
-    },
-    {
-      "id": "eed099bcdf66501048494b3ffaa32be5f15e0821",
-      "title": "부산관광공사, ‘서부산 관광 활성화 자문위원회’ 위원 위촉",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "9c1919c6e238dc9b08d78cc0b9f91c7bb470e92f",
-      "title": "2027년 여행객 발길은 어디로…빅데이터로 미리 보는 관광시장",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "57d15a58f0f1fd1bededf906d1e80bd45c6c8b9a",
-      "title": "'돌싱' 이시영, 애둘맘 안 믿기는 수영복 자태 \"우리셋 처음 여행…더 많이 기억에 남아\"",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "ad3f9adea6e66194d62498910c1c31c1ca9f84df",
-      "title": "한발 앞서 나가는 옥천군…농어촌기본소득, 지역 관광 연계 추진",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "69c2b93be93855918fd1203f6e90d89e8ca25109",
-      "title": "한국관광공사, ‘제3회 요즘, 한국관광 데이터 세미나’ 개최…K-의료관광·2027 관광 트렌드 조망",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "9ec3c2b75c8fa4673b3ea16541a95264a9cb9409",
-      "title": "투어스 “KSPO돔 응원봉 물결 생생…축제 헤드라이너가 목표”",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "aa2cd0f1247c41133fb8ead7d7a6420e94337fa3",
-      "title": "Thailand weather today, 2 November: thundershowers in 46 provinces, Bangkok showers",
-      "date": "2026-11-02",
-      "region": "thailand",
-      "grade": "B"
-    },
-    {
-      "id": "e04517149f013850acc52fd4b7c6a966f5eda51d",
-      "title": "'대체불가 No.1' 임영웅, 아이돌차트 평점랭킹 292주 연속 1위",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "688db0f49ed071137b62c1db6c0fae4bc010cb26",
-      "title": "[11월 2일] 제주도지사·도의장·도교육감·시장",
-      "date": "2026-11-02",
-      "region": "jeju",
-      "grade": "B"
-    },
-    {
-      "id": "01844d0f0d68c86ac66c98f2002f2638a29bcfc7",
-      "title": "82메이저, 11월 미주 투어 돌입",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "91791ec6af106fab5edda9d89eff6624bf45e2e1",
-      "title": "싸이커스, 오늘(2일) 'DIENAMITE' 강렬 컴백",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "684b3141ca4f63735b5c3927b0b6eb7ca2475db1",
-      "title": "투어스 \"목표는 빠른 시일 내 대상 수상\"..이유 있는 자신감 [인터뷰②]",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "483675513240887c2d31e896819da7e4940a34e0",
-      "title": "경남관광재단, 대만 '문화예술 관광' 확대",
-      "date": "2026-11-02",
-      "region": "taiwan",
-      "grade": "B"
-    },
-    {
-      "id": "547d9889f6aabd6a65fa0893ba31bd5fd7b3bbc3",
-      "title": "\"업무능력 만점\" 박민영, '나인 투 식스' 포스터 포착… 25일 첫방",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "fa2d135d5615d333e42853c209a3b96943ad9782",
-      "title": "최대 20만 원 결제 할인…하나투어, 겨울여행 페스타 돌입",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "9677430c78dc41d20ac993e4580d2a989c6954b5",
-      "title": "선푸꾸옥항공 창립 1년: 신생 항공사에서 글로벌 항공 대기업의 신뢰받는 파트너로 성장.",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "B"
-    },
-    {
-      "id": "2badda6e3e87b10ea54a8308c140162319abd283",
-      "title": "[EDITOR΄S LETTER] 우리의 이야기들",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "53536e7984d3421c341bfe03023f9a789345f911",
-      "title": "[TALK BACK] 결승선 너머",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "790923d681d4e673c6ef7b14c716b8a8656f42f3",
-      "title": "가성비 코스부터 뷔페까지 판교 호텔의 맛있는 11월",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "3d6a1aec0cf96bbc8c8c92db418ef3618224a09e",
-      "title": "[오늘의 날씨] 오후부터 전국 비 확대…제주 최대 60mm",
-      "date": "2026-11-02",
-      "region": "jeju",
-      "grade": "B"
-    },
-    {
-      "id": "0514eb2937ab93ecaea4d35f9549b1d3f42cc078",
-      "title": "트럼프 마러라고 리조트에 방공미사일 배치…\"경호상 위협 고조\"",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "e8a70fd9dacb50d0108024599487ca0fd3b33a1d",
-      "title": "고터·세빛 관광특구, 외국인 방문객 27.1% ↑",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "9b0c71563d57b65bd38c3594ed867d40c8b65eda",
-      "title": "서울·부산서 떠나는 ‘1박 4식’ 남도여행···최대 40% 저렴",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "05ab53b3acf54982a84108a6ac13eff5a1919dd8",
-      "title": "‘美 취항 드라이브’ 파라타항공, IATP 정식 가입…글로벌 정비 협력망 확대",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "43b0a41b1b722a91e378fae8f3dac336b3173761",
-      "title": "울산 동구, SNS 핫플부터 야경 즐긴다‘사계절 해양관광도시’ 도약 [다시 뛰는 부울경]",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "eb720884ead0067f28a0342a3dd288fec2f738af",
-      "title": "낙동강에 문화·관광 입힌다…서부산을 부산 새 중심으로 [다시 뛰는 부울경]",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "0efc862610a35f1c41bd2faeab30832983840ead",
-      "title": "마이리얼트립, 개인정보 유출…전화번호·여권정보도 포함",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "371be245877f01288230d9bffe121872dfef8fd9",
-      "title": "'암살자(들)' 손익분기점 넘었다…340만 돌파하고 장기 흥행",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "cc55ae1d8409bad045051139509b173438027b47",
-      "title": "'수능, 출제의 비밀', 박스오피스 3위로 출발…수능 특수 기대",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "da5ed8885e08e59039ca5e1194169844efe72a3f",
-      "title": "이재, 국무총리 표창 수상에 '한국 감사해'[★포토]",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "4eb3ceec301f0a5e4684bd7d3fabe11ce4f6b36c",
-      "title": "동맹에도 높아진 문턱…국회 국방위원장 ‘미국 비자 거절’ 왜?",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "c5c922cb888c927cb3e76149f0e9790eb6c5dfdb",
-      "title": "신세계그룹, 정용진 회장 복귀로 AI 통한 ‘미래 유통’ 구축·제주항공 신규 취항 연계 프로모션 진행",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "d569b208c2138fc98954c1cf8562b79e6726d55f",
-      "title": "Thailand’s ฿1,000 Departure Tax Plan Faces Backlash From Tourism Industry",
-      "date": "2026-11-02",
-      "region": "thailand",
-      "grade": "B"
-    },
-    {
-      "id": "924b1d4466ea256ab6cf2d3d48a7d002aae2503b",
-      "title": "부산 글로벌도시관광서밋 폐막…'지속가능한 관광 공동비전' 채택",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "d7d6b26048e0953a0e15db31d15cc7f648d75b17",
-      "title": "문체부, 관광개발 성과관리 시행…보조금 신청요건 강화",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "4d2b5bdf90ec38bdd7115202156273c98a5af887",
-      "title": "몽골 겨울 해외여행, 한국 3위…대한항공 동계 운항 32.6% 늘린다",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "7583f3f6465209c68080bc78f67b6afa38c15885",
-      "title": "통영시, 한국관광공사와 2026 코리아시즌 ‘하노이 돌담길 문화축제’ 참가",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "B"
-    },
-    {
-      "id": "321d7282f1a475f65fb19d1fdac14bd0e803379f",
-      "title": "29·30일 광주서 프로야구 PO…통합특별시 교통·관광 맞춤 지원",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "464a182ace2becd0e722e9f75e78023b3f8e0faf",
-      "title": "진에어, 12월24일 인천~호찌민 신규 취항⋯매일 밤 9시30분 출발",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "B"
-    },
-    {
-      "id": "73057b895b7e4095be451114d9d87903820536b5",
-      "title": "대한항공-아시아나항공, 공동 직업 특강으로 미래세대 꿈 응원",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "d563f4c163df79c9645e4f716a721d4589a60a80",
-      "title": "'24억 건물주' 권은비, 해외여행 경비 내기에 '후덜덜'…\"요리하겠다\" ('동네친구 강나미')",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "80db12a0b0a9a56aea0badf666605ef52f2bc6cf",
-      "title": "[공식] 르세라핌, 데뷔 첫 유럽투어 성료",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "dd336cb8dd4d049dde2ac6997b8c0e3fb3ca57f0",
-      "title": "\"실업급여로 日 여행? 취직하면 사진 찍자\"...강레오 분통 터트리게 한 청년들",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "65b26de2d500fcd486c7b931fb04fc2f92e9bd0d",
-      "title": "종근당 ‘더마그램 피디알엔 크림’, 관광공사 K약국 쇼핑 추천 제품 선정",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "c-99a602e39fb7daf3403b43d8dbd58809544170fe",
-      "title": "에어부산, 부산~광저우 노선 6년 만에 재취항…12월 2일부터",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "C"
-    },
-    {
-      "id": "c-066f11b3de7dbce93fbc00a09f0aa756f4929dbd",
-      "title": "대한항공·아시아나, 제4회 '세이프티 데이' 공동 개최",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "C"
-    },
-    {
-      "id": "c-a0a160ecdee11f3898ec6dbcde4cedcb84862642",
-      "title": "말레이시아항공 \"아마데우스 데이터 유출, 자사 시스템엔 영향 없다\"",
-      "date": "2026-11-02",
-      "region": "kota",
-      "grade": "C"
-    },
-    {
-      "id": "c-2d1af87352c21ffe04cab10dd348487c611593ed",
-      "title": "앤더블, 미니 2집 'Sequence 02: Attraction' 발매 쇼케이스 열어",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "C"
-    },
-    {
-      "id": "c-4207a238b49e815401e7a7c59118e2886e695a87",
-      "title": "PIC 사이판, 겨울방학 맞아 영어교육·가족여행 결합 프로그램 마련",
-      "date": "2026-11-02",
-      "region": "saipan",
-      "grade": "C"
-    },
-    {
-      "id": "c-47b830910a513f94973cae74393f8281ab438149",
-      "title": "온유, 단독 콘서트 서울 공연 마쳐…도쿄·타이베이 이어 월드투어",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "C"
-    },
-    {
-      "id": "c-0cc23faafb162aedee286e4fe98488674e151733",
-      "title": "파키스탄, 대만 항공사 영공 통과 전면 금지…중화항공·에바항공 항로 변경",
-      "date": "2026-11-02",
-      "region": "taiwan",
-      "grade": "C"
-    },
-    {
-      "id": "c-10130cfc4aa8b79592589bc3da698400402ffda8",
-      "title": "'욕망의 덫' 49회, 출산 팔찌가 쥔 단서…정선, 영훈의 외박 의심",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "C"
-    },
-    {
-      "id": "a1c2544219a27f69034eca0ee576b049e08164e1",
-      "title": "(사)공주여성농업인센터, 작품발표회 및 한마음축제 성료",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "efceb7ab29063887e046b889081446877a537b64",
-      "title": "충남문화관광재단, 11월 7일 태안서 ‘2026 라티에라 페스티벌’ 개최",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "617cd30e13ad4871e28b12e66f2e8a93b848471c",
-      "title": "2026 여수밤바다 불꽃축제… 17만 5천여 명 찾아",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "385334fe0be867fe9c91586e727ff33870b82f93",
-      "title": "포항, 지질교육부터 반려동물 문화축제까지…자연·동물 친화도시 가치 확산",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "d21b13d2eca6ebc879e70e0ca9e9535dd0a6ea6f",
-      "title": "기본소득 옥천군 인구증가율 전국 상위권…\"관광소득 효과도\"",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "d4d15c4af75ff28607a3ed5fe8ecc92f7055723f",
-      "title": "제주항공, AI 상담∙직원 교육 병행…문의 처리 건수 19.9% 증가",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "86397884a00ae5d2be9d5aa7d5cde5c39606c8c7",
-      "title": "[관가in] 예산 심사 앞두고 국회 앞 '한달살이'…숙소예약 전쟁",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "f4dbf48e6c35636bac291d7e17066357e158d9d2",
-      "title": "제주 드림타워, 국화 향기로 가을 맞는다",
-      "date": "2026-11-02",
-      "region": "jeju",
-      "grade": "B"
-    },
-    {
-      "id": "a9588bc5ecee5e5efa905efefde3b5dff56886c0",
-      "title": "전남대 여수캠퍼스, 하화도 관광자원 활용 콘텐츠 발굴 추진",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "f9b74e0ed1037c1762e4f87a23e9f9ca27436661",
-      "title": "인천아트플랫폼, 예술가 작업실 11월 6일 개방…창작 과정·결과물 공개",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "c3189d15f36bd9ea789042585bc8544cff5beaf9",
-      "title": "\"반려견과 함께 비행기 타고 제주로\"…일본 관광객 첫 투어",
-      "date": "2026-11-02",
-      "region": "jeju",
-      "grade": "B"
-    },
-    {
-      "id": "14b70eccc8f138e8a3c17b20cc6c1c1f6a7941b4",
-      "title": "경남 민주당 \"11개월째 심의 지연…우주항공도시 특별법 제정을\"",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "d794b77a74d478e3851c26a94d01785f882b418f",
-      "title": "2026 제주도민대학 온(ON) 페스타 개최",
-      "date": "2026-11-02",
-      "region": "jeju",
-      "grade": "B"
-    },
-    {
-      "id": "d4cb00e8ce7fab968ba649dab0d9ac13306685ac",
-      "title": "대만 타이베이 딘타이펑보다 맛있는 현지인 딤섬 맛집, 난징푸싱역 리위안탕바오관(Li Yuan) | 김군의 여행스케치",
-      "date": "2026-11-02",
-      "region": "taiwan",
-      "grade": "B"
-    },
-    {
-      "id": "d663986c45481a785a106bd6c327af68abb01f37",
-      "title": "부산관광공사, 부산 남구 새빛기독보육원에 ‘희망의 발걸음’ 을 선물하다",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "71f839ee6bdd2534434a98afbcedc40c9886a1fb",
-      "title": "“겨울여행, 지금 예약하면 혜택이 쏟아진다”…여행사 4곳, 할인·경품 경쟁 후끈",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "e945d1234af16ec31c7e4600b89f467ced874d37",
-      "title": "현대글로비스, 인천공항 수입 통관장 승인…항공물류 사업 확대",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "c0d6da69af36a7272eac7e417fa391e6c1ecda83",
-      "title": "“도쿄는 이제 여행 아닌 주말 나들이죠”…해외 찾은 10명 중 4명 일본행",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "cc51c140939b95cc29b2a42cdd8b5e8bc8ff7cab",
-      "title": "박종원 담양 군수, '격이 빛나는 문화관광' 핵심 과제로 제시",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "755ce46665c9712633a36989c4f1e43bfbcfd150",
-      "title": "담양군 박종원 담양군수 “머무는 관광으로 지역상권 살려야”",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "cdf7f03abf22344797244a090198bf79fd800488",
-      "title": "[금값시세] 11월 2일, 순금 판매가 9000원 상승 귀금속 동반 강세",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "3e066e5e450e97619bfd14c7c77ef6b5e0f1d6c0",
-      "title": "한국관광공사, K-의료관광 시장 분석…2027년 여행 흐름 전망",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "697050673cc333af9bc2def8db42023edf31797f",
-      "title": "고군산섬잇길 개통 기념 걷기행사 성료…해상 트레킹 명소 알려",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "56c33a7baf584416ccfbfd79e63898793a43a53a",
-      "title": "생계 부담에 미뤄둔 가족여행…군산시 소룡동 취약계층 8가구에 경주 나들이 선물",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "365cbb7ce2fc3c4cd830187c3f8186456e5e4779",
-      "title": "공주반포초, '2026 미소지기 꿈나무 축제' 성황리 개최",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "758b9fd22b5c55afdf71cd1f7c9508ac38da1ce9",
-      "title": "“하와이가 여수에 떴다”…남태평양 섬 문화·공연으로 만나는 알로하의 매력",
-      "date": "2026-11-02",
-      "region": "hawaii",
-      "grade": "B"
-    },
-    {
-      "id": "3fd09d3c6eec767305785e5132d2e815f95fde23",
-      "title": "문경새재에 물든 사과빛 가을, 16일간의 문경사과축제 성료",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "dff01849d7aa75e53ca228a69d19289bbd7aa669",
-      "title": "경주책인축제 성황리 마무리…시민·작가·서점 ‘책으로 소통’",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "7ab2be25399c88329b46824a47272e3bdcc880c8",
-      "title": "서울시, 의료관광객 위한 의료친화 숙박시설 19곳 선정",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "cfa1b7ced93e2ce9ab31c8a58e75986d450c37f0",
-      "title": "[포토뉴스]속초소방서, 속초관광수산시장서 화재예방 캠페인 전개",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "f8a289359e365c15e17953cdd0772d54c780a1cb",
-      "title": "교원투어 여행이지, 그룹 창립 41주년 기념 ‘고객 감사제’ 실시",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "cda2e0aee674a2d8e3507a7b51640252defccdbc",
-      "title": "대구시·대구문예진흥원 트래블리더 18기 초청 대구관광 팸투어 성료",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "8afa97810b071e0b8b4ce99dd3e3e8b4134d7d49",
-      "title": "“나랏돈으로 부부가 신나게 해외여행? 용납 못 해”…배당금 못 박은 트럼프",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "3a70994c93c7b18ffc5ad58eaa64a32126085e87",
-      "title": "항공자격시험 응시자 대기 줄인다…TS, 온라인 예약 도입",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "ce850bbc1996dffbe4c0d18e085fc4cd60e5d0b0",
-      "title": "블루라군 온천, 아이슬란드 관광 산업 인기에 1억유로 기업공개 계획",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "bac63e76e7d849757c794d3430307c3c52597a2d",
-      "title": "발리남부투어 여행코스 최소7시간 관광 가격 예약 꿀팁 총정리 | 다빛의 다 빛나는 순간",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "58f5576a6418c1504531a303db3f4e9f99ab8ad2",
-      "title": "공주시, 제2회 ‘마을 BUS킹 축제’ 성황리 개최",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "497de97ff498bedab9274944c4b210d1b1c09a2d",
-      "title": "[단독] 필리핀서 한국인 관광객 총기 강도 피해…용의자 3명 중 1명 체포",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "652cf5579165ca89c99fd8754e8fdf182f541e58",
-      "title": "롯데면세점, 싱가포르 창이공항과 ‘WOWS 2026’…글로벌 VVIP 정조준 | 더구루",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "7a9504c039d1c3fe586662867650355ed232e865",
-      "title": "포항은 반려동물의 천국...제10회 반려동물 문화축제 1만여 명 참가 대성황",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "326438112c95a7c7c0c5132801825f868dbe0208",
-      "title": "이소희, 국민의힘 ‘일일 우수의원’ 이어 ‘주간 우수의원’ 선정",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "10338da6badeeb83344c3c6d6f765f838fae40ab",
-      "title": "“쓸모의 재발견”... 인천 검단구, 2026 검단구 업사이클 페스티벌 성료",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "b8f1c0bd5d54e26d62f8b63e13cfb2be4e9e8e8a",
-      "title": "제주관광공사, 일본발 반려견 동반 제주 여행상품 첫 운영",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "8d9023c8cf3d0f1b4646b5b0f9d421ccb885e02e",
-      "title": "강릉시, 제26회 한국문화관광해설사 전국대회 개최…전국 해설사 한자리에",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "fb0abc29cbdbff93da1e922836f1712d2b59f474",
-      "title": "사람이 머무는 거리의 힘 증명한 '2026 태안 거리축제'",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "7d527c90f1576bc01e6759bb130732dadc8f5559",
-      "title": "일본 관광객 153명 청주공항 입국…에어로케이, 지방도시 노선 확대",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "9f0c5398bccc836aead8a905d1d6a50ca1422676",
-      "title": "장성 다문화 엄마들, 부여로 떠난 ‘배움의 졸업여행",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "0fbe71ac38195492c77bf69b3b6c944032d63dd2",
-      "title": "광주도서관, 문화동아리 작품전시회 '아름다운 동행전' 개최",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "7d0d4e8a8609535da045698f52e362ad30210725",
-      "title": "하버 플라자 호텔 & 리조트, 비즈니스 트래블러 선정",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "5bd2c750f08864620733210c5b662da01f0f950b",
-      "title": "손석구·박보영, 부부 호흡맞춘다…영화 '너와 함께라면' 캐스팅",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "cb0d4d5c89d22777c48bf38c707702dbfcdfda0c",
-      "title": "부산∼두바이 직항노선 추진…에미레이트항공 부산지점 개소",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "d4ef75733ee087c7e96513e118a63237270b966f",
-      "title": "별 보고 음악 듣고… 속초서 즐긴‘3천 년 전으로의 여행’",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "e7fdf72a3e61907550bb92d655ce3e58e24b204e",
-      "title": "에어부산, 부산~광저우 취항 기념 특가 항공권 선보여",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "6a6febf975342d8cce13837c007c9be788a67751",
-      "title": "경주시시설관리공단, '슬기로운 경주관광' 겨울여행 특별주간 시행",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "7aca89b12a12b8b53b4351756f99cdaa8ea2acf4",
-      "title": "담양군, ‘군정 소통의 날’서 체류형 관광도시 조성 강조",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "3e85cb25b1a674896d9d8a24da5fa0a9671cdcb9",
-      "title": "경주 관광지 돌면 경주페이 최대 3만원 받는다",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "d56ba04b007bb80d7a9d0036024a03c77229fcaf",
-      "title": "제21회 부산불꽃축제, 11월 7일 광안리해수욕장 등 3개 지점서 개최",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "b53cfa17bd565370a539dd6ec0f4b494ee88b612",
-      "title": "Malaysia can learn from Europe's three-day emergency stockpiling advice, says academic",
-      "date": "2026-11-02",
-      "region": "kota",
-      "grade": "B"
-    },
-    {
-      "id": "65fa4addaf6cb46d69728fe5803e79dd495a67f1",
-      "title": "Fake cosplaying delivery rider arrested over slew of Pattaya bag snatches",
-      "date": "2026-11-02",
-      "region": "thailand",
-      "grade": "B"
-    },
-    {
-      "id": "da4e4aa9e9ac547783ba8ec8cf69c4fc9f24f3c3",
-      "title": "푸꾸옥에 가족 단위 관광객을 겨냥한 호텔들이 더 많이 문을 열었습니다.",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "B"
-    },
-    {
-      "id": "fc8aba7035809fab71cbe35dbc24c6851d1df668",
-      "title": "Cat stationmasters become Hiroshima tourism ambassadors",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "d4ea7b8108585b9f32b9c7d04d05367dc162c8b0",
-      "title": "15 year old golfer critically hurt by lightning at Chachoengsao golf course",
-      "date": "2026-11-02",
-      "region": "thailand",
-      "grade": "B"
-    },
-    {
-      "id": "c4728a514f76d4c2d30871ba229f47f47e065fd9",
-      "title": "‘변용의 기술’ 선보인 제주비엔날레, 3일부터 ‘무료 개방’",
-      "date": "2026-11-02",
-      "region": "jeju",
-      "grade": "B"
-    },
-    {
-      "id": "868f99adde9e0e21aec854558fb46913544f6e77",
-      "title": "Strings Hotel Tokyo InterContinental Launches Shine Muscat and Chestnut Chinese Afternoon Tea",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "6657a64be733033cb441b39bacfd2b515a9fd1d5",
-      "title": "경주 면 요리·관광 결합 '누들패스' 출시",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "ad5c8ebe6dedf7a01271f108506bbf2bad7c0175",
-      "title": "부산관광공사, 서부산 관광 활성화 위해 자문위원 7명 위촉",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "2505a0aa657f413870f06a1b0e41bc56121fd628",
-      "title": "#SHOWBIZ: 'A new rainbow': Social media personality Dr Fie marries Captain Amrul Nizar",
-      "date": "2026-11-02",
-      "region": "kota",
-      "grade": "B"
-    },
-    {
-      "id": "31938677827add25b8a8e015387ebbd99c8f871c",
-      "title": "Suvarnabhumi to shrink duty-free shops for pick-up counters, premium service",
-      "date": "2026-11-02",
-      "region": "thailand",
-      "grade": "B"
-    },
-    {
-      "id": "de320042112e4ebc3c522854221e38d02e4a5ee3",
-      "title": "호치민시: OCOP 상품과 연계된 농촌 관광 개발.",
-      "date": "2026-11-02",
-      "region": "vietnam",
-      "grade": "B"
-    },
-    {
-      "id": "c80ef148cd9ee7a8b25df0948bee999ebc0419fe",
-      "title": "Japan-supported Grand Egyptian Museum marks first year of operations",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "270e07add7d848f8ac8f71f9fe77582a6d25d99e",
-      "title": "한국인이 가장 사랑하는 여행지 1위 ‘일본’",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "ff5804fb8bc7b0375d26c37698ea70ee4bb4c6b2",
-      "title": "관광공사 5일 인사청문...제주연구원장 인선 착수",
-      "date": "2026-11-02",
-      "region": "jeju",
-      "grade": "B"
-    },
-    {
-      "id": "cf5467a0b62e20517b356467b6bb28d946ccd75d",
-      "title": "제주 김정희 시화 동시집 ‘작은 여행자 도꼬마리’",
-      "date": "2026-11-02",
-      "region": "jeju",
-      "grade": "B"
-    },
-    {
-      "id": "269962056dd9fa3361d9517b3908c620a3af487b",
-      "title": "Hong Kong stars Josie Ho, Stephy Tang showcase their region’s film industry at HIFF",
-      "date": "2026-11-02",
-      "region": "hawaii",
-      "grade": "B"
-    },
-    {
-      "id": "8be5d161da58e1ff034a03d35028c87156e5c23b",
-      "title": "반려동물과 함께 하는 제주 여행길…日여행사 협력 프로그램 선보여",
-      "date": "2026-11-02",
-      "region": "jeju",
-      "grade": "B"
-    },
-    {
-      "id": "1fec5cf7d42b265af754442f3a620cb556de54ad",
-      "title": "# 여수자유여행",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "50850c82d3b320a68e739a62d1f06ae2f026159a",
-      "title": "모두투어 11월 '크루즈 메가 페스타' 열어, 단독 전세선 상품 내년 2회로 확대",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "2de0ab00f9de8e11e6f81d91c3b8cbd17a9b2b8e",
-      "title": "첫 '밀양매운맛축제' 4만명 방문…맛나향고추·스파이시존 인기",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "d7bd85d2c98772e94aec5980c2f6c900b862e863",
-      "title": "유럽 대신 일본·동남아로 몰렸다…해외여행 ‘근거리’가 대세",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "b98fa2af15a56dd226e08cdd71e9ee75e32b07b1",
-      "title": "일본 온천여행, 한국인은 여기로 몰렸다…예약 1위 숙소는?",
-      "date": "2026-11-02",
-      "region": "japan",
-      "grade": "B"
-    },
-    {
-      "id": "03b65645f49ee6963c3cd915b55ff03f3c2101be",
-      "title": "면요리 맛보고 동궁과 월지 야경까지…경주 ‘누들패스’ 선보여",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "f51cbea16c31db9d7ae630df079b65ae20de38fc",
-      "title": "'수능, 출제의 비밀' 개봉 첫 주말 한국영화 박스오피스 1위",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "b26f1e2867507989f1fbf8b903e232e64692fbe2",
-      "title": "트럼프 “미국인 ‘승리 배당금’ 670만원, 한국 여행에는 쓰지 마” [핫이슈]",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "575b87d7a59a491e7baf0f87b7136e8515ca6bca",
-      "title": "‘Doing their best to make ends meet’: Small businesses struggle with busy typhoon season",
-      "date": "2026-11-02",
-      "region": "guam",
-      "grade": "B"
-    },
-    {
-      "id": "d866f7fe242753b3ae6b34d3824d855220f53539",
-      "title": "배우 ‘김재원’, 옆선까지 최종합격인 면접관 한진우 [JP포토]",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "b76e1fb26e9bfec05f08696cd7f89202a80fa99d",
-      "title": "배우 ‘배강희’, 합격자 맞이에 진심인 면접관 차주원 [JP포토]",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "d464abe5ee2202d34ce37757cab30c036c0295b9",
-      "title": "5억짜리 영화 118개국 선판매 … CJ ENM의 새 흥행 공식",
-      "date": "2026-11-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "3adcbf152cb814432d08478dd38cba0fdbad76a7",
-      "title": "New airport concessionaire pick faces protest, negotiations will continue",
-      "date": "2026-11-02",
-      "region": "guam",
-      "grade": "B"
-    },
-    {
-      "id": "2ab6f5a37d49671dc5067d6372e2b56ba749a529",
-      "title": "트리니티항공, 제주도·제주관광공사와 ‘내륙-제주 노선’ 프로모션 전개",
-      "date": "2026-11-02",
-      "region": "jeju",
-      "grade": "B"
-    },
-    {
-      "id": "ba4d92f2c3a3d2c7e61f34bf6fa1e5f77e41f86f",
-      "title": "靑 “군공항 이전 포괄협정, 한미간 큰 틀서 거의 합의…광주도 포함”",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "69c5f6b0ad6bac78f4bf375bd3325e82d031e680",
-      "title": "‘1600℃’ 버티는 세아의 ‘초내열합금’… 美 우주·항공 ‘정조준’",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "5b3c74cd27455c4ca70ffeaa4602956d879d4734",
-      "title": "일·휴식 함께, 체류형 관광 '보령워케이션 센터' 개관",
-      "date": "2026-11-02",
-      "region": "korea",
-      "grade": "B"
-    },
-    {
-      "id": "a7e6aedec04e22910068d93447ac3284f1dac853",
-      "title": "'AI 맛집·여행 지도' 니어랩스, 경기혁신센터서 시드 투자 유치 - 머니투데이",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "346d337637a75092cde8ecbfcbdf2845c34fc5f2",
-      "title": "Bihar CM Launches First Direct, Non-Stop Flight Between Gaya-Bangkok",
-      "date": "2026-11-02",
-      "region": "thailand",
-      "grade": "B"
-    },
-    {
-      "id": "b366ea88f9b951da2ed3da4a3b11b23c82119baf",
-      "title": "강레오 \"실업급여로 여행온 청년들 사진 요청 거부…열받았다\" - 머니투데이",
-      "date": "2026-11-02",
-      "region": "industry",
-      "grade": "B"
-    },
-    {
-      "id": "4bfc4b36e2277abd90ad8c99b5704cba33b17020",
-      "title": "Vietjet launches direct flight from Hanoi to Tainan (Taiwan, China), further expanding its international flight network.",
-      "date": "2026-11-02",
-      "region": "taiwan",
-      "grade": "B"
-    },
     {
       "id": "c-f6eff734746668d1d99bdd53d5cdaee47d9a5397",
       "title": "괌공항 \"11월 좌석 공급 23%·운항 편수 22% 감소\"",
@@ -206712,6 +203211,489 @@
       "title": "호텔신라, 정기 임원인사…“차세대 리더 승진”",
       "date": "2026-12-02",
       "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "c-9207858ea8fa9bd5088d42396d15603ce4db3924",
+      "title": "모두투어, 내년 1분기 해외여행 예약 28.7% 증가…일본·중국 비중 확대",
+      "date": "2026-12-03",
+      "region": "industry",
+      "grade": "C"
+    },
+    {
+      "id": "c-32911f116e7d5d1bab97c366d99d532bdddd3711",
+      "title": "부산 중구, 4일부터 59일간 '광복로 겨울빛 트리 축제' 개최",
+      "date": "2026-12-03",
+      "region": "korea",
+      "grade": "C"
+    },
+    {
+      "id": "c-8d411119abe4bc0538cc6d415cef75765887bc32",
+      "title": "태국관광청, 방콕 재방문객 겨냥 '다시 사랑에 빠지다' 홍보 영상 2편 공개",
+      "date": "2026-12-03",
+      "region": "thailand",
+      "grade": "C"
+    },
+    {
+      "id": "c-0cde866862dacf019d27ae9bcb32a94e4f448c9b",
+      "title": "'인간극장' 4부 '환갑의 신혼 일기', 가수 나미애·작곡가 김인효 부부의 신혼",
+      "date": "2026-12-03",
+      "region": "",
+      "grade": "C"
+    },
+    {
+      "id": "9da0d0e3b40f8802cbba1d0a7908b898205096c7",
+      "title": "12월 3일 여행 데이터 — 태국 34°C",
+      "date": "2026-12-03",
+      "region": "guam",
+      "grade": "C"
+    },
+    {
+      "id": "438772457d50322c38e378d9c6d6cccbb9d421f5",
+      "title": "오늘의 환율 — 1 USD",
+      "date": "2026-12-03",
+      "region": "guam",
+      "grade": "A"
+    },
+    {
+      "id": "d91ff3dc9377b751e54f95b033808859b6d288dd",
+      "title": "오늘의 환율 — 1 USD",
+      "date": "2026-12-03",
+      "region": "saipan",
+      "grade": "A"
+    },
+    {
+      "id": "1b1bf2c86fd3bf604d34b0ef7968c90cb216c03c",
+      "title": "오늘의 환율 — 1 USD",
+      "date": "2026-12-03",
+      "region": "hawaii",
+      "grade": "A"
+    },
+    {
+      "id": "da4230500235c70b8ec679468b769ec4db9abaec",
+      "title": "오늘의 환율 — 100 VND",
+      "date": "2026-12-03",
+      "region": "vietnam",
+      "grade": "A"
+    },
+    {
+      "id": "32dc53f939538d972fc2de268a79e2f7d41e065c",
+      "title": "오늘의 환율 — 1 MYR",
+      "date": "2026-12-03",
+      "region": "kota",
+      "grade": "A"
+    },
+    {
+      "id": "838c6c40c1e1c869523f56cbff65f76c0c2852f6",
+      "title": "오늘의 환율 — 100 LAK",
+      "date": "2026-12-03",
+      "region": "laos",
+      "grade": "A"
+    },
+    {
+      "id": "1e593356f7c6c878d609d023eb5715a3511ecb15",
+      "title": "오늘의 환율 — 100 JPY",
+      "date": "2026-12-03",
+      "region": "japan",
+      "grade": "A"
+    },
+    {
+      "id": "2e3770a1b61c99ce153caf01c6ccb8ca5a84459b",
+      "title": "오늘의 환율 — 1 THB",
+      "date": "2026-12-03",
+      "region": "thailand",
+      "grade": "A"
+    },
+    {
+      "id": "20ec290ee8c10a2521d01d726cb939c338c59bf8",
+      "title": "오늘의 환율 — 1 TWD",
+      "date": "2026-12-03",
+      "region": "taiwan",
+      "grade": "A"
+    },
+    {
+      "id": "876fa592f3268b9a6a9adfdfce36fd5b777ae92c",
+      "title": "오늘의 날씨 — 하갓냐",
+      "date": "2026-12-03",
+      "region": "guam",
+      "grade": "A"
+    },
+    {
+      "id": "b18a95c55b4b807b3e9ee6d30a598e05de0cae61",
+      "title": "오늘의 날씨 — 사이판",
+      "date": "2026-12-03",
+      "region": "saipan",
+      "grade": "A"
+    },
+    {
+      "id": "1c8086cad00c80566a261335cbe1a3cd8c3e3efe",
+      "title": "오늘의 날씨 — 호놀룰루",
+      "date": "2026-12-03",
+      "region": "hawaii",
+      "grade": "A"
+    },
+    {
+      "id": "425f698e22cdc2b220fc81d6aa290f5b289ba2dd",
+      "title": "오늘의 날씨 — 다낭",
+      "date": "2026-12-03",
+      "region": "vietnam",
+      "grade": "A"
+    },
+    {
+      "id": "edba2cea381205d93acb5f90dcae38ba663ad0cd",
+      "title": "오늘의 날씨 — 코타키나발루",
+      "date": "2026-12-03",
+      "region": "kota",
+      "grade": "A"
+    },
+    {
+      "id": "b4e18efcb462d9c76913282b441169eabe618a4f",
+      "title": "오늘의 날씨 — 비엔티안",
+      "date": "2026-12-03",
+      "region": "laos",
+      "grade": "A"
+    },
+    {
+      "id": "62ada7d01497cee7f6cf38911777d4fbaa257955",
+      "title": "오늘의 날씨 — 제주",
+      "date": "2026-12-03",
+      "region": "jeju",
+      "grade": "A"
+    },
+    {
+      "id": "6eddc1175ddaa95dc16f3e5af83960259e7f5188",
+      "title": "오늘의 날씨 — 오사카",
+      "date": "2026-12-03",
+      "region": "japan",
+      "grade": "A"
+    },
+    {
+      "id": "78d77c2ba508020621ef7fe68ddd6335476634cd",
+      "title": "오늘의 날씨 — 방콕",
+      "date": "2026-12-03",
+      "region": "thailand",
+      "grade": "A"
+    },
+    {
+      "id": "1efd89207dbe0be942f1a85affc7df327faf9667",
+      "title": "오늘의 날씨 — 타이베이",
+      "date": "2026-12-03",
+      "region": "taiwan",
+      "grade": "A"
+    },
+    {
+      "id": "d33721446410ab02aed08dea11e55a4409698723",
+      "title": "에어프레미아 빠지는 하와이 노선…대한항공 단독 노선 되나",
+      "date": "2026-12-03",
+      "region": "hawaii",
+      "grade": "B"
+    },
+    {
+      "id": "9adbff56a311d6b5755c895f358df535bdfdb8e9",
+      "title": "경주 신라문화제, 방문객 14만2,427명·관광소비 55억2천만원",
+      "date": "2026-12-03",
+      "region": "korea",
+      "grade": "B"
+    },
+    {
+      "id": "d8332da83b2e8edd662b6a08fc7ea0180cf4b7e3",
+      "title": "부산관광공사, ‘2026년 디지털 인재양성 유공’ 부산광역시장 표창",
+      "date": "2026-12-03",
+      "region": "korea",
+      "grade": "B"
+    },
+    {
+      "id": "cd445dab526919a449fa61f102b311524cc66e44",
+      "title": "안동도서관, 학교에서 만나는 여행 인문학 성료",
+      "date": "2026-12-03",
+      "region": "korea",
+      "grade": "B"
+    },
+    {
+      "id": "fca6ac3e6efe9eb5eba23f5eabc539170904eb18",
+      "title": "[D-BIZ 글로벌 뉴스] 썬푸꾸옥항공, 다낭발 서울·방콕 첫 국제선 취항",
+      "date": "2026-12-03",
+      "region": "thailand",
+      "grade": "B"
+    },
+    {
+      "id": "2d2ab14aaef14c925c72640fffbde6619c5a2b95",
+      "title": "Tourists' hilarious reactions to live shrimp sushi in Japan are just too hard to miss",
+      "date": "2026-12-03",
+      "region": "japan",
+      "grade": "B"
+    },
+    {
+      "id": "b5e8d5343ac7eb904d1abd6dc88ebe04935248d2",
+      "title": "영암군 관광두레, 2년 연속 문체부 장관표창 수상",
+      "date": "2026-12-03",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "75a7ce04cb5f0afe8d627779ea266429bb9b0fa5",
+      "title": "‘배터리 프로젝트’ 영암 유치 성공...“관광 혁신 기대”",
+      "date": "2026-12-03",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "d732f7e26c4eca0d4d2ccc5cadb4d2f080099c1d",
+      "title": "코레일관광네트웍스, 제천서 만나는 ‘화이트 크리스마스’ ... “겨울 감성 깨우는 기차여행”",
+      "date": "2026-12-03",
+      "region": "korea",
+      "grade": "B"
+    },
+    {
+      "id": "b299be994d2d48aeec3e3664e6cbc8ee7aa86f30",
+      "title": "[항공권 가격 추이] 12월 1주차 유류할증료·제주 500원 운임·해외 최대 12% 할인",
+      "date": "2026-12-03",
+      "region": "jeju",
+      "grade": "B"
+    },
+    {
+      "id": "5be800683f3a220758eea5ba9270bbd22eec95df",
+      "title": "유럽 기차·투어 할인 혜택 더했다···트리니티항공 ‘연말연초’ 항공권 할인",
+      "date": "2026-12-03",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "8809fa5f5a4e7256df73a96dfb3cca730206466a",
+      "title": "'참담한 사고' 꿈의 데뷔전 비극, 슬램 KO→33세에 안타까운 사망 \"철저히 조사할 것... 재발 방지 약속\"",
+      "date": "2026-12-03",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "9d431bb8586bc74dff8d165045daa801a35a9bd8",
+      "title": "쿠알라룸푸르~김해 하늘길 열렸다...김해시, 말레이시아 관광객 유치 본격화",
+      "date": "2026-12-03",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "ff21093339f96a72ca78dddf527836b1749cd56a",
+      "title": "인천공항 연결 GTX-D·E, 국가철도망 반영…\"미래성장 기반\"",
+      "date": "2026-12-03",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "9db4b06e05115c48845effea1aa1aab0764eff78",
+      "title": "Kauaʻi Shops ‘Might Not Make It’ After Storm",
+      "date": "2026-12-03",
+      "region": "hawaii",
+      "grade": "B"
+    },
+    {
+      "id": "a661a245554b860cce52fe3569348f444b379ffc",
+      "title": "NST Leader: Flood-hit Selangor needs answers, not more assurances",
+      "date": "2026-12-03",
+      "region": "kota",
+      "grade": "B"
+    },
+    {
+      "id": "17adf1b1f29a3a5de560e20640900b4093ac537e",
+      "title": "Police hunt man after Mercedes crash kills two women on Federal Highway",
+      "date": "2026-12-03",
+      "region": "kota",
+      "grade": "B"
+    },
+    {
+      "id": "41b6336fca1458cd02d52a20733848a5c10a501b",
+      "title": "다낭은 아시아에서 가장 매력적인 관광지로 발돋움하는 것을 목표로 하고 있습니다.",
+      "date": "2026-12-03",
+      "region": "vietnam",
+      "grade": "B"
+    },
+    {
+      "id": "ce580da1950d023745986d696d236a7fcbea259a",
+      "title": "Nadma links 45 warning sirens to faster flood alerts in Selangor",
+      "date": "2026-12-03",
+      "region": "kota",
+      "grade": "B"
+    },
+    {
+      "id": "1df328e87fac79a45956fe24660d38915e065767",
+      "title": "Five years on, the China-Laos Railway is changing lives",
+      "date": "2026-12-03",
+      "region": "laos",
+      "grade": "B"
+    },
+    {
+      "id": "afafa4bfaca589c6e576d67ae931527c2c5ecada",
+      "title": "Atelier Ace Announces Ace Hotel Osaka",
+      "date": "2026-12-03",
+      "region": "japan",
+      "grade": "B"
+    },
+    {
+      "id": "e2dc2230afc0eca84c0aa2ff008ec72949ef356a",
+      "title": "High-powered motorcycle splits in two in fatal crash",
+      "date": "2026-12-03",
+      "region": "kota",
+      "grade": "B"
+    },
+    {
+      "id": "e266543413805d2157e527d85d4ee801488d569c",
+      "title": "다낭은 2027년 다낭 새해 축제를 발표했습니다.",
+      "date": "2026-12-03",
+      "region": "vietnam",
+      "grade": "B"
+    },
+    {
+      "id": "034492c4ecbb58f156089dd41b2c8cf39d4989b9",
+      "title": "美 FAA청장 \"항공기 이륙 중단 사태, 광케이블 결함·하청업체 탓\"",
+      "date": "2026-12-03",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "15c305759edd40774b2c357c174597e286191e0b",
+      "title": "에어부산, 부산~광저우 첫 운항...예약률 90%대 흥행 예고",
+      "date": "2026-12-03",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "9598f4cca9b29e4f7dde9531119e6474c6155809",
+      "title": "하노이는 많은 버스 노선을 옌서 버스 터미널로 이전할 계획입니다",
+      "date": "2026-12-03",
+      "region": "vietnam",
+      "grade": "B"
+    },
+    {
+      "id": "f71db9e3a1caa941e1587d6e967ae7430696435a",
+      "title": "군위 청년들이 만든 `팜투테이블`, 청년 관광두레플러스 `우수 사업체` 선정",
+      "date": "2026-12-03",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "953cf0cb7dd484b6e3b02962636473fdfd608a87",
+      "title": "넷플릭스 12월 영화 4편 공개…‘오케이 마담2’부터 ‘더 드라마’까지",
+      "date": "2026-12-03",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "4a10ce958cc68a0d3b5464967d158419ae628a88",
+      "title": "'26.11월 소비자물가 동향",
+      "date": "2026-12-03",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "cce454b3d12713047000f9664e069df3a27b8702",
+      "title": "명연주시리즈 대미 장식할 김봄소리·BBC 필하모닉 내한 공연",
+      "date": "2026-12-03",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "0b2ec1ad04fba388617f4f4435a9346aa96a6122",
+      "title": "골목·시장 찾는 '로컬 딥다이브'…지역 관광 재편 전망",
+      "date": "2026-12-03",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "a0dbbc03f6b70772e79092177bfd57a53c34c10b",
+      "title": "강균성, 14살 연하 배우 아내 유하진 첫 공개…9년 전 인연 재회",
+      "date": "2026-12-03",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "9efc9b5fd309d3867b0cbc1100f32088399b4e3c",
+      "title": "케데헌'골든' ·제니 'Dracula', 'K팝' 빌보드 연말결산 핫100 신기록 [K-EYES]",
+      "date": "2026-12-03",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "a78d5daf17004a9f13a6cc6e69efe2acf3d67883",
+      "title": "2026 int’l puppetry festival adds cultural flair to Phu Quoc",
+      "date": "2026-12-03",
+      "region": "vietnam",
+      "grade": "B"
+    },
+    {
+      "id": "e01b32d026d59b0e2cea380175146f110880f628",
+      "title": "베트남, 2027년 5대 주요 여행지로 도약",
+      "date": "2026-12-03",
+      "region": "vietnam",
+      "grade": "B"
+    },
+    {
+      "id": "af63741ac361f4c852ea1c1d9e46b3dc7d7e6286",
+      "title": "화천군, 타이완·베트남서 산천어축제 홍보…단체객 우대 제안",
+      "date": "2026-12-03",
+      "region": "vietnam",
+      "grade": "B"
+    },
+    {
+      "id": "62629fbbeb51ac36ef6a94d4a1b4956a43c4da54",
+      "title": "문체부, 스포츠산업 발전 기여 기업·단체·지자체 등 8곳 표창... 대상에 ㈜에어패스·최우수상 성남FC",
+      "date": "2026-12-03",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "4b2198de4aa95e6656d4d3d75606b9946078439d",
+      "title": "8시간 공연인데 음식물 반입 금지…김남길 결국 고개 숙였다",
+      "date": "2026-12-03",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "0ac80a2af08e3da245b5e29b96d23323478c47f7",
+      "title": "Osaka's Iconic Glico Sign to Get New Look Next Spring",
+      "date": "2026-12-03",
+      "region": "japan",
+      "grade": "B"
+    },
+    {
+      "id": "5ce7b4ffc1d25558f3d6169d641a6ca2232849ab",
+      "title": "한국관광공사, 2027년 관광 트렌드 ‘F.R.A.M.I.N.G.’ 발표… 능동적 여행 설계 부각",
+      "date": "2026-12-03",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "2b109747b35fc2276799e75219f4febf6415dabf",
+      "title": "8th Hanoi International Film Festival opens in capital city",
+      "date": "2026-12-03",
+      "region": "vietnam",
+      "grade": "B"
+    },
+    {
+      "id": "7b84ca35f817d6ef4c5968933a3aacdd0d1b9849",
+      "title": "함익병, 아내 몰래 여자들과 2박3일 일본여행 계획",
+      "date": "2026-12-03",
+      "region": "japan",
+      "grade": "B"
+    },
+    {
+      "id": "08b36cb7e03d89b0da90eeb2071ce7e4725d064c",
+      "title": "전남광주통합특별시 '호텔 전문 경영인 협의회 발기인 대회’ 개최",
+      "date": "2026-12-03",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "754a73a892a7dc3a6fa73329aae814b3d3e73d48",
+      "title": "[포토] 김비오, 평균 퍼트상 수상",
+      "date": "2026-12-03",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "72d2b2142b5c32b5ae776b1f6d6f58aea8c8fddd",
+      "title": "[포토] 정재훈, 데이비드투어 올해의 선수상",
+      "date": "2026-12-03",
+      "region": "",
       "grade": "B"
     }
   ]
