@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'왔다! 내 손주', 美 아이다호 사는 한국인 아빠네 흥부자 가족"
+title: '''왔다! 내 손주'', 美 아이다호 사는 한국인 아빠네 흥부자 가족'
 source_name: ''
 source_url: ''
-summary: "'왔다! 내 손주'가 3일 밤 9시 55분 미국 아이다호에 사는 가족을 찾는다. 한국인 아빠 손명진과 미국인 엄마 세로즈, 두 아들 세반·세필이 나온다. 네 가족은 가족 유튜버로도 활동한다."
+summary: '''왔다! 내 손주''가 3일 밤 9시 55분 미국 아이다호에 사는 가족을 찾는다. 한국인 아빠 손명진과 미국인 엄마 세로즈, 두
+  아들 세반·세필이 나온다. 네 가족은 가족 유튜버로도 활동한다.'
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005690456
-status: approved
+status: published
+published_id: c-79833b870541e851a2c70975d9d3b4bc5277d573
+published_on: '2026-12-02'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 왔다! 내 손주 | 회차 · 흥생흥사! 미국 흥부자 패밀리가 떴다!

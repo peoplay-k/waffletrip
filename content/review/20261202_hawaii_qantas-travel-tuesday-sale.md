@@ -4,14 +4,16 @@ channel: travel
 region: hawaii
 section: flight
 kind: 보도자료
-title: "콴타스항공, '트래블 튜즈데이' 세일…하와이·발리·뉴욕행 포인트 25% 할인"
+title: 콴타스항공, '트래블 튜즈데이' 세일…하와이·발리·뉴욕행 포인트 25% 할인
 source_name: ''
 source_url: ''
-summary: 콴타스항공이 '트래블 튜즈데이' 세일을 연다. 하와이·발리·뉴욕행 포인트 좌석을 7일간 최대 25% 적은 포인트로 예약할 수 있다. 콴타스 상용고객 프로그램 회원이 대상이다.
+summary: 콴타스항공이 '트래블 튜즈데이' 세일을 연다. 하와이·발리·뉴욕행 포인트 좌석을 7일간 최대 25% 적은 포인트로 예약할 수 있다.
+  콴타스 상용고객 프로그램 회원이 대상이다.
 sources:
 - https://news.qantas.com/media-releases/2026/new-york-hawaii-and-bali-on-sale-qantas-marks-travel-tuesday-with-25-per-cent-off-international-reward-seats
 - https://www.theaustralian.com.au/business/aviation/qantas-sevenday-classic-reward-deal-for-paris-hawaii-bali-and-ny/news-story/ae785fea172bfe8876e085d6957b77d4
-status: approved
+status: duplicate
+duplicate_of: 20261201_hawaii_qantas-reward-seats-25pct-off.md
 ---
 콴타스항공이 '트래블 튜즈데이' 세일을 연다. 하와이·발리·뉴욕행 국제선 포인트 좌석을 평소보다 최대 25% 적은 포인트로 예약할 수 있다.
 
