@@ -572,17 +572,18 @@
     },
     {
       "date": "2026-12-03",
-      "collected": 3773,
-      "published": 70,
+      "collected": 3745,
+      "published": 119,
       "ours": 4,
       "failed_sources": [
         "guam_pdn",
         "guam_post",
-        "hawaii_magazine",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
-        "thailand_bangkokpost_travel"
+        "saipan_tribune",
+        "thailand_bangkokpost_travel",
+        "weather"
       ]
     }
   ]

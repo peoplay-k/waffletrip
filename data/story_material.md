@@ -19,6 +19,11 @@
 
 ## 하와이
 
+### 프린스 와이키키, 오션룸 35% 할인에 트롤리·발레 공연까지.. 올해 예약하고 2027년 연말까지 투숙, 하와이 가족여행 주목
+- 매체 1곳 · 이로운뉴스
+  - 이로운뉴스: [이로운뉴스 : 허승규 국장]와이키키에서 모든 객실이 바다를 향한 유일한 호텔 프린스 와이키키(Prince Waikiki, 토니 라이틀 총지배인)가 2026 홀리
+    https://www.erounews.kr/news/articleView.html?idxno=5818
+
 ### Maui Weather Forecast for December 01, 2026
 - 매체 1곳 · Maui Now  ← 여러 곳이 썼다
   - Maui Now: Trades will undergo slight weakening today with breezy to strong trades returning Wednesday. These strengthened trades will remain with us well into next week..
@@ -35,6 +40,11 @@
   - vietnam.vn: 다낭시 문화체육관광국은 12월 2일 오후, 2027년 다낭 새해 축제와 2026년 말 및 2027년 초 관광객 유치 계획을 발표했습니다.
     https://www.vietnam.vn/ko/da-nang-cong-bo-le-hoi-chao-nam-moi-da-nang-2027
 
+### 2026년 다낭은 1,980만 명의 숙박 관광객을 맞이하여 74조 VND 이상의 수익을 창출할 것으로 예상됩니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 2026년 다낭시는 약 1,980만 명의 숙박 관광객을 맞이하여 숙박, 음식 및 여행 서비스에서 74조 VND 이상의 수익을 올릴 것으로 예상됩니다.
+    https://www.vietnam.vn/ko/nam-2026-da-nang-don-19-8-trieu-luot-khach-luu-tru-doanh-thu-dat-hon-74-000-ty-dong
+
 ### 다낭은 아시아에서 가장 매력적인 관광지로 발돋움하는 것을 목표로 하고 있습니다.
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: 시 당위원회는 2026년 8월 22일자 정치국 결의안 제26-NQ/TW호를 이행하기 위한 행동 계획 제132-CTr/TU호를 2026년 10월 16일자로 발표했습니다. 이 결의안은 베트남 관광을 새로운 시대의 핵심 경제 부문으로 발전시키는 것을 목표로 합니다.
@@ -49,11 +59,6 @@
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: (실무 보고) - 12월 2일, 호치민시 관광국은 "호치민시 - 미식 체험, 세계 각국의 이야기"라는 주제로 개최된 2026년도 영상 제작 공모전 시상식을 열었습니다.
     https://www.vietnam.vn/ko/tphcm-trao-giai-cuoc-thi-sang-tao-video-clip-ve-am-thuc-nam-2026
-
-### 호치민시에서는 노점상들이 관광 홍보의 중요한 요소로 자리 잡았습니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: (단찌신문) - 호치민시 관광국은 12월 2일 오전, "호치민시 - 미식의 풍미를 경험하고, 세계 각국의 이야기를 들려주는" 2026년도 영상 제작 공모전 수상작을 발표했습니다.
-    https://www.vietnam.vn/ko/ganh-hang-rong-tro-thanh-cau-chuyen-quang-ba-du-lich-tphcm
 
 ## 라오스
 
@@ -294,6 +299,22 @@
   - 서울Pn: …
     https://go.seoul.co.kr/news/prnewsView.php?id=460279
 
+### 서울 찾은 외국인 관광객, 열달만에 1천480만명…역대 최다
+- 매체 3곳 · 뉴스핌 · 뉴시스 · 연합뉴스  ← 여러 곳이 썼다
+  - 연합뉴스: (서울=연합뉴스) 김준태 기자 = 올해 서울을 찾은 외국인 관광객이 10개월 만에 작년 연간 방문객 수를 넘어 역대 최다를 기록했다고 서울시가 ...
+    https://www.yna.co.kr/view/AKR20261202052000004
+  - 뉴스핌: [서울=뉴스핌] 조수민 기자 = 서울시는 올해 1~10월 서울을 찾은 외국인 관광객이 역대 최대인 1480만명을 기록했다고 2일 밝혔다. 10개월 만에 지난해 연간 방문객 수를 넘었다.
+    https://www.newspim.com/news/view/20261202000335
+  - 뉴시스: [서울=뉴시스]권혜인 기자 = 올해 서울을 찾은 외국인 관광객이 10개월 만에 지난해 연간 방문객 수를 넘어 역대 최대치를 기록했다. 외국인 카드 소비액은 10조원에 육박했다.
+    https://www.newsis.com/view/NISX20261202_0003892220
+
+### 서울시, 美여행매체 '세계 최고의 마이스 도시' 12년 연속 선정
+- 매체 2곳 · 여행신문 · 연합뉴스  ← 여러 곳이 썼다
+  - 연합뉴스: (서울=연합뉴스) 유한주 기자 = 서울시는 미국 프리미엄 비즈니스 여행 전문 매체 '글로벌 트래블러'의 독자 투표에서 '세계 최고의 마이스(MI...
+    https://www.yna.co.kr/view/AKR20261201071200004
+  - 여행신문: 서울이 12년 연속 ‘세계 최고의 마이스(MICE) 도시’로 선정됐다. 국제회의 개최 실적에서도 아시아 1위를 기록한 가운데 내년 상반기에는 중국 암웨이 포상관광과 국제로봇자동화 학술대회 등 두 행사에만 2만4,000명이 참가할 예정이어서 관광 연관 산업에도 긍정적인 효과가 기대된다.
+    https://www.traveltimes.co.kr/news/articleView.html?idxno=500864
+
 ### 파라타항공, 전 좌석 무료 초고속 와이파이 서비스
 - 매체 2곳 · 뉴스1 · 트래블데일리  ← 여러 곳이 썼다
   - 뉴스1: 
@@ -322,21 +343,7 @@
   - 머니투데이: [이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습니다. ] UNIST(울산과학기술원)는 실험실창업혁신단이 지원한 4개 팀이 전국 청년 딥테크 창업경진대회에서 상을 받았다고 2일 밝혔다.
     https://www.mt.co.kr/future/2026/12/02/2026120209380344620
 
-### 영암 관광두레, 2년 연속 문화체육관광부 장관표창
-- 매체 2곳 · 더리더스 · 웹이코노미  ← 여러 곳이 썼다
-  - 웹이코노미: 영암군 관광두레 사업에 참여한 주민사업체 대표와 담당 공무원이 문화체육관광부 장관표창을 받았다. 이혜숙 예담은규방문화원 대표와 김은영 영암군 관광과 먹거리위생팀장은
-    https://www.webeconomy.co.kr/news/articleView.html?idxno=2401258
-  - 더리더스: [더리더스] 기현호 기자 /영암군이 관광두레 사업에 참여한 주민사업체 대표와 담당 공무원이 문화체육관광부 장관표창을 수상했다고 2일 밝혔다. 영암군에 따르면 지난
-    https://www.theleader.co.kr/news/articleView.html?idxno=12721
-
-### 김교흥 의원 “GTX-D·E 노선, 제5차 국가철도망계획에 반영”
-- 매체 2곳 · 경향신문 · 영종뉴스  ← 여러 곳이 썼다
-  - 경향신문: 
-    https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRk8yTU5YTVJ3STlocHBUMjl3Ukg4TFpRMFYzVWdJZTVxNE1lbGhrOGJJVGU5OW85cW1DNHZRWkFhb1RtdEFzRWhXeVRBeC1PbnBmcUU0cEhoa045cFpmWWNGQ3VxTEVVampaX3lURlhBTDhoSUFjTUJJWmxLNTQyZGFKVjdiVnUyYjRKN2FpNE44YWItNGFsMjB0a0hJaGpMSlg3Y250WWtpQdIBX0FVX3lxTE5Wb1M1a0Rib29QMXpndU1pNms2d1V2ejNYQTFvYzI5dU5QMW1vTDhKX3hSblRUWkRFSXhpcl9rT1p6MVRSWWhUTS1YeWEwdlE1dXBWTDM4X25kTk02aGNN?oc=5
-  - 영종뉴스: [영종뉴스 우경원 기자] 인천국제공항을 기점으로 수도권 주요 지역을 연결하는 수도권광역급행철도(GTX)-D·E 노선이 제5차 국가철도망 구축계획안에 반영되면서 영종구의 숙원인 광역철도망 확충 사업이 새로운 국면을 맞았다.
-    http://www.yeongjong.co.kr/news/articleView.html?idxno=21449
-
-## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 38건)
+## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 39건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
@@ -344,6 +351,21 @@
 - [2026-12-03·하와이] 에어프레미아 빠지는 하와이 노선…대한항공 단독 노선 되나
   에어프레미아가 내년 2월 말 이후 인천-호놀룰루 노선의 운항을 중단한다. 오는 12월 17일 대한항공과 아시아나항공의 통합을 앞둔 가운데 에어프레미아마저 운휴에
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500859
+- [2026-12-03·여행업계] 글로벌 OTA, M&A로 여행 유통 인프라 확보에 속도
+  익스피디아그룹이 잇따른 인수합병(M&A)을 통해 여행 유통 생태계 확장에 속도를 내고 있다. 과거 경쟁 OTA 인수를 통한 외형 성장에 집중했다면, 최근에는 여행 전반의 상품 공급망과 전문 기술을 확보하는 데 무게를 두고 있다는 점에서 주목된다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500860
+- [2026-12-03·여행업계] 관광 호황의 뒷그늘: ‘숫자 잔치’ 너머의 내실과 진정한 리더십
+  외래 관광객 사상 첫 2,000만 명 돌파, 나아가 2,300만 명이라는 유례없는 숫자가 예고되면서 한국 관광산업이 전례 없는 축제의 분위기에 휩싸여 있다. 정부와 지자체, 관광 유관 기관은 연일 사상 최대치 경신을 앞세워 뉴스를 쏟아내고 샴페인을 터뜨리고, 업계 전반에도 모처럼의 활기가 감도는 듯하다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500856
+- [2026-12-03·일본] 일본 공항서 줄 안 서도 될까…한국인 전용 심사대 상설화 건의
+  한국에서 일본 입국심사를 미리 마치고 출국할 수 있게 될까. 한국과 일본 경제계가 양국 국민 전용 입국심사대 상설화와 사전 입국심사제 도입을 건의했다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500852
+- [2026-12-03·여행업계] 세계 최고 마이스 도시 12년 연속 서울…내년 대형 행사에만 2만4,000명
+  서울이 12년 연속 ‘세계 최고의 마이스(MICE) 도시’로 선정됐다. 국제회의 개최 실적에서도 아시아 1위를 기록한 가운데 내년 상반기에는 중국 암웨이 포상관광과 국제로봇자동화 학술대회 등 두 행사에만 2만4,000명이 참가할 예정이어서 관광 연관 산업에도 긍정적인 효과가 기대된다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500864
+- [2026-12-03·여행업계] 네이버부터 면세점까지…‘한국방문의 해’ 성공에 힘 모은다
+  ‘2027~2029 한국방문의 해’를 앞두고 외래관광객의 지역 분산과 관광 소비 확대를 위한 민관 협력이 본격화된다. 한국방문의해위원회는 12월 1일 서울 여의도에서 제62차 운영위원회를 열고 2027년도 사업 계획안과 외래관광객 불편 해소, 신규 위원사 확대 등을 논의했다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500863
 - [2026-12-02·여행업계] “환불해달라고도 하시고”…마운자로 열풍에 속타는 여행사들
   일본 마운자로 원정 구매 열풍의 불똥이 여행업계로 튀고 있다. 의약품 구매를 목적으로 한 일본 여행 수요가 늘었지만, 현지 호텔의 의약품 수령 거부를 이유로 여행 상품 환불을 요구하거나 패키지여행 중 개별 행동을 요청하는 사례도 나타나고 있다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500851
@@ -476,21 +498,6 @@
 - [2026-11-23·베트남] 품격 있게 즐기는 계절: 푸꾸옥에서의 연말연시 휴양
   푸꾸옥, 베트남 2026년 11월 23일 /PRNewswire/ -- 어떤 휴가는 아침에는 바다를 곁에 두고, 오후에는 열대의 햇살 아래에서 지내며, 저녁에는 맛있는 음식과 웃음, 설렘으로 채우는 등 사람들과 다시 연결되는 시간일 때 가장 빛난다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500783
-- [2026-11-23·여행업계] LCC 3사는 흑자로 턴어라운드, 여행사는 희비…수익성 격차
-  상장 여행·항공사들의 3분기 실적은 업체마다 온도차를 보였다. 올해 2분기 상장 항공사 6곳 가운데 대한항공만 영업흑자를 기록했던 것과 달리, 항공사들은 여름 성수기를 지나며 상당수가 흑자로 돌아섰다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500755
-- [2026-11-23·여행업계] 넓어지는 장거리 하늘길… 내년 여행 수요도 살아날까
-  2027년 한국발 장거리 항공시장은 기존 노선의 증편과 신규 취항이 맞물리며 새로운 변화를 예고하고 있다. 운항 계획이 구체화된 노선은 스칸디나비아항공의 인천–코펜하겐과 엘알이스라엘항공의 인천–텔아비브다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500716
-- ✅ [2026-11-23·여행업계] 의료관광 미리 고려한 방한객, 더 쓰고 덜 머물렀다
-  지난해 한국에 관광을 온 외국인 5명 중 1명은 여행 중 미용 서비스를 이용하거나 치료·건강검진을 받았다. 방한 전부터 의료관광을 고려하고 실제로 참여한 관광객은 하루 평균 366.9달러(의료비 포함·국제교통비 제외)를 써 조사 대상 전체 평균을 웃돌았지만, 체류 기간은 5.7일로 평균보다 짧았다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500731
-- [2026-11-23·여행업계] 하늘길 따라 세계로 향하는 한식…국내 농가에도 새 판로
-  항공사의 기내식이 국내 농수산물의 소비처이자 한식의 세계화 통로로 주목받고 있다. 국제선 항공편에서 소비되는 식재료는 국내 농가에 지속적인 수요를 제공하고, 이를 활용한 한식 메뉴는 세계 각국의 여행객에게 한국의 식문화를 소개하는 역할을 하기 때문이다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500725
-- [2026-11-23·여행업계] 국토부, 승무원 비행시간 1,000시간으로 단축 추진…항공사와 이견
-  국토교통부가 객실 승무원의 연간 승무시간 상한을 1,200시간에서 1,000시간으로 줄이는 방안을 추진하고 있지만 항공사와 이견을 좁히지 못하고 있다. 휴식시간 확대 등 일부 개선안에는 합의했으나, 핵심인 승무시간 단축과 기내 휴식시설 기준은 추가 인력과 비용 부담이 걸림돌이다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500688
 
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
@@ -561,6 +568,11 @@
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 38개 확인, 사진 줄 1개)
 
+### 🔥 화제(매체 33곳) [music] 빌보드 연말 결산 차트까지 휩쓴 K팝 그룹들의 빛나는 성과
+- 매체 1곳 · Billboard Korea
+  - Billboard Korea: 
+    https://billboard.co.kr/editorial/news/article/%EB%B9%8C%EB%B3%B4%EB%93%9C-%EC%97%B0%EB%A7%90-%EA%B2%B0%EC%82%B0-%EC%B0%A8%ED%8A%B8%EA%B9%8C%EC%A7%80-%ED%9C%A9%EC%93%B4-k%ED%8C%9D-%EA%B7%B8%EB%A3%B9%EB%93%A4%EC%9D%98-%EB%B9%9B%EB%82%98%EB%8A%94/
+
 ### 🔥 화제(매체 19곳) [startrip] 방탄소년단, 빌보드 연말결산 4개 부문 1위…외신도 '아리랑' 호평
 - 매체 1곳 · 뉴스핌
   - 뉴스핌: [서울=뉴스핌] 최문선 기자 = 그룹 방탄소년단(BTS)이 3년 9개월 만의 완전체 복귀작 '아리랑'으로 미국 빌보드 2026년 연말 결산 차트 주요 부문 정상에 오르며 글로벌 음악 시장에서 독보적인 존재감을 입증했다. 미국 음악 전문 매체 빌보드가 지난달 30
@@ -615,80 +627,75 @@
   - 스포츠월드: 티빙 기존 인기작과 신규 콘텐츠의 동반 흥행 흐름이 이어졌다. 종영을 앞둔 드라마들이 장기간 차트 상위권을 지킨 가운데, 새롭게 공개된 오리지널 시리즈와 예능 프로그램도 빠르게 순위권에 진입했다.
     https://www.sportsworldi.com/newsView/20261202505241
 
-### 🔥 화제(매체 3곳) [movie] ‘가능한 사랑’, 베네치아 이어 뉴욕서도 수상…美 고담어워즈 각본상
-- 매체 1곳 · 메디컬투데이
-  - 메디컬투데이: [mdtoday = 이가을 기자] 이창동 감독의 8년 만의 신작 ‘가능한 사랑’이 국내외 영화제에서 잇따라 수상하며 존재감을 드러내고 있다. 베네치아국제영화제 심
-    https://www.mdtoday.co.kr/news/articleView.html?idxno=628688
-
 ---
-거리 115건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 116건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
 
 관광청·방송사·소속사·배급사 공식 유튜브만 모았다. 영상 제목·설명의 사실로 기사를 쓰고,
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
-(검색어 34개 · 고른 영상 15개)
-
-## NAYEON “BOY” M/V
-- 채널 JYP Entertainment · 조회수 4,967,996회 · 6일 전
-- `@youtube QrxDetnioXA` · https://www.youtube.com/watch?v=QrxDetnioXA
-
-## PLAVE X RIIZE 'Lowkey' MV
-- 채널 SMTOWN · 조회수 1,628,100회 · 2일 전
-- `@youtube e5CWgZVzsvQ` · https://www.youtube.com/watch?v=e5CWgZVzsvQ
+(검색어 33개 · 고른 영상 15개)
 
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 794,999회 · 2일 전
+- 채널 tvN DRAMA · 조회수 804,572회 · 2일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
 ## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
-- 채널 tvN DRAMA · 조회수 672,318회 · 4일 전
+- 채널 tvN DRAMA · 조회수 674,783회 · 4일 전
 - `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
 
 ## KIIRAS - OVER U | Dance Society | Performance | 4K
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 278,131회 · 4일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 283,176회 · 4일 전
 - `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
 
 ## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 272,843회 · 3일 전
+- 채널 KBS Drama · 조회수 275,618회 · 3일 전
 - `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
 
 ## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 180,581회 · 4일 전
+- 채널 KBS Drama · 조회수 181,281회 · 4일 전
 - `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
 
 ## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
-- 채널 MBCdrama · 조회수 179,676회 · 2일 전
+- 채널 MBCdrama · 조회수 179,753회 · 2일 전
 - `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
 
 ## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 171,647회 · 4일 전
+- 채널 KBS Drama · 조회수 171,801회 · 4일 전
 - `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
 
 ## [가족관계증명서 91회 예고] ＂지후 씨 원래 이런 놈이었어?＂, MBC 261130 방송
-- 채널 MBCdrama · 조회수 168,084회 · 5일 전
+- 채널 MBCdrama · 조회수 168,261회 · 5일 전
 - `@youtube 2S7xxp88yqM` · https://www.youtube.com/watch?v=2S7xxp88yqM
 
 ## [66화 예고] 정말 내 친엄마라고? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 166,073회 · 7일 전
+- 채널 KBS Drama · 조회수 166,315회 · 7일 전
 - `@youtube k9bmhcoG0TM` · https://www.youtube.com/watch?v=k9bmhcoG0TM
 
 ## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 155,005회 · 2일 전
+- 채널 KBS Drama · 조회수 155,773회 · 2일 전
 - `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
 
 ## [Playlist] 힙합은 기세다. YG HIPHOP ARCHIVE | 1997-2026
-- 채널 YG ENTERTAINMENT · 조회수 149,815회 · 6일 전
+- 채널 YG ENTERTAINMENT · 조회수 150,784회 · 6일 전
 - `@youtube u33Nma8tW5A` · https://www.youtube.com/watch?v=u33Nma8tW5A
 
 ## [라이어 10회 예고] ＂민준호 안 죽였어요＂, MBC 261128 방송
-- 채널 MBCdrama · 조회수 148,427회 · 5일 전
+- 채널 MBCdrama · 조회수 148,517회 · 5일 전
 - `@youtube xEHJFQZexI0` · https://www.youtube.com/watch?v=xEHJFQZexI0
 
 ## [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 142,603회 · 1일 전
+- 채널 KBS Drama · 조회수 144,424회 · 1일 전
 - `@youtube 7kmowznm0R8` · https://www.youtube.com/watch?v=7kmowznm0R8
+
+## [가족관계증명서 90회 예고] ＂절대 들키지 마라~＂, MBC 261127 방송
+- 채널 MBCdrama · 조회수 134,803회 · 6일 전
+- `@youtube -DCuXlERHcE` · https://www.youtube.com/watch?v=-DCuXlERHcE
+
+## [68화 예고] 너, 어디까지 알고 있는 거야? [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 129,270회 · 5일 전
+- `@youtube LH4vQAY456M` · https://www.youtube.com/watch?v=LH4vQAY456M
 
 
 
