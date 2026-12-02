@@ -19,11 +19,8 @@ sources:
 - http://www.kdfnews.com/news/articleView.html?idxno=191232
 - https://www.newspim.com/news/view/20261112000795
 - https://www.newsis.com/view/NISX20261120_0003877381
-- http://www.enewstoday.co.kr/news/articleView.html?idxno=2498462
-- https://www.donga.com/news/Society/article/all/20261201/135120975/1
 - http://www.financialreview.co.kr/news/articleView.html?idxno=46420
-status: duplicate
-duplicate_of: 20261202_industry_seoul-foreigner-payment-app-mar2027.md
+status: approved
 ---
 올해 서울을 찾은 외국인 관광객이 10월까지 1480만 명을 기록했다. 열 달 만에 지난해 한 해 방문객 수를 넘어섰다.
 
@@ -41,10 +38,6 @@ duplicate_of: 20261202_industry_seoul-foreigner-payment-app-mar2027.md
 
 전국 기록도 새로 썼다. 문화체육관광부는 11월 12일 방한 외국인 관광객이 처음으로 2000만 명을 넘었다고 밝혔다. 2012년 1000만 명을 넘은 지 14년 만이다. 서울시는 외국인 관광객 3000만 명을 목표로 잡고 있다.
 
-서울의 후속 사업도 이어진다. 서울관광재단은 12월 13일까지 '2026 서울 나이트 슈퍼패스'를 연다. 외국인 관광객에게 야간 쇼핑 할인과 체험 혜택을 준다.
-
 가을 산행도 외국인을 끌었다. 서울관광재단이 10월 26일~11월 15일 연 '서울하이킹위크'에는 1만3000여 명이 서울등산관광센터 3곳을 찾았다. 외국인 방문객은 48% 늘었다.
 
-서울시는 외국인 관광객 전용 결제 앱도 만든다. 모바일 여권 인증부터 결제, 부가가치세 환급까지 앱 하나로 처리한다. 이르면 내년 3월 서비스가 목표다.
-
-@map 서울 명동
+@map 서울

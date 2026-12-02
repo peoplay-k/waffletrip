@@ -18,9 +18,7 @@ sources:
 - https://focustaiwan.tw/society/202611070005
 - https://ua.news/en/dovkolo-svitu/taivan-prodovzhiv-programu-vaucheriv-dlia-tranzitnikh-pasazhiriv-do-2028-roku-taipei-times
 - https://www.newstravel.co.kr/news/article.html?no=28050
-- https://www.kcilbo.com/articles/2026112557978
-status: duplicate
-duplicate_of: 20261125_taiwan_aerok-cheongju-taipei-double.md
+status: approved
 ---
 그룹 아이들의 슈화가 대만 타오위안 알리기에 나섰다. 고향 타오위안의 관광홍보대사를 2년째 맡고 있다.
 
@@ -38,6 +36,6 @@ duplicate_of: 20261125_taiwan_aerok-cheongju-taipei-double.md
 
 환승객 혜택은 연장됐다. 대만 관광서는 이 공항 외국인 환승객에게 주는 600대만달러 상품권 제도를 늘렸다. 2028년 12월 31일까지다. 예산이 바닥나면 그 전에 끝난다.
 
-한국과 대만을 오가는 발길도 늘었다. 올해 대만인 방한 관광객은 200만 명을 넘어섰다. 에어로케이는 11월 27일부터 청주~타이베이 노선을 하루 2회로 늘렸다. 주 14회 운항이다.
+한국과 대만을 오가는 발길도 늘었다. 올해 대만인 방한 관광객은 200만 명을 넘어섰다.
 
 @map 대만 타오위안

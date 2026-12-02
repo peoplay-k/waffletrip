@@ -15,7 +15,6 @@ sources:
 - https://www.fnnews.com/news/202612021045595910
 - https://www.asiae.co.kr/article/2026110209152264312
 - https://www.mt.co.kr/policy/2026/11/02/2026110217452613635
-- https://www.traveltimes.co.kr/news/articleView.html?idxno=500861
 - https://www.mt.co.kr/policy/2026/11/19/2026111917361260515
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72745
 - https://www.kukinews.com/article/view/kuk202610010103
@@ -25,8 +24,7 @@ sources:
 - http://www.kdfnews.com/news/articleView.html?idxno=190838
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72673
 - https://www.e-science.co.kr/news/articleView.html?idxno=140164
-status: duplicate
-duplicate_of: 20261202_industry_china-visa-free-49-countries-2028.md
+status: approved
 ---
 에어부산이 부산~중국 광저우 정기편 운항을 시작했다.
 두 도시를 잇는 정기 노선이 6년 만에 다시 열렸다.
@@ -42,11 +40,6 @@ duplicate_of: 20261202_industry_china-visa-free-49-countries-2028.md
 광저우는 중국 광둥성의 중심 도시다.
 에어부산은 지난 9월부터 2개월간 이 노선에 부정기편을 띄웠다.
 이번 정기편은 그 뒤를 잇는다.
-
-중국행 여건도 달라졌다.
-중국은 한국 등 49개국에 대한 무비자 정책을 연장했다.
-기한은 2028년 12월 31일까지다.
-올해 말 만료를 한 달 앞두고 나온 결정이다.
 
 ## 일본 노선 늘리고 흑자 전환
 

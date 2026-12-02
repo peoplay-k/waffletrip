@@ -22,11 +22,7 @@ sources:
 - https://www.vietnam.vn/ko/da-nang-cong-bo-le-hoi-den-long-quoc-te-hoi-an-2026
 - https://www.vietnam.vn/ko/den-da-nang-de-don-giang-sinh-va-khoanh-khac-giao-thua-ruc-ro
 - https://e.vnexpress.net/news/travel/da-nang-named-among-world-s-top-10-destinations-for-christmas-new-year-5145122.html
-- https://www.vietnam.vn/ko/da-nang-tang-ket-noi-hang-khong-mua-du-lich-cuoi-nam
-- https://www.vietnam.vn/ko/da-nang-khoi-phuc-bo-sung-duong-bay-to-chuc-loat-le-hoi-cuoi-nam-thu-hut-khach-du-lich
-- https://www.dailybizon.com/news/articleView.html?idxno=72537
-status: duplicate
-duplicate_of: 20261202_thailand_thai-airways-bangkok-danang-23yrs.md
+status: approved
 ---
 다낭이 2027년 새해를 맞는 닷새짜리 축제를 연다. 올해 숙박 관광객은 1980만 명에 이를 전망이다.
 
@@ -47,9 +43,5 @@ duplicate_of: 20261202_thailand_thai-airways-bangkok-danang-23yrs.md
 12월에는 행사가 이어진다. 호이안 국제 등불 축제가 3~6일 호이안 고대 도시에서 열린다. 12개 해외 도시의 예술 등불 30여 점이 나온다.
 
 다낭 관광정보센터에 따르면 다낭은 론리플래닛의 '크리스마스~새해 여행지 10곳'에서 4위에 올랐다. 아시아 도시로는 유일하다.
-
-## 하늘길도 넓어져
-
-다낭시 관광진흥센터는 4분기 국제선 재개와 증편을 예고했다. 싱가포르·방콕·오사카·자카르타 노선이다. 선푸꾸옥항공은 내년 1월 15일 다낭~인천 노선에 취항한다.
 
 @map 다낭 한강

@@ -14,7 +14,6 @@ sources:
 - https://www.sentv.co.kr/article/view/sentv202610300113
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72518
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72897
-- http://www.cargonews.co.kr/news/articleView.html?idxno=61347
 - http://www.worktoday.co.kr/news/articleView.html?idxno=91630
 - https://www.mt.co.kr/index.php/industry/2026/11/09/2026110909074068731
 - http://www.newscape.co.kr/news/articleViewAmp.html?idxno=126261
@@ -22,8 +21,7 @@ sources:
 - https://www.hankookilbo.com/news/article/A2026112610110001287
 - https://www.naewoeilbo.com/news/articleView.html?idxno=2448677
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500658
-status: duplicate
-duplicate_of: 20261202_japan_airpremia-sapporo-first-flight.md
+status: approved
 ---
 에어프레미아가 인천~호놀룰루 노선에서 빠진다. 대한항공·아시아나항공 통합과 맞물려 하와이 하늘길이 바뀐다.
 
@@ -33,7 +31,7 @@ duplicate_of: 20261202_japan_airpremia-sapporo-first-flight.md
 
 에어프레미아는 11월 2~15일 블랙프라이데이 할인을 벌였다. 인천 출발 전 노선이 대상이었고, 호놀룰루행도 포함됐다.
 
-최근에는 아시아 노선을 늘리고 있다. 2일 인천~삿포로 노선에 취항했다. 보잉 787-9로 주 4회 띄우며 첫 편 탑승률은 98.5%였다.
+최근에는 아시아 노선을 늘리고 있다. 2일 인천~삿포로 노선에 취항했다. 첫 편 탑승률은 98.5%였다.
 
 6일에는 첫 중국 정기노선인 인천~닝보에 취항한다. 수·금·일 주 3회다. 인천~호치민 노선도 운항을 재개했다.
 
