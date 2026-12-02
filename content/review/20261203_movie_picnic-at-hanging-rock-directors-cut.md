@@ -8,7 +8,8 @@ kind: 해설
 title: '피터 위어 ''행잉록에서의 소풍: 디렉터스 컷'', 51년 만에 국내 개봉'
 source_name: ''
 source_url: ''
-summary: '피터 위어 감독의 ''행잉록에서의 소풍: 디렉터스 컷''이 9일 개봉한다. 1975년 제작된 뒤 51년 만의 국내 극장 정식 개봉이다. 소풍 간 여학생들이 사라지며 벌어지는 미스터리 영화다.'
+summary: '피터 위어 감독의 ''행잉록에서의 소풍: 디렉터스 컷''이 9일 개봉한다. 1975년 제작된 뒤 51년 만의 국내 극장 정식 개봉이다.
+  소풍 간 여학생들이 사라지며 벌어지는 미스터리 영화다.'
 sources:
 - https://www.yna.co.kr/view/AKR20261202168900005
 - https://www.mhns.co.kr/news/articleView.html?idxno=771434
@@ -17,9 +18,10 @@ sources:
 - http://www.ggilbo.com/news/articleView.html?idxno=1191130
 - https://www.yna.co.kr/view/AKR20261113048300005
 - https://www.bntnews.co.kr/article/view/bnt202611100190
-status: approved
+status: published
+published_id: c-28062e297988a0bb55b20784c82153d2e95043ae
+published_on: '2026-12-03'
 ---
-
 피터 위어 감독의 '행잉록에서의 소풍: 디렉터스 컷'이 9일 국내 극장에서 정식 개봉한다.
 1975년 제작된 지 51년 만이다.
 '트루먼 쇼'와 '죽은 시인의 사회'를 만든 감독의 초기 대표작이다.

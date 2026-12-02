@@ -7,7 +7,8 @@ kind: 해설
 title: 뉴욕관광청, '2027 뉴욕 호텔 위크' 예약 개시…148곳 25% 할인
 source_name: ''
 source_url: ''
-summary: 뉴욕관광청이 '2027 뉴욕 호텔 위크' 사전 예약을 공식 시작했다. 행사는 2027년 1월 2일부터 2월 11일까지 약 6주간 이어진다. 뉴욕 5개 자치구 호텔 148곳이 일반 객실 요금을 25% 낮춘다.
+summary: 뉴욕관광청이 '2027 뉴욕 호텔 위크' 사전 예약을 공식 시작했다. 행사는 2027년 1월 2일부터 2월 11일까지 약 6주간 이어진다.
+  뉴욕 5개 자치구 호텔 148곳이 일반 객실 요금을 25% 낮춘다.
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72895
 - https://www.news1.kr/industry/hotel-tourism/6371841
@@ -16,9 +17,10 @@ sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72748
 - http://www.ttlnews.com/news/articleView.html?idxno=3156237
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72489
-status: approved
+status: published
+published_id: c-227239f8445d72eef367dc3f42c50922764f7a1f
+published_on: '2026-12-03'
 ---
-
 뉴욕관광청이 겨울 숙박 할인 행사 '2027 뉴욕 호텔 위크'의 사전 예약을 열었다.
 뉴욕 5개 자치구 호텔 148곳이 참여한다.
 일반 객실 요금을 25% 낮춰 판다.

@@ -7,7 +7,8 @@ kind: 해설
 title: 외교부, 엘살바도르·멕시코 과나후아토주 특별여행주의보 해제
 source_name: ''
 source_url: ''
-summary: 외교부가 2일 만료를 앞둔 12개국 특별여행주의보를 점검해 조정했다. 엘살바도르 전역과 멕시코 과나후아토주는 주의보가 해제됐다. 네팔 룸비니·코시·간다키주의 특별여행주의보도 풀렸다.
+summary: 외교부가 2일 만료를 앞둔 12개국 특별여행주의보를 점검해 조정했다. 엘살바도르 전역과 멕시코 과나후아토주는 주의보가 해제됐다. 네팔
+  룸비니·코시·간다키주의 특별여행주의보도 풀렸다.
 sources:
 - https://www.yna.co.kr/view/AKR20261202173200504
 - https://www.newsis.com/view/NISX20261202_0003893144
@@ -18,9 +19,10 @@ sources:
 - https://www.yna.co.kr/view/AKR20261026154500001
 - https://www.joongang.co.kr/article/25473108
 - https://www.newsis.com/view/NISX20261105_0003856438
-status: approved
+status: published
+published_id: c-c02a2bb718df18fcaf6d92a9ca1e04d2ff053844
+published_on: '2026-12-03'
 ---
-
 외교부가 특별여행주의보 만료를 앞둔 나라들을 점검해 주의보를 조정했다.
 엘살바도르 전역과 멕시코 과나후아토주의 주의보가 풀렸다.
 네팔 3개 주도 해제됐다.

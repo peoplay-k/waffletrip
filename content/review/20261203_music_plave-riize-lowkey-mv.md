@@ -8,7 +8,8 @@ kind: 해설
 title: 플레이브·라이즈 'Lowkey' 뮤직비디오, 이틀 만에 169만 회
 source_name: ''
 source_url: ''
-summary: 플레이브와 라이즈가 컬래버레이션 싱글 'Lowkey'를 냈다. 11월 30일 정오에 공개된 두 그룹의 합작 신곡이다. 뮤직비디오는 이틀 만에 조회수 169만 회를 넘겼다.
+summary: 플레이브와 라이즈가 컬래버레이션 싱글 'Lowkey'를 냈다. 11월 30일 정오에 공개된 두 그룹의 합작 신곡이다. 뮤직비디오는
+  이틀 만에 조회수 169만 회를 넘겼다.
 sources:
 - https://www.youtube.com/watch?v=e5CWgZVzsvQ
 - https://www.joynews24.com/view/2027693
@@ -18,9 +19,10 @@ sources:
 - https://www.yna.co.kr/view/AKR20261123077700005
 - https://www.starnewskorea.com/music/2026/11/25/2026112509072443627
 - https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725569
-status: approved
+status: published
+published_id: c-504528c63f4d76c6d9b40b9ab24fd49199cafa62
+published_on: '2026-12-03'
 ---
-
 플레이브와 라이즈가 함께한 신곡 'Lowkey'(로우키)가 나왔다.
 뮤직비디오는 공개 이틀 만에 조회수 169만 회를 넘겼다.
 

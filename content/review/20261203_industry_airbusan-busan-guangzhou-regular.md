@@ -7,7 +7,8 @@ kind: 해설
 title: 에어부산, 부산~광저우 정기편 6년 만에 재개…주 4회 단독 운항
 source_name: ''
 source_url: ''
-summary: 에어부산이 2일 부산~중국 광저우 정기편 운항을 시작했다. 6년 만에 다시 열린 정기 노선으로 주 4회 단독 운항한다. 이 노선 첫 운항편 예약률은 90%대 후반을 기록했다.
+summary: 에어부산이 2일 부산~중국 광저우 정기편 운항을 시작했다. 6년 만에 다시 열린 정기 노선으로 주 4회 단독 운항한다. 이 노선 첫
+  운항편 예약률은 90%대 후반을 기록했다.
 sources:
 - https://www.yna.co.kr/view/AKR20261202047300051
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72896
@@ -24,9 +25,9 @@ sources:
 - http://www.kdfnews.com/news/articleView.html?idxno=190838
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72673
 - https://www.e-science.co.kr/news/articleView.html?idxno=140164
-status: approved
+status: duplicate
+duplicate_of: 20261202_industry_china-visa-free-49-countries-2028.md
 ---
-
 에어부산이 부산~중국 광저우 정기편 운항을 시작했다.
 두 도시를 잇는 정기 노선이 6년 만에 다시 열렸다.
 첫 운항 예약률은 90%대 후반을 기록했다.
