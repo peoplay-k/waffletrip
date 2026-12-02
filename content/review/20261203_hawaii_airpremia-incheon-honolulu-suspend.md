@@ -7,7 +7,8 @@ kind: 해설
 title: 에어프레미아, 내년 2월 말 이후 인천~호놀룰루 노선 운항 중단
 source_name: ''
 source_url: ''
-summary: 에어프레미아가 내년 2월 말 이후 인천~호놀룰루 노선을 운휴한다. 대한항공과 아시아나항공은 12월 17일 하나로 통합된다. 에어프레미아는 삿포로·닝보 등 아시아 노선을 늘리고 있다.
+summary: 에어프레미아가 내년 2월 말 이후 인천~호놀룰루 노선을 운휴한다. 대한항공과 아시아나항공은 12월 17일 하나로 통합된다. 에어프레미아는
+  삿포로·닝보 등 아시아 노선을 늘리고 있다.
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500859
 - https://www.sentv.co.kr/article/view/sentv202610300113
@@ -21,9 +22,9 @@ sources:
 - https://www.hankookilbo.com/news/article/A2026112610110001287
 - https://www.naewoeilbo.com/news/articleView.html?idxno=2448677
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500658
-status: approved
+status: duplicate
+duplicate_of: 20261202_japan_airpremia-sapporo-first-flight.md
 ---
-
 에어프레미아가 인천~호놀룰루 노선에서 빠진다. 대한항공·아시아나항공 통합과 맞물려 하와이 하늘길이 바뀐다.
 
 에어프레미아는 내년 2월 말 이후 인천~호놀룰루 노선 운항을 중단한다. 대한항공과 아시아나항공은 이달 17일 하나의 항공사로 통합된다.

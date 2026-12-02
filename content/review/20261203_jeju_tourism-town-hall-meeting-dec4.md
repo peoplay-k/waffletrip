@@ -7,7 +7,8 @@ kind: 해설
 title: 제주도, 4일 관광 분야 타운홀 미팅…위성곤 지사·관광업계 해법 찾는다
 source_name: ''
 source_url: ''
-summary: 제주도가 4일 오후 3시 제주웰컴센터에서 관광 분야 '타운홀 미팅'을 연다. 11월 5일까지 제주 방문객은 1191만 명으로 1.7% 늘었다. 1~9월 내국인 카드 지출은 4.8% 줄었다.
+summary: 제주도가 4일 오후 3시 제주웰컴센터에서 관광 분야 '타운홀 미팅'을 연다. 11월 5일까지 제주 방문객은 1191만 명으로 1.7%
+  늘었다. 1~9월 내국인 카드 지출은 4.8% 줄었다.
 sources:
 - https://www.newsis.com/view/NISX20261202_0003892881
 - https://www.jejusori.net/news/articleView.html?idxno=508897
@@ -21,9 +22,9 @@ sources:
 - https://www.newsis.com/view/NISX20261109_0003860206
 - https://www.newsis.com/view/NISX20261119_0003875276
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72813
-status: approved
+status: duplicate
+duplicate_of: 20261201_jeju_school-trip-visitors-down-14pct.md
 ---
-
 제주 관광의 현주소를 짚고 돌파구를 찾는 자리가 열린다. 위성곤 제주지사와 관광업계가 4일 머리를 맞댄다.
 
 제주도는 2일 '제주, 내일을 바꾸는 타운홀 미팅' 관광 분야 간담회를 연다고 밝혔다. 4일 오후 3시 제주웰컴센터 웰컴홀에서 열린다. 민선 9기 도정이 마련한 자리로, 제주 관광 경쟁력을 높일 의견을 나눈다.

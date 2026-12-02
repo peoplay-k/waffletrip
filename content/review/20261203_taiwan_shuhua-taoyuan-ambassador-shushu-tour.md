@@ -7,7 +7,8 @@ kind: 해설
 title: 아이들 슈화, 2년 연속 타오위안 관광홍보대사…'슈슈투어' 영상 공개
 source_name: ''
 source_url: ''
-summary: 아이들 슈화가 2년 연속 고향 타오위안의 관광홍보대사를 맡았다. 타오위안시 관광여행국 SNS에 '슈슈투어' 영상이 공개됐다. 타오위안공항은 2027년 제3터미널 개장을 목표로 한다.
+summary: 아이들 슈화가 2년 연속 고향 타오위안의 관광홍보대사를 맡았다. 타오위안시 관광여행국 SNS에 '슈슈투어' 영상이 공개됐다. 타오위안공항은
+  2027년 제3터미널 개장을 목표로 한다.
 sources:
 - https://www.sportsworldi.com/newsView/20261202503051
 - https://www.news1.kr/entertain/music/6341292
@@ -18,9 +19,9 @@ sources:
 - https://ua.news/en/dovkolo-svitu/taivan-prodovzhiv-programu-vaucheriv-dlia-tranzitnikh-pasazhiriv-do-2028-roku-taipei-times
 - https://www.newstravel.co.kr/news/article.html?no=28050
 - https://www.kcilbo.com/articles/2026112557978
-status: approved
+status: duplicate
+duplicate_of: 20261125_taiwan_aerok-cheongju-taipei-double.md
 ---
-
 그룹 아이들의 슈화가 대만 타오위안 알리기에 나섰다. 고향 타오위안의 관광홍보대사를 2년째 맡고 있다.
 
 타오위안시 관광여행국은 최근 공식 SNS에 '슈슈투어' 영상을 공개했다. 슈화는 영상에서 여행 가이드로 나섰다. 타오위안의 이색 관광 명소를 직접 소개했다.

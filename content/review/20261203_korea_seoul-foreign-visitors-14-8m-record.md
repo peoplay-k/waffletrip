@@ -7,7 +7,8 @@ kind: 해설
 title: 서울 찾은 외국인 관광객 10개월 만에 1480만 명…역대 최다
 source_name: ''
 source_url: ''
-summary: 올해 1~10월 서울 방문 외국인 관광객이 1480만 명을 기록했다. 역대 최다로, 열 달 만에 지난해 연간 방문객 수를 넘었다. 외국인 카드 소비액은 10조 원에 육박했다.
+summary: 올해 1~10월 서울 방문 외국인 관광객이 1480만 명을 기록했다. 역대 최다로, 열 달 만에 지난해 연간 방문객 수를 넘었다.
+  외국인 카드 소비액은 10조 원에 육박했다.
 sources:
 - https://www.newspim.com/news/view/20261202000335
 - https://www.yna.co.kr/view/AKR20261202052000004
@@ -21,9 +22,9 @@ sources:
 - http://www.enewstoday.co.kr/news/articleView.html?idxno=2498462
 - https://www.donga.com/news/Society/article/all/20261201/135120975/1
 - http://www.financialreview.co.kr/news/articleView.html?idxno=46420
-status: approved
+status: duplicate
+duplicate_of: 20261202_industry_seoul-foreigner-payment-app-mar2027.md
 ---
-
 올해 서울을 찾은 외국인 관광객이 10월까지 1480만 명을 기록했다. 열 달 만에 지난해 한 해 방문객 수를 넘어섰다.
 
 서울시는 2일 올해 1~10월 서울을 찾은 외국인 관광객이 1480만 명이라고 밝혔다. 역대 최대다. 외국인 카드 소비액은 10조 원에 육박했다.

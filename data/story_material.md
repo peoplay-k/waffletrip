@@ -208,6 +208,13 @@
   - 뷰타임즈: 
     https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHeE8tV1VwY0FXWDJBZnBGVmZoQ1dsT2Vhc3NCUEx1N3BfSURWdjFqM29xZkNIY2kyZEdxaC05RGp1emZpRG53YXJRdEV6WmRHOHkwVVcwR25oaTjSAWBBVV95cUxPc1pVUmk2bUh1d1c5VGJPRmlpYW1jSXZkekk1SzdwcERuelhTZmZqcWNoTW5NZlI3QVRqaXhTeV9SUkppeDlBRmluNkdBeEZtOGV3UVNIOHB3QUhwbkVsYl8?oc=5
 
+### India, Taiwan resume direct flights after 6 years
+- 매체 2곳 · DT Next · Travel Daily Media  ← 여러 곳이 썼다
+  - DT Next: TAIPEI: India and Taiwan on Tuesday resumed direct flights after a gap of six years, Taiwanese Foreign Minister Lin Chia-lung said. Taiwanese airline EVA Air be
+    https://www.dtnext.in/news/national/india-taiwan-resume-direct-flights-after-6-years
+  - Travel Daily Media: EVA Air has resumed direct flights between Taipei and New Delhi after a six-year hiatus, aiming to enhance business and tourism ties between Taiwan and India.
+    https://www.traveldailymedia.com/taiwan-and-india-resume-direct-flights/
+
 ### wellness tourism related news | Taiwan News - Voice of the People, Bridge to the World
 - 매체 1곳 · Taiwan News  ← 여러 곳이 썼다
   - Taiwan News: 
@@ -309,6 +316,24 @@
   - 뉴시스: [서울=뉴시스]권혜인 기자 = 올해 서울을 찾은 외국인 관광객이 10개월 만에 지난해 연간 방문객 수를 넘어 역대 최대치를 기록했다. 외국인 카드 소비액은 10조원에 육박했다.
     https://www.newsis.com/view/NISX20261202_0003892220
 
+### “구청으로 나들이 오세요”…강서구, 통합청사 주민 투어 운영
+- 매체 3곳 · 국민일보 · 문화일보 · 연합뉴스  ← 여러 곳이 썼다
+  - 문화일보: 서울 강서구는 새롭게 문을 연 통합청사의 공간적 가치를 알리고 주민과의 소통을 확대하기 위해 ‘통합청사 주민 투어 프로그램’을 운영한다고 2일 밝혔다. 이번 프로그램은 별도의 개청 행사 대신 주민이 직접 청사를 둘러보고 문화·휴식 공간을 체험할 수 있도록 마련됐다.
+    https://www.munhwa.com/article/11635552
+  - 연합뉴스: 
+    https://www.yna.co.kr/view/RPR20261202002000353
+  - 국민일보: 서울 강서구가 새롭게 문을 연 통합청사를 주민들이 직접 둘러볼 수 있게 투어 프로그램을 운영한다. 행정 업무 공간을 넘어 역사·문화·휴식 기능을 갖춘 열린 공간으로 청사를 활용하겠다는 취지다.
+    https://www.kmib.co.kr/article/20261202500757
+
+### 제주항공, 차별화된 하늘길로 여행 선택지 확대… 단독 노선 15개로 늘린다
+- 매체 3곳 · 머니투데이 · 비즈트리뷴 · 헤럴드경제  ← 여러 곳이 썼다
+  - 비즈트리뷴: 국내 저비용항공사(LCC)들이 노선 경쟁력을 높이기 위해 차별화된 국제선 발굴에 나서는 가운데 제주항공이 단독 노선과 지방공항발 국제선 확대를 통해 시장 경쟁력 강화에 나서고 있다. 기존 주요 관광 노선과 차별화된 목적지를 확보해 여행객 수요를 선점하고 신규 수익 기반을 마련하려는 전략
+    https://www.biztribune.co.kr/news/articleView.html?idxno=363513
+  - 머니투데이: 국적사 단독 노선에서 80% 후반대의 평균 탑승률을 기록하며 안정적인 수요를 확보한 가운데 부산발 국제선 확대를 통해 지역 여행객 수요를 추가로 확보한다는 전략이다. 제주항공은 다음달 17일부터 부산~마닐라 노선을 주 5회(월·화·목·금·토요일) 운항한다고 30일 밝혔다.
+    https://www.mt.co.kr/amp/industry/2026/11/30/2026113009115118688
+  - 헤럴드경제: [헤럴드경제=권제인 기자] 제주항공이 오는 12월 17일 부산~마닐라 노선에 신규 취항한다고 30일 밝혔다. 이번 취항으로 제주항공이 국적 항공사 가운데 단독으로 운항하는
+    https://biz.heraldcorp.com/article/10953338
+
 ### 서울시, 美여행매체 '세계 최고의 마이스 도시' 12년 연속 선정
 - 매체 2곳 · 여행신문 · 연합뉴스  ← 여러 곳이 썼다
   - 연합뉴스: (서울=연합뉴스) 유한주 기자 = 서울시는 미국 프리미엄 비즈니스 여행 전문 매체 '글로벌 트래블러'의 독자 투표에서 '세계 최고의 마이스(MI...
@@ -330,26 +355,12 @@
   - 트래블데일리: 뉴욕관광청이 대규모 숙박 프로모션 ‘2027 뉴욕 호텔 위크(NYC Hotel Week)’의 사전 예약을 공식 오픈했다. 이번 프로모션은 2027년 1월 2일부터 2월 11일까지 약 6주간 진행되며 뉴욕 5개 자치구(맨해튼, 브루클린, 퀸즈, 브롱크스, 스태튼 아일랜드) 내 총 148개
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72895
 
-### 대한항공, 암참 비즈니스 얼라이언스 어워즈 수상…韓美 경제협력 공로
-- 매체 2곳 · 뉴스1 · 트래블데일리  ← 여러 곳이 썼다
-  - 뉴스1: 
-    https://www.news1.kr/industry/general-industry/6373111
-  - 트래블데일리: 대한항공은 주한미국상공회의소(AMCHAM·이하 암참)가 주관하는 ‘2026 비즈니스 얼라이언스 어워즈(2026 Business Alliance Awards)’에서 ‘제조 및 공급망 리더십(Manufacturing & Supply Chain Leadership)’ 부문을 수상했다. 시상식
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72887
-
-### 휠체어 낙상 막는 로봇부터 AI 여행비서까지… UNIST 창업팀 4곳 수상
-- 매체 2곳 · 머니투데이 · 아시아경제  ← 여러 곳이 썼다
-  - 아시아경제: 
-    https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xNFZ3dWdpZnBnZ3NHVU9rQnp1NHd6Q0hVd3ZQRjFvYjNMMTZqeHBLMFR0YURCUHVITWg5SHBkTTBWdVAzSjUtc0JuaDVZMGpHRTVialBjcXBFWjdIbXJVaw?oc=5
-  - 머니투데이: [이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습니다. ] UNIST(울산과학기술원)는 실험실창업혁신단이 지원한 4개 팀이 전국 청년 딥테크 창업경진대회에서 상을 받았다고 2일 밝혔다.
-    https://www.mt.co.kr/future/2026/12/02/2026120209380344620
-
-## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 38건)
+## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 36건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
 
-- [2026-12-03·하와이] 에어프레미아 빠지는 하와이 노선…대한항공 단독 노선 되나
+- ✅ [2026-12-03·하와이] 에어프레미아 빠지는 하와이 노선…대한항공 단독 노선 되나
   에어프레미아가 내년 2월 말 이후 인천-호놀룰루 노선의 운항을 중단한다. 오는 12월 17일 대한항공과 아시아나항공의 통합을 앞둔 가운데 에어프레미아마저 운휴에
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500859
 - [2026-12-03·여행업계] 글로벌 OTA, M&A로 여행 유통 인프라 확보에 속도
@@ -358,7 +369,7 @@
 - [2026-12-03·여행업계] 관광 호황의 뒷그늘: ‘숫자 잔치’ 너머의 내실과 진정한 리더십
   외래 관광객 사상 첫 2,000만 명 돌파, 나아가 2,300만 명이라는 유례없는 숫자가 예고되면서 한국 관광산업이 전례 없는 축제의 분위기에 휩싸여 있다. 정부와 지자체, 관광 유관 기관은 연일 사상 최대치 경신을 앞세워 뉴스를 쏟아내고 샴페인을 터뜨리고, 업계 전반에도 모처럼의 활기가 감도는 듯하다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500856
-- [2026-12-03·일본] 일본 공항서 줄 안 서도 될까…한국인 전용 심사대 상설화 건의
+- ✅ [2026-12-03·일본] 일본 공항서 줄 안 서도 될까…한국인 전용 심사대 상설화 건의
   한국에서 일본 입국심사를 미리 마치고 출국할 수 있게 될까. 한국과 일본 경제계가 양국 국민 전용 입국심사대 상설화와 사전 입국심사제 도입을 건의했다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500852
 - ✅ [2026-12-03·여행업계] 세계 최고 마이스 도시 12년 연속 서울…내년 대형 행사에만 2만4,000명
@@ -633,7 +644,7 @@
     https://news.jtbc.co.kr/article/NB12330708
 
 ---
-거리 115건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 116건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -643,39 +654,35 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## NAYEON “BOY” M/V
-- 채널 JYP Entertainment · 조회수 5,122,634회 · 6일 전
+- 채널 JYP Entertainment · 조회수 5,127,133회 · 6일 전
 - `@youtube QrxDetnioXA` · https://www.youtube.com/watch?v=QrxDetnioXA
 
 ## PLAVE X RIIZE 'Lowkey' MV
-- 채널 SMTOWN · 조회수 1,700,373회 · 2일 전
+- 채널 SMTOWN · 조회수 1,701,853회 · 2일 전
 - `@youtube e5CWgZVzsvQ` · https://www.youtube.com/watch?v=e5CWgZVzsvQ
 
-## 새 얼굴의 등장! 기다렸던 그 가족이 온다! [가족계획 시즌2] 메인 예고편
-- 채널 쿠팡플레이 Coupang Play · 조회수 925,964회 · 1일 전
-- `@youtube yuoliDipGJQ` · https://www.youtube.com/watch?v=yuoliDipGJQ
-
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 808,659회 · 2일 전
+- 채널 tvN DRAMA · 조회수 808,834회 · 2일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
 ## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
-- 채널 tvN DRAMA · 조회수 676,452회 · 4일 전
+- 채널 tvN DRAMA · 조회수 676,590회 · 4일 전
 - `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
 
 ## KIIRAS - OVER U | Dance Society | Performance | 4K
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 289,342회 · 4일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 289,952회 · 4일 전
 - `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
 
 ## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 277,312회 · 3일 전
+- 채널 KBS Drama · 조회수 277,514회 · 3일 전
 - `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
 
 ## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 181,670회 · 4일 전
+- 채널 KBS Drama · 조회수 181,696회 · 4일 전
 - `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
 
 ## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
-- 채널 MBCdrama · 조회수 180,049회 · 2일 전
+- 채널 MBCdrama · 조회수 180,062회 · 2일 전
 - `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
 
 ## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
@@ -691,16 +698,20 @@
 - `@youtube k9bmhcoG0TM` · https://www.youtube.com/watch?v=k9bmhcoG0TM
 
 ## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 155,753회 · 2일 전
+- 채널 KBS Drama · 조회수 155,781회 · 2일 전
 - `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
 
 ## [Playlist] 힙합은 기세다. YG HIPHOP ARCHIVE | 1997-2026
-- 채널 YG ENTERTAINMENT · 조회수 151,601회 · 6일 전
+- 채널 YG ENTERTAINMENT · 조회수 151,633회 · 6일 전
 - `@youtube u33Nma8tW5A` · https://www.youtube.com/watch?v=u33Nma8tW5A
 
 ## [라이어 10회 예고] ＂민준호 안 죽였어요＂, MBC 261128 방송
 - 채널 MBCdrama · 조회수 148,574회 · 5일 전
 - `@youtube xEHJFQZexI0` · https://www.youtube.com/watch?v=xEHJFQZexI0
+
+## [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 146,107회 · 1일 전
+- `@youtube 7kmowznm0R8` · https://www.youtube.com/watch?v=7kmowznm0R8
 
 
 

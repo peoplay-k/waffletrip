@@ -7,7 +7,8 @@ kind: 해설
 title: 다낭, '2027 새해 축제' 발표…올해 숙박객 1980만 명 전망
 source_name: ''
 source_url: ''
-summary: 다낭시가 12월 30일부터 닷새간 '2027 다낭 새해 축제'를 연다. 한강과 박당 거리에서 대형 행사 10개가 펼쳐진다. 올해 숙박 관광객은 1980만 명, 매출은 74조 동을 넘을 전망이다.
+summary: 다낭시가 12월 30일부터 닷새간 '2027 다낭 새해 축제'를 연다. 한강과 박당 거리에서 대형 행사 10개가 펼쳐진다. 올해 숙박
+  관광객은 1980만 명, 매출은 74조 동을 넘을 전망이다.
 sources:
 - https://www.vietnam.vn/ko/da-nang-cong-bo-le-hoi-chao-nam-moi-da-nang-2027
 - https://www.vietnam.vn/ko/nhieu-hoat-dong-hap-dan-tai-le-hoi-chao-nam-moi-da-nang-2027
@@ -24,9 +25,9 @@ sources:
 - https://www.vietnam.vn/ko/da-nang-tang-ket-noi-hang-khong-mua-du-lich-cuoi-nam
 - https://www.vietnam.vn/ko/da-nang-khoi-phuc-bo-sung-duong-bay-to-chuc-loat-le-hoi-cuoi-nam-thu-hut-khach-du-lich
 - https://www.dailybizon.com/news/articleView.html?idxno=72537
-status: approved
+status: duplicate
+duplicate_of: 20261202_thailand_thai-airways-bangkok-danang-23yrs.md
 ---
-
 다낭이 2027년 새해를 맞는 닷새짜리 축제를 연다. 올해 숙박 관광객은 1980만 명에 이를 전망이다.
 
 다낭시 문화체육관광국은 2일 오후 '2027 다낭 새해 축제' 프로그램을 발표했다. 연말연시 관광객 유치 계획도 함께 내놨다. 축제는 12월 30일부터 내년 1월 3일까지 열린다.
