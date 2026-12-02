@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 해설
-title: "손석구 주연 '푸른길', 넷플릭스 비영어권 쇼 1위…공개 2주 만에 정상"
+title: 손석구 주연 '푸른길', 넷플릭스 비영어권 쇼 1위…공개 2주 만에 정상
 source_name: ''
 source_url: ''
-summary: "손석구 주연의 범죄 스릴러 '푸른길'이 넷플릭스 비영어권 쇼 부문 1위에 올랐다. 지난달 20일 공개돼 첫 주 7위로 출발했다. 공개 2주 차에 정상을 차지했다."
+summary: 손석구 주연의 범죄 스릴러 '푸른길'이 넷플릭스 비영어권 쇼 부문 1위에 올랐다. 지난달 20일 공개돼 첫 주 7위로 출발했다. 공개
+  2주 차에 정상을 차지했다.
 sources:
-  - https://www.ytn.co.kr/_ln/0106_202612020939391616
-status: approved
+- https://www.ytn.co.kr/_ln/0106_202612020939391616
+status: published
+published_id: c-79dc8c0e7238c72b5f39adc2a7bcfa93135f0143
+published_on: '2026-12-02'
 ---
 범죄 스릴러 '푸른길'이 넷플릭스 비영어권 쇼 부문 시청 순위 1위에 올랐다. 손석구가 주연을 맡은 작품이다.
 

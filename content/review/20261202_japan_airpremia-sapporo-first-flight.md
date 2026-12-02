@@ -5,16 +5,19 @@ region: japan
 category: ''
 section: flight
 kind: 해설
-title: "에어프레미아, 인천~삿포로 첫 정기편 띄워…첫 편 탑승률 98.5%"
+title: 에어프레미아, 인천~삿포로 첫 정기편 띄워…첫 편 탑승률 98.5%
 source_name: ''
 source_url: ''
-summary: "에어프레미아가 2일 인천~삿포로 노선의 첫 정기편을 띄웠다. 첫 편 탑승률은 98.5%였다. 주 4회 'B787-9'로 운항하고 일본 취항지는 두 곳이 됐다."
+summary: 에어프레미아가 2일 인천~삿포로 노선의 첫 정기편을 띄웠다. 첫 편 탑승률은 98.5%였다. 주 4회 'B787-9'로 운항하고 일본
+  취항지는 두 곳이 됐다.
 sources:
-  - https://www.discoverynews.kr/news/articleView.html?idxno=1108517
-  - https://www.hansbiz.co.kr/news/articleView.html?idxno=889623
-  - http://www.cargonews.co.kr/news/articleView.html?idxno=61347
-  - https://www.g-enews.com/article/Industry/2026/12/202612021618304458ea14faf6f5_1
-status: approved
+- https://www.discoverynews.kr/news/articleView.html?idxno=1108517
+- https://www.hansbiz.co.kr/news/articleView.html?idxno=889623
+- http://www.cargonews.co.kr/news/articleView.html?idxno=61347
+- https://www.g-enews.com/article/Industry/2026/12/202612021618304458ea14faf6f5_1
+status: published
+published_id: c-d17c7917d4aab1e1909ed449cca38a82308222fe
+published_on: '2026-12-02'
 ---
 에어프레미아가 인천~삿포로 노선에 취항했다. 주 4회 운항하며 첫 편은 좌석이 거의 찼다.
 
