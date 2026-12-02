@@ -21,8 +21,8 @@
 - 매체 2곳 · Hawaii Tribune-Herald · Honolulu Star-Advertiser  ← 여러 곳이 썼다
   - Honolulu Star-Advertiser: Hawaii tourism cooled sharply in October as visitors shortened their vacations, driving visitor spending down by three times the rate of arrivals and erasing mo
     https://www.staradvertiser.com/2026/12/01/hawaii-news/tourists-shortening-their-hawaii-vacations/
-  - Hawaii Tribune-Herald: 
-    https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZDBPemZNcXYtMUxfblpjcENmazUxX19pclJnRzhBem1hS3E1czhfLUxQLWRmRjNKQXVlTWJtdUZqdjNjemkxRC1qZ2RydnQ5U183MjZpOUYzeUFWSGFjZ2FmN2xTVGsyNE1JNG1HdTVBRC01cVFFLXRjNTVYRkNJSzgxSjlHdlVMWlRSWFA5ZXhvcURLeDE0LXBISnVDZTRZNTJ4dkdaVFVleFU4N1B2d3VTeFRnVjZlRy1wWlktVlJyQUE?oc=5
+  - Hawaii Tribune-Herald: ‘It’s the perfect storm’: Tourists shortening their Hawaii vacations - Hawaii News, Top News | Hawaii Tribune-Herald
+    https://www.hawaiitribune-herald.com/2026/12/02/hawaii-news/its-the-perfect-storm-tourists-shortening-their-hawaii-vacations/
 
 ### Maui Weather Forecast for December 01, 2026
 - 매체 1곳 · Maui Now  ← 여러 곳이 썼다
@@ -56,13 +56,6 @@
   - vietnam.vn: 12월 1일, 하노이시 국회 대표단은 "베트남 환승객 활용 - 하노이의 기회와 해결책"이라는 주제로 워크숍을 개최했습니다.
     https://www.vietnam.vn/ko/ha-noi-bien-loi-the-trung-chuyen-hang-khong-thanh-dong-luc-phat-trien-du-lich
 
-### 하노이시는 시외버스 노선을 옌소 버스터미널로 이전하는 방안을 검토 중이다.
-- 매체 2곳 · Vietnam.vn · vietnam.vn  ← 여러 곳이 썼다
-  - vietnam.vn: 하노이시 건설국은 옌소 버스터미널 주식회사의 제안을 검토한 결과를 하노이 인민위원회에 보고하고, 동시에 2026년부터 2030년까지 해당 지역 버스터미널의 시외 여객 운송 활동을 조직 및 배치하는 계획을 제안했습니다.
-    https://www.vietnam.vn/ko/ha-noi-tinh-toan-dieu-chuyen-cac-tuyen-van-tai-lien-tinh-ve-ben-xe-yen-so
-  - Vietnam.vn: 
-    https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGVrYnhLeTdycWlZM1pkWjlBNVRhbkhWZGpFN3NTZGVjdXRicFgyTkFCNkxMOFJBNm1EallqckhtSTFvQ2JIZ3A3QjNmMW94RHJ6NUNTZHltUGlORE5pTFc4QjVGVThXUG9TaVhISzBKd1BCdUV5TlpJOEJueFBsVVhMN0s5NEFYS2lJb1lmVVhBdw?oc=5
-
 ### 하노이는 환승객을 활용하여 관광 산업을 발전시키고 있습니다.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
   - vietnam.vn: 12월 1일 오전, 국회, 인민위원회, 하노이시 인민위원회 대표단은 "항공 운송의 이점을 활용하여 하노이 관광 개발 기회 확대"라는 주제로 학술 세미나를 개최했습니다.
@@ -77,10 +70,15 @@
   - 뉴스트래블: [뉴스트래블=정국환 기자] 베트남 푸꾸옥이 2027년 아시아태평양경제협력체(APEC) 정상회의 개최를 앞두고 국제행사와 비즈니스 교류 거점으로 주목받는 가운데, 풀만 푸꾸옥 비치 리조트가 MICE 시장 공략에 나섰다. 푸꾸옥 남서부 바이쯔엉 해변에 자리한 이 리조트는 약 500㎡ 규모의
     https://www.newstravel.co.kr/news/article.html?no=28304
 
-### 다낭시는 다채로운 행사로 가득한 2027년 새해맞이 축제를 발표했습니다.
+### 다낭 관광: 화창한 날씨를 기다리지 마세요.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 다낭시는 한강에서 펼쳐지는 2027년 새해맞이 축제와 함께 매력적인 연말 관광 프로모션 및 새해맞이 달리기 행사를 발표했습니다.
-    https://www.vietnam.vn/ko/da-nang-cong-bo-le-hoi-chao-nam-moi-2027-voi-loat-hoat-dong-hap-dan
+  - vietnam.vn: 다낭은 단순히 바다의 매력에만 의존하지 않고, 날씨에 덜 좌우되는 관광 상품과 체험 프로그램을 개발하기 위해 노력하고 있습니다. 정부와 관광업계는 연말 성수기에 다낭의 매력을 더욱 높이기 위해 협력하고 있습니다.
+    https://www.vietnam.vn/ko/du-lich-da-nang-khong-doi-troi-nang
+
+### 호치민시는 2026년 음식 영상 제작 공모전 수상자들에게 시상했습니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: (실무 보고) - 12월 2일, 호치민시 관광국은 "호치민시 - 미식 체험, 세계 각국의 이야기"라는 주제로 개최된 2026년도 영상 제작 공모전 시상식을 열었습니다.
+    https://www.vietnam.vn/ko/tphcm-trao-giai-cuoc-thi-sang-tao-video-clip-ve-am-thuc-nam-2026
 
 ## 라오스
 
@@ -114,13 +112,15 @@
 ## 제주
 
 ### 진에어, 제주행 항공권 2만원대 특가…국제선 부가서비스도 할인
-- 매체 3곳 · 브레이크뉴스 · 여행레저신문 · 인더뉴스  ← 여러 곳이 썼다
+- 매체 4곳 · 교통뉴스 · 브레이크뉴스 · 여행레저신문 · 인더뉴스  ← 여러 곳이 썼다
   - 인더뉴스: 인더뉴스 김용운 기자ㅣ진에어가 연말 여행객을 대상으로 제주행 항공권을 2만원대부터 판매하는 국내선 특가 행사를 진행합니다. 국제선 이용객에게는 사전 좌석 지정과 수하물, 기내식 등 부가서비스 할인 쿠폰을 제공합니다.
     https://www.inthenews.co.kr/news/article.html?no=95263
   - 여행레저신문: 진에어 국내선 특가가 12월 13일까지 진행된다. 청주발 제주행은 편도 총액 2만9400원부터이며 무료 위탁수하물 15kg이 포함된다.
     https://thetravelnews.co.kr/2026/12/jinair-december-domestic-flight-sale/
   - 브레이크뉴스: 진에어가 연말을 맞아 국내선 특가와 국제선 부가서비스 할인 혜택을 선보인다고 1일 밝혔다. 먼저 오는 13일까지 '12월 제철코어 국내선 특집'을 진행한
     http://breaknews.com/1255759
+  - 교통뉴스: 진에어가 연말 여행객을 위해 국내선 10개 노선의 특가 항공권을 판매하고 국제선 부가서비스 할인 쿠폰 5종을 제공한다. 청주·대구·김포발 제주행 항공권은 편도 총
+    https://www.cartvnews.com/news/articleView.html?idxno=702965
 
 ### [똑똑한여행] 노랑풍선, 교원투어 여행이지, 에어비앤비, 부킹닷컴, 바운스, 신라호텔앤리조트, 그랜드 조선 제주, 소노인터내셔널
 - 매체 2곳 · 에너지경제신문 · 트래블데일리  ← 여러 곳이 썼다
@@ -317,7 +317,7 @@
 ## 여행업계
 
 ### 한국관광공사, 관광 트렌드 ‘F.R.A.M.I.N.G’ 공개
-- 매체 5곳 · 국제뉴스 · 뉴스로드 · 디스커버리뉴스(DISCOVERYNEWS) · 트래블데일리 · 호텔앤레스토랑  ← 여러 곳이 썼다
+- 매체 4곳 · 국제뉴스 · 뉴스로드 · 트래블데일리 · 호텔앤레스토랑  ← 여러 곳이 썼다
   - 트래블데일리: 한국관광공사는 2027년 관광 트렌드를 발표했다. 내년 관광 트렌드는 ‘내가 만들어가는 여행의 프레임’을 뜻하는 ‘F.R.A.M.I.N.G.’이다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72868
   - 국제뉴스: (서울=국제뉴스) 유지현 기자 = 2027년 관광 트렌드로 프레이밍(FRAMING)이 제시됐다. 한국관광공사는 지난 26일 열린 '제3회 요즘, 한국관광 데이터 세미나'에서 2027년 관광 트렌드를 발표했다.
@@ -409,14 +409,14 @@
   - 트래블데일리: 한국관광공사는 지난달 27일, 최근 4개년(2022.7.~2026.6.) 외국인 카드결제 데이터 전수 분석을 토대로 방한관광객을 ▲한류 ▲의료 ▲럭셔리 ▲일반관광객 등 네 가지 유형으로 나누고, 유형별 소비 여정 및 재방문 특성 분석 결과를 발표했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72882
 
-### 외교부, 엘살바도르·멕시코 등 특별여행주의보 조정
-- 매체 3곳 · 뉴시스 · 서울Pn · 연합뉴스  ← 여러 곳이 썼다
-  - 연합뉴스: (서울=연합뉴스) 김지헌 기자 = 외교부는 2일 특별여행주의보가 만료되는 국가들의 상황을 점검해 주의보를 조정했다고 밝혔다.
-    https://www.yna.co.kr/view/AKR20261202173200504
-  - 뉴시스: [서울=뉴시스] 박준호 기자 = 외교부는 2일 엘살바도르 전 지역을 비롯해 멕시코 과나후아토주(州), 네팔 룸비니주·코시주·간다키주에 대한 특별여행주의보를 해제한다고 밝혔다.
-    https://www.newsis.com/view/NISX20261202_0003893144
-  - 서울Pn: …
-    https://go.seoul.co.kr/news/prnewsView.php?id=460279
+### 한국관광공사, K-아트로 대한민국광고대상 통산 세 번째 대상
+- 매체 3곳 · 뉴스투데이 · 에너지경제신문 · 오토레이싱  ← 여러 곳이 썼다
+  - 오토레이싱: 
+    https://news.google.com/rss/articles/CBMib0FVX3lxTE41NUQ0VGhndUY5dkRGbC1WMm5XYnUzQkRNQ2tTZHc0LWR5SklWbTRqaDZzdlhmSW54WDFQLU5QV0VBZTQ2a0VJQXdUa2VyZEJ5WHRUN3drMEktMEhrbDBGaExnWTU4SjJCQ0xhbGdGTQ?oc=5
+  - 뉴스투데이: 
+    https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZRThOdEZsY0xCNHQzN1l5ajFFZmpWOHVIVlltd2hUOXdob1BJOUZIMG1KbmN4cDBwNlFwcG5YTlFrdGNvR0d4bjVQckwwR2V5TENKU2pvS0VkVTBFblE?oc=5
+  - 에너지경제신문: 문화체육관광부와 한국관광공사는 이강소·박대성·남춘모 작가와 협업한 광고 `한국에서 당신만의 영감을 발견하세요`로 `2026 대한민국광고대상` 온라인영상·롱필름 부문 대상을 받았다고. .
+    https://m.ekn.kr/view.php?key=20261202023017923
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 38건)
 
@@ -741,64 +741,64 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## NAYEON “BOY” M/V
-- 채널 JYP Entertainment · 조회수 4,937,478회 · 6일 전
+- 채널 JYP Entertainment · 조회수 4,943,246회 · 6일 전
 - `@youtube QrxDetnioXA` · https://www.youtube.com/watch?v=QrxDetnioXA
 
 ## PLAVE X RIIZE 'Lowkey' MV
-- 채널 SMTOWN · 조회수 1,590,476회 · 2일 전
+- 채널 SMTOWN · 조회수 1,599,504회 · 2일 전
 - `@youtube e5CWgZVzsvQ` · https://www.youtube.com/watch?v=e5CWgZVzsvQ
 
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 787,197회 · 2일 전
+- 채널 tvN DRAMA · 조회수 788,511회 · 2일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
 ## 매진인데 빈자리 속출…시외버스 예매 확대 서명운동 시작 / KBS 2026.11.30.
-- 채널 KBS충북 · 조회수 783,581회 · 2일 전
+- 채널 KBS충북 · 조회수 785,738회 · 2일 전
 - `@youtube 2zs3fe41pXw` · https://www.youtube.com/watch?v=2zs3fe41pXw
 
 ## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
-- 채널 tvN DRAMA · 조회수 670,749회 · 3일 전
+- 채널 tvN DRAMA · 조회수 670,960회 · 3일 전
 - `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
 
 ## KIIRAS - OVER U | Dance Society | Performance | 4K
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 270,381회 · 4일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 271,940회 · 4일 전
 - `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
 
 ## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 269,845회 · 3일 전
+- 채널 KBS Drama · 조회수 270,399회 · 3일 전
 - `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
 
 ## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 179,894회 · 3일 전
+- 채널 KBS Drama · 조회수 180,015회 · 3일 전
 - `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
 
 ## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
-- 채널 MBCdrama · 조회수 178,770회 · 2일 전
+- 채널 MBCdrama · 조회수 178,973회 · 2일 전
 - `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
 
 ## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 171,474회 · 4일 전
+- 채널 KBS Drama · 조회수 171,481회 · 4일 전
 - `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
 
+## [가족관계증명서 91회 예고] ＂지후 씨 원래 이런 놈이었어?＂, MBC 261130 방송
+- 채널 MBCdrama · 조회수 167,610회 · 5일 전
+- `@youtube 2S7xxp88yqM` · https://www.youtube.com/watch?v=2S7xxp88yqM
+
+## [66화 예고] 정말 내 친엄마라고? [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 165,657회 · 7일 전
+- `@youtube k9bmhcoG0TM` · https://www.youtube.com/watch?v=k9bmhcoG0TM
+
 ## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 153,993회 · 2일 전
+- 채널 KBS Drama · 조회수 154,243회 · 2일 전
 - `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
 
 ## [Playlist] 힙합은 기세다. YG HIPHOP ARCHIVE | 1997-2026
-- 채널 YG ENTERTAINMENT · 조회수 149,207회 · 6일 전
+- 채널 YG ENTERTAINMENT · 조회수 149,336회 · 6일 전
 - `@youtube u33Nma8tW5A` · https://www.youtube.com/watch?v=u33Nma8tW5A
 
 ## [라이어 10회 예고] ＂민준호 안 죽였어요＂, MBC 261128 방송
-- 채널 MBCdrama · 조회수 148,269회 · 4일 전
+- 채널 MBCdrama · 조회수 148,346회 · 4일 전
 - `@youtube xEHJFQZexI0` · https://www.youtube.com/watch?v=xEHJFQZexI0
-
-## [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 133,185회 · 1일 전
-- `@youtube 7kmowznm0R8` · https://www.youtube.com/watch?v=7kmowznm0R8
-
-## [라이어 11회 예고] ＂민준호 사건, 아직 안 끝났으니까＂, MBC 261204 방송
-- 채널 MBCdrama · 조회수 124,602회 · 3일 전
-- `@youtube 4NJDX35lp0A` · https://www.youtube.com/watch?v=4NJDX35lp0A
 
 
 
@@ -812,21 +812,6 @@
 - 보도자료 제목: [황신혜의 같이 삽시다] 384회 미리보기 / 2026년 12월 2일 19:40 방송
 
 KBS1 <황신혜의 같이 삽시다> 싱글즈, 3040 산악회와 은빛 억새밭 명소 명성산 정복 도전KBS1 <황신혜의 같이 삽시다> 황신혜, 산에서 나눈 진솔한 인생 조언...“지나온 아픔도 결국 나를 성장시키는 과정”KBS1 <황신혜의 같이 삽시다> 산 위에서 펼쳐진 MZ식 한 끼?! 예측불허 랜덤 비빔밥, 비밀 재료의 정체는?<황신혜의 같이 삽시다>는 서로 다른 삶을 살아온 싱글들이 동거 생활을 통해 혼자였던 일상에서 벗어나 함께 살아가는 의미를 되짚어 보는 관찰 예능 프로그램이다. 3040 산악회와 가을 산행 도전기싱글즈가 3040 산악회와 명성산 등산에 나선다. 황신혜는 등산 초보인 신계숙과 양정아를 위해 산행 경험이 풍부한 산악회 회원들을 초대하고, 함께 은빛 억새 군락지로 이름난 명성산 등산 도전에 나선다. 등산을 시작하자 한 회원이 신발을 벗고 맨발 산행을 시작하는데, 이에 호기심을 보인 황신혜도 맨발 산행에 도전하며 색다른 산행의 재미를 더한다. 산길에서 꽃피운 인연 싱글즈가 산행하며 회원들과 속 깊은 대화를 나눈다. 황신혜는 인간관계에서 받은 상처로 고민하는 한 회원의 이야기를 듣고 “살아오며 경험한 고통과 고민이 결국은 나를 성장시키는 힘이 된다”라며 인생 선배로서 진심 어린 조언을 건넨다. 한편, 신계숙은 등산 중 동향 사람에 이어 동창까지 만나며 예상치 못한 만남의 기쁨을 누린다. 달콤함과 고단함의 연속인 산행싱글즈가 산 위에서 극과 극의 매력을 경험한다. 싱글즈와 산악회 회원들은 사전 상의 없이 각자 한 가지씩 가져온 재료를 한데 섞어 먹는 MZ식 ‘랜덤 비빔밥’ 만들기에 나서는데, 예측불허한 재료들의 조합으로 과연 어떤 비빔밥이 탄생할지 궁금증을 자아낸다. 한편, 황신혜는 꾸준히 선두를 유지하며 ‘날다람쥐’라는 별명을 얻는데 산행 코스 중 최대 난관인 험난한 돌길을 마주하자, 이내 당황한다. 끝없는 오르막에 여기저기서 곡소리가 난무하고 급기야 양정아는 낙오 위기에 처하는데, 과연 싱글즈 모두가 은빛 억새 군락을 보는 데 성공할 수 있을지 이목이 집중된다.3040 산악회와 함께한 싱글즈의 명성산 산행은 12월 2일 수요일 저녁 7시 40분 KBS1 <황신혜의 같이 삽시다>에서 확인할 수 있다.
-
-## MBC 책책책! 책을 읽읍시다 리턴즈 — 12/02 21:00 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37015
-- 보도자료 제목: [책책책! 책을 읽읍시다 리턴즈] 간식차 습격! "유느님보다는 미누님" 센스 답변에 쿠키 하나 더.. 14살 베스트셀러 작가 백은별, 양영중에 깜짝 등장
-
-MBC [책책책! 책을 읽읍시다 리턴즈] 간식차 습격! "유느님보다는 미누님" 센스 답변에 쿠키 하나 더.. 14살 베스트셀러 작가 백은별, 양영중에 깜짝 등장
-- 꿈은 국회의원! 『삼국지』 관우 토론, 미미미누와 맞붙은 불꽃 대결
-- "인생 책 작가님이 눈앞에!" 열성팬 학생, 결국 눈물
-- 『동물농장』 5번 정독한 학생에게 MC들이 던진 고난도 퀴즈는?
-오늘 12월 2일 밤 9시 방송되는 MBC <책책책! 책을 읽읍시다 리턴즈>에서는 김용만, 서경석, 미미미누가 경기도 성남시 양영중학교를 찾는다.
-등교가 시작되는 이른 아침, 학교 앞에 커다란 트럭 한 대가 도착했다. 그 정체는 바로 간식차! 쌀쌀해진 날씨에 딱 맞는 핫초코와 달달한 쿠키까지, 등굣길 깜짝선물을 준비한 3MC는 과연 학생들의 환영을 받을 수 있을까? 아이들을 맞이하던 중, 한 학생이 “유느님도 오셨냐”며 원조 <책책책!> MC 유재석을 찾아 MC들을 당황하게 만들었다. 이때 옆에 있던 친구가 “유느님보다는 여기 계신 미누님”이라는 센스 있는 답변을 내놓으며 쿠키 하나를 더 받아 가기도 했다.
-학교에서는 뜻밖의 장래희망을 가진 학생도 만난다. 3MC가 토론 수업을 위해 교실에 들어서자, 한 남학생이 기다렸다는 듯 자리에서 일어나 능숙하게 악수를 청한다. 알고 보니 장래희망은 국회의원. 아니나 다를까 수업이 시작되자 국정감사를 방불케 하는 치열한 토론이 펼쳐졌다. 주제는 『삼국지』 속 관우가 유비와의 의리를 위해 전장에 나서는 것이 맞을지, 가족 곁을 지키는 것이 맞을지. 말 잘하기로 둘째가라면 서러운 미미미누와 국회의원 꿈나무 학생의 불꽃 튀는 맞대결 끝에, 과연 학생들의 마음을 움직인 쪽은 어디였을까?
-이어 대강당에서는 전교생이 참여하는 독서 OX 퀴즈가 열린다. 답을 아는 몇몇 학생들이 선두로 치고 나가며 희비가 엇갈리는 가운데, 마지막 문제를 앞두고 특별한 출제자가 등장한다. 바로 14살에 첫 장편소설 『시한부』를 출간한 백은별 작가. 『시한부』가 청소년 분야 베스트셀러 1위를 20주 연속 기록한 만큼, 백 작가의 등장에 현장은 뜨거운 환호로 가득했다. 백 작가는 이어 학생들이 직접 책을 만드는 창작 동아리를 찾는다. 이곳에서 『시한부』의 열성팬이라는 학생은 자신의 인생 책을 쓴 작가를 눈앞에서 만나 벅찬 마음에 결국 눈물까지 보였다는 후문.
-이번에도 <책책책! 책을 읽읍시다>의 시그니처 코너, 선정 도서 퀴즈는 빠질 수 없다. 2회의 선정 도서는 20세기 대표 풍자 소설로 꼽히는 조지 오웰의 『동물농장』과 박완서의 『자전거 도둑』. 3MC는 선정 도서를 4~5번 정독했다는 학생을 만나 퀴즈를 진행한다. 다독자라는 말에 고난도 문제를 준비한 MC들, 과연 이 학생은 문제를 맞힐 수 있었을까?
-양영중학교의 특별한 독서 교육 현장은 오는 오늘 12월 2일 수요일 밤 9시 MBC <책책책! 책을 읽읍시다 리턴즈>에서 만나볼 수 있다.
 
 ## EBS EBS 스페이스 공감 — 12/02 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005695457
@@ -931,6 +916,7 @@ Copyright © SBS & SBSi. All rights reserved.
 ## KBS2 일일드라마 욕망의 덫 — 12/03 13:30 방송
 - 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/yokmang
 - 보도자료 제목: [일일드라마 욕망의 덫] 12월 3일 예고편 / 19:50 방송
+- 사진(자유 이용, 출연자 설정환): `![설정환 · 사진 NewsInStar · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/%EC%84%A4%EC%A0%95%ED%99%98_%EB%B0%B0%EC%9A%B0.jpg)`
 
 71회 정선이 평생 숨겨 온 진실을 털어놓자, 은설은 그 곁을 지키겠다고 다짐하며 미란에게 거침없이 맞선다. 한편, 미란은 예상치 못한 곳에서 무언가를 발견하는데...
 
@@ -957,17 +943,6 @@ Copyright © SBS & SBSi. All rights reserved.
 한국에 계신 박경혜 할머니가 아이다호에 온다는 소식에 세반(6세)과 세필(5세)은 벌써 신이 났다! 할머니가 두 손주의 취향에 맞춰 선물을 사 오겠다고 하자, 기다렸다는 듯 “할머니, 나는 이거!” “나도!” 저마다 갖고 싶은 걸 하나둘 말하기 시작한다! 그런데 아직 주문이 끝나지 않았다?! 이번엔 두 아들의 선물 주문을 듣고 있던 며느리 새롬 씨가 시어머니에게 꼭 들어달라며 간청하는데… 주문만으로도 눈이 휘둥그레진 할머니! 과연 바다 건너오는 시어머니에게 며느리 새롬이 꼭 사다 달라고 한 부탁은 무엇일까?
 EBS <왔다! 내 손주> ‘흥생흥사! 미국 흥부자 패밀리가 떴다!’는 오는 12월 3일 (목) 밤 9시 55분 EBS 1TV에서 방송되며, EBS 홈페이지에서 다시 볼 수 있다.
 *관련 사진은 EBS 기관 홈페이지(about.ebs.co.kr)-사이버홍보실-하이라이트, 해당 방송
-
-## MBC ? — 12/03 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37007
-- 보도자료 제목: 탐사기획 [스트레이트] ‘내란의 역습…법정에서 의회까지’
-
-* 방송 : 11월 29일(일) 저녁 8시 30분
-2024년 12월 3일 밤, 윤석열 정권의 친위쿠데타를 막아선 시민들의 함성이 국회 앞을 가득 채웠다. 그리고 2년. 내란 척결은 이루어졌을까. <스트레이트>는 지난 2년간 군·경 지휘부와 사법부, 정치권에서 벌어진 일들을 추적했고, 반성 대신 불복으로 향하는 현장을 들여다봤다.
-반성 없는 모습은 곳곳에서 확인된다. 계엄 해제안 가결 직전인 2024년 12월 4일 새벽, ‘여론조사꽃’ 건물에 진입한 특전사 병력을 지휘한 유선민 예비역 중령은 <스트레이트>가 단독 입수한 징계처분서에서 당시 “대가리를 깨서라도 막아라”라고 지시했다는 부하들의 증언이 확인됐다. 이후 진상 조사 과정에서는 부하들에게 증언을 번복하도록 압박하고 인사상 불이익까지 준 것으로 드러났다. 정직 1개월 징계를 받고 전역한 그는 현재 극우 성향 유튜브 등에 출연해 계엄에 동조한 군인은 ‘참군인’, 명령을 거부한 군인은 ‘소인배’라고 주장하고 있다.
-법정에서도 내란 가담자들에 대한 판단이 흔들리고 있다. 선관위 서버실을 장악한 고동희 전 정보사 계획처장을 비롯해, 내란중요임무종사 혐의로 1심 선고를 받은 군인 20명 가운데 절반이 무죄를 선고받았다. 재판부의 공통된 판단은 ‘국헌문란 목적에 대한 인식이 불충분하다’는 것이다. 이른바 ‘조희대 대법원’이 한덕수 전 총리의 계엄 전 국무회의 소집에 무죄 취지로 파기환송 한 이유 중 하나도 이와 같았다. 이런 법원 판단은 내란 관련 징계를 받은 군경 고위 간부들의 ‘불복’을 뒷받침 해주고 있다. <스트레이트>가 내란 관련 징계자 명단을 단독 입수해 분석한 결과, 징계받은 군·경 지휘관급 72명 중 징계에 승복한 사람은 곽종근 전 특전사령관 1명뿐이었다. 나머지 71명은 모두 불복했고, 징계를 받은 뒤 주요 보직으로 옮긴 사례도 확인됐다.
-정치권의 태도 역시 돌변했다. 계엄 직후 사과문을 냈던 국민의힘은 계엄이 곧 내란은 아니라는 입장을 고수하고 있고, 극우 성향 인사들을 잇따라 영입했다. <스트레이트>가 탄핵 반대 집회 및 성명 관련 보도 2만5천여 건과 6·3지방선거 출마자 명단을 전수 조사한 결과, 이른바 ‘윤어게인’ 전력이 있는 출마자는 162명이었다. 이 중 147명이 국민의힘 공천을 받았고, 절반을 넘긴 88명이 당선됐다.
-오늘 29일 일요일, 저녁 8시 30분 방송되는 MBC 탐사기획 <스트레이트>는 변명 뒤에 숨어 반격에 나선 내란 가담 세력을 추적하고, 사법부 신뢰도 등을 포함한 ‘내란 2년, 대국민 여론조사’ 결과도 함께 공개한다.
 
 ## SBS 특집 다큐 — 12/03 방송
 - 출처: SBS 보도자료(교양) · https://programs.sbs.co.kr/special/sbspr/board/65176?cmd=view&board_no=31325
@@ -996,4 +971,4 @@ Copyright © SBS & SBSi. All rights reserved.
 무단 전재, 재배포 및 AI학습 이용 금지
 
 ---
-수집 실패: SBS 편성표: Expecting value: line 1 column 1 (char 0) / SBS 편성표: Expecting value: line 1 column 1 (char 0)
+수집 실패: SBS 편성표: Expecting value: line 1 column 1 (char 0) / SBS 편성표: Expecting value: line 1 column 1 (char 0) / MBC 목록: timed out
