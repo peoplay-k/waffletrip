@@ -17,6 +17,13 @@
   - 이로운뉴스: [이로운뉴스 : 허승규 국장]신혼여행 전문 여행사 허니문리조트는 세계적인 엔터테인먼트 그룹 태양의 서커스(Cirque du Soleil, 태양의 서커스 엔터테인먼
     https://www.erounews.kr/news/articleView.html?idxno=5812
 
+### Tourists shortening their Hawaii vacations
+- 매체 2곳 · Hawaii Tribune-Herald · Honolulu Star-Advertiser  ← 여러 곳이 썼다
+  - Honolulu Star-Advertiser: Hawaii tourism cooled sharply in October as visitors shortened their vacations, driving visitor spending down by three times the rate of arrivals and erasing mo
+    https://www.staradvertiser.com/2026/12/01/hawaii-news/tourists-shortening-their-hawaii-vacations/
+  - Hawaii Tribune-Herald: 
+    https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZDBPemZNcXYtMUxfblpjcENmazUxX19pclJnRzhBem1hS3E1czhfLUxQLWRmRjNKQXVlTWJtdUZqdjNjemkxRC1qZ2RydnQ5U183MjZpOUYzeUFWSGFjZ2FmN2xTVGsyNE1JNG1HdTVBRC01cVFFLXRjNTVYRkNJSzgxSjlHdlVMWlRSWFA5ZXhvcURLeDE0LXBISnVDZTRZNTJ4dkdaVFVleFU4N1B2d3VTeFRnVjZlRy1wWlktVlJyQUE?oc=5
+
 ### Maui Weather Forecast for December 01, 2026
 - 매체 1곳 · Maui Now  ← 여러 곳이 썼다
   - Maui Now: Trades will undergo slight weakening today with breezy to strong trades returning Wednesday. These strengthened trades will remain with us well into next week..
@@ -49,6 +56,13 @@
   - vietnam.vn: 12월 1일, 하노이시 국회 대표단은 "베트남 환승객 활용 - 하노이의 기회와 해결책"이라는 주제로 워크숍을 개최했습니다.
     https://www.vietnam.vn/ko/ha-noi-bien-loi-the-trung-chuyen-hang-khong-thanh-dong-luc-phat-trien-du-lich
 
+### 하노이시는 시외버스 노선을 옌소 버스터미널로 이전하는 방안을 검토 중이다.
+- 매체 2곳 · Vietnam.vn · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 하노이시 건설국은 옌소 버스터미널 주식회사의 제안을 검토한 결과를 하노이 인민위원회에 보고하고, 동시에 2026년부터 2030년까지 해당 지역 버스터미널의 시외 여객 운송 활동을 조직 및 배치하는 계획을 제안했습니다.
+    https://www.vietnam.vn/ko/ha-noi-tinh-toan-dieu-chuyen-cac-tuyen-van-tai-lien-tinh-ve-ben-xe-yen-so
+  - Vietnam.vn: 
+    https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGVrYnhLeTdycWlZM1pkWjlBNVRhbkhWZGpFN3NTZGVjdXRicFgyTkFCNkxMOFJBNm1EallqckhtSTFvQ2JIZ3A3QjNmMW94RHJ6NUNTZHltUGlORE5pTFc4QjVGVThXUG9TaVhISzBKd1BCdUV5TlpJOEJueFBsVVhMN0s5NEFYS2lJb1lmVVhBdw?oc=5
+
 ### 하노이는 환승객을 활용하여 관광 산업을 발전시키고 있습니다.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
   - vietnam.vn: 12월 1일 오전, 국회, 인민위원회, 하노이시 인민위원회 대표단은 "항공 운송의 이점을 활용하여 하노이 관광 개발 기회 확대"라는 주제로 학술 세미나를 개최했습니다.
@@ -63,15 +77,10 @@
   - 뉴스트래블: [뉴스트래블=정국환 기자] 베트남 푸꾸옥이 2027년 아시아태평양경제협력체(APEC) 정상회의 개최를 앞두고 국제행사와 비즈니스 교류 거점으로 주목받는 가운데, 풀만 푸꾸옥 비치 리조트가 MICE 시장 공략에 나섰다. 푸꾸옥 남서부 바이쯔엉 해변에 자리한 이 리조트는 약 500㎡ 규모의
     https://www.newstravel.co.kr/news/article.html?no=28304
 
-### 다낭에서 열리는 흥미진진한 호텔 접수원 경연 대회
+### 다낭시는 다채로운 행사로 가득한 2027년 새해맞이 축제를 발표했습니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: DNO - 12월 1일 오후, 다낭시 문화체육관광국은 '2026 다낭 호텔 접수원 경연대회' 결선을 개최했습니다. 신라모노그램 다낭 호텔 직원인 딘 응옥 뚜엉 비 씨가 1위를 차지했습니다.
-    https://www.vietnam.vn/ko/soi-noi-hoi-thi-le-tan-khach-san-da-nang
-
-### 다낭의 관광 수입 중 대부분은 식음료 서비스에서 발생합니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 다낭 통계청의 분석에 따르면, 다낭시의 숙박 및 외식업 매출은 지난 11개월 동안 상당한 성장세를 보였습니다. 특히 외식업 부문은 높은 성장률을 지속하며 해당 부문 전체 매출의 대부분을 차지했습니다.
-    https://www.vietnam.vn/ko/dich-vu-an-uong-chiem-ty-trong-chu-yeu-trong-tong-doanh-thu-du-lich-da-nang
+  - vietnam.vn: 다낭시는 한강에서 펼쳐지는 2027년 새해맞이 축제와 함께 매력적인 연말 관광 프로모션 및 새해맞이 달리기 행사를 발표했습니다.
+    https://www.vietnam.vn/ko/da-nang-cong-bo-le-hoi-chao-nam-moi-2027-voi-loat-hoat-dong-hap-dan
 
 ## 라오스
 
@@ -113,6 +122,13 @@
   - 브레이크뉴스: 진에어가 연말을 맞아 국내선 특가와 국제선 부가서비스 할인 혜택을 선보인다고 1일 밝혔다. 먼저 오는 13일까지 '12월 제철코어 국내선 특집'을 진행한
     http://breaknews.com/1255759
 
+### [똑똑한여행] 노랑풍선, 교원투어 여행이지, 에어비앤비, 부킹닷컴, 바운스, 신라호텔앤리조트, 그랜드 조선 제주, 소노인터내셔널
+- 매체 2곳 · 에너지경제신문 · 트래블데일리  ← 여러 곳이 썼다
+  - 에너지경제신문: 
+    https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ISm5CZ29pbE9sNDZnbnJlUnREQUNhb1VJM1NtN2E4MENZZDlfNDVSTEhfVlhqWjVMNkhmZzBlQ0pKa2lNZ2NqTUVLcWxVODljVUZ2NHhYRFp3U3c?oc=5
+  - 트래블데일리: ◆교원투어, 中·日 이색 패키지 출시교원투어 여행이지가 일본 홋카이도와 혼슈를 연계한 패키지와 중국 선전의 첨단 기술을 체험하는 상품을 선보이며 테마 여행 수요 공략에 나선다. 교원투어는 동계 시즌 여행 수요가 높은 일본과 중국의 지역별 특색에 차별화된 체험 요소를 더한 테마 패키지를 
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72886
+
 ### 트리니티항공, 인천·제주∼마카오 취항…매일 운항
 - 매체 2곳 · 연합뉴스 · 트래블데일리  ← 여러 곳이 썼다
   - 연합뉴스: (서울=연합뉴스) 임성호 기자 = 트리니티항공은 1일 인천·제주발 중국 마카오 노선에 취항했다고 밝혔다.
@@ -134,14 +150,18 @@
   - 경향신문: 제주에서 바람과 햇빛으로 생산한 재생에너지 전력만으로 냉·난방과 온수를 해결하는 ‘재생에너지 100%(RE100) 호텔’ 조성 사업이 본격 추진된다. 제주도는 2일 오후 2시30분 오리엔탈호텔 제주에서 삼광개발, ㈜브이피피랩과 함께 ‘재생에너지 100%(RE100) 호텔 선도모델 구축’
     https://www.khan.co.kr/article/202612021630021
 
-### '제주 관광 해법은?' 위성곤 지사·관광업계, 4일 타운홀 미팅
-- 매체 2곳 · 뉴시스 · 제주의소리  ← 여러 곳이 썼다
-  - 뉴시스: [제주=뉴시스] 우장호 기자 = 제주 관광의 현주소를 진단하고 앞으로의 돌파구를 찾기 위한 현장 소통의 장이 열린다. 2일 제주도에 따르면 4일 오후 3시 제주웰컴센터 웰컴홀에서 민선 9기 '제주, 내일을 바꾸는 타운홀 미팅' 관광 분야 간담회가 열린다.
-    https://www.newsis.com/view/NISX20261202_0003892881
-  - 제주의소리: 제주 관광의 경쟁력을 높이기 위한 다양한 의견을 공유하는 자리가 열린다. 2일 제주도에 따르면, 4일(금) 오후 3시 제주웰컴센터 웰컴홀에서 ‘타운홀 미팅’이 열린다.
-    https://www.jejusori.net/news/articleView.html?idxno=508897
-
 ## 일본
+
+### 에어프레미아, 인천~삿포로 취항…첫 항공편 탑승률 98.5%
+- 매체 5곳 · 뉴스1 · 데일리바이트(DAILY BYTE) · 디스커버리뉴스(DISCOVERYNEWS) · 매일경제 마켓 · 트래블데일리  ← 여러 곳이 썼다
+  - 매일경제 마켓: 에어프레미아 항공기[에어프레미아 ...
+    https://stock.mk.co.kr/news/view/1209856
+  - 뉴스1: 
+    https://www.news1.kr/industry/general-industry/6373271
+  - 디스커버리뉴스(DISCOVERYNEWS): [디스커버리뉴스=정기환 기자] 에어프레미아가 홋카이도 삿포로 노선을 새로 열며 일본 취항지를 확대했다. 에어프레미아는 2일 오전 인천국제공항 제1터미널에서 인천~삿포로 노선의 첫 정기편 운항을 개시했으며, 첫 편 탑승률이 98.5%를 기록했다.
+    https://www.discoverynews.kr/news/articleView.html?idxno=1108517
+  - 데일리바이트(DAILY BYTE): 
+    https://www.mydailybyte.com/littlebit/news/c8bb9750-80ea-413c-83e7-bd4babcf6d29
 
 ### 교원투어 여행이지, 日·中 이색 패키지 출시
 - 매체 4곳 · TTL뉴스 · 뉴스퀘스트 · 매일일보 · 비욘드포스트  ← 여러 곳이 썼다
@@ -153,17 +173,6 @@
     https://news.google.com/rss/articles/CBMib0FVX3lxTFBLRFVfLVZXLW5EZnRaa0xrM3Y5cFNlYnh3Y0g0OExhMHV0S3g1MklzTHJSQVdoTGlrMjc5MHh0dFlFZ25HTzhkYTVnaHBNZlBCOElfOTA5Ml9Gbm1GSXVWbC0xNUstQ0JxMEVmX0ZkTQ?oc=5
   - TTL뉴스: 여행업계가 동계 시즌 해외여행 수요를 잡기 위해 이동 피로도는 낮추고 현지 특화 경험을 극대화한 테마 상품 개발에 속도를 내고 있다. 교원투어 여행이지는 일본의 해저 철도 인프라와 중국의 최첨단 기술 현장을 각각 체험할 수 있는 동계 테마 패키지 2종을 새롭게 선보였다.
     http://www.ttlnews.com/news/articleView.html?idxno=3168523
-
-### 에어프레미아, 인천~삿포로 취항…첫 항공편 탑승률 98.5%
-- 매체 4곳 · 뉴스1 · 데일리바이트(DAILY BYTE) · 디스커버리뉴스(DISCOVERYNEWS) · 매일경제 마켓  ← 여러 곳이 썼다
-  - 매일경제 마켓: 에어프레미아 항공기[에어프레미아 ...
-    https://stock.mk.co.kr/news/view/1209856
-  - 뉴스1: 
-    https://www.news1.kr/industry/general-industry/6373271
-  - 디스커버리뉴스(DISCOVERYNEWS): [디스커버리뉴스=정기환 기자] 에어프레미아가 홋카이도 삿포로 노선을 새로 열며 일본 취항지를 확대했다. 에어프레미아는 2일 오전 인천국제공항 제1터미널에서 인천~삿포로 노선의 첫 정기편 운항을 개시했으며, 첫 편 탑승률이 98.5%를 기록했다.
-    https://www.discoverynews.kr/news/articleView.html?idxno=1108517
-  - 데일리바이트(DAILY BYTE): 
-    https://www.mydailybyte.com/littlebit/news/c8bb9750-80ea-413c-83e7-bd4babcf6d29
 
 ### 경북문화관광공사, 일본 관광객 유치 다변화…팬덤·미식 콘텐츠 활용
 - 매체 4곳 · 경북일보 · 뉴스핌 · 신아일보 · 쿠키뉴스  ← 여러 곳이 썼다
@@ -185,21 +194,25 @@
   - 국제i저널: [국제i저널 = 이순호 기자] 경북문화관광공사(사장 김남일)는 변화하는 일본 관광 소비 흐름에 맞춰 일본 내 팬덤을 겨냥한 ‘팬투어리즘(Fan Tourism)’ 마케팅을 본격적으로 전개하고 있다고 밝혔다. 최근 일본에서는 자신이 선호하는 인물이나 콘텐츠를 적극적으로 응원하는 ‘오시카츠(
     https://www.iij.co.kr/news/articleView.html?idxno=397592
 
-### 에어프레미아, 일본 삿포로노선 주4편
-- 매체 2곳 · 카고뉴스(CargoNews) · 한스경제  ← 여러 곳이 썼다
-  - 카고뉴스(CargoNews): 에어프레미아(YP)가 2일 인천국제공항 제1터미널에서 인천과 삿포로(CTS)노선의 첫 정기편을 운항했다. 주4편 운항으로 운항 기재는 ‘B787-9 드림라이너’이다.
-    http://www.cargonews.co.kr/news/articleView.html?idxno=61347
-  - 한스경제: | 서울=한스경제 이경진 기자 | 에어프레미아가 오전 인천국제공항 제1터미널에서 인천~삿포로 노선 첫 정기편을 띄웠다고 2일 밝혔다. 첫 편 탑승률은 98.5%를 기록했다.
-    http://www.hansbiz.co.kr/news/articleView.html?idxno=889623
+### 모두투어, 내년 1분기 해외여행 예약 28.7% 증가…日∙中 비중 동남아 추월
+- 매체 3곳 · 뉴스인사이드 · 주간한국 · 한국면세뉴스  ← 여러 곳이 썼다
+  - 한국면세뉴스: 모두투어의 내년 1분기 해외여행 예약이 두 자릿수 증가율을 기록한 가운데 동남아 휴양지에 집중됐던 여행 수요가 일본과 중국 등으로 분산되고 있다. 유럽과 미주·남태평양 등 중장거리 여행 비중도 높아졌다.
+    http://www.kdfnews.com/news/articleView.html?idxno=191642
+  - 뉴스인사이드: 모두투어는 지난 11월 말 기준 내년 1분기 출발 해외여행 예약이 전년 같은 시점보다 28.7% 늘었다고 1일 밝혔다. 회사는 겨울방학과 설 연휴, 3월 봄 여행
+    https://www.newsinside.kr/news/articleView.html?idxno=5061037
+  - 주간한국: [주간한국 송정인 기자] 모두투어는 내년 1분기 해외여행 예약이 전년 동기 대비 28.7% 증가했다고 1일 밝혔다. 일본과 중국을 중심으로 근거리 여행 수요가 확대된 가운데 유럽·미주 등 중장거리 여행 예약 비중도 높아지며 내년도 해외여행 수요가 다변화하는 모습이라고 설명했다.
+    https://weekly.hankooki.com/news/articleView.html?idxno=7196655
 
 ## 태국
 
 ### 태국관광청, 낮·밤 두 가지 테마로 구성한 방콕 신규 홍보 영상 2편 공개
-- 매체 2곳 · TTL뉴스 · 열린뉴스통신  ← 여러 곳이 썼다
+- 매체 3곳 · TTL뉴스 · 열린뉴스통신 · 트래블데일리  ← 여러 곳이 썼다
   - TTL뉴스: 태국관광청이 방콕의 다채로운 일상과 야간 문화를 두 가지 시선으로 담아낸 신규 홍보 영상을 선보이며 한국인 재방문객 공략에 본격적으로 나섰다. 태국관광청은 ‘다시 사랑에 빠지다(Falling for You Again)’를 주제로 제작한 방콕 홍보 영상 두 편을 12월 2일 공개했다.
     http://www.ttlnews.com/news/articleView.html?idxno=3168541
   - 열린뉴스통신: (서울=열린뉴스통신) 박소연 기자 = 익숙한 랜드마크 대신 현지인의 골목 시장과 현대미술관, 심야 미식 공간까지 낮과 밤의 일정을 분리해 즐기는 재방문 여행 트렌드가 방콕 관광 콘텐츠에 담겼다. 태국관광청은 이미 방콕을 다녀간 여행객에게도 새로운 동선을 제안하는 홍보 영상 ‘폴링 포 유
     http://www.onews.tv/news/articleView.html?idxno=293031
+  - 트래블데일리: 태국관광청은 방콕의 다채로운 관광 매력과 새로운 여행 경험을 소개하는 홍보 영상 두 편을 공개했다. 이번 영상은 ‘Falling for You Again’을 주제로, 이미 여러 번 방문한 여행객에게도 매번 새로운 모습을 보여주는 방콕의 매력을 담았다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72894
 
 ### [NNA] 노르웨이 LCC 파산, 태국 노선 16만 석에 영향
 - 매체 1곳 · 아주경제
@@ -273,13 +286,24 @@
     https://www.ccnnews.co.kr/news/articleView.html?idxno=418748
 
 ### 2026년 신라문화제 방문객 24%·소비 36.7% 증가...경주 관광경제 견인
-- 매체 3곳 · 경북도민일보 · 매일신문 · 중도일보  ← 여러 곳이 썼다
+- 매체 4곳 · 경북도민일보 · 뉴스웍스 · 매일신문 · 중도일보  ← 여러 곳이 썼다
   - 경북도민일보: 올해 10월 9~11일 열린 경주 신라문화제가 외지인 관광객 유입과 지역 내 소비 확대를 동시에 이끌며 지역경제 활성화에 기여한 것으로 나타났다. 경주시와 경주문화
     https://www.hidomin.com/news/articleView.html?idxno=732008
   - 매일신문: 2026년 제53회 신라문화제 기간 많은 시민과 관광객이 몰. ..
     https://www.imaeil.com/page/view/2026120213021463459
   - 중도일보: 경주 신라문화제가 서로 다른 연령층의 관광 수요를 끌어들이며 지역 관광자원과 상권을 연결하는 축제로 성장하고 있다. 축제 기간 야간 소비가 큰 폭으로 늘어난 데다 행사장을 찾은 외.
     https://www.joongdo.co.kr/web/view.php?key=20261202010000862
+  - 뉴스웍스: [뉴스웍스=최만수 기자] 경주시와 경주문화재단은 ‘2026년 제53회 신라문화제 빅데이터 성과분석’ 결과, 축제장 방문객과 관광소비액이 전년 대비 각각 24.0%
+    https://www.newsworks.co.kr/news/articleView.html?idxno=905362
+
+### 부산 광복로 겨울빛 트리축제, 4일 개막…산복도로도 '반짝'
+- 매체 3곳 · 글로벌뉴스통신GNA · 뉴시스 · 더파노라마  ← 여러 곳이 썼다
+  - 뉴시스: [부산=뉴시스] 이아름 기자 = 부산 중구 광복로와 산복도로 일대가 화려한 빛으로 물든다. 1일 부산 중구청에 따르면 지역 대표 겨울빛 축제 '2026 광복로 겨울빛 트리 축제 & 산복하늘 빛의 거리'가 오는 4일부터 내년 1월31일까지 열린다.
+    https://www.newsis.com/view/NISX20261201_0003890482
+  - 글로벌뉴스통신GNA: [부산=글로벌뉴스통신] 부산 중구(구청장 최진봉)는 오는 12월 4일(금)부터 2027년 1월 31일(일)까지 59일간 광복로와 산복도로 일원에서 「2026 광복
+    https://www.globalnewsagency.kr/news/articleView.html?idxno=508298
+  - 더파노라마: 부산의 대표적인 겨울 관광축제인 광복로 겨울빛 트리축제가 오는 12월 4일 개막한다. 대형 크리스마스 트리와 다양한 빛 조형물, 거리 공연 등이 어우러져 연말연시 부산 원도심을 찾는 시민과 관광객에게 볼거리를 제공할 예정이다.
+    https://www.ftimes.kr/news/articleView.html?idxno=41487
 
 ### 부산관광공사, 외국인 크리에이터와 웰니스 관광 홍보…SNS 조회수 5만8027회
 - 매체 3곳 · 국토일보 · 에너지뉴스 · 펜앤마이크  ← 여러 곳이 썼다
@@ -290,14 +314,18 @@
   - 펜앤마이크: 부산관광공사는 서울관광재단이 운영하는 '글로벌하이킹메이트(Global Hiking Mate)'와 협력해 지난 7월 1일부터 10월 25일까지 부산 웰니스 관광 온라인 홍보를 진행했다고 30일 밝혔다. 글로벌하이킹메이트는 전 세계 32개국 크리에이터 100명으로 구성된 홍보단이다.
     https://www.pennmike.com/news/articleView.html?idxno=133115
 
-### 부산관광공사, AI·데이터 기반 관광 혁신… 부산시장 표창 수상
-- 매체 2곳 · 브릿지경제 · 아이뉴스24  ← 여러 곳이 썼다
-  - 브릿지경제: 부산관광공사가 인공지능(AI)과 데이터 기반의 업무환경 구축 및 관광서비스 개선 성과를 인정받아 부산시장 표창을 수상했다. 부산관광공사는 지난 1일 벡스코에서 열린 ‘2026 BDIA 페스티벌’에서 디지털 인재양성 유공 기관 부문 부산시장 표창을 받았다고 2일 밝혔다.
-    https://www.viva100.com/article/20261202501431
-  - 아이뉴스24: AI 교육 수료자 목표 대비 115% 달성 비짓부산패스 42만7000건 분석&hellip;관광서비스 개선 활용 인공지능(AI)과 관광데이터를 활용한 업무 혁신이 부산 관광산업의 경쟁력 강화로 이어지고 있다.
-    http://www.inews24.com/view/2033030
-
 ## 여행업계
+
+### 한국관광공사, 관광 트렌드 ‘F.R.A.M.I.N.G’ 공개
+- 매체 5곳 · 국제뉴스 · 뉴스로드 · 디스커버리뉴스(DISCOVERYNEWS) · 트래블데일리 · 호텔앤레스토랑  ← 여러 곳이 썼다
+  - 트래블데일리: 한국관광공사는 2027년 관광 트렌드를 발표했다. 내년 관광 트렌드는 ‘내가 만들어가는 여행의 프레임’을 뜻하는 ‘F.R.A.M.I.N.G.’이다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72868
+  - 국제뉴스: (서울=국제뉴스) 유지현 기자 = 2027년 관광 트렌드로 프레이밍(FRAMING)이 제시됐다. 한국관광공사는 지난 26일 열린 '제3회 요즘, 한국관광 데이터 세미나'에서 2027년 관광 트렌드를 발표했다.
+    https://www.gukjenews.com/news/articleView.html?idxno=3767989
+  - 호텔앤레스토랑: 한국관광공사는 지난달 27일, 최근 4개년(2022.7.~2026.6.) 외국인 카드결제 데이터 전수 분석을 토대로 방한관광객을 ▲한류 ▲의료 ▲럭셔리 ▲일반관광객 등 네 가지 유형으로 나누고, 유형별 소비 여정 및 재방문 특성 분석 결과를 발표했다.
+    https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22613
+  - 뉴스로드: 한국관광공사(사장 박성혁, 이하 공사)는 지난 26일 개최된 ‘제3회 요즘, 한국관광 데이터 세미나’에서 2027년 관광 트렌드를 발표했다. 내년 관광 트렌드는 ‘내가 만들어가는 여행의 프레임’을 뜻하는 ‘F.R.A.M.I.N.G.’이다.
+    http://www.newsroad.co.kr/news/articleView.html?idxno=68699
 
 ### 거북선 대신 크루즈…여기어때, 3대륙 무료 여행 이벤트
 - 매체 5곳 · 브레이크뉴스 · 에너지경제신문 · 여행레저신문 · 핀포인트뉴스 · 한스경제  ← 여러 곳이 썼다
@@ -321,6 +349,17 @@
   - 국제뉴스: (서울=국제뉴스) 유지현 기자 = 공모전에서 수상한 우리나라 관광지 사진을 한눈에 볼 수 있는 전시가 열렸다. 한국관광공사는 서울 중구 하이커 그라운드에서 '2026 대한민국 관광공모전(사진 부문)' 시상식을 1일 열고, 26일까지 수상작 전시회를 진행한다고 밝혔다.
     https://www.gukjenews.com/news/articleView.html?idxno=3769280
 
+### 6년간 끊긴 부산~광저우 하늘길 다시 열린다… 에어부산, 정기편 취항
+- 매체 4곳 · 뉴스1 · 아시아경제 · 연합뉴스 · 트래블데일리  ← 여러 곳이 썼다
+  - 아시아경제: 
+    https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TS28ta1ZwamloQ2Y5TEJaUmxSeWl5X0lJekgwY29SVW9ob1FFZTlVVHk4bnBYV2MxZlczcy1BdE5SNHRsSEllbGZOemh1ME5jd01EQmRMTEVkY1BWX2w3OQ?oc=5
+  - 뉴스1: 
+    https://news.google.com/rss/articles/CBMiZEFVX3lxTE80Z3k0Q2FtajNqd0JMQjJxS3hoM0NmODMyT1N2VHNBZHZYbFRibmtlQUMteDdOd1ZMaXhmR2ozMW9HSWsxZmZLQW43YW1ENFJucUs2MUw0RmE0MHhPQVg4MUM5V1U?oc=5
+  - 연합뉴스: (부산=연합뉴스) 박성제 기자 = 에어부산은 부산∼중국 광저우 노선을 신규 취항한다고 2일 밝혔다.
+    https://www.yna.co.kr/view/AKR20261202047300051
+  - 트래블데일리: 에어부산이 부산-광저우 노선에 취항했다. 부산-광저우 노선은 주 4회(수·목·토·일) 일정으로 에어부산이 단독 운항한다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72896
+
 ### 中, 49개국 무비자 입국 2028년 말까지 연장…한국도 포함된 듯
 - 매체 3곳 · 뉴스1 · 서울경제 · 여행신문  ← 여러 곳이 썼다
   - 뉴스1: 
@@ -332,17 +371,6 @@
   - 서울경제: 중국이 한국 등 49개국 국민에 대한 무비자 입국 허용 조치를 2028년 말까지 2년 더 연장하기로 했다. 1일(현지 시간) 마오닝 중국 외교부 대변인은 정례브리핑에서 무비자 정책 연장 여부에 대한 질문에 “높은 수준의 대외 개방을 더욱 확대하고 중국과 외국 간 인적
     https://www.sedaily.com/article/20121374
 
-### 한국관광공사, 관광 트렌드 ‘F.R.A.M.I.N.G’ 공개
-- 매체 4곳 · 국제뉴스 · 뉴스로드 · 트래블데일리 · 호텔앤레스토랑  ← 여러 곳이 썼다
-  - 트래블데일리: 한국관광공사는 2027년 관광 트렌드를 발표했다. 내년 관광 트렌드는 ‘내가 만들어가는 여행의 프레임’을 뜻하는 ‘F.R.A.M.I.N.G.’이다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72868
-  - 국제뉴스: (서울=국제뉴스) 유지현 기자 = 2027년 관광 트렌드로 프레이밍(FRAMING)이 제시됐다. 한국관광공사는 지난 26일 열린 '제3회 요즘, 한국관광 데이터 세미나'에서 2027년 관광 트렌드를 발표했다.
-    https://www.gukjenews.com/news/articleView.html?idxno=3767989
-  - 호텔앤레스토랑: 한국관광공사는 지난달 27일, 최근 4개년(2022.7.~2026.6.) 외국인 카드결제 데이터 전수 분석을 토대로 방한관광객을 ▲한류 ▲의료 ▲럭셔리 ▲일반관광객 등 네 가지 유형으로 나누고, 유형별 소비 여정 및 재방문 특성 분석 결과를 발표했다.
-    https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22613
-  - 뉴스로드: 한국관광공사(사장 박성혁, 이하 공사)는 지난 26일 개최된 ‘제3회 요즘, 한국관광 데이터 세미나’에서 2027년 관광 트렌드를 발표했다. 내년 관광 트렌드는 ‘내가 만들어가는 여행의 프레임’을 뜻하는 ‘F.R.A.M.I.N.G.’이다.
-    http://www.newsroad.co.kr/news/articleView.html?idxno=68699
-
 ### 충북, 비수도권 첫 광역버스 도입…보은·옥천~청주공항 잇는다
 - 매체 4곳 · 뉴스1 · 뉴스핌 · 센트럴경제 · 충청매일  ← 여러 곳이 썼다
   - 뉴스핌: [청주=뉴스핌] 백운학 기자 =충북도가 보은과 옥천에서 청주공항을 연결하는 광역버스 도입을 추진한다. 충북도는 비수도권 처음으로 지역 여건에 맞춘 충북형 광역버스 체계를 마련하고 2027년 7월 운행 개시를 목표로 2개 노선 도입을 추진한다고 1일 밝혔다.
@@ -353,6 +381,24 @@
     https://www.ccdn.co.kr/news/articleView.html?idxno=1114911
   - 센트럴경제: [센트럴경제 = 홍미경 기자] 충청북도가 보은·옥천에서 청주공항까지 잇는 광역버스를 2027년 7월부터 운행할 계획이다. 개별 노선이 아닌 종합 운행체계를 갖춘 광역버스는 비수도권에서 처음이다.
     http://www.newskr.kr/news/articleView.html?idxno=108435
+
+### 겨울방학·설 연휴, 뉴욕 가성비 여행 타임!…‘뉴욕 호텔 위크’ 148개 호텔 25% 할인
+- 매체 3곳 · 뉴스1 · 투어코리아 · 트래블데일리  ← 여러 곳이 썼다
+  - 투어코리아: [투어코리아=조성란 기자] 겨울방학과 설 연휴를 맞아 뉴욕 여행을 계획하고 있다면 내년 1~2월을 눈여겨보자. 뉴욕의 상징적인 럭셔리 호텔부터 트렌디한 신규 호텔까지 객실료를 25% 할인받을 수 있는 기회가 찾아온다.
+    https://www.tournews21.com/news/articleView.html?idxno=149660
+  - 뉴스1: 
+    https://www.news1.kr/industry/hotel-tourism/6371841
+  - 트래블데일리: 뉴욕관광청이 대규모 숙박 프로모션 ‘2027 뉴욕 호텔 위크(NYC Hotel Week)’의 사전 예약을 공식 오픈했다. 이번 프로모션은 2027년 1월 2일부터 2월 11일까지 약 6주간 진행되며 뉴욕 5개 자치구(맨해튼, 브루클린, 퀸즈, 브롱크스, 스태튼 아일랜드) 내 총 148개
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72895
+
+### 팀제로코드, '2026 인천 관광기업 AX 우수사례 성과공유회' 대상 수상
+- 매체 3곳 · 연합뉴스 · 트래블데일리 · 한국경제  ← 여러 곳이 썼다
+  - 한국경제: 팀제로코드, '2026 인천 관광기업 AX 우수사례 성과공유회' 대상 수상, 김성혜 기자, 경제
+    https://www.hankyung.com/article/202612011281O
+  - 연합뉴스: ▲ 문화체육관광부와 한국관광공사는 한국의 자연경관을 예술가의 시선으로 재해석한 광고 '한국에서 당신만의 영감을 발견하세요'로 '2026 대한민국. ..
+    https://www.yna.co.kr/view/AKR20261202032400030
+  - 트래블데일리: 문화체육관광부와 한국관광공사는 한국의 자연경관을 K-아트 거장 3인의 시선으로 풀어낸 광고 '한국에서 당신만의 영감을 발견하세요(Discover your own Inspiration in Korea)'로 '2026 대한민국광고대상'에서 온라인영상·롱필름 부문 대상을 수상했다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72889
 
 ### 관광공사, 외국인 관광객 소비 분석…의료관광 107% 성장
 - 매체 3곳 · 뉴스트래블 · 트래블데일리 · 핀포인트뉴스  ← 여러 곳이 썼다
@@ -369,35 +415,8 @@
     https://www.yna.co.kr/view/AKR20261202173200504
   - 뉴시스: [서울=뉴시스] 박준호 기자 = 외교부는 2일 엘살바도르 전 지역을 비롯해 멕시코 과나후아토주(州), 네팔 룸비니주·코시주·간다키주에 대한 특별여행주의보를 해제한다고 밝혔다.
     https://www.newsis.com/view/NISX20261202_0003893144
-  - 서울Pn: 
-    https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FRzVoOWtkdVpVdnBBTEoxMDh5MFRONlhIb1hmOFZ6RVN5VFJhNmxIZU5iYkFBSDJzbmVsbXBmQVVDSGJ3enhVZUotNGhkRnFCQktTc1NDbWdFMWlnRnl0MERn?oc=5
-
-### 6년간 끊긴 부산~광저우 하늘길 다시 열린다… 에어부산, 정기편 취항
-- 매체 3곳 · 뉴스1 · 아시아경제 · 연합뉴스  ← 여러 곳이 썼다
-  - 아시아경제: 
-    https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TS28ta1ZwamloQ2Y5TEJaUmxSeWl5X0lJekgwY29SVW9ob1FFZTlVVHk4bnBYV2MxZlczcy1BdE5SNHRsSEllbGZOemh1ME5jd01EQmRMTEVkY1BWX2w3OQ?oc=5
-  - 뉴스1: 
-    https://news.google.com/rss/articles/CBMiZEFVX3lxTE80Z3k0Q2FtajNqd0JMQjJxS3hoM0NmODMyT1N2VHNBZHZYbFRibmtlQUMteDdOd1ZMaXhmR2ozMW9HSWsxZmZLQW43YW1ENFJucUs2MUw0RmE0MHhPQVg4MUM5V1U?oc=5
-  - 연합뉴스: (부산=연합뉴스) 박성제 기자 = 에어부산은 부산∼중국 광저우 노선을 신규 취항한다고 2일 밝혔다.
-    https://www.yna.co.kr/view/AKR20261202047300051
-
-### 연말 모임·새해 해돋이·해외여행까지…마이리얼트립, 겨울 기획전 선보여
-- 매체 3곳 · 잡포스트(JOBPOST) · 지디넷코리아 · 한스경제  ← 여러 곳이 썼다
-  - 지디넷코리아: 마이리얼트립이 연말과 겨울 여행을 앞두고 이달 7일까지 기획전 '마리특'을 선보인다. 1일 회사에 따르면, 이번 기획전에는 숙박·투어&액티비티·패키지·렌터카·이심(eSIM) 등 주요 카테고리가 참여한다.
-    https://zdnet.co.kr/view/?no=20261201161455
-  - 잡포스트(JOBPOST): [잡포스트] 서진수 기자=국내 대표 여행 슈퍼앱 마이리얼트립(대표 이동건)이 연말과 겨울 여행을 앞두고 기획전 '마리특'을 선보인다. 마리특은 7일까지 이어지며,
-    https://www.job-post.co.kr/news/articleView.html?idxno=242237
-  - 한스경제: 
-    https://news.google.com/rss/articles/CBMia0FVX3lxTE15SU5zR3lDQ3htOHp3UEtNTUNwZlhUaDJGNTVvSmlEUU1iX3U4RVlmMHBZMkxYcUNJT2ZxYXA4TVJlcG5SRk5Wd0s4bS13UjBqLUQtRGZueTNsclZDWWpoMjRHeGkxRGZIcGFz0gFvQVVfeXFMT2dQQUwtQmhBSUpvT016Z2NNTW96emQxLVBvYkNfbjg1Y3JUZ0tNY1E1dXZTdW0wME13MXEtcUx3RUtlQ0ktMEVVSlpUUTR4dTEya1FQelBoalpZQ09wTkdnREQ4MXR3SHNYMGtSdk9F?oc=5
-
-### [에어 라이브] 제주항공ㆍ트리니티항공ㆍ에어프랑스
-- 매체 1곳 · 대한경제  ← 여러 곳이 썼다
-  - 대한경제: 
-    https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301315359590202
-  - 대한경제: ◇트리니티항공, 인천ㆍ제주~마카오 노선 운항트리니티항공이 1일부터 인천 및 제주에서 마카오 노선 운항을 시작한다. 인천~마카오 노선은 이날부터 매일 운항한다.
-    https://m.dnews.co.kr/m_home/view.jsp?idxno=202612011634209830527
-  - 대한경제: 
-    https://news.google.com/rss/articles/CBMidEFVX3lxTE5tNEEwRFpkMUE1c3l0YjIxWUFTWV9IWlV4NjhIVEdqelUwVy1HY1lEbjN3TlZzSXFkS0lydDdBZG56cFgweVFxU1Y0bUd6a3pBQWU1QU1LVHJQVjVrMXJSS0JQRWtRRVBXMkx2THdJRVpiN0Y5?oc=5
+  - 서울Pn: …
+    https://go.seoul.co.kr/news/prnewsView.php?id=460279
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 38건)
 
@@ -558,13 +577,15 @@
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
 ### [stage] [공연소식] 서울시오페라단 '오페라 갈라' 공연…영화 속 오페라
-- 매체 3곳 · KBS 뉴스 · 뉴시스 · 연합뉴스
+- 매체 4곳 · KBS 뉴스 · 뉴스핌 · 뉴시스 · 연합뉴스
   - 연합뉴스: 
     https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rc0tHaGxnOTFOQjF1QUd4eG02a2N6YWlBZWI4cEtFMnlmRkxKczdpVHNYcGhkWU1tVDR6czBocDJ1NnliZVpNLU9aeDFzTU8yTk1JYWxsUkhRZS1Wa2lxatIBYEFVX3lxTE5rc0tHaGxnOTFOQjF1QUd4eG02a2N6YWlBZWI4cEtFMnlmRkxKczdpVHNYcGhkWU1tVDR6czBocDJ1NnliZVpNLU9aeDFzTU8yTk1JYWxsUkhRZS1Wa2lxag?oc=5
   - 뉴시스: [서울=뉴시스]조기용 기자 = 올해 연말을 맞아 영화 속 주요 오페라 아리아가 무대 위에서 울려 퍼진다. 영화의 서사와 오페라 선율로 올 연말을 클래식으로 장식한다.
     https://www.newsis.com/view/NISX20261202_0003891821
   - KBS 뉴스: 영화 속 명장면을 장식했던 오페라 명곡들을 한자리에서 감상할 수 있는 공연이 열립니다. 세종문화회관은.
     https://news.kbs.co.kr/news/view.do?ncd=8728055
+  - 뉴스핌: [서울=뉴스핌] 정태이 기자 = 서울시오페라단이 영화 속에 등장한 오페라 명곡을 한 무대에서 선보인다. 2일 세종문화회관은 서울시오페라단의 '오페라 갈라: 영화 속 오페라'를 오는 12일 오후 5시 세종문화회관 대극장에서 개최한다고 밝혔다.
+    https://www.newspim.com/news/view/20261202000350
 
 ### [stage] 신세계百, 장 줄리앙 개인전 개최…가족 일상 담은 작품 70여점 전시
 - 매체 4곳 · 뉴스1 · 서울파이낸스 · 아시아경제 · 파이낸셜포스트
@@ -628,13 +649,13 @@
   - 디스이즈게임: 
     https://www.thisisgame.com/articles/433574
 
-### [stage] 빈체로, 내년 조성진과 베토벤 연주…교향·협주 전곡 편성
-- 매체 1곳 · 뉴시스
-  - 뉴시스: [서울=뉴시스] 조기용 기자 = 2027년 클래식 대표 작곡가 루트비히 판 베토벤(1770~1827)의 서거 200주기를 맞아 클래식계에서 작곡가를 조명하는 공연을 기획하고 있다. 공연기획사 빈체로는 내년 베토벤 서거 200주기를 기념해 작곡가가 남긴 교향곡(9곡)과 피아노 협주곡(5곡
-    https://www.newsis.com/view/NISX20261202_0003892394
+### [stage] 내년 베토벤 200주기 공연 풍성…조성진, 피아노 협주곡 전곡 연주
+- 매체 1곳 · 연합뉴스
+  - 연합뉴스: (서울=연합뉴스) 권숙희 기자 = 내년 베토벤 서거 200주기를 맞아 피아니스트 조성진이 베토벤 피아노 협주곡 전곡을 연주하는 등 기념 무대가 ...
+    https://www.yna.co.kr/view/AKR20261202105300005
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 40개 확인, 사진 줄 0개)
+(자유 이용 사진: 이름 후보 40개 확인, 사진 줄 1개)
 
 ### 🔥 화제(매체 25곳) [movie] [주말 영화 박스오피스] ‘폭설’ 2주 연속 정상…‘듄’ 시리즈 완결 ‘듄: 파트 3’ 예매 1위
 - 매체 3곳 · 국제신문 · 에너지뉴스 · 톱스타뉴스  ← 여러 곳이 썼다
@@ -682,6 +703,20 @@
   - 조선일보: 방탄소년단이 2026 빌보드 연말 결산 차트 4개 부문에서 1위를 기록하며 글로벌 정상의 입지를 재확인했습니다. 정규 앨범 아리랑의 성공과 함께 주요 차트 상위권을 휩쓸며 그룹과 멤버 개개인의 음악적 성과를 증명했습니다.
     https://www.chosun.com/entertainments/music/2026/12/01/HAZDGNBUHEZDSODBGZSDIMRUGI/
 
+### 🔥 화제(매체 4곳) [startrip] '트루먼 쇼' 피터 위어의 초기 걸작, 51년 만에 국내 개봉
+- 매체 2곳 · 문화뉴스 · 연합뉴스  ← 여러 곳이 썼다
+  - 연합뉴스: (서울=연합뉴스) 정래원 기자 = 영화 '트루먼 쇼'(1998)와 '죽은 시인의 사회'(1989)를 연출한 피터 위어 감독의 초기 대표작 '행잉. ..
+    https://www.yna.co.kr/view/AKR20261202168900005
+  - 문화뉴스: 영화 '트루먼 쇼'와 '죽은 시인의 사회'를 연출한 피터 위어 감독의 초기 대표작 '행잉록에서의 소풍: 디렉터스 컷'이 오는 9일 제작 51년 만에 국내 극장에서 정식 개봉한다. 1975년 제작된 '행잉록에서의 소풍'은 밸런타인데이에 소풍을 떠난 여학생들이 흔적도 없이 사라지면서 벌어지
+    https://www.mhns.co.kr/news/articleView.html?idxno=771434
+
+### 🔥 화제(매체 4곳) [startrip] 양천구 용왕산공원 환경개선 '대한민국 국토대전'서 수상
+- 매체 1곳 · 연합뉴스  ← 여러 곳이 썼다
+  - 연합뉴스: (서울=연합뉴스) 정준영 기자 = 서울 양천구(구청장 이기재)는 용왕산공원이 국토교통부가 주최한 '2026 대한민국 국토대전' 문화경관 부문에서. ..
+    https://www.yna.co.kr/view/AKR20261202145100004
+  - 연합뉴스: 
+    https://www.yna.co.kr/view/RPR20261202002500353
+
 ### 🔥 화제(매체 4곳) [music] 아일릿, 美 빌보드 연말 결산 5개 진입…K-팝 걸그룹 최고 순위
 - 매체 2곳 · 스포츠월드 · 아이즈(ize)  ← 여러 곳이 썼다
   - 스포츠월드: 그룹 아일릿(ILLIT)이 미국 빌보드 연말 결산 차트 5개 부문에 이름을 올렸다. 글로벌 200 아티스트 부문에서 K팝 걸그룹 가운데 가장 높은 순위를 기록하는 등 글로벌 시장에서의 존재감을 드러냈다.
@@ -691,21 +726,12 @@
 
 ### 🔥 화제(매체 4곳) [startrip] 손석구 '푸른길' 넷플릭스 비영어권 쇼 1위...공개 2주 만에 정상
 - 매체 1곳 · YTN
+- 사진(자유 이용, 손석구): `![손석구 · 사진 Marie Claire Korea · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/9e/20220801_Son_Seok-koo_%EC%86%90%EC%84%9D%EA%B5%AC_Marie_Claire_Korea_%281%29.jpg)`
   - YTN: 손석구 주연의 범죄 스릴러물 '푸른길'이 넷플릭스 비영어권 쇼 부문에서 시청 순위 1위에 올랐습니다. 지난달 20일 공개된 '푸른길'은 첫 주 7위로 출발해 공개 2주 차에 정상에 올랐습니다.
     https://www.ytn.co.kr/_ln/0106_202612020939391616
 
-### 🔥 화제(매체 4곳) [movie] KFC, 영화 ‘어벤져스: 둠스데이’ 개봉 기념 프로모션 진행
-- 매체 1곳 · 비욘드포스트
-  - 비욘드포스트: 글로벌 치킨·버거 브랜드 KFC가 오는 16일 마블 스튜디오의 영화 ‘어벤져스: 둠스데이’ 개봉을 앞두고 7일까지 ‘둠스데이 상영회 추첨팩’을 한정 판매한다. KFC에 따르면 지난달 10일 선보인 영화 협업 메뉴 ‘둠징거’와 ‘둠트리플다운’은 출시 약 2주 만에 누적 판매량 30만 개를
-    https://www.beyondpost.co.kr/view.php?ud=20261202083844254846a9e4dd7f_30
-
-### 🔥 화제(매체 3곳) [drama] 티빙 휩쓴 "100일의 거짓말"…종영까지 6주 연속 종합 1위
-- 매체 1곳 · 스포츠월드
-  - 스포츠월드: 티빙 기존 인기작과 신규 콘텐츠의 동반 흥행 흐름이 이어졌다. 종영을 앞둔 드라마들이 장기간 차트 상위권을 지킨 가운데, 새롭게 공개된 오리지널 시리즈와 예능 프로그램도 빠르게 순위권에 진입했다.
-    https://www.sportsworldi.com/newsView/20261202505241
-
 ---
-거리 120건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 121건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -714,65 +740,65 @@
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
 (검색어 33개 · 고른 영상 15개)
 
+## NAYEON “BOY” M/V
+- 채널 JYP Entertainment · 조회수 4,937,478회 · 6일 전
+- `@youtube QrxDetnioXA` · https://www.youtube.com/watch?v=QrxDetnioXA
+
+## PLAVE X RIIZE 'Lowkey' MV
+- 채널 SMTOWN · 조회수 1,590,476회 · 2일 전
+- `@youtube e5CWgZVzsvQ` · https://www.youtube.com/watch?v=e5CWgZVzsvQ
+
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 778,175회 · 2일 전
+- 채널 tvN DRAMA · 조회수 787,197회 · 2일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
 ## 매진인데 빈자리 속출…시외버스 예매 확대 서명운동 시작 / KBS 2026.11.30.
-- 채널 KBS충북 · 조회수 761,752회 · 1일 전
+- 채널 KBS충북 · 조회수 783,581회 · 2일 전
 - `@youtube 2zs3fe41pXw` · https://www.youtube.com/watch?v=2zs3fe41pXw
 
 ## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
-- 채널 tvN DRAMA · 조회수 668,937회 · 3일 전
+- 채널 tvN DRAMA · 조회수 670,749회 · 3일 전
 - `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
 
-## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 265,570회 · 2일 전
-- `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
-
 ## KIIRAS - OVER U | Dance Society | Performance | 4K
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 260,512회 · 4일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 270,381회 · 4일 전
 - `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
 
+## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 269,845회 · 3일 전
+- `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
+
 ## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 178,880회 · 3일 전
+- 채널 KBS Drama · 조회수 179,894회 · 3일 전
 - `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
 
 ## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
-- 채널 MBCdrama · 조회수 176,636회 · 1일 전
+- 채널 MBCdrama · 조회수 178,770회 · 2일 전
 - `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
 
 ## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 171,261회 · 3일 전
+- 채널 KBS Drama · 조회수 171,474회 · 4일 전
 - `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
 
-## [가족관계증명서 91회 예고] ＂지후 씨 원래 이런 놈이었어?＂, MBC 261130 방송
-- 채널 MBCdrama · 조회수 166,602회 · 4일 전
-- `@youtube 2S7xxp88yqM` · https://www.youtube.com/watch?v=2S7xxp88yqM
-
-## [66화 예고] 정말 내 친엄마라고? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 164,282회 · 6일 전
-- `@youtube k9bmhcoG0TM` · https://www.youtube.com/watch?v=k9bmhcoG0TM
-
 ## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 152,271회 · 1일 전
+- 채널 KBS Drama · 조회수 153,993회 · 2일 전
 - `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
 
 ## [Playlist] 힙합은 기세다. YG HIPHOP ARCHIVE | 1997-2026
-- 채널 YG ENTERTAINMENT · 조회수 148,348회 · 6일 전
+- 채널 YG ENTERTAINMENT · 조회수 149,207회 · 6일 전
 - `@youtube u33Nma8tW5A` · https://www.youtube.com/watch?v=u33Nma8tW5A
 
 ## [라이어 10회 예고] ＂민준호 안 죽였어요＂, MBC 261128 방송
-- 채널 MBCdrama · 조회수 148,151회 · 4일 전
+- 채널 MBCdrama · 조회수 148,269회 · 4일 전
 - `@youtube xEHJFQZexI0` · https://www.youtube.com/watch?v=xEHJFQZexI0
 
-## [가족관계증명서 89회 예고] ＂너희 엄마 죗값은 네가 치르는 게 맞아＂, MBC 261126 방송
-- 채널 MBCdrama · 조회수 139,802회 · 6일 전
-- `@youtube ZAMZVvbHTDI` · https://www.youtube.com/watch?v=ZAMZVvbHTDI
+## [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 133,185회 · 1일 전
+- `@youtube 7kmowznm0R8` · https://www.youtube.com/watch?v=7kmowznm0R8
 
-## [가족관계증명서 90회 예고] ＂절대 들키지 마라~＂, MBC 261127 방송
-- 채널 MBCdrama · 조회수 134,286회 · 5일 전
-- `@youtube -DCuXlERHcE` · https://www.youtube.com/watch?v=-DCuXlERHcE
+## [라이어 11회 예고] ＂민준호 사건, 아직 안 끝났으니까＂, MBC 261204 방송
+- 채널 MBCdrama · 조회수 124,602회 · 3일 전
+- `@youtube 4NJDX35lp0A` · https://www.youtube.com/watch?v=4NJDX35lp0A
 
 
 
@@ -786,14 +812,6 @@
 - 보도자료 제목: [황신혜의 같이 삽시다] 384회 미리보기 / 2026년 12월 2일 19:40 방송
 
 KBS1 <황신혜의 같이 삽시다> 싱글즈, 3040 산악회와 은빛 억새밭 명소 명성산 정복 도전KBS1 <황신혜의 같이 삽시다> 황신혜, 산에서 나눈 진솔한 인생 조언...“지나온 아픔도 결국 나를 성장시키는 과정”KBS1 <황신혜의 같이 삽시다> 산 위에서 펼쳐진 MZ식 한 끼?! 예측불허 랜덤 비빔밥, 비밀 재료의 정체는?<황신혜의 같이 삽시다>는 서로 다른 삶을 살아온 싱글들이 동거 생활을 통해 혼자였던 일상에서 벗어나 함께 살아가는 의미를 되짚어 보는 관찰 예능 프로그램이다. 3040 산악회와 가을 산행 도전기싱글즈가 3040 산악회와 명성산 등산에 나선다. 황신혜는 등산 초보인 신계숙과 양정아를 위해 산행 경험이 풍부한 산악회 회원들을 초대하고, 함께 은빛 억새 군락지로 이름난 명성산 등산 도전에 나선다. 등산을 시작하자 한 회원이 신발을 벗고 맨발 산행을 시작하는데, 이에 호기심을 보인 황신혜도 맨발 산행에 도전하며 색다른 산행의 재미를 더한다. 산길에서 꽃피운 인연 싱글즈가 산행하며 회원들과 속 깊은 대화를 나눈다. 황신혜는 인간관계에서 받은 상처로 고민하는 한 회원의 이야기를 듣고 “살아오며 경험한 고통과 고민이 결국은 나를 성장시키는 힘이 된다”라며 인생 선배로서 진심 어린 조언을 건넨다. 한편, 신계숙은 등산 중 동향 사람에 이어 동창까지 만나며 예상치 못한 만남의 기쁨을 누린다. 달콤함과 고단함의 연속인 산행싱글즈가 산 위에서 극과 극의 매력을 경험한다. 싱글즈와 산악회 회원들은 사전 상의 없이 각자 한 가지씩 가져온 재료를 한데 섞어 먹는 MZ식 ‘랜덤 비빔밥’ 만들기에 나서는데, 예측불허한 재료들의 조합으로 과연 어떤 비빔밥이 탄생할지 궁금증을 자아낸다. 한편, 황신혜는 꾸준히 선두를 유지하며 ‘날다람쥐’라는 별명을 얻는데 산행 코스 중 최대 난관인 험난한 돌길을 마주하자, 이내 당황한다. 끝없는 오르막에 여기저기서 곡소리가 난무하고 급기야 양정아는 낙오 위기에 처하는데, 과연 싱글즈 모두가 은빛 억새 군락을 보는 데 성공할 수 있을지 이목이 집중된다.3040 산악회와 함께한 싱글즈의 명성산 산행은 12월 2일 수요일 저녁 7시 40분 KBS1 <황신혜의 같이 삽시다>에서 확인할 수 있다.
-
-## KBS2 일일드라마 욕망의 덫 · 70회 — 12/02 19:50 방송
-- 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/yokmang
-- 보도자료 제목: [일일드라마 욕망의 덫] 12월 2일 예고편 / 19:50 방송
-- 유튜브 예고(공식 KBS Drama): `@youtube 7kmowznm0R8` — [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
-- 사진(자유 이용, 출연자 설정환): `![설정환 · 사진 NewsInStar · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/%EC%84%A4%EC%A0%95%ED%99%98_%EB%B0%B0%EC%9A%B0.jpg)`
-
-70회 은설은 정선의 자리를 되찾기 위해 해라의 빈틈을 노릴 증거를 모으고, 석진은 아버지가 남긴 수첩 속 흔적을 쫓는다. 그러던 중 해라는 영훈과 맞닥뜨린 국철 때문에 복잡한 감정에 휩싸이는데...
 
 ## MBC 책책책! 책을 읽읍시다 리턴즈 — 12/02 21:00 방송
 - 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37015
@@ -909,6 +927,12 @@ Copyright © SBS & SBSi. All rights reserved.
 - 보도자료 제목: [인간극장] 12월 3일 예고편 / 7시 50분 방송
 
 환갑의 신혼 일기방송일 : 2026년 11월 30일(월) ~ 12월 4일(금) / 오전 7:50~8:25방송매체 : KBS1-TV보도자료 문의 : 조윤서 취재작가 (02-782-8222)깨소금 내 진동하는 집이 있다!아내는 아침이면 남편 좋아하는 갈치구이에 뜨끈한 계란탕을 끓이고,남편은 눈 뜨자마자 혈압부터 잰다가수 나미애(61) 씨와 김인효(70) 씨는 이제 결혼 1년 차 신혼부부다. 스무 살에 데뷔했지만, 무명 가수로 활동해 온 나미애 씨 그런 딸에게 엄마는 매니저였고 든든한 버팀목이었다. 평생 엄마와 살겠다고 마음먹은 미애 씨는몇 해 전 치매가 찾아온 엄마를 돌보며 지내고 있었다. 그런데 그 남자가 나타났다! 늘 웃는 얼굴의 작곡가 인효 씨~신곡 녹음을 하면서 살짝살짝 손끝이 스칠 때마다 짜릿하고 묘한 기분, 사랑이었다. 알고 보니 첫 만남은 20년 전으로 거슬러 올라간다는데한 지역 방송국 가요제에서 심사위원과 초대 가수로 만난 두 사람.인효 씨는 노래 잘하는 그 가수에게 언젠가 곡을 주고 싶었단다.스치듯 지나친 만남이었는데, 돌고 돌아 부부가 되었으니, 이런 게 운명 아닐까? 그렇게 미애 씨는 환갑에 처음 웨딩드레스를 입었다.‘그냥 연애만 하지 늦은 나이에 결혼까지 하나’라는 이들도 있었지만이상하게 인효 씨와는 자연스럽게 결혼에 이르렀다.딸의 웨딩드레스 입은 모습에 가장 행복해한 사람은 엄마였다남편의 결혼 조건은 무조건 장모님과 함께 사는 것~!그리하여, 신혼집에는 아흔다섯 장모님과 칠십의 사랑꾼 김 서방, 환갑의 신부가 된 딸이 함께 살고 있다. 퇴근길, 아이스크림을 사 들고 가는 인효 씨실버타운에나 갈 거라 생각했는데 알콩달콩 ‘골드타운’에 살고 있단다. 마흔여덟 한창나이에 뇌경색으로 쓰러져 몸 오른쪽을 움직일 수 없었던 인효 씨,이 악물고 재활한 끝에 일상생활이 가능해졌지만 결혼은 생각도 못 했었다.그런데 사랑에 용감한 미애 씨를 만나 38년 만에 재혼을 했다.‘내 여자’, ‘내 남자’가 되어 달콤한 신혼.엄마와 둘이 다니던 행사를 이젠 셋이 다니고일 때문에 부산에 갈 때면 인효 씨의 아들, 딸, 며느리까지 총출동 한다는데...알콩달콩 써 내려가는 환갑의 신혼일기늦게 만나 더 소중한 사랑 이야기가 펼쳐진다.# 가수 나미애, 환갑에 새신부가 되다아침에 눈 뜨면 혈압부터 재는 인효(70) 씨.정상혈압이 나오면 부부가 환호하는데, 여느 신혼집과는 사뭇 다른 풍경이다.한편, 아홉 살 어린 아내 미애 (61) 씨는 오늘도 뜨끈한 ‘사랑탕’을 끓여내는데 비 오는 밤, 우산 없이 비닐 봉투를 쓰고 분리수거를 해도 웃음이 난다.그뿐인가, 사랑의 도시락을 싸 들고 남편의 사무실을 찾아가는 미애 씨,부부는 작년 9월 결혼한 깨 쏟는 신혼이다.칠십의 사랑꾼과 애교 많은 환갑의 신부 그리고 귀여운 장모님 이렇게 셋이 신혼집에서 함께 살기 시작했다. 모닝커피도 함께, 퇴근 후에는 셋이 아이스크림을 먹는데간혹 인효 씨에게 김 서방인지 윤 서방인지 몇 번을 물으시면서도 사위의 기타 연주에 옛노래를 흥얼거리는 아흔다섯 장모님까지...특별한 신혼 일기가 펼쳐진다작곡가 남편과 가수 아내의 만남- 노래가 사랑의 오작교가 되었다. 20년 전 한 지역 방송국 가요제에서 심사위원과 가수로 스치듯 만났다는 두 사람..인효 씨는 노래 잘하는 그 가수에게 언젠가 곡을 만들어 주고 싶었다는데...세월이 흘러 운명처럼 다시 만난 두 사람.그렇게 사랑했고, 결혼까지 골인했다!# 엄마뿐인 그녀에게 찾아온 '내 남자' 스무 살에 가수로 데뷔한 후, 그녀의 인생에는 엄마와 노래뿐이었다.언니들과 동생이 결혼하면서 ‘나는 엄마와 살아야겠구나’ 다짐했단다.긴 무명 생활, 2014년 한 트로트 경연대회에서 우승을 거머쥐었지만, 그것도 반짝...코로나19 때는 노래 부를 곳마저 없었다. 그즈음, 버팀목이던 엄마에게 치매가 찾아왔다. 절박한 심정으로 개인 방송을 시작해 노래를 부르며 24시간 내내 엄마를 돌보며 지낸 미애 씨. 사랑은, 결혼은 생각도 안 했는데 작곡가 인효 씨에게 받은 곡 ‘내 남자’와 함께 진짜 사랑이 찾아왔다 늘 웃는 얼굴의 그 남자, 미애 씨의 여린 마음을 알아봐 주고 자꾸만 웃게 만들었다. ‘장모님을 모시고 살자’ 먼저 말해주었을 때, 이 남자다 싶었다.사실, 인효 씨에게도 결혼은 어려웠다. 일찍 이혼하고 남매를 키워 낸 인효 씨, 마흔여덟 한창나이에 뇌경색으로 쓰러졌다. 고향 부산의 광안리 모래사장을 힘이 없어 휙휙 돌아가는 발목으로 내딛고, 산을 오르며 이 악물고 재활했다. 어느 정도 몸이 움직인다 싶었을 때, 서울로 와 작곡 활동을 이어갔다.그럭저럭 몸은 움직이게 됐지만 누군가를 만난다는 건 생각도 못 했다. 나중에 실버타운에 가려 했는데~늘 멀리서 바라만 보던 가수 나미애 씨가 내 여자가 되었다.# 그 남자 작곡, 그 여자 노래 "우리들의 늦사랑"환갑의 신부가 된 미애 씨. 결혼식장에서 ‘아들딸 낳고 잘살겠습니다’ 선언했는데~정말 아들딸에
+
+## KBS2 일일드라마 욕망의 덫 — 12/03 13:30 방송
+- 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/yokmang
+- 보도자료 제목: [일일드라마 욕망의 덫] 12월 3일 예고편 / 19:50 방송
+
+71회 정선이 평생 숨겨 온 진실을 털어놓자, 은설은 그 곁을 지키겠다고 다짐하며 미란에게 거침없이 맞선다. 한편, 미란은 예상치 못한 곳에서 무언가를 발견하는데...
 
 ## EBS 왔다! 내 손주 — 12/03 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005690456
