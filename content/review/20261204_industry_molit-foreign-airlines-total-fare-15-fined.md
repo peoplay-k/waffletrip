@@ -7,7 +7,8 @@ kind: 해설
 title: 국토부, 항공운임 총액 표기 어긴 외국항공사 15곳에 과태료
 source_name: ''
 source_url: ''
-summary: 국토교통부가 항공운임 총액 표기를 어긴 외국항공사 15곳을 적발했다. 항공사·여행사 등 308개 업체를 대상으로 첫 일제점검을 벌였다. 안내가 미흡한 92개 업체에는 보완 조치를 내렸다.
+summary: 국토교통부가 항공운임 총액 표기를 어긴 외국항공사 15곳을 적발했다. 항공사·여행사 등 308개 업체를 대상으로 첫 일제점검을 벌였다.
+  안내가 미흡한 92개 업체에는 보완 조치를 내렸다.
 sources:
 - https://www.fnnews.com/news/202612032258246898
 - https://www.sedaily.com/article/20122449
@@ -17,9 +18,10 @@ sources:
 - https://www.asiae.co.kr/article/2026120323312091591
 - https://www.newsis.com/view/NISX20261203_0003894226
 - https://www.khan.co.kr/article/202612011555001
-status: approved
+status: published
+published_id: c-4776b3c53fb954cfe26fc75edb517e8b96b22744
+published_on: '2026-12-04'
 ---
-
 국토교통부가 항공운임 총액 표기 규정을 어긴 외국항공사 15곳에 과태료를 부과했다.
 처음 실시한 일제점검의 결과다.
 점검 결과는 국토부 누리집에 공개된다.

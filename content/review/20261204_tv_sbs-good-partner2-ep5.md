@@ -8,13 +8,15 @@ kind: 해설
 title: '''굿파트너2'' 5회, 딸의 눈물 본 차은경…4회 순간 최고 12.2%'
 source_name: ''
 source_url: ''
-summary: SBS '굿파트너2' 5회가 4일 밤 9시 50분 방송된다. 4회는 순간 최고 시청률 12.2%를 기록했다. 딸 김재희의 눈물을 본 차은경의 다음 이야기가 이어진다.
+summary: SBS '굿파트너2' 5회가 4일 밤 9시 50분 방송된다. 4회는 순간 최고 시청률 12.2%를 기록했다. 딸 김재희의 눈물을 본
+  차은경의 다음 이야기가 이어진다.
 sources:
 - https://programs.sbs.co.kr/special/sbspr/board/65174?cmd=view&board_no=343239
 - https://www.frame-less.co.kr/news/articleView.html?idxno=5892
-status: approved
+status: published
+published_id: c-7298c931907b07768597428848614aacb92b316b
+published_on: '2026-12-04'
 ---
-
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 굿파트너2 | 회차 · 5회
 > 방송 · 2026년 12월 4일(금) 밤 9시 50분

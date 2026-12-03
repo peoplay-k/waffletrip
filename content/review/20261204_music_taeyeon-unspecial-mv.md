@@ -8,15 +8,17 @@ kind: 해설
 title: 태연 정규 4집 'Unspecial' 뮤직비디오, 사흘 만에 181만 회
 source_name: ''
 source_url: ''
-summary: 태연의 정규 4집 타이틀곡 'Unspecial' 뮤직비디오가 공개됐다. SMTOWN 공식 채널에서 사흘 만에 조회수 181만 회를 넘었다. 약 4년 10개월 만에 내놓은 네 번째 정규 앨범이다.
+summary: 태연의 정규 4집 타이틀곡 'Unspecial' 뮤직비디오가 공개됐다. SMTOWN 공식 채널에서 사흘 만에 조회수 181만 회를
+  넘었다. 약 4년 10개월 만에 내놓은 네 번째 정규 앨범이다.
 sources:
 - https://www.youtube.com/watch?v=facbcD1b2B4
 - https://www.starnewskorea.com/music/2026/11/09/2026110909131055976
 - https://www.newspim.com/news/view/20261109000218
 - https://www.joynews24.com/view/2027494
-status: approved
+status: published
+published_id: c-5569e34b9e001f3d02ad12497581ffd78f85af01
+published_on: '2026-12-04'
 ---
-
 소녀시대 태연이 정규 4집 'Unspecial'(언스페셜)로 돌아왔다.
 타이틀곡 뮤직비디오는 공개 사흘 만에 조회수 181만 회를 넘었다.
 

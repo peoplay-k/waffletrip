@@ -571,16 +571,15 @@
     },
     {
       "date": "2026-12-04",
-      "collected": 3828,
-      "published": 351,
-      "ours": 6,
+      "collected": 3894,
+      "published": 385,
+      "ours": 11,
       "failed_sources": [
-        "gn_japan",
         "guam_pdn",
-        "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
+        "saipan_tribune",
         "thailand_bangkokpost_travel"
       ]
     }

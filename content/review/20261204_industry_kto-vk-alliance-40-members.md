@@ -7,7 +7,8 @@ kind: 해설
 title: 한국관광공사, '2027 VK 얼라이언스' 회원사 40곳 모집
 source_name: ''
 source_url: ''
-summary: 한국관광공사가 '2027 VK 얼라이언스' 회원사 40곳을 9일까지 모집한다. VK는 월평균 250만 명이 찾는 8개 국어 관광 플랫폼이다. 국내 관광기업의 해외 홍보와 외국인 관광객 유치를 돕는다.
+summary: 한국관광공사가 '2027 VK 얼라이언스' 회원사 40곳을 9일까지 모집한다. VK는 월평균 250만 명이 찾는 8개 국어 관광 플랫폼이다.
+  국내 관광기업의 해외 홍보와 외국인 관광객 유치를 돕는다.
 sources:
 - https://www.newspim.com/news/view/20261203000089
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72909
@@ -17,9 +18,10 @@ sources:
 - https://www.newsis.com/view/NISX20261027_0003842588
 - https://www.newspim.com/news/view/20261126000127
 - https://www.hani.co.kr/arti/culture/culture_general/1287012.html
-status: approved
+status: published
+published_id: c-2f2f99825b5c53f597a7a8cf2d55c20ba508076d
+published_on: '2026-12-04'
 ---
-
 한국관광공사가 국내 관광기업과 함께 해외 마케팅에 나선다.
 '2027 VK 얼라이언스' 회원사 40곳을 9일까지 모집한다.
 
