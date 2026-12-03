@@ -4,18 +4,21 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "'디지털관광주민증' 법적 근거 마련…내년 체류 실적 포인트 시범사업"
+title: '''디지털관광주민증'' 법적 근거 마련…내년 체류 실적 포인트 시범사업'
 source_name: ''
 source_url: ''
-summary: "인구감소지역 관광 할인 제도 '디지털관광주민증'의 법적 근거가 3일 마련됐다. 개정 관광진흥법과 시행령이 이날 시행됐다. 내년에는 체류 실적에 따라 포인트를 주는 시범사업을 한다."
+summary: 인구감소지역 관광 할인 제도 '디지털관광주민증'의 법적 근거가 3일 마련됐다. 개정 관광진흥법과 시행령이 이날 시행됐다. 내년에는
+  체류 실적에 따라 포인트를 주는 시범사업을 한다.
 sources:
-  - https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792055&pWise=sub&pWiseSub=C3
-  - https://www.newsis.com/view/NISX20261203_0003893628
-  - https://www.tournews21.com/news/articleView.html?idxno=149767
-  - https://www.fnnews.com/news/202612030428409108
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=72907
-  - https://www.edaily.co.kr/News/Read?newsId=03939286645674912&mediaCodeNo=257
-status: approved
+- https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792055&pWise=sub&pWiseSub=C3
+- https://www.newsis.com/view/NISX20261203_0003893628
+- https://www.tournews21.com/news/articleView.html?idxno=149767
+- https://www.fnnews.com/news/202612030428409108
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=72907
+- https://www.edaily.co.kr/News/Read?newsId=03939286645674912&mediaCodeNo=257
+status: published
+published_id: c-a3a1a2f707e1c42878becaaeee7c047c5a22a966
+published_on: '2026-12-04'
 ---
 인구감소지역을 여행하면 할인을 받는 '디지털관광주민증'에 법적 근거가 생겼다.
 내년부터는 지역에 머문 실적에 따라 포인트를 쌓는 시범사업도 시작한다.

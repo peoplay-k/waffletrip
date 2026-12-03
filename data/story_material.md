@@ -62,20 +62,20 @@
   - 브레이크뉴스: 베트남 썬그룹(Sun Group) 계열 항공사 썬푸꾸옥항공(Sun PhuQuoc Airways)이 다낭과 서울(인천), 방콕(수완나품)을 잇는 첫 국제선 2개 노선의 항공권 판매를 시
     http://breaknews.com/1256312
 
+### 다낭은 자카르타 직항편 운항을 발표하며 인도네시아 시장과의 연결성을 강화했습니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: VHO - 12월 3일, 인도네시아 자카르타에서 다낭 문화체육관광부는 비엣젯항공과 협력하여 자카르타와 다낭을 연결하는 직항 노선을 발표했으며, 해당 노선은 12월 20일부터 운항을 시작할 예정입니다. 이번 신규 노선 개설로 항공 연결성이 강화되고, 관광 교류가 증진되며, 양 지역 간 관
+    https://www.vietnam.vn/ko/da-nang-cong-bo-duong-bay-thang-jakarta-tang-ket-noi-voi-thi-truong-indonesia
+
 ### 이선희 화천군의회 부의장, 하노이서 산천어축제 관광상품 협력 모색
 - 매체 1곳 · 아주경제
   - 아주경제: 강원 화천군의회 이선희 부의장이 지난 2일 저녁 베트남 멜리아 하노이 호텔에서 열린 ‘2027 화천산천어축제’ 설명회에 참석해 현지 여행업계. ..
     https://www.ajunews.com/view/20261203123918346
 
-### 다낭시가 2027년 새해맞이 축제 및 관광 활성화 계획을 발표했습니다.
+### 하노이 관광업계 방문객 수가 3,300만 명을 돌파하며 목표 달성을 향해 빠르게 나아가고 있다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 2027년 다낭 새해 축제는 2026년 12월 30일부터 2027년 1월 3일까지 백당(Bach Dang) 보행자 거리에서 개최되며, 연말 관광 활성화 계획의 일환으로 관광객들에게 더 많은 볼거리를 제공할 예정입니다.
-    https://www.vietnam.vn/ko/da-nang-cong-bo-le-hoi-chao-nam-moi-2027-va-kich-cau-du-lich
-
-### 다낭 가는 사람들 술렁… 서울 직항에 20% 할인까지 떴다
-- 매체 1곳 · 엔사이드
-  - 엔사이드: 베트남 썬그룹 계열 항공사 썬푸꾸옥항공(SPA)이 다낭과 인천, 방콕을 연결하는 첫 국제선 노선의 항공권 판매를 시작하며 동남아 항공시장 공략에 나섰다. 이번에 개
-    https://www.reporternside.com/news/articleView.html?idxno=439486
+  - vietnam.vn: 2026년 11월, 하노이는 302만 명의 관광객을 맞이하여 전년 동기 대비 17.8% 증가한 수치를 기록했으며, 총 14조 5800억 VND의 관광 수입을 올렸습니다. 올해 첫 11개월 동안 하노이의 관광객 수는 약 3355만 명으로 추산되며, 관광 수입은 139조 1800억 VND에
+    https://www.vietnam.vn/ko/du-lich-ha-noi-vuot-moc-33-trieu-luot-khach-tang-toc-ve-dich
 
 ## 코타키나발루
 
@@ -93,17 +93,24 @@
   - 내외일보: [내외일보] 이평도 기자 = 성주군이 연말연시 극심한 항공편 확보 난항을 선제적으로 돌파하며, 농번기 인력난 해소를 위한 파격적인 적극행정을 선보인다. 군은 오는
     https://www.naewoeilbo.com/news/articleView.html?idxno=2469651
 
+### 라오까이성은 라오스 우돔사이성과의 관광 협력을 확대합니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: (CLO) 12월 3일, 라오까이성 문화체육관광부는 사파 지역에서 라오스 인민민주공화국 우돔사이성 정보문화관광부 대표단과 관광 개발을 위한 회의, 교류 및 협력 프로그램을 개최했습니다.
+    https://www.vietnam.vn/ko/lao-cai-mo-rong-hop-tac-du-lich-voi-tinh-oudomxay-lao
+
 ### 라오까이와 라오스 우돔사이 주 간의 국경 관광 협력 연계 구축.
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: 라오까이와 우돔사이(라오스)의 유사점은 두 지역의 관광 산업이 서로를 보완하여 국내외 관광객 모두를 맞이할 매력적인 여행 일정을 만들어낼 수 있는 기반을 제공합니다.
     https://www.vietnam.vn/ko/ket-noi-hop-tac-du-lich-xuyen-bien-gioi-giua-lao-cai-va-tinh-oudomxay-cua-lao
 
 ### China-Laos Railway boosts cultural tourism along its route in Yunnan
-- 매체 2곳 · Xinhua · 巴士的報  ← 여러 곳이 썼다
+- 매체 3곳 · CGTN · Xinhua · 巴士的報  ← 여러 곳이 썼다
   - Xinhua: China-Laos Railway boosts cultural tourism along its route in Yunnan-
     https://english.news.cn/20261203/c1a97bb3c0034dceb09b895a6cf7dfa9/c.html
   - 巴士的報: The China-Laos Railway, which went into service in December 2021, is serving as an important facilit
     https://www.bastillepost.com/global/article/6420838-china-laos-railway-fuels-laos-development-in-transport-logistics-tourism
+  - CGTN: Five years since its opening, the China-Laos Railway stands as a key artery connecting China with Southeast Asia.
+    https://news.cgtn.com/news/2026-12-03/Lao-minister-China-Laos-Railway-boosts-transport-and-tourism-1SA2eLNiWhq/share_amp.html
 
 ## 제주
 
@@ -143,25 +150,25 @@
   - 트래블데일리: 일본 온라인 여행 플랫폼 그룹 ‘어드벤처’(Adventure)가 타이드스퀘어(TIDESQUARE) 주식을 인수했다. 일본 도쿄증권거래소 그로스 시장에 상장된 ‘어드벤처’는 글로벌 종합 여행 예약 플랫폼 ‘Skyticket (스카이티켓)’을 운영하는 온라인 여행 플랫폼 그룹으로 항공권을 
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72914
 
+### 日 여행 갔다가 하룻밤 새 5000만원 날려…젊은 남성 노리는 범죄
+- 매체 1곳 · 파이낸셜뉴스
+  - 파이낸셜뉴스: 일본 도쿄의 주요 번화가에서 외국인 관광객에게 약물이 든 술을 마시게 한 뒤 신용카드로 거액을 결제하는 범죄가 잇따르고 있다.
+    https://www.fnnews.com/news/202612032217344792
+
+### 원엔 환율 19년만에 최저 820원대… 日여행 늘고 엔테크 바람
+- 매체 1곳 · 동아일보
+  - 동아일보: 주부 김은경 씨(54)는 원-엔 환율이 계속 떨어지는 걸 보고 한 달 전부터 원화를 엔화로 매일 조금씩 바꾸고 있다. 엔화값이 이렇게 싸다고 느껴지는 건 처음이기 때문이다.
+    https://www.donga.com/news/Economy/article/all/20261203/135139982/2
+
 ### 100엔당 820원대, 19년 만에 최저…日여행 늘고 엔화예금 불어나
 - 매체 1곳 · 동아일보
   - 동아일보: 주부 김은경(54) 씨는 원-엔 환율이 계속 떨어지는 걸 보고 한 달 전부터 원화를 엔화로 매일 조금씩 바꾸고 있다. 엔화값이 이렇게 싸다고 느껴지는 건 처음이기 때문이다.
     https://www.donga.com/news/Economy/article/all/20261203/135138738/1
 
-### 타이드스퀘어, 일본 어드벤처 그룹 편입… 한·일 여행 공급망 및 항공 유통 기술 연계
-- 매체 1곳 · 디스커버리뉴스(DISCOVERYNEWS)
-  - 디스커버리뉴스(DISCOVERYNEWS): [디스커버리뉴스=정기환 기자] 국내 온라인 여행·항공 유통 플랫폼 기업이 일본 상장 여행 그룹에 편입되며 양국 여행 인프라와 기술 역량을 결합하는 사업 재편이 이뤄졌다. 트래블 테크 기업 타이드스퀘어(TIDESQUARE)는 일본 온라인 여행 플랫폼 그룹 어드벤처(Adventure)의 주
-    https://www.discoverynews.kr/news/articleView.html?idxno=1108694
-
-### ′실적 악화′ 하나투어, 500만 유커·일본 자회사서 반등 돌파구 찾는다
-- 매체 1곳 · 뉴스핌
-  - 뉴스핌: [서울=뉴스핌] 정탁윤 기자 = 여행 수요 위축으로 어려움을 겪어온 하나투어의 내년 실적 회복을 이끌 핵심 시장으로 중국과 일본이 주목받고 있다. 그동안 미뤄졌던 여행 수요가 내년부터 본격적으로 살아날 수 있다는 기대가 커지는 가운데 양국 시장에서의 사업 확대
-    https://www.newspim.com/news/view/20261203001000
-
-### 엔화값이 19년 만에…일본 가려던 여행객들 '화들짝' 놀란 이유
+### 도쿄 여행서 술 한잔했다가…귀국 후 '날벼락' 맞은 관광객들 [도쿄나우]
 - 매체 1곳 · 한국경제
-  - 한국경제: 엔화값이 19년 만에…일본 가려던 여행객들 '화들짝' 놀란 이유, "연말 일본 여행 가볼까"&hellip;100만원 들던 10만엔, 이젠 82만원 원&middot;엔 환율 100엔당 820원대&hellip;19년 만에 최저
-    https://www.hankyung.com/article/2026120371987
+  - 한국경제: 도쿄 여행서 술 한잔했다가…귀국 후 '날벼락' 맞은 관광객들 [도쿄나우], 도수 높은 술 마시게 한 뒤 고액결제 바가지요금 피해 2배 넘게 늘어
+    https://www.hankyung.com/article/202612037686i
 
 ## 태국
 
@@ -205,6 +212,13 @@
 - 매체 1곳 · 뉴스1
   - 뉴스1: 
     https://www.news1.kr/industry/sb-founded/6374249
+
+### Taoyuan airport passenger traffic expected to hit 50 million in December
+- 매체 2곳 · Focus Taiwan - CNA English News · Taiwan News  ← 여러 곳이 썼다
+  - Focus Taiwan - CNA English News: Taoyuan International Airport is expected to reach 50 million passengers for the year in late December, surpassing its 2019 record of 48.69 million, the airport
+    https://focustaiwan.tw/society/202612030022
+  - Taiwan News: 
+    https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WYTV0UHY4YzdkQU5iTXJyUVRqd2xBY2dXcURzanItQW1jQUE0M2tMR09SZkJNc1FhbFVyX1ljWmlLSGhvVXgxSGZ0aWNjVTBrY3F0cGV0WU4?oc=5
 
 ## 국내
 
@@ -277,8 +291,17 @@
     https://thetravelnews.co.kr/2026/12/yeogi-eottae-macau-travel-promotion/
   - 더파워: [더파워 이경호 기자]여기어때가 마카오정부관광청과 손잡고 마카오 여행상품 할인 행사를 진행한다. 숙소와 항공권, 현지 투어, 패키지 등 여행 관련 상품 4개 분야를 대상으로 할인 혜택을 제공한다.
     https://www.thepowernews.co.kr/view.php?ud=202612031018566511de3f0aa1be_7
-  - 한스경제: 
-    https://news.google.com/rss/articles/CBMia0FVX3lxTE42QjMwdUtNNW9DSjdFR1pTQWpGVlo1VzNQVkdMMG1VN2hEMGJUUjliS0x0UTlnZm04b3NHVHVBbjdUOEVtVTJBaDlaYUNacFFZWjhIMDUxRFVpRDlJRVZ4YnJiLUZOdHEtVlY40gFvQVVfeXFMTjlEdXZzQlpJSTNVMEJEaVNrV3RORlhLblFIZ0ozcDhkVGwtQXI4SnNzNFEyRHZNOElrVEV1eGlxNDBXcmFkWlFsS01hWmN2M0dDZW9qb1A0amNUcHV1TkRJbTNKUm55ZEFVSDIyckt3?oc=5
+  - 한스경제: | 서울=한스경제 김진영 기자 | 여기어때가 마카오정부관광청과 함께 마카오 여행 프로모션을 진행한다고 3일 밝혔다. 숙소와 항공, 투어, 패키지 상품에 적용할 수 있는 총 19만원 상당의 할인 혜택을 제공한다.
+    http://www.hansbiz.co.kr/news/articleView.html?idxno=889835
+
+### 경북문화관광공사, 경북여행 MVTI 12월호 '장날의 온도를 따라 걷는 여행, 겨울을 건너는 따뜻한 풍경' 발행
+- 매체 3곳 · 일간투데이 · 포인트경제 · 한국경제  ← 여러 곳이 썼다
+  - 일간투데이: [일간투데이 강성태 기자] 경북문화관광공사(사장 김남일)는 ‘경북여행 MVTI’ 12월호로 찬 바람이 스치는 겨울 골목 속 따뜻한 온기와 사람 사는 정취를 담아낸 「장날의 온도를 따라 걷는 여행, 겨울을 건너는 따뜻한 풍경」을 발행했다. 이번 12월호는 단순한 장보기 공
+    https://www.dtoday.co.kr/news/articleView.html?idxno=808176
+  - 한국경제: 경북문화관광公 '경북여행' 12월호 발행, 영남 브리프
+    https://www.hankyung.com/article/2026120381501
+  - 포인트경제: [포인트경제] 경북문화관광공사는 ‘경북여행 MVTI’ 12월호로 찬 바람이 스치는 겨울 골목 속 따뜻한 온기와 사람 사는 정취를 담아낸 '장날의 온도를 따라 걷는 여행, 겨울을 건너는 따뜻한 풍경'을 발행했다. 이번 12월호는 단순한 장보기 공간을 넘어 오랜 세월 지역민의 삶과 역사,
+    https://www.pointe.co.kr/news/articleView.html?idxno=88837
 
 ### 지방공항서 튀르키예 가는 하늘길 넓어진다…주 3→7회
 - 매체 3곳 · 뉴스핌 · 연합뉴스 · 이데일리  ← 여러 곳이 썼다
@@ -312,26 +335,19 @@
   - 트래블데일리: 한국관광공사는 오는 9일까지 한국관광통합플랫폼 VISITKOREA와 협업할 ‘VK 얼라이언스’ 회원사를 모집한다. VK는 월평균 250만 명이 방문하는 대표 글로벌 관광 플랫폼으로 8개 국어로 운영 된다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72909
 
-### 경북문화관광공사, 경북여행 MVTI 12월호 '장날의 온도를 따라 걷는 여행, 겨울을 건너는 따뜻한 풍경' 발행
-- 매체 2곳 · 일간투데이 · 한국경제  ← 여러 곳이 썼다
-  - 일간투데이: [일간투데이 강성태 기자] 경북문화관광공사(사장 김남일)는 ‘경북여행 MVTI’ 12월호로 찬 바람이 스치는 겨울 골목 속 따뜻한 온기와 사람 사는 정취를 담아낸 「장날의 온도를 따라 걷는 여행, 겨울을 건너는 따뜻한 풍경」을 발행했다. 이번 12월호는 단순한 장보기 공
-    https://www.dtoday.co.kr/news/articleView.html?idxno=808176
-  - 한국경제: 경북문화관광公 '경북여행' 12월호 발행, 영남 브리프
-    https://www.hankyung.com/article/2026120381501
+### 2026 울산관광기업센터 성과공유회
+- 매체 2곳 · 울산신문 · 울산제일일보  ← 여러 곳이 썼다
+  - 울산신문: '2026 울산관광기업센터 성과공유회'가 3일 울산전시컨벤션센터(UECO) 컨벤션홀에서 울산문화관광재단 대표이사 직무대행인 이홍관 경영기획본부장, 김현정 울산시 관광과장, 이동욱 한국관광공사 부울경지사장, 부산·경남관광기업지원센터장, 관광기업 관계자 등이 참석한 가운데 열렸다. 울산시
+    https://www.ulsanpress.net/news/articleView.html?idxno=588256
+  - 울산제일일보: ‘2026 울산관광기업센터 성과공유회’가 3일 울산전시컨벤션센터(UECO) 컨벤션홀에서 이홍관 울산문화관광재단 경영기획본부장(대표이사 직무대행), 김현정 울산시 관광과장, 한국관광공사, 관광기업, 부산·경남관광기업지원센터 관계자 등이 참석한 가운데 열렸다.
+    http://www.ujeil.com/news/articleView.html?idxno=396353
 
-### 방한 외국인 2000만명 시대…마이리얼트립, 크리에이트립 품고 인바운드 시장 공략
-- 매체 2곳 · 디지털데일리 · 투어코리아  ← 여러 곳이 썼다
-  - 투어코리아: [투어코리아=조성란 기자] 방한 외국인 관광객 2000만명 시대를 맞아 마이리얼트립이 인바운드 여행시장 공략에 본격적으로 나선다. 한국인의 해외여행과 국내 여행을 중심으로 성장해 온 마이리얼트립이 외국인 대상 한국 여행 플랫폼 크리에이트립을 품으며 새로운 성장동력을 확보했다.
-    https://www.tournews21.com/news/articleView.html?idxno=149818
-  - 디지털데일리: [사진=크리에이트립][디지털데일리 채성오기자] 마이리얼트립이 내국인 중심의 여행 사업 구조를 외국인 관광객까지 아우르는 형태로 확장한다. 연간 방한 관광객이 사상 처음으로 2000...
-    https://www.ddaily.co.kr/page/view/2026120315113938930
-
-### EU, 러시아인 비자 발급 제한 추진…하이브리드 공격 대응 강화
-- 매체 2곳 · 뉴스1 · 동아일보  ← 여러 곳이 썼다
-  - 동아일보: 유럽연합(EU)이 러시아의 하이브리드 공격에 대응하기 위해 러시아 국민에 대한 비자 발급 제한을 추진한다. 3일(현지 시간) 유로뉴스에 따르면 이날 예정돼 있는 EU 내무장관 회의에서 이와 관련된 공통 합의가 도출될 것으로 보인다.
-    https://www.donga.com/news/Inter/article/all/20261203/135135682/1
-  - 뉴스1: 
-    https://www.news1.kr/world/europe/6375692
+### 인구감소지역 여행하면 포인트 지급…관광주민증 혜택 확대
+- 매체 2곳 · 관광레저신문 · 연합뉴스  ← 여러 곳이 썼다
+  - 연합뉴스: (서울=연합뉴스) 이상서 기자 = 내년부터 인구감소지역을 여행할 때 '디지털관광주민증'을 이용하면 체류 실적에 따라 포인트를 쌓고 돌려받을 수 ...
+    https://www.yna.co.kr/view/AKR20261203032100030
+  - 관광레저신문: 내년부터 인구감소지역을 여행하는 관광객은 디지털관광주민증을 활용해 숙박ㆍ음식점 할인뿐 아니라 체류 및 시설 이용 실적에 따른 포인트 적립 혜택도 받을 수 있게 된다. 문체부는 디지털관광주민증의 발급 대상과 혜택 등을 명시한 관광진흥법 개정안과 시행령이 3일 시행됨에 따라 한국관광공사, 
+    https://www.tlnews.co.kr/news/articleView.html?idxno=15534
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 36건)
 
@@ -507,6 +523,15 @@
   - 타임뉴스: 
     https://www.timenews.co.kr/article/1778972
 
+### [stage] 양주시립미술관, 10기 입주작가 홍수현 개인전 개최
+- 매체 3곳 · 경기일보 · 국제뉴스 · 현대일보
+  - 현대일보: 양주시립미술관은 4일부터 22일까지 미술창작스튜디오 3층 777갤러리에서 10기 입주작가 홍수현의 개인전 &#39;프레임: 안과 밖의 가장자리에서&#39;를 개최한다. 이번 전시는 입주작가의 창작 성과와 작품세계를 소개하는 2026년 릴레이 개인전의 마지막 전시다.
+    http://www.hyundaiilbo.com/news/articleView.html?idxno=638267
+  - 경기일보: 양주시립미술관은 4일부터 22일까지 미술창작스튜디오 3층 777갤러리에서 10기 입주작가 홍수현의 개인전 ‘프레임: 안과 밖의 가장자리에서’를 연다. 이번 전시는 입주작가의 창작 성과와 작품세계를 소개하는 2026년 릴레이 개인전의 마지막 전시다.
+    https://www.kyeonggi.com/article/20261203580195
+  - 국제뉴스: (양주=국제뉴스) 이운안 기자 = 양주시립미술관이 12월 4일부터 22일까지 미술창작스튜디오 3층 777갤러리에서 10기 입주작가 홍수현의 개인전 《프레임: 안과 밖의 가장자리에서》를 연다. 입주작가들의 작품세계와 창작 성과를 선보이는 2026년 릴레이 개인전은 이 전시로 마무리된다.
+    https://www.gukjenews.com/news/articleView.html?idxno=3771123
+
 ### [stage] 피아니스트 이혁, 대구서 프로코피예프 ‘전쟁 소나타’ 전곡 연주
 - 매체 1곳 · 경북일보
   - 경북일보: 날카로운 화음으로 문을 여는 6번, 일곱 박자의 리듬으로 끝까지 내달리는 7번, 꿈꾸듯 흐르는 선율을 품은 8번. 피아니스트 이혁이 오는 17일 오후 7시 30분 대구콘서트하우스 챔버홀에서 프로코피예프의 ‘전쟁 소나타’ 세 곡을 한 무대에 올린다.
@@ -518,11 +543,6 @@
     https://www.m-i.kr/news/articleView.html?idxno=2026789
   - 뉴시스: [경기광주=뉴시스] 신정훈 기자 = 경기 광주시문화재단이 17일 오후 7시 30분 광주시문화예술의전당 남한산성홀에서 발레 '호두까기 인형'을 선보인다경기아트센터와 공동 주최하는 이번 공연은 정형일 발레 크리에이티브(Ballet Creative)가 주관한다. '호두까기 인형'은 독일 작가
     https://www.newsis.com/view/NISX20261203_0003894417
-
-### [stage] 양주시립미술관, 10기 입주작가 홍수현 개인전 개최
-- 매체 1곳 · 현대일보
-  - 현대일보: 양주시립미술관은 4일부터 22일까지 미술창작스튜디오 3층 777갤러리에서 10기 입주작가 홍수현의 개인전 &#39;프레임: 안과 밖의 가장자리에서&#39;를 개최한다. 이번 전시는 입주작가의 창작 성과와 작품세계를 소개하는 2026년 릴레이 개인전의 마지막 전시다.
-    http://www.hyundaiilbo.com/news/articleView.html?idxno=638267
 
 ### [stage] 국립중앙박물관 ‘마리 앙투아네트 스타일’ 전시 18일 개막
 - 매체 2곳 · ACN아시아콘텐츠뉴스 · 비건뉴스
@@ -556,7 +576,7 @@
     https://www.dailycc.net/news/articleView.html?idxno=880361
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 36개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 38개 확인, 사진 줄 0개)
 
 ### 🔥 화제(매체 33곳) [music] 빌보드 연말 결산 차트까지 휩쓴 K팝 그룹들의 빛나는 성과
 - 매체 1곳 · Billboard Korea
@@ -582,6 +602,11 @@
   - 미래를 보는 창 - 전자신문: 미국 에미상과 골든글로브상을 거머쥔 할리우드 배우 아요 어데버리가 영화 시상식에서 이창동 감독에게 유창한 한국어로 러브콜을 보내 화제다. 2일(현지시각) 캐나다 연예매체 이토크(Etalk)와 사회관계망서비스(SNS) 등에 따르면 어데버리는 지난달 30일 미국 뉴욕에서 열린 제36회 고담
     https://www.etnews.com/20261203000131
 
+### 🔥 화제(매체 5곳) [movie] KFC, 영화 '어벤져스' 개봉 앞두고 '둠스데이 상영회 추첨팩' 한정 판매
+- 매체 1곳 · 핀포인트뉴스
+  - 핀포인트뉴스: 
+    https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=510247
+
 ### 🔥 화제(매체 4곳) [drama] 한효주·공명 주연 금토드라마 ′너의 그라운드′ 1차 티저 공개!
 - 매체 1곳 · 시사투데이
   - 시사투데이: 한효주와 공명이 MBC 새 금토드라마 ′너의 그라운드′에서 13년 전 첫사랑으로 다시 만난다. 오는 12월 25일 첫 방송되는 ′너의 그라운드′(연출 이상엽, 강채원·극본 황해연)는 한 번의 좌절로 야구를 멈춘 선수 강해환(공명 분)이 변호사 출신 스포츠 ...
@@ -599,26 +624,20 @@
   - 조선일보: 할리우드 배우 크리스 에반스와 크리스 헴스워스가 tvN 유 퀴즈 온 더 블럭에 출연을 확정했다. 두 배우는 영화 어벤져스: 둠스데이 내한 일정에 맞춰 녹화를 진행하며, 오는 16일 방송을 통해 촬영 비하인드와 배우로서의 삶 등 다양한 이야기를 시청자들에게 전할 예정이다.
     https://www.chosun.com/entertainments/broadcast/2026/12/02/MU2WIZLDMMYWCOJVHE2WCZJTMQ/
 
+### 🔥 화제(매체 3곳) [startrip] BTS 월드투어 '아리랑', 티켓 누적 매출 1조원 눈앞
+- 매체 2곳 · 연합뉴스 · 연합뉴스TV  ← 여러 곳이 썼다
+  - 연합뉴스: (서울=연합뉴스) 김선우 기자 = 그룹 방탄소년단(BTS)의 월드투어 '아리랑'(ARIRANG)이 누적 티켓 매출 1조원을 앞두고 있다는 분석이. ..
+    https://www.yna.co.kr/view/AKR20261203139800005
+  - 연합뉴스TV: 그룹 방탄소년단(BTS)의 월드투어 ‘아리랑’이 누적 티켓 매출 1조 원 돌파를 눈앞에 뒀습니다. 미국 빌보드가 현지시간 2일 발표한 박스스코어에 따르면, 지난 4월 시작된 ‘아리랑’ 투어는 10월까지 티켓 380만 장을 판매했습니다.
+    https://www.yonhapnewstv.co.kr/news/AKR20261203173618UQZ
+
 ### 🔥 화제(매체 3곳) [startrip] 트와이스, 'K팝 그룹 최초' 도쿄 국립경기장 공연 DVD·블루레이 발매
 - 매체 1곳 · 머니투데이
   - 머니투데이: JYP Ent.의 걸그룹 트와이스가 지난 2일 일본 도쿄 국립경기장 입성 공연 실황을 담은 DVD & 블루레이(Blu-ray)를 발매했다고 3일 밝혔다.
     https://www.mt.co.kr/amp/stock/2026/12/03/2026120311441826367
 
-### [startrip] BTS, 올해 스포티파이 스트리밍 차트 5위에…'아리랑' 앨범 2위
-- 매체 1곳 · 연합뉴스  ← 여러 곳이 썼다
-  - 연합뉴스: (로스앤젤레스=연합뉴스) 김경윤 특파원 = 방탄소년단(BTS)이 세계 최대 음악 스트리밍 플랫폼 스포티파이에서 올 한해 5번째로 많이 스트리밍된. ..
-    https://www.yna.co.kr/view/AKR20261203020000075
-  - 연합뉴스: (로스앤젤레스·서울=연합뉴스) 김경윤 특파원 이태수 기자 = 방탄소년단(BTS)이 세계 최대 음악 스트리밍 플랫폼 스포티파이에서 올 한 해 5번. ..
-    https://www.yna.co.kr/view/AKR20261203020051075
-
-### [drama] '복면가왕 : 황금마스크' 첫 방송…김범수 "가왕감이 나왔네" 감탄
-- 매체 1곳 · iMBC 연예
-- 사진(자유 이용, 김범수): `![김범수 · 사진 여니수니 · CC BY 2.0 kr · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/8/86/KIm_Bum-Soo.jpg)`
-  - iMBC 연예: MBC 대표 음악 예능 프로그램 '복면가왕'이 새로운 모습으로 돌아온다. 오는 일요일 첫 방송을 앞둔 '복면가왕 : 황금마스크'가 18명의 복면 가수와 함께 화려한 경연의 시작을 알린다.
-    https://enews.imbc.com/News/RetrieveNewsInfo/526837
-
 ---
-거리 118건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 120건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -628,64 +647,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## NAYEON “BOY” M/V
-- 채널 JYP Entertainment · 조회수 5,516,020회 · 7일 전
+- 채널 JYP Entertainment · 조회수 5,657,882회 · 7일 전
 - `@youtube QrxDetnioXA` · https://www.youtube.com/watch?v=QrxDetnioXA
 
 ## PLAVE X RIIZE 'Lowkey' MV
-- 채널 SMTOWN · 조회수 1,840,160회 · 3일 전
+- 채널 SMTOWN · 조회수 1,916,473회 · 3일 전
 - `@youtube e5CWgZVzsvQ` · https://www.youtube.com/watch?v=e5CWgZVzsvQ
 
 ## TAEYEON 태연 'Unspecial' MV
-- 채널 SMTOWN · 조회수 1,736,344회 · 3일 전
+- 채널 SMTOWN · 조회수 1,815,655회 · 3일 전
 - `@youtube facbcD1b2B4` · https://www.youtube.com/watch?v=facbcD1b2B4
 
-## 새 얼굴의 등장! 기다렸던 그 가족이 온다! [가족계획 시즌2] 메인 예고편
-- 채널 쿠팡플레이 Coupang Play · 조회수 1,010,112회 · 2일 전
-- `@youtube yuoliDipGJQ` · https://www.youtube.com/watch?v=yuoliDipGJQ
-
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 849,295회 · 3일 전
+- 채널 tvN DRAMA · 조회수 867,798회 · 3일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
 ## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
-- 채널 tvN DRAMA · 조회수 687,648회 · 5일 전
+- 채널 tvN DRAMA · 조회수 691,185회 · 5일 전
 - `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
 
 ## KIIRAS - OVER U | Dance Society | Performance | 4K
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 333,232회 · 5일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 341,963회 · 5일 전
 - `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
 
 ## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 294,223회 · 4일 전
+- 채널 KBS Drama · 조회수 302,800회 · 4일 전
 - `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
 
-## [배금주 캐릭터 티저] 미래의 무전을 받은 안재홍📻우연히 닿은 주파수로 모든 게 달라졌다 #두번째시그널
-- 채널 tvN DRAMA · 조회수 253,135회 · 1일 전
-- `@youtube oCOuJC8syww` · https://www.youtube.com/watch?v=oCOuJC8syww
-
-## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 183,764회 · 5일 전
-- `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
-
 ## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
-- 채널 MBCdrama · 조회수 183,699회 · 3일 전
+- 채널 MBCdrama · 조회수 187,486회 · 3일 전
 - `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
 
+## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 185,247회 · 5일 전
+- `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
+
 ## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 172,256회 · 5일 전
+- 채널 KBS Drama · 조회수 172,612회 · 5일 전
 - `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
 
 ## [가족관계증명서 91회 예고] ＂지후 씨 원래 이런 놈이었어?＂, MBC 261130 방송
-- 채널 MBCdrama · 조회수 169,491회 · 6일 전
+- 채널 MBCdrama · 조회수 170,431회 · 6일 전
 - `@youtube 2S7xxp88yqM` · https://www.youtube.com/watch?v=2S7xxp88yqM
 
 ## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 158,877회 · 3일 전
+- 채널 KBS Drama · 조회수 167,861회 · 3일 전
 - `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
 
+## [가족관계증명서 94회 예고] ＂얼마나 잘 살고 있는지＂, MBC 261204 방송
+- 채널 MBCdrama · 조회수 164,719회 · 1일 전
+- `@youtube -I8Tta3btDQ` · https://www.youtube.com/watch?v=-I8Tta3btDQ
+
 ## [Playlist] 힙합은 기세다. YG HIPHOP ARCHIVE | 1997-2026
-- 채널 YG ENTERTAINMENT · 조회수 154,143회 · 7일 전
+- 채널 YG ENTERTAINMENT · 조회수 155,850회 · 7일 전
 - `@youtube u33Nma8tW5A` · https://www.youtube.com/watch?v=u33Nma8tW5A
+
+## [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 153,871회 · 2일 전
+- `@youtube 7kmowznm0R8` · https://www.youtube.com/watch?v=7kmowznm0R8
 
 
 
@@ -841,6 +860,17 @@ EBS <위대한 수업, 그레이트 마인즈>
 [서장훈의 이웃집 백만장자] 18평 골목 빵집에서 전국 45개 매장으로...'페이스트리 왕' 최세호 출격!
 목록
 
+## MBC ? — 12/04 방송
+- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37007
+- 보도자료 제목: 탐사기획 [스트레이트] ‘내란의 역습…법정에서 의회까지’
+
+* 방송 : 11월 29일(일) 저녁 8시 30분
+2024년 12월 3일 밤, 윤석열 정권의 친위쿠데타를 막아선 시민들의 함성이 국회 앞을 가득 채웠다. 그리고 2년. 내란 척결은 이루어졌을까. <스트레이트>는 지난 2년간 군·경 지휘부와 사법부, 정치권에서 벌어진 일들을 추적했고, 반성 대신 불복으로 향하는 현장을 들여다봤다.
+반성 없는 모습은 곳곳에서 확인된다. 계엄 해제안 가결 직전인 2024년 12월 4일 새벽, ‘여론조사꽃’ 건물에 진입한 특전사 병력을 지휘한 유선민 예비역 중령은 <스트레이트>가 단독 입수한 징계처분서에서 당시 “대가리를 깨서라도 막아라”라고 지시했다는 부하들의 증언이 확인됐다. 이후 진상 조사 과정에서는 부하들에게 증언을 번복하도록 압박하고 인사상 불이익까지 준 것으로 드러났다. 정직 1개월 징계를 받고 전역한 그는 현재 극우 성향 유튜브 등에 출연해 계엄에 동조한 군인은 ‘참군인’, 명령을 거부한 군인은 ‘소인배’라고 주장하고 있다.
+법정에서도 내란 가담자들에 대한 판단이 흔들리고 있다. 선관위 서버실을 장악한 고동희 전 정보사 계획처장을 비롯해, 내란중요임무종사 혐의로 1심 선고를 받은 군인 20명 가운데 절반이 무죄를 선고받았다. 재판부의 공통된 판단은 ‘국헌문란 목적에 대한 인식이 불충분하다’는 것이다. 이른바 ‘조희대 대법원’이 한덕수 전 총리의 계엄 전 국무회의 소집에 무죄 취지로 파기환송 한 이유 중 하나도 이와 같았다. 이런 법원 판단은 내란 관련 징계를 받은 군경 고위 간부들의 ‘불복’을 뒷받침 해주고 있다. <스트레이트>가 내란 관련 징계자 명단을 단독 입수해 분석한 결과, 징계받은 군·경 지휘관급 72명 중 징계에 승복한 사람은 곽종근 전 특전사령관 1명뿐이었다. 나머지 71명은 모두 불복했고, 징계를 받은 뒤 주요 보직으로 옮긴 사례도 확인됐다.
+정치권의 태도 역시 돌변했다. 계엄 직후 사과문을 냈던 국민의힘은 계엄이 곧 내란은 아니라는 입장을 고수하고 있고, 극우 성향 인사들을 잇따라 영입했다. <스트레이트>가 탄핵 반대 집회 및 성명 관련 보도 2만5천여 건과 6·3지방선거 출마자 명단을 전수 조사한 결과, 이른바 ‘윤어게인’ 전력이 있는 출마자는 162명이었다. 이 중 147명이 국민의힘 공천을 받았고, 절반을 넘긴 88명이 당선됐다.
+오늘 29일 일요일, 저녁 8시 30분 방송되는 MBC 탐사기획 <스트레이트>는 변명 뒤에 숨어 반격에 나선 내란 가담 세력을 추적하고, 사법부 신뢰도 등을 포함한 ‘내란 2년, 대국민 여론조사’ 결과도 함께 공개한다.
+
 ## SBS 굿파트너2 — 12/04 방송
 - 출처: SBS 보도자료(드라마) · https://programs.sbs.co.kr/special/sbspr/board/65174?cmd=view&board_no=343239
 - 보도자료 제목: [SBS 굿파트너2] '도파민 폭발' 사이다 이혼쇼! 매 순간 빛났던 미공개&비하인드컷 공개
@@ -953,4 +983,4 @@ Copyright © SBS & SBSi. All rights reserved.
 무단 전재, 재배포 및 AI학습 이용 금지
 
 ---
-수집 실패: SBS 편성표: Expecting value: line 1 column 1 (char 0) / SBS 편성표: Expecting value: line 1 column 1 (char 0) / MBC 목록: timed out
+수집 실패: SBS 편성표: Expecting value: line 1 column 1 (char 0) / SBS 편성표: Expecting value: line 1 column 1 (char 0)

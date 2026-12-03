@@ -4,17 +4,20 @@ channel: travel
 region: korea
 section: news
 kind: 해설
-title: "부산 외국인 관광객 10월까지 444만 명…내년 2월까지 겨울 프로모션"
+title: 부산 외국인 관광객 10월까지 444만 명…내년 2월까지 겨울 프로모션
 source_name: ''
 source_url: ''
-summary: 올해 10월까지 부산을 찾은 외국인 관광객이 444만 명으로 역대 최고를 기록했다. 지난해 연간 방문객 364만 명을 이미 넘어섰다. 부산시와 부산관광공사는 내년 2월까지 겨울 관광 프로모션을 연다.
+summary: 올해 10월까지 부산을 찾은 외국인 관광객이 444만 명으로 역대 최고를 기록했다. 지난해 연간 방문객 364만 명을 이미 넘어섰다.
+  부산시와 부산관광공사는 내년 2월까지 겨울 관광 프로모션을 연다.
 sources:
-  - http://m.joongdo.co.kr/view.php?key=20261203010001078
-  - http://www.ikld.kr/news/articleView.html?idxno=345408
-  - https://www.industrynews.co.kr/news/articleView.html?idxno=90808
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=72901
-  - http://news.lghellovision.net/news/articleView.html?idxno=564513
-status: approved
+- http://m.joongdo.co.kr/view.php?key=20261203010001078
+- http://www.ikld.kr/news/articleView.html?idxno=345408
+- https://www.industrynews.co.kr/news/articleView.html?idxno=90808
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=72901
+- http://news.lghellovision.net/news/articleView.html?idxno=564513
+status: published
+published_id: c-0423f2009fdc34e35275e971ccf51d5b4a92b06f
+published_on: '2026-12-04'
 ---
 부산을 찾은 외국인 관광객이 올해 10월까지 444만 명을 넘어 역대 최고치를 새로 썼다.
 부산시와 부산관광공사는 이 기세를 겨울까지 잇기 위해 내년 2월까지 통합 프로모션을 연다.
