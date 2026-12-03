@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'명의' 비만 편, 살 빼지 말고 치료하라…비만 주사 효과와 부작용 짚는다"
+title: '''명의'' 비만 편, 살 빼지 말고 치료하라…비만 주사 효과와 부작용 짚는다'
 source_name: ''
 source_url: ''
-summary: EBS1 '명의'가 4일 밤 9시 55분 비만 치료 편을 방송한다. 비만을 만성 질환으로 보고 비만 주사제의 효과와 부작용을 따진다. 3주간 감량 프로젝트에 나선 도전자 3명도 나온다.
+summary: EBS1 '명의'가 4일 밤 9시 55분 비만 치료 편을 방송한다. 비만을 만성 질환으로 보고 비만 주사제의 효과와 부작용을 따진다.
+  3주간 감량 프로젝트에 나선 도전자 3명도 나온다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005695971
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005695971
+status: published
+published_id: c-909c53ae036fead1eb8ab23a52bb1f1722d25d00
+published_on: '2026-12-04'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 명의 | 편 · 살, 빼지 마라! 이제 비만을 치료하라!

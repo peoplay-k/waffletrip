@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'취미는 과학' 반도체 편, 모래에서 AI 시대까지…HBM용 웨이퍼 방송 최초 공개"
+title: '''취미는 과학'' 반도체 편, 모래에서 AI 시대까지…HBM용 웨이퍼 방송 최초 공개'
 source_name: ''
 source_url: ''
-summary: EBS1 '취미는 과학'이 4일 밤 10시 50분 반도체 편을 방송한다. 모래가 반도체 칩이 되는 과정과 HBM용 웨이퍼를 방송 최초로 공개한다. 수험생을 위한 학과 홍보전도 펼쳐진다.
+summary: EBS1 '취미는 과학'이 4일 밤 10시 50분 반도체 편을 방송한다. 모래가 반도체 칩이 되는 과정과 HBM용 웨이퍼를 방송 최초로
+  공개한다. 수험생을 위한 학과 홍보전도 펼쳐진다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005695951
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005695951
+status: published
+published_id: c-b54aa682b182e76f39acdbccc3e12f0e4bff1781
+published_on: '2026-12-04'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학 | 편 · 반도체, 어떻게 AI 시대를 열었나?
