@@ -18,7 +18,9 @@ sources:
 - https://focustaiwan.tw/society/202611070005
 - https://ua.news/en/dovkolo-svitu/taivan-prodovzhiv-programu-vaucheriv-dlia-tranzitnikh-pasazhiriv-do-2028-roku-taipei-times
 - https://www.newstravel.co.kr/news/article.html?no=28050
-status: approved
+status: published
+published_id: c-a45ece0cd8e5cb85245376a21c19f968a1909db0
+published_on: '2026-12-03'
 ---
 그룹 아이들의 슈화가 대만 타오위안 알리기에 나섰다. 고향 타오위안의 관광홍보대사를 2년째 맡고 있다.
 

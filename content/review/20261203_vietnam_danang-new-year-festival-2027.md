@@ -22,7 +22,9 @@ sources:
 - https://www.vietnam.vn/ko/da-nang-cong-bo-le-hoi-den-long-quoc-te-hoi-an-2026
 - https://www.vietnam.vn/ko/den-da-nang-de-don-giang-sinh-va-khoanh-khac-giao-thua-ruc-ro
 - https://e.vnexpress.net/news/travel/da-nang-named-among-world-s-top-10-destinations-for-christmas-new-year-5145122.html
-status: approved
+status: published
+published_id: c-403b09af94cada9adfb036368b61567c25d206f6
+published_on: '2026-12-03'
 ---
 다낭이 2027년 새해를 맞는 닷새짜리 축제를 연다. 올해 숙박 관광객은 1980만 명에 이를 전망이다.
 

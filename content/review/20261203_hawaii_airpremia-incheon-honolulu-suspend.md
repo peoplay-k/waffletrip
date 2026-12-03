@@ -21,7 +21,9 @@ sources:
 - https://www.hankookilbo.com/news/article/A2026112610110001287
 - https://www.naewoeilbo.com/news/articleView.html?idxno=2448677
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500658
-status: approved
+status: published
+published_id: c-631e1cb58198a759b389db1ac7beeb338a967f22
+published_on: '2026-12-03'
 ---
 에어프레미아가 인천~호놀룰루 노선에서 빠진다. 대한항공·아시아나항공 통합과 맞물려 하와이 하늘길이 바뀐다.
 

@@ -19,7 +19,9 @@ sources:
 - https://www.khan.co.kr/article/202611101538001
 - https://www.newsis.com/view/NISX20261109_0003860206
 - https://www.newsis.com/view/NISX20261119_0003875276
-status: approved
+status: published
+published_id: c-0632914336ed0c80c649dc871c19869e5f55b84d
+published_on: '2026-12-03'
 ---
 제주 관광의 현주소를 짚고 돌파구를 찾는 자리가 열린다. 위성곤 제주지사와 관광업계가 4일 머리를 맞댄다.
 
