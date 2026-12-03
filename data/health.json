@@ -571,16 +571,16 @@
     },
     {
       "date": "2026-12-04",
-      "collected": 3894,
-      "published": 385,
-      "ours": 11,
+      "collected": 3893,
+      "published": 400,
+      "ours": 19,
       "failed_sources": [
         "guam_pdn",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
-        "saipan_tribune",
-        "thailand_bangkokpost_travel"
+        "thailand_bangkokpost_travel",
+        "weather"
       ]
     }
   ]

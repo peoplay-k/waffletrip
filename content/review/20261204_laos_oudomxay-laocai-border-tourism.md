@@ -7,7 +7,8 @@ kind: 해설
 title: 라오스 우돔사이·베트남 라오까이, 국경 넘는 관광 협력 시동
 source_name: ''
 source_url: ''
-summary: 라오까이성이 3일 사파에서 라오스 우돔사이주 대표단과 관광 협력 회의를 열었다. 두 지역을 잇는 국경 관광 일정을 함께 만든다는 구상이다. 상반기 라오스를 찾은 베트남인은 58만6000명을 넘었다.
+summary: 라오까이성이 3일 사파에서 라오스 우돔사이주 대표단과 관광 협력 회의를 열었다. 두 지역을 잇는 국경 관광 일정을 함께 만든다는 구상이다.
+  상반기 라오스를 찾은 베트남인은 58만6000명을 넘었다.
 sources:
 - https://www.vietnam.vn/ko/lao-cai-mo-rong-hop-tac-du-lich-voi-tinh-oudomxay-lao
 - https://www.vietnam.vn/ko/ket-noi-hop-tac-du-lich-xuyen-bien-gioi-giua-lao-cai-va-tinh-oudomxay-cua-lao
@@ -16,9 +17,10 @@ sources:
 - https://www.vietnam.vn/en/vi-sao-khach-viet-do-xo-di-lao
 - https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/04/laos-targets-us8bil-tourism-revenue-over-next-five-years
 - https://chaovietnam.co.kr/195610/
-status: approved
+status: published
+published_id: c-495aafc7a31848b33fdb47d78d7b7bc761d081f7
+published_on: '2026-12-04'
 ---
-
 라오스 우돔사이주와 베트남 라오까이성이 관광 협력에 나섰다. 국경을 넘나드는 여행 일정을 함께 만든다는 구상이다.
 
 라오까이성 문화체육관광국은 3일 사파에서 우돔사이주 정보문화관광국 대표단과 회의를 열었다. 관광 개발을 위한 교류·협력 프로그램이다.

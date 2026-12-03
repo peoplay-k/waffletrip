@@ -7,7 +7,8 @@ kind: 해설
 title: 부산 도시철도, '라인페이 대만' 결제 도입…환전 없이 승차
 source_name: ''
 source_url: ''
-summary: 부산교통공사가 3일 '라인페이 대만'과 협약을 맺고 도시철도 결제를 시작했다. 1~4호선 모든 역에서 환전이나 교통카드 없이 탈 수 있다. 올해 9월까지 방한 대만인의 43.9%가 부산을 찾았다.
+summary: 부산교통공사가 3일 '라인페이 대만'과 협약을 맺고 도시철도 결제를 시작했다. 1~4호선 모든 역에서 환전이나 교통카드 없이 탈 수
+  있다. 올해 9월까지 방한 대만인의 43.9%가 부산을 찾았다.
 sources:
 - https://www.mhns.co.kr/news/articleView.html?idxno=771513
 - https://www.munhwa.com/article/11634743
@@ -16,9 +17,10 @@ sources:
 - https://www.newstown.co.kr/news/articleView.html?idxno=722161
 - https://www.metroseoul.co.kr/article/20261116500626
 - http://www.ttlnews.com/news/articleView.html?idxno=3156602
-status: approved
+status: published
+published_id: c-0958a5ac04adad2532667aa116ff33a552167a8d
+published_on: '2026-12-04'
 ---
-
 부산을 찾은 대만 관광객이 원화 환전 없이 지하철을 탈 수 있게 됐다. 교통카드를 따로 살 필요도 없다.
 
 부산교통공사는 3일 대만 간편결제 업체 '라인페이 대만'과 업무협약을 맺었다고 밝혔다. 이날부터 도시철도 1~4호선 모든 역에서 간편결제 서비스를 시작했다.

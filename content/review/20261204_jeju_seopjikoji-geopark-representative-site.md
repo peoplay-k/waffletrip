@@ -7,16 +7,18 @@ kind: 해설
 title: 섭지코지, 제주 유네스코 세계지질공원 대표명소로 추가 지정
 source_name: ''
 source_url: ''
-summary: 서귀포시 성산읍 섭지코지가 제주 유네스코 세계지질공원 대표명소에 추가됐다. 지정 범위는 섭지코지 일원 육상과 해양을 합친 1.01㎢다. 제주도는 지난달 교래리에서 '지질트레일' 걷기 축제도 열었다.
+summary: 서귀포시 성산읍 섭지코지가 제주 유네스코 세계지질공원 대표명소에 추가됐다. 지정 범위는 섭지코지 일원 육상과 해양을 합친 1.01㎢다.
+  제주도는 지난달 교래리에서 '지질트레일' 걷기 축제도 열었다.
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=508922
 - http://www.jejunews.com/news/articleView.html?idxno=2229211
 - http://www.jejunews.com/news/articleView.html?idxno=2228589
 - http://www.jejunews.com/news/articleView.html?idxno=2228701
 - http://www.jejunews.com/news/articleView.html?idxno=2228682
-status: approved
+status: published
+published_id: c-b12b9e898dcbff56385d45d6dbf2fcf4746487b4
+published_on: '2026-12-04'
 ---
-
 서귀포시 성산읍 섭지코지가 제주 유네스코 세계지질공원 대표명소에 이름을 올렸다. 땅과 바다를 합쳐 1.01㎢가 새로 지정됐다.
 
 제주특별자치도는 3일 섭지코지 일원을 세계지질공원 대표명소로 추가 지정·고시했다고 밝혔다.

@@ -7,7 +7,8 @@ kind: 해설
 title: 서구권 관광객, 1~9월 제주서 1413억 원 썼다…35% 증가
 source_name: ''
 source_url: ''
-summary: 올해 1~9월 제주를 찾은 서구권 관광객은 약 11만 명으로 11.6% 늘었다. 이들의 카드 소비액은 1413억 원으로 35% 가까이 증가했다. 북미·유럽·오세아니아 관광객은 편의점과 카페를 즐겨 찾았다.
+summary: 올해 1~9월 제주를 찾은 서구권 관광객은 약 11만 명으로 11.6% 늘었다. 이들의 카드 소비액은 1413억 원으로 35% 가까이
+  증가했다. 북미·유럽·오세아니아 관광객은 편의점과 카페를 즐겨 찾았다.
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=508947
 - https://www.yna.co.kr/view/AKR20261203137500056
@@ -18,9 +19,10 @@ sources:
 - https://www.newsis.com/view/NISX20261123_0003878846
 - https://www.sedaily.com/article/20119622
 - https://www.headlinejeju.co.kr/news/articleView.html?idxno=602313
-status: approved
+status: published
+published_id: c-8bb2c90a76343bb019be63de1795a4e61f93218e
+published_on: '2026-12-04'
 ---
-
 북미·유럽·오세아니아에서 온 관광객이 제주의 새 소비층으로 떠올랐다. 올해 1~9월 이들이 제주에서 카드로 쓴 돈은 1413억 원이다.
 
 제주관광공사는 3일 외국인 카드 소비 데이터를 분석한 '소비 데이터로 읽는 제주' 보고서를 공개했다. 보고서는 제주관광 빅데이터 플랫폼에 올렸다. 분석에는 BC카드 외국인 결제 자료를 썼다.

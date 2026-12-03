@@ -7,7 +7,8 @@ kind: 해설
 title: 괌정부관광청, 'GTA 칼 존슨' 앞세워 괌 명소 SNS 홍보
 source_name: ''
 source_url: ''
-summary: 괌정부관광청 한국사무소가 게임 'GTA' 주인공 칼 존슨을 SNS 홍보에 내세웠다. 겨울에는 대한항공, 국내 여행사 10곳과 공동 프로모션도 벌인다. H.I.S.와 일본 수요 확대 협약을 맺고 38만 명이 찾은 대만 박람회에도 나섰다.
+summary: 괌정부관광청 한국사무소가 게임 'GTA' 주인공 칼 존슨을 SNS 홍보에 내세웠다. 겨울에는 대한항공, 국내 여행사 10곳과 공동
+  프로모션도 벌인다. H.I.S.와 일본 수요 확대 협약을 맺고 38만 명이 찾은 대만 박람회에도 나섰다.
 sources:
 - https://www.ngetnews.com/news/articleView.html?idxno=556567
 - https://www.tournews21.com/news/articleView.html?idxno=149371
@@ -19,9 +20,10 @@ sources:
 - https://en.traicy.com/posts/2026112442638/
 - https://www.guampdn.com/news/gvb-showcases-guam-at-asia-s-largest-travel-fair-attracting-more-than-380k-visitors/article_59be74a3-af25-4a59-bb9f-e50274e8e879.html
 - https://eturbonews.com/black-friday-giveaway-for-guam-international-dance-festival-ticket-buyers/
-status: approved
+status: published
+published_id: c-a96453371b49a08dc7667481560a654b5b7c1f36
+published_on: '2026-12-04'
 ---
-
 괌 명소 홍보에 인기 게임 캐릭터가 나왔다. 괌정부관광청이 게임 'GTA'의 주인공을 앞세워 SNS 마케팅에 나섰다.
 
 괌정부관광청 한국사무소는 최근 사회관계망서비스(SNS)에 게임 캐릭터를 활용한 홍보물을 올렸다. 주인공은 게임 '그랜드 테프트 오토'(GTA)의 '칼 존슨'(CJ)이다. 칼 존슨이 괌의 명소에 등장하는 방식이다.

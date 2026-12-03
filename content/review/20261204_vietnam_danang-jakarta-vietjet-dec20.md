@@ -7,7 +7,8 @@ kind: 해설
 title: 다낭~자카르타 직항 20일 취항…다낭, 인도네시아 시장 연결
 source_name: ''
 source_url: ''
-summary: 다낭시가 3일 자카르타에서 다낭~자카르타 직항 노선을 발표했다. 비엣젯항공이 12월 20일부터 운항하고 같은 날 오사카 노선도 연다. 다낭의 정기 국제선은 지난달 싱가포르 노선이 더해져 20개가 됐다.
+summary: 다낭시가 3일 자카르타에서 다낭~자카르타 직항 노선을 발표했다. 비엣젯항공이 12월 20일부터 운항하고 같은 날 오사카 노선도 연다.
+  다낭의 정기 국제선은 지난달 싱가포르 노선이 더해져 20개가 됐다.
 sources:
 - https://www.vietnam.vn/ko/da-nang-cong-bo-duong-bay-thang-jakarta-tang-ket-noi-voi-thi-truong-indonesia
 - https://www.vietnam.vn/ko/vietjet-se-khai-thac-duong-bay-da-nang-osaka-va-jakarta-vao-giua-thang-12
@@ -16,9 +17,10 @@ sources:
 - https://www.vietnam.vn/ko/da-nang-xuc-tien-mo-rong-hop-tac-du-lich-tai-tho-nhi-ky-de-xuat-mo-duong-bay-thang-istanbul-da-nang
 - https://www.vietnam.vn/ko/da-nang-xuc-tien-duong-bay-thang-tu-istanbul-mo-rong-cua-ngo-au-a
 - https://www.vietnam.vn/ko/de-xuat-mo-duong-bay-thang-istanbul-tho-nhi-ky-da-nang
-status: approved
+status: published
+published_id: c-8fa7ed55642975788ea462598d1664b0ee5f893a
+published_on: '2026-12-04'
 ---
-
 베트남 다낭과 인도네시아 자카르타를 잇는 직항 노선이 이달 20일 열린다. 다낭은 국제선을 잇달아 늘리며 새 시장을 넓히고 있다.
 
 다낭시 문화체육관광국은 3일 자카르타에서 다낭~자카르타 직항 노선을 발표했다. 운항은 비엣젯항공이 맡는다. 첫 운항은 12월 20일이다.

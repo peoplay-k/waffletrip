@@ -7,7 +7,8 @@ kind: 해설
 title: 남해군, 평산리에 2505억 관광단지…여수~남해 해저터널 대비
 source_name: ''
 source_url: ''
-summary: 남해군이 3일 남면 평산리 8만1772㎡를 소규모 관광단지로 지정했다. 2029년까지 2505억 원이 투입되는 체류형 관광단지다. 2031년 해저터널이 열리면 여수와 남해는 10분 거리가 된다.
+summary: 남해군이 3일 남면 평산리 8만1772㎡를 소규모 관광단지로 지정했다. 2029년까지 2505억 원이 투입되는 체류형 관광단지다.
+  2031년 해저터널이 열리면 여수와 남해는 10분 거리가 된다.
 sources:
 - https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261203.99099001082&kid=
 - https://www.yna.co.kr/view/RPR20261203007700353
@@ -20,9 +21,10 @@ sources:
 - https://www.mediagn.co.kr/news/articleView.html?idxno=31291
 - http://www.gnmaeil.com/news/articleView.html?idxno=597555
 - https://www.yna.co.kr/view/AKR20261124161400052
-status: approved
+status: published
+published_id: c-a916dfb4dd8b0037b3771c4e98c319c050b15d9e
+published_on: '2026-12-04'
 ---
-
 경남 남해군 남면 평산리에 체류형 관광단지가 들어선다. 2029년까지 2505억 원을 들이는 사업이다.
 
 남해군은 3일 남면 평산리 일원을 소규모 관광단지로 지정했다고 밝혔다. 면적은 8만1772㎡다. 2029년 완공이 목표다. 사업은 민간사업자가 주도한다.

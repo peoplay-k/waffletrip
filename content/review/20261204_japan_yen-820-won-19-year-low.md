@@ -7,7 +7,8 @@ kind: 해설
 title: 원·엔 환율 100엔당 820원대, 19년 만에 최저…엔화예금 불어나
 source_name: ''
 source_url: ''
-summary: 원·엔 환율이 100엔당 820원대로 떨어져 19년 만에 가장 낮다. 100만 원이 들던 10만 엔 환전 비용은 82만 원대로 줄었다. 5대 은행 엔화 예금 잔액은 1조1829억 엔까지 불었다.
+summary: 원·엔 환율이 100엔당 820원대로 떨어져 19년 만에 가장 낮다. 100만 원이 들던 10만 엔 환전 비용은 82만 원대로 줄었다.
+  5대 은행 엔화 예금 잔액은 1조1829억 엔까지 불었다.
 sources:
 - https://www.hankyung.com/article/2026120371987
 - https://www.mk.co.kr/news/economy/12224716
@@ -18,9 +19,10 @@ sources:
 - https://www.hankyung.com/article/202611094700i
 - https://marketin.edaily.co.kr/News/ReadE?newsId=03362006645642440
 - https://www.sedaily.com/article/20121078
-status: approved
+status: published
+published_id: c-2da4d12fde29ce1557116e4f2f41df03bf60faf1
+published_on: '2026-12-04'
 ---
-
 원·엔 환율이 100엔당 820원대로 내려앉았다. 19년 만의 최저치로, 일본 여행이 늘고 엔화 예금이 불고 있다.
 
 원·엔 환율은 100엔당 820원대에서 움직이고 있다. 19년 만에 가장 낮은 수준이다. 10만 엔을 바꾸는 데 드는 돈은 82만 원대다. 100만 원이 들던 금액이다.
