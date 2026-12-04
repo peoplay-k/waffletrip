@@ -18,9 +18,10 @@ sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72526
 - https://www.newsis.com/view/NISX20261130_0003888741
 - https://www.newsis.com/view/NISX20261202_0003892636
-status: approved
+status: published
+published_id: c-ee8065c025b22ff212892c85020d819977622934
+published_on: '2026-12-05'
 ---
-
 대한항공이 통합 항공사 출범을 앞두고 정기 임원인사를 냈다.
 승진 인사는 모두 25명이다.
 아시아나항공을 이끌던 송보영 대표가 대한항공 사장에 오른다.

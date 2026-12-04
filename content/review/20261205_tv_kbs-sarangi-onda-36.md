@@ -8,13 +8,15 @@ kind: 해설
 title: KBS2 '사랑이 온다' 36회, 친부모에게 가겠다는 한결…막아선 규림
 source_name: ''
 source_url: ''
-summary: KBS2 주말드라마 '사랑이 온다'가 5일 밤 8시 36회를 방송한다. 한결은 친부모에게 가겠다며 고집을 부리고 규림은 이를 막아선다. 무진은 현범을 직접 만나러 간다.
+summary: KBS2 주말드라마 '사랑이 온다'가 5일 밤 8시 36회를 방송한다. 한결은 친부모에게 가겠다며 고집을 부리고 규림은 이를 막아선다.
+  무진은 현범을 직접 만나러 간다.
 sources:
 - https://program.kbs.co.kr/2tv/drama/loveonthemenu
 - https://www.youtube.com/watch?v=DZzzzcqW2ac
-status: approved
+status: published
+published_id: c-780375b2fe9924347279e5394607a501623b363b
+published_on: '2026-12-05'
 ---
-
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 사랑이 온다 | 회차 · 36회
 > 방송 · 2026년 12월 5일(토) 밤 8시

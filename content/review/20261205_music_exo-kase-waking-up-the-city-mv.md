@@ -8,15 +8,17 @@ kind: 해설
 title: 엑소-카이세훈 'Waking Up The City' 뮤직비디오 공개
 source_name: ''
 source_url: ''
-summary: 엑소-카이세훈의 'Waking Up The City' 뮤직비디오가 SMTOWN 채널에 올라왔다. 첫 번째 미니앨범의 이름과 같은 곡이다. 두 사람은 내년 1월 서울에서 팬콘 투어를 시작한다.
+summary: 엑소-카이세훈의 'Waking Up The City' 뮤직비디오가 SMTOWN 채널에 올라왔다. 첫 번째 미니앨범의 이름과 같은 곡이다.
+  두 사람은 내년 1월 서울에서 팬콘 투어를 시작한다.
 sources:
 - https://www.youtube.com/watch?v=wWvcqdz_jgE
 - https://www.joynews24.com/view/2024863
 - https://www.xportsnews.com/article/2219151
 - https://www.joynews24.com/view/2027272
-status: approved
+status: published
+published_id: c-89c5403252e711fdeefef43a1ddba4a5689c3e86
+published_on: '2026-12-05'
 ---
-
 엑소의 새 유닛 엑소-카이세훈(EXO-KASE)의 'Waking Up The City' 뮤직비디오가 SM엔터테인먼트 공식 유튜브 채널 SMTOWN에 올라왔다.
 조회수는 9,820,333회를 기록했다.
 

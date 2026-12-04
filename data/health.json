@@ -573,15 +573,15 @@
     },
     {
       "date": "2026-12-05",
-      "collected": 4196,
-      "published": 188,
-      "ours": 9,
+      "collected": 4175,
+      "published": 217,
+      "ours": 15,
       "failed_sources": [
-        "guam_post",
-        "hawaii_magazine",
+        "guam_pdn",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
+        "saipan_tribune",
         "thailand_bangkokpost_travel"
       ]
     }

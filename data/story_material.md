@@ -59,17 +59,19 @@
   - 뉴스투데이: [뉴스투데이=박혜성 기자] 에어프레미아가 크리스마스 시즌을 맞아 미주와 아시아 전 노선 할인 프로모션을 진행한다. 이코노미 클래스 기준 하와이 왕복 항공권을 83만원대, 일본 도쿄 왕복 항공권을 27만원대부터 구매할 수 있다.
     https://www.news2day.co.kr/article/20261204500348
 
-### “제주 2만원, 하와이 80만원대”…크리스마스 앞두고 항공권 할인 ‘빅매치’
-- 매체 1곳 · 세계일보
-  - 세계일보: 
-    https://m.segye.com/ampView/20261204511057
-
 ### The six flight routes Ryanair has AXED this winter including ‘Hawaii of Europe’
 - 매체 2곳 · The Sun · Time Out United Kingdom  ← 여러 곳이 썼다
   - The Sun: 
     https://www.thesun.co.uk/travel/41251126/ryanair-axes-uk-airport-routes/
   - Time Out United Kingdom: Routes to some of Europe’s biggest holiday destinations have been cancelled.
     https://www.timeout.com/uk/news/ryanair-axing-nine-flights-uk-winter-2026-27-120426
+
+### First Alert Forecast: Stronger winds with more showers expected over the weekend
+- 매체 1곳 · Hawaii News Now  ← 여러 곳이 썼다
+  - Hawaii News Now: Breezy winds will persist through Friday and strengthen over the weekend into early next week.
+    https://www.hawaiinewsnow.com/2026/12/03/first-alert-forecast-stronger-winds-with-more-showers-expected-over-weekend/
+  - Hawaii News Now: A new and strengthening high pressure system is moving into place to our north and will strengthen the trade winds over the weekend and through most of next wee
+    https://www.hawaiinewsnow.com/2026/12/03/first-alert-forecast-same-more/
 
 ## 베트남
 
@@ -121,17 +123,17 @@
   - vietnam.vn: 12월 3일 오후, 다낭에서 다낭시와 루앙프라방(라오스) 지방의 지도자들이 관광 개발 및 문화유산 보존을 포함한 각 지역의 강점을 활용한 협력 방향에 대해 의견을 교환했습니다.
     https://www.vietnam.vn/ko/da-nang-luang-prabang-lao-hop-tac-bao-ton-di-san-van-hoa
 
-### [2인이상 확정][비엔티엔/방비엥] 아로마 마사지 라오스 공항라운지 특식 5일
-- 매체 1곳 · 판다랭크
-  - 판다랭크: [2인이상 확정][비엔티엔/방비엥] 아로마 마사지 라오스 공항라운지 특식 5일 - 라오스 패키지 5일 코스 추천ㅣ블루라군, 왓 시사켓, 탓 루앙: 따뜻한 힐링 여행지 찾으시는 분들 계신가요? 요즘 부담 없이 떠나기 좋은 곳으로 라오스가 은근히 인기가 많더라고요ㅎㅎ 이번에 2인 이상이면 
-    https://pandarank.net/s/khUo2XFi
-
 ### 괴산군, 라오스 계절근로자 도입 협약 2년 연장… 농촌 인력난 대응
 - 매체 1곳 · 더퍼블릭
   - 더퍼블릭: 더퍼블릭=오홍지 기자] 괴산군(군수 송인헌)이 농촌 인력난 해소와 외국인 계절근로자 보호를 위해 라오스 정부와 체결한 인력 도입 업무협약을 2년 연장했다. 1일 군에 따르면 송인헌 군수와 라오스 관계자 등 15명은 이날 라오스 라오 플라자 호텔에서 외국인 계절근로자 도입 및 관리를 위한
     https://www.thepublic.kr/news/articleView.html?idxno=329279
 
 ## 제주
+
+### 위성곤 지사, 제주 미식관광 종합계획 수립 지시… 골목상권 소비 확대 겨냥
+- 매체 1곳 · 파이낸셜뉴스
+  - 파이낸셜뉴스: 제주특별자치도가 관광객의 체류기간을 늘리고 여행 소비를 지역 식당과 전통시장, 골목상권으로 연결하기 위한 미식관광 종합계획 수립에 나선다.
+    https://www.fnnews.com/news/202612050651371435
 
 ### [오늘의 날씨] 주말 전국 많은 비…강원·충남·제주 120㎜ 이상
 - 매체 1곳 · 한국면세뉴스
@@ -153,11 +155,6 @@
   - 연합뉴스: (제주=연합뉴스) 김호천 기자 = 제주도와 제주도관광협회는 중문관광단지 숙박 관광객을 위한 제주시티투어 야간코스인 '서귀포 별빛 산책' 프로그램. ..
     https://www.yna.co.kr/amp/view/AKR20261204135200056
 
-### 672번 버스 타면 제주 호텔이 672원… 트립닷컴, 대한민국광고대상 수상
-- 매체 1곳 · 뉴스탭
-  - 뉴스탭: 글로벌 원스톱 여행 플랫폼 트립닷컴(Trip.com)이 ‘2026 대한민국광고대상’에서 OOH(옥외광고) 부문 대상과 디지털 필름 부문 은상을 수상하며 마케팅 경
-    https://www.newstap.co.kr/news/articleView.html?idxno=339032
-
 ## 일본
 
 ### 일본 OTA, ‘타이드스퀘어’ 주식 인수
@@ -177,15 +174,15 @@
   - 여행신문: 여행사 부문부산 출발 한·중·일 크루즈 전세선하나투어가 2027년 5월 7일 부산에서 출발하는 한·중·일 크루즈 전세선 상품을 출시했다. 5박 6일 동안 일본 후쿠오카와 중국 상하이에 기항하며, 파크골프와 규슈 올레, 상하이 도심 워킹 등 테마 일정도 마련했다.
     https://www.traveltimes.co.kr/news/articleView.html?idxno=500875
 
+### “일본식 이름 쓰세요” 거부했더니 숙박도 거절…재일한국인 차별한 日 호텔 결국
+- 매체 1곳 · 서울경제
+  - 서울경제: 일본의 한 호텔이 재일한국인 여성에게 여권 제시와 일본식 이름 사용을 요구하고 이를 거부하자 숙박을 허용하지 않은 데 대해 일본 법원이 국적을 이유로 한 차별에 해당한다고 판단했다. 호텔 측은 결국 차별행위를 인정하고 사과하는 한편 여성에게 해결금을 지급하기로 했다.
+    https://www.sedaily.com/article/20123073
+
 ### 해외여행비 290만원에 '깜짝'…일본인들 "그래도 한국은 가야지"
 - 매체 1곳 · 아시아경제
   - 아시아경제: 엔화 가치 하락과 물가 상승으로 일본인의 연말연시 해외여행 부담이 커진 가운데 한국을 찾는 일본인 관광객은 .
     https://www.asiae.co.kr/article/2026120419205772634
-
-### 일본 센다이 여행, 제주항공 12만원대 직항… 온천과 일본 3대 절경을 한 번에
-- 매체 1곳 · 여행레저신문
-  - 여행레저신문: 일본 센다이 여행이 한층 편리해진다. 제주항공은 2027년 1월 8일부터 인천~센다이 직항편을 주 3회 운항한다.
-    https://thetravelnews.co.kr/2026/12/sendai-travel-jeju-air-direct-flight/
 
 ## 태국
 
@@ -360,18 +357,18 @@
   - 뉴시스: [사천=뉴시스] 차용현 기자 = 경남 사천시가 역점적으로 추진해 온 사천우주항공선이 정부의 제5차 국가철도망 구축계획안에 반영됐다. 박동식 사천시장은 4일 오전 시청 브리핑룸에서 기자회견을 열고 이날 열린 제5차 국가철도망 구축계획 공청회에서 사천우주항공선이 계획안에 반영됐다고 밝혔다.
     https://www.newsis.com/view/NISX20261204_0003895556
 
-## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 36건)
+## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 34건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
 
-- [2026-12-04·여행업계] 여행업계가 챙겨야 할 2027년 관광예산…새로 생긴 지원, 늘어난 혜택은?
+- ✅ [2026-12-04·여행업계] 여행업계가 챙겨야 할 2027년 관광예산…새로 생긴 지원, 늘어난 혜택은?
   2027년도 관광 부문 예산이 올해보다 18.7% 증가한 1조7,570억 원으로 최종 확정됐다. 지방공항 중심의 관광권 조성과 지방 대도시 호텔 건립 등 지역관광 인프라 확충에 대규모 예산이 투입된다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500869
 - [2026-12-04·하와이] 와이키키 너머 또 다른 하와이…재방문객 저격하겠다는 호텔
   알라모아나 호텔 바이 만트라(Ala Moana Hotel by Mantra)가 한국 시장 공략에 나선다. 항공 공급 재편과 여행 경비 상승 등 어려운 시장 환경
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500849
-- [2026-12-04·여행업계] [인사] 대한항공, 송보영 사장 등 25명 승진
+- ✅ [2026-12-04·여행업계] [인사] 대한항공, 송보영 사장 등 25명 승진
   대한항공이 12월17일 통합 대한항공 출범에 맞춰 정기 임원인사를 단행했다. 송보영 아시아나항공 대표이사 부사장이 대한항공 사장으로 승진한다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500876
 - [2026-12-04·일본] 설 연휴 공략 나선 여행사들, 일본·동남아 예약 비중은? [주간 여행산업 동향]
@@ -627,6 +624,13 @@
   - 연합뉴스: ▲ YG엔터테인먼트는 제28회 한국장애인인권상 시상식에서 한국장애인인권상(민간기업 부문)을 받았다고 3일 밝혔다. YG는 공연 접근성 향상을 위.
     https://www.yna.co.kr/view/AKR20261203145100005
 
+### [movie] 아기상어 크리스마스 영화, 시사회 전석 매진…12월 5일 CGV 개봉
+- 매체 2곳 · 뉴스에이 · 키즈맘  ← 여러 곳이 썼다
+  - 키즈맘: 아기상어와 도둑아기상어가 바닷속에서 올해의 산타 자리를 놓고 겨룬다. 더핑크퐁컴퍼니는 영화 ‘아기상어 크리스마스 스페셜: 산타 선발 대회’를 오는 12월 5일 전
+    https://www.kizmom.com/news/articleView.html?idxno=114390
+  - 뉴스에이: [뉴스에이 = 이미향 기자] 글로벌 패밀리 엔터테인먼트 기업 더핑크퐁컴퍼니(대표 김민석)가 영화 ‘아기상어 크리스마스 스페셜: 산타 선발 대회’ CGV 프리미어
+    https://www.newsa.co.kr/news/articleView.html?idxno=404109
+
 ### [startrip] 닥터 둠 "원대한 계획 있다"…20분 공개된 '어벤져스: 둠스데이'
 - 매체 1곳 · 연합뉴스
   - 연합뉴스: (서울=연합뉴스) 박원희 기자 = 어벤져스 일원들과 함께 악당 타노스로부터 우주를 구해낸 스티브 로저스(크리스 에번스 분)는 연인 페기 카터(헤. ..
@@ -640,13 +644,8 @@
   - bnt뉴스: 
     https://www.bntnews.co.kr/article/view/bnt202612050003
 
-### [music] 코르티스 ‘REDRED’, 보이그룹 유일 유튜브 ‘최고 인기곡’ 선정…연간 차트 점령
-- 매체 1곳 · ㅍㅍㅅㅅ PPSS
-  - ㅍㅍㅅㅅ PPSS: 코르티스가 미니 2집 타이틀곡 ‘REDRED’로 한국 유튜브 연간 ‘최고 인기곡’ 차트에서 보이그룹 중 유일하게 이름을 올렸다. 2일 유튜브가 공개한 ‘2026 문
-    https://www.ppss.kr/news/articleView.html?idxno=324419
-
 ---
-거리 127건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 126건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -656,51 +655,52 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## EXO-KASE 엑소-카이세훈 'Waking Up The City' MV
-- 채널 SMTOWN · 조회수 9,820,333회 · 3일 전
+- 채널 SMTOWN · 조회수 9,824,999회 · 3일 전
 - `@youtube wWvcqdz_jgE` · https://www.youtube.com/watch?v=wWvcqdz_jgE
 
 ## PLAVE X RIIZE 'Lowkey' MV
-- 채널 SMTOWN · 조회수 2,090,432회 · 4일 전
+- 채널 SMTOWN · 조회수 2,094,059회 · 4일 전
 - `@youtube e5CWgZVzsvQ` · https://www.youtube.com/watch?v=e5CWgZVzsvQ
 
 ## TAEYEON 태연 'Unspecial' MV
-- 채널 SMTOWN · 조회수 2,029,902회 · 4일 전
+- 채널 SMTOWN · 조회수 2,034,556회 · 4일 전
 - `@youtube facbcD1b2B4` · https://www.youtube.com/watch?v=facbcD1b2B4
 
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 889,818회 · 4일 전
+- 채널 tvN DRAMA · 조회수 890,065회 · 4일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
 ## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
-- 채널 tvN DRAMA · 조회수 699,694회 · 6일 전
+- 채널 tvN DRAMA · 조회수 699,712회 · 6일 전
 - `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
+  티빙에서 스트리밍 : https://tving.onelink.me/xHqC/30a78d6f 밀정이 된 경성 최고의 소매치기와 조선총독부의 엘리트 통역관이 적의 심장부에서 마주하며 벌어지는 100일간의 첩보 로맨스 tvN 20주년 특별기획 〈100일의 거짓말〉 11/29 [일] 밤 9:10 최종화 | tvN #100일의거짓말 #100DaysofDeception #tvN #20주년특별기획 #김유정 #박진영 #김현주 #이무생 #진선규 #즐거움엔20tvN #스트리밍은TVING #티빙에서스트리밍
 
 ## KIIRAS - OVER U | Dance Society | Performance | 4K
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 396,887회 · 6일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 398,611회 · 6일 전
 - `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
 
 ## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 318,501회 · 5일 전
+- 채널 KBS Drama · 조회수 318,962회 · 5일 전
 - `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
 
 ## [가족관계증명서 94회 예고] ＂얼마나 잘 살고 있는지＂, MBC 261204 방송
-- 채널 MBCdrama · 조회수 201,548회 · 2일 전
+- 채널 MBCdrama · 조회수 202,494회 · 2일 전
 - `@youtube -I8Tta3btDQ` · https://www.youtube.com/watch?v=-I8Tta3btDQ
 
 ## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
-- 채널 MBCdrama · 조회수 190,463회 · 4일 전
+- 채널 MBCdrama · 조회수 190,864회 · 4일 전
 - `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
 
 ## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 188,648회 · 6일 전
+- 채널 KBS Drama · 조회수 188,688회 · 6일 전
 - `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
 
 ## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 173,367회 · 6일 전
+- 채널 KBS Drama · 조회수 173,422회 · 6일 전
 - `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
 
 ## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 170,823회 · 4일 전
+- 채널 KBS Drama · 조회수 170,760회 · 4일 전
 - `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
 
 ## [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
@@ -708,11 +708,11 @@
 - `@youtube 7kmowznm0R8` · https://www.youtube.com/watch?v=7kmowznm0R8
 
 ## [라이어 10회 예고] ＂민준호 안 죽였어요＂, MBC 261128 방송
-- 채널 MBCdrama · 조회수 150,002회 · 7일 전
+- 채널 MBCdrama · 조회수 150,008회 · 7일 전
 - `@youtube xEHJFQZexI0` · https://www.youtube.com/watch?v=xEHJFQZexI0
 
 ## [MV] One Half(이분의일) _ DDAOMDDAOM(따옴따옴)
-- 채널 1theK (원더케이) · 조회수 145,412회 · 3일 전
+- 채널 1theK (원더케이) · 조회수 145,748회 · 3일 전
 - `@youtube qSufWayh8dQ` · https://www.youtube.com/watch?v=qSufWayh8dQ
 
 
@@ -858,6 +858,24 @@ EBS ‘스페이스 공감’ 실리카겔, ‘순환’으로 빚어낸 11년 �
 한편, 대한민국 에너지 산업의 미래를 이끌 혁신 스타트업을 발굴하는 SBS ‘스파크업’은 오는 5일 토요일 오후 4시 55분에 SBS에서 첫 방송된다.
 Copyright © SBS & SBSi. All rights reserved.
 무단 전재, 재배포 및 AI학습 이용 금지
+
+## MBC 다큐프라임 — 12/06 07:40 방송
+- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37020
+- 보도자료 제목: [다큐프라임] ‘대학이 살아야 지역이 산다’
+
+* 방송 : 12월 6일(일) 오전 7시 40분
+- 대학과 지역이 함께 해법 찾기에 나서다
+지방대학의 위기는 어제오늘의 문제가 아니다. 학생이 줄어든 대학은 학과를 줄이거나 문을 닫고, 졸업한 청년들마저 일자리를 찾아 수도권으로 떠난다. 그리고 청년이 떠난 지역에서는 상권이 무너지고 도심이 슬럼화되는 문제까지 겪고 있다. 지방대의 어려움이 지역의 문제로까지 번지고 있는 것이다. 이런 현실을 바꿔 보고자 지역과 손잡고 해법 찾기에 나선 대학이 있다. 바로 2025년 3월 국립안동대학교와 경북도립대학교가 통합해 출범한 전국 최초의 국공립 통합대학, 국립경국대학교다. ‘공공형 대학’을 내건 이곳에서는 대학의 담장을 넘어 농가와 마을, 지역 기업으로 이어지는 여러 실험이 한창이다.
+떠나는 청년을 붙잡고, 지역에 다시 활력을 불어넣을 수 있을까? 트로트 황태자 장민호와 MBC 안주희 아나운서가 안동과 예천을 직접 찾았다.
+- 대학이 지역의 문제를 함께 푼다! 밭으로 출동한 ‘식물 주치의’
+장민호와 안주희 아나운서는 밭 한가운데 모여 농작물을 살피는 수상한 청년들을 만난다. 밭에서 일하러 나왔다고 하기엔 너무나 깨끗한 차림인 그들의 정체는 국립경국대 식물종합병원 학생들이다. 2012년 문을 연 식물종합병원은 병충해로 속앓이하는 농가가 있으면 직접 달려가 문제를 진단하고 치료법까지 알려 준다. 덕분에 경북 지역 농민들은 큰 피해를 입기 전에 병충해를 막을 수 있게 됐다. 농민들은 대학이라는 든든한 파트너를 통해 경험만으로는 풀 수 없던 문제들을 해결해 나가고, 학생들은 현장에서 농민들의 지혜를 배우며 함께 성장하고 있다.
+- 대학생, 고등학생, 어르신이 한 팀! 예천캠퍼스의 3세대 봉사단
+어르신들이 대부분인 예천군 보문면의 한 마을이 이른 아침부터 북적인다. 어르신들을 돕기 위한 봉사단이 마을을 찾았기 때문이다. 그런데 단원들의 면면이 눈길을 끈다. 60대를 훌쩍 넘긴 어르신부터 10대 고등학생까지, 대학생을 중심으로 세 세대가 한 팀을 이룬 봉사단이다. 국립경국대학교 소방방재학과·응급구조학과 학생들은 전공을 살려 홀로 사는 어르신 댁의 낡은 멀티탭을 바꾸고 위험한 전선을 정리한다. 봉사 활동과 예천캠퍼스 평생교육원 강좌로 자주 얼굴을 마주하면서, 서로 다른 세대 사이의 거리도 조금씩 좁혀지고 있다.
+- 청년의 고민에 지역이 답하다
+민속학과 대학원생 손종민 씨는 서울에서 나고 자랐지만, 졸업 후 안동에 뿌리를 내릴 결심을 하고 있다. 낯선 도시였던 안동에서 미래를 그리게 되기까지, 그의 곁에는 든든한 길잡이들이 있었다. 먼저 대학의 창업 아카데미에서 만난 안동 토박이 청년 창업가 유경원 씨다. 두 사람은 지금 새로운 창업을 함께 구상하고 있다. 그리고 또 한 사람, 생각이 막힐 때마다 찾아가는 멘토 박찬관 대표다. 아버지의 뒤를 이어 안동소주를 빚어 온 박 대표는 두 청년에게 자신의 경험을 나누고, 창업의 길을 꾸준히 안내하고 있다. 덕분에 손종민 씨는 앞으로의 안동 생활을 두려워하지 않고 차근차근 준비해 나가고 있다. 청년이 지역에 잘 뿌리내릴 수 있도록 지역 선배들이 이끌어 주고 있는 것이다.
+- 아직은 미완인 공공형 대학의 실험, 그 가능성을 보다
+출범한 지 이제 2년이 채 되지 않은 국립경국대. 지역과 함께 시작한 실험은 아직 진행 중이고, 모든 답을 내놓기에는 이르다. 하지만 대학과 지역이 손을 맞잡을 때 어떤 변화가 시작되는지는 지역 곳곳에서 확인할 수 있다. 경북에서 시작된 이 작은 실험이 전국 지방대가 마주한 위기의 새로운 해법이 될 수 있을지, 그 가능성을 함께 지켜본다.
+대학의 담장을 넘어 지역의 경제와 문화로 이어지는 공공형 대학! 경북 안동과 예천에서 시작된 대학과 지역의 공생 실험. 오는 6일 일요일 오전 7시 40분 MBC 다큐프라임 특집 ‘대학이 살아야 지역이 산다’를 주목해 보자.
 
 ## MBC 엔하이픈 특집 쇼 : 미드나잇 러브 송 — 12/06 23:35 방송
 - 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37012

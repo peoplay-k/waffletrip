@@ -8,7 +8,8 @@ kind: 해설
 title: 코르티스 'REDRED', 유튜브 연간 '최고 인기곡'…보이그룹 유일
 source_name: ''
 source_url: ''
-summary: 코르티스의 'REDRED'가 한국 유튜브 연간 '최고 인기곡'에 올랐다. 보이그룹 가운데 유일하다. '2026 MAMA' 송 오브 더 이어를 받은 곡이다.
+summary: 코르티스의 'REDRED'가 한국 유튜브 연간 '최고 인기곡'에 올랐다. 보이그룹 가운데 유일하다. '2026 MAMA' 송 오브
+  더 이어를 받은 곡이다.
 sources:
 - https://www.ppss.kr/news/articleView.html?idxno=324419
 - https://www.maxmovie.com/news/articleView.html?idxno=503272
@@ -18,9 +19,10 @@ sources:
 - https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553746992
 - https://enews.imbc.com/News/RetrieveNewsInfo/525565
 - https://www.starnewskorea.com/music/2026/11/25/2026112510420136157
-status: approved
+status: published
+published_id: c-594d0db13889168aa7d27403d6a4401e45ff6e9a
+published_on: '2026-12-05'
 ---
-
 코르티스의 'REDRED'가 한국 유튜브 연간 '최고 인기곡' 차트에 이름을 올렸다.
 보이그룹 가운데서는 유일하다.
 연간 차트 순위는 2위다.

@@ -8,7 +8,8 @@ kind: 해설
 title: KBS2 대하드라마 '문무' 7회 '전쟁의 신'…다시 나타난 연개소문
 source_name: ''
 source_url: ''
-summary: KBS2 대하드라마 '문무'가 5일 밤 9시 20분 7회 '전쟁의 신'을 방송한다. 모습을 감췄던 연개소문이 다시 나타난다. 당나라 이세민의 계략에 연개소문은 철갑을 벗긴 기병으로 맞선다.
+summary: KBS2 대하드라마 '문무'가 5일 밤 9시 20분 7회 '전쟁의 신'을 방송한다. 모습을 감췄던 연개소문이 다시 나타난다. 당나라
+  이세민의 계략에 연개소문은 철갑을 벗긴 기병으로 맞선다.
 sources:
 - https://program.kbs.co.kr/2tv/drama/munmu
 - https://www.youtube.com/watch?v=iP3JTXVkr_I
@@ -19,9 +20,10 @@ sources:
 - https://www.starnewskorea.com/broadcast-drama/2026/10/27/2026102708370379992
 - https://www.topstarnews.net/news/articleView.html?idxno=16268693
 - https://enews.imbc.com/News/RetrieveNewsInfo/524835
-status: approved
+status: published
+published_id: c-164236894297b4d19c3338b0422eb2c4a29b21ab
+published_on: '2026-12-05'
 ---
-
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 문무 | 회차 · 7회
 > 방송 · 2026년 12월 5일(토) 밤 9시 20분

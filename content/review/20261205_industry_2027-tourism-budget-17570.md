@@ -7,7 +7,8 @@ kind: 해설
 title: 2027년 관광 예산 1조7570억 원 확정…지방 호텔·메가 관광권 신설
 source_name: ''
 source_url: ''
-summary: 2027년 관광 부문 예산이 '1조7570억 원'으로 확정됐다. 올해보다 18.7% 늘었다. 메가 관광권 조성과 지방 대도시 호텔 건립 지원이 새로 생긴다.
+summary: 2027년 관광 부문 예산이 '1조7570억 원'으로 확정됐다. 올해보다 18.7% 늘었다. 메가 관광권 조성과 지방 대도시 호텔
+  건립 지원이 새로 생긴다.
 sources:
 - https://www.sedaily.com/article/20122239
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500869
@@ -19,9 +20,10 @@ sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500673
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72513
 - https://www.yna.co.kr/view/AKR20261029030800030
-status: approved
+status: published
+published_id: c-7a06e2a6d1903c57972c14be15f8d15f831b90c6
+published_on: '2026-12-05'
 ---
-
 내년 관광 부문 예산이 1조7570억 원으로 확정됐다.
 올해보다 2766억 원, 18.7% 늘었다.
 지방공항 중심의 관광권 조성과 지방 대도시 호텔 건립에 큰돈이 들어간다.
