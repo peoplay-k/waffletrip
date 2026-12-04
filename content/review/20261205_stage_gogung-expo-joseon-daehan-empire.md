@@ -5,16 +5,18 @@ category: stage
 region: ''
 section: news
 kind: 보도자료
-title: "국립고궁박물관, 조선·대한제국 '만국박람회' 특별전 5일 개막"
+title: 국립고궁박물관, 조선·대한제국 '만국박람회' 특별전 5일 개막
 source_name: ''
 source_url: ''
-summary: 국립고궁박물관이 5일부터 특별전을 연다. 1893년 시카고와 1900년 파리 만국박람회 유물 180여 건을 공개한다. 전시는 2027년 2월 21일까지 이어진다.
+summary: 국립고궁박물관이 5일부터 특별전을 연다. 1893년 시카고와 1900년 파리 만국박람회 유물 180여 건을 공개한다. 전시는 2027년
+  2월 21일까지 이어진다.
 sources:
-  - https://www.nsenior.co.kr/news/article.html?no=139427
-  - https://www.ajunews.com/view/20261204201227497
-status: approved
+- https://www.nsenior.co.kr/news/article.html?no=139427
+- https://www.ajunews.com/view/20261204201227497
+status: published
+published_id: c-e80202ca93d785de6231b1a7e3fa5d75b5a99503
+published_on: '2026-12-05'
 ---
-
 국가유산청 국립고궁박물관이 5일 특별전 '만국박람회, 세계 앞에 선 조선과 대한제국'을 연다. 조선과 대한제국이 세계 박람회에 참가했던 기록과 유물 180여 건을 한자리에 모았다.
 
 전시는 서울 종로구 박물관 2층 기획전시실1에서 열린다. 기간은 5일부터 2027년 2월 21일까지다. 개막 하루 전인 4일에는 전시를 미리 공개하는 자리도 열렸다.

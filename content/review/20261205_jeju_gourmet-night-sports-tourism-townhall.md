@@ -4,15 +4,17 @@ channel: travel
 region: jeju
 section: news
 kind: 보도자료
-title: "제주도, 야간·미식·스포츠 관광 육성…관광 타운홀 미팅 열어"
+title: 제주도, 야간·미식·스포츠 관광 육성…관광 타운홀 미팅 열어
 source_name: ''
 source_url: ''
-summary: 제주도가 4일 제주웰컴센터에서 관광 분야 타운홀 미팅을 열었다. 야간·미식·스포츠 관광을 키워 체류 일수를 늘리겠다는 구상이다. 향토 음식점 인증과 카페 투어가 거론됐다.
+summary: 제주도가 4일 제주웰컴센터에서 관광 분야 타운홀 미팅을 열었다. 야간·미식·스포츠 관광을 키워 체류 일수를 늘리겠다는 구상이다. 향토
+  음식점 인증과 카페 투어가 거론됐다.
 sources:
-  - https://www.newsis.com/view/NISX20261204_0003896705
-status: approved
+- https://www.newsis.com/view/NISX20261204_0003896705
+status: published
+published_id: c-1bbedfbcb946555ed71310b0184a2a318cd3fb2e
+published_on: '2026-12-05'
 ---
-
 제주도가 야간·미식·스포츠 관광 육성에 나선다. 제주도는 4일 오후 제주웰컴센터 웰컴홀에서 관광 분야 '타운홀 미팅'을 열고 지역 관광의 새 방향을 논의했다.
 
 미팅은 제주관광공사가 주관했다. 업계 종사자와 도민이 함께 참석했다.
