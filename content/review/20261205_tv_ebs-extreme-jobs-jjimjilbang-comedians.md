@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'극한직업' 1박 3식 찜질방과 추억의 코미디언, 주말 400명 맞는 양평"
+title: '''극한직업'' 1박 3식 찜질방과 추억의 코미디언, 주말 400명 맞는 양평'
 source_name: ''
 source_url: ''
-summary: EBS1 '극한직업'이 5일 밤 9시 5분 양평 찜질방과 원로 코미디언 공연 무대 뒤를 찾아간다. 1박에 세 끼를 주는 찜질방은 주말 손님이 최소 400명이다. 공연을 준비하는 후배 코미디언 4인의 하루도 담는다.
+summary: EBS1 '극한직업'이 5일 밤 9시 5분 양평 찜질방과 원로 코미디언 공연 무대 뒤를 찾아간다. 1박에 세 끼를 주는 찜질방은 주말
+  손님이 최소 400명이다. 공연을 준비하는 후배 코미디언 4인의 하루도 담는다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005698451
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005698451
+status: published
+published_id: c-e4791ca0725d4ef2fe6b69bc01521c7e7a7d099e
+published_on: '2026-12-05'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 극한직업 | 편 · 1박 3식 찜질방과 추억의 코미디언

@@ -4,16 +4,19 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "일본 어드벤처, 타이드스퀘어 지분 100% 인수…기존 계약·정산 유지"
+title: 일본 어드벤처, 타이드스퀘어 지분 100% 인수…기존 계약·정산 유지
 source_name: ''
 source_url: ''
-summary: 일본 온라인 여행사 어드벤처가 타이드스퀘어 지분 100%를 인수했다. 타이드스퀘어는 3일 파트너사에 주주 변경을 알렸다. 기존 계약 조건과 정산 방식은 그대로 둔다.
+summary: 일본 온라인 여행사 어드벤처가 타이드스퀘어 지분 100%를 인수했다. 타이드스퀘어는 3일 파트너사에 주주 변경을 알렸다. 기존 계약
+  조건과 정산 방식은 그대로 둔다.
 sources:
-  - https://www.traveltimes.co.kr/news/articleView.html?idxno=500874
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=72914
-  - https://www.tournews21.com/news/articleView.html?idxno=149872
-  - https://www.discoverynews.kr/news/articleView.html?idxno=1108694
-status: approved
+- https://www.traveltimes.co.kr/news/articleView.html?idxno=500874
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=72914
+- https://www.tournews21.com/news/articleView.html?idxno=149872
+- https://www.discoverynews.kr/news/articleView.html?idxno=1108694
+status: published
+published_id: c-b63796e10e39ec024e058d23537a836c399c0000
+published_on: '2026-12-05'
 ---
 일본 온라인 여행사 어드벤처가 국내 여행 플랫폼 타이드스퀘어를 품었다.
 인수 지분은 100%다.

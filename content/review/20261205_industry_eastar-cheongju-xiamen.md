@@ -4,17 +4,19 @@ channel: travel
 region: industry
 section: flight
 kind: 해설
-title: "이스타항공, 청주~샤먼 신규 취항…중화권 노선 21개로 확대"
+title: 이스타항공, 청주~샤먼 신규 취항…중화권 노선 21개로 확대
 source_name: ''
 source_url: ''
 summary: 이스타항공이 4일 청주~샤먼 노선에 취항했다. 주 2회 단독 운항하는 노선이다. 인천·부산에 이어 청주에서도 샤먼으로 직항이 열렸다.
 sources:
-  - https://www.yna.co.kr/view/AKR20261204040500003
-  - https://www.cctimes.kr/news/articleView.html?idxno=940641
-  - https://www.econovill.com/news/articleView.html?idxno=759621
-  - https://www.ajunews.com/view/20261204091023772
-  - http://www.kdfnews.com/news/articleView.html?idxno=191824
-status: approved
+- https://www.yna.co.kr/view/AKR20261204040500003
+- https://www.cctimes.kr/news/articleView.html?idxno=940641
+- https://www.econovill.com/news/articleView.html?idxno=759621
+- https://www.ajunews.com/view/20261204091023772
+- http://www.kdfnews.com/news/articleView.html?idxno=191824
+status: published
+published_id: c-66d6891cb9f2746c9599a5f932d1a86ff25a37d7
+published_on: '2026-12-05'
 ---
 이스타항공이 청주공항과 중국 샤먼을 잇는 직항 노선을 열었다.
 지방공항을 거점으로 중국 노선을 넓히는 행보다.

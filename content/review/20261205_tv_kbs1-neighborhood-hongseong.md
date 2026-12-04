@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'동네 한 바퀴' 397회, 토굴 새우젓에서 홍주읍성까지 홍성 한 바퀴"
+title: '''동네 한 바퀴'' 397회, 토굴 새우젓에서 홍주읍성까지 홍성 한 바퀴'
 source_name: ''
 source_url: ''
-summary: KBS1 '동네 한 바퀴'가 5일 저녁 7시 10분 충남 홍성을 간다. 광천 독배마을 토굴 새우젓과 남당항 한 상 이야기가 나온다. 홍주읍성 성곽길과 홍성댕댕이장 부부도 만난다.
+summary: KBS1 '동네 한 바퀴'가 5일 저녁 7시 10분 충남 홍성을 간다. 광천 독배마을 토굴 새우젓과 남당항 한 상 이야기가 나온다.
+  홍주읍성 성곽길과 홍성댕댕이장 부부도 만난다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/town2
-status: approved
+- https://program.kbs.co.kr/1tv/culture/town2
+status: published
+published_id: c-ae0c52928279ffbf88903144ebbf3d007a1117d2
+published_on: '2026-12-05'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 동네 한 바퀴 | 회차 · 397회

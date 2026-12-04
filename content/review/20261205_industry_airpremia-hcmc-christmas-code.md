@@ -4,18 +4,21 @@ channel: travel
 region: industry
 section: flight
 kind: 해설
-title: "에어프레미아, 인천~호치민 재운항…전 노선 최대 25% 할인코드"
+title: 에어프레미아, 인천~호치민 재운항…전 노선 최대 25% 할인코드
 source_name: ''
 source_url: ''
-summary: 에어프레미아가 인천~호치민 노선을 3년 3개월 만에 다시 띄운다. 2일에는 인천~삿포로 첫 정기편이 떴다. 7일부터 20일까지 미주·아시아 전 노선에 최대 25% 할인코드를 낸다.
+summary: 에어프레미아가 인천~호치민 노선을 3년 3개월 만에 다시 띄운다. 2일에는 인천~삿포로 첫 정기편이 떴다. 7일부터 20일까지 미주·아시아
+  전 노선에 최대 25% 할인코드를 낸다.
 sources:
-  - https://stock.mk.co.kr/news/view/1211572
-  - https://www.hankyung.com/article/202612049513g
-  - http://www.newscape.co.kr/news/articleView.html?idxno=126261
-  - http://www.kdfnews.com/news/articleView.html?idxno=191814
-  - https://www.sentv.co.kr/article/view/sentv202612040035
-  - https://www.pointdaily.co.kr/news/articleView.html?idxno=328714
-status: approved
+- https://stock.mk.co.kr/news/view/1211572
+- https://www.hankyung.com/article/202612049513g
+- http://www.newscape.co.kr/news/articleView.html?idxno=126261
+- http://www.kdfnews.com/news/articleView.html?idxno=191814
+- https://www.sentv.co.kr/article/view/sentv202612040035
+- https://www.pointdaily.co.kr/news/articleView.html?idxno=328714
+status: published
+published_id: c-7907bb3f0e578c02f08c2f81c99816ee11a2a3c0
+published_on: '2026-12-05'
 ---
 에어프레미아가 아시아 노선을 넓히고 연말 할인에 나섰다.
 인천~호치민 노선이 3년 3개월 만에 다시 열린다.

@@ -4,18 +4,21 @@ channel: travel
 region: korea
 section: news
 kind: 해설
-title: "부산 '별바다부산 나이트페스타' 25만 명 방문…서부산에 85% 몰려"
+title: 부산 '별바다부산 나이트페스타' 25만 명 방문…서부산에 85% 몰려
 source_name: ''
 source_url: ''
-summary: 부산 야간관광 '별바다부산'에 10월까지 약 25만 1000명이 다녀갔다. 방문객의 약 85%가 화명생태공원과 다대포해변공원으로 향했다. 야간관광 지도가 동부산에서 서부산으로 넓어지고 있다.
+summary: 부산 야간관광 '별바다부산'에 10월까지 약 25만 1000명이 다녀갔다. 방문객의 약 85%가 화명생태공원과 다대포해변공원으로 향했다.
+  야간관광 지도가 동부산에서 서부산으로 넓어지고 있다.
 sources:
-  - https://www.newsis.com/view/NISX20261204_0003895583
-  - https://www.gukjenews.com/news/articleView.html?idxno=3772807
-  - https://m.joongdo.co.kr/view.php?key=20261204010001568
-  - https://www.nocutnews.co.kr/news/6616970
-  - https://www.inews24.com/view/2034073
-  - https://www.giview.co.kr/news/article.html?no=193777
-status: approved
+- https://www.newsis.com/view/NISX20261204_0003895583
+- https://www.gukjenews.com/news/articleView.html?idxno=3772807
+- https://m.joongdo.co.kr/view.php?key=20261204010001568
+- https://www.nocutnews.co.kr/news/6616970
+- https://www.inews24.com/view/2034073
+- https://www.giview.co.kr/news/article.html?no=193777
+status: published
+published_id: c-d8004b9943b9f1d8043f11893163fe6d5ca7a1da
+published_on: '2026-12-05'
 ---
 부산 야간관광이 서쪽으로 번지고 있다.
 올해 10월까지 약 25만 1000명이 찾았다.
