@@ -5,15 +5,18 @@ category: stage
 region: ''
 section: news
 kind: 보도자료
-title: "양주시립미술관, 입주작가 홍수현 개인전 '프레임' 4일부터 22일까지"
+title: 양주시립미술관, 입주작가 홍수현 개인전 '프레임' 4일부터 22일까지
 source_name: ''
 source_url: ''
-summary: "양주시립미술관이 10기 입주작가 홍수현의 개인전을 4일부터 22일까지 연다. 장소는 미술창작스튜디오 3층 777갤러리다. 올해 릴레이 개인전의 마지막 전시다."
+summary: 양주시립미술관이 10기 입주작가 홍수현의 개인전을 4일부터 22일까지 연다. 장소는 미술창작스튜디오 3층 777갤러리다. 올해 릴레이
+  개인전의 마지막 전시다.
 sources:
-  - http://www.hyundaiilbo.com/news/articleView.html?idxno=638267
-  - https://www.kyeonggi.com/article/20261203580195
-  - https://www.gukjenews.com/news/articleView.html?idxno=3771123
-status: approved
+- http://www.hyundaiilbo.com/news/articleView.html?idxno=638267
+- https://www.kyeonggi.com/article/20261203580195
+- https://www.gukjenews.com/news/articleView.html?idxno=3771123
+status: published
+published_id: c-54bc301e03408465d77b74ab97062dfbfea6623f
+published_on: '2026-12-04'
 ---
 양주시립미술관이 입주작가 개인전으로 올해 릴레이 전시를 마무리한다.
 10기 입주작가 홍수현의 개인전이 4일 문을 열었다.

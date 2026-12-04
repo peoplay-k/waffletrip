@@ -15,7 +15,7 @@
       ],
       "count": 17,
       "photos": [
-        "assets/photos/vietnam/n_PEO_6585_ff8ec7.webp",
+        "assets/photos/vietnam/n_PEO_7109_f136ec.webp",
         "assets/photos/jeju/DSC01484.webp"
       ]
     }
@@ -102,11 +102,21 @@
     "region": "vietnam",
     "count": 3,
     "narration": "베트남 소식입니다.",
-    "photo": "assets/photos/vietnam/PEO_3317.webp"
+    "photo": "assets/photos/vietnam/n_PEO_1949_b28eee.webp"
   },
   {
     "kind": "story",
     "n": 1,
+    "total": 3,
+    "headline": "썬푸꾸옥항공, 내년 1월 다낭~인천·방콕 첫 국제선 취항",
+    "summary": "썬푸꾸옥항공이 2027년 1월 15일 다낭에서 인천과 방콕을 잇는 첫 국제선을 띄운다. 인천 출발편은 1월 16일부터 매일 오전 7시에 뜬다. 12월 21일까지 예약하면 기본 운임을 20% 깎아 준다",
+    "outlet": "",
+    "narration": "썬푸꾸옥항공이 2027년 1월 15일 다낭에서 인천과 방콕을 잇는 첫 국제선을 띄운다. 인천 출발편은 1월 16일부터 매일 오전 7시에 뜬다.",
+    "photo": "assets/photos/vietnam/n_PEO_0018_260e6c.webp"
+  },
+  {
+    "kind": "story",
+    "n": 2,
     "total": 3,
     "headline": "다낭~자카르타 직항 20일 취항…다낭, 인도네시아 시장 연결",
     "summary": "다낭시가 3일 자카르타에서 다낭~자카르타 직항 노선을 발표했다. 비엣젯항공이 12월 20일부터 운항하고 같은 날 오사카 노선도 연다. 다낭의 정기 국제선은 지난달 싱가포르 노선이 더해져 20개가 됐다",
@@ -116,23 +126,13 @@
   },
   {
     "kind": "story",
-    "n": 2,
+    "n": 3,
     "total": 3,
     "headline": "다낭, '2027 새해 축제' 발표…올해 숙박객 1980만 명 전망",
     "summary": "다낭시가 12월 30일부터 닷새간 '2027 다낭 새해 축제'를 연다. 한강과 박당 거리에서 대형 행사 10개가 펼쳐진다. 올해 숙박 관광객은 1980만 명, 매출은 74조 동을 넘을 전망이다",
     "outlet": "",
     "narration": "다낭시가 12월 30일부터 닷새간 '2027 다낭 새해 축제'를 연다. 한강과 박당 거리에서 대형 행사 10개가 펼쳐진다.",
-    "photo": "assets/photos/vietnam/PEO_3319.webp"
-  },
-  {
-    "kind": "story",
-    "n": 3,
-    "total": 3,
-    "headline": "선푸콕항공, 다낭발 첫 국제선 인천·방콕…내년 1월 15일 취항",
-    "summary": "선푸콕항공이 다낭발 첫 국제선으로 인천·방콕 노선을 연다. 두 노선은 내년 1월 15일 취항하며 항공권 판매를 시작했다. 이 항공사는 취항 1년 만에 400만 명 넘게 실어 날랐다",
-    "outlet": "",
-    "narration": "선푸콕항공이 다낭발 첫 국제선으로 인천·방콕 노선을 연다. 두 노선은 내년 1월 15일 취항하며 항공권 판매를 시작했다.",
-    "photo": "assets/photos/vietnam/n_PEO_0010_fcfbb9.webp"
+    "photo": "assets/photos/vietnam/n_PEO_0203_26fc42.webp"
   },
   {
     "kind": "section",
@@ -242,7 +242,7 @@
     "region": "guam",
     "count": 2,
     "narration": "괌 소식입니다.",
-    "photo": "assets/photos/guam/PEO_3179.webp"
+    "photo": "assets/photos/guam/KakaoTalk_20250418_071410866_03.webp"
   },
   {
     "kind": "story",
@@ -252,7 +252,7 @@
     "summary": "괌정부관광청 한국사무소가 게임 'GTA' 주인공 칼 존슨을 SNS 홍보에 내세웠다. 겨울에는 대한항공, 국내 여행사 10곳과 공동 프로모션도 벌인다. H.I.S.와 일본 수요 확대 협약을 맺고 38만 명이 찾은 대만 박람회에도 나섰다",
     "outlet": "",
     "narration": "괌정부관광청 한국사무소가 게임 'GTA' 주인공 칼 존슨을 SNS 홍보에 내세웠다. 겨울에는 대한항공, 국내 여행사 10곳과 공동 프로모션도 벌인다.",
-    "photo": "assets/photos/guam/KakaoTalk_20250404_072316086_09.webp"
+    "photo": "assets/photos/guam/KakaoTalk_20250418_071410866_05.webp"
   },
   {
     "kind": "story",
@@ -262,7 +262,7 @@
     "summary": "여행 리얼리티 '여행하기 딱 좋은 괌'이 27일 SBS NEX에서 첫 방송된다. 최마나수·프니엘·인탁·휴닝바히에가 괌 곳곳을 함께 돈다. 네 사람이 소개하는 괌 명소가 매회 공개된다",
     "outlet": "",
     "narration": "여행 리얼리티 '여행하기 딱 좋은 괌'이 27일 SBS NEX에서 첫 방송된다. 최마나수·프니엘·인탁·휴닝바히에가 괌 곳곳을 함께 돈다.",
-    "photo": "assets/photos/guam/love_here_sign.webp"
+    "photo": "assets/photos/guam/agana_cathedral_1.webp"
   },
   {
     "kind": "title",

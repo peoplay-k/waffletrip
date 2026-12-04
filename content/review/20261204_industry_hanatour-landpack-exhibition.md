@@ -4,16 +4,19 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "하나투어, 항공권 없이 현지 일정만 파는 '랜드팩' 기획전 선보여"
+title: 하나투어, 항공권 없이 현지 일정만 파는 '랜드팩' 기획전 선보여
 source_name: ''
 source_url: ''
-summary: "하나투어가 3일 '랜드팩' 기획전을 선보였다. 항공권은 고객이 직접 준비하고 숙박·이동·관광은 하나투어가 맡는 상품이다. 마일리지로 발권했거나 항공편을 따로 예약한 여행객을 겨냥했다."
+summary: 하나투어가 3일 '랜드팩' 기획전을 선보였다. 항공권은 고객이 직접 준비하고 숙박·이동·관광은 하나투어가 맡는 상품이다. 마일리지로
+  발권했거나 항공편을 따로 예약한 여행객을 겨냥했다.
 sources:
-  - https://www.smedaily.co.kr/news/articleView.html?idxno=367002
-  - https://www.pointdaily.co.kr/news/articleView.html?idxno=328515
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=72905
-  - https://www.tournews21.com/news/articleView.html?idxno=149816
-status: approved
+- https://www.smedaily.co.kr/news/articleView.html?idxno=367002
+- https://www.pointdaily.co.kr/news/articleView.html?idxno=328515
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=72905
+- https://www.tournews21.com/news/articleView.html?idxno=149816
+status: published
+published_id: c-bf3acb213428446b6f9e1199eb90e1f86941f264
+published_on: '2026-12-04'
 ---
 하나투어가 항공권을 뺀 현지 일정 상품을 모아 선보였다.
 '랜드팩' 기획전이다.

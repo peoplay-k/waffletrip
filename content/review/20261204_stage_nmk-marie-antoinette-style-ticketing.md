@@ -5,15 +5,18 @@ category: stage
 region: ''
 section: news
 kind: 보도자료
-title: "국립중앙박물관 '마리 앙투아네트 스타일' 18일 개막, 4일 온라인 예매 시작"
+title: 국립중앙박물관 '마리 앙투아네트 스타일' 18일 개막, 4일 온라인 예매 시작
 source_name: ''
 source_url: ''
-summary: "국립중앙박물관이 특별전 '마리 앙투아네트 스타일'을 18일 연다. 온라인 관람권 예매는 4일 오전 10시에 시작됐다. 첫 예매 대상은 18일부터 31일까지 관람분이다."
+summary: 국립중앙박물관이 특별전 '마리 앙투아네트 스타일'을 18일 연다. 온라인 관람권 예매는 4일 오전 10시에 시작됐다. 첫 예매 대상은
+  18일부터 31일까지 관람분이다.
 sources:
-  - https://www.vegannews.co.kr/news/article.html?no=415517
-  - http://www.acn-news.com/news/articleView.html?idxno=13418
-  - https://www.tournews21.com/news/articleView.html?idxno=149824
-status: approved
+- https://www.vegannews.co.kr/news/article.html?no=415517
+- http://www.acn-news.com/news/articleView.html?idxno=13418
+- https://www.tournews21.com/news/articleView.html?idxno=149824
+status: published
+published_id: c-85eada0735d37cec7f5a4792650df4882c8a5398
+published_on: '2026-12-04'
 ---
 국립중앙박물관이 18세기 프랑스 왕비의 취향을 다룬 특별전을 연다.
 '마리 앙투아네트 스타일'은 18일 개막한다.
