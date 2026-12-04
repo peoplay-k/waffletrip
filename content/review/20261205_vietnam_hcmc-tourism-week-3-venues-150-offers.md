@@ -7,7 +7,8 @@ kind: 해설
 title: 호치민시 제6회 관광주간 개막…강변·붕따우·빈탄 3곳서 첫 동시 개최
 source_name: ''
 source_url: ''
-summary: 호치민시가 12월 4~12일 제6회 호치민시 관광주간을 연다. 사이공 강변·붕따우 해변·빈탄 지역 3곳에서 처음 동시에 열린다. 150개 넘는 홍보 프로그램과 2만5000명 규모 국제 마라톤이 함께한다.
+summary: 호치민시가 12월 4~12일 제6회 호치민시 관광주간을 연다. 사이공 강변·붕따우 해변·빈탄 지역 3곳에서 처음 동시에 열린다. 150개
+  넘는 홍보 프로그램과 2만5000명 규모 국제 마라톤이 함께한다.
 sources:
 - https://www.vietnam.vn/ko/tuan-le-du-lich-tp-hcm-lan-6-mo-rong-3-cum-khong-gian-hon-150-uu-dai
 - https://vovworld.vn/ko-KR/nyuseu/2026-hojjiminsi-gwangwangjugan-tekombaengkeu-hojjiminsi-gugje-malatoneulo-jumog-2484388.vov5
@@ -18,9 +19,10 @@ sources:
 - https://www.vietnam.vn/ko/tphcm-kich-cau-mua-sam-du-lich-dip-cuoi-nam
 - https://www.vietnam.vn/ko/tp-ho-chi-minh-ra-mat-hai-nen-tang-so-kich-cau-tieu-dung-dip-tet
 - https://www.vietnam.vn/ko/tp-hcm-kich-cau-cuoi-nam-voi-mo-hinh-5-trong-1
-status: approved
+status: published
+published_id: c-fd5206c04bf039bb99a5735ff9a62fc3e1e84645
+published_on: '2026-12-05'
 ---
-
 호치민시가 제6회 관광주간의 막을 올렸다. 올해는 처음으로 세 곳에서 동시에 열리고, 150개가 넘는 홍보 프로그램이 함께 운영된다.
 
 호치민시 관광청은 12월 4일부터 12일까지 '2026년 제6회 호치민시 관광주간'을 연다고 밝혔다. 주제는 '도시와 함께 깨어나, 모든 순간을 마주하다'다. 개막식은 4일 저녁 안칸동 사이공 강변공원에서 열렸다.

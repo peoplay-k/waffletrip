@@ -7,7 +7,8 @@ kind: 해설
 title: 제주도관광협회, 중문 숙박객 위한 야간 시티투어 '서귀포 별빛 산책'
 source_name: ''
 source_url: ''
-summary: 제주도와 제주도관광협회가 야간 시티투어 '서귀포 별빛 산책'을 처음 운영했다. 중문관광단지에 묵는 관광객을 위해 마련한 밤 코스다. 도와 협회의 친환경 캠페인 '줍젠'엔 올해 8차례 1000여 명이 참여했다.
+summary: 제주도와 제주도관광협회가 야간 시티투어 '서귀포 별빛 산책'을 처음 운영했다. 중문관광단지에 묵는 관광객을 위해 마련한 밤 코스다.
+  도와 협회의 친환경 캠페인 '줍젠'엔 올해 8차례 1000여 명이 참여했다.
 sources:
 - https://www.yna.co.kr/amp/view/AKR20261204135200056
 - http://www.jejunews.com/news/articleView.html?idxno=2229108
@@ -15,9 +16,10 @@ sources:
 - https://www.newsis.com/view/NISX20261130_0003888157
 - https://www.jejusori.net/news/articleView.html?idxno=508951
 - https://www.headlinejeju.co.kr/news/articleView.html?idxno=601517
-status: approved
+status: published
+published_id: c-f203d4d3e266c3400442efcac46e3bb2d52c4284
+published_on: '2026-12-05'
 ---
-
 중문관광단지에 묵는 관광객을 위한 밤 여행 코스가 생겼다. 제주시티투어의 야간 코스 '서귀포 별빛 산책'이다.
 
 제주도와 제주도관광협회는 중문관광단지 숙박 관광객을 위한 제주시티투어 야간 코스 '서귀포 별빛 산책'을 처음 운영했다.

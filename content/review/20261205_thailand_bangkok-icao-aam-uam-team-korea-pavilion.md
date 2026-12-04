@@ -7,7 +7,8 @@ kind: 해설
 title: 방콕 ICAO 심포지엄에 'UAM 팀코리아'관…13개 기관·기업 참여
 source_name: ''
 source_url: ''
-summary: 항공안전기술원이 1~3일 방콕 ICAO AAM 심포지엄에서 한국관을 운영했다. 'UAM 팀코리아' 파빌리온엔 13개 기관·기업이 참여했다. 제주도는 2028년 관광형 UAM 초기 상용화를 목표로 한다.
+summary: 항공안전기술원이 1~3일 방콕 ICAO AAM 심포지엄에서 한국관을 운영했다. 'UAM 팀코리아' 파빌리온엔 13개 기관·기업이 참여했다.
+  제주도는 2028년 관광형 UAM 초기 상용화를 목표로 한다.
 sources:
 - https://www.specialtimes.co.kr/news/articleView.html?idxno=493945
 - https://markets.businessinsider.com/news/stocks/bangkok-airways-explores-evtol-business-opportunities-and-showcases-aviation-ecosystem-at-icao-aam-2026-1036824629
@@ -15,9 +16,10 @@ sources:
 - https://m.segye.com/view/20261119514904
 - https://www.donga.com/news/amp/all/20261123/135072583/2
 - https://www.seoul.co.kr/news/society/2026/11/19/20261119500085
-status: approved
+status: published
+published_id: c-f1a16d628934385d36dff78d22c5cf2730c26e39
+published_on: '2026-12-05'
 ---
-
 한국 도심항공교통(UAM) 업계가 방콕 국제 무대에 섰다. 13개 기관·기업이 '팀코리아' 이름으로 한국관을 꾸렸다.
 
 항공안전기술원은 1~3일 태국 방콕에서 열린 제2회 국제민간항공기구(ICAO) AAM 심포지엄에서 'UAM 팀코리아 파빌리온'을 운영했다고 밝혔다. 파빌리온은 국토교통부가 주최하고 항공안전기술원이 주관했다. 참여한 기관·기업은 13곳이다.

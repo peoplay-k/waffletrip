@@ -7,7 +7,8 @@ kind: 해설
 title: 화순군문화관광재단, 무등산·누정 잇는 'HIKE & HI' 시범 운영
 source_name: ''
 source_url: ''
-summary: 화순군문화관광재단이 5~6일 'HIKE & HI'를 시범 운영한다. 외국인 유학생 40명이 무등산과 화순 누정을 1박 2일로 걷는다. 화순군은 87억 원을 들인 능주 관광자원화사업도 마쳤다.
+summary: 화순군문화관광재단이 5~6일 'HIKE & HI'를 시범 운영한다. 외국인 유학생 40명이 무등산과 화순 누정을 1박 2일로 걷는다.
+  화순군은 87억 원을 들인 능주 관광자원화사업도 마쳤다.
 sources:
 - https://www.jninnews.com/news/articleView.html?idxno=48856
 - https://www.mhns.co.kr/news/articleView.html?idxno=771720
@@ -15,9 +16,10 @@ sources:
 - http://www.ttlnews.com/news/articleView.html?idxno=3164155
 - https://www.mhns.co.kr/news/articleView.html?idxno=769853
 - https://news.tf.co.kr/read/releasecopy/2382247.htm
-status: approved
+status: published
+published_id: c-59dc7b29e21f596d8525c819d4ba9d6391859e78
+published_on: '2026-12-05'
 ---
-
 무등산 트레킹과 화순의 전통 누정을 묶은 관광 상품이 시험대에 오른다. 외국인 유학생 40명이 1박 2일 일정으로 먼저 걷는다.
 
 화순군문화관광재단은 5일부터 6일까지 무등산국립공원과 화순군 일원에서 글로벌 교류 트레킹 프로그램 'HIKE & HI'를 시범 운영한다고 밝혔다. 대상은 외국인 유학생 40명이다.

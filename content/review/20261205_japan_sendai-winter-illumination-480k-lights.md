@@ -7,7 +7,8 @@ kind: 해설
 title: 48만 개 불빛이 물들이는 센다이의 12월…도호쿠 겨울 축제
 source_name: ''
 source_url: ''
-summary: 미야기현 센다이에서 매년 12월 48만 개 불빛의 축제가 열린다. 인천에서 직항으로 약 2시간이면 닿는 도호쿠의 중심 도시다. 도쿄 메구로강에서도 41만 개 조명이 내년 1월 31일까지 켜진다.
+summary: 미야기현 센다이에서 매년 12월 48만 개 불빛의 축제가 열린다. 인천에서 직항으로 약 2시간이면 닿는 도호쿠의 중심 도시다. 도쿄
+  메구로강에서도 41만 개 조명이 내년 1월 31일까지 켜진다.
 sources:
 - https://www.travie.com/news/articleView.html?idxno=56282
 - https://thetravelnews.co.kr/2026/12/sendai-travel-jeju-air-direct-flight/
@@ -15,9 +16,10 @@ sources:
 - https://www.econovill.com/news/articleView.html?idxno=758209
 - https://www.specialtimes.co.kr/news/articleView.html?idxno=486966
 - https://www.2news.co.kr/news/articleView.html?idxno=33047
-status: approved
+status: published
+published_id: c-f0819a17835e0ee960bd66bda03cc558a4dc46b6
+published_on: '2026-12-05'
 ---
-
 일본 미야기현 센다이가 겨울 불빛으로 물든다. 매년 12월 48만 개의 불빛이 도시를 황금빛으로 밝히는 축제가 열린다.
 
 센다이는 도호쿠 지방의 중심 도시다. 인천에서 직항으로 약 2시간이면 닿는다. 제주항공은 2027년 1월 8일부터 인천~센다이 직항편을 주 3회 띄운다.

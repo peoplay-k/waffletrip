@@ -7,7 +7,8 @@ kind: 해설
 title: 에어서울, 겨울 괌 가족 여행객에 '3박 요금으로 4박'…유모차 무료
 source_name: ''
 source_url: ''
-summary: 에어서울이 겨울철 괌 가족 여행객 프로모션을 진행한다. 3박 요금으로 4박을 묵고 유모차는 무상으로 빌린다. 리조나레 괌 2박 이상 투숙 시 객실 50% 할인 제휴도 이어진다.
+summary: 에어서울이 겨울철 괌 가족 여행객 프로모션을 진행한다. 3박 요금으로 4박을 묵고 유모차는 무상으로 빌린다. 리조나레 괌 2박 이상
+  투숙 시 객실 50% 할인 제휴도 이어진다.
 sources:
 - https://www.news2day.co.kr/article/20261204500304
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72665
@@ -16,9 +17,10 @@ sources:
 - http://www.sukbakmagazine.com/news/articleView.html?idxno=70027
 - https://www.pinpointnews.co.kr/news/articleView.html?idxno=500595
 - http://www.segyebiz.com/newsView/20261204512696?OutUrl=naver
-status: approved
+status: published
+published_id: c-56a4b180d24f428f7799652846ac7768dd1dcdc7
+published_on: '2026-12-05'
 ---
-
 에어서울이 겨울 괌 가족 여행객을 겨냥한 프로모션을 내놨다. 3박 요금으로 4박을 묵는 혜택과 유모차 무상 대여가 핵심이다.
 
 에어서울은 겨울철 괌 가족 여행객을 위한 프로모션을 진행한다. 숙박비 할인과 무료 숙박이 들어 있다. 영유아를 데려가는 여행객에게는 유모차를 무상으로 빌려준다.

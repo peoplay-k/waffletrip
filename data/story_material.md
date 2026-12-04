@@ -5,11 +5,6 @@
 
 ## 괌
 
-### 에어서울, 괌 가족 여행 프로모션…3박 요금으로 4박
-- 매체 1곳 · 뉴스투데이
-  - 뉴스투데이: [뉴스투데이=박혜성 기자] 에어서울이 겨울철 괌 가족 여행객을 위한 프로모션을 진행한다. 숙박비 할인과 무료 숙박은 물론 유모차 무상 대여 등 영유아 동반 여행객을 위한 다양한 혜택을 마련했다.
-    https://www.news2day.co.kr/article/20261204500304
-
 ### 괌 넘버원렌트카, 한국인 여행객 대상 차량 대여 및 부가 서비스 운영
 - 매체 1곳 · 괌 넘버원렌트카, 한국인 여행객 대상 차량 대여 및 부가 서비스 운영
   - 괌 넘버원렌트카, 한국인 여행객 대상 차량 대여 및 부가 서비스 운영: 현지 한인 렌터카 업체인 괌 넘버원렌트카는 한국인 여행객을 대상으로 한국어 상담과 공항 픽업·드롭 서비스를 제공하고 있다고 4일 밝혔다. 미국령 괌을 찾는 자유여행객들이 주요 관광지 간 이동 수단으로 렌터카를 이용하면서 현지 렌터카 업체들의 한국인 대상 서비스도 다양해지고 있.
@@ -59,19 +54,21 @@
   - 뉴스투데이: [뉴스투데이=박혜성 기자] 에어프레미아가 크리스마스 시즌을 맞아 미주와 아시아 전 노선 할인 프로모션을 진행한다. 이코노미 클래스 기준 하와이 왕복 항공권을 83만원대, 일본 도쿄 왕복 항공권을 27만원대부터 구매할 수 있다.
     https://www.news2day.co.kr/article/20261204500348
 
-### The six flight routes Ryanair has AXED this winter including ‘Hawaii of Europe’
-- 매체 2곳 · The Sun · Time Out United Kingdom  ← 여러 곳이 썼다
-  - The Sun: 
-    https://www.thesun.co.uk/travel/41251126/ryanair-axes-uk-airport-routes/
-  - Time Out United Kingdom: Routes to some of Europe’s biggest holiday destinations have been cancelled.
-    https://www.timeout.com/uk/news/ryanair-axing-nine-flights-uk-winter-2026-27-120426
-
 ### First Alert Forecast: Stronger winds with more showers expected over the weekend
 - 매체 1곳 · Hawaii News Now  ← 여러 곳이 썼다
   - Hawaii News Now: Breezy winds will persist through Friday and strengthen over the weekend into early next week.
     https://www.hawaiinewsnow.com/2026/12/03/first-alert-forecast-stronger-winds-with-more-showers-expected-over-weekend/
   - Hawaii News Now: A new and strengthening high pressure system is moving into place to our north and will strengthen the trade winds over the weekend and through most of next wee
     https://www.hawaiinewsnow.com/2026/12/03/first-alert-forecast-same-more/
+  - Hawaii News Now: This wet and windy weather is here to stay for the foreseeable future. A strong high pressure system to our northwest is getting even stronger as it slowly move
+    https://www.hawaiinewsnow.com/2026/12/04/first-alert-forecast-increased-wind-showers-weekend/
+
+### The six flight routes Ryanair has AXED this winter including ‘Hawaii of Europe’
+- 매체 2곳 · The Sun · Time Out United Kingdom  ← 여러 곳이 썼다
+  - The Sun: 
+    https://www.thesun.co.uk/travel/41251126/ryanair-axes-uk-airport-routes/
+  - Time Out United Kingdom: Routes to some of Europe’s biggest holiday destinations have been cancelled.
+    https://www.timeout.com/uk/news/ryanair-axing-nine-flights-uk-winter-2026-27-120426
 
 ## 베트남
 
@@ -118,22 +115,12 @@
   - vietnam.vn: (CLO) 12월 3일, 라오까이성 문화체육관광부는 사파 지역에서 라오스 인민민주공화국 우돔사이성 정보문화관광부 대표단과 관광 개발을 위한 회의, 교류 및 협력 프로그램을 개최했습니다.
     https://www.vietnam.vn/ko/lao-cai-mo-rong-hop-tac-du-lich-voi-tinh-oudomxay-lao
 
-### 다낭과 ​​루앙프라방(라오스)은 문화유산 보존을 위해 협력하고 있습니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 12월 3일 오후, 다낭에서 다낭시와 루앙프라방(라오스) 지방의 지도자들이 관광 개발 및 문화유산 보존을 포함한 각 지역의 강점을 활용한 협력 방향에 대해 의견을 교환했습니다.
-    https://www.vietnam.vn/ko/da-nang-luang-prabang-lao-hop-tac-bao-ton-di-san-van-hoa
-
 ### 괴산군, 라오스 계절근로자 도입 협약 2년 연장… 농촌 인력난 대응
 - 매체 1곳 · 더퍼블릭
   - 더퍼블릭: 더퍼블릭=오홍지 기자] 괴산군(군수 송인헌)이 농촌 인력난 해소와 외국인 계절근로자 보호를 위해 라오스 정부와 체결한 인력 도입 업무협약을 2년 연장했다. 1일 군에 따르면 송인헌 군수와 라오스 관계자 등 15명은 이날 라오스 라오 플라자 호텔에서 외국인 계절근로자 도입 및 관리를 위한
     https://www.thepublic.kr/news/articleView.html?idxno=329279
 
 ## 제주
-
-### 위성곤 지사, 제주 미식관광 종합계획 수립 지시… 골목상권 소비 확대 겨냥
-- 매체 1곳 · 파이낸셜뉴스
-  - 파이낸셜뉴스: 제주특별자치도가 관광객의 체류기간을 늘리고 여행 소비를 지역 식당과 전통시장, 골목상권으로 연결하기 위한 미식관광 종합계획 수립에 나선다.
-    https://www.fnnews.com/news/202612050651371435
 
 ### [오늘의 날씨] 주말 전국 많은 비…강원·충남·제주 120㎜ 이상
 - 매체 1곳 · 한국면세뉴스
@@ -145,15 +132,20 @@
   - 뉴시스: [제주=뉴시스] 우장호 기자 = 제주도가 여행객의 체류 일수를 늘리고 지출이 동네 식당과 골목상권으로 이어지게 하기 위해 야간·미식·스포츠 관광 육성에 나선다. 제주도는 4일 오후 제주웰컴센터 웰컴홀에서 제주관광공사 주관으로 관광 분야 '타운홀 미팅'을 열고 업계 종사자, 도민들과 지역
     https://www.newsis.com/view/NISX20261204_0003896705
 
-### [항공권 가격 추이] 12월 1주차 유류할증료 인하·제주 2만원대 특가
-- 매체 1곳 · 센머니 (SEN Money)
-  - 센머니 (SEN Money): [센머니=김병진 기자] 이번 주 항공권 시장은 연말·겨울방학 수요가 몰리는 가운데 특가 경쟁이 커졌지만, 소비자가 실제로 내는 총금액은 노선과 항공사, 유류할증료, 수하물 포함 여부에 따라 차이가 벌어지는 모습이다.
-    https://www.senmoney.co.kr/news/articleView.html?idxno=39092
+### 672번 버스 타면 제주 호텔이 672원… 트립닷컴, 대한민국광고대상 수상
+- 매체 1곳 · 뉴스탭
+  - 뉴스탭: 글로벌 원스톱 여행 플랫폼 트립닷컴(Trip.com)이 ‘2026 대한민국광고대상’에서 OOH(옥외광고) 부문 대상과 디지털 필름 부문 은상을 수상하며 마케팅 경
+    https://www.newstap.co.kr/news/articleView.html?idxno=339032
 
-### 제주관광협회, '서귀포 별빛 산책' 시티투어 첫 운영
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: (제주=연합뉴스) 김호천 기자 = 제주도와 제주도관광협회는 중문관광단지 숙박 관광객을 위한 제주시티투어 야간코스인 '서귀포 별빛 산책' 프로그램. ..
-    https://www.yna.co.kr/amp/view/AKR20261204135200056
+### 제주은행 49년 만에 철수 ‘억소리 나는 공항 임대료’
+- 매체 1곳 · 제주의소리
+  - 제주의소리: 제주국제공항의 관문을 반세기 가까이 지켜온 제주은행 공항지점이 결국 문을 닫았다. 온라인 환전 확산에 임대료 부담까지 더해지면서 고심 끝에 내린 결단이다.
+    https://www.jejusori.net/news/articleView.html?idxno=508988
+
+### ‘국비 확보전’ 제주4.3 의료비·감귤·미래산업 반영
+- 매체 1곳 · 제주의소리
+  - 제주의소리: 새해 정부 예산안에 제주4.3 생존희생자 의료비 국가 지원과 감귤 수급조절 예산 확대, 제주공항 인프라 확충 용역 등 숙원 사업들이 대거 반영됐다. 4일 문대림·김한규·김성범 의원실에 따르면 국회 본회의에서 의결된 825조원 규모의 2027년도 예산안에 제주 관련 주요 신규·증액 사업비
+    https://www.jejusori.net/news/articleView.html?idxno=508970
 
 ## 일본
 
@@ -164,25 +156,25 @@
   - 투어코리아: [투어코리아=조성란 기자] 국내 대표 트래블 테크 기업 중 하나인 타이드스퀘어(TIDESQUARE)가 일본 여행 플랫폼 기업 어드벤처(Adventure)에 인수됐다. 2009년 설립 이후 항공권 유통 기술과 온라인 여행 예약 서비스를 기반으로 성장해 온 타이드스퀘어가 17년 만에 일본 
     https://www.tournews21.com/news/articleView.html?idxno=149872
 
-### 48만 개의 불빛이 수놓는 겨울, 지금 센다이로 떠나야 할 이유
-- 매체 1곳 · 트래비
-  - 트래비: 일본의 낭만적인 겨울을 즐기고 싶다면 미야기현 센다이를 주목하자. 인천에서 직항으로 약 2시간이면 닿는 센다이에서는 매년 12월 도시를 황금빛으로 물들이는 특별한 축제가 열린다.
-    https://www.travie.com/news/articleView.html?idxno=56282
-
 ### 설 연휴 공략 나선 여행사들, 일본·동남아 예약 비중은? [주간 여행산업 동향]
 - 매체 1곳 · 여행신문
   - 여행신문: 여행사 부문부산 출발 한·중·일 크루즈 전세선하나투어가 2027년 5월 7일 부산에서 출발하는 한·중·일 크루즈 전세선 상품을 출시했다. 5박 6일 동안 일본 후쿠오카와 중국 상하이에 기항하며, 파크골프와 규슈 올레, 상하이 도심 워킹 등 테마 일정도 마련했다.
     https://www.traveltimes.co.kr/news/articleView.html?idxno=500875
 
-### “일본식 이름 쓰세요” 거부했더니 숙박도 거절…재일한국인 차별한 日 호텔 결국
-- 매체 1곳 · 서울경제
-  - 서울경제: 일본의 한 호텔이 재일한국인 여성에게 여권 제시와 일본식 이름 사용을 요구하고 이를 거부하자 숙박을 허용하지 않은 데 대해 일본 법원이 국적을 이유로 한 차별에 해당한다고 판단했다. 호텔 측은 결국 차별행위를 인정하고 사과하는 한편 여성에게 해결금을 지급하기로 했다.
-    https://www.sedaily.com/article/20123073
-
 ### 해외여행비 290만원에 '깜짝'…일본인들 "그래도 한국은 가야지"
 - 매체 1곳 · 아시아경제
   - 아시아경제: 엔화 가치 하락과 물가 상승으로 일본인의 연말연시 해외여행 부담이 커진 가운데 한국을 찾는 일본인 관광객은 .
     https://www.asiae.co.kr/article/2026120419205772634
+
+### 일본 센다이 여행, 제주항공 12만원대 직항… 온천과 일본 3대 절경을 한 번에
+- 매체 1곳 · 여행레저신문
+  - 여행레저신문: 일본 센다이 여행이 한층 편리해진다. 제주항공은 2027년 1월 8일부터 인천~센다이 직항편을 주 3회 운항한다.
+    https://thetravelnews.co.kr/2026/12/sendai-travel-jeju-air-direct-flight/
+
+### 엔저·고물가에도 일본인 해외여행 늘어난다…한국 인기 '쑥'
+- 매체 1곳 · 뉴시스
+  - 뉴시스: [서울=뉴시스]문은주 기자 = 엔화 약세와 해외 물가 상승으로 여행 경비 부담이 커졌지만, 일본의 연말연시 해외여행 수요는 오히려 증가할 것이라는 전망이 나왔다. 상대적으로 비용 부담이 적은 한국과 대만 등 아시아 지역이 인기 여행지로 떠오르고 있다.
+    https://www.newsis.com/view/NISX20261204_0003896593
 
 ## 태국
 
@@ -190,11 +182,6 @@
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: VHO - 방콕-다낭 항공편 취항을 기념하여 태국의 디지털 콘텐츠 크리에이터와 소셜 미디어 인플루언서들이 다낭과 호이안의 유명 관광지를 탐방하고 독특한 문화, 음식, 관광 서비스를 체험하는 팸트립을 다녀왔습니다.
     https://www.vietnam.vn/ko/kol-koc-thai-lan-trai-nghiem-quang-ba-du-lich-da-nang
-
-### 태국 방콕, UAM 파빌리온 13개 기관·기업 참여
-- 매체 1곳 · 스페셜타임스
-  - 스페셜타임스: 항공안전기술원은 12월 1일(화)부터 3일(목)까지 태국 방콕에서 개최된 제2회 국제민간항공기구(ICAO) AAM 심포지엄에서 ‘UAM 팀코리아(UAM Team Korea) 파빌리온’ 운영을 성황리에 마쳤다고 밝혔다. 이번 파빌리온은 국토교통부 주최, 항공안전기술원 주관으로 지난 202
-    https://www.specialtimes.co.kr/news/articleView.html?idxno=493945
 
 ### [문화연예 플러스] "방탄소년단 떴다" 7년 만의 태국 방문에 공항 '아수라장'
 - 매체 1곳 · MBC 뉴스
@@ -210,6 +197,13 @@
 - 매체 1곳 · 투어코리아
   - 투어코리아: [투어코리아=조성란 기자] 한낮에는 황금빛 사원과 싱그러운 꽃시장, 감각적인 카페를 누비고 해가 지면 화려한 네온사인 아래 로컬 미식을 즐긴다. 차오프라야강의 야경을 바라보며 칵테일 한잔으로 하루를 마무리하는 낭만까지.
     https://www.tournews21.com/news/articleView.html?idxno=149867
+
+### SkyDrive Advances Plans for Commercial eVTOL Flights in Thailand and Miami
+- 매체 2곳 · Business Wire · DRONELIFE  ← 여러 곳이 썼다
+  - DRONELIFE: SkyDrive advances commercial eVTOL plans in Thailand and Miami, targeting airport shuttle services, sightseeing flights and tourism.
+    https://dronelife.com/2026/12/03/skydrive-evtol-thailand-miami/
+  - Business Wire: 
+    https://www.businesswire.com/news/home/20261201325155/en/SkyDrive-Signs-MOU-With-Dusit-International-a-Global-Hospitality-Group-Operating-in-20-Countries-to-Study-Potential-eVTOL-Hospitality-and-Tourism-Use-Cases-in-Thailand
 
 ## 대만
 
@@ -624,13 +618,6 @@
   - 연합뉴스: ▲ YG엔터테인먼트는 제28회 한국장애인인권상 시상식에서 한국장애인인권상(민간기업 부문)을 받았다고 3일 밝혔다. YG는 공연 접근성 향상을 위.
     https://www.yna.co.kr/view/AKR20261203145100005
 
-### [movie] 아기상어 크리스마스 영화, 시사회 전석 매진…12월 5일 CGV 개봉
-- 매체 2곳 · 뉴스에이 · 키즈맘  ← 여러 곳이 썼다
-  - 키즈맘: 아기상어와 도둑아기상어가 바닷속에서 올해의 산타 자리를 놓고 겨룬다. 더핑크퐁컴퍼니는 영화 ‘아기상어 크리스마스 스페셜: 산타 선발 대회’를 오는 12월 5일 전
-    https://www.kizmom.com/news/articleView.html?idxno=114390
-  - 뉴스에이: [뉴스에이 = 이미향 기자] 글로벌 패밀리 엔터테인먼트 기업 더핑크퐁컴퍼니(대표 김민석)가 영화 ‘아기상어 크리스마스 스페셜: 산타 선발 대회’ CGV 프리미어
-    https://www.newsa.co.kr/news/articleView.html?idxno=404109
-
 ### [startrip] 닥터 둠 "원대한 계획 있다"…20분 공개된 '어벤져스: 둠스데이'
 - 매체 1곳 · 연합뉴스
   - 연합뉴스: (서울=연합뉴스) 박원희 기자 = 어벤져스 일원들과 함께 악당 타노스로부터 우주를 구해낸 스티브 로저스(크리스 에번스 분)는 연인 페기 카터(헤. ..
@@ -644,8 +631,13 @@
   - bnt뉴스: 
     https://www.bntnews.co.kr/article/view/bnt202612050003
 
+### [music] 코르티스 ‘REDRED’, 보이그룹 유일 유튜브 ‘최고 인기곡’ 선정…연간 차트 점령
+- 매체 1곳 · ㅍㅍㅅㅅ PPSS
+  - ㅍㅍㅅㅅ PPSS: 코르티스가 미니 2집 타이틀곡 ‘REDRED’로 한국 유튜브 연간 ‘최고 인기곡’ 차트에서 보이그룹 중 유일하게 이름을 올렸다. 2일 유튜브가 공개한 ‘2026 문
+    https://www.ppss.kr/news/articleView.html?idxno=324419
+
 ---
-거리 126건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 124건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -655,65 +647,64 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## EXO-KASE 엑소-카이세훈 'Waking Up The City' MV
-- 채널 SMTOWN · 조회수 9,824,999회 · 3일 전
+- 채널 SMTOWN · 조회수 9,825,480회 · 3일 전
 - `@youtube wWvcqdz_jgE` · https://www.youtube.com/watch?v=wWvcqdz_jgE
 
-## PLAVE X RIIZE 'Lowkey' MV
-- 채널 SMTOWN · 조회수 2,094,059회 · 4일 전
-- `@youtube e5CWgZVzsvQ` · https://www.youtube.com/watch?v=e5CWgZVzsvQ
-
 ## TAEYEON 태연 'Unspecial' MV
-- 채널 SMTOWN · 조회수 2,034,556회 · 4일 전
+- 채널 SMTOWN · 조회수 2,034,899회 · 4일 전
 - `@youtube facbcD1b2B4` · https://www.youtube.com/watch?v=facbcD1b2B4
 
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 890,065회 · 4일 전
+- 채널 tvN DRAMA · 조회수 890,099회 · 4일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
-## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
-- 채널 tvN DRAMA · 조회수 699,712회 · 6일 전
-- `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
-  티빙에서 스트리밍 : https://tving.onelink.me/xHqC/30a78d6f 밀정이 된 경성 최고의 소매치기와 조선총독부의 엘리트 통역관이 적의 심장부에서 마주하며 벌어지는 100일간의 첩보 로맨스 tvN 20주년 특별기획 〈100일의 거짓말〉 11/29 [일] 밤 9:10 최종화 | tvN #100일의거짓말 #100DaysofDeception #tvN #20주년특별기획 #김유정 #박진영 #김현주 #이무생 #진선규 #즐거움엔20tvN #스트리밍은TVING #티빙에서스트리밍
-
-## KIIRAS - OVER U | Dance Society | Performance | 4K
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 398,611회 · 6일 전
-- `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
-
 ## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 318,962회 · 5일 전
+- 채널 KBS Drama · 조회수 319,026회 · 5일 전
 - `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
 
-## [가족관계증명서 94회 예고] ＂얼마나 잘 살고 있는지＂, MBC 261204 방송
-- 채널 MBCdrama · 조회수 202,494회 · 2일 전
-- `@youtube -I8Tta3btDQ` · https://www.youtube.com/watch?v=-I8Tta3btDQ
-
-## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
-- 채널 MBCdrama · 조회수 190,864회 · 4일 전
-- `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
-
-## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 188,688회 · 6일 전
-- `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
-
-## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 173,422회 · 6일 전
-- `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
-
-## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 170,760회 · 4일 전
-- `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
-
-## [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 156,528회 · 3일 전
-- `@youtube 7kmowznm0R8` · https://www.youtube.com/watch?v=7kmowznm0R8
-
-## [라이어 10회 예고] ＂민준호 안 죽였어요＂, MBC 261128 방송
-- 채널 MBCdrama · 조회수 150,008회 · 7일 전
-- `@youtube xEHJFQZexI0` · https://www.youtube.com/watch?v=xEHJFQZexI0
-
 ## [MV] One Half(이분의일) _ DDAOMDDAOM(따옴따옴)
-- 채널 1theK (원더케이) · 조회수 145,748회 · 3일 전
+- 채널 1theK (원더케이) · 조회수 145,887회 · 3일 전
 - `@youtube qSufWayh8dQ` · https://www.youtube.com/watch?v=qSufWayh8dQ
+
+## [너의 그라운드 1차 티저] 한효주X공명, 그라운드 힐링 로맨스가 온다, MBC 261225 방송
+- 채널 MBCdrama · 조회수 136,615회 · 2일 전
+- `@youtube Sm-s0VuzTmQ` · https://www.youtube.com/watch?v=Sm-s0VuzTmQ
+
+## [은퇴요원 티저] 은퇴요원 차승원, 초짜 김도훈에게 관리 당하다?! 삐걱대지만 팀이랍니다^_^ #은퇴요원+관리팀 EP.0
+- 채널 tvN DRAMA · 조회수 110,219회 · 1일 전
+- `@youtube Ji3QFL8VN2Q` · https://www.youtube.com/watch?v=Ji3QFL8VN2Q
+
+## [스페셜 예고] "사기 전과 2범을 누가 믿어주겠어요?" 새롭게 시작하는 그날의 진실 #두번째시그널
+- 채널 tvN DRAMA · 조회수 107,321회 · 1일 전
+- `@youtube dgXIaTwbvXg` · https://www.youtube.com/watch?v=dgXIaTwbvXg
+
+## [MV] TNAGR (티네이저) _ Ballin'
+- 채널 1theK (원더케이) · 조회수 106,747회 · 2일 전
+- `@youtube HPJVkdS5Svs` · https://www.youtube.com/watch?v=HPJVkdS5Svs
+
+## 평범함이 오히려 특별해집니다 [다큐멘터리 3일] | KBS 261130 방송
+- 채널 KBS 교양 · 조회수 97,160회 · 4일 전
+- `@youtube NbIMHjfe-5Q` · https://www.youtube.com/watch?v=NbIMHjfe-5Q
+
+## Na Yoon Kwon&KYUNGMIN (TWS) - Expectation｜Beyond the Studio｜LIVE
+- 채널 1theK Live - 원더케이 라이브 · 조회수 68,167회 · 1일 전
+- `@youtube sjtcd5u2prg` · https://www.youtube.com/watch?v=sjtcd5u2prg
+
+## [73화 예고] 정말 고은설이 속아 줄까? [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 52,851회 · 0일 전
+- `@youtube NS6bRdbI_Do` · https://www.youtube.com/watch?v=NS6bRdbI_Do
+
+## [#음중직캠] BESTie YU-JI (베스티 유지) – 연애의 조건 FanCam | 쇼! 음악중심 | MBC261128
+- 채널 MBCkpop · 조회수 50,676회 · 4일 전
+- `@youtube MuuBpxmGIoA` · https://www.youtube.com/watch?v=MuuBpxmGIoA
+
+## [가족관계증명서 95회 예고] ＂나 없는 새 진짜 재밌는 짓 했더라?＂, MBC 261207 방송
+- 채널 MBCdrama · 조회수 40,015회 · 0일 전
+- `@youtube 455e-5nunp4` · https://www.youtube.com/watch?v=455e-5nunp4
+
+## [라이어 12회 예고] ＂민준호의 계획이라고요＂, MBC 261205 방송
+- 채널 MBCdrama · 조회수 33,885회 · 0일 전
+- `@youtube cVCzZ_8fK7c` · https://www.youtube.com/watch?v=cVCzZ_8fK7c
 
 
 

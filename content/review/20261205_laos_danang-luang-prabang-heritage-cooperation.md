@@ -7,7 +7,8 @@ kind: 해설
 title: 다낭시·라오스 루앙프라방, 관광 개발·문화유산 보존 협력 논의
 source_name: ''
 source_url: ''
-summary: 다낭시와 라오스 루앙프라방 지도자들이 3일 다낭에서 만났다. 관광 개발과 문화유산 보존을 포함한 협력 방향을 논의했다. 루앙프라방엔 36개 스위트 규모 메리어트 첫 호텔도 문을 열었다.
+summary: 다낭시와 라오스 루앙프라방 지도자들이 3일 다낭에서 만났다. 관광 개발과 문화유산 보존을 포함한 협력 방향을 논의했다. 루앙프라방엔
+  36개 스위트 규모 메리어트 첫 호텔도 문을 열었다.
 sources:
 - https://www.vietnam.vn/ko/da-nang-luang-prabang-lao-hop-tac-bao-ton-di-san-van-hoa
 - https://www.traveldailynews.asia/destinations/luang-prabang-sustainable-tourism-heritage-2026/
@@ -16,9 +17,10 @@ sources:
 - https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/30/overseas-airlines-schedule-new-flights-to-laos
 - https://www.vietnam.vn/ko/bo-van-hoa-the-thao-va-du-lich-chuc-mung-51-nam-quoc-khanh-lao-cuc-hop-tac-quoc-te
 - https://www.traveldailynews.asia/destinations/laos-tourism-development-festivals-fees-champasak/
-status: approved
+status: published
+published_id: c-f1489bfd5a4c01692361dd3fbfb9caae616d6479
+published_on: '2026-12-05'
 ---
-
 베트남 다낭시와 라오스 루앙프라방이 협력에 나선다. 두 지역은 관광 개발과 문화유산 보존을 중심으로 손잡을 방향을 논의했다.
 
 다낭시와 루앙프라방 지방 지도자들은 3일 오후 다낭에서 만나 협력 방향에 대해 의견을 나눴다. 각 지역의 강점을 살리는 협력이 의제였다. 관광 개발과 문화유산 보존이 그 중심에 놓였다.
