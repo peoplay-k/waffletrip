@@ -26,15 +26,15 @@
   - 뉴스투데이: [뉴스투데이=박혜성 기자] 에어서울이 겨울철 괌 가족 여행객을 위한 프로모션을 진행한다. 숙박비 할인과 무료 숙박은 물론 유모차 무상 대여 등 영유아 동반 여행객을 위한 다양한 혜택을 마련했다.
     https://www.news2day.co.kr/article/20261204500304
 
+### 괌 넘버원렌트카, 한국인 여행객 대상 차량 대여 및 부가 서비스 운영
+- 매체 1곳 · 괌 넘버원렌트카, 한국인 여행객 대상 차량 대여 및 부가 서비스 운영
+  - 괌 넘버원렌트카, 한국인 여행객 대상 차량 대여 및 부가 서비스 운영: 현지 한인 렌터카 업체인 괌 넘버원렌트카는 한국인 여행객을 대상으로 한국어 상담과 공항 픽업·드롭 서비스를 제공하고 있다고 4일 밝혔다. 미국령 괌을 찾는 자유여행객들이 주요 관광지 간 이동 수단으로 렌터카를 이용하면서 현지 렌터카 업체들의 한국인 대상 서비스도 다양해지고 있.
+    http://www.segyebiz.com/newsView/20261204512696?OutUrl=naver
+
 ### 겨울 골프족 해외로…KT알파 쇼핑, 괌·사이판 패키지 판매
 - 매체 1곳 · 뉴시스
   - 뉴시스: [서울=뉴시스]동효정 기자 = KT알파 쇼핑은 노랑풍선, 하나투어, 참좋은여행 등 국내 주요 여행사와 함께 해외 골프 패키지 특집 방송을 진행한다고 3일 밝혔다. 이번 방송은 겨울철 국내 라운딩이 어려워지는 시기를 맞아 따뜻한 기후에서 골프와 휴양을 함께 즐기려는 수요를 겨냥했다.
     https://www.newsis.com/view/NISX20261203_0003893475
-
-### 최미나수X프니엘, 괌에서 러닝 취향 충돌…아침형 vs 저녁형
-- 매체 1곳 · 브릿지경제
-  - 브릿지경제: 방송인 최미나수가 평소 새벽 6시에 러닝을 즐기는 ‘아침형 인간’이라고 밝혔다. 오는 4일 방송되는 SBS NEX 예능프로그램 ‘여행하기 딱 좋은 괌’ 2회에서는 최미나수와 비투비 프니엘, 피원하모니 인탁, 케플러 휴닝바히에의 괌 여행 두 번째 이야기가 공개된다.
-    https://www.viva100.com/article/20261203501007
 
 ## 사이판
 
@@ -88,20 +88,20 @@
   - 브레이크뉴스: 베트남 썬그룹(Sun Group) 계열 항공사 썬푸꾸옥항공(Sun PhuQuoc Airways)이 다낭과 서울(인천), 방콕(수완나품)을 잇는 첫 국제선 2개 노선의 항공권 판매를 시
     http://breaknews.com/1256312
 
-### 2026 호이안 국제 등불 축제 개막식 - 유산의 색채
+### 다낭시는 인도네시아 관광 진흥 노력을 강화하고 있다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: "문화유산의 색채"를 주제로 열리는 2026 호이안 국제 등불 축제는 국제 문화 교류의 장을 열고, 전통 등불 제작 기술을 기리며 호이안의 문화유산을 홍보합니다.
-    https://www.vietnam.vn/ko/khai-mac-le-hoi-den-long-quoc-te-hoi-an-2026-sac-mau-di-san
+  - vietnam.vn: DNO - 2026년 12월 3일, 인도네시아 자카르타에서 다낭시 문화체육관광부는 다낭의 관광을 소개하고 기업들이 인도네시아 시장과 연결될 수 있도록 하는 프로그램을 개최했으며, 자카르타와 다낭 간 직항 노선 개설도 발표했습니다.
+    https://www.vietnam.vn/ko/da-nang-day-manh-xuc-tien-du-lich-tai-indonesia
 
-### 하노이시는 18개 도시철도 노선 건설 계획을 재검토하고 있다.
+### 호치민시는 연말 관광 활성화를 위해 당일치기 단기 관광 상품을 출시하고 있다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 하노이시는 18개 도시철도 노선의 계획을 검토 및 조정하고 있으며, TOD(대중교통 중심 개발) 모델에 따라 노선, 역, 도시 개발 지역을 업데이트하여 100년 비전을 담은 수도 마스터플랜과의 조화를 보장하고 있습니다.
-    https://www.vietnam.vn/ko/ha-noi-ra-soat-quy-hoach-18-tuyen-duong-sat-do-thi
+  - vietnam.vn: 설 연휴 기간 동안 치솟는 항공료로 인해 관광객들의 지출이 줄어들면서, 호치민시의 여행사들은 개별 서비스 판매, 가족별 맞춤 여행 일정 설계, 연말 축제 분위기를 활용한 고객 경험 향상 및 관광객 유치에 주력하고 있습니다.
+    https://www.vietnam.vn/ko/tp-ho-chi-minh-kich-cau-du-lich-cuoi-nam-bang-tour-ngan-ngay
 
-### 다낭은 자카르타 직항편 운항을 발표하며 인도네시아 시장과의 연결성을 강화했습니다.
+### 하노이시는 김마-옌응이아 BRT 노선을 유지할 것을 제안합니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: VHO - 12월 3일, 인도네시아 자카르타에서 다낭 문화체육관광부는 비엣젯항공과 협력하여 자카르타와 다낭을 연결하는 직항 노선을 발표했으며, 해당 노선은 12월 20일부터 운항을 시작할 예정입니다. 이번 신규 노선 개설로 항공 연결성이 강화되고, 관광 교류가 증진되며, 양 지역 간 관
-    https://www.vietnam.vn/ko/da-nang-cong-bo-duong-bay-thang-jakarta-tang-ket-noi-voi-thi-truong-indonesia
+  - vietnam.vn: 12월 4일, 하노이 건설국은 하노이 인민위원회에 BRT 01번 급행버스 노선(김마 - 옌응이아)의 운행을 기존 차량을 활용하여 2027년 1월 1일부터 계속 운행하는 방안을 검토하고 지시해 줄 것을 제안했습니다.
+    https://www.vietnam.vn/ko/ha-noi-de-xuat-duy-tri-tuyen-brt-kim-ma-yen-nghia
 
 ## 코타키나발루
 
@@ -148,11 +148,11 @@
 ## 제주
 
 ### [항공권 가격 추이] 12월 1주차 유류할증료·제주 500원 운임·해외 최대 12% 할인
-- 매체 2곳 · 센머니 · 센머니 (SEN Money)  ← 여러 곳이 썼다
+- 매체 1곳 · 센머니 (SEN Money)  ← 여러 곳이 썼다
   - 센머니 (SEN Money): [센머니=김병진 기자] 이번 주 항공권 가격은 겉으로 보이는 특가보다 실제 총금액을 어떻게 보느냐에 따라 체감이 크게 갈렸다. 국내선에서는 김포~제주 노선에 항공운임 500원짜리 표까지 나왔지만, 유류할증료와 공항이용료를 더하면 실제 총금액은 2만9800원이었다.
     https://www.senmoney.co.kr/news/articleView.html?idxno=39030
-  - 센머니: 
-    https://news.google.com/rss/articles/CBMibEFVX3lxTE9XeWt2MTdIclJmcDNIR2E1VUU3b3FJREZEY095ZmQ0NV9FN2ljR3FtZ1ozYlhDcl9OcVlRTFJIeTdzTFRaNUFzdGtUZ0lvdFpwZlJ1NDIyLU1DQzdZMjJUdGRsV1Z3V1RFWlVWUw?oc=5
+  - 센머니 (SEN Money): [센머니=김병진 기자] 이번 주 항공권 시장은 연말·겨울방학 수요가 몰리는 가운데 특가 경쟁이 커졌지만, 소비자가 실제로 내는 총금액은 노선과 항공사, 유류할증료, 수하물 포함 여부에 따라 차이가 벌어지는 모습이다.
+    https://www.senmoney.co.kr/news/articleView.html?idxno=39092
 
 ### 제주 섭지코지, 세계지질공원 대표명소에 추가
 - 매체 2곳 · 제주의소리 · 제주일보  ← 여러 곳이 썼다
@@ -175,10 +175,10 @@
   - 뉴스1: 
     https://www.news1.kr/local/jeju/6374817
 
-### 제주은행 49년 만에 철수 ‘억소리 나는 공항 임대료’
-- 매체 1곳 · 제주의소리
-  - 제주의소리: 제주국제공항의 관문을 반세기 가까이 지켜온 제주은행 공항지점이 결국 문을 닫았다. 온라인 환전 확산에 임대료 부담까지 더해지면서 고심 끝에 내린 결단이다.
-    https://www.jejusori.net/news/articleView.html?idxno=508988
+### 향토 음식점 인증·카페 투어…위성곤 지사가 꺼낸 '제주 미식 관광'
+- 매체 1곳 · 뉴시스
+  - 뉴시스: [제주=뉴시스] 우장호 기자 = 제주도가 여행객의 체류 일수를 늘리고 지출이 동네 식당과 골목상권으로 이어지게 하기 위해 야간·미식·스포츠 관광 육성에 나선다. 제주도는 4일 오후 제주웰컴센터 웰컴홀에서 제주관광공사 주관으로 관광 분야 '타운홀 미팅'을 열고 업계 종사자, 도민들과 지역
+    https://www.newsis.com/view/NISX20261204_0003896705
 
 ## 일본
 
@@ -204,10 +204,10 @@
   - 여행신문: 일본 온라인여행사(OTA) 어드벤처가 투어비스와 프리비아 여행을 운영하는 타이드스퀘어의 지분 100%를 인수했다. 타이드스퀘어는 파트너사들에게 주주 변경 사실을 알리고 기존 계약 조건과 정산 방식, 실무 운영 절차를 유지한다고 3일 밝혔다.
     https://www.traveltimes.co.kr/news/articleView.html?idxno=500874
 
-### [자막뉴스] 재일 한국인에 "일본식 이름 쓰라"…2024년에 일본 호텔에서 벌어진 일
-- 매체 1곳 · SBS 뉴스
-  - SBS 뉴스: 지난 2024년 9월, 대학에서 일하는 재일 한국인 3세 40대 여성이 도쿄의 한 호텔을 찾았습니다. 인터넷으로 예약을 마치고 체크인을 하려는데, 갑자기 종업원이 여권이나 외국인에게 발부되는 신분증인 재류 카드를 보여 달라고 요구했습니다.
-    https://news.sbs.co.kr/news/endPage.do?news_id=N1008878257
+### 해외여행비 290만원에 '깜짝'…일본인들 "그래도 한국은 가야지"
+- 매체 1곳 · 아시아경제
+  - 아시아경제: 엔화 가치 하락과 물가 상승으로 일본인의 연말연시 해외여행 부담이 커진 가운데 한국을 찾는 일본인 관광객은 .
+    https://www.asiae.co.kr/article/2026120419205772634
 
 ## 태국
 
@@ -225,6 +225,11 @@
   - 스페셜타임스: 항공안전기술원은 12월 1일(화)부터 3일(목)까지 태국 방콕에서 개최된 제2회 국제민간항공기구(ICAO) AAM 심포지엄에서 ‘UAM 팀코리아(UAM Team Korea) 파빌리온’ 운영을 성황리에 마쳤다고 밝혔다. 이번 파빌리온은 국토교통부 주최, 항공안전기술원 주관으로 지난 202
     https://www.specialtimes.co.kr/news/articleView.html?idxno=493945
 
+### [문화연예 플러스] "방탄소년단 떴다" 7년 만의 태국 방문에 공항 '아수라장'
+- 매체 1곳 · MBC 뉴스
+  - MBC 뉴스: 방탄소년단이 도착하자 공항에 수많은 팬들이 한꺼번에 몰려듭니다. 경호원들이 멤버들을 에워싸 보지만, 모여든 인파에 통제가 쉽지 않아 보이죠.
+    https://imnews.imbc.com/replay/2026/nwtoday/article/6870880_37012.html
+
 ### 본에어, 태국 민간항공청 감사장 수상… 아태 항공모빌리티 협력 확대
 - 매체 1곳 · 브릿지경제
   - 브릿지경제: 국내 프라이빗 항공 플랫폼 본에어(VONAER)가 태국 첨단항공모빌리티(AAM) 산업 발전에 기여한 공로를 인정받는 등 아시아·태평양 지역에서 사업 협력 기반을 넓히고 있다. 본에어 운영사 모비에이션은 지난달 30일(현지시간) 태국 방콕에서 열린 ‘APAC AAM 다이
@@ -235,39 +240,32 @@
   - vietnam.vn: "태국이 관광 산업에서 베트남에 뒤처지고 있는데, 이는 좋은 징조가 아니다"라는 제목의 기사에서 카오소드는 베트남이 최근 인기 관광지로 떠오른 이유를 설명합니다.
     https://www.vietnam.vn/ko/bao-thai-lan-dieu-gi-khien-du-lich-viet-nam-tro-thanh-diem-den-nong
 
-### 태국 파인튠즈, 엠비이엔티 카탈로그 공급 계약 — 호텔·카페 매장 음악으로 한국 발라드 간다
-- 매체 1곳 · 아트인사이트
-  - 아트인사이트: · 주식회사 엠비이엔티, 태국 음악 라이선스 기업 파인튠즈(finetunes)와 카탈로그 공급 및 매장 음악(BGM) 라이선스 계약 체결 (2026년 11월 24일) · 계약 첫 결과물로 크리스마스 싱글 2곡을 12월 15일 발매. 태국·동남아 호텔과 카페, 레스토랑 매장에 발매 전 미
-    https://www.artinsight.co.kr/news/view2.php?no=83593
-
 ## 대만
+
+### 김해공항 외국인 입국 증가율 수도권의 2.7배…방한 대만인 10명 중 4명 부산행, 외국인 500만 시대 눈앞
+- 매체 1곳 · 문화일보
+  - 문화일보: 부산=이승륜 기자 김해국제공항의 외국인 입국 증가율이 수도권 공항의 2.7배에 달하고, 대만 관광객의 김해공항 입국 규모가 4개월 연속 인천국제공항을 앞지른 것으로 나타났다. 방한 외국인 2000만 명 시대를 맞아 부산이 수도권 일변도의 외국인 입국 구조를 다변화하는
+    https://www.munhwa.com/article/11636181
+
+### 다시 수도권에 밀린 부산 ‘직행’ 대만인 비율…크루즈 유치가 핵심
+- 매체 1곳 · 부산일보
+  - 부산일보: 부산항에 정박한 크루즈선의 모습. 부산일보DB.
+    https://www.busan.com/view/busan/view.php?code=2026120413333072263
 
 ### 대만에 번진 ‘부산병’…김해공항 입국, 3달 연속 인천 앞질러
 - 매체 1곳 · 이데일리
   - 이데일리: 부산을 다녀온 뒤에도 다시 가고 싶어지는 ‘부산병’이란 신조어가 외국인 관광객 사이에서 유행하는 가운데, 한국을 찾는 대만인이 인천공항보다 김해공항으로 더 많이 입국한 것으로 나타났다. 6월 1일 부산 강서구 김해공항 국제선 입국장에서 부산시와 부산관광공사 관계자들.
     https://www.edaily.co.kr/News/Read?newsId=01548166645650312&mediaCodeNo=257
 
-### 다시 수도권에 밀린 부산 ‘직행’ 대만인 비율…크루즈 유치가 핵심
-- 매체 1곳 · 부산일보
-  - 부산일보: 
-    https://news.google.com/rss/articles/CBMidEFVX3lxTE5aNXJJNW9pWlJtUmVvaV9nSV9lSDJEUGFFdG04elVPdXZaSEgxbFNRQy16Q0lfc0Iza002WnFZT0NMdFBSRmxuaXVIYXM1RWNJWDZrRUpNUnJNdDlfcW03NW53V3I4c21QT0R3cFlDbDBpcGRy?oc=5
-
-### 김해공항 외국인 입국 증가율 수도권의 2.7배…방한 대만인 10명 중 4명 부산행, 외국인 500만 시대 눈앞
-- 매체 1곳 · 문화일보
-  - 문화일보: 
-    https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkNkpJOFRtMGQ2SEUyXzFDVEJ1Ym5GTlBvX0lPd2daTU1RN2JObHVtc25KaDdPeXpPTFNCM3BIS3h3N2Y3Yk1ua2drb0ZvYy1x?oc=5
+### 타이난여행 맛집 추천! 신광미츠코시 신천지 지하 2층 타이난카이펀(開飯川食堂) 시먼점 솔직 후기 | 김군의 여행스케치
+- 매체 1곳 · 뷰타임즈
+  - 뷰타임즈: 
+    https://view.mk.co.kr/trip-food/article/304333/
 
 ### 홈앤쇼핑 여행상품 '얼리버드 특집'…대만·중앙아시아·북유럽까지
 - 매체 1곳 · 뉴스1
   - 뉴스1: 
     https://www.news1.kr/industry/sb-founded/6374249
-
-### Taoyuan airport passenger traffic expected to hit 50 million in December
-- 매체 2곳 · Focus Taiwan - CNA English News · Taiwan News  ← 여러 곳이 썼다
-  - Focus Taiwan - CNA English News: Taoyuan International Airport is expected to reach 50 million passengers for the year in late December, surpassing its 2019 record of 48.69 million, the airport
-    https://focustaiwan.tw/society/202612030022
-  - Taiwan News: 
-    https://www.taiwannews.com.tw/en/news/6484340
 
 ## 국내
 
@@ -280,6 +278,15 @@
   - 인더스트리뉴스: [인더스트리뉴스 부산=하용성 기자] 부산시와 부산관광공사가 역대 최대 외국인 관광객 유치 성과를 바탕으로 겨울 관광시장 확대와 지역 관광기업 경쟁력 강화에 나선다
     https://www.industrynews.co.kr/news/articleView.html?idxno=90808
 
+### 대선주조, 부산 지역축제 발전 후원금 5억 원 전달
+- 매체 3곳 · news.knn.co.kr · 부산일보 · 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’  ← 여러 곳이 썼다
+  - 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’: 부산시는 2일 시청 7층 의전실에서 대선주조㈜, 부산축제조직위원회와 함께 ‘2026년 부산 지역축제 발전 후원금 전달식’을 개최한다고 밝혔다. 이날 행사에는 전재수 부산시장과 조우현 대선주조㈜ 사장 등이 참석할 예정이다.
+    https://www.jeonmae.co.kr/news/articleView.html?idxno=1318465
+  - news.knn.co.kr: 
+    https://news.knn.co.kr/news/article/195283
+  - 부산일보: 
+    https://www.busan.com/view/busan/view.php?code=2026120214312733212
+
 ### 부산관광공사, 온천·미식·야경으로 부산 겨울 관광객 유치 마켓팅
 - 매체 2곳 · 부산일보 · 트래블데일리  ← 여러 곳이 썼다
   - 부산일보: 
@@ -287,26 +294,19 @@
   - 트래블데일리: 부산시와 부산관광공사는 역대 최대 외국인 관광객 방문 성과를 겨울철까지 이어가기 위해 2027년 2월까지 겨울 관광 통합 프로모션 을 추진한다. 부산을 찾은 외국인 관광객은 올해 10월까지 444만 명으로 이미 지난해 연간 방문객 수(364만 명)를 넘어 역대 최고치를 경신했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72901
 
+### 화순군문화관광재단, 무등산·화순 누정 잇는 'HIKE & HI' 운영
+- 매체 2곳 · 문화뉴스 · 전남인뉴스  ← 여러 곳이 썼다
+  - 전남인뉴스: (재)화순군문화관광재단(이사장 임지락)은 12월 5일부터 6일까지 1박 2일간 무등산국립공원과 화순군 일원에서 외국인 학생을 위한 글로벌 교류 트레킹 프로그램「H
+    https://www.jninnews.com/news/articleView.html?idxno=48856
+  - 문화뉴스: 화순군문화관광재단이 무등산 트레킹과 화순의 전통 누정을 연계한 글로벌 관광상품 개발에 나선다. 재단은 5일부터 6일까지 외국인 유학생 40명을 대상으로 글로벌 교류 프로그램 ‘HIKE & HI’를 시범 운영한다.
+    https://www.mhns.co.kr/news/articleView.html?idxno=771720
+
 ### [주말여행가이드] 12월 국내여행 추천 3선…부산 트리축제·서울식물원·논산 곶감축제
 - 매체 1곳 · 강릉뉴스  ← 여러 곳이 썼다
   - 강릉뉴스: 12월에 접어들면서 전국 곳곳이 겨울여행객을 맞이할 준비에 한창이다. 도심의 거리는 화려한 크리스마스 불빛으로 물들고, 따뜻한 온실에서는 한겨울에도 아름다운 꽃이
     https://www.gangneungnews.kr/news/articleView.html?idxno=70662
   - 강릉뉴스: 어느덧 한 해의 마지막 달인 12월이다. 차가운 겨울바람이 불어오지만 전국 곳곳에서는 연말의 따뜻한 정취를 느낄 수 있는 축제와 문화행사가 여행객들을 기다리고 있
     https://www.gangneungnews.kr/news/articleView.html?idxno=70697
-
-### 12월 안동, 농촌여행으로 더 핫하게!
-- 매체 2곳 · CEONEWS · 투어코리아  ← 여러 곳이 썼다
-  - 투어코리아: [투어코리아=박은하 기자] ‘2026 안동 농촌크리에이투어’를 통해 안동 농촌여행의 유니크한 매력을 선보여온 안동 금소마을과 암산마을은 12월 더욱 핫한 농촌여행을 선사할 예정이다. 돌담과 고택이 골목의 온기를 전하는 금소마을에서는 안동포짜기를 체험하고 대마차와 가마솥 대마백숙으로 겨울
-    https://www.tournews21.com/news/articleView.html?idxno=149779
-  - CEONEWS: ‘2026 안동 농촌크리에이투어’를 통해 안동 농촌여행의 유니크한 매력을 선보여온 안동 금소마을과 암산마을은 12월 더욱 핫한 농촌여행을 선사할 예정이다. 돌담과 고택이 골목의 온기를 전하는 금소마을에서는 안동포짜기를 체험하고 대마차와 가마솥 대마백숙으로 겨울 추위를 녹인다.
-    https://www.ceomagazine.co.kr/ko-kr/articles/35369
-
-### 부산 야간관광 프로그램에 25만명…서부산이 방문객 85%
-- 매체 2곳 · 노컷뉴스 · 뉴시스  ← 여러 곳이 썼다
-  - 뉴시스: [부산=뉴시스]원동화 기자 = 부산의 야간관광 프로그램에 올해 10월까지 25만여 명이 방문했다. 특히 화명생태공원과 다대포해변공원에서 열린 행사에 전체 방문객의 약 85%가 몰렸다.
-    https://www.newsis.com/view/NISX20261204_0003895583
-  - 노컷뉴스: 올해 부산 야간관광 방문객 10명 가운데 8명 이상이 서부산에 있는 낙동강변과 다대포 해변으로 향했다.
-    https://www.nocutnews.co.kr/news/6616970
 
 ## 여행업계
 
@@ -336,12 +336,12 @@
 - 매체 4곳 · ER 이코노믹리뷰 · 연합뉴스 · 충청타임즈 · 한국면세뉴스  ← 여러 곳이 썼다
   - 한국면세뉴스: 이스타항공이 청주와 부산 등 지방공항을 활용해 중국 노선 네트워크를 확대하고 있다. 국내 지역별 해외여행 수요에 대응하는 동시에 중국 관광객의 방한 수요 확보에도 나선다.
     http://www.kdfnews.com/news/articleView.html?idxno=191824
-  - 연합뉴스: 
-    https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UQ3N3WGNhNW82WnVrYTN1OGp3YWNsZFM5ME1GWmNSVDhsaW1rQjFWaTA0MU5sZWdudm9COXFtVkJJUHhsVTZ1WU5Ra0ZCNEZEcWpNZTlYdElrUFXSAWBBVV95cUxOdVQ0NURKM0cycUtESzZTNXVyUHJ5d2M4WjhVZzRZOTRjU0pYS3RsR1djRk8wam1uOG9USXY1bWJudlp0SUVMc3RNbWZZRTlEbG1sMGg1TXRReURhVy1xaFg?oc=5
-  - 충청타임즈: 
-    https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SYUh2ekdGbUp4UXZRU2t0bThBRTFuZ2RCQTRwWXNQdVVRdjFSTW80VHpvaWZiRXMydzRGVUVSZEkzclJraVJHck14dWNWaUtvRmMtSTN0U042V0pndEQ1R21ONHRyOHlF?oc=5
-  - ER 이코노믹리뷰: 
-    https://news.google.com/rss/articles/CBMibEFVX3lxTE8teE0wcDViZ01HZFRlTEZTdkdHalNzdm9QbFdTRUE1U2hHOWhoeTQxS0lNeWk5NDBma3hiTlJzTmNkNDU5anREOEFJVlNERnI4NHYxc1pXY3FqN2xlT3NTX0tuWjkxVEVvVmktbA?oc=5
+  - 연합뉴스: (서울=연합뉴스) 장하나 기자 = 이스타항공이 청주∼중국 샤먼 노선에 신규 취항했다고 4일 밝혔다.
+    https://www.yna.co.kr/view/AKR20261204040500003
+  - 충청타임즈: [충청타임즈] 청주국제공항에서 중국 샤먼 노선이 운항된다. 이스타항공은 4일 청주공항∼중국 샤먼 노선에 신규 취항했다고 밝혔다.
+    https://www.cctimes.kr/news/articleView.html?idxno=940641
+  - ER 이코노믹리뷰: 충청권 여행객들이 중국 샤먼을 보다 편리하게 방문할 수 있게 됐다. 이스타항공이 인천과 부산에 이어 청주에서도 샤먼으로 향하는 직항편을 개설하면서다.
+    https://www.econovill.com/news/articleView.html?idxno=759621
 
 ### 여기어때, 마카오정부관광청과 맞손…19만원 상당 할인
 - 매체 4곳 · 더파워 · 여행레저신문 · 핀포인트뉴스 · 한스경제  ← 여러 곳이 썼다
@@ -363,14 +363,23 @@
   - 한국면세뉴스: 진에어와 에어부산, 에어서울이 내년 3월 통합항공사 출범을 앞두고 공동 사회공헌활동을 이어가고 있다. 객실승무원의 전문성을 활용한 체험 프로그램을 마련하며 지역사회 나눔과 임직원 간 교류를 병행했다.
     http://www.kdfnews.com/news/articleView.html?idxno=191844
 
+### 경기도·경기관광공사, 로컬관광 성과교류회 열어
+- 매체 3곳 · 뉴스클레임 · 뉴스핌 · 서울신문  ← 여러 곳이 썼다
+  - 뉴스핌: [수원=뉴스핌] 박승봉 기자 = 경기도와 경기관광공사가 지역 고유의 관광자원에 민간의 창의적인 기획력을 접목해 추진해 온 올해 로컬관광 사업의 주요 성과와 우수사례를 한자리에 모았다. 4일 경기도와 경기관광공사에 따르면 전날 오후 수원 경기신용보증재단에서 도와
+    https://www.newspim.com/news/view/20261204000497
+  - 서울신문: 
+    https://amp.seoul.co.kr/seoul/20261204500048
+  - 뉴스클레임: [뉴스클레임]경기관광공사가 경기도 내 지역 특화 관광 콘텐츠와 관광스타트업 협력사업의 성과를 공유하고 지역 관광 활성화를 위한 민관 협력 방안을 논의했습니다. 경기관광공사는 지난 3일 오후 수원 경기신용보증재단에서 ‘2026 로컬관광 성과교류회’를 개최했다고 밝혔습니다.
+    https://www.newsclaim.co.kr/news/articleView.html?idxno=3085519
+
 ### 에어프레미아, 미주·아시아 전 노선 할인코드 운영… 이코노미 25%·와이드 프리미엄 20%
-- 매체 3곳 · 서울경제TV · 포인트데일리 · 한국면세뉴스  ← 여러 곳이 썼다
+- 매체 3곳 · (주) 서울경제티브이 · 포인트데일리 · 한국면세뉴스  ← 여러 곳이 썼다
   - 한국면세뉴스: 에어프레미아는 크리스마스 시즌을 맞아 미주와 아시아 전 노선에서 할인 프로모션을 진행한다고 4일 밝혔다. 오는 7일부터 20일까지 공식 홈페이지와 모바일 앱에서 예약할 수 있다.
     http://www.kdfnews.com/news/articleView.html?idxno=191814
-  - 서울경제TV: 
-    https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DQm0xUWxrS0xyZVdZeURPZWNGblRxWGNwMHluNFVuNXJEUUNIMFpJOTM3VHVJMVRtLWhYaDRUMFZ5dm5GWVNMRmFiNFhXNEx5M2s0VTJmRGxtQ3dwejRIajVBSWE?oc=5
-  - 포인트데일리: 
-    https://news.google.com/rss/articles/CBMicEFVX3lxTE5aYlZhbzlJbE90NGpNbUJNVktRMjlDaWRtM0RQSjhlN2VjRXJBOVB1UGMxaGNMcjlKejFJbk5CVUxHM0xIM25zekxaQ2J2SzN3eUMtdG9XQ0JWckJMbnFCVm1tVlNNWDdNSnpPVHZ6RWrSAXRBVV95cUxPRzkwRTltUlFWOUgzVlQtQTU3TTA5YTczOXlwb0xoeS1sSmdlZmt0ajQ3T2ZWaXluWmNGdTRMUGtJVFNDVVZOWlFaS1hTWUhPeDlXejdaYTc3US00T3hHOUZBTXZLUlY3UTl1ajNPc0oxRGowQw?oc=5
+  - (주) 서울경제티브이: 에어프레미아가 크리스마스 시즌을 맞아 미주와 아시아 전 노선의 항공운임을 최대 25% 할인하며 해외여행 수요 공략에 나선다. 에어프레미아는 오는
+    https://www.sentv.co.kr/article/view/sentv202612040035
+  - 포인트데일리: [포인트데일리 성창훈 기자] 에어프레미아가 크리스마스 시즌을 맞아 미주와 아시아 전 노선 항공권 할인 프로모션을 진행한다. 에어프레미아는 오는 7일부터 20일까지 공식 홈페이지와 모바일 앱에서 좌석 등급별 할인코드를 제공한다고 4일 밝혔다.
+    https://www.pointdaily.co.kr/news/articleView.html?idxno=328714
 
 ### 경북문화관광공사, 경북여행 MVTI 12월호 '장날의 온도를 따라 걷는 여행, 겨울을 건너는 따뜻한 풍경' 발행
 - 매체 3곳 · 일간투데이 · 포인트경제 · 한국경제  ← 여러 곳이 썼다
@@ -398,15 +407,6 @@
     https://www.tournews21.com/news/articleView.html?idxno=149767
   - 뉴시스: [서울=뉴시스]김정환 관광전문 기자 = 할인 혜택에 머물렀던 ‘디지털관광주민증’이 지역 체류와 재방문을 유도하는 제도로 확대된다. 문화체육관광부(장관 최휘영)는 디지털관광주민증 발급 대상과 혜택 기준 등을 명시한 개정 ‘관광진흥법’과 시행령이 3일 시행됨에 따라 한국관광공사(사장 박성혁
     https://www.newsis.com/view/NISX20261203_0003893628
-
-### 서울 외국인 관광객 1480만명 '역대 최대'…소비액 10조 육박
-- 매체 3곳 · 경향신문 · 뉴시스 · 한국일보  ← 여러 곳이 썼다
-  - 뉴시스: [서울=뉴시스]권혜인 기자 = 올해 서울을 찾은 외국인 관광객이 10개월 만에 지난해 연간 방문객 수를 넘어 역대 최대치를 기록했다. 외국인 카드 소비액은 10조원에 육박했다.
-    https://www.newsis.com/view/NISX20261202_0003892220
-  - 한국일보: ① 2026년 1월부터 10월까지 서울을 찾은 외국인 관광객이 1480만 명으로 늘면서 지난해 연간 방문객 수를 넘어섰습니다. ② 같은 기간 외국인 카드 결제액이 9조9922억 원으로 커지면서 지난해 연간 실적보다 많아졌습니다.
-    https://www.hankookilbo.com/news/article/A2026120211270003104
-  - 경향신문: 올해 10개월 동안 서울을 찾은 관광객이 지난해 연간 방문객 수를 넘어섰다. 외국인들이 서울에서 쓰고 간 카드 소비액도 10조원에 육박했다.
-    https://www.khan.co.kr/article/202612021124001
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 37건)
 
@@ -577,6 +577,13 @@
   - 로컬투데이: [로컬투데이=이지윤 기자]연말을 맞아 온 가족이 함께 즐길 수 있는 영화음악 선율이 대전의 겨울밤을 채운다. 4일 대전문화재단(대표이사 지은주)에 따르면 오는 13
     https://www.localtoday.co.kr/news/articleView.html?idxno=418175
 
+### [stage] 피아니스트 이혁, 대구서 프로코피예프 ‘전쟁 소나타’ 전곡 연주
+- 매체 2곳 · 경북일보 · 매일신문
+  - 경북일보: 날카로운 화음으로 문을 여는 6번, 일곱 박자의 리듬으로 끝까지 내달리는 7번, 꿈꾸듯 흐르는 선율을 품은 8번. 피아니스트 이혁이 오는 17일 오후 7시 30분 대구콘서트하우스 챔버홀에서 프로코피예프의 ‘전쟁 소나타’ 세 곡을 한 무대에 올린다.
+    https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093037
+  - 매일신문: 이혁 피아노 리사이틀 포스터. 대구문화예술진흥원.
+    https://www.imaeil.com/page/view/2026120315210650162
+
 ### [stage] 양주시립미술관, 10기 입주작가 홍수현 개인전 개최
 - 매체 4곳 · 경기일보 · 국제뉴스 · 아시아뉴스통신 · 현대일보
   - 현대일보: 양주시립미술관은 4일부터 22일까지 미술창작스튜디오 3층 777갤러리에서 10기 입주작가 홍수현의 개인전 &#39;프레임: 안과 밖의 가장자리에서&#39;를 개최한다. 이번 전시는 입주작가의 창작 성과와 작품세계를 소개하는 2026년 릴레이 개인전의 마지막 전시다.
@@ -622,10 +629,12 @@
   - 선데이광명: ◈ 한해의 성찰과 여운을 국악관현악의 다채로운 음악언어로 풀어낸 송년 무대 경기아트센터 송년음악회 이 오는 12월 19일 경기아트센터 대극장에서 펼쳐진다. 이번
     https://www.sundaygm.com/news/articleView.html?idxno=21599
 
-### [stage] 피아니스트 이혁, 대구서 프로코피예프 ‘전쟁 소나타’ 전곡 연주
-- 매체 1곳 · 경북일보
-  - 경북일보: 날카로운 화음으로 문을 여는 6번, 일곱 박자의 리듬으로 끝까지 내달리는 7번, 꿈꾸듯 흐르는 선율을 품은 8번. 피아니스트 이혁이 오는 17일 오후 7시 30분 대구콘서트하우스 챔버홀에서 프로코피예프의 ‘전쟁 소나타’ 세 곡을 한 무대에 올린다.
-    https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093037
+### [stage] 국립고궁박물관, 조선·대한제국 만국박람회 특별전 개최…해외 유물 180여 건 공개
+- 매체 2곳 · 뉴시니어 · 아주경제
+  - 뉴시니어: [뉴시니어 = 노태영 기자] 국가유산청 국립고궁박물관(관장 배민성)은 5일부터 2027년 2월 21일까지 서울 종로구 박물관 2층 기획전시실1에서 특별전 ‘만국박람회, 세계 앞에 선 조선과 대한제국’을 개최한다고 밝혔다. 이번 전시에서는 1893년 미국 시카고 컬럼비아 만국박람회와 19
+    https://www.nsenior.co.kr/news/article.html?no=139427
+  - 아주경제: 4일 서울 종로구 국립고궁박물관에서 열린 특별전 만국박람회: 세계 앞에 선 조선과 대한제국 언론공개회에서 참석자들이 전시물을 살펴보고 있다. 이번 특별전은 오는 ...
+    https://www.ajunews.com/view/20261204201227497
 
 ### [stage] 노후 공간 보수·개보수 마치고 새단장…남원시립김병종미술관 특별전 개막
 - 매체 1곳 · 타파인
@@ -636,11 +645,6 @@
 - 매체 1곳 · 뉴시스
   - 뉴시스: [서울=뉴시스]이예인 인턴 기자 = 고려대학교는 프랑스 파리 세르누치박물관과 공동 기획한 특별전을 지난달 20일 열었다고 4일 밝혔다. 한불 수교 140주년을 맞아 마련된 전시는 '한국-선비의 나라, 1600-1900'이라는 이름으로 2027년 4월 4일까지 이어진다.
     https://www.newsis.com/view/NISX20261204_0003896150
-
-### [stage] 국립고궁박물관, 조선·대한제국 만국박람회 특별전 개최…해외 유물 180여 건 공개
-- 매체 1곳 · 뉴시니어
-  - 뉴시니어: [뉴시니어 = 노태영 기자] 국가유산청 국립고궁박물관(관장 배민성)은 5일부터 2027년 2월 21일까지 서울 종로구 박물관 2층 기획전시실1에서 특별전 ‘만국박람회, 세계 앞에 선 조선과 대한제국’을 개최한다고 밝혔다. 이번 전시에서는 1893년 미국 시카고 컬럼비아 만국박람회와 19
-    https://www.nsenior.co.kr/news/article.html?no=139427
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 38개 확인, 사진 줄 0개)
@@ -655,21 +659,23 @@
   - 연합뉴스: (서울=연합뉴스) 김선우 기자 = 그룹 방탄소년단(BTS)이 빌보드 재팬 연간 차트 '핫 앨범' 정상에 올랐다.
     https://www.yna.co.kr/amp/view/AKR20261204080300005
 
-### 🔥 화제(매체 14곳) [movie] ‘폭설’ 90만 관객 눈앞…15일 연속 1위 [12월 2일 영화 박스오피스]
-- 매체 2곳 · ER 이코노믹리뷰 · 영화 '폭설', 박스오피스 1위 유지…100만 관객 눈앞 - 한국공공정책신문  ← 여러 곳이 썼다
-  - ER 이코노믹리뷰: ‘폭설’이 12월 2일 하루 3만1859명을 동원하며 15일 연속 박스오피스 1위를 지켰다. 누적 관객수는 89만9479명으로 90만명 돌파를 앞두고 있다.
-    https://www.econovill.com/news/articleView.html?idxno=759384
-  - 영화 '폭설', 박스오피스 1위 유지…100만 관객 눈앞 - 한국공공정책신문: [화담일보=김소영기자] 영화 ‘폭설’이 12월 3일 박스오피스 1위에 올랐다. 영화 ‘폭설’ 포스터 / 쇼박스 영화진흥위원회 통합전상망(KOBIS)이 12월 4일 발표한 3일 박스오피스 공식 순위에 따르면 홍의정, 박선우 감독의 영화 ‘폭설’이 1위를 차지하였다.
-    http://knpp.co.kr/news/610434
-
-### 🔥 화제(매체 12곳) [music] 방탄소년단, 日 빌보드 연간 차트 1위..'아리랑' 저력 입증
-- 매체 3곳 · iMBC 연예 · 스타뉴스 · 조선일보  ← 여러 곳이 썼다
+### 🔥 화제(매체 16곳) [music] 방탄소년단, 日 빌보드 연간 차트 1위..'아리랑' 저력 입증
+- 매체 4곳 · iMBC 연예 · 뉴스핌 · 스타뉴스 · 조선일보  ← 여러 곳이 썼다
   - 스타뉴스: 그룹 방탄소년단(BTS)이 2026년 빌보드 재팬 연간 차트에서 정상을 찍었다. 방탄소년단의 정규 5집 '아리랑'(ARIRANG)은 4일 발표된 빌보드 재팬의 2026년 연간 차트(집계 기간: 2025년 11월 24일~2026년 11월 22일)에서 종합 앨범 차트인 '핫 앨범'(Hot 
     https://www.starnewskorea.com/music/2026/12/04/2026120407012536156
   - iMBC 연예: 그룹 방탄소년단이 글로벌 음악시장 연말 결산 차트를 휩쓸었다. 4일 발표된 빌보드 재팬의 2026년 연간 차트(집계 기간 2025년 11월 24일~2026년 11월 22일)에 따르면 방탄소년단의 정규 5집 '아리랑'(ARIRANG)이 종합 앨범 차트인 '핫 앨범'(Hot Albums) 
     https://enews.imbc.com/News/RetrieveNewsInfo/526969
   - 조선일보: 방탄소년단이 2026년 빌보드 재팬 연간 핫 앨범 차트 1위를 기록하고, 스포티파이 9년 연속 최다 스트리밍 케이팝 아티스트로 선정되었습니다. 정규 5집 아리랑은 상반기 결산에 이어 연간 1위를 수성하며 글로벌 음악 시장에서의 독보적인 영향력을 다시 한번 증명했습니다.
     https://www.chosun.com/entertainments/music/2026/12/04/MM4WMZRXGBQWGZRTGNRTGNLBGM/
+  - 뉴스핌: [서울=뉴스핌] 최문선 기자 = 그룹 방탄소년단(BTS)이 일본 빌보드 연간 차트 정상을 차지하며 글로벌 영향력을 입증했다. 방탄소년단의 정규 5집 '아리랑(ARIRANG)'은 4일 발표된 빌보드 재팬 2026년 연간 차트에서 종합 앨범 차트인 '핫 앨범' 1위에 올랐다
+    https://www.newspim.com/news/view/20261204000709
+
+### 🔥 화제(매체 14곳) [movie] ‘폭설’ 90만 관객 눈앞…15일 연속 1위 [12월 2일 영화 박스오피스]
+- 매체 2곳 · ER 이코노믹리뷰 · 영화 '폭설', 박스오피스 1위 유지…100만 관객 눈앞 - 한국공공정책신문  ← 여러 곳이 썼다
+  - ER 이코노믹리뷰: ‘폭설’이 12월 2일 하루 3만1859명을 동원하며 15일 연속 박스오피스 1위를 지켰다. 누적 관객수는 89만9479명으로 90만명 돌파를 앞두고 있다.
+    https://www.econovill.com/news/articleView.html?idxno=759384
+  - 영화 '폭설', 박스오피스 1위 유지…100만 관객 눈앞 - 한국공공정책신문: [화담일보=김소영기자] 영화 ‘폭설’이 12월 3일 박스오피스 1위에 올랐다. 영화 ‘폭설’ 포스터 / 쇼박스 영화진흥위원회 통합전상망(KOBIS)이 12월 4일 발표한 3일 박스오피스 공식 순위에 따르면 홍의정, 박선우 감독의 영화 ‘폭설’이 1위를 차지하였다.
+    http://knpp.co.kr/news/610434
 
 ### 🔥 화제(매체 10곳) [movie] 소노스테이션, 장례지도사 대상 영화 특별 시사회
 - 매체 2곳 · 뉴스드림 · 상조매거진  ← 여러 곳이 썼다
@@ -718,64 +724,64 @@
 (검색어 32개 · 고른 영상 15개)
 
 ## EXO-KASE 엑소-카이세훈 'Waking Up The City' MV
-- 채널 SMTOWN · 조회수 9,063,683회 · 3일 전
+- 채널 SMTOWN · 조회수 9,568,778회 · 3일 전
 - `@youtube wWvcqdz_jgE` · https://www.youtube.com/watch?v=wWvcqdz_jgE
 
 ## PLAVE X RIIZE 'Lowkey' MV
-- 채널 SMTOWN · 조회수 1,972,249회 · 4일 전
+- 채널 SMTOWN · 조회수 1,995,589회 · 4일 전
 - `@youtube e5CWgZVzsvQ` · https://www.youtube.com/watch?v=e5CWgZVzsvQ
 
 ## TAEYEON 태연 'Unspecial' MV
-- 채널 SMTOWN · 조회수 1,883,949회 · 4일 전
+- 채널 SMTOWN · 조회수 1,913,614회 · 4일 전
 - `@youtube facbcD1b2B4` · https://www.youtube.com/watch?v=facbcD1b2B4
 
+## 새 얼굴의 등장! 기다렸던 그 가족이 온다! [가족계획 시즌2] 메인 예고편
+- 채널 쿠팡플레이 Coupang Play · 조회수 1,028,459회 · 3일 전
+- `@youtube yuoliDipGJQ` · https://www.youtube.com/watch?v=yuoliDipGJQ
+
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 874,815회 · 4일 전
+- 채널 tvN DRAMA · 조회수 878,182회 · 4일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
 ## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
-- 채널 tvN DRAMA · 조회수 693,666회 · 5일 전
+- 채널 tvN DRAMA · 조회수 694,844회 · 5일 전
 - `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
 
 ## KIIRAS - OVER U | Dance Society | Performance | 4K
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 368,430회 · 6일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 372,368회 · 6일 전
 - `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
 
 ## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 307,230회 · 4일 전
+- 채널 KBS Drama · 조회수 309,674회 · 4일 전
 - `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
 
+## [가족관계증명서 94회 예고] ＂얼마나 잘 살고 있는지＂, MBC 261204 방송
+- 채널 MBCdrama · 조회수 190,361회 · 2일 전
+- `@youtube -I8Tta3btDQ` · https://www.youtube.com/watch?v=-I8Tta3btDQ
+
 ## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
-- 채널 MBCdrama · 조회수 188,361회 · 3일 전
+- 채널 MBCdrama · 조회수 188,806회 · 4일 전
 - `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
 
 ## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 186,320회 · 5일 전
+- 채널 KBS Drama · 조회수 186,864회 · 5일 전
 - `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
 
-## [가족관계증명서 94회 예고] ＂얼마나 잘 살고 있는지＂, MBC 261204 방송
-- 채널 MBCdrama · 조회수 185,792회 · 1일 전
-- `@youtube -I8Tta3btDQ` · https://www.youtube.com/watch?v=-I8Tta3btDQ
-
 ## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 172,838회 · 5일 전
+- 채널 KBS Drama · 조회수 172,850회 · 5일 전
 - `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
 
 ## [가족관계증명서 91회 예고] ＂지후 씨 원래 이런 놈이었어?＂, MBC 261130 방송
-- 채널 MBCdrama · 조회수 171,136회 · 6일 전
+- 채널 MBCdrama · 조회수 171,119회 · 7일 전
 - `@youtube 2S7xxp88yqM` · https://www.youtube.com/watch?v=2S7xxp88yqM
 
 ## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 167,834회 · 3일 전
+- 채널 KBS Drama · 조회수 167,885회 · 3일 전
 - `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
 
 ## [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 154,481회 · 2일 전
+- 채널 KBS Drama · 조회수 154,796회 · 2일 전
 - `@youtube 7kmowznm0R8` · https://www.youtube.com/watch?v=7kmowznm0R8
-
-## [라이어 10회 예고] ＂민준호 안 죽였어요＂, MBC 261128 방송
-- 채널 MBCdrama · 조회수 149,341회 · 6일 전
-- `@youtube xEHJFQZexI0` · https://www.youtube.com/watch?v=xEHJFQZexI0
 
 
 
@@ -804,14 +810,6 @@
 ■ 교실에서 시작된 변화, 법과 제도를 움직이다
 교사들의 곁을 지켜 온 교권보호단은 현장에서 기존 제도의 한계와도 마주했다. 최근 경기도의 한 고등학교에서는 학교폭력 사안을 처리하던 교원 네 명이 한꺼번에 아동학대 혐의로 고소당했다. 교사들은 갈등을 키우지 않으려고 교육활동 침해 신고를 취하했지만, 아동학대 수사는 멈추지 않았다. 경찰이 자체적으로 종결할 수 없어, 혐의가 없더라도 짧게는 6개월 넘게 수사가 이어지기 때문이다. 이에 교권보호단은 정당한 교육활동의 판단 기준을 명확히 하고, 무혐의 사건은 수사 초기에 종결하며, 허위 신고로부터 교사를 보호하는 '교권 보호 3법' 개정을 국회에 제안했다. 최근 정부도 정당한 생활지도를 아동학대 대상에서 제외하는 대책을 내놓으면서, 교권보호단의 제안이 제도 개선이라는 결실로 이어지고 있다. 현장의 목소리가 만든 이 변화는 교실을 지키는 든든한 울타리가 될 수 있을까?
 교사가 무너지면 교실도 흔들리고, 그 피해는 결국 아이들에게 돌아간다. 교권 보호가 더 이상 교사 개인의 문제가 아닌 우리 사회가 함께 풀어야 할 과제인 이유다. 경기도교육청 교권보호단 출범 100일. 교사들의 곁을 지키기 위해 시작된 이 새로운 시도는 우리 교육에 어떤 가능성을 열어줄까? 배우 권해효의 깊이 있는 내레이션을 통해 교권 보호의 필요성과 교사, 학생, 학부모가 함께 만들어갈 교실의 미래를 조명한다. MBC 특집다큐멘터리 <교실을 지키는 교권보호단 : 100일의 기록>은 오늘 12월 4일(금) 오후 6시 5분에 방송된다.
-
-## KBS2 일일드라마 욕망의 덫 · 72회 — 12/04 19:50 방송
-- 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/yokmang
-- 보도자료 제목: [일일드라마 욕망의 덫] 12월 4일 예고편 / 19:50 방송
-- 유튜브 예고(공식 KBS Drama): `@youtube qWSXhgY-xZw` — [72화 예고] 나도, 도울 일이 없을까? [욕망의 덫] | KBS 방송
-- 사진(자유 이용, 출연자 설정환): `![설정환 · 사진 NewsInStar · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/%EC%84%A4%EC%A0%95%ED%99%98_%EB%B0%B0%EC%9A%B0.jpg)`
-
-72회 정선에게 꼬리를 밟힌 미란과 영훈이 몸을 사리는 사이, 해라는 영훈이 감춰 온 진실과 마주한다. 한편, 정선이 빼앗긴 자리를 되찾으려 고군분투하는 은설에게 석진이 손을 내미는데...
 
 ## KBS1 일일드라마 엄마가 미쳤어요 · 49회 — 12/04 20:30 방송
 - 출처: KBS 미리보기 · https://program.kbs.co.kr/1tv/drama/mompossible
@@ -957,6 +955,8 @@ SBS 금토드라마 ‘굿파트너2’ 5회는 오는 4일(금) 밤 9시 50분�
 ## SBS 비서진 — 12/04 방송
 - 출처: SBS 보도자료(예능) · https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9475
 - 보도자료 제목: [SBS 비서진] 이서진, 박정민·윤경호에 이어 화사의 남자 된다! ‘나쁜 남자’의 ‘Good Goodbye’는?
+- 사진(자유 이용, 출연자 이서진): `![이서진 · 사진 dispatchsns · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/7/7f/20180711_%EC%9D%B4%EC%84%9C%EC%A7%84.jpg)`
+- 사진(자유 이용, 출연자 박정민): `![박정민 · 사진 Acrofan.com · CC BY-SA 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/c/c8/JungMinNotAlone.jpg)`
 
 이서진, 박정민·윤경호에 이어 화사의 남자 된다! ‘나쁜 남자’의 ‘Good Goodbye’는?
 “선배님은 많이 잡아본 솜씨” 화사도 감탄한 ‘남주 경력직’ 이서진의 능숙한 스킨십?
