@@ -8,16 +8,18 @@ kind: 해설
 title: KBS2 대하드라마 '문무' 8회 '백과 흑'…고구려 승리에 흔들린 비담
 source_name: ''
 source_url: ''
-summary: KBS2 대하드라마 '문무'가 6일 밤 9시 20분 8회 '백과 흑'을 방송한다. 당의 승리를 내다본 비담과 달리 춘추의 예상대로 고구려가 이긴다. 비담은 진골들에게 배신당하고, 진골들은 대장군 알천을 앞세워 모의를 꾸민다.
+summary: KBS2 대하드라마 '문무'가 6일 밤 9시 20분 8회 '백과 흑'을 방송한다. 당의 승리를 내다본 비담과 달리 춘추의 예상대로
+  고구려가 이긴다. 비담은 진골들에게 배신당하고, 진골들은 대장군 알천을 앞세워 모의를 꾸민다.
 sources:
 - https://program.kbs.co.kr/2tv/drama/munmu
 - http://www.ksw-news.com/news/articleView.html?idxno=3058511
 - https://www.topstarnews.net/news/articleView.html?idxno=16271013
 - https://enews.imbc.com/News/RetrieveNewsInfo/524561
 - https://www.edaily.co.kr/News/Read?newsId=02820806645647688&mediaCodeNo=257
-status: approved
+status: published
+published_id: c-1905641b5c9ca64b2c52ad4cb7a81141b92c0fcf
+published_on: '2026-12-06'
 ---
-
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 문무 | 회차 · 8회
 > 방송 · 2026년 12월 6일(일) 밤 9시 20분

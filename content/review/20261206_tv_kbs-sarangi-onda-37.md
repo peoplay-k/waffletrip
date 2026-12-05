@@ -8,13 +8,15 @@ kind: 해설
 title: KBS2 '사랑이 온다' 37회, 한결 떠난 뒤 현범·해정 찾아간 규림
 source_name: ''
 source_url: ''
-summary: KBS2 주말드라마 '사랑이 온다'가 6일 밤 8시 37회를 방송한다. 한결이 집을 떠난 뒤 규림은 그리움 끝에 현범과 해정을 찾아간다. 학교로 돌아온 희나는 규오와의 문제를 더는 피하지 않기로 한다.
+summary: KBS2 주말드라마 '사랑이 온다'가 6일 밤 8시 37회를 방송한다. 한결이 집을 떠난 뒤 규림은 그리움 끝에 현범과 해정을 찾아간다.
+  학교로 돌아온 희나는 규오와의 문제를 더는 피하지 않기로 한다.
 sources:
 - https://program.kbs.co.kr/2tv/drama/loveonthemenu
 - https://www.youtube.com/watch?v=J5bh6YKuCoA
-status: approved
+status: published
+published_id: c-e9564a345f90cf51d0ca198c4d4293b625ccbd48
+published_on: '2026-12-06'
 ---
-
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 사랑이 온다 | 회차 · 37회
 > 방송 · 2026년 12월 6일(일) 밤 8시

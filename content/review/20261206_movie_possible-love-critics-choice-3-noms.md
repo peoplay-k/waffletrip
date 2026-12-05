@@ -8,7 +8,8 @@ kind: 해설
 title: 이창동 '가능한 사랑', 美 크리틱스 초이스 작품상 등 3개 부문 후보
 source_name: ''
 source_url: ''
-summary: 이창동 감독의 '가능한 사랑'이 제32회 크리틱스 초이스 어워즈 3개 부문 후보에 올랐다. 작품상과 최우수외국어영화상, 전도연의 여우주연상이다. 한국 배우가 이 시상식 여우주연상 후보에 든 것은 처음이다.
+summary: 이창동 감독의 '가능한 사랑'이 제32회 크리틱스 초이스 어워즈 3개 부문 후보에 올랐다. 작품상과 최우수외국어영화상, 전도연의 여우주연상이다.
+  한국 배우가 이 시상식 여우주연상 후보에 든 것은 처음이다.
 sources:
 - https://www.starnewskorea.com/movie/2026/12/05/2026120507482972993
 - https://www.hani.co.kr/arti/culture/movie/1290658.html
@@ -18,9 +19,10 @@ sources:
 - https://www.starnewskorea.com/star/2026/12/05/2026120507345675703
 - https://www.ytn.co.kr/_ln/0104_202612041503373983
 - https://news.jtbc.co.kr/article/NB12331170
-status: approved
+status: published
+published_id: c-f49c65046d608a13c86ec4c466d65d3965d6abba
+published_on: '2026-12-06'
 ---
-
 이창동 감독의 영화 '가능한 사랑'이 미국 크리틱스 초이스 어워즈 3개 부문 후보에 올랐다.
 작품상과 최우수외국어영화상, 여우주연상이다.
 여우주연상 후보는 전도연이다.

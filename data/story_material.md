@@ -38,6 +38,13 @@
   - Hawaii News Now: Breezy trade winds are carrying clouds and passing showers across the Hawaiian Islands.
     https://www.hawaiinewsnow.com/2026/12/05/first-alert-forecast-winds-waves-pickup-this-weekend/
 
+### DOH releases report on Hurricane Lowell recovery survey
+- 매체 2곳 · Hawaii News Now · Maui Now  ← 여러 곳이 썼다
+  - Hawaii News Now: The Hawaiʻi Department of Health Kaua‘i District Health Office has released its report of the Hurricane Lowell Community Assessment for Public Health Emergency 
+    https://www.hawaiinewsnow.com/2026/12/05/doh-releases-report-hurricane-lowell-recovery-survey/
+  - Maui Now: The Hawaiʻi Department of Health, Kaua‘i District Health Office has released its report of the Hurricane Lowell Community Assessment for Public Health Emergency
+    https://mauinow.com/2026/12/05/kauai-district-health-office-releases-report-on-hurricane-lowell-recovery-casper-survey/
+
 ## 베트남
 
 ### 제6회 호치민시 관광 주간 개막
@@ -96,6 +103,11 @@
 
 ## 제주
 
+### 남부·제주 중심 비…전국 강풍 주의 [날씨]
+- 매체 1곳 · SBS 뉴스
+  - SBS 뉴스: 12월에 이례적인 호우가 쏟아졌습니다. 오늘은 남부를 중심으로 비가 더 이어진다고 하는데요.
+    https://news.sbs.co.kr/news/endPage.do?news_id=N1008879374
+
 ### 겨울에 때아닌 세찬 비…서해안·제주 강풍특보 [날씨]
 - 매체 1곳 · SBS 뉴스
   - SBS 뉴스: 주말 동안 겨울 호우에 주의하셔야겠습니다. 강한 비가 예상되는데요.
@@ -115,11 +127,6 @@
 - 매체 1곳 · 뉴시스
   - 뉴시스: 트리니티항공이 1일부터 인천 및 제주에서 출발하는 마카오 노선 운항을 시작했다. 인천~마카오 노선은 매일 운항한다.
     https://nwww.newsis.com/view/NISX20261201_0003889995
-
-### 전북무주·광양·제주 산간 5일 밤 강한 비 예보…호우 대비 필요
-- 매체 1곳 · 투어코리아
-  - 투어코리아: [투어코리아=유지훈 기자] 5일 밤 전북 무주와 전남 광양·구례, 제주 산간지역 등에 시간당 20㎜ 안팎의 강한 비가 내릴 것으로 예보돼 주민과 관광객들의 각별한 주의가 요구된다. 기상청 예보에 따르면 이날 밤 무주를 비롯한 전라 동부 일부 지역과 제주 산간지역에 강한 비가 내릴 가능성
-    https://www.tournews21.com/news/articleView.html?idxno=149918
 
 ## 일본
 
@@ -286,10 +293,10 @@
   - 트래블데일리: 서울관광재단 홍보팀은 도심 곳곳에 연말연시 불빛이 더해지는 12월을 맞아, 빛의 미학과 아름다운 야경을 만날 수 있는 서울의 현대건축 명소 5곳을 소개한다. 건축 기행은 건물의 외형을 감상하는 일을 넘어 건축가가 공간에 담아낸 철학을 살펴보는 여행이다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72915
 
-### 방한객 늘었지만 체류·지출은 감소…공연·야간관광으로 지방 1박 유도
-- 매체 1곳 · 이데일리
-  - 이데일리: 내년 국내 관광시장에서는 인공지능(AI)으로 여행 정보를 찾고 취향에 맞는 지역을 짧게 여러 번 방문하는 수요를 실제 지역 숙박과 소비로 연결하는 실행 전략이 성패를 가를 전망이다. 단순 방문객 수 확대를 넘어 ‘지역에 머무는 시간과 지역에 남는 가치’를 관광정책의 ...
-    https://www.edaily.co.kr/News/Read?newsId=01105366645675896&mediaCodeNo=257
+### 외국인 관광객, 서울서 지갑 열기 쉬워진다…‘글로벌 결제 앱’ 구축
+- 매체 1곳 · 헤럴드경제
+  - 헤럴드경제: [헤럴드경제=신상윤 기자] 서울시가 외국인 관광객의 결제 편의와 관광 서비스 접근성을 높이기 위해 통합 결제플랫폼 구축에 나선다. 서울시는 외국인 관광객이 스마트폰
+    https://mbiz.heraldcorp.com/article/10959661
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 33건)
 
@@ -479,6 +486,20 @@
   - 베리타스알파: [베리타스알파=김하연 기자] 고려대가 프랑스 파리 세르누치박물관(Musée Cernuschi)과 함께 기획한 특별전 '한국-선비의 나라, 1600-1900(Corée : Le royaume des lettrés, 1600-1900)'이 11월20일 파리에서 막을 올렸다. 전시는 내년
     https://www.veritas-a.com/news/articleView.html?idxno=641169
 
+### [stage] 오케스트라로 만나는 서부 영화음악
+- 매체 2곳 · 뉴스파이어 · 충청일보
+  - 뉴스파이어: [뉴스파이어] 대전아트필하모닉오케스트라는 8일 오후 7시 30분, 대전시립연정국악원 큰마당에서 기획연주회 3‘황야의 오케스트라’를 개최한다. 이번 연주회는 서부 영
+    https://www.newsfire.co.kr/news/articleView.html?idxno=2021940
+  - 충청일보: 광활한 황야를 질주하는 말발굽과 고독한 무법자의 하모니카 선율, 서부 개척시대의 모험을 담은 영화음악이 오케스트라의 웅장한 울림으로 재현된다. 대전아트필하모닉오케스트라는 오는 8일 오후 7시 30분 대전시립연정국악원 큰마당에서 기획연주회 3 '황야의 오케스트라'를 선보인다.
+    https://www.ccdailynews.com/news/articleView.html?idxno=2455021
+
+### [stage] 대전시립교향악단 크리스마스 인 뉴욕
+- 매체 2곳 · 뉴스파이어 · 코리아투데이뉴스
+  - 뉴스파이어: [뉴스파이어] 대전시립교향악단은 9일~10일 오후 7시 30분, 대전예술의전당 앙상블홀에서 디스커버리 시리즈 7 ‘크리스마스 in New York’을 선보인다. 이
+    https://www.newsfire.co.kr/news/articleView.html?idxno=2021941
+  - 코리아투데이뉴스: 
+    https://www.ktnnews.co.kr/134058
+
 ### [stage] 홀라이브, 2027년 1월 여의도 KBS홀서 오케스트라 콘서트 개최
 - 매체 1곳 · 홀라이브, 2027년 1월 여의도 KBS홀서 오케스트라 콘서트 개최 - 한국공공정책신문
   - 홀라이브, 2027년 1월 여의도 KBS홀서 오케스트라 콘서트 개최 - 한국공공정책신문: 2027년 1월 여의도 케이비에스홀서 두 차례 공연 버추얼 아이돌의 노래가 2027년 1월 서울 여의도 케이비에스홀에서 오케스트라 편곡으로 연주된다. 커버 코퍼레이션 보도자료에 따르면 홀라이브는 에스엠지 홀딩스와 협력해 2027년 1월 23일과 24일 총 2회 공연으로 '홀라이브 콘서트
@@ -489,25 +510,15 @@
   - 제민일보: 지브리와 디즈니 애니메이션의 영화음악을 오케스트라로 듣는 공연이 6일 서울 광화문 세종문화회관에서 열린다. 세종문화회관 공연 일정에 따르면 ‘지브리&디즈니 영화음악 FESTA’는 이날 오후 4시 세종대극장에서 한 차례 공연한다.
     http://www.jemin.com/news/articleView.html?idxno=850234
 
+### [stage] 전남 8개 지역 드림오케스트라, 강진서 연합연주회
+- 매체 1곳 · 전남일보|진일보
+  - 전남일보|진일보: 강진에 울려 퍼진 전남 아이들의 합주전남꿈키움드림오케스트라와 전남영재드림오케스트라가 5일 강진 제2실내체육관에서 연합연주회를 열었다. 목포·나주·함평·진도·해남·장
+    https://www.jnilbo.com/news/articleView.html?idxno=90000090293
+
 ### [stage] 한·불 수교 140주년 폐막공연 부산서 열린다…오페라 주니어 내한
 - 매체 1곳 · 뉴시스
   - 뉴시스: [부산=뉴시스]진민현 기자 = 한·불 수교 140주년을 기념하는 폐막공연이 부산에서 열린다. 부산문화회관은 오는 18일 오후 7시30분 중극장에서 주한 프랑스대사관과 협력해 프랑스 몽펠리에 국립오페라 소속 청소년 합창단 '오페라 주니어' 초청 공연을 개최한다고 6일 밝혔다.
     https://www.newsis.com/view/NISX20261204_0003896776
-
-### [stage] 오케스트라로 만나는 서부 영화음악
-- 매체 1곳 · 뉴스파이어
-  - 뉴스파이어: [뉴스파이어] 대전아트필하모닉오케스트라는 8일 오후 7시 30분, 대전시립연정국악원 큰마당에서 기획연주회 3‘황야의 오케스트라’를 개최한다. 이번 연주회는 서부 영
-    https://www.newsfire.co.kr/news/articleView.html?idxno=2021940
-
-### [stage] 진천군립교향악단, 군민과 함께한 아름다운 선율···희망의 송년음악회
-- 매체 1곳 · 공뉴스
-  - 공뉴스: 충북 진천군이 군민들에게 수준 높은 문화예술 공연을 선보이며 한 해를 마무리하는 특별한 음악의 장을 마련했다. 진천군립교향악단과 함께하는 '2026 송년음악회'가
-    https://www.bzeronews.com/news/articleView.html?idxno=826382
-
-### [stage] 팝 피아니스트 이권희, 커피 향 머금은 소소한 송년 콘서트 연다
-- 매체 1곳 · 경북신문
-  - 경북신문: 
-    https://www.kbsm.net/news/view.php?idx=544666
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 34개 확인, 사진 줄 5개)
@@ -578,7 +589,7 @@
     https://www.starnewskorea.com/music/2026/12/05/2026120521503833476
 
 ---
-거리 116건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 117건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -588,63 +599,63 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## EXO-KASE 엑소-카이세훈 'Waking Up The City' MV
-- 채널 SMTOWN · 조회수 9,928,449회 · 4일 전
+- 채널 SMTOWN · 조회수 9,932,078회 · 4일 전
 - `@youtube wWvcqdz_jgE` · https://www.youtube.com/watch?v=wWvcqdz_jgE
 
 ## PLAVE X RIIZE 'Lowkey' MV
-- 채널 SMTOWN · 조회수 2,238,133회 · 5일 전
+- 채널 SMTOWN · 조회수 2,241,326회 · 5일 전
 - `@youtube e5CWgZVzsvQ` · https://www.youtube.com/watch?v=e5CWgZVzsvQ
 
 ## TAEYEON 태연 'Unspecial' MV
-- 채널 SMTOWN · 조회수 2,220,039회 · 5일 전
+- 채널 SMTOWN · 조회수 2,224,655회 · 5일 전
 - `@youtube facbcD1b2B4` · https://www.youtube.com/watch?v=facbcD1b2B4
 
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 907,350회 · 5일 전
+- 채널 tvN DRAMA · 조회수 907,648회 · 5일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
 ## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
-- 채널 tvN DRAMA · 조회수 703,863회 · 7일 전
+- 채널 tvN DRAMA · 조회수 703,903회 · 7일 전
 - `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
 
-## 체포하겠어 - 아일릿(ILLIT) [뮤직뱅크/Music Bank] | KBS 261204 방송
-- 채널 KBS Kpop · 조회수 370,580회 · 1일 전
-- `@youtube wnP27wBrSs8` · https://www.youtube.com/watch?v=wnP27wBrSs8
-
 ## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 352,879회 · 6일 전
+- 채널 KBS Drama · 조회수 353,200회 · 6일 전
 - `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
 
 ## [가족관계증명서 94회 예고] ＂얼마나 잘 살고 있는지＂, MBC 261204 방송
 - 채널 MBCdrama · 조회수 206,209회 · 3일 전
 - `@youtube -I8Tta3btDQ` · https://www.youtube.com/watch?v=-I8Tta3btDQ
 
+## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 192,200회 · 7일 전
+- `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
+
 ## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
-- 채널 MBCdrama · 조회수 192,037회 · 5일 전
+- 채널 MBCdrama · 조회수 192,052회 · 5일 전
 - `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
 
 ## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 175,748회 · 7일 전
+- 채널 KBS Drama · 조회수 175,899회 · 7일 전
 - `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
 
 ## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 171,759회 · 5일 전
+- 채널 KBS Drama · 조회수 171,763회 · 5일 전
 - `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
 
 ## [MV] One Half(이분의일) _ DDAOMDDAOM(따옴따옴)
-- 채널 1theK (원더케이) · 조회수 154,065회 · 4일 전
+- 채널 1theK (원더케이) · 조회수 154,286회 · 4일 전
 - `@youtube qSufWayh8dQ` · https://www.youtube.com/watch?v=qSufWayh8dQ
 
+## [라이어 11회 예고] ＂언젠가 죽이러 올 인간＂, MBC 261204 방송
+- 채널 MBCdrama · 조회수 150,664회 · 7일 전
+- `@youtube 4NJDX35lp0A` · https://www.youtube.com/watch?v=4NJDX35lp0A
+
 ## [스페셜 예고] "사기 전과 2범을 누가 믿어주겠어요?" 새롭게 시작하는 그날의 진실 #두번째시그널
-- 채널 tvN DRAMA · 조회수 136,745회 · 1일 전
+- 채널 tvN DRAMA · 조회수 137,175회 · 2일 전
 - `@youtube dgXIaTwbvXg` · https://www.youtube.com/watch?v=dgXIaTwbvXg
 
-## [MV] TNAGR (티네이저) _ Ballin'
-- 채널 1theK (원더케이) · 조회수 108,361회 · 3일 전
-- `@youtube HPJVkdS5Svs` · https://www.youtube.com/watch?v=HPJVkdS5Svs
-
 ## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 103,794회 · 0일 전
+- 채널 KBS Drama · 조회수 110,834회 · 0일 전
 - `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
 
 
@@ -717,6 +728,21 @@ MBC ‘엔하이픈 특집 쇼 : 미드나잇 러브 송’(연출: 장우성)�
 한편, 이번 특집 쇼의 볼거리는 무대뿐만이 아니다. 예고 영상에는 ‘이 쇼가 시작된 단 하나의 이유’라는 자막에 이어 팬클럽 ‘엔진(ENGENE)’을 향해 각자의 매력을 어필하는 엔하이픈 멤버들의 모습이 담겨 눈길을 끈다. 사랑을 주제로 한 다양한 질문에 답하는 것은 물론, ‘엔진’과의 상견례를 콘셉트로 한 상황극을 통해 한 치의 양보 없는 사랑 고백 대전을 펼칠 예정이다. 무대 위 카리스마 넘치는 모습과는 또 다른 멤버들의 유쾌한 매력과 남다른 팬 사랑이 웃음과 설렘을 동시에 안길 전망이다.
 겨울밤을 따스하게 녹일 MBC ‘엔하이픈 특집 쇼 : 미드나잇 러브 송’은 오는 12월 6일(일) 밤 11시 35분 MBC에서 UHD 초고화질로 만나볼 수 있다.
 
+## MBC ? — 12/06 방송
+- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37023
+- 보도자료 제목: 탐사기획 [스트레이트] 중국에서 중고 거래까지…“‘AI 커닝’을 팝니다”
+
+* 방송 : 12월 6일(일) 저녁 8시 30분
+[스트레이트] 중국에서 중고 거래까지…“‘AI 커닝’을 팝니다”
+올해 수학능력시험을 앞두고 전국을 들썩이게 만든 AI 부정행위. 부랴부랴 정부가 부정행위 방지 대책을 내놨지만, 수능 시험장에서 1백여 명 이상이 부정행위 의심자로 적발됐다. 논술 시험에서도 초소형 카메라와 AI를 연동해 부정행위를 한 수험생이 적발되기도 했다. 오랜 기간 시험을 준비해 온 이들은 AI 부정행위를 보며 커다란 충격과 허탈감에 빠질 수밖에 없었다.
+문제는 하루가 다르게 발전하고 있는 AI 기술이 발전하면서 부정행위를 막을 방법도 사실상 불가능해지고 있다는 것. 외부 인터넷과 연결이 필요 없는 AI 안경, 그리고 아예 AI 안경을 뛰어넘는 AI 렌즈의 시판도 시간문제다. 이 때문에 시험에 대한 회의, 나아가 학습과 교육 무용론까지 번지고 있다. 지금까지 우리 공동체를 지탱했던 공정과 신뢰가 한순간에 무너질 수 있다는 우려까지 제기된다.
+AI 스마트 안경과 초소형 카메라 등 부정행위 장비들은 어떻게 유통되는 걸까. <스트레이트>는 전 세계 AI 산업의 중심지 중 하나인 중국 선전을 현지 취재하는 과정에서 은밀한 거래 현장을 포착했다. 또 최첨단 AI 기술의 발전상을 살펴보고, 이 변혁의 시기, 우리는 어떻게 준비해야 할지 고민해봤다.
+[스트레이트] 김재규는 진짜 ‘내란범’인가
+1979년 10월 26일 저녁, 궁정동 안가에서 벌어진 총격. 유신독재를 이어가던 절대 권력자 박정희 전 대통령을 권총으로 쏴 숨지게 한 김재규 중앙정보부장은 법정에서 “자유민주주의를 회복하기 위해 야수의 심정으로 유신의 심장을 쐈다”고 범행 이유를 밝혔다.
+우리 현대사에서 가장 충격적인 사건 중 하나로, 대한민국의 역사를 바꾼 사건으로 꼽히는 10.26. 김재규 부장 외에도 당일 지시를 받고 범행에 가담했던 수행 비서관 박흥주 대령, 중앙정보부 박선호 의전과장 그리고 뒤처리를 맡았던 이기주, 김태원 경비원과 유성옥 운전사까지 모두 사형에 처해졌다. 10.26 사건부터 사형집행까지 걸린 시간은 불과 7개월. 대법원 확정판결이 내려진 지 불과 나흘 만에 사형이 집행됐다.
+이들의 죄명은 ‘내란목적살인죄’. 이 죄명으로 처벌된 건 이들이 처음이다. 하지만 법적 판결과 별개로 김재규의 범행이 과연 내란이었는지는 47년이 지난 지금까지도 치열한 논쟁거리였다. 그리고 이제 열흘 뒤인 16일, 이에 대한 재심 선고가 내려진다.
+<스트레이트>는 김재규와 부하들이 ‘내란범’이 된 석연치 않은 과정을 되짚어봤다. 그리고 이때의 판단과, 2년 전 우리가 직접 겪었던 12?3 내란 심판 과정에서 사법부의 판단은 어떻게 달라졌는지 심층 분석했다.
+
 ## SBS 인기가요 — 12/06 방송
 - 출처: SBS 보도자료(예능) · https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9481
 - 보도자료 제목: [SBS 인기가요] EXO 찬열, SBS ‘인기가요’ 스페셜 MC 출격! ‘EXO-KASE’ 유닛 데뷔 지원사격
@@ -735,7 +761,6 @@ Copyright © SBS & SBSi. All rights reserved.
 ## SBS 런닝맨 — 12/06 방송
 - 출처: SBS 보도자료(예능) · https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9480
 - 보도자료 제목: [SBS 런닝맨] 트와이스 나연X있지 채령X아일릿 원희, ‘런닝맨’ 출격! 3·4·5세대 걸그룹 총집합
-- 사진(자유 이용, 출연자 나연): `![나연 · 사진 TV10 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/2/2d/Nayeon_in_November_2025.png)`
 
 트와이스 나연X있지 채령X아일릿 원희, ‘런닝맨’ 출격! 3·4·5세대 걸그룹 총집합
 솔로 신곡부터 대표곡 메들리까지! 오프닝부터 후끈 달아오른 세대별 댄스 신고식

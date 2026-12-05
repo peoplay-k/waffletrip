@@ -8,7 +8,8 @@ kind: 해설
 title: 있지, 'AAA 2026' 대상 '올해의 뮤직 아이콘' 수상
 source_name: ''
 source_url: ''
-summary: 그룹 있지(ITZY)가 'AAA 2026'에서 대상 '올해의 뮤직 아이콘'을 받았다. 시상식은 5일 대만 가오슝 내셔널 스타디움에서 열렸다. 멤버 유나는 배우 이홍내와 함께 넥스트 웨이브상을 받았다.
+summary: 그룹 있지(ITZY)가 'AAA 2026'에서 대상 '올해의 뮤직 아이콘'을 받았다. 시상식은 5일 대만 가오슝 내셔널 스타디움에서
+  열렸다. 멤버 유나는 배우 이홍내와 함께 넥스트 웨이브상을 받았다.
 sources:
 - https://www.starnewskorea.com/star/2026/12/05/2026120514342498971
 - https://www.starnewskorea.com/star/2026/12/05/2026120513552828135
@@ -20,9 +21,10 @@ sources:
 - https://www.starnewskorea.com/star/2026/11/05/2026110511064634183
 - https://www.starnewskorea.com/star/2026/12/05/2026120514104257023
 - https://www.mk.co.kr/en/entertain/12226837
-status: approved
+status: published
+published_id: c-53d6b5827e7ed9adc618614b74457e743f4d11b1
+published_on: '2026-12-06'
 ---
-
 그룹 있지(ITZY)가 'AAA 2026'에서 대상을 받았다.
 부문 이름은 '올해의 뮤직 아이콘'이다.
 같은 날 멤버 유나도 따로 트로피를 들었다.
