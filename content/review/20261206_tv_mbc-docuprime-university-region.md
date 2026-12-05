@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "MBC 다큐프라임 '대학이 살아야 지역이 산다', 국립경국대 공공형 대학 실험 조명"
+title: MBC 다큐프라임 '대학이 살아야 지역이 산다', 국립경국대 공공형 대학 실험 조명
 source_name: ''
 source_url: ''
-summary: MBC 다큐프라임이 6일 오전 7시 40분 특집 '대학이 살아야 지역이 산다'를 방송한다. 2025년 3월 출범한 국립경국대학교의 공공형 대학 실험을 따라간다. 장민호와 안주희 아나운서가 안동과 예천을 찾는다.
+summary: MBC 다큐프라임이 6일 오전 7시 40분 특집 '대학이 살아야 지역이 산다'를 방송한다. 2025년 3월 출범한 국립경국대학교의
+  공공형 대학 실험을 따라간다. 장민호와 안주희 아나운서가 안동과 예천을 찾는다.
 sources:
-  - https://with.mbc.co.kr/pr/press/view.html?idx=37020
-status: approved
+- https://with.mbc.co.kr/pr/press/view.html?idx=37020
+status: published
+published_id: c-708abae295d10c26977d2b25b8fa358b96e9d23c
+published_on: '2026-12-06'
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 다큐프라임 | 특집 · 대학이 살아야 지역이 산다

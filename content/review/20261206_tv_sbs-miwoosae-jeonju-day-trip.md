@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "SBS '미운 우리 새끼' 임원희·김광규, 패키지로 떠난 당일치기 전주 여행"
+title: SBS '미운 우리 새끼' 임원희·김광규, 패키지로 떠난 당일치기 전주 여행
 source_name: ''
 source_url: ''
-summary: SBS '미운 우리 새끼'가 6일 밤 9시 임원희와 김광규의 전주 당일치기 패키지 여행을 공개한다. 같은 아파트 이웃이 된 두 사람이 올해 마지막 단풍 구경에 나선다. 여행 중 첫눈을 맞는 돌발 상황도 벌어진다.
+summary: SBS '미운 우리 새끼'가 6일 밤 9시 임원희와 김광규의 전주 당일치기 패키지 여행을 공개한다. 같은 아파트 이웃이 된 두 사람이
+  올해 마지막 단풍 구경에 나선다. 여행 중 첫눈을 맞는 돌발 상황도 벌어진다.
 sources:
-  - https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9478
-status: approved
+- https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9478
+status: published
+published_id: c-7ea8860646a60fda4c0f6c593555479d7875a6dd
+published_on: '2026-12-06'
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 미운 우리 새끼 | 방송 · 2026년 12월 6일(일) 밤 9시

@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS 'AI 드라마 부활수업' 정복자들 마지막 편, 유배지의 나폴레옹"
+title: EBS 'AI 드라마 부활수업' 정복자들 마지막 편, 유배지의 나폴레옹
 source_name: ''
 source_url: ''
-summary: EBS1이 6일 밤 11시 'AI 드라마 - 부활수업' 나폴레옹 편을 방송한다. 정복자들 시리즈의 네 번째이자 마지막 편이다. 대사는 고전 사료를 바탕으로 재구성했고 김대보 교수가 학술 자문을 맡았다.
+summary: EBS1이 6일 밤 11시 'AI 드라마 - 부활수업' 나폴레옹 편을 방송한다. 정복자들 시리즈의 네 번째이자 마지막 편이다. 대사는
+  고전 사료를 바탕으로 재구성했고 김대보 교수가 학술 자문을 맡았다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005695970
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005695970
+status: published
+published_id: c-1a0b402801832449fbba7c871b0a1074549f88e0
+published_on: '2026-12-06'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · AI 드라마 - 부활수업 | 편 · 정복자들, 나폴레옹
