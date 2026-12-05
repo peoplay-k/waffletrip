@@ -4,14 +4,16 @@ channel: travel
 region: taiwan
 section: news
 kind: 해설
-title: "아이들 슈화, 2년 연속 타오위안 관광홍보대사…'슈슈투어' 영상 공개"
+title: 아이들 슈화, 2년 연속 타오위안 관광홍보대사…'슈슈투어' 영상 공개
 source_name: ''
 source_url: ''
-summary: "아이들 슈화가 2년 연속 대만 타오위안 관광홍보대사를 맡았다. 타오위안시 관광여행국 SNS에 '슈슈투어' 영상이 올라왔다. 타오위안공항은 2027년 제3터미널 개장을 목표로 한다."
+summary: 아이들 슈화가 2년 연속 대만 타오위안 관광홍보대사를 맡았다. 타오위안시 관광여행국 SNS에 '슈슈투어' 영상이 올라왔다. 타오위안공항은
+  2027년 제3터미널 개장을 목표로 한다.
 sources:
 - https://www.frame-less.co.kr/news/articleView.html?idxno=6321
 - https://www.sportsworldi.com/newsView/20261202503051
-status: approved
+status: duplicate
+duplicate_of: 20261203_taiwan_shuhua-taoyuan-ambassador-shushu-tour.md
 ---
 그룹 아이들(i-dle) 슈화가 2년째 대만 타오위안의 관광홍보대사로 나선다.
 고향 도시를 소개하는 '슈슈투어' 영상도 공개됐다.

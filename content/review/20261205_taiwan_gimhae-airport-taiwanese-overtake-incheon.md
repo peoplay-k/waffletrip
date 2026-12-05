@@ -4,15 +4,18 @@ channel: travel
 region: taiwan
 section: data
 kind: 해설
-title: "방한 대만인, 김해공항 입국이 인천 앞질러…부산 직행 늘었다"
+title: 방한 대만인, 김해공항 입국이 인천 앞질러…부산 직행 늘었다
 source_name: ''
 source_url: ''
-summary: "대만 관광객의 김해공항 입국이 인천공항을 앞서는 달이 이어지고 있다. 김해공항의 외국인 입국 증가율은 수도권 공항의 2.7배에 이른다. 방한 대만인 10명 중 4명이 부산으로 향한다."
+summary: 대만 관광객의 김해공항 입국이 인천공항을 앞서는 달이 이어지고 있다. 김해공항의 외국인 입국 증가율은 수도권 공항의 2.7배에 이른다.
+  방한 대만인 10명 중 4명이 부산으로 향한다.
 sources:
 - https://www.munhwa.com/article/11636181
 - https://www.edaily.co.kr/News/Read?newsId=01548166645650312&mediaCodeNo=257
 - https://www.busan.com/view/busan/view.php?code=2026120413333072263
-status: approved
+status: published
+published_id: c-eaba25c5433fd416f4c6613ffdf80386e676594d
+published_on: '2026-12-05'
 ---
 한국을 찾는 대만인이 인천보다 김해공항으로 더 많이 들어오고 있다.
 외국인 관광객 입국이 수도권에 쏠리던 구도가 조금씩 바뀌는 모양새다.

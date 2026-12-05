@@ -4,15 +4,18 @@ channel: travel
 region: kota
 section: news
 kind: 보도자료
-title: "모두투어, 청주·광주·대구서 '사바 로드쇼 2026' 마쳐…코타키나발루 판매 강화"
+title: 모두투어, 청주·광주·대구서 '사바 로드쇼 2026' 마쳐…코타키나발루 판매 강화
 source_name: ''
 source_url: ''
-summary: "모두투어가 말레이시아·사바 관광청과 '말레이시아 사바 로드쇼 2026'을 마쳤다. 청주·광주·대구에서 열렸다. 동계 성수기 코타키나발루 상품 판매를 키운다."
+summary: 모두투어가 말레이시아·사바 관광청과 '말레이시아 사바 로드쇼 2026'을 마쳤다. 청주·광주·대구에서 열렸다. 동계 성수기 코타키나발루
+  상품 판매를 키운다.
 sources:
 - http://www.ttlnews.com/news/articleView.html?idxno=3168852
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72903
 - https://www.fetv.co.kr/news/articleView.html?idxno=314707
-status: approved
+status: published
+published_id: c-a0f95cdd00e23e6c7169da08fd9731dd2c640713
+published_on: '2026-12-05'
 ---
 모두투어가 지방 도시를 돌며 코타키나발루 상품 판매망을 다졌다.
 겨울 성수기를 앞두고 현지 관광업계와 직접 얼굴을 맞댄 행보다.
