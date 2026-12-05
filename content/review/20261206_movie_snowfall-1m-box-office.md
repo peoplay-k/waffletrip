@@ -5,15 +5,18 @@ category: movie
 region: ''
 section: news
 kind: 해설
-title: "김윤석·구교환 '폭설', 개봉 18일째 100만 관객 돌파…17일 연속 1위"
+title: 김윤석·구교환 '폭설', 개봉 18일째 100만 관객 돌파…17일 연속 1위
 source_name: ''
 source_url: ''
-summary: "영화 '폭설'이 개봉 18일째인 5일 누적 관객 100만 명을 넘었다. 박스오피스에서는 17일 연속 1위를 지켰다. 배급사 쇼박스가 5일 오후 밝혔다."
+summary: 영화 '폭설'이 개봉 18일째인 5일 누적 관객 100만 명을 넘었다. 박스오피스에서는 17일 연속 1위를 지켰다. 배급사 쇼박스가
+  5일 오후 밝혔다.
 sources:
-  - https://www.yna.co.kr/view/AKR20261205037700005
-  - https://www.g-enews.com/article/Entertainment/2026/12/202612051603093706139bf6e4b2_1
-  - https://www.econovill.com/news/articleView.html?idxno=759700
-status: approved
+- https://www.yna.co.kr/view/AKR20261205037700005
+- https://www.g-enews.com/article/Entertainment/2026/12/202612051603093706139bf6e4b2_1
+- https://www.econovill.com/news/articleView.html?idxno=759700
+status: published
+published_id: c-5ece65a72e23d2f592d0bb0621ccb2fcdbafc224
+published_on: '2026-12-06'
 ---
 김윤석과 구교환이 주연한 영화 '폭설'이 개봉 18일째인 5일 누적 관객 100만 명을 넘었다.
 

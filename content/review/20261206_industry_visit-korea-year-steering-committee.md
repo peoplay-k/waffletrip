@@ -4,13 +4,16 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "한국방문의해위원회, 제62차 운영위 열고 2027년 사업계획 논의"
+title: 한국방문의해위원회, 제62차 운영위 열고 2027년 사업계획 논의
 source_name: ''
 source_url: ''
-summary: "한국방문의해위원회가 1일 서울 여의도에서 제62차 운영위원회를 열었다. '2027~2029 한국방문의 해'를 앞두고 외래관광객의 지역 분산과 소비 확대를 다뤘다. 신규 위원사 확대도 논의했다."
+summary: 한국방문의해위원회가 1일 서울 여의도에서 제62차 운영위원회를 열었다. '2027~2029 한국방문의 해'를 앞두고 외래관광객의 지역
+  분산과 소비 확대를 다뤘다. 신규 위원사 확대도 논의했다.
 sources:
-  - https://www.traveltimes.co.kr/news/articleView.html?idxno=500863
-status: approved
+- https://www.traveltimes.co.kr/news/articleView.html?idxno=500863
+status: published
+published_id: c-b13c4a5fa9c513037add05548de2ac65993ffb3a
+published_on: '2026-12-06'
 ---
 '2027~2029 한국방문의 해'를 앞두고 외래관광객을 지방으로 분산하고 관광 소비를 늘리기 위한 민관 협력이 본격화된다.
 

@@ -4,13 +4,16 @@ channel: travel
 region: vietnam
 section: news
 kind: 해설
-title: "호치민시 관광국, 베트남항공과 독일·오스트리아 여행사 초청 팸투어"
+title: 호치민시 관광국, 베트남항공과 독일·오스트리아 여행사 초청 팸투어
 source_name: ''
 source_url: ''
-summary: "호치민시 관광국이 12월 2~5일 독일과 오스트리아 여행사 관계자를 초청해 답사 프로그램을 열었다. 베트남항공이 함께했다. 참가 업체들은 호치민을 상품 목적지로 검토하고 있다."
+summary: 호치민시 관광국이 12월 2~5일 독일과 오스트리아 여행사 관계자를 초청해 답사 프로그램을 열었다. 베트남항공이 함께했다. 참가 업체들은
+  호치민을 상품 목적지로 검토하고 있다.
 sources:
-  - https://www.vietnam.vn/ko/doanh-nghiep-du-lich-duc-ao-khao-sat-diem-den-tphcm
-status: approved
+- https://www.vietnam.vn/ko/doanh-nghiep-du-lich-duc-ao-khao-sat-diem-den-tphcm
+status: published
+published_id: c-3574398fc2debe0eb598960658ba3a78aa36a5be
+published_on: '2026-12-06'
 ---
 독일과 오스트리아 여행업계가 호치민시를 새 여행 목적지로 눈여겨보고 있다.
 

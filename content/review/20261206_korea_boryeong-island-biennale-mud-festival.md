@@ -4,16 +4,19 @@ channel: travel
 region: korea
 section: news
 kind: 보도자료
-title: "보령시, 주한외교사절에 '2027 섬비엔날레'·머드축제 30주년 알려"
+title: 보령시, 주한외교사절에 '2027 섬비엔날레'·머드축제 30주년 알려
 source_name: ''
 source_url: ''
-summary: "보령시가 4일 서울신라호텔에서 열린 주한외국공관장 초청 간담회에 참석했다. 내년 처음 여는 '섬비엔날레'와 30주년 '보령머드축제'를 소개했다. 84개국 외교사절이 대상이었다."
+summary: 보령시가 4일 서울신라호텔에서 열린 주한외국공관장 초청 간담회에 참석했다. 내년 처음 여는 '섬비엔날레'와 30주년 '보령머드축제'를
+  소개했다. 84개국 외교사절이 대상이었다.
 sources:
-  - https://www.newsband.kr/news/articleView.html?idxno=580802
-  - https://www.ebaekje.co.kr/news/articleView.html?idxno=212140
-  - https://www.ccmetro.co.kr/news/articleView.html?idxno=33116
-  - https://www.todaychungnam.net/news/articleView.html?idxno=482316
-status: approved
+- https://www.newsband.kr/news/articleView.html?idxno=580802
+- https://www.ebaekje.co.kr/news/articleView.html?idxno=212140
+- https://www.ccmetro.co.kr/news/articleView.html?idxno=33116
+- https://www.todaychungnam.net/news/articleView.html?idxno=482316
+status: published
+published_id: c-eb9f21964e64561f5d5f02797dc43e05f287a48b
+published_on: '2026-12-06'
 ---
 충남 보령시가 2027년 보령에서 열리는 국제행사를 주한 외교사절단에 알렸다.
 
