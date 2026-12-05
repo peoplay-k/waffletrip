@@ -25,6 +25,11 @@
   - SBS Biz: 최미나수와 비투비 프니엘이 괌에서 함께 아침 러닝에 나섰다가 서로 다른 운동 습관을 공개했습니다. 오는 4일 방송되는 SBS NEX '여행하기 딱 좋은 괌' 2회에서는 최미나수와 프니엘, 피원하모니 인탁, 케플러 휴닝바히에가 괌의 다양한 명소와 먹거리를 즐기는 모습이 펼쳐집니다.
     https://biz.sbs.co.kr/article/20000350433
 
+### 괌스타돌핀크루즈 탕기슨별빛투어 자유여행 필수코스 | 다빛의 다 빛나는 순간
+- 매체 1곳 · 뷰타임즈
+  - 뷰타임즈: 
+    https://view.mk.co.kr/trip-food/article/304535/
+
 ## 사이판
 
 ### 사이판 북부투어코스 복장 가격 만세절벽 새섬 한국인 가이드 | 다빛의 다 빛나는 순간
@@ -72,6 +77,15 @@
 
 ## 베트남
 
+### 에어프레미아, 인천~호치민 노선 재개…미주 노선 연계 강화
+- 매체 3곳 · 뉴스케이프 · 카고뉴스(CargoNews) · 한국경제  ← 여러 곳이 썼다
+  - 한국경제: 에어프레미아, 인천~호치민 노선 재개…미주 노선 연계 강화, 신용현 기자, 경제
+    https://www.hankyung.com/article/202612049513g
+  - 뉴스케이프: [뉴스케이프 권진욱 기자] 에어프레미아가 인천~삿포로 노선 신규 취항과 인천~호치민 노선 운항 재개를 통해 아시아 노선망을 확대한다. 에어프레미아는 2일 인천국제공항 제1터미널에서 삿포로행 첫 정기편을 운항했다고 밝혔다.
+    http://www.newscape.co.kr/news/articleView.html?idxno=126261
+  - 카고뉴스(CargoNews): 에어프레미아(YP)가 호찌민(SGN)노선 운항을 재개하며 동남아시아 네트워크를 확대했다. 2023년 9월 운항을 종료한 이후 약 3년 3개월 만이다.
+    http://www.cargonews.co.kr/news/articleView.html?idxno=61365
+
 ### 제6회 호치민시 관광 주간이 3개의 다른 장소로 확대되어 150개 이상의 프로모션을 제공합니다.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
   - vietnam.vn: 제6회 호치민시 관광 주간이 12월 4일부터 12일까지 개최되었으며, 이번 행사는 처음으로 사이공 강변, 붕따우 해변, 빈탄 지역 등 세 곳에서 동시에 진행되었습니다.
@@ -79,27 +93,20 @@
   - vietnam.vn: 호치민시는 새로운 개발 공간을 통해 도시, 해안, 문화 및 생태 관광을 연결하는 이점을 확보하여 지역의 관광, 무역 및 서비스 중심지로서의 역할을 더욱 강화하게 되었습니다.
     https://www.vietnam.vn/ko/phat-dong-tuan-le-du-lich-thanh-pho-ho-chi-minh-lan-thu-6
 
-### 에어프레미아, 인천~호치민 노선 재개…미주 노선 연계 강화
-- 매체 2곳 · 뉴스케이프 · 한국경제  ← 여러 곳이 썼다
-  - 한국경제: 에어프레미아, 인천~호치민 노선 재개…미주 노선 연계 강화, 신용현 기자, 경제
-    https://www.hankyung.com/article/202612049513g
-  - 뉴스케이프: [뉴스케이프 권진욱 기자] 에어프레미아가 인천~삿포로 노선 신규 취항과 인천~호치민 노선 운항 재개를 통해 아시아 노선망을 확대한다. 에어프레미아는 2일 인천국제공항 제1터미널에서 삿포로행 첫 정기편을 운항했다고 밝혔다.
-    http://www.newscape.co.kr/news/articleView.html?idxno=126261
+### 다낭·호이안 매력에 빠진 태국 인플루언서들
+- 매체 1곳 · 베트남 교민잡지 ! 씬짜오 베트남
+  - 베트남 교민잡지 ! 씬짜오 베트남: 태국 인플루언서 및 여행사 관계자들이 방콕-다낭(Đà Nẵng) 직항 노선 개설에 맞춰 다낭과 호이안(Hội An)을 방문해 현지 관광 명소와 문화유산, 음식을 체험했다. 다낭관광진흥센터와 Visit Indochina 등이 공동 주관한 이번 팸투어에는 태국 여행사 20곳과 태국인…
+    https://chaovietnam.co.kr/196371/
 
-### 호치민시는 연말 시즌 동안 쇼핑과 관광을 활성화합니다.
+### 해외 관광객들은 제6회 호치민 관광 주간 동안 호치민시에 도착하는 것을 기대하고 있습니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 12월 4일 저녁, 호치민시 사이공동 람손 공원에서 "활기찬 호치민시의 쇼핑 시즌" 캠페인의 일환으로 연말 쇼핑 프로모션 행사가 시작되었으며, 그중에서도 "QR 코드 스캔으로 쇼핑 시즌을 시작하세요" 행사가 하이라이트를 장식했습니다.
-    https://www.vietnam.vn/ko/tphcm-kich-cau-mua-sam-du-lich-dip-cuoi-nam
+  - vietnam.vn: (단찌신문) - 12월 4일 저녁, 사이공 강변 공원은 활기 넘치는 분위기 속에서 많은 외국인 관광객들이 제6회 호찌민시 관광 주간 행사에 참여하며 다양한 활동을 즐겼다.
+    https://www.vietnam.vn/ko/du-khach-quoc-te-hao-hung-khi-den-tphcm-dung-dip-tuan-le-du-lich-lan-thu-6
 
-### 하노이시는 31개 버스 노선을 옌소 버스 터미널로 이전할 계획입니다.
+### 달랏 꽃 축제 - 다채로운 꽃의 색깔, 음악, 그리고 혁신적인 사고가 조화롭게 어우러진 축제.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 하노이시 건설국은 지압밧(Giap Bat)과 느억응암(Nuoc Ngam) 버스 터미널에서 운행되는 31개 고정 시외 여객 노선을 옌소(Yen So) 버스 터미널로 이전하는 방안을 제안했습니다. 이는 하루 269회 운행에 해당합니다.
-    https://www.vietnam.vn/ko/ha-noi-du-kien-dieu-chuyen-31-tuyen-xe-khach-ve-ben-xe-yen-so
-
-### 호찌민시는 다양한 체험형 이벤트를 통해 관광 매력을 되살리고 있습니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: (CLO) 12월 4일 저녁, 호치민시 안칸동 사이공 강변공원에서 제6회 관광 주간 2026 개막식이 열렸습니다. 12월 4일부터 12일까지 진행되는 이번 관광 주간은 다채로운 체험 활동을 통해 관광객들에게 활기 넘치는 문화, 음식, 스포츠, 그리고 호치민만의 독특한 라이프스타일을 선사
-    https://www.vietnam.vn/ko/tp-hcm-lam-moi-suc-hut-du-lich-bang-chuoi-su-kien-da-trai-nghiem
+  - vietnam.vn: 2026년 제11회 달랏 꽃 축제는 꽃의 아름다움, 음악, 그리고 지속 가능한 발전이 어우러진 축제로 구상되고 있습니다.
+    https://www.vietnam.vn/ko/festival-hoa-da-lat-ban-giao-hoa-cua-sac-hoa-am-nhac-va-tu-duy-doi-moi
 
 ## 코타키나발루
 
@@ -122,6 +129,11 @@
 
 ## 제주
 
+### 위성곤 지사, 제주 미식관광 종합계획 수립 지시… 골목상권 소비 확대 겨냥
+- 매체 1곳 · 파이낸셜뉴스
+  - 파이낸셜뉴스: 제주특별자치도가 관광객의 체류기간을 늘리고 여행 소비를 지역 식당과 전통시장, 골목상권으로 연결하기 위한 미식관광 종합계획 수립에 나선다.
+    https://www.fnnews.com/news/202612050651371435
+
 ### [오늘의 날씨] 주말 전국 많은 비…강원·충남·제주 120㎜ 이상
 - 매체 1곳 · 한국면세뉴스
   - 한국면세뉴스: 토요일인 5일은 전국이 대체로 흐리고 오후부터 전국적으로 많은 비가 내리겠다. 아침 최저기온은 1∼9도, 낮 최고기온은 10∼18도로 예보됐다.
@@ -142,11 +154,6 @@
   - 제주의소리: 제주국제공항의 관문을 반세기 가까이 지켜온 제주은행 공항지점이 결국 문을 닫았다. 온라인 환전 확산에 임대료 부담까지 더해지면서 고심 끝에 내린 결단이다.
     https://www.jejusori.net/news/articleView.html?idxno=508988
 
-### ‘국비 확보전’ 제주4.3 의료비·감귤·미래산업 반영
-- 매체 1곳 · 제주의소리
-  - 제주의소리: 새해 정부 예산안에 제주4.3 생존희생자 의료비 국가 지원과 감귤 수급조절 예산 확대, 제주공항 인프라 확충 용역 등 숙원 사업들이 대거 반영됐다. 4일 문대림·김한규·김성범 의원실에 따르면 국회 본회의에서 의결된 825조원 규모의 2027년도 예산안에 제주 관련 주요 신규·증액 사업비
-    https://www.jejusori.net/news/articleView.html?idxno=508970
-
 ## 일본
 
 ### 일본 OTA, ‘타이드스퀘어’ 주식 인수
@@ -161,6 +168,11 @@
   - 여행신문: 여행사 부문부산 출발 한·중·일 크루즈 전세선하나투어가 2027년 5월 7일 부산에서 출발하는 한·중·일 크루즈 전세선 상품을 출시했다. 5박 6일 동안 일본 후쿠오카와 중국 상하이에 기항하며, 파크골프와 규슈 올레, 상하이 도심 워킹 등 테마 일정도 마련했다.
     https://www.traveltimes.co.kr/news/articleView.html?idxno=500875
 
+### “일본식 이름 쓰세요” 거부했더니 숙박도 거절…재일한국인 차별한 日 호텔 결국
+- 매체 1곳 · 서울경제
+  - 서울경제: 일본의 한 호텔이 재일한국인 여성에게 여권 제시와 일본식 이름 사용을 요구하고 이를 거부하자 숙박을 허용하지 않은 데 대해 일본 법원이 국적을 이유로 한 차별에 해당한다고 판단했다. 호텔 측은 결국 차별행위를 인정하고 사과하는 한편 여성에게 해결금을 지급하기로 했다.
+    https://www.sedaily.com/article/20123073
+
 ### 해외여행비 290만원에 '깜짝'…일본인들 "그래도 한국은 가야지"
 - 매체 1곳 · 아시아경제
   - 아시아경제: 엔화 가치 하락과 물가 상승으로 일본인의 연말연시 해외여행 부담이 커진 가운데 한국을 찾는 일본인 관광객은 .
@@ -171,12 +183,19 @@
   - 여행레저신문: 일본 센다이 여행이 한층 편리해진다. 제주항공은 2027년 1월 8일부터 인천~센다이 직항편을 주 3회 운항한다.
     https://thetravelnews.co.kr/2026/12/sendai-travel-jeju-air-direct-flight/
 
-### 엔저·고물가에도 일본인 해외여행 늘어난다…한국 인기 '쑥'
-- 매체 1곳 · 뉴시스
-  - 뉴시스: [서울=뉴시스]문은주 기자 = 엔화 약세와 해외 물가 상승으로 여행 경비 부담이 커졌지만, 일본의 연말연시 해외여행 수요는 오히려 증가할 것이라는 전망이 나왔다. 상대적으로 비용 부담이 적은 한국과 대만 등 아시아 지역이 인기 여행지로 떠오르고 있다.
-    https://www.newsis.com/view/NISX20261204_0003896593
-
 ## 태국
+
+### 태국 방콕, UAM 파빌리온 13개 기관·기업 참여
+- 매체 2곳 · 미디어원 · 스페셜타임스  ← 여러 곳이 썼다
+  - 스페셜타임스: 항공안전기술원은 12월 1일(화)부터 3일(목)까지 태국 방콕에서 개최된 제2회 국제민간항공기구(ICAO) AAM 심포지엄에서 ‘UAM 팀코리아(UAM Team Korea) 파빌리온’ 운영을 성황리에 마쳤다고 밝혔다. 이번 파빌리온은 국토교통부 주최, 항공안전기술원 주관으로 지난 202
+    https://www.specialtimes.co.kr/news/articleView.html?idxno=493945
+  - 미디어원: 항공안전기술원이 방콕 ICAO AAM 심포지엄에서 K-UAM 공동전시관을 운영했다. 국내 13개 기관이 기체와 교통관리, 버티포트 등 핵심 기술을 공개하고 미국·유럽·일본 항공당국과 안전운항 및 인증 분야의 국제협력을 논의했다.
+    https://media1.or.kr/2026/12/k-uam-icao-aam-2026-bangkok/
+
+### 지역사회 기반 관광이 경제에 미치는 영향은 태국 사람들의 진정한 생활 방식에서 비롯됩니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 소박한 수상 가옥과 베틀의 리드미컬한 소리, 그리고 타이족 특유의 문화까지, 응에안성 차우띠엔 면의 호아띠엔 마을은 공동체 기반 관광을 효과적으로 발전시켜 베트남 관광 지도에서 문화적 정체성이 풍부한 여행지로서의 입지를 확고히 다졌습니다.
+    https://www.vietnam.vn/ko/dau-an-kinh-te-du-lich-cong-dong-tu-nep-song-nguyen-ban-cua-nguoi-thai
 
 ### 태국 KOL과 KOC들이 다낭 관광을 체험하고 홍보합니다.
 - 매체 1곳 · vietnam.vn
@@ -192,18 +211,6 @@
 - 매체 1곳 · 카고뉴스(CargoNews)
   - 카고뉴스(CargoNews): 썬푸꾸옥항공(9G)이 다낭과 인천, 방콕(수완나품)을 연결하는 첫 국제선 2개 노선을 운항한다. 두 노선은 모두 2027년 1월 15일부터 매일 왕복 1회 운항한다.
     https://www.cargonews.co.kr/news/articleView.html?idxno=61358
-
-### “방콕에 이런 곳도 있었어?”…몇 번을 가도 다시 반하게 되는 방콕의 낮과 밤
-- 매체 1곳 · 투어코리아
-  - 투어코리아: [투어코리아=조성란 기자] 한낮에는 황금빛 사원과 싱그러운 꽃시장, 감각적인 카페를 누비고 해가 지면 화려한 네온사인 아래 로컬 미식을 즐긴다. 차오프라야강의 야경을 바라보며 칵테일 한잔으로 하루를 마무리하는 낭만까지.
-    https://www.tournews21.com/news/articleView.html?idxno=149867
-
-### SkyDrive Advances Plans for Commercial eVTOL Flights in Thailand and Miami
-- 매체 2곳 · Business Wire · DRONELIFE  ← 여러 곳이 썼다
-  - DRONELIFE: SkyDrive advances commercial eVTOL plans in Thailand and Miami, targeting airport shuttle services, sightseeing flights and tourism.
-    https://dronelife.com/2026/12/03/skydrive-evtol-thailand-miami/
-  - Business Wire: 
-    https://www.businesswire.com/news/home/20261201325155/en/SkyDrive-Signs-MOU-With-Dusit-International-a-Global-Hospitality-Group-Operating-in-20-Countries-to-Study-Potential-eVTOL-Hospitality-and-Tourism-Use-Cases-in-Thailand
 
 ## 대만
 
@@ -234,6 +241,24 @@
 
 ## 국내
 
+### 부산 야간관광 프로그램에 25만명…서부산이 방문객 85%
+- 매체 3곳 · 노컷뉴스 · 뉴시스 · 미디어원  ← 여러 곳이 썼다
+  - 뉴시스: [부산=뉴시스]원동화 기자 = 부산의 야간관광 프로그램에 올해 10월까지 25만여 명이 방문했다. 특히 화명생태공원과 다대포해변공원에서 열린 행사에 전체 방문객의 약 85%가 몰렸다.
+    https://www.newsis.com/view/NISX20261204_0003895583
+  - 노컷뉴스: 올해 부산 야간관광 방문객 10명 가운데 8명 이상이 서부산에 있는 낙동강변과 다대포 해변으로 향했다.
+    https://www.nocutnews.co.kr/news/6616970
+  - 미디어원: 부산 야간관광 프로그램이 10월까지 25만1000명의 방문객을 기록했다. 화명생태공원 나이트마켓과 다대포 뮤직 캠크닉이 성장하면서 서부산의 관광 경쟁력이 높아지고 있다.
+    https://media1.or.kr/2026/12/busan-night-tourism-starry-night-festa-2026/
+
+### 이번 주말, 공주 문화여행 어때요
+- 매체 3곳 · 뉴스타운 · 중도일보 · 특급뉴스  ← 여러 곳이 썼다
+  - 특급뉴스: 공주문화관광재단(대표이사 김지광)은 이번 주말 공주에서 머물며 즐길 수 있는 문화여행 코스를 선보인다고 밝혔다. 이번 코스는 백제문화전당을 거점으로 미디어아트 관람, 그림책 콘서트·전시, 왕도심 투어로 구성했으며, 공주시 관내 숙박업소 할인 혜택도 함께 마련했다.
+    https://www.expressnews.co.kr/news/articleView.html?idxno=333681
+  - 중도일보: 이번 주말 공주에서 그림책과 예술, 역사문화를 함께 즐기는 체류형 문화여행이 펼쳐진다. 공주문화관광재단은 백제문화전당을 중심으로 미디어아트 관람과 그림책 콘서트, 전시, 왕도심 투.
+    https://m.joongdo.co.kr/view.php?key=20261204010001753
+  - 뉴스타운: 공주문화관광재단이 이번 주말 공주에서 머물며 즐길 수 있는 문화여행 코스를 선보인다. 이번 코스는 백제문화전당을 거점으로 미디어아트 관람, 그림책 콘서트·전시, 왕도심 투어로 구성했으며, 공주시 관내 숙박업소 할인 혜택도 함께 마련했다.
+    https://www.newstown.co.kr/news/articleView.html?idxno=724571
+
 ### ‘거제 야호’가 관광길로…리센느 원이 이름 딴 거리 생기나
 - 매체 2곳 · 경기일보 · 미래를 보는 창 - 전자신문  ← 여러 곳이 썼다
   - 경기일보: 온라인을 달군 ‘거제 야호’ 열풍을 실제 관광 자원으로 끌어들이기 위해 걸그룹 리센느 멤버 원이의 이름을 딴 문화관광길을 만들자는 제안이 경남 거제시의회에서 나왔다. 4일 연합뉴스에 따르면, 거제시의회 국민의힘 신수정 의원은 이날 열린 제267회 제2차 정례회 제2차
@@ -254,20 +279,6 @@
     https://www.jninnews.com/news/articleView.html?idxno=48856
   - 문화뉴스: 화순군문화관광재단이 무등산 트레킹과 화순의 전통 누정을 연계한 글로벌 관광상품 개발에 나선다. 재단은 5일부터 6일까지 외국인 유학생 40명을 대상으로 글로벌 교류 프로그램 ‘HIKE & HI’를 시범 운영한다.
     https://www.mhns.co.kr/news/articleView.html?idxno=771720
-
-### 이번 주말, 공주 문화여행 어때요
-- 매체 2곳 · 중도일보 · 특급뉴스  ← 여러 곳이 썼다
-  - 특급뉴스: 공주문화관광재단(대표이사 김지광)은 이번 주말 공주에서 머물며 즐길 수 있는 문화여행 코스를 선보인다고 밝혔다. 이번 코스는 백제문화전당을 거점으로 미디어아트 관람, 그림책 콘서트·전시, 왕도심 투어로 구성했으며, 공주시 관내 숙박업소 할인 혜택도 함께 마련했다.
-    https://www.expressnews.co.kr/news/articleView.html?idxno=333681
-  - 중도일보: 이번 주말 공주에서 그림책과 예술, 역사문화를 함께 즐기는 체류형 문화여행이 펼쳐진다. 공주문화관광재단은 백제문화전당을 중심으로 미디어아트 관람과 그림책 콘서트, 전시, 왕도심 투.
-    https://m.joongdo.co.kr/view.php?key=20261204010001753
-
-### 관광객 홀리는 부산, 야간관광도 흥행…'나이트 페스타' 25만명 방문
-- 매체 2곳 · CNB뉴스 · 경인뷰  ← 여러 곳이 썼다
-  - CNB뉴스: 여행객들이 부산을 좀 더 길게 머물러야 이유가 생겼다. 깊은 밤에도 이 지역에선 야시장과 야외공연, 캠핑과 같은 여가를 즐길 수 있기 때문이다.
-    https://www.cnbnews.com/news/articleView.html?idxno=1026754
-  - 경인뷰: 2026년 ‘핫’한 부산 관광의 중심에는 야간관광이 있다. 문화체육관광부·한국관광공사가 선정한 국제명소형 야간관광 특화도시 부산은 수영강의 화려한 도시 야경부터 고즈넉한 서부산의 낙동강변과 다대포 해변까지 부산 관광의 스펙트럼을 동부산에서 서부산으로 확장하고 있다.
-    https://www.giview.co.kr/news/article.html?no=193777
 
 ## 여행업계
 
@@ -301,6 +312,15 @@
     https://www.sentv.co.kr/article/view/sentv202612040035
   - 포인트데일리: [포인트데일리 성창훈 기자] 에어프레미아가 크리스마스 시즌을 맞아 미주와 아시아 전 노선 항공권 할인 프로모션을 진행한다. 에어프레미아는 오는 7일부터 20일까지 공식 홈페이지와 모바일 앱에서 좌석 등급별 할인코드를 제공한다고 4일 밝혔다.
     https://www.pointdaily.co.kr/news/articleView.html?idxno=328714
+
+### 서울관광재단, ‘서울 마음 쉼표 여행’ 한부모가족 대상 성료
+- 매체 3곳 · 뉴스미터 · 디스커버리뉴스(DISCOVERYNEWS) · 서울시티  ← 여러 곳이 썼다
+  - 뉴스미터: 서울관광재단(대표이사 김병민)이 12월 3일 양육비이행관리원(원장 전지현)과 협업해 만 6세 이하 자녀를 둔 한부모가족을 대상으로 ‘서울 마음 쉼표 여행’을 진행했다고 밝혔다. 이번 행사는 G3 서울 플랜의 비전 ‘동행성장도시’ 전략목표인 ‘아이와 가족이 다 함께 행…
+    https://newsmeter.co.kr/article/1001934
+  - 서울시티: 
+    https://www.seoulcity.co.kr/news/articleView.html?idxno=552699
+  - 디스커버리뉴스(DISCOVERYNEWS): [디스커버리뉴스=정기환 기자] 서울관광재단과 양육비이행관리원이 공동으로 만 6세 이하 영유아 자녀를 양육하는 한부모가족을 위한 도심 문화·체험 여행 프로그램을 운영했다. 서울관광재단(대표이사 김병민)은 지난 3일 양육비이행관리원(원장 전지현)과 협업해 만 6세 이하 자녀를 둔 한부모가족
+    https://www.discoverynews.kr/news/articleView.html?idxno=1108734
 
 ### ‘디지털관광주민증’ 혜택 개선
 - 매체 2곳 · 관광레저신문 · 트래블데일리  ← 여러 곳이 썼다
@@ -343,13 +363,6 @@
     https://www.newsworker.co.kr/news/articleView.html?idxno=517919
   - IBN일등방송: 영암왕인문화축제 ©영암군【iBN일등방송=강창우기자】전남·광주청년문화기획자와활동가들이한자리에모여지역문화의새로운가능성과협력방안을
     http://www.ibnews.or.kr/136290
-
-### "사천시민의 염원, 우주항공선"... 서천호, 제5차 국가철도망 계획 반영 관철
-- 매체 2곳 · 뉴시스 · 투어코리아  ← 여러 곳이 썼다
-  - 투어코리아: [투어코리아=이창호 기자] 서천호 의원이 사천시민의 숙원사업인 우주항공선(진주역~우주항공청~삼천포·27.38km)을 정부의 ‘제5차 국가철도망 구축계획’에 최종 반영시키는 성과를 거두면서, 사천시가 명실상부한 대한민국 우주항공 수도로 도약할 핵심 광역교통 기반을 확보했다.
-    https://www.tournews21.com/news/articleView.html?idxno=149870
-  - 뉴시스: [사천=뉴시스] 차용현 기자 = 경남 사천시가 역점적으로 추진해 온 사천우주항공선이 정부의 제5차 국가철도망 구축계획안에 반영됐다. 박동식 사천시장은 4일 오전 시청 브리핑룸에서 기자회견을 열고 이날 열린 제5차 국가철도망 구축계획 공청회에서 사천우주항공선이 계획안에 반영됐다고 밝혔다.
-    https://www.newsis.com/view/NISX20261204_0003895556
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 34건)
 
@@ -572,7 +585,7 @@
     https://www.newsis.com/view/NISX20261204_0003896150
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 34개 확인, 사진 줄 2개)
+(자유 이용 사진: 이름 후보 33개 확인, 사진 줄 1개)
 
 ### 🔥 화제(매체 27곳) [music] BTS, 빌보드 재팬 연간차트 '핫 앨범' 정상…"상반기 이어 영광"
 - 매체 1곳 · 연합뉴스
@@ -618,26 +631,27 @@
   - 연합뉴스: ▲ YG엔터테인먼트는 제28회 한국장애인인권상 시상식에서 한국장애인인권상(민간기업 부문)을 받았다고 3일 밝혔다. YG는 공연 접근성 향상을 위.
     https://www.yna.co.kr/view/AKR20261203145100005
 
+### [startrip] '듄3' 개봉 앞두고 '듄', '듄: 파트 2' 특별관 재개봉
+- 매체 2곳 · SBS연예뉴스 · 머니투데이  ← 여러 곳이 썼다
+  - SBS연예뉴스: '듄' 시리즈가 대단원의 막을 내리는 '듄: 파트 3' 개봉을 앞두고 극장 3사 특별관 재개봉을 확정했다. '듄: 파트 3'는 절대 권력을 상속받고 폭군이 되어버린 '폴'(티모시 샬라메)과 그에 맞서는 사막의 전사 '챠니'(젠데이아), 그들이 마주하게 되는 거대한 전쟁과 운명적 대립을 
+    https://ent.sbs.co.kr/news/article.do?article_id=E10010325349
+  - 머니투데이: 영화 '듄: 파트3'(이하 듄3)의 개봉을 앞두고 아이맥스(IMAX) 관람권을 정상가의 3배가 넘는 가격에 되파는 사례가 나타나고 있다. 올여름 영화 '오디세이' 개봉 당시 벌어졌던 아이맥스 명당 쟁탈전이 재현되는 모습이다.
+    https://www.mt.co.kr/living/2026/12/05/2026120509382924665
+
+### [movie] 아기상어 크리스마스 영화, 시사회 전석 매진…12월 5일 CGV 개봉
+- 매체 2곳 · 뉴스에이 · 키즈맘  ← 여러 곳이 썼다
+  - 키즈맘: 아기상어와 도둑아기상어가 바닷속에서 올해의 산타 자리를 놓고 겨룬다. 더핑크퐁컴퍼니는 영화 ‘아기상어 크리스마스 스페셜: 산타 선발 대회’를 오는 12월 5일 전
+    https://www.kizmom.com/news/articleView.html?idxno=114390
+  - 뉴스에이: [뉴스에이 = 이미향 기자] 글로벌 패밀리 엔터테인먼트 기업 더핑크퐁컴퍼니(대표 김민석)가 영화 ‘아기상어 크리스마스 스페셜: 산타 선발 대회’ CGV 프리미어
+    https://www.newsa.co.kr/news/articleView.html?idxno=404109
+
 ### [startrip] 닥터 둠 "원대한 계획 있다"…20분 공개된 '어벤져스: 둠스데이'
 - 매체 1곳 · 연합뉴스
   - 연합뉴스: (서울=연합뉴스) 박원희 기자 = 어벤져스 일원들과 함께 악당 타노스로부터 우주를 구해낸 스티브 로저스(크리스 에번스 분)는 연인 페기 카터(헤. ..
     https://www.yna.co.kr/view/AKR20261204162700005
 
-### [startrip] 임영웅 공연 실황 영화 10만 돌파…SCREENX LED관 상영
-- 매체 2곳 · SBS연예뉴스 · bnt뉴스  ← 여러 곳이 썼다
-- 사진(자유 이용, 임영웅): `![임영웅 · 사진 구전녹용 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/2/2a/Lim_Young-woong_in_an_ad_for_%EA%B5%AC%EC%A0%84%EB%85%B9%EC%9A%A9_%28June_2020%29_%28cropped%29.jpg)`
-  - SBS연예뉴스: 영화 '임영웅 | 아임 히어로 더 스타디움 2'가 누적 관객 10만 관객을 돌파한 가운데, 공연 실황 영화 최초로 SCREENX LED관 상영을 확정했다. 공연 실황 콘텐츠가 SCREENX LED관에서 상영되는 것은 이번이 처음이다.
-    https://ent.sbs.co.kr/news/article.do?article_id=E10010325505
-  - bnt뉴스: 
-    https://www.bntnews.co.kr/article/view/bnt202612050003
-
-### [music] 코르티스 ‘REDRED’, 보이그룹 유일 유튜브 ‘최고 인기곡’ 선정…연간 차트 점령
-- 매체 1곳 · ㅍㅍㅅㅅ PPSS
-  - ㅍㅍㅅㅅ PPSS: 코르티스가 미니 2집 타이틀곡 ‘REDRED’로 한국 유튜브 연간 ‘최고 인기곡’ 차트에서 보이그룹 중 유일하게 이름을 올렸다. 2일 유튜브가 공개한 ‘2026 문
-    https://www.ppss.kr/news/articleView.html?idxno=324419
-
 ---
-거리 124건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 125건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -647,64 +661,64 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## EXO-KASE 엑소-카이세훈 'Waking Up The City' MV
-- 채널 SMTOWN · 조회수 9,825,480회 · 3일 전
+- 채널 SMTOWN · 조회수 9,843,447회 · 3일 전
 - `@youtube wWvcqdz_jgE` · https://www.youtube.com/watch?v=wWvcqdz_jgE
 
+## PLAVE X RIIZE 'Lowkey' MV
+- 채널 SMTOWN · 조회수 2,113,788회 · 5일 전
+- `@youtube e5CWgZVzsvQ` · https://www.youtube.com/watch?v=e5CWgZVzsvQ
+
 ## TAEYEON 태연 'Unspecial' MV
-- 채널 SMTOWN · 조회수 2,034,899회 · 4일 전
+- 채널 SMTOWN · 조회수 2,057,605회 · 4일 전
 - `@youtube facbcD1b2B4` · https://www.youtube.com/watch?v=facbcD1b2B4
 
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 890,099회 · 4일 전
+- 채널 tvN DRAMA · 조회수 891,818회 · 4일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
+## [최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.
+- 채널 tvN DRAMA · 조회수 700,271회 · 6일 전
+- `@youtube dIuYjuKek4A` · https://www.youtube.com/watch?v=dIuYjuKek4A
+
+## KIIRAS - OVER U | Dance Society | Performance | 4K
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 410,842회 · 6일 전
+- `@youtube TXYSjgnqQx0` · https://www.youtube.com/watch?v=TXYSjgnqQx0
+
 ## ［36회 예고］나 여기서 살기 싫어, 보내줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 319,026회 · 5일 전
+- 채널 KBS Drama · 조회수 322,375회 · 5일 전
 - `@youtube DZzzzcqW2ac` · https://www.youtube.com/watch?v=DZzzzcqW2ac
 
-## [MV] One Half(이분의일) _ DDAOMDDAOM(따옴따옴)
-- 채널 1theK (원더케이) · 조회수 145,887회 · 3일 전
-- `@youtube qSufWayh8dQ` · https://www.youtube.com/watch?v=qSufWayh8dQ
+## [가족관계증명서 94회 예고] ＂얼마나 잘 살고 있는지＂, MBC 261204 방송
+- 채널 MBCdrama · 조회수 203,519회 · 2일 전
+- `@youtube -I8Tta3btDQ` · https://www.youtube.com/watch?v=-I8Tta3btDQ
 
-## [너의 그라운드 1차 티저] 한효주X공명, 그라운드 힐링 로맨스가 온다, MBC 261225 방송
-- 채널 MBCdrama · 조회수 136,615회 · 2일 전
-- `@youtube Sm-s0VuzTmQ` · https://www.youtube.com/watch?v=Sm-s0VuzTmQ
+## [가족관계증명서 92회 예고] ＂엄마의 핏줄이 아니어서, 천만다행이에요＂, MBC 261201 방송
+- 채널 MBCdrama · 조회수 191,110회 · 4일 전
+- `@youtube heWipJXV8Ts` · https://www.youtube.com/watch?v=heWipJXV8Ts
 
-## [은퇴요원 티저] 은퇴요원 차승원, 초짜 김도훈에게 관리 당하다?! 삐걱대지만 팀이랍니다^_^ #은퇴요원+관리팀 EP.0
-- 채널 tvN DRAMA · 조회수 110,219회 · 1일 전
-- `@youtube Ji3QFL8VN2Q` · https://www.youtube.com/watch?v=Ji3QFL8VN2Q
+## [6화 예고] 연개소문 대장군은 어디 있는가? [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 188,946회 · 6일 전
+- `@youtube iP3JTXVkr_I` · https://www.youtube.com/watch?v=iP3JTXVkr_I
 
-## [스페셜 예고] "사기 전과 2범을 누가 믿어주겠어요?" 새롭게 시작하는 그날의 진실 #두번째시그널
-- 채널 tvN DRAMA · 조회수 107,321회 · 1일 전
-- `@youtube dgXIaTwbvXg` · https://www.youtube.com/watch?v=dgXIaTwbvXg
+## ［35회 예고］따님과 결혼하고 싶습니다 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 173,570회 · 6일 전
+- `@youtube Zq8LqsYq-Jg` · https://www.youtube.com/watch?v=Zq8LqsYq-Jg
 
-## [MV] TNAGR (티네이저) _ Ballin'
-- 채널 1theK (원더케이) · 조회수 106,747회 · 2일 전
-- `@youtube HPJVkdS5Svs` · https://www.youtube.com/watch?v=HPJVkdS5Svs
+## [가족관계증명서 91회 예고] ＂지후 씨 원래 이런 놈이었어?＂, MBC 261130 방송
+- 채널 MBCdrama · 조회수 172,053회 · 7일 전
+- `@youtube 2S7xxp88yqM` · https://www.youtube.com/watch?v=2S7xxp88yqM
 
-## 평범함이 오히려 특별해집니다 [다큐멘터리 3일] | KBS 261130 방송
-- 채널 KBS 교양 · 조회수 97,160회 · 4일 전
-- `@youtube NbIMHjfe-5Q` · https://www.youtube.com/watch?v=NbIMHjfe-5Q
+## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 171,034회 · 4일 전
+- `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
 
-## Na Yoon Kwon&KYUNGMIN (TWS) - Expectation｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 68,167회 · 1일 전
-- `@youtube sjtcd5u2prg` · https://www.youtube.com/watch?v=sjtcd5u2prg
+## [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 156,603회 · 3일 전
+- `@youtube 7kmowznm0R8` · https://www.youtube.com/watch?v=7kmowznm0R8
 
-## [73화 예고] 정말 고은설이 속아 줄까? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 52,851회 · 0일 전
-- `@youtube NS6bRdbI_Do` · https://www.youtube.com/watch?v=NS6bRdbI_Do
-
-## [#음중직캠] BESTie YU-JI (베스티 유지) – 연애의 조건 FanCam | 쇼! 음악중심 | MBC261128
-- 채널 MBCkpop · 조회수 50,676회 · 4일 전
-- `@youtube MuuBpxmGIoA` · https://www.youtube.com/watch?v=MuuBpxmGIoA
-
-## [가족관계증명서 95회 예고] ＂나 없는 새 진짜 재밌는 짓 했더라?＂, MBC 261207 방송
-- 채널 MBCdrama · 조회수 40,015회 · 0일 전
-- `@youtube 455e-5nunp4` · https://www.youtube.com/watch?v=455e-5nunp4
-
-## [라이어 12회 예고] ＂민준호의 계획이라고요＂, MBC 261205 방송
-- 채널 MBCdrama · 조회수 33,885회 · 0일 전
-- `@youtube cVCzZ_8fK7c` · https://www.youtube.com/watch?v=cVCzZ_8fK7c
+## [라이어 10회 예고] ＂민준호 안 죽였어요＂, MBC 261128 방송
+- 채널 MBCdrama · 조회수 150,075회 · 7일 전
+- `@youtube xEHJFQZexI0` · https://www.youtube.com/watch?v=xEHJFQZexI0
 
 
 
