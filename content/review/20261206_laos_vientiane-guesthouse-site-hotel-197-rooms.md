@@ -7,7 +7,8 @@ kind: 해설
 title: 라오스 비엔티안 옛 영빈관 터에 신축 호텔…197개 전 객실 발코니
 source_name: ''
 source_url: ''
-summary: 비엔티안 옛 영빈관 터에 신축 호텔이 문을 열었다. 객실 197개 모두에 발코니를 달았고 공항까지 차로 15분이다. 제주항공은 부산~비엔티안 노선을 주 4회 새로 편성했다.
+summary: 비엔티안 옛 영빈관 터에 신축 호텔이 문을 열었다. 객실 197개 모두에 발코니를 달았고 공항까지 차로 15분이다. 제주항공은 부산~비엔티안
+  노선을 주 4회 새로 편성했다.
 sources:
 - https://m.mk.co.kr/amp/12226863
 - https://www.creditnews.kr/news/articleView.html?idxno=32003
@@ -15,9 +16,10 @@ sources:
 - https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/04/laos-world-bank-discuss-sustainable-tourism-to-unlock-economic-potential
 - https://www.vietnam.vn/ko/le-hoi-thatluang-ton-vinh-di-san-van-hoa-lao-va-thuc-day-giao-thuong-khu-vuc
 - https://laotiantimes.com/2026/12/04/laos-plans-mekong-shipping-route-linking-vientiane-to-cambodia/
-status: approved
+status: published
+published_id: c-21c9120aca54e9705955aedeb67a76c316b29b01
+published_on: '2026-12-06'
 ---
-
 라오스 수도 비엔티안의 옛 영빈관 터에 새 호텔이 들어섰다. 공항과 가깝고 공원과 야시장도 걸어서 닿는 자리다.
 
 비엔티안 옛 영빈관 부지에 신축 호텔이 개관했다. 공항에서 차로 15분 거리다. 건물에는 라오스 전통미를 살렸다.

@@ -7,7 +7,8 @@ kind: 해설
 title: 마이리얼트립, 크리에이트립 100% 자회사 편입…외국인 여행 시장 진출
 source_name: ''
 source_url: ''
-summary: 마이리얼트립이 방한 외국인 플랫폼 크리에이트립을 100% 자회사로 품었다. 마이리얼트립은 내국인, 크리에이트립은 방한 외국인 여행을 맡는다. 방한 외국인 관광객은 올해 처음 2000만 명을 넘었다.
+summary: 마이리얼트립이 방한 외국인 플랫폼 크리에이트립을 100% 자회사로 품었다. 마이리얼트립은 내국인, 크리에이트립은 방한 외국인 여행을
+  맡는다. 방한 외국인 관광객은 올해 처음 2000만 명을 넘었다.
 sources:
 - https://www.kmib.co.kr/article/20261203500684
 - https://zdnet.co.kr/view/?no=20261203164719
@@ -18,9 +19,10 @@ sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72804
 - https://www.khan.co.kr/article/202611181317001
 - http://www.hansbiz.co.kr/news/articleView.html?idxno=889710
-status: approved
+status: published
+published_id: c-5c1f5046fb07592436106a2a8ab5a996c698306e
+published_on: '2026-12-06'
 ---
-
 마이리얼트립이 외국인의 한국 여행 시장에 뛰어든다. 방한 외국인 전용 플랫폼 크리에이트립을 완전 자회사로 품었다.
 
 마이리얼트립은 3일 크리에이트립을 100% 자회사로 편입했다고 밝혔다. 마이리얼트립은 그동안 한국인의 국내외 여행을 중심으로 사업해 왔다. 이번 편입으로 외국인 관광객까지 사업 영역을 넓힌다.

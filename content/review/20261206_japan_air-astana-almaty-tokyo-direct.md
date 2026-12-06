@@ -7,7 +7,8 @@ kind: 해설
 title: 에어아스타나, 알마티~도쿄 직항 주 2회…카자흐스탄~일본 첫 직항
 source_name: ''
 source_url: ''
-summary: 에어아스타나가 2026 동계 시즌 알마티~도쿄 직항을 주 2회 띄운다. 에어아스타나가 일본에 직항을 띄우는 것은 이번이 처음이다. 인천~아스타나 노선도 이번 겨울 주 3회에서 4회로 늘어난다.
+summary: 에어아스타나가 2026 동계 시즌 알마티~도쿄 직항을 주 2회 띄운다. 에어아스타나가 일본에 직항을 띄우는 것은 이번이 처음이다.
+  인천~아스타나 노선도 이번 겨울 주 3회에서 4회로 늘어난다.
 sources:
 - https://www.erounews.kr/news/articleView.html?idxno=5836
 - https://www.erounews.kr/news/articleView.html?idxno=5589
@@ -19,9 +20,10 @@ sources:
 - https://www.uzdaily.uz/en/japan-suspends-online-visa-appointment-bookings-in-uzbekistan/
 - https://www.leadeconomy.co.kr/news/articleView.html?idxno=11394
 - https://www.mhns.co.kr/news/articleView.html?idxno=770741
-status: approved
+status: published
+published_id: c-2ae88fc709c7128fea68848d5c15035c2f6ca968
+published_on: '2026-12-06'
 ---
-
 카자흐스탄 국적 항공사 에어아스타나가 일본 하늘길을 열었다. 알마티와 도쿄를 잇는 직항이 이번 겨울 주 2회 뜬다.
 
 에어아스타나는 2026 동계 시즌에 알마티~도쿄 직항편을 주 2회 운항한다고 밝혔다. 에어아스타나의 첫 일본 직항이다. 카자흐스탄과 일본이 직항으로 이어졌다.

@@ -7,7 +7,8 @@ kind: 해설
 title: 부산관광공사, 타이베이시 관광전파국과 관광협력 업무협약 체결
 source_name: ''
 source_url: ''
-summary: 부산관광공사가 지난달 29일 타이베이시 관광전파국과 업무협약을 맺었다. 협약 상대인 대만은 부산 관광의 최대 인바운드 시장이다. 부산 외국인 관광객은 1~9월 393만 명으로 지난해 연간 수치를 넘었다.
+summary: 부산관광공사가 지난달 29일 타이베이시 관광전파국과 업무협약을 맺었다. 협약 상대인 대만은 부산 관광의 최대 인바운드 시장이다. 부산
+  외국인 관광객은 1~9월 393만 명으로 지난해 연간 수치를 넘었다.
 sources:
 - https://www.bseconomy.com/m/list_r.php?idx=55232
 - http://www.ikld.kr/news/articleView.html?idxno=344993
@@ -16,9 +17,10 @@ sources:
 - http://www.hansbiz.co.kr/news/articleView.html?idxno=883639
 - https://www.travel.taipei/ko/news/details/68259
 - https://www.e-newsp.com/news/article.html?no=93317
-status: approved
+status: published
+published_id: c-6c54c64b4b1b3ddaf2afef802accd744bac349fc
+published_on: '2026-12-06'
 ---
-
 부산관광공사가 대만 타이베이시와 관광협력에 손을 잡았다. 대만은 부산을 찾는 외국인 가운데 가장 큰 시장이다.
 
 부산관광공사는 지난달 29일 공사 대회의실에서 타이베이시 관광전파국과 업무협약을 맺었다. 부산 최대 인바운드 시장인 대만과 관광협력을 강화하기 위해서다.

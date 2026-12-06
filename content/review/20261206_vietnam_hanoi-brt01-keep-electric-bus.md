@@ -7,7 +7,8 @@ kind: 해설
 title: 하노이 건설국, BRT 01 급행버스 유지·전기버스 전환 검토 제안
 source_name: ''
 source_url: ''
-summary: 하노이 건설국이 BRT 01 김마~옌응이아 노선을 계속 운행하자고 제안했다. 전기버스로 바꾸면 연간 약 170억 동의 보조금을 아낄 것으로 본다. 이 노선 승객 수는 예상치의 약 41.5%에 그쳤다.
+summary: 하노이 건설국이 BRT 01 김마~옌응이아 노선을 계속 운행하자고 제안했다. 전기버스로 바꾸면 연간 약 170억 동의 보조금을 아낄
+  것으로 본다. 이 노선 승객 수는 예상치의 약 41.5%에 그쳤다.
 sources:
 - https://www.vietnam.vn/ko/ha-noi-de-xuat-duy-tri-tuyen-buyt-nhanh-brt-01-nghien-cuu-chuyen-doi-xe-dien
 - https://www.vietnam.vn/ko/ha-noi-de-xuat-duy-tri-tuyen-brt-kim-ma-yen-nghia
@@ -16,9 +17,10 @@ sources:
 - https://www.vietnam.vn/ko/thay-the-toan-bo-xe-buyt-dien-tren-3-tuyen-buyt-cua-thanh-pho-ha-noi
 - https://ko.laodong.vn/xa-hoi/ha-noi-thay-xe-buyt-diesel-bang-31-xe-buyt-dien-tren-3-tuyen-1796137.ldo
 - https://www.vietnam.vn/ko/ha-noi-de-xuat-mo-2-tuyen-buyt-dien-trung-chuyen-khach-trong-vanh-dai-1
-status: approved
+status: published
+published_id: c-fa5baf4cd28619923ed041e63d5910af285080c4
+published_on: '2026-12-06'
 ---
-
 하노이 건설국이 BRT 01 급행버스 노선을 계속 운행하자고 제안했다. 차량을 전기버스로 바꾸는 방안도 함께 검토한다.
 
 하노이 건설국은 4일 하노이 인민위원회에 BRT 01 노선(김마~옌응이아) 운행 방안을 제안했다. 2027년 1월 1일부터 기존 차량으로 운행을 이어가자는 내용이다. 인민위원회에 검토와 지시를 요청했다.

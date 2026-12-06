@@ -7,16 +7,18 @@ kind: 해설
 title: 여수시, 섬박람회 철거 시설물 재활용해 국동항 관광환경 개선
 source_name: ''
 source_url: ''
-summary: 여수시가 섬박람회 철거 시설물로 국동항 일대를 새로 꾸민다. 그늘막 어닝과 야외테이블, 화분 등을 골라 확보했다. 국동항 '한밤의 피크닉'에는 4개월간 4만여 명이 찾았다.
+summary: 여수시가 섬박람회 철거 시설물로 국동항 일대를 새로 꾸민다. 그늘막 어닝과 야외테이블, 화분 등을 골라 확보했다. 국동항 '한밤의
+  피크닉'에는 4개월간 4만여 명이 찾았다.
 sources:
 - https://www.jninnews.com/news/articleView.html?idxno=48910
 - https://www.viva100.com/article/20261204500711
 - https://www.geconomy.co.kr/news/article.html?no=326360
 - https://www.tournews21.com/news/articleView.html?idxno=147732
 - https://www.donga.com/news/Economy/article/all/20261113/135020871/1
-status: approved
+status: published
+published_id: c-4811687a2f83e159224b8d6ce853116f206019c0
+published_on: '2026-12-06'
 ---
-
 여수시가 세계섬박람회 행사장에서 뜯어낸 시설물로 국동항을 새로 꾸민다. 철거될 자재를 관광객 편의시설로 되살리는 방식이다.
 
 여수시는 4일 2026여수세계섬박람회 종료 후 철거 대상 시설물을 재활용하고 있다고 밝혔다. 주요 관광지 환경을 개선하고 관광객 편의를 높이기 위해서다.

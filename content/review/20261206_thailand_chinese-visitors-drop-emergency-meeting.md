@@ -7,7 +7,8 @@ kind: 해설
 title: 중국 안전 경고에 태국 찾는 중국인 급감…태국 정부 긴급회의
 source_name: ''
 source_url: ''
-summary: 중국 정부의 안전 경고 뒤 태국을 찾는 중국인 관광객이 크게 줄었다. 중국대사관 경고 뒤 10월 태국 방문 중국인은 13.6% 줄었다. 태국 정부는 4일 긴급회의를 열고 안전 대책 7가지를 내놨다.
+summary: 중국 정부의 안전 경고 뒤 태국을 찾는 중국인 관광객이 크게 줄었다. 중국대사관 경고 뒤 10월 태국 방문 중국인은 13.6% 줄었다.
+  태국 정부는 4일 긴급회의를 열고 안전 대책 7가지를 내놨다.
 sources:
 - https://www.vietnam.vn/ko/khach-trung-quoc-den-thai-lan-giam-manh-sau-canh-bao-an-ninh
 - https://www.zaobao.com.sg/en/news/sea/thailand-unveils-seven-measures-strengthen-safety-foreign-tourists
@@ -18,9 +19,10 @@ sources:
 - https://www.vietnam.vn/ko/thai-lan-va-trung-quoc-lap-co-che-phoi-hop-bao-ve-du-khach
 - https://thethaiger.com/news/national/trusted-thailand-pushed-to-restore-chinese-tourist-confidence
 - https://www.thailand-business-news.com/china/342431-pattaya-ransom-rescue-highlights-security-challenges-for-thailands-high-season-tourism-recovery
-status: approved
+status: published
+published_id: c-c2b603ba3638d72bc13710539032af3cc61a4e42
+published_on: '2026-12-06'
 ---
-
 중국 정부의 안전 경고 이후 태국을 찾는 중국인 관광객이 빠르게 줄고 있다. 태국 정부는 긴급회의를 열고 관광객 안전 대책을 내놨다.
 
 태국 정부 관계자들은 4일(금) 중국인 관광객 감소 문제로 긴급회의를 열었다. 같은 날 방콕 정부청사에서 기자회견도 열었다. 외국인 관광객 안전을 강화하는 대책 7가지를 발표했다.

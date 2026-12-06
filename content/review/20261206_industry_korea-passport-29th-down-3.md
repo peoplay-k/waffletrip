@@ -7,7 +7,8 @@ kind: 해설
 title: 한국 여권 종합경쟁력 세계 29위…지난해보다 3계단 하락
 source_name: ''
 source_url: ''
-summary: 한국 여권의 종합 경쟁력이 세계 29위로 평가됐다. 지난해보다 3계단 하락했고, 자산 보호·삶의 질까지 따진 결과다. 무비자 입국 가능 국가 수 기준으로는 세계 최상위권을 지켰다.
+summary: 한국 여권의 종합 경쟁력이 세계 29위로 평가됐다. 지난해보다 3계단 하락했고, 자산 보호·삶의 질까지 따진 결과다. 무비자 입국
+  가능 국가 수 기준으로는 세계 최상위권을 지켰다.
 sources:
 - https://www.asiae.co.kr/article/2026120512283490009
 - https://www.hankyung.com/article/2026120512947
@@ -15,9 +16,10 @@ sources:
 - https://www.munhwa.com/article/11636408
 - https://www.segye.com/newsView/20261205505424
 - https://www.munhwa.com/article/11630970
-status: approved
+status: published
+published_id: c-834c08218f587b1b4d962db72dcd183e92293d61
+published_on: '2026-12-06'
 ---
-
 한국 여권의 종합 경쟁력이 세계 29위로 내려앉았다. 해외여행 편의성은 최상위권이지만 종합 평가에서는 순위가 밀렸다.
 
 최근 평가에서 한국 여권의 종합 경쟁력은 세계 29위로 나타났다. 지난해보다 3계단 하락한 순위다.
