@@ -7,15 +7,17 @@ kind: 해설
 title: 스페인관광청, 2027년 개기일식·순례길 성년 앞세워 한국 시장 공략
 source_name: ''
 source_url: ''
-summary: 올해 1~8월 스페인을 찾은 한국인은 37만3172명이다. 지난해 같은 기간보다 35.9% 늘었다. 스페인은 내년 '개기일식'과 '산티아고 순례길 성년'을 앞세워 소도시·비수기로 수요를 넓힌다.
+summary: 올해 1~8월 스페인을 찾은 한국인은 37만3172명이다. 지난해 같은 기간보다 35.9% 늘었다. 스페인은 내년 '개기일식'과 '산티아고
+  순례길 성년'을 앞세워 소도시·비수기로 수요를 넓힌다.
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500850
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72883
 - http://www.ttlnews.com/news/articleView.html?idxno=3167380
 - https://www.tournews21.com/news/articleView.html?idxno=149648
-status: approved
+status: published
+published_id: c-6c50161f5edae53360f3d6dde9bb0ee9e8d452bd
+published_on: '2026-12-07'
 ---
-
 스페인이 한국인 여행객을 핵심 고객으로 꼽았다. 내년에는 대도시와 여름에 몰린 발길을 내륙과 북부, 비수기로 넓힐 계획이다.
 
 ## 1~8월 37만 명, 35.9% 증가

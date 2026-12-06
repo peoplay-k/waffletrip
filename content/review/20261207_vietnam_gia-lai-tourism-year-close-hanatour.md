@@ -7,7 +7,8 @@ kind: 해설
 title: 지아라이 '국가 관광의 해' 폐막…1600만 명 방문, 하나투어와 상품 협력 논의
 source_name: ''
 source_url: ''
-summary: 베트남 지아라이성의 '2026 국가 관광의 해'가 6일 막을 내렸다. 한 해 동안 1600만 명이 찾았고 140여 개 행사가 열렸다. 하나투어와는 골프·신혼여행 상품 협력을 논의했다.
+summary: 베트남 지아라이성의 '2026 국가 관광의 해'가 6일 막을 내렸다. 한 해 동안 1600만 명이 찾았고 140여 개 행사가 열렸다.
+  하나투어와는 골프·신혼여행 상품 협력을 논의했다.
 sources:
 - https://en.vietnamplus.vn/gia-lai-welcomes-16-million-visitors-during-vietnam-visit-year-2026-post356652.vnp
 - https://www.vietnam.vn/ko/gia-lai-tong-ket-nam-du-lich-quoc-gia-2026-trao-co-cho-quang-tri
@@ -17,9 +18,10 @@ sources:
 - https://www.vietnam.vn/ko/du-thuyen-the-world-dua-200-khach-quoc-te-den-gia-lai
 - https://www.vietnam.vn/ko/tau-du-lich-quoc-te-the-world-voi-200-hanh-khach-cap-cang-quy-nhon
 - https://www.g-enews.com/article/World/2026/12/2026120705171099128c1ed9d56c_1
-status: approved
+status: published
+published_id: c-db797cf9552aef0e3b9502af6c270f218163c19c
+published_on: '2026-12-07'
 ---
-
 베트남 중부 지아라이성이 1년간 이어진 '국가 관광의 해'를 마쳤다. 다음 개최지는 꽝찌성이다. 한국 여행사와의 상품 협력도 함께 논의됐다.
 
 베트남 문화체육관광부는 6일 오후 지아라이성 인민위원회와 함께 '지아라이 2026 국가 관광의 해' 결산 회의를 꾸이년에서 열었다. 같은 날 저녁에는 꾸이년동 응우옌탓탄 광장에서 폐막식이 열렸다. 팜자툭 상임 부총리가 자리했다.

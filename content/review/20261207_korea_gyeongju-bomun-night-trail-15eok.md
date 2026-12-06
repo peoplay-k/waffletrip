@@ -7,7 +7,8 @@ kind: 해설
 title: 경주시, 보문관광단지 야간 산책길 'Night Trail' 완공…15억 원 투입
 source_name: ''
 source_url: ''
-summary: 경주시가 보문관광단지 야간 산책길 'Night Trail' 조성을 마쳤다. 사업비 15억 원으로 야간 조명과 보행환경을 손봤다. 보문정과 서라벌광장 일대에 조명이 들어섰다.
+summary: 경주시가 보문관광단지 야간 산책길 'Night Trail' 조성을 마쳤다. 사업비 15억 원으로 야간 조명과 보행환경을 손봤다. 보문정과
+  서라벌광장 일대에 조명이 들어섰다.
 sources:
 - https://www.kmib.co.kr/article/20261206500078
 - https://www.hidomin.com/news/articleView.html?idxno=732438
@@ -15,9 +16,10 @@ sources:
 - https://www.idaegu.com/news/articleView.html?idxno=667533
 - https://www.ksmnews.co.kr/news/view.php?idx=632395
 - https://traveli.net/traveli/article-1796559341144-f4fa6b81
-status: approved
+status: published
+published_id: c-879e642fd2e98d21bbe7b4e8550c6337f9c76bef
+published_on: '2026-12-07'
 ---
-
 경주 보문관광단지에 밤에도 걸을 수 있는 산책길이 생겼다. 보문호 일대 관광이 해 진 뒤까지 이어진다.
 
 경주시는 6일 '보문관광단지 Night Trail 조성사업'을 마쳤다고 밝혔다. 포스트 APEC 사업의 하나로 추진한 사업이다.

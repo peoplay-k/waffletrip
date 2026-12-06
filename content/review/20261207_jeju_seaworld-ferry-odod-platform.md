@@ -7,15 +7,17 @@ kind: 해설
 title: 씨월드고속훼리, 제주 여행 플랫폼 'ODOD' 출시…배편·차량·상품 한 번에
 source_name: ''
 source_url: ''
-summary: 씨월드고속훼리가 자회사 에스엘을 통해 여행 플랫폼 'ODOD'를 내놨다. 제주행 승선권과 차량 선적을 실시간으로 함께 예약한다. 제주 여행상품까지 한곳에서 고를 수 있다.
+summary: 씨월드고속훼리가 자회사 에스엘을 통해 여행 플랫폼 'ODOD'를 내놨다. 제주행 승선권과 차량 선적을 실시간으로 함께 예약한다. 제주
+  여행상품까지 한곳에서 고를 수 있다.
 sources:
 - https://www.donga.com/news/article/all/20261206/135151310/2
 - https://www.yna.co.kr/view/AKR20261203089200054
 - https://www.hankookilbo.com/news/article/A2026120314370002846
 - https://www.seoul.co.kr/news/economy/2026/12/03/20261203500293
-status: approved
+status: published
+published_id: c-b47cba546c2d24a157b01ea1cf2377c5e39e7fd8
+published_on: '2026-12-07'
 ---
-
 배를 타고 제주에 가는 여행자가 승선권과 차량 선적, 현지 여행상품을 한곳에서 예약하게 됐다. 여객선사가 직접 여행 플랫폼을 열었다.
 
 씨월드고속훼리는 자회사 에스엘을 통해 여행종합 플랫폼 'ODOD(오디오디)'를 선보이며 여행사업에 진출한다고 6일 밝혔다. 여객과 물류 운송에서 쌓은 경험을 여행으로 넓히는 것이다.
