@@ -5,13 +5,16 @@ category: stage
 region: ''
 section: news
 kind: 보도자료
-title: "국립해양박물관, 유럽·동아시아 해상무역 기획전 내년 2월까지"
+title: 국립해양박물관, 유럽·동아시아 해상무역 기획전 내년 2월까지
 source_name: ''
 source_url: ''
-summary: "부산 국립해양박물관이 '바닷길이 바꾼 세계' 기획전을 열고 있다. 16~19세기 유럽과 동아시아의 해상교류를 다룬다. 전시는 12월 1일부터 내년 2월 28일까지 이어진다."
+summary: 부산 국립해양박물관이 '바닷길이 바꾼 세계' 기획전을 열고 있다. 16~19세기 유럽과 동아시아의 해상교류를 다룬다. 전시는 12월
+  1일부터 내년 2월 28일까지 이어진다.
 sources:
-  - http://www.haesanews.com/news/articleView.html?idxno=153448
-status: approved
+- http://www.haesanews.com/news/articleView.html?idxno=153448
+status: published
+published_id: c-f4d3481a494c1ad1fdd251863b8a977f4373e87c
+published_on: '2026-12-07'
 ---
 부산 국립해양박물관이 유럽과 동아시아를 잇던 바닷길의 역사를 돌아보는 기획전을 연다. 전시 제목은 '바닷길이 바꾼 세계: 유럽과 동아시아의 해상무역'이다.
 

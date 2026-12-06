@@ -5,14 +5,17 @@ category: music
 region: ''
 section: news
 kind: 해설
-title: "빌보드 재팬 연간 차트, BTS '아리랑' 1위·코르티스 해외 가수 최고 순위"
+title: 빌보드 재팬 연간 차트, BTS '아리랑' 1위·코르티스 해외 가수 최고 순위
 source_name: ''
 source_url: ''
-summary: "BTS 앨범 '아리랑'이 빌보드 재팬 연간 차트에서 1위에 올랐다. 코르티스는 해외 아티스트 가운데 가장 높은 순위를 기록했다. 코르티스의 '히트시커스 송' 순위는 3위다."
+summary: BTS 앨범 '아리랑'이 빌보드 재팬 연간 차트에서 1위에 올랐다. 코르티스는 해외 아티스트 가운데 가장 높은 순위를 기록했다. 코르티스의
+  '히트시커스 송' 순위는 3위다.
 sources:
-  - https://www.hankyung.com/article/202612040699i
-  - https://www.chosun.com/entertainments/music/2026/12/04/GFSGMYJRG5STSY3DHA2WKOJXGU/
-status: approved
+- https://www.hankyung.com/article/202612040699i
+- https://www.chosun.com/entertainments/music/2026/12/04/GFSGMYJRG5STSY3DHA2WKOJXGU/
+status: published
+published_id: c-f1266343c16187ca2dc4703299d34db65b40e935
+published_on: '2026-12-07'
 ---
 빌보드 재팬이 발표한 올해 연간 차트에서 한국 가수들이 일본 시장 성과를 나란히 확인했다. BTS는 앨범 부문에서, 코르티스는 해외 아티스트 최고 순위로 이름을 올렸다.
 
