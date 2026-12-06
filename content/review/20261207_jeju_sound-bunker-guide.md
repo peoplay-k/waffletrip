@@ -4,14 +4,17 @@ channel: travel
 region: jeju
 section: news
 kind: 보도자료
-title: "제주도·제주관광공사, 소리로 여행지 고르는 '사운드벙커 가이드' 공개"
+title: 제주도·제주관광공사, 소리로 여행지 고르는 '사운드벙커 가이드' 공개
 source_name: ''
 source_url: ''
-summary: 제주도와 제주관광공사가 현장 소리로 여행지를 고르는 안내서 '사운드벙커 가이드'를 공개했다. 전문 녹음가가 채집한 소리와 그림 디오라마를 묶었다. 4개 주제의 제주 여행지 20곳을 무료로 소개한다.
+summary: 제주도와 제주관광공사가 현장 소리로 여행지를 고르는 안내서 '사운드벙커 가이드'를 공개했다. 전문 녹음가가 채집한 소리와 그림 디오라마를
+  묶었다. 4개 주제의 제주 여행지 20곳을 무료로 소개한다.
 sources:
-  - https://www.khan.co.kr/article/202612061409001
-  - https://www.hankookilbo.com/news/article/A2026120614560002559
-status: approved
+- https://www.khan.co.kr/article/202612061409001
+- https://www.hankookilbo.com/news/article/A2026120614560002559
+status: published
+published_id: c-db307abc601429f9c7ed922bf8be79426e012a2d
+published_on: '2026-12-07'
 ---
 제주 여행지를 눈이 아니라 귀로 고르는 안내서가 나왔다.
 제주도와 제주관광공사는 '사운드벙커 가이드'를 공개했다고 6일 밝혔다.

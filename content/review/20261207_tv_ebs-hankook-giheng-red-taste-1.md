@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '한국기행' 어른들의 빨간 맛 1부, 4대째 순창 고추장과 무장아찌"
+title: EBS '한국기행' 어른들의 빨간 맛 1부, 4대째 순창 고추장과 무장아찌
 source_name: ''
 source_url: ''
-summary: EBS1 '한국기행'이 7일부터 11일까지 평일 밤 9시 35분 '어른들의 빨간 맛'을 방송한다. 첫 회는 전북 순창에서 4대째 고추장을 만드는 박현순 씨를 찾아간다. 고추장무장아찌와 약고추장이 어떻게 만들어지는지 보여 준다.
+summary: EBS1 '한국기행'이 7일부터 11일까지 평일 밤 9시 35분 '어른들의 빨간 맛'을 방송한다. 첫 회는 전북 순창에서 4대째 고추장을
+  만드는 박현순 씨를 찾아간다. 고추장무장아찌와 약고추장이 어떻게 만들어지는지 보여 준다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005701552
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005701552
+status: published
+published_id: c-1121baea77fea202be70d121c085914da33a9451
+published_on: '2026-12-07'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 주제 · 어른들의 빨간 맛 1부

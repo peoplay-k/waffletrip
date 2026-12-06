@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '세계테마기행' 겨울이 오면 조지아 1부 '눈꽃 필 무렵'"
+title: EBS '세계테마기행' 겨울이 오면 조지아 1부 '눈꽃 필 무렵'
 source_name: ''
 source_url: ''
-summary: EBS1 '세계테마기행'이 7일부터 10일까지 저녁 8시 40분 '겨울이 오면 조지아'를 방송한다. 첫 회는 눈이 일찍 내리는 아자라 산악지대의 눈길 트레킹을 담는다. 땅속에 지은 전통 반지하 주택 다르바지도 찾아간다.
+summary: EBS1 '세계테마기행'이 7일부터 10일까지 저녁 8시 40분 '겨울이 오면 조지아'를 방송한다. 첫 회는 눈이 일찍 내리는 아자라
+  산악지대의 눈길 트레킹을 담는다. 땅속에 지은 전통 반지하 주택 다르바지도 찾아간다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005701551
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005701551
+status: published
+published_id: c-b777b5cab76b8e9ae90ee5eaeffafdcc4d62f52f
+published_on: '2026-12-07'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 주제 · 겨울이 오면 조지아 1부

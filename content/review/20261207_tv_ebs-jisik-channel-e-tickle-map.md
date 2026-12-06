@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '지식채널e' 7일 '간지럼 지도', 2천 년 넘은 수수께끼 풀이"
+title: EBS '지식채널e' 7일 '간지럼 지도', 2천 년 넘은 수수께끼 풀이
 source_name: ''
 source_url: ''
-summary: EBS1 '지식채널e'가 7일부터 9일까지 밤 12시 40분 과학·인문·심리 세 편을 내보낸다. 첫날은 2026년 네덜란드·스웨덴 공동 연구진의 '간지럼 지도'를 다룬다. 참가자 448명이 간지럼 타는 곳을 직접 색칠했다.
+summary: EBS1 '지식채널e'가 7일부터 9일까지 밤 12시 40분 과학·인문·심리 세 편을 내보낸다. 첫날은 2026년 네덜란드·스웨덴
+  공동 연구진의 '간지럼 지도'를 다룬다. 참가자 448명이 간지럼 타는 곳을 직접 색칠했다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005698479
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005698479
+status: published
+published_id: c-a20c775a0c366d8291ce22ca9e7af89aa261e958
+published_on: '2026-12-07'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 지식채널e | 주제 · 간지럼 지도
