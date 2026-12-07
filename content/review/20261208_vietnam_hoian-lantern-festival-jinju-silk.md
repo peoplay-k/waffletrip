@@ -7,16 +7,18 @@ kind: 해설
 title: 진주실크등 500개, 베트남 '호이안 국제등불축제'서 전시
 source_name: ''
 source_url: ''
-summary: 진주문화관광재단이 '호이안 국제등불축제'에 진주실크등 500개를 걸었다. 축제는 3일부터 6일까지 나흘간 열렸다. 다낭은 이 축제를 해마다 여는 행사로 키울 계획이다.
+summary: 진주문화관광재단이 '호이안 국제등불축제'에 진주실크등 500개를 걸었다. 축제는 3일부터 6일까지 나흘간 열렸다. 다낭은 이 축제를
+  해마다 여는 행사로 키울 계획이다.
 sources:
 - https://www.newspim.com/news/view/20261207001125
 - https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261207.99099002011
 - https://www.news1.kr/local/busan-gyeongnam/6378387
 - https://www.vietnam.vn/ko/le-hoi-den-long-quoc-te-hoi-an-se-duoc-duy-tri-thuong-nien
 - https://news.google.com/rss/articles/CBMilAFBVV95cUxOYWVzYnFoRGhBdFQ1TGdrbjE4SldXVWZoalVBWHl3RWhwbG5Dc1BDOF9qSERnb2hMMnFvVTZacHFqR055dTFlX2ZKVDJTRVZQYU9FVVViS0drUGlhOFd3cEZSS0FkTVV1dkUweWlxNXVHV2ZDR0ViRFpqLW91UTRYUDVjUmszMFN4Rm5RanlYNlJzcjZX?oc=5
-status: approved
+status: published
+published_id: c-8b578429f9bceea1d762b18fbdd4ca36e212ebb7
+published_on: '2026-12-08'
 ---
-
 베트남 호이안의 등불 축제에 경남 진주의 실크등이 걸렸다. 한국 지역 문화자산이 베트남 관광지 무대에 올랐다.
 
 진주문화관광재단은 7일 '2026 호이안 국제등불축제'에 공식 초청돼 진주실크등을 전시했다고 밝혔다. 축제는 3일부터 6일까지 나흘간 열렸다. 재단이 내건 실크등은 500개다.

@@ -7,15 +7,17 @@ kind: 해설
 title: 제주 탑동 해변공연장, 2515억 원 들여 창업·문화관광 복합거점으로
 source_name: ''
 source_url: ''
-summary: 제주 탑동이 정부 도시재생혁신지구 신규 사업지로 뽑혔다. 2515억 원을 들여 창업·문화관광 복합거점을 만든다. 지상 15층 건물과 새 야외공연장이 들어선다.
+summary: 제주 탑동이 정부 도시재생혁신지구 신규 사업지로 뽑혔다. 2515억 원을 들여 창업·문화관광 복합거점을 만든다. 지상 15층 건물과
+  새 야외공연장이 들어선다.
 sources:
 - https://www.yna.co.kr/view/AKR20261207054000003
 - https://biz.heraldcorp.com/article/10960778
 - https://www.jejusori.net/news/articleView.html?idxno=509038
 - http://www.jejunews.com/news/articleView.html?idxno=2229277
-status: approved
+status: published
+published_id: c-a3d3c99a45df55597ce661bccf5b47c5192350ea
+published_on: '2026-12-08'
 ---
-
 제주시 탑동의 낡은 해변공연장이 바뀐다. 창업과 문화·관광 기능을 묶은 거점이 들어선다.
 
 국토교통부는 제40차 도시재생특별위원회 심의를 거쳐 제주 탑동을 신규 사업지로 선정했다. 2026년 하반기 도시재생혁신지구, 곧 국가시범지구다. 위원회 위원장은 국무총리다.

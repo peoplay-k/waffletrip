@@ -7,7 +7,8 @@ kind: 해설
 title: 보령축제관광재단, 내년 1월 '보령문화관광재단'으로 확대 개편
 source_name: ''
 source_url: ''
-summary: 보령시가 보령축제관광재단을 내년 1월 보령문화관광재단으로 바꾼다. 문화예술·축제·관광·머드 산업을 한 기관이 맡는다. 시 사무 78건을 넘기고 인력은 최대 35명으로 운영한다.
+summary: 보령시가 보령축제관광재단을 내년 1월 보령문화관광재단으로 바꾼다. 문화예술·축제·관광·머드 산업을 한 기관이 맡는다. 시 사무 78건을
+  넘기고 인력은 최대 35명으로 운영한다.
 sources:
 - https://www.yna.co.kr/amp/view/AKR20261207047200063
 - https://www.goodmorningcc.com/news/articleView.html?idxno=457244
@@ -18,9 +19,10 @@ sources:
 - https://www.ebaekje.co.kr/news/articleView.html?idxno=212275
 - https://www.greened.kr/news/articleView.html?idxno=356586
 - https://www.ccdn.co.kr/news/articleView.html?idxno=1115927
-status: approved
+status: published
+published_id: c-c1311a6923819adc9940ca1415dc2ce6afbc57a1
+published_on: '2026-12-08'
 ---
-
 충남 보령의 축제·관광 재단이 몸집을 키운다. 문화예술 기능까지 더해 새로 출범한다.
 
 보령시는 7일 시청 브리핑룸에서 재단 개편 계획을 발표했다. 장진원 부시장의 첫 브리핑이다. 보령축제관광재단은 내년 1월 보령문화관광재단으로 바뀐다.

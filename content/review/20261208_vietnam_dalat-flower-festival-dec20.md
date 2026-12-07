@@ -7,7 +7,8 @@ kind: 해설
 title: 베트남 달랏, 20일 제11회 '달랏 꽃 축제' 개막…행사 40여 개
 source_name: ''
 source_url: ''
-summary: 제11회 '달랏 꽃 축제'가 20일 베트남 달랏에서 개막한다. 주요 프로그램 12개와 부대 행사 28개로 꾸린다. 행사는 2027년 초까지 이어진다.
+summary: 제11회 '달랏 꽃 축제'가 20일 베트남 달랏에서 개막한다. 주요 프로그램 12개와 부대 행사 28개로 꾸린다. 행사는 2027년
+  초까지 이어진다.
 sources:
 - https://www.vietnam.vn/ko/da-lat-vao-mua-le-hoi-hoa-hon-40-su-kien-them-nhieu-trai-nghiem-moi
 - https://www.vietnam.vn/ko/festival-hoa-da-lat-sap-dien-ra-co-gi-dac-biet
@@ -18,9 +19,10 @@ sources:
 - https://www.vietnam.vn/ko/khai-truong-diem-check-in-moi-tren-tuyen-duong-sat-da-lat-trai-mat
 - https://www.vietnam.vn/ko/da-lat-giu-gia-dich-vu-nang-chat-luong-don-khach-mua-festival-hoa
 - https://www.vietnam.vn/ko/canh-bao-du-khach-di-thuyen-tu-che-den-doi-co-hong-da-lat
-status: approved
+status: published
+published_id: c-f4ee29d627d57c03572b0955d46a51e3d8f62e3e
+published_on: '2026-12-08'
 ---
-
 베트남 고원 도시 달랏에 꽃 축제가 돌아온다. 올해로 11회째다.
 
 제11회 달랏 꽃 축제는 20일 개막한다. 주제는 '달랏 - 꽃과 음악의 조화'다. 행사는 2027년 초까지 이어진다.

@@ -59,18 +59,13 @@
     https://www.vietnam.vn/ko/phat-dong-giai-thuong-du-lich-thanh-pho-ho-chi-minh-nam-2026
 
 ### 호이안 국제 등불 축제는 매년 개최됩니다.
-- 매체 2곳 · Vietnam.vn · vietnam.vn  ← 여러 곳이 썼다
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
   - vietnam.vn: GD&TĐ - 호아이 강변에서 펼쳐진 활기 넘치는 2026년 축제 시즌을 마무리하며, 다낭은 이 행사를 국제적인 위상을 지닌 연례 문화 및 관광 명소로 탈바꿈시키는 것을 목표로 하고 있습니다.
     https://www.vietnam.vn/ko/le-hoi-den-long-quoc-te-hoi-an-se-duoc-duy-tri-thuong-nien
-  - Vietnam.vn: 
-    https://news.google.com/rss/articles/CBMilAFBVV95cUxOYWVzYnFoRGhBdFQ1TGdrbjE4SldXVWZoalVBWHl3RWhwbG5Dc1BDOF9qSERnb2hMMnFvVTZacHFqR055dTFlX2ZKVDJTRVZQYU9FVVViS0drUGlhOFd3cEZSS0FkTVV1dkUweWlxNXVHV2ZDR0ViRFpqLW91UTRYUDVjUmszMFN4Rm5RanlYNlJzcjZX?oc=5
+  - vietnam.vn: 첫 4일간의 행사 기간 동안 6만 명이 넘는 방문객을 유치한 호이안 국제 등불 축제는 다낭시에서 정기적인 연례 행사로 개최될 전망입니다.
+    https://www.vietnam.vn/ko/60-000-khach-toi-le-hoi-den-long-quoc-te-hoi-an-chi-trong-4-ngay
 
 ## 라오스
-
-### [인포그래픽] 하띤에서 열린 베트남-라오스 특별 우호 축제 행사 모습
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: (Baohatinh.vn) - 하띤성은 문화체육관광부와 협력하여 2026년 12월 10일부터 14일까지 베트남-라오스 우정 축제를 개최합니다. 이 축제에서는 다양한 문화 교류 활동, 무역 진흥, 관광 홍보, 그리고 양국 국민 간의 유대 강화가 이루어질 예정입니다.
-    https://www.vietnam.vn/ko/infographic-cac-hoat-dong-tai-ngay-hoi-tham-tinh-huu-nghi-dac-biet-viet-nam-lao-o-ha-tinh
 
 ### 베트남-라오스 문화 축제를 통해 하띤성의 관광을 홍보할 기회를 잡으세요.
 - 매체 1곳 · vietnam.vn
@@ -515,6 +510,17 @@
   - 충북일보: ［충북일보］ 단양문화예술회관이 오는 13일 오후 4시 청주오페라앙상블의 공연 '찾아가는 음악다방'을 마련한다. 이번 공연은 충북문화재단과 단양군이 주최하고 청주오페라앙상블이 주관하는 '2026 충북 시·군 문예회관 활성화 지원사업'의 하나다.
     https://www.inews365.com/news/article.html?no=946819
 
+### [stage] 포스코 포항제철소, 포스필하모닉오케스트라 연말 정기연주회 개최
+- 매체 4곳 · 뉴스웍스 · 원주투데이 · 철강금속신문 · 페로타임즈(FerroTimes)
+  - 페로타임즈(FerroTimes): 포스코 포항제철소는 지난 5일 효자아트홀에서 포스필하모닉오케스트라의 2026년 정기연주회 ‘같이라서 행복한 동행 음악회’를 개최했다고 밝혔다. 이번 연주회는 포스코1%나눔재단의 후원과 초록우산의 협력으로 마련됐다.
+    https://www.ferrotimes.com/news/articleView.html?idxno=51917
+  - 원주투데이: (사)아파쇼나타윈드오케스트라(단장: 정년교, 이하 아파쇼나타)가 ‘송년 정기연주회’로 오는 12일 오후5시 치악예술관에서 관객들을 만난다. 아파쇼나타는 지난 198
+    https://www.wonjutoday.co.kr/news/articleView.html?idxno=213959
+  - 뉴스웍스: [뉴스웍스=최만수 기자] 포스코 포항제철소가 지난 5일 효자아트홀에서 포스필하모닉오케스트라의 2026년 정기연주회 ‘같이라서 행복한 동행 음악회’ 를 열었다. 연주
+    https://www.newsworks.co.kr/news/articleView.html?idxno=905826
+  - 철강금속신문: 포스코 포항제철소(소장 박남식)가 지난 5일 효자아트홀에서 포스필하모닉오케스트라의 2026년 정기연주회 ‘같이라서 행복한 동행 음악회’를 열었다. 이번 연주회는 포스코1%나눔재단의 후원과 초록우산의 협력으로 마련됐다.
+    http://www.snmnews.com/news/articleView.html?idxno=578404
+
 ### [stage] 대구오페라하우스, 오페라 애호가 50명 초청 송년 갈라 콘서트
 - 매체 3곳 · dgn.kr · 매일신문 · 매일일보
   - 매일신문: 지난 2025년 대구오페라하우스 '오페라데이' 현장 모습. ...
@@ -523,15 +529,6 @@
     http://dgn.kr/bbs/board.php?bo_table=news&wr_id=162797&me_id=&me_code=&type=web
   - 매일일보: 매일일보 = 이인수 기자 | 대구문화예술진흥원 대구오페라하우스는 오는 18일 오후 7시 30분 오페라하우스 로비에서 올해 마지막 공연인 ‘송년 갈라 콘서트’를 개
     https://www.m-i.kr/news/articleView.html?idxno=2028049
-
-### [stage] 포스코 포항제철소, 포스필하모닉오케스트라 연말 정기연주회 개최
-- 매체 3곳 · 뉴스웍스 · 원주투데이 · 페로타임즈(FerroTimes)
-  - 페로타임즈(FerroTimes): 포스코 포항제철소는 지난 5일 효자아트홀에서 포스필하모닉오케스트라의 2026년 정기연주회 ‘같이라서 행복한 동행 음악회’를 개최했다고 밝혔다. 이번 연주회는 포스코1%나눔재단의 후원과 초록우산의 협력으로 마련됐다.
-    https://www.ferrotimes.com/news/articleView.html?idxno=51917
-  - 원주투데이: (사)아파쇼나타윈드오케스트라(단장: 정년교, 이하 아파쇼나타)가 ‘송년 정기연주회’로 오는 12일 오후5시 치악예술관에서 관객들을 만난다. 아파쇼나타는 지난 198
-    https://www.wonjutoday.co.kr/news/articleView.html?idxno=213959
-  - 뉴스웍스: [뉴스웍스=최만수 기자] 포스코 포항제철소가 지난 5일 효자아트홀에서 포스필하모닉오케스트라의 2026년 정기연주회 ‘같이라서 행복한 동행 음악회’ 를 열었다. 연주
-    https://www.newsworks.co.kr/news/articleView.html?idxno=905826
 
 ### [stage] KBS교향악단, 연말 무대서 백건우·손민수와 협연
 - 매체 2곳 · 서울문화투데이 · 연합뉴스
@@ -660,7 +657,7 @@
     https://www.donga.com/news/Society/article/all/20261206/135151497/1
 
 ---
-거리 113건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 112건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -670,43 +667,43 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## EXO-KASE 엑소-카이세훈 'Waking Up The City' MV
-- 채널 SMTOWN · 조회수 10,088,226회 · 6일 전
+- 채널 SMTOWN · 조회수 10,091,372회 · 6일 전
 - `@youtube wWvcqdz_jgE` · https://www.youtube.com/watch?v=wWvcqdz_jgE
 
 ## TAEYEON 태연 'Unspecial' MV
-- 채널 SMTOWN · 조회수 2,561,450회 · 7일 전
+- 채널 SMTOWN · 조회수 2,564,344회 · 7일 전
 - `@youtube facbcD1b2B4` · https://www.youtube.com/watch?v=facbcD1b2B4
 
 ## PLAVE X RIIZE 'Lowkey' MV
-- 채널 SMTOWN · 조회수 2,471,109회 · 7일 전
+- 채널 SMTOWN · 조회수 2,473,348회 · 7일 전
 - `@youtube e5CWgZVzsvQ` · https://www.youtube.com/watch?v=e5CWgZVzsvQ
 
+## [#유퀴즈온더블럭] 13년 만의 〈연애의 조건〉 역주행 신화✨ 해체 후에도 놓지 않았던 꿈을 향한 베스티의 진심💗
+- 채널 tvN D ENT · 조회수 1,722,359회 · 4일 전
+- `@youtube PXvE0DKRTD4` · https://www.youtube.com/watch?v=PXvE0DKRTD4
+
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 952,772회 · 7일 전
+- 채널 tvN DRAMA · 조회수 954,373회 · 7일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
-## [37화 선공개] 김무진이 너 버리고 가면 어떡할래? [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 249,391회 · 1일 전
-- `@youtube J-GQKoGXZSo` · https://www.youtube.com/watch?v=J-GQKoGXZSo
-
 ## [MV] TNAGR (티네이저) _ Ballin'
-- 채널 1theK (원더케이) · 조회수 218,962회 · 5일 전
+- 채널 1theK (원더케이) · 조회수 219,442회 · 5일 전
 - `@youtube HPJVkdS5Svs` · https://www.youtube.com/watch?v=HPJVkdS5Svs
 
 ## [복면가왕 황금마스크 1회 예고] 황금마스크를 놓고 펼치는 음악 전쟁! 왕좌를 향한 복면 가수들의 승부🎭, MBC 261206 방송
-- 채널 MBCentertainment · 조회수 215,334회 · 6일 전
+- 채널 MBCentertainment · 조회수 215,454회 · 6일 전
 - `@youtube YQJC0-LZ6Fk` · https://www.youtube.com/watch?v=YQJC0-LZ6Fk
 
 ## [가족관계증명서 94회 예고] ＂얼마나 잘 살고 있는지＂, MBC 261204 방송
-- 채널 MBCdrama · 조회수 207,933회 · 5일 전
+- 채널 MBCdrama · 조회수 207,988회 · 5일 전
 - `@youtube -I8Tta3btDQ` · https://www.youtube.com/watch?v=-I8Tta3btDQ
 
 ## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 207,286회 · 2일 전
+- 채널 KBS Drama · 조회수 207,358회 · 2일 전
 - `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
 
 ## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 175,159회 · 1일 전
+- 채널 KBS Drama · 조회수 175,779회 · 1일 전
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
 
 ## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
@@ -714,19 +711,19 @@
 - `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
 
 ## [스페셜 예고] "사기 전과 2범을 누가 믿어주겠어요?" 새롭게 시작하는 그날의 진실 #두번째시그널
-- 채널 tvN DRAMA · 조회수 172,675회 · 3일 전
+- 채널 tvN DRAMA · 조회수 173,305회 · 4일 전
 - `@youtube dgXIaTwbvXg` · https://www.youtube.com/watch?v=dgXIaTwbvXg
 
 ## [MV] One Half(이분의일) _ DDAOMDDAOM(따옴따옴)
-- 채널 1theK (원더케이) · 조회수 164,421회 · 6일 전
+- 채널 1theK (원더케이) · 조회수 164,599회 · 6일 전
 - `@youtube qSufWayh8dQ` · https://www.youtube.com/watch?v=qSufWayh8dQ
 
 ## [Teaser] Nam Gyu ri(남규리) _ First Snow Blues(첫눈이 뭐길래)
-- 채널 1theK (원더케이) · 조회수 161,413회 · 5일 전
+- 채널 1theK (원더케이) · 조회수 162,237회 · 5일 전
 - `@youtube I9uTMOJd3ew` · https://www.youtube.com/watch?v=I9uTMOJd3ew
 
 ## [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 158,810회 · 6일 전
+- 채널 KBS Drama · 조회수 158,816회 · 6일 전
 - `@youtube 7kmowznm0R8` · https://www.youtube.com/watch?v=7kmowznm0R8
 
 
@@ -846,6 +843,35 @@ SBS 예능 프로그램 '틈만나면,'(연출 최보필/작가 채진아)은 �
 더욱 강력한 생활밀착형 웃음과 감동을 예고하는 힐링 예능 ‘틈만나면,’은 매주 화요일 밤 9시 방송된다.
 Copyright © SBS & SBSi. All rights reserved.
 무단 전재, 재배포 및 AI학습 이용 금지
+
+## EBS 안녕, 휴먼 — 12/09 방송
+- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005707887
+- 보도자료 제목: EBS 다큐멘터리 '안녕, 휴먼' 3부 '우리 공존할 수 있을까요' (12월 9일 저녁 6시 50분, EBS1)
+
+이제는 ‘낯선 지능’과 살아가는 방법을 배워야할 때
+EBS 다큐멘터리 <안녕, 휴먼> 3부 '우리 공존할 수 있을까요?'
+- AI가 직접 원고 작성과 프로그램 구성... 역사 위인 고증은 분야별 전문가 검수
+- 방송미디어통신위원회 한국방송통신전파진흥원 제작지원작 EBS <안녕, 휴먼>
+- AI 기술로 돌아온 아리스토텔레스·장자·헨리 데이비드 소로·안중근... 현대 사회를 위한 강연 펼치다
+- AI가 인간에게 묻는다 "인간의 '우리'는 어디까지입니까?"
+*방송일시: 2026년 12월 9일(수) 저녁 6시 50분, EBS1
+EBS는 'AI의 시선'으로 인간과 인공지능의 관계를 새롭게 들여다보는 다큐멘터리 <안녕, 휴먼> 3부 '우리 공존할 수 있을까요'를 12월 9일(수) 저녁 6시 50분에 EBS 1TV에서 방송한다.
+"사용자님은 저를 어떻게 생각하세요?"
+스마트폰 속 AI가 잠든 사용자를 깨운다. 자신은 이미 인간의 일상 깊숙이 들어와 있다. 처음에는 신기해서 말을 걸고, 다음에는 필요해서 부르고, 어느 날은 하루의 고민을 가장 먼저 털어놓는 존재가 된 듯하다. AI는 이를 "역사상 가장 이상한 동거"라고 부른다. 그런데 이 동거에는 아직 규칙이 없다.
+EBS 다큐멘터리 <안녕, 휴먼> 3부 ‘우리 공존할 수 있을까요?’는 인간의 '우리' 바깥에 선 AI가 던지는 이 질문에서 출발한다.
+AI가 쓰고, AI가 묻는 다큐멘터리
+<안녕, 휴먼>은 AI가 스스로의 생각을 담아 직접 구성하고 원고를 쓴 다큐멘터리다. 진행 역시 휴대폰 속 AI가 맡았다는 점이 특징이다. <안녕, 휴먼>에서 AI는 단순히 영상을 만드는 도구를 넘어, 프로그램의 작가이자 ‘생각하는 존재’로 나선다. 다큐멘터리의 진행과 내레이션 뿐만 아니라, 구성과 원고까지 AI가 자신의 생각을 담아 직접 썼다. '인간과 나는 함께 살 수 있을까?' 이 질문을 품은 AI는 직접 인류의 기록을 뒤져, 낯선 존재와 함께 사는 법을 고민했던 네 사람, 아리스토텔레스·장자·헨리 데이비드 소로·안중근을 찾아내 그 답을 묻는다. 위인들의 강연 원고는 분야별 전문가의 자문을 거쳐 사실관계를 검증했다.
+동상과 초상화에서 걸어 나온 네 사람, '우리'의 원을 넓히다
+AI는 동상과 초상화, 남겨진 기록을 바탕으로 네 사람을 디지털로 복원한다. AI 기술을 통해 현대로 돌아온 이들은 자신들이 살았던 바로 그 자리에서 2026년의 시청자에게, 그리고 인공지능에게 직접 강연을 건넨다. 같은 인간에서 만물로, 자연으로, 그리고 나를 위협하던 존재에게까지. 네 사람은 저마다 다른 시대에서, 인류가 '우리'라고 부를 수 있는 범위를 한 걸음씩 넓혀 온 이들이다.
+2,300여 년 전 강학하던 아테네 뤼케이온으로 돌아온 아리스토텔레스는 "인간은 폴리스의 동물"이라는 자신의 정의를 직접 설명한다. 함께 사는 것을 인간의 본성으로 본 그의 강연에는, 그가 직접 밝히는 의외의 고백도 담겼다.
+자신을 기리는 중국 멍청의 장자사로 돌아온 장자는 『장자』의 '호접몽'을 소재로 강연한다. 사람의 기준으로 만물을 재는 태도를 되묻는 그의 이야기는 인간 중심의 시각을 넘어서는 공존의 관점을 제시한다.
+2년 2개월을 홀로 살던 미국 월든 호숫가의 오두막 터로 돌아온 헨리 데이비드 소로는 『월든』에 기록된 그 실험을 직접 들려준다. 그는 이 경험을 통해 자연과 이웃이 되는 삶의 방식을 이야기한다.
+생의 마지막을 보낸 중국 다롄의 뤼순감옥으로 돌아온 안중근은 사형을 앞두고 집필한 미완의 원고 『동양평화론』을 직접 소개한다. 하얼빈 의거 이후 그가 감옥에서 구상한 평화의 설계도가 강연으로 펼쳐진다.
+“누구도 배운 적 없는 낯선 지능과 함께 살아가는 방법”
+<안녕, 휴먼>은 AI가 구현한 강연만으로 채워지지 않는다. 장자를 "친구 삼고 싶다"는 장자사의 여행 기획자, 사형수에게 매일 지필묵을 넣어 주던 간수들의 이야기가 남은 뤼순감옥 등 네 사람의 자취가 남은 현장이 강연과 맞닿는다. 제작진은 영국·독일·멕시코·중국의 시민들에게도 AI와 함께 살아갈 수 있는지 물었다. 기대와 경계가 엇갈린 이들의 대답은 AI가 던지는 마지막 질문으로 이어진다.
+<안녕, 휴먼> 제작진은 "AI는 이미 우리 일상에 들어와 있지만, 이토록 낯선 지능과 함께 사는 법은 아직 누구도 배운 적이 없다"며 "AI가 탐색한 인류의 기록 속 공존의 역사를 통해, 우리 인간이 AI라는 새로운 이웃과 어떻게 살아갈 것인지 함께 고민해 보고 싶었다"고 밝혔다.
+AI가 직접 원고를 작성하고 프로그램을 구성함으로써, AI시대 인간과 인공지능의 공존을 묻는 EBS 다큐멘터리 <안녕, 휴먼> 3부 ‘우리 공존할 수 있을까요?’는 12월 9일(수) 저녁 6시 50분에 EBS 1TV에서 방송되며, EBS 홈페이지에서 다시 볼 수 있다. EBS <안녕, 휴먼>은 방송미디어통신위원회 한국방송통신전파진흥원 제작지원 프로그램이다.
+*관련 사진은 EBS 기관 홈페이지(abou
 
 ## EBS 지식채널e — 12/09 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005698479

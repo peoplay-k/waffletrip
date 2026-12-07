@@ -7,16 +7,18 @@ kind: 해설
 title: 하노이, 11월 관광객 302만 명…1년 새 17.8% 늘어
 source_name: ''
 source_url: ''
-summary: 11월 하노이를 찾은 관광객이 302만 명으로 집계됐다. 1년 전보다 17.8% 늘었다. 관광 수입은 25.9% 늘어 방문객 증가율을 웃돌았다.
+summary: 11월 하노이를 찾은 관광객이 302만 명으로 집계됐다. 1년 전보다 17.8% 늘었다. 관광 수입은 25.9% 늘어 방문객 증가율을
+  웃돌았다.
 sources:
 - https://www.vietnam.vn/ko/ha-noi-don-3-02-trieu-luot-khach-thu-14-580-ti-dong-trong-thang-11
 - https://www.vietnam.vn/ko/du-lich-ha-noi-bung-no-trong-thang-11-2026
 - https://www.vietnam.vn/ko/du-lich-ha-noi-don-33-5-trieu-luot-khach-trong-11-thang-nam-2026
 - https://www.vietnam.vn/ko/du-lich-ha-noi-tang-toc-huong-toi-tong-thu-160-000-ty-dong
 - https://www.vietnam.vn/ko/danh-thuc-suc-hut-ao-dai-trong-du-lich-thu-do
-status: approved
+status: published
+published_id: c-aff94f54f88f3cd6729408e187f421c45dca22bd
+published_on: '2026-12-08'
 ---
-
 베트남 하노이의 관광 지표가 11월에도 올랐다. 현지에서는 11월을 호황의 달로 평가했다. 방문객보다 수입이 더 빠르게 늘었다.
 
 하노이 관광청에 따르면 11월 하노이를 찾은 관광객은 302만 명이다. 1년 전 같은 달보다 17.8% 늘었다.

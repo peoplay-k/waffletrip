@@ -7,7 +7,8 @@ kind: 해설
 title: 부산 광복로, 12일 '발코니 뮤직쇼 앤 스트릿 페스타'…크리스마스 거리축제
 source_name: ''
 source_url: ''
-summary: 부산시가 12일 광복로 차 없는 거리에서 '2026 발코니 뮤직쇼 앤 스트릿 페스타'를 연다. 오후 3시부터 9시까지 공연과 퍼레이드가 이어진다. '광복로 겨울빛 트리축제'와 연계한 원도심 야간관광 행사다.
+summary: 부산시가 12일 광복로 차 없는 거리에서 '2026 발코니 뮤직쇼 앤 스트릿 페스타'를 연다. 오후 3시부터 9시까지 공연과 퍼레이드가
+  이어진다. '광복로 겨울빛 트리축제'와 연계한 원도심 야간관광 행사다.
 sources:
 - https://www.nsenior.co.kr/news/article.html?no=139435
 - https://www.yna.co.kr/view/AKR20261207014500051
@@ -17,9 +18,10 @@ sources:
 - https://www.seoul.co.kr/news/society/2026/12/07/20261207500108
 - https://daily.hankooki.com/news/articleView.html?idxno=1432678
 - https://www.mhj21.com/news/articleView.html?idxno=255146
-status: approved
+status: published
+published_id: c-759d30b919bdc7197698a7d9216d09dd43b39421
+published_on: '2026-12-08'
 ---
-
 부산 원도심 광복로가 크리스마스 공연장이 된다. 건물 발코니와 거리가 무대다.
 
 부산시는 12일 중구 광복로 차 없는 거리에서 '2026 발코니 뮤직쇼 앤 스트릿 페스타'를 연다고 7일 밝혔다. 행사는 오후 3시부터 9시까지다. 시가 주최하고 부산관광공사가 주관한다.

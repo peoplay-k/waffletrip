@@ -577,13 +577,13 @@
     },
     {
       "date": "2026-12-08",
-      "collected": 4072,
-      "published": 312,
-      "ours": 7,
+      "collected": 4071,
+      "published": 357,
+      "ours": 14,
       "failed_sources": [
         "guam_pdn",
         "guam_post",
-        "jeju_ilbo",
+        "kota_nst",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
