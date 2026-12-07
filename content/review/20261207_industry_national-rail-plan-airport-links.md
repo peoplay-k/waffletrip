@@ -7,7 +7,8 @@ kind: 해설
 title: 제5차 국가철도망 계획안, 인천공항·가덕도신공항 잇는 철도 담겼다
 source_name: ''
 source_url: ''
-summary: 국토부가 '제5차 국가철도망 구축계획' 안을 4일 공개했다. 총 103조6000억 원 규모로 GTX-D·E·F가 새로 담겼다. 인천발 KTX의 인천공항 연장 등 공항 철도도 들어갔다.
+summary: 국토부가 '제5차 국가철도망 구축계획' 안을 4일 공개했다. 총 103조6000억 원 규모로 GTX-D·E·F가 새로 담겼다. 인천발
+  KTX의 인천공항 연장 등 공항 철도도 들어갔다.
 sources:
 - https://www.chosun.com/national/transport-environment/2026/12/03/NBORQ45S6FFE5HTKKURZDQTZRQ/
 - http://www.kdfnews.com/news/articleView.html?idxno=191868
@@ -18,9 +19,10 @@ sources:
 - https://www.mt.co.kr/policy/2026/12/04/2026120414254889074
 - https://www.incheonnews.com/news/articleView.html?idxno=444014
 - https://www.chosun.com/national/transport-environment/2026/12/05/UUKM25MLZNBAZMKQQA3TWPZBBE/
-status: approved
+status: published
+published_id: c-c7ae6aa62778bca461f17a9dcdf57a56ed4c4e0d
+published_on: '2026-12-07'
 ---
-
 앞으로 10년 철도 지도의 밑그림이 나왔다.
 공항으로 가는 길이 여러 갈래 새로 그려졌다.
 

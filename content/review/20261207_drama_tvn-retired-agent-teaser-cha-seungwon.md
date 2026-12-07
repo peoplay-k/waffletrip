@@ -8,14 +8,16 @@ kind: 해설
 title: 차승원·김도훈 '은퇴요원+관리팀' 티저 공개…내년 1월 4일 첫 방송
 source_name: ''
 source_url: ''
-summary: tvN 새 월화드라마 '은퇴요원+관리팀'이 티저 영상을 공개했다. 차승원은 은퇴한 블랙요원, 김도훈은 그를 관리하는 담당자를 맡았다. 첫 방송은 2027년 1월 4일 오후 8시 45분이다.
+summary: tvN 새 월화드라마 '은퇴요원+관리팀'이 티저 영상을 공개했다. 차승원은 은퇴한 블랙요원, 김도훈은 그를 관리하는 담당자를 맡았다.
+  첫 방송은 2027년 1월 4일 오후 8시 45분이다.
 sources:
 - https://www.youtube.com/watch?v=Ji3QFL8VN2Q
 - https://enews.imbc.com/News/RetrieveNewsInfo/526864
 - https://www.diarypoint.com/news/articleView.html?idxno=7611
-status: approved
+status: published
+published_id: c-f91b9b11d1737ff09d70e5e0da7e49ae82a5452d
+published_on: '2026-12-07'
 ---
-
 tvN 새 월화드라마 '은퇴요원+관리팀'이 티저 영상을 내놨다.
 배우 차승원과 김도훈이 한 팀으로 묶인다.
 

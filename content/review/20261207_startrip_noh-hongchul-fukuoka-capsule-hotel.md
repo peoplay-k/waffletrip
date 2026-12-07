@@ -8,15 +8,17 @@ kind: 해설
 title: 노홍철, 유튜브에 '후쿠오카 여행' 공개…빵집 이어 캡슐 호텔 구상
 source_name: ''
 source_url: ''
-summary: 방송인 노홍철이 3일 유튜브 채널에 후쿠오카 여행 영상을 올렸다. 영상에서 그는 캡슐 호텔 사업 구상을 털어놨다. 다만 큰 비용 때문에 망설이고 있다고 했다.
+summary: 방송인 노홍철이 3일 유튜브 채널에 후쿠오카 여행 영상을 올렸다. 영상에서 그는 캡슐 호텔 사업 구상을 털어놨다. 다만 큰 비용 때문에
+  망설이고 있다고 했다.
 sources:
 - https://www.newsis.com/view/NISX20261204_0003896797
 - https://www.chosun.com/entertainments/broadcast/2026/12/03/GI3TQYRZGBSTIYTDMVTDEOJRGM/
 - https://www.ebn.co.kr/news/articleView.html?idxno=1733965
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500875
-status: approved
+status: published
+published_id: c-eab34c632728b641c899ac56d01a1afec39b4f4d
+published_on: '2026-12-07'
 ---
-
 방송인 노홍철이 일본 후쿠오카로 떠났다.
 여행길에서 새 사업 구상도 꺼냈다.
 이번에는 캡슐 호텔이다.

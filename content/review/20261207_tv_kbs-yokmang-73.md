@@ -8,12 +8,14 @@ kind: 해설
 title: KBS2 '욕망의 덫' 73회, 석진의 손 잡은 은설…사내 이사 자리 요구한 석진
 source_name: ''
 source_url: ''
-summary: KBS2 일일드라마 '욕망의 덫' 73회가 7일 저녁 7시 50분 방송된다. 은설은 정선을 돕겠다는 석진의 제안을 받아들인다. 석진은 영훈에게 정식 사내 이사 자리를 요구한다.
+summary: KBS2 일일드라마 '욕망의 덫' 73회가 7일 저녁 7시 50분 방송된다. 은설은 정선을 돕겠다는 석진의 제안을 받아들인다. 석진은
+  영훈에게 정식 사내 이사 자리를 요구한다.
 sources:
 - https://program.kbs.co.kr/2tv/drama/yokmang
-status: approved
+status: published
+published_id: c-60c8fdb9945cdb6af0f71f40833c0957af6c7c4e
+published_on: '2026-12-07'
 ---
-
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 욕망의 덫 | 회차 · 73회
 > 방송 · 2026년 12월 7일(월) 저녁 7시 50분

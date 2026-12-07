@@ -7,16 +7,18 @@ kind: 해설
 title: 포근한 겨울비에 무주덕유산리조트 스키장 임시 휴장…개장 늦추는 스키장들
 source_name: ''
 source_url: ''
-summary: 무주덕유산리조트가 6일부터 스키장 운영을 잠정 중단했다. 5일부터 내린 비와 따뜻한 날씨에 슬로프 눈이 녹았다. 다른 주요 리조트도 눈을 쌓지 못해 개장을 미루고 있다.
+summary: 무주덕유산리조트가 6일부터 스키장 운영을 잠정 중단했다. 5일부터 내린 비와 따뜻한 날씨에 슬로프 눈이 녹았다. 다른 주요 리조트도
+  눈을 쌓지 못해 개장을 미루고 있다.
 sources:
 - https://www.tournews21.com/news/articleView.html?idxno=149948
 - https://www.khan.co.kr/article/202612062109015
 - https://m.segye.com/ampView/20261206507309
 - https://www.sedaily.com/article/20120590
 - https://stock.mk.co.kr/news/view/295241
-status: approved
+status: published
+published_id: c-5196347bd15a293d51336c9d7b4d0c3182120fff
+published_on: '2026-12-07'
 ---
-
 12월인데 눈 대신 비가 내린다.
 겨울 장사를 시작한 스키장들이 문을 닫거나 개장을 미루고 있다.
 

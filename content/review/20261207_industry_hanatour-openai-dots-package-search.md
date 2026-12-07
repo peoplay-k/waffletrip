@@ -7,7 +7,8 @@ kind: 해설
 title: 하나투어, 오픈AI '닷츠'로 맞춤 패키지 탐색…30년 공평동 본사 시대도 마감
 source_name: ''
 source_url: ''
-summary: 하나투어가 오픈AI의 AI 에이전트 '닷츠'로 패키지 상품 탐색을 지원한다. 여행 목적과 취향을 말하면 맞는 상품을 찾아 주는 방식이다. 약 30년 이어온 공평동 하나빌딩 본사 시대도 마감한다.
+summary: 하나투어가 오픈AI의 AI 에이전트 '닷츠'로 패키지 상품 탐색을 지원한다. 여행 목적과 취향을 말하면 맞는 상품을 찾아 주는 방식이다.
+  약 30년 이어온 공평동 하나빌딩 본사 시대도 마감한다.
 sources:
 - https://www.newspim.com/news/view/20261204000305
 - https://www.econovill.com/news/articleView.html?idxno=759653
@@ -15,9 +16,10 @@ sources:
 - http://www.enewstoday.co.kr/news/articleView.html?idxno=2500946
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72929
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500866
-status: approved
+status: published
+published_id: c-09f569f68bce2f7558e658318e04ff9a750bdbc0
+published_on: '2026-12-07'
 ---
-
 하나투어가 패키지 여행을 찾는 길을 하나 더 열었다.
 자사 앱과 홈페이지 밖, 챗GPT 안에서다.
 
