@@ -5,15 +5,19 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "SBS '틈만나면,' 엑소 카이·세훈 출격, 유재석과 10년 만의 재결합"
+title: SBS '틈만나면,' 엑소 카이·세훈 출격, 유재석과 10년 만의 재결합
 source_name: ''
 source_url: ''
-summary: "SBS '틈만나면,'이 8일 밤 9시 엑소 카이와 세훈을 틈친구로 맞는다. 유재석은 '댄싱킹' 이후 10년 만에 두 사람과 만난다. '틈만나면,'은 일상 속 잠깐의 틈새 시간에 행운을 선물하는 '틈새 공략' 버라이어티다. 유재석과 유연석이 '투유 MC'로 호흡을 맞추고, 매회 틈친구가 게스트로 나온다.
+summary: 'SBS ''틈만나면,''이 8일 밤 9시 엑소 카이와 세훈을 틈친구로 맞는다. 유재석은 ''댄싱킹'' 이후 10년 만에 두 사람과
+  만난다. ''틈만나면,''은 일상 속 잠깐의 틈새 시간에 행운을 선물하는 ''틈새 공략'' 버라이어티다. 유재석과 유연석이 ''투유 MC''로
+  호흡을 맞추고, 매회 틈친구가 게스트로 나온다.
 
-지난 1일 방송은 최고 시청률 6.4%를 기록했다."
+  지난 1일 방송은 최고 시청률 6.4%를 기록했다.'
 sources:
-  - https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9488
-status: approved
+- https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9488
+status: published
+published_id: c-98bb845ffd26b1be8bdae896bce77a5bb6ae3784
+published_on: '2026-12-08'
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 틈만나면, | 출연 · 유재석, 유연석, 카이, 세훈

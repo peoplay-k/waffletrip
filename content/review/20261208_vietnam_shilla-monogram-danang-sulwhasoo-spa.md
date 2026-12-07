@@ -4,16 +4,19 @@ channel: travel
 region: vietnam
 section: news
 kind: 보도자료
-title: "신라모노그램 다낭, 설화수와 손잡고 스파 패키지 운영"
+title: 신라모노그램 다낭, 설화수와 손잡고 스파 패키지 운영
 source_name: ''
 source_url: ''
-summary: "호텔신라의 신라모노그램 다낭이 '설화수' 스파 패키지를 운영한다. 조식 2인과 바디 테라피 50분, 카바나 2시간이 묶인다. 겨울철 동남아 휴양객을 겨냥한 웰니스 상품이다."
+summary: 호텔신라의 신라모노그램 다낭이 '설화수' 스파 패키지를 운영한다. 조식 2인과 바디 테라피 50분, 카바나 2시간이 묶인다. 겨울철
+  동남아 휴양객을 겨냥한 웰니스 상품이다.
 sources:
-  - https://www.nspna.com/news/?mode=view&newsid=839332
-  - https://www.econovill.com/news/articleView.html?idxno=759887
-  - http://www.finomy.com/news/articleView.html?idxno=269140
-  - https://www.hankyung.com/article/202612072953g
-status: approved
+- https://www.nspna.com/news/?mode=view&newsid=839332
+- https://www.econovill.com/news/articleView.html?idxno=759887
+- http://www.finomy.com/news/articleView.html?idxno=269140
+- https://www.hankyung.com/article/202612072953g
+status: published
+published_id: c-eaf86d872b41205fedd6641068a419daef4cf270
+published_on: '2026-12-08'
 ---
 호텔신라가 운영하는 신라모노그램 다낭이 K뷰티 브랜드 '설화수'와 손잡고 스파 패키지를 내놨다. 객실에 스파 서비스를 묶은 웰니스 상품으로, 추위를 피해 동남아를 찾는 겨울 휴양객이 대상이다.
 

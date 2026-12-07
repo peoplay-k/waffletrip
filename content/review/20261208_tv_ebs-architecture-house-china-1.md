@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '건축탐구 집' 중국 1편, 상하이 수향 마을 옛집과 거장 건축가의 집"
+title: EBS '건축탐구 집' 중국 1편, 상하이 수향 마을 옛집과 거장 건축가의 집
 source_name: ''
 source_url: ''
-summary: "EBS1 '건축탐구 집'이 8일 밤 9시 55분 해외 중국 편 1편을 내보낸다. 상하이 근교 수향 마을 주자자오의 옛집 두 채를 찾아간다. 중국 공간 디자이너 뤼융중의 집도 공개된다."
+summary: EBS1 '건축탐구 집'이 8일 밤 9시 55분 해외 중국 편 1편을 내보낸다. 상하이 근교 수향 마을 주자자오의 옛집 두 채를 찾아간다.
+  중국 공간 디자이너 뤼융중의 집도 공개된다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005701556
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005701556
+status: published
+published_id: c-2d7b22300d5dcbf05be1dc04b0e3a7d57cd637ca
+published_on: '2026-12-08'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 건축탐구 집 | 편 · 해외 중국 1편 '옛것을 품고 오늘을 살다'
