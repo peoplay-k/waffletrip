@@ -576,11 +576,12 @@
     },
     {
       "date": "2026-12-09",
-      "collected": 4289,
-      "published": 211,
-      "ours": 6,
+      "collected": 4219,
+      "published": 309,
+      "ours": 9,
       "failed_sources": [
         "guam_pdn",
+        "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",

@@ -4,15 +4,18 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "호안그룹, 서울 명동에 라이프스타일 호텔 '명동 호헤' 개점"
+title: 호안그룹, 서울 명동에 라이프스타일 호텔 '명동 호헤' 개점
 source_name: ''
 source_url: ''
-summary: 호안그룹이 8일 명동에 '명동 호헤 호텔'을 열었다. 객실과 로비를 웰니스·K뷰티 브랜드 체험 공간으로 쓴다. 이 호텔을 시작으로 국내외 숙박 사업을 넓힌다.
+summary: 호안그룹이 8일 명동에 '명동 호헤 호텔'을 열었다. 객실과 로비를 웰니스·K뷰티 브랜드 체험 공간으로 쓴다. 이 호텔을 시작으로
+  국내외 숙박 사업을 넓힌다.
 sources:
-  - https://www.newspim.com/news/view/20261208000190
-  - https://marketin.edaily.co.kr/News/ReadE?newsId=02325526645676552
-  - https://www.mk.co.kr/news/business/12228839
-status: approved
+- https://www.newspim.com/news/view/20261208000190
+- https://marketin.edaily.co.kr/News/ReadE?newsId=02325526645676552
+- https://www.mk.co.kr/news/business/12228839
+status: published
+published_id: c-03b9b483580f684405ab16e502d24475cbe9fbda
+published_on: '2026-12-09'
 ---
 호안그룹이 서울 명동에 라이프스타일 호텔 '명동 호헤 호텔'을 열었다. 숙박에 웰니스와 K뷰티 체험을 묶은 쇼룸형 호텔이다.
 

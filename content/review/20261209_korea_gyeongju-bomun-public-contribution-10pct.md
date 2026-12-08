@@ -4,16 +4,19 @@ channel: travel
 region: korea
 section: news
 kind: 해설
-title: "경주 보문관광단지, 민간사업자 9곳과 공공기여 10% 협약"
+title: 경주 보문관광단지, 민간사업자 9곳과 공공기여 10% 협약
 source_name: ''
 source_url: ''
-summary: 경주시가 7일 보문관광단지 공공기여 협약을 맺었다. 참여업체 9곳이 토지가치 상승분의 10%를 내놓는다. 멈춰 있던 조성계획 변경이 다시 움직인다.
+summary: 경주시가 7일 보문관광단지 공공기여 협약을 맺었다. 참여업체 9곳이 토지가치 상승분의 10%를 내놓는다. 멈춰 있던 조성계획 변경이
+  다시 움직인다.
 sources:
-  - https://www.newsis.com/view/NISX20261208_0003900686
-  - https://www.mhns.co.kr/news/articleView.html?idxno=771988
-  - https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093536
-  - https://www.kbmaeil.com/article/20261208500361
-status: approved
+- https://www.newsis.com/view/NISX20261208_0003900686
+- https://www.mhns.co.kr/news/articleView.html?idxno=771988
+- https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093536
+- https://www.kbmaeil.com/article/20261208500361
+status: published
+published_id: c-dd7deec100049239ca2c10ebc5266c4ff7de589e
+published_on: '2026-12-09'
 ---
 경주시와 경북문화관광공사가 보문관광단지 민간투자 사업자들과 공공기여 협약을 맺었다. 사업자들은 토지가치 상승분의 10%를 공공에 내놓는다.
 
