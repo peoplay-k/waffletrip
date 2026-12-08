@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '서장훈의 이웃집 백만장자', 연 매출 230억 나물 공장 모자"
+title: EBS '서장훈의 이웃집 백만장자', 연 매출 230억 나물 공장 모자
 source_name: ''
 source_url: ''
-summary: EBS '서장훈의 이웃집 백만장자'가 9일 밤 9시 55분 나물 모자를 만난다. 아들은 1천 평 공장으로 올해 9월까지 매출 230억 원을 올렸다. 어머니는 시장에서 30년간 삶은 나물을 팔았다.
+summary: EBS '서장훈의 이웃집 백만장자'가 9일 밤 9시 55분 나물 모자를 만난다. 아들은 1천 평 공장으로 올해 9월까지 매출 230억
+  원을 올렸다. 어머니는 시장에서 30년간 삶은 나물을 팔았다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005710235
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005710235
+status: published
+published_id: c-cf80059c5d7271fd75abd1d6f28e744f74501f1f
+published_on: '2026-12-09'
 ---
-
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 서장훈의 이웃집 백만장자
 > 방송 · 2026년 12월 9일(수) 밤 9시 55분

@@ -4,18 +4,20 @@ channel: travel
 region: japan
 section: news
 kind: 해설
-title: "교토시의회, 시내버스 이중요금 조례 가결…관광객 360엔·시민 200엔"
+title: 교토시의회, 시내버스 이중요금 조례 가결…관광객 360엔·시민 200엔
 source_name: ''
 source_url: ''
-summary: 교토시의회가 8일 시내버스 운임을 거주자와 관광객으로 나눠 받는 조례 개정안을 가결했다. 관광객은 360엔, 시민은 200엔이다. 일본 대중교통에서는 첫 사례다.
+summary: 교토시의회가 8일 시내버스 운임을 거주자와 관광객으로 나눠 받는 조례 개정안을 가결했다. 관광객은 360엔, 시민은 200엔이다.
+  일본 대중교통에서는 첫 사례다.
 sources:
-  - https://www.yna.co.kr/amp/view/AKR20261208121600009
-  - https://biz.chosun.com/international/international_general/2026/12/08/HXMH3E4SMVEH7B3DXO6U2KB4SE/
-  - https://www.newsis.com/view/NISX20261208_0003900278
-  - https://news.sbs.co.kr/news/endPage.do?news_id=N1008883045
-status: approved
+- https://www.yna.co.kr/amp/view/AKR20261208121600009
+- https://biz.chosun.com/international/international_general/2026/12/08/HXMH3E4SMVEH7B3DXO6U2KB4SE/
+- https://www.newsis.com/view/NISX20261208_0003900278
+- https://news.sbs.co.kr/news/endPage.do?news_id=N1008883045
+status: published
+published_id: c-00f1441b9e90e5679ec8ddac1093a2c867f39802
+published_on: '2026-12-09'
 ---
-
 일본 교토에서 관광객이 시민보다 비싼 버스 요금을 내게 된다. 교토시의회가 8일 본회의에서 시내버스 운임을 거주자와 비거주자로 나눠 받는 조례 개정안을 가결했다.
 
 새 요금은 시민 200엔, 관광객 360엔이다. 관광객 요금이 시민의 1.8배다. 일본 대중교통에 이런 이중가격제가 들어서는 것은 처음이다.

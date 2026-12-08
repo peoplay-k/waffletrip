@@ -4,18 +4,20 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "대한항공·진에어, GE에어로스페이스 '플라이트펄스' 도입 계약"
+title: 대한항공·진에어, GE에어로스페이스 '플라이트펄스' 도입 계약
 source_name: ''
 source_url: ''
-summary: 대한항공이 7일 GE에어로스페이스와 비행 데이터 리뷰 시스템 '플라이트펄스' 도입 계약을 맺었다. 조종사가 자기 비행 기록을 직접 확인하고 점검하는 방식이다. 진에어도 같은 날 같은 계약을 체결했다.
+summary: 대한항공이 7일 GE에어로스페이스와 비행 데이터 리뷰 시스템 '플라이트펄스' 도입 계약을 맺었다. 조종사가 자기 비행 기록을 직접
+  확인하고 점검하는 방식이다. 진에어도 같은 날 같은 계약을 체결했다.
 sources:
-  - http://www.ttlnews.com/news/articleView.html?idxno=3170295
-  - https://www.fnnews.com/news/202612080907098727
-  - http://www.sisacast.kr/news/articleView.html?idxno=102888
-  - https://www.pointdaily.co.kr/news/articleView.html?idxno=329162
-status: approved
+- http://www.ttlnews.com/news/articleView.html?idxno=3170295
+- https://www.fnnews.com/news/202612080907098727
+- http://www.sisacast.kr/news/articleView.html?idxno=102888
+- https://www.pointdaily.co.kr/news/articleView.html?idxno=329162
+status: published
+published_id: c-4733adc359824c2d6144b4d7129ff63c5ac52741
+published_on: '2026-12-09'
 ---
-
 대한항공이 조종사가 비행 데이터를 직접 들여다보는 새 안전 시스템을 들여온다. 사고 뒤 점검에 그치지 않고 정상 운항 중에 숨은 위험까지 미리 걸러내겠다는 취지다.
 
 대한항공은 7일 오후 서울 강서구 본사에서 GE에어로스페이스와 '플라이트펄스(FlightPulse)' 도입 계약을 체결했다고 8일 밝혔다. 계약식에는 대한항공 항공안전보안실장과 운항본부장, 아시아나항공 안전보안 담당, GE에어로스페이스 관계자가 자리했다.

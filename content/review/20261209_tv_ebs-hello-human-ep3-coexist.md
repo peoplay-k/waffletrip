@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '안녕, 휴먼' 3부 '우리 공존할 수 있을까요', AI가 쓴 다큐"
+title: EBS '안녕, 휴먼' 3부 '우리 공존할 수 있을까요', AI가 쓴 다큐
 source_name: ''
 source_url: ''
-summary: EBS1 '안녕, 휴먼' 3부가 9일 저녁 6시 50분 방송된다. 원고와 구성을 AI가 직접 맡았다. 아리스토텔레스·장자·소로·안중근이 AI로 복원돼 강연한다.
+summary: EBS1 '안녕, 휴먼' 3부가 9일 저녁 6시 50분 방송된다. 원고와 구성을 AI가 직접 맡았다. 아리스토텔레스·장자·소로·안중근이
+  AI로 복원돼 강연한다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005707887
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005707887
+status: published
+published_id: c-ca29d5ce2565dcc2b23e8f30400beaf8d6c60419
+published_on: '2026-12-09'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 안녕, 휴먼 | 편 · 3부 '우리 공존할 수 있을까요?'
 > 방송 · 2026년 12월 9일(수) 저녁 6시 50분

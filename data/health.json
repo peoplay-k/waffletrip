@@ -1,20 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-08",
-      "collected": 3357,
-      "published": 484,
-      "ours": 21,
-      "failed_sources": [
-        "guam_pdn",
-        "kr_hotelavia",
-        "kr_ktnbm",
-        "kr_travelpress",
-        "saipan_tribune",
-        "thailand_bangkokpost_travel"
-      ]
-    },
-    {
       "date": "2026-11-09",
       "collected": 3357,
       "published": 921,
@@ -580,6 +566,19 @@
       "collected": 4258,
       "published": 1060,
       "ours": 35,
+      "failed_sources": [
+        "guam_pdn",
+        "kr_hotelavia",
+        "kr_ktnbm",
+        "kr_travelpress",
+        "thailand_bangkokpost_travel"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "collected": 4289,
+      "published": 211,
+      "ours": 6,
       "failed_sources": [
         "guam_pdn",
         "kr_hotelavia",
