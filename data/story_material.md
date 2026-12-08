@@ -36,6 +36,17 @@
 
 ## 베트남
 
+### 비엣젯항공, 호찌민~몰디브 노선 운항 개시
+- 매체 6곳 · 경상일보 · 뉴스플릭스(NewsFlix) · 데일리경제 · 스페셜타임스 · 시사의창 · 열린뉴스통신  ← 여러 곳이 썼다
+  - 경상일보: 
+    https://news.google.com/rss/articles/CBMibEFVX3lxTE0tTldtd185X1FocmJTLVlmUHYxS3lzZm1QSl9DZlpLTkJ1Z1VpSGw0NEJ0UjUtNjNuV3hrdVVNZWR1TFFNckhFNUlIb1VZUW51NjZJSlYtbjdNdVMzQlZyQnpTTkFtRFdqbm5OUQ?oc=5
+  - 열린뉴스통신: 
+    https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjUGY2YXhpMk95aGlDdzVORDhpNmhaaTg1X1VkNkR2V3RYazNxZWdMOUNNNEtLVVBQdEZjb1dRWlptQWFDUzRwNDRGcTZmcHQxaEJkTVVwUWdNekw4U3JldEZUXzA?oc=5
+  - 시사의창: [시사의창=김성민 기자] 비엣젯항공이 지난 5일 베트남 호찌민과 몰디브를 잇는 정기 노선 운항을 시작했다. 비엣젯항공의 첫 몰디브 정기 노선으로, 스리랑카 콜롬보를 경유해 매주 화·목·토요일 왕복 운항한다.
+    https://sisaissue.com/View.aspx?No=4348842
+  - 데일리경제: 베트남 최대 민간항공사 비엣젯항공이 호찌민과 몰디브 노선 신규취항에 나섰다. 비엣젯항공에 따르면, 지난 5일 오후 호찌민에서 출발한 비엣젯항공 VJ1815편은 몰디
+    https://www.kdpress.co.kr/news/articleView.html?idxno=210258
+
 ### 겨울 해외여행 예약 10건 중 3건 일본행…베트남 2위·중국 3위
 - 매체 3곳 · 뉴스핌 · 이투데이 · 트래블데일리  ← 여러 곳이 썼다
   - 이투데이: 중국행 예약 작년보다 21.8% 늘어베트남 예약은 다낭·푸꾸옥·나트랑 순오키나와행 예약 전년보다 30.3%↑▲노랑풍선, 동계시즌 해외여행 예약 분석…일본
@@ -69,13 +80,6 @@
     https://www.hankyung.com/article/202612072953g
   - 지이코노미: 지이코노미 이우영 기자 |신라모노그램 다낭이 겨울철 해외 휴양을 계획하는 고객들을 위해 럭셔리 스킨케어 브랜드 설화수와 협업한 특별 스파 패키지를 선보인다. 최근 겨울철 추위를 피해 따뜻한 동남아 휴양지를 찾는 여행 수요가 늘면서 베트남 다낭이 겨울 여행지로 주목받고 있다.
     https://www.geconomy.co.kr/mobile/article.html?no=326666
-
-### 2026년 호치민시 관광 어워드 수상자 발표
-- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
-  - vietnam.vn: 2026년 바이브런트 어워드는 여행사, 숙박, 교통, 야간 관광 상품, 강 및 섬 관광, 디지털 미디어를 포함한 전체 관광 생태계를 아우르는 8개 그룹, 26개 부문으로 구성됩니다.
-    https://www.vietnam.vn/ko/cong-bo-giai-thuong-du-lich-tphcm-nam-2026
-  - vietnam.vn: 12월 7일, 호치민시 관광국은 호치민시 관광 발전에 기여하는 단체, 기업, 개인, 제품, 서비스, 관광지 및 미디어 활동을 발굴하고 시상하기 위한 ‘2026 호치민시 관광 어워드 - 활기 넘치는 어워드 2026’을 공식 출범했습니다.
-    https://www.vietnam.vn/ko/phat-dong-giai-thuong-du-lich-thanh-pho-ho-chi-minh-nam-2026
 
 ## 라오스
 
@@ -168,19 +172,19 @@
   - 아시아타임즈: [아시아타임즈=옥한빈 기자] 하나투어가 혼자 여행하는 고객들의 교류를 지원하는 '글로벌 밍글링 타임'을 국내외 7개 도시에서 운영하며 테마여행 확대에 나선다. 모두투어는 일본 도쿠시마에서 우수 대리점 관계자 대상 스터디투어를 진행하고 직항 전세기를 활용한 겨울 소도시
     https://www.asiatime.co.kr/article/20261207500099
 
+### "관광객은 360엔·시민은 200엔"…日 교토 시내버스 첫 이중요금
+- 매체 2곳 · 연합뉴스 · 조선비즈  ← 여러 곳이 썼다
+  - 연합뉴스: (서울=연합뉴스) 최이락 기자 = 일본 교토시가 오버투어리즘(과잉 관광) 대책으로 거주자와 관광객의 시내버스 운임을 다르게 책정하는 '이중가격제. ..
+    https://www.yna.co.kr/amp/view/AKR20261208121600009
+  - 조선비즈: 관광객은 360엔·시민은 200엔 日 교토 시내버스 이중요금제 도입 교토시의회, 과잉 관광 대책 담은 조례 개정안 가결 日 대중교통 첫 사례 2027회계연도 시행 목표 정부 인가 과정서 부당한 차별 해당 여부가 변수
+    https://biz.chosun.com/international/international_general/2026/12/08/HXMH3E4SMVEH7B3DXO6U2KB4SE/
+
 ### 제주관광협회, 日오키나와관광컨벤션뷰와 교육여행 시장 개척 협력
 - 매체 2곳 · 뉴스1 · 헤드라인제주  ← 여러 곳이 썼다
   - 뉴스1: 
     https://www.news1.kr/local/jeju/6379428
   - 헤드라인제주: 제주도관광협회가 20년간 인연을 맺어온 일본 오키나와를 찾아 관광발전을 위한 우호협력을 다졌다. 제주도관광협회는 지난 5일부터 8일까지 일본 오키나와를 방문해 오키나와관광컨벤션뷰로와 우호 교류 20주년을 기념하는 협약을 체결하고, 교육 여행 유치를 위한 홍보 활동을 전개했다고 밝혔다.
     https://www.headlinejeju.co.kr/news/articleView.html?idxno=603461
-
-### 제주·오키나와 20년 우정, 교육여행·스포츠 관광으로 새로운 길 연다
-- 매체 2곳 · 뉴스N제주 · 제주도민일보  ← 여러 곳이 썼다
-  - 뉴스N제주: 섬과 섬을 잇는 20년의 우정이 교육여행과 스포츠 관광이라는 새로운 성장 동력으로 이어진다. 제주특별자치도관광협회(회장 강동훈)는 지난 5일부터 8일까지 일본 오키나와를 방문해 양 지역의 관광 교류 기반을 강화하고 일본 교육여행 시장 개척을 위한 현지 마케팅 활동을 전개했다.
-    https://www.newsnjeju.com/news/articleView.html?idxno=306409
-  - 제주도민일보: [제주도민일보 김선화 기자] 제주관광협회(회장 강동훈)는 2006년 오키나와관광컨벤션뷰로와 맺은 교류 협약 20주년을 기념해 지난 5일부터 이날까지 일본 오키나와
-    https://www.jejudomin.co.kr/news/articleView.html?idxno=403197
 
 ## 태국
 
@@ -284,19 +288,19 @@
   - 중앙일보: 올해 18회째인 ‘2026 광복로 겨울빛 트리 축제’가 지난 6일 부산 중구 광복로에서 개막했다. 내년 1월 31일까지 광복로와 산복도로 일원에서 계속되는 축제에서는 다채로운 빛 연출과 특색 있는 빛 조형물을 볼 수 있다.
     https://www.joongang.co.kr/article/25485441
 
-### 호안그룹, 명동 '호헤' 호텔 개점…"웰니스·뷰티 결합"
-- 매체 3곳 · 뉴스핌 · 마켓인 · 매일경제  ← 여러 곳이 썼다
-  - 뉴스핌: [서울=뉴스핌] 설희 기자= 호안그룹은 서울 명동에 라이프스타일 호텔 '명동 호헤 호텔(Myeongdong Hohe Hotel)'을 개점했다고 8일 밝혔다. 호안그룹은 명동 호헤 호텔을 시작으로 숙박 브랜드의 국내외 사업을 확대하고 웰니스, 뷰티, 문화 등 다양
-    https://www.newspim.com/news/view/20261208000190
-  - 마켓인: 서울 명동 상권에 숙박과 헬스케어·K뷰티 브랜드 체험을 결합한 ‘쇼룸형 라이프스타일 호텔’이 문을 열었다. 방한 외국인 관광객이 밀집하는 명동의 입지적 강점을 활용해 호텔 객실과 로비를 국내 소비재 기업들의 글로벌 마케팅 거점으로 탈바꿈시키겠다는 전략이다.
-    https://marketin.edaily.co.kr/News/ReadE?newsId=02325526645676552
-  - 매일경제: 세라젬·핑크부스터 전용 공간 브랜드와 소비자 접점 넓혀 글로벌 호텔 체인과 협력도
-    https://www.mk.co.kr/news/business/12228839
+### 부산 해운대 빛축제
+- 매체 3곳 · 강릉뉴스 · 뉴스21일간 · 파이낸셜뉴스  ← 여러 곳이 썼다
+  - 뉴스21일간: 부산 해운대해수욕장과 구남로 일대에서 펼쳐지는 해운대 빛축제가 화려한 조명으로 겨울밤을 수놓았다. 해수욕장 백사장에는 고래와 잠수함, 산호초, 조개 등 해양을 소재로 한 다양한 빛 조형물이 설치돼 환상적인 분위기를 연출했다.
+    http://www.krnews21.co.kr/news/364052
+  - 파이낸셜뉴스: 해운대·광안리에 이어 부산의 새로운 관광명소로 떠오르기 시작한 송정해수욕장 해변가 부근에 위치한 '옛 송정역'이 흉물로 방치돼 국내외 여행객들에게 큰 불편함을 안겨 주며 지역 관광 활성화에도 찬물을 끼얹고 있다는 지적이 일고 있다.
+    https://www.fnnews.com/news/202612081203153977
+  - 강릉뉴스: 12월의 거리가 크리스마스 분위기로 물들고 있다. 도심의 광장에는 화려한 조명이 불을 밝히고, 전통시장에는 따뜻한 겨울 먹거리가 여행객들을 기다린다.
+    https://www.gangneungnews.kr/news/articleView.html?idxno=70790
 
 ## 여행업계
 
 ### 영광군, 반값여행 등 관광활성화 공로 한국관광공사 감사패 수상
-- 매체 7곳 · News in 전남 · 녹색경제신문 · 대한뉴스통신 · 데일리한국 · 이투데이 · 지이코노미 · 투어코리아  ← 여러 곳이 썼다
+- 매체 8곳 · News in 전남 · TTL뉴스 · 녹색경제신문 · 대한뉴스통신 · 데일리한국 · 이투데이 · 지이코노미 · 투어코리아  ← 여러 곳이 썼다
   - 이투데이: 올해 약 20억원 규모 관광·여행 지원숙박·체험 연계해 체류형 관광기반 확대▲영광군청 전경. (사진제공=영광군)전남광주통합특별시 영광군이 지난달 3
     https://www.etoday.co.kr/news/view/2657432
   - 데일리한국: [영광(전남광주)=데일리한국 은하수 기자] 전남 영광군이 지역관광 발전과 소비 활성화에 기여한 공로로 한국관광공사로부터 감사패를 받았다. 7일 영광군에 따르면 2026년 한 해 동안 전년 대비 대폭 늘린 20억 원 규모의 예산을 투입해 관광객 유치와 지역경제의 선순환 구조를 만드는 데 
@@ -348,6 +352,15 @@
   - 트래블데일리: 비자(Visa)가 카카오뱅크와 손잡고 양사의 첫 비자 브랜드 협업 상품인 ‘카카오뱅크 트래블 체크카드’를 출시했다. 최근 아시아태평양 지역을 중심으로 근거리·실속 해외여행 수요가 빠르게 늘고 합리적·계획적 소비를 중시하는 여행 트렌드가 자리 잡고 있다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72948
 
+### 서초구, 여행업계와 손잡고 외국인 관광객 유치 나선다
+- 매체 3곳 · 뉴스1 · 연합뉴스 · 한국철도일보  ← 여러 곳이 썼다
+  - 연합뉴스: (서울=연합뉴스) 정준영 기자 = 서울 서초구(구청장 전성수)는 고터·세빛 관광특구 등 지역 관광자원을 경쟁력 있는 관광상품으로 발전시키고자 오. ..
+    https://www.yna.co.kr/view/AKR20261207009000004?section=society/all
+  - 뉴스1: 
+    https://www.news1.kr/local/moi/6378717
+  - 한국철도일보: [한국철도일보 박지현 기자] 대전교통공사가 한국관광공사 대전충남지사와 함께 대전의 대표 관광콘텐츠인 '빵지도'를 활용해 도시철도 이용 활성화와 지역 관광객 유치에 나선다. 대전교통공사는 지난달 양 기관이 체결한 '지역관광 활성화 및 도시철도 이용 촉진을 위한 업무협약'의 첫 후속사업으로
+    https://www.korearailroad.kr/news/articleView.html?idxno=227798
+
 ### [기획·한중교류] 韓 에어프레미아, 中 본토 첫 하늘길 열었다...서울~닝보 정기노선 취항
 - 매체 3곳 · 내외뉴스통신 · 세계일보 · 연합뉴스  ← 여러 곳이 썼다
   - 내외뉴스통신: [신화/내외뉴스통신] 신동복 기자 6일 오전 11시 30분, 승객 180명을 태운 한국 항공사 에어프레미아 YP823편이 닝보(寧波) 리서(櫟社)국제공항에 착륙했다. 이로써 에어프레미아의 첫 중국 본토 정기 여객노선이 정식 개통됐으며, 저장(浙江)성 닝보시는 에어프레미아의 중국 본토 첫
@@ -356,15 +369,6 @@
     https://www.yna.co.kr/view/AKR20261208040300003
   - 세계일보: 
     https://news.google.com/rss/articles/CBMia0FVX3lxTE9MRjhfaFdWZ3ZmOW9iZTZybmxReWE4c1ZGV3VTejZjM3E4YXV3MjhYQnpMX0ZzV2RpMjhhdVhPNVd0RVpCd0U5VUYxSnhjQzRhc3U5aW92NmhoakNTSFpLNmNITEZWNUVTXzc40gFUQVVfeXFMTU02ZV9LYUU5NkdGYXF1S2p5aE9lMVJSZjJkd09hMmdKYklrNFQxSmo1dXlRV0ZlV2FJbmJ6bmMyaHo2U2VMcG9GNHlZRVA1QzlkSG0w?oc=5
-
-### 서초구, 여행업계와 손잡고 외국인 관광객 유치 나선다
-- 매체 3곳 · 뉴스1 · 연합뉴스 · 한국철도일보  ← 여러 곳이 썼다
-  - 연합뉴스: (서울=연합뉴스) 정준영 기자 = 서울 서초구(구청장 전성수)는 고터·세빛 관광특구 등 지역 관광자원을 경쟁력 있는 관광상품으로 발전시키고자 오. ..
-    https://www.yna.co.kr/view/AKR20261207009000004?section=society/all
-  - 뉴스1: 
-    https://www.news1.kr/local/moi/6378717
-  - 한국철도일보: 
-    https://news.google.com/rss/articles/CBMicEFVX3lxTFB3Ym9YOUdkbmh3UzJZTmQ3RE9jTzFKSkFmcUlUUFdLcnNWZ3dkSmVtYTZhS2QtaFNLeEFZNl9xTFRYbm9HcEltQmswTm51MmtHdkNIazY5WjFJdDNHMjdtNU1xYXBUQnE3RnZ5VlMyMGM?oc=5
 
 ### 청주공항 3200m 민간전용 활주로 생긴다
 - 매체 3곳 · 뉴스1 · 여론조사에 강한 신문- 천지일보 · 충북데일리  ← 여러 곳이 썼다
@@ -609,6 +613,15 @@
   - 대구일보: 대구오페라하우스가 2026년 마지막 공연으로 ‘송년 갈라 콘서트’를 오는 18일 오후 7시 30분 대구오페[라하우스 로비에서 개최한다. 한 해동안 오페라를 사랑하고 응원해 준 관객들을 위해 마련한 연말 선물 무대이다.
     https://www.idaegu.com/news/articleView.html?idxno=667554
 
+### [stage] 부산현대미술관 네번째 연례전시…'공색 직조' 11일 개막
+- 매체 3곳 · 뉴시스 · 비플러스 · 재경일보
+  - 뉴시스: [부산=뉴시스]백재현 기자 = 부산현대미술관은 오는 11일부터 내년 3월7일까지 '2026 부산현대미술관 플랫폼' 네번째 전시 '공생 직조'를 연다고 8일 밝혔다. 2023년 시작된 '부산현대미술관 플랫폼'은 동시대 예술의 연구나 학문을 넘어서는 초학제적 연구를 실험방식으로 소개하는 연
+    https://www.newsis.com/view/NISX20261208_0003899480
+  - 재경일보: 부산현대미술관은 오는 11일부터 내년 3월 7일까지 2층 전시실에서 2026 부산현대미술관 플랫폼의 네 번째 전시 '공생 직조'를 개최한다. 이번 전시는 인터랙티브 미디어아트와 키네틱 아트, 인공지능, 데이터, 영상 등 여러 기술을 예술과 접목한 뉴미디어아트 작품을 소개한다.
+    https://news.jkn.co.kr/post/1150528
+  - 비플러스: 부산현대미술관이 인간과 자연, 기술의 미래적 공생을 주제로 한뉴미디어아트 전시 ‘공생 직조’를 2027년 3월 7일까지 무료로 선보입니다. 서로 다른 실이 만나 하나의 천이 되듯, 인간과 자연 그리고 기술은 이제 ‘따로’가 아닌 ‘함께’의 방식으로 미래를 짜야 합니다.
+    https://www.bplusnews.com/news/articleView.html?idxno=14181
+
 ### [stage] 세종시립청소년교향악단, 12일 정기연주회 개최…전석 무료
 - 매체 4곳 · 내외일보 · 뉴스워커 · 뉴스홈(newshome) · 특급뉴스
   - 특급뉴스: 세종시립청소년교향악단(단장 조상호)이 오는 12일 오후 5시 세종예술의전당에서 ‘제8회 정기연주회 윈터 하모니, 온(ON:溫)’을 개최한다. 이번 연주회는 ‘세종의 차세대 예술인이 만드는 따뜻한 하모니’를 주제로, 세종시립청소년교향악단과 지역 청소년 예술인, 어린이합창단이 함께하는 특별
@@ -636,15 +649,8 @@
   - 울산시민신문: 울산 남구(구청장 임현철)가 연말을 맞아 오는 15일 오후 7시 30분 울산문화예술회관 대공연장에서 구립교향악단 제112회 정기연주회로 차이콥스키 발레 명작 ‘호두까기 인형’을 선보인다고 8일 밝혔다.
     http://www.ucinews.kr/news/articleView.html?idxno=108376
 
-### [stage] 인천시립극단 ‘서푼짜리 오페라’ 관객 만족도 96%
-- 매체 2곳 · 인천게릴라뉴스 · 일간경기
-  - 일간경기: [일간경기=이복수 기자] 인천시립극단의 제99회 정기공연 음악극 ‘서푼짜리 오페라’가 객석 점유율 88%, 관객 만족도 긍정 평가 96%를 기록했다. 1948년 서울을 배경으로 재해석한 브레히트의 작품은 한국적 풍자와 해학, 배우들의 연기와 라이브 연주를 통해 인간의 욕망과 사회적 모순
-    https://www.1gan.co.kr/news/articleView.html?idxno=429586
-  - 인천게릴라뉴스: [인천게릴라뉴스=최시온 기자] 해방 이후의 서울을 배경으로 생존과 욕망, 권력의 모순을 그린 인천시립극단의 음악극 《서푼짜리 오페라》가 지난 6일 공연을 마쳤다.
-    https://www.ingnews.kr/news/articleView.html?idxno=20115
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 34개 확인, 사진 줄 2개)
+(자유 이용 사진: 이름 후보 34개 확인, 사진 줄 3개)
 
 ### 🔥 화제(매체 33곳) [music] BTS ‘재팬 연간차트 핫 앨범’ 1위, 2026 日 열도 삼켰다
 - 매체 1곳 · 부산일보
@@ -665,7 +671,7 @@
   - ER 이코노믹리뷰: ‘폭설’이 12월 7일 하루 2만7578명을 동원하며 하루 만에 박스오피스 1위 자리를 되찾았다. 누적 관객수는 111만3117명이다.
     https://www.econovill.com/news/articleView.html?idxno=759951
 
-### 🔥 화제(매체 15곳) [startrip] 투어스·넥스지, 베스트 댄스 퍼포먼스 수상 "큰 의미" [AAA 2026]
+### 🔥 화제(매체 16곳) [startrip] 투어스·넥스지, 베스트 댄스 퍼포먼스 수상 "큰 의미" [AAA 2026]
 - 매체 2곳 · iMBC 연예 · 스타뉴스  ← 여러 곳이 썼다
   - 스타뉴스: 그룹 투어스와 넥스지가 'AAA 2026' 베스트 댄스 퍼포먼스 그룹 부문의 주역이 됐다. 6일 오후 가오슝 내셔널 스타디움에서 'Asia Artist Awards 2026'(아시아 아티스트 어워즈 2026, 이하 'AAA 2026')가 개최됐다.
     https://www.starnewskorea.com/music/2026/12/06/2026120617402140995
@@ -676,6 +682,14 @@
   - iMBC 연예: 그룹 올데이 프로젝트가 '2026 AAA' 베스트 뮤지션상을 수상했다. 5일 가오슝 내셔널 스타디움에서 개최된 '2026 아시아 아티스트 어워즈'(2026 Asia Artist Awards, 이하 '2026 AAA')에 참석한 그룹 올데이 프로젝트(ALLDAY PROJECT, 애니·타잔
     https://enews.imbc.com/News/RetrieveNewsInfo/527243
 
+### 🔥 화제(매체 7곳) [drama] 오윤아·안솔빈 ‘금지된 여자’ 대본 리딩 공개… 내년 1월 18일 첫 방송
+- 매체 2곳 · 여론조사에 강한 신문- 천지일보 · 한국경제  ← 여러 곳이 썼다
+- 사진(자유 이용, 오윤아): `![오윤아 · 사진 TV10 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/2/25/Oh_Yoon-ah_in_April_2026.png)`
+  - 여론조사에 강한 신문- 천지일보: [천지일보=박선아 기자] 오윤아와 안솔빈이 욕망과 복수로 얽힌 모녀의 이야기로 안방극장을 찾는다. KBS 2TV 새 일일드라마 ‘금지된 여자’ 측은 8일 주요 출연진이 한자리에 모인 대본 리딩 현장을 공개했다.
+    https://www.newscj.com/news/articleView.html?idxno=3455554
+  - 한국경제: '흑백요리사3' 내년 1월 5일 공개, 김수영 기자, 연예
+    https://www.hankyung.com/article/202612086332H
+
 ### 🔥 화제(매체 7곳) [drama] 복면가왕 ‘황금마스크’ 첫 방송…김범수 “우승 후보”
 - 매체 2곳 · 국제뉴스 · 제주교통복지신문  ← 여러 곳이 썼다
 - 사진(자유 이용, 김범수): `![김범수 · 사진 여니수니 · CC BY 2.0 kr · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/8/86/KIm_Bum-Soo.jpg)`
@@ -683,6 +697,12 @@
     https://www.jejutwn.com/news/article.html?no=465274
   - 국제뉴스: MBC 대표 음악 예능 프로그램 '복면가왕'이 기존 가왕 방어전 방식을 벗어나 18명의 복면 가수가 최후의 1인을 가리는 생존 경쟁 체제로 전면 개편해 시청자 곁으로 돌아온다. 6일 저녁 6시 첫 방송되는 MBC '복면가왕 : 황금마스크'는 지난 1월 4일 '더 파이널 마스크'를 끝으로
     https://www.gukjenews.com/news/articleView.html?idxno=3773715
+
+### 🔥 화제(매체 6곳) [startrip] 뉴진스, 해린·혜인 ‘2진스’로 새 앨범···민지는 연기·하니 솔로 활동
+- 매체 1곳 · 경향신문
+- 사진(자유 이용, 민지): `![민지 · 사진 OLensglobal · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/d/d7/Minji_Olens_2024_FW_2.jpg)`
+  - 경향신문: 걸그룹 뉴진스가 내년 상반기 새 앨범을 내고 해린·혜인 2인조로 복귀한다. 이어 "하니는 솔로 아티스트로서 음악 활동을 이어간다"며 "하니는 여러 자작곡을 선보여 왔으며, 앞으로도 자신의 생각과 취향을 오롯이 담은 음악을 발표할 수 있도록 준비 중"이라고 밝혔다.
+    https://www.khan.co.kr/article/202612081419001
 
 ### 🔥 화제(매체 6곳) [movie] [포토] 크리스 에반스 ’11년만 내한’
 - 매체 3곳 · MHN스포츠 · iMBC 연예 · mhnse.com  ← 여러 곳이 썼다
@@ -695,28 +715,17 @@
   - iMBC 연예: '어벤져스'의 두 주역이 한국을 찾았다. 12월 7일 오전 서울 영등포구 여의도동 콘래드 서울 호텔에서 영화 '어벤져스: 둠스데이' 내한 기자간담회가 열렸다.
     https://enews.imbc.com/News/RetrieveNewsInfo/527375
 
+### 🔥 화제(매체 5곳) [startrip] 넷플릭스 '흑백요리사' 시즌3, 내년 1월 5일 공개
+- 매체 2곳 · 연합뉴스 · 재경일보  ← 여러 곳이 썼다
+  - 연합뉴스: (서울=연합뉴스) 장진리 기자 = 넷플릭스 '흑백요리사: 요리 계급 전쟁'이 세 번째 시즌으로 돌아온다.
+    https://www.yna.co.kr/view/AKR20261208070900005
+  - 재경일보: 넷플릭스 예능 ‘흑백요리사: 요리 계급 전쟁’ 시즌3가 2027년 1월 5일 공개된다. 이번 시즌에는 셰프 개인이 아닌 식당을 중심으로 팀을 꾸려 맞붙는 새로운 대결 방식이 도입된다.
+    https://news.jkn.co.kr/post/1150695
+
 ### 🔥 화제(매체 5곳) [music] 방탄소년단, '팬앤스타' 그룹랭킹 83주 연속 1위…빌보드 재팬 연간 차트 정상
 - 매체 1곳 · 더팩트
   - 더팩트: 팬앤스타 12월 첫째 주 그룹랭킹 투표서 255만 7644표 득표그룹 방탄소년단이 지난 7일 팬앤스타 그룹랭킹에서 83주 연속 1위를 달성했다. /방탄소년단 공식 X[더팩트 | 손해리 ..
     https://news.tf.co.kr/stars/read/starwars/2398037.htm
-
-### 🔥 화제(매체 5곳) [startrip] 조성진·아르헤리치·정명훈…크레디아, 2027년 공연 라인업 발표
-- 매체 1곳 · 한국경제
-- 사진(자유 이용, 정명훈): `![정명훈 · 사진 acrofan.com · CC BY-SA 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/1/16/Jung_Myung-Hoon_%28comedian%29_from_acrofan.jpg)`
-  - 한국경제: 조성진·아르헤리치·정명훈…크레디아, 2027년 공연 라인업 발표, 조성진, 내년 7월 초 리사이틀 개최 아르헤리치는 1년 만에 다시 내한
-    https://www.hankyung.com/article/202612073757i
-
-### 🔥 화제(매체 4곳) [startrip] 한효주·공명, 13년 전 첫사랑 재회…'너의 그라운드' 1차 티저 공개
-- 매체 2곳 · iMBC 연예 · 한국사회복지저널  ← 여러 곳이 썼다
-  - iMBC 연예: 13년 전 첫사랑으로 인연을 맺었던 한효주와 공명이 야구 그라운드에서 다시 만난다. 서로 다른 시간을 지나온 두 사람이 멈춰버린 꿈과 사랑을 어떻게 다시 이어갈지 관심이 쏠린다.
-    https://enews.imbc.com/News/RetrieveNewsInfo/526850
-  - 한국사회복지저널: MBC 새 금토드라마 ‘너의 그라운드’가 메인 포스터를 공개했습니다. 포스터에는 야구 경기를 응원하는 관중들 사이에서 서로를 바라보는 한효주와 공명의 모습이 담겼습니다.
-    http://www.ksw-news.com/news/articleView.html?idxno=3073787
-
-### 🔥 화제(매체 4곳) [startrip] 넷플릭스 '흑백요리사' 시즌3, 내년 1월 5일 공개
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: (서울=연합뉴스) 장진리 기자 = 넷플릭스 '흑백요리사: 요리 계급 전쟁'이 세 번째 시즌으로 돌아온다.
-    https://www.yna.co.kr/view/AKR20261208070900005
 
 ---
 거리 118건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
@@ -729,19 +738,11 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## EXO-KASE 엑소-카이세훈 'Waking Up The City' MV
-- 채널 SMTOWN · 조회수 10,124,341회 · 6일 전
+- 채널 SMTOWN · 조회수 10,129,169회 · 7일 전
 - `@youtube wWvcqdz_jgE` · https://www.youtube.com/watch?v=wWvcqdz_jgE
 
-## TAEYEON 태연 'Unspecial' MV
-- 채널 SMTOWN · 조회수 2,622,994회 · 7일 전
-- `@youtube facbcD1b2B4` · https://www.youtube.com/watch?v=facbcD1b2B4
-
-## [MV] TNAGR (티네이저) _ Ballin'
-- 채널 1theK (원더케이) · 조회수 239,233회 · 5일 전
-- `@youtube HPJVkdS5Svs` · https://www.youtube.com/watch?v=HPJVkdS5Svs
-
 ## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 208,737회 · 2일 전
+- 채널 KBS Drama · 조회수 209,107회 · 2일 전
 - `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
 
 ## [가족관계증명서 94회 예고] ＂얼마나 잘 살고 있는지＂, MBC 261204 방송
@@ -749,44 +750,52 @@
 - `@youtube -I8Tta3btDQ` · https://www.youtube.com/watch?v=-I8Tta3btDQ
 
 ## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 183,187회 · 1일 전
+- 채널 KBS Drama · 조회수 185,547회 · 1일 전
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
 
 ## [스페셜 예고] "사기 전과 2범을 누가 믿어주겠어요?" 새롭게 시작하는 그날의 진실 #두번째시그널
-- 채널 tvN DRAMA · 조회수 180,096회 · 4일 전
+- 채널 tvN DRAMA · 조회수 180,906회 · 4일 전
 - `@youtube dgXIaTwbvXg` · https://www.youtube.com/watch?v=dgXIaTwbvXg
 
-## [Teaser] Nam Gyu ri(남규리) _ First Snow Blues(첫눈이 뭐길래)
-- 채널 1theK (원더케이) · 조회수 176,467회 · 5일 전
-- `@youtube I9uTMOJd3ew` · https://www.youtube.com/watch?v=I9uTMOJd3ew
-
-## Na Yoon Kwon&KYUNGMIN (TWS) - Expectation｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 166,812회 · 4일 전
-- `@youtube sjtcd5u2prg` · https://www.youtube.com/watch?v=sjtcd5u2prg
+## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 174,454회 · 7일 전
+- `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
 
 ## [MV] One Half(이분의일) _ DDAOMDDAOM(따옴따옴)
-- 채널 1theK (원더케이) · 조회수 166,467회 · 7일 전
+- 채널 1theK (원더케이) · 조회수 166,791회 · 7일 전
 - `@youtube qSufWayh8dQ` · https://www.youtube.com/watch?v=qSufWayh8dQ
 
 ## [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 158,944회 · 6일 전
+- 채널 KBS Drama · 조회수 159,025회 · 6일 전
 - `@youtube 7kmowznm0R8` · https://www.youtube.com/watch?v=7kmowznm0R8
 
 ## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 123,550회 · 1일 전
+- 채널 KBS Drama · 조회수 124,598회 · 1일 전
 - `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
 
 ## [가족관계증명서 93회 예고] ＂내가 인연 끊자고 했지＂, MBC 261202 방송
-- 채널 MBCdrama · 조회수 113,680회 · 6일 전
+- 채널 MBCdrama · 조회수 113,721회 · 6일 전
 - `@youtube ic3o8wvupHQ` · https://www.youtube.com/watch?v=ic3o8wvupHQ
 
 ## [73화 예고] 정말 고은설이 속아 줄까? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 107,726회 · 3일 전
+- 채널 KBS Drama · 조회수 108,308회 · 3일 전
 - `@youtube NS6bRdbI_Do` · https://www.youtube.com/watch?v=NS6bRdbI_Do
 
 ## [72화 예고] 나도, 도울 일이 없을까? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 89,204회 · 4일 전
+- 채널 KBS Drama · 조회수 89,256회 · 4일 전
 - `@youtube qWSXhgY-xZw` · https://www.youtube.com/watch?v=qWSXhgY-xZw
+
+## [MV] KIM JONGHYEON(김종현) _ Happiness Score(행복지수)
+- 채널 1theK (원더케이) · 조회수 85,613회 · 4일 전
+- `@youtube 6hDHIKm0FQE` · https://www.youtube.com/watch?v=6hDHIKm0FQE
+
+## [가족관계증명서 95회 예고] ＂나 없는 새 진짜 재밌는 짓 했더라?＂, MBC 261207 방송
+- 채널 MBCdrama · 조회수 82,888회 · 3일 전
+- `@youtube 455e-5nunp4` · https://www.youtube.com/watch?v=455e-5nunp4
+
+## [라이어 12회 예고] ＂민준호의 계획이라고요＂, MBC 261205 방송
+- 채널 MBCdrama · 조회수 78,210회 · 3일 전
+- `@youtube cVCzZ_8fK7c` · https://www.youtube.com/watch?v=cVCzZ_8fK7c
 
 
 
