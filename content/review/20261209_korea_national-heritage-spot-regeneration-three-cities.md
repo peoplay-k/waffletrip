@@ -12,7 +12,7 @@ sources:
   - https://www.ytn.co.kr/_ln/0106_202612081141148589
   - https://www.asiae.co.kr/article/2026120718574155507
   - https://news.kbs.co.kr/news/view.do?ncd=8732780
-- http://jeonmin.co.kr/news/articleView.html?idxno=451903
+  - http://jeonmin.co.kr/news/articleView.html?idxno=451903
 status: approved
 ---
 국가유산을 관광 명소로 키우는 정부 사업의 첫 대상지가 정해졌다. 경북 고령, 전북 군산, 경남 밀양이다.
