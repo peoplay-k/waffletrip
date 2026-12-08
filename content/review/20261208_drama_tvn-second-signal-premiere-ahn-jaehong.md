@@ -8,15 +8,17 @@ kind: 해설
 title: tvN '두번째 시그널' 첫 방송…안재홍, 과거에서 온 새 무전 파트너 '배금주'
 source_name: ''
 source_url: ''
-summary: tvN 새 월화드라마 '두번째 시그널'이 7일 밤 첫 방송했다. 김혜수·이제훈에 안재홍이 새 얼굴로 합류했다. 안재홍은 과거 인물 배금주로 새로운 무전 파트너가 된다.
+summary: tvN 새 월화드라마 '두번째 시그널'이 7일 밤 첫 방송했다. 김혜수·이제훈에 안재홍이 새 얼굴로 합류했다. 안재홍은 과거 인물
+  배금주로 새로운 무전 파트너가 된다.
 sources:
 - https://enews.imbc.com/News/RetrieveNewsInfo/527259
 - http://breaknews.com/1257222
 - https://weekly.khan.co.kr/article/202612031625001
 - https://www.youtube.com/watch?v=dgXIaTwbvXg
-status: approved
+status: published
+published_id: c-c4652b6737f88566f7c834336c91caba32196131
+published_on: '2026-12-08'
 ---
-
 '시그널'의 무전이 다시 울렸다.
 tvN 새 월화드라마 '두번째 시그널'이 7일 밤 첫 방송했다.
 2016년 방영된 '시그널'의 후속작이다.

@@ -7,7 +7,8 @@ kind: 해설
 title: LCC도 기내 무료 와이파이…진에어 스타링크 이어 파라타항공도 도입
 source_name: ''
 source_url: ''
-summary: 저비용항공사도 기내 무료 와이파이 경쟁에 나섰다. 진에어는 2일부터 국내 LCC 처음으로 스타링크 와이파이를 시작했다. 파라타항공도 무료 와이파이를 도입하고 기내 판매를 키운다.
+summary: 저비용항공사도 기내 무료 와이파이 경쟁에 나섰다. 진에어는 2일부터 국내 LCC 처음으로 스타링크 와이파이를 시작했다. 파라타항공도
+  무료 와이파이를 도입하고 기내 판매를 키운다.
 sources:
 - https://www.hankookilbo.com/news/article/A2026120214520004713
 - https://www.hankyung.com/article/202612072695i
@@ -15,9 +16,10 @@ sources:
 - https://www.chosun.com/economy/industry-company/2026/12/08/YIVWI4DTJZGILO5RUTNNEY4IFA/
 - https://biz.heraldcorp.com/article/10958765
 - https://biz.heraldcorp.com/article/10961939
-status: approved
+status: published
+published_id: c-2429bcceb581e5c276c856638b9fd77cdf624554
+published_on: '2026-12-08'
 ---
-
 싼 항공권을 사도 기내에서 인터넷을 쓸 수 있게 됐다.
 대한항공과 아시아나항공이 무료 기내 와이파이를 시작하자 저비용항공사(LCC)도 경쟁에 뛰어들었다.
 진에어와 파라타항공이 기내 와이파이를 도입했다.

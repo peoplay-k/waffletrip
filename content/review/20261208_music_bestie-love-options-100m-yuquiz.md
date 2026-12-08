@@ -8,15 +8,17 @@ kind: 해설
 title: 베스티 '연애의 조건', 13년 만에 유튜브 뮤직 1억 회…'유퀴즈' 영상도 172만 회
 source_name: ''
 source_url: ''
-summary: 그룹 베스티의 '연애의 조건'이 발매 13년 만에 유튜브 뮤직 누적 재생 1억 회를 넘었다. 멤버 넷은 2일 tvN '유 퀴즈 온 더 블럭'에 나왔다. 이 출연분 공식 영상은 나흘 만에 조회수 172만 회를 넘었다.
+summary: 그룹 베스티의 '연애의 조건'이 발매 13년 만에 유튜브 뮤직 누적 재생 1억 회를 넘었다. 멤버 넷은 2일 tvN '유 퀴즈 온
+  더 블럭'에 나왔다. 이 출연분 공식 영상은 나흘 만에 조회수 172만 회를 넘었다.
 sources:
 - https://www.ytn.co.kr/_ln/0117_202612011124501646
 - https://enews.imbc.com/News/RetrieveNewsInfo/526816
 - https://www.chosun.com/entertainments/broadcast/2026/12/04/GU3TOYTCMZSTMNRRMQ4DONJSGA/
 - https://www.youtube.com/watch?v=PXvE0DKRTD4
-status: approved
+status: published
+published_id: c-4a73505986117479d8341470cffebc46281e4fce
+published_on: '2026-12-08'
 ---
-
 13년 전 노래가 1억 번 재생됐다.
 그룹 베스티의 '연애의 조건(Love Options)'이 유튜브 뮤직 누적 재생 1억 회를 넘었다.
 베스티 측은 지난달 29일 기준으로 1억 회를 돌파했다고 밝혔다.

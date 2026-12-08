@@ -7,16 +7,18 @@ kind: 해설
 title: 카카오뱅크·비자, 첫 협업 '트래블 체크카드'…18개 통화 결제
 source_name: ''
 source_url: ''
-summary: 카카오뱅크와 비자가 '카카오뱅크 트래블 체크카드'를 내놨다. 두 회사가 처음 함께 만든 비자 브랜드 상품이다. 18개 통화를 결제할 수 있고 외화가 모자라면 자동으로 환전된다.
+summary: 카카오뱅크와 비자가 '카카오뱅크 트래블 체크카드'를 내놨다. 두 회사가 처음 함께 만든 비자 브랜드 상품이다. 18개 통화를 결제할
+  수 있고 외화가 모자라면 자동으로 환전된다.
 sources:
 - https://www.mk.co.kr/news/economy/12227556
 - http://www.ttlnews.com/news/articleView.html?idxno=3169913
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72948
 - https://www.insightkorea.co.kr/news/articleView.html?idxno=260668
 - https://weekly.hankooki.com/news/articleView.html?idxno=7197584
-status: approved
+status: published
+published_id: c-73bbcca9beb72b13f827ac3c9c66b8a332d1eebf
+published_on: '2026-12-08'
 ---
-
 해외여행용 체크카드 시장에 인터넷은행이 또 뛰어들었다.
 카카오뱅크가 글로벌 결제 기술 기업 비자와 손잡고 '카카오뱅크 트래블 체크카드'를 출시했다.
 두 회사가 처음으로 함께 만든 비자 브랜드 협업 상품이다.

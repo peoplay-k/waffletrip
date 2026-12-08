@@ -7,7 +7,8 @@ kind: 해설
 title: 5년간 공항에 16조4천억…7차 공항개발계획안, 인천 5단계는 '시기 검토'
 source_name: ''
 source_url: ''
-summary: 국토교통부가 7일 제7차 공항개발 종합계획(안) 공청회를 열었다. 2030년까지 5년간 공항 개발에 16조4천억 원을 투자한다. 인천공항 5단계 확장은 추진 시기를 검토하는 데 그쳤다.
+summary: 국토교통부가 7일 제7차 공항개발 종합계획(안) 공청회를 열었다. 2030년까지 5년간 공항 개발에 16조4천억 원을 투자한다. 인천공항
+  5단계 확장은 추진 시기를 검토하는 데 그쳤다.
 sources:
 - https://www.kmib.co.kr/article/20261207501819
 - https://www.sedaily.com/article/20123675
@@ -19,9 +20,10 @@ sources:
 - https://biz.heraldcorp.com/article/10961808
 - https://www.hani.co.kr/arti/area/chungcheong/1290899.html
 - https://www.incheonilbo.com/news/articleView.html?idxno=1338794
-status: approved
+status: published
+published_id: c-61b641ca72d90eca00ff8e016299d4dc97eed7eb
+published_on: '2026-12-08'
 ---
-
 앞으로 5년 동안 어느 공항이 커지는지 윤곽이 나왔다.
 국토교통부는 7일 세종국책연구단지 연구지원동에서 '제7차 공항개발 종합계획(2026~2030)(안)' 공청회를 열었다.
 2030년까지 5년간 공항 개발에 16조4천억 원을 투자하는 계획이다.

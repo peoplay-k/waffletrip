@@ -8,7 +8,8 @@ kind: 해설
 title: 이서진·한지민 '그냥사람친구', 암스테르담 지나 벨기에 브뤼셀로
 source_name: ''
 source_url: ''
-summary: tvN 여행 예능 '그냥사람친구'의 여섯 출연자가 유럽 우정 여행을 이어 간다. 첫 방송에서는 네덜란드 암스테르담을 찾았다. 새 예고에서는 벨기에 브뤼셀로 이동한다.
+summary: tvN 여행 예능 '그냥사람친구'의 여섯 출연자가 유럽 우정 여행을 이어 간다. 첫 방송에서는 네덜란드 암스테르담을 찾았다. 새 예고에서는
+  벨기에 브뤼셀로 이동한다.
 sources:
 - https://www.jnmnews.com/news/article.html?no=678248
 - https://www.mk.co.kr/news/entertain/12219446
@@ -16,9 +17,10 @@ sources:
 - https://www.gukjenews.com/news/articleView.html?idxno=3766423
 - https://enews.imbc.com/News/RetrieveNewsInfo/526193
 - https://www.chosun.com/entertainments/broadcast/2026/12/07/MY2DOODEMY4TAMRYGI2WKYJXMI/
-status: approved
+status: published
+published_id: c-fbb68ef9b555290cd83ee7ba4a90831546af8679
+published_on: '2026-12-08'
 ---
-
 오랜 친구 여섯이 유럽을 돌고 있다.
 나영석 PD의 tvN 여행 예능 '그냥사람친구'다.
 네덜란드 암스테르담에 이어 다음 행선지는 벨기에 브뤼셀이다.
