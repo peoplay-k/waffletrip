@@ -4,16 +4,19 @@ channel: travel
 region: korea
 section: news
 kind: 보도자료
-title: "국가유산청, '명소 재생' 첫 대상지에 고령·군산·밀양 선정"
+title: 국가유산청, '명소 재생' 첫 대상지에 고령·군산·밀양 선정
 source_name: ''
 source_url: ''
-summary: 국가유산청이 '국가유산 기반 명소 재생' 첫 대상지로 고령·군산·밀양을 골랐다. 전문가 심사를 거친 결과다. 군산시는 원도심 관광 활성화에 10억 원을 확보했다.
+summary: 국가유산청이 '국가유산 기반 명소 재생' 첫 대상지로 고령·군산·밀양을 골랐다. 전문가 심사를 거친 결과다. 군산시는 원도심 관광
+  활성화에 10억 원을 확보했다.
 sources:
-  - https://www.ytn.co.kr/_ln/0106_202612081141148589
-  - https://www.asiae.co.kr/article/2026120718574155507
-  - https://news.kbs.co.kr/news/view.do?ncd=8732780
-  - http://jeonmin.co.kr/news/articleView.html?idxno=451903
-status: approved
+- https://www.ytn.co.kr/_ln/0106_202612081141148589
+- https://www.asiae.co.kr/article/2026120718574155507
+- https://news.kbs.co.kr/news/view.do?ncd=8732780
+- http://jeonmin.co.kr/news/articleView.html?idxno=451903
+status: published
+published_id: c-92e25d7dc006ce2cc6a4a48249fad61d0f0ca48d
+published_on: '2026-12-09'
 ---
 국가유산을 관광 명소로 키우는 정부 사업의 첫 대상지가 정해졌다. 경북 고령, 전북 군산, 경남 밀양이다.
 

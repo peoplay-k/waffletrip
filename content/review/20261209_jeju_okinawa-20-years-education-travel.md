@@ -7,7 +7,8 @@ kind: 해설
 title: 제주관광협회, 오키나와와 교류 20년 협약…교육여행·스포츠 관광 협력
 source_name: ''
 source_url: ''
-summary: 제주도관광협회가 5~8일 일본 오키나와를 찾았다. 2006년 맺은 교류 협약 20주년을 기념하는 협약을 맺었다. 교육여행·스포츠 관광으로 협력을 넓힌다.
+summary: 제주도관광협회가 5~8일 일본 오키나와를 찾았다. 2006년 맺은 교류 협약 20주년을 기념하는 협약을 맺었다. 교육여행·스포츠 관광으로
+  협력을 넓힌다.
 sources:
 - https://www.newsnjeju.com/news/articleView.html?idxno=306409
 - https://www.jejudomin.co.kr/news/articleView.html?idxno=403197
@@ -15,9 +16,10 @@ sources:
 - https://www.headlinejeju.co.kr/news/articleView.html?idxno=603461
 - https://www.geconomy.co.kr/mobile/article.html?no=326661
 - https://en.traicy.com/posts/2026120643144/
-status: approved
+status: published
+published_id: c-439803f576533c81dee8537c9c0dd5eec177d8b3
+published_on: '2026-12-09'
 ---
-
 제주와 오키나와의 관광 교류가 20년을 맞았다.
 제주도관광협회는 5일부터 8일까지 일본 오키나와를 방문했다.
 

@@ -7,15 +7,17 @@ kind: 해설
 title: 대구 수성구, 타이베이서 '타임슬립여행' 설명회…올해 대만 관광객 384명
 source_name: ''
 source_url: ''
-summary: 수성문화재단이 4일 타이베이에서 '대구 타임슬립여행 in 수성'을 알렸다. 30명 정원에 60명이 참가했다. 수성구는 올해 대만 관광객 384명을 유치했다.
+summary: 수성문화재단이 4일 타이베이에서 '대구 타임슬립여행 in 수성'을 알렸다. 30명 정원에 60명이 참가했다. 수성구는 올해 대만 관광객
+  384명을 유치했다.
 sources:
 - https://www.mhns.co.kr/news/articleView.html?idxno=772069
 - https://www.inews24.com/view/2035044
 - https://www.gukjenews.com/news/articleView.html?idxno=3775962
 - https://www.jungannews.com/news/article.html?no=923318
-status: approved
+status: published
+published_id: c-2e459a369efe0371be522b9bda83d897b88c8ce3
+published_on: '2026-12-09'
 ---
-
 대구 수성구가 대만 관광객 모시기에 속도를 낸다.
 수성문화재단은 4일 타이베이에서 홍보설명회를 열었다고 8일 밝혔다.
 장소는 한국관광공사 타이베이지사 코리아플라자다.

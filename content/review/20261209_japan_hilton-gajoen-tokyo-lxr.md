@@ -7,7 +7,8 @@ kind: 해설
 title: 힐튼, 도쿄 '가조엔 도쿄'를 LXR 호텔로 개관…일본 두 번째
 source_name: ''
 source_url: ''
-summary: 힐튼이 도쿄 메구로구 '가조엔 도쿄'를 3일 LXR 호텔로 열었다. 도쿄 첫 LXR이자 일본에선 로쿠 교토 다음 두 번째다. 포인트 숙박은 1박 14만 포인트부터다.
+summary: 힐튼이 도쿄 메구로구 '가조엔 도쿄'를 3일 LXR 호텔로 열었다. 도쿄 첫 LXR이자 일본에선 로쿠 교토 다음 두 번째다. 포인트
+  숙박은 1박 14만 포인트부터다.
 sources:
 - http://www.ttlnews.com/news/articleView.html?idxno=3170262
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72956
@@ -15,9 +16,10 @@ sources:
 - https://upgradedpoints.com/news/gajoen-tokyo-hilton-lxr-hotel-opening/
 - https://insideretail.asia/2026/12/07/japans-isetan-to-operate-its-first-luxury-hotel-in-2032/
 - https://www.discoverynews.kr/news/articleView.html?idxno=1109126
-status: approved
+status: published
+published_id: c-06cdfad38b4ead21093018faf90c22b355f6d163
+published_on: '2026-12-09'
 ---
-
 힐튼이 도쿄 메구로구의 '가조엔 도쿄'를 새 간판으로 열었다.
 호텔 이름은 '가조엔 도쿄 LXR 호텔 & 리조트'다.
 힐튼은 3일 공식 개관했다고 8일 밝혔다.

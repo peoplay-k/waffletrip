@@ -7,13 +7,15 @@ kind: 해설
 title: 태국 전통 의상 '춧타이' 유네스코 등재…태국관광청, 직물 테마 루트 10개 개발
 source_name: ''
 source_url: ''
-summary: 태국 전통 의상 '춧타이'가 유네스코 인류무형문화유산에 올랐다. 태국관광청은 직물·수공예 테마 루트 10개를 만든다. '2027 요코하마 박람회' 연계 행사도 추진한다.
+summary: 태국 전통 의상 '춧타이'가 유네스코 인류무형문화유산에 올랐다. 태국관광청은 직물·수공예 테마 루트 10개를 만든다. '2027 요코하마
+  박람회' 연계 행사도 추진한다.
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72955
 - https://www.discoverynews.kr/news/articleView.html?idxno=1108949
-status: approved
+status: published
+published_id: c-acdb23bb198455b5617f80237a7a46d324c5d3b3
+published_on: '2026-12-09'
 ---
-
 태국 전통 의상 '춧타이(Chud Thai)'가 유네스코 인류무형문화유산 대표목록에 올랐다.
 태국 관광 당국은 이를 관광 상품으로 잇는다.
 

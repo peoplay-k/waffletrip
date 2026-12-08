@@ -7,7 +7,8 @@ kind: 해설
 title: 괌정부관광청, 제2회 '괌 국제 댄스 페스티벌' 마쳐…300명 넘게 무대에
 source_name: ''
 source_url: ''
-summary: 괌정부관광청이 5~6일 '괌 국제 댄스 페스티벌'을 열었다. 괌과 세계 각지 공연자 300명 넘게 무대에 섰다. 사물놀이·브레이킹부터 태평양 섬 전통 춤까지 펼쳐졌다.
+summary: 괌정부관광청이 5~6일 '괌 국제 댄스 페스티벌'을 열었다. 괌과 세계 각지 공연자 300명 넘게 무대에 섰다. 사물놀이·브레이킹부터
+  태평양 섬 전통 춤까지 펼쳐졌다.
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72953
 - http://www.onews.tv/news/articleView.html?idxno=293469
@@ -15,9 +16,10 @@ sources:
 - https://www.postguam.com/news/local/2nd-annual-guam-international-dance-festival-crowns-champion/article_8c967899-5092-4915-aff6-718808d0dea4.html
 - https://www.guampdn.com/news/guams-studio-b-dance-company-2-japans-shiki-take-top-spots-at-guam-international-dance/article_ec735091-0cf4-4ec6-add5-7b8227d11871.html
 - https://eturbonews.com/guam-international-dance-festival-2026-cultural-tourism/
-status: approved
+status: published
+published_id: c-ab66d313b3864ced64cfa4ebde76384f15a1b3a3
+published_on: '2026-12-09'
 ---
-
 괌정부관광청이 '2026 괌 국제 댄스 페스티벌(GIDF)'을 마쳤다.
 행사는 5일부터 6일까지 이틀간 열렸다.
 장소는 공연장 괌 샌드캐슬(SandCastle Guam)이다.

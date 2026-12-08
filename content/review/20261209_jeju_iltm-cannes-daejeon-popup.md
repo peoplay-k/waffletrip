@@ -7,16 +7,18 @@ kind: 해설
 title: 제주, 칸 럭셔리 여행박람회서 바이어 상담 26건…대전 팝업엔 2만8천 명
 source_name: ''
 source_url: ''
-summary: 제주도와 제주관광공사가 칸 'ILTM'에 2년 연속 참가했다. 유럽·미주·중동 바이어와 26건을 상담했다. 대전 겨울 팝업에는 이틀간 2만8000여 명이 찾았다.
+summary: 제주도와 제주관광공사가 칸 'ILTM'에 2년 연속 참가했다. 유럽·미주·중동 바이어와 26건을 상담했다. 대전 겨울 팝업에는 이틀간
+  2만8000여 명이 찾았다.
 sources:
 - https://www.seoul.co.kr/news/life/2026/12/08/20261208500082
 - http://www.ksw-news.com/news/articleView.html?idxno=3073852
 - https://www.jejumaeil.net/news/articleView.html?idxno=407518
 - http://www.ksw-news.com/news/articleView.html?idxno=3073860
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72951
-status: approved
+status: published
+published_id: c-e4862258b2f191ab5cf0bc8ed809b565c415021d
+published_on: '2026-12-09'
 ---
-
 제주가 해외 고급 여행시장과 국내 시장을 함께 두드렸다.
 제주도와 제주관광공사는 프랑스 칸과 대전에서 잇따라 홍보 행사를 열었다.
 
