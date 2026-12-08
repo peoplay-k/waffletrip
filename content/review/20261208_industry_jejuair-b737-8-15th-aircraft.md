@@ -13,9 +13,10 @@ sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72943
 - http://www.kdfnews.com/news/articleView.html?idxno=191906
 - https://www.etnews.com/20261207000255
-status: approved
+status: published
+published_id: c-9f288fa62bfab5ab4df184b80abd557d2d8329c0
+published_on: '2026-12-08'
 ---
-
 제주항공이 올해 새 비행기 도입 계획을 모두 마쳤다.
 내년에도 같은 기종을 더 들여온다.
 

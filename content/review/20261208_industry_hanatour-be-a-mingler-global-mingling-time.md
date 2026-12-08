@@ -7,16 +7,18 @@ kind: 해설
 title: 하나투어, 'Be a Mingler' 캠페인 시작…7개 도시서 '글로벌 밍글링 타임'
 source_name: ''
 source_url: ''
-summary: 하나투어가 혼자 떠나 또래와 어울리는 '밍글링 투어'를 키운다. 7일 'Be a Mingler' 캠페인을 시작했다. 서울·도쿄·방콕 등 7개 도시에서 1인 여행객 교류 행사를 연다.
+summary: 하나투어가 혼자 떠나 또래와 어울리는 '밍글링 투어'를 키운다. 7일 'Be a Mingler' 캠페인을 시작했다. 서울·도쿄·방콕
+  등 7개 도시에서 1인 여행객 교류 행사를 연다.
 sources:
 - https://www.newspim.com/news/view/20261207000327
 - http://www.ttlnews.com/news/articleView.html?idxno=3169937
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72947
 - https://www.tournews21.com/news/articleView.html?idxno=149967
 - https://www.hankyung.com/article/202612073430g
-status: approved
+status: published
+published_id: c-64507a95b40fb39cfa317586f2c699b995d452f6
+published_on: '2026-12-08'
 ---
-
 혼자 떠나도 여행지에서 또래를 만날 수 있다.
 하나투어가 1인 여행객을 잇는 여행 상품을 키운다.
 홀로 떠나는 자유여행객이 늘면서 동행자끼리의 교류가 상품의 새 축이 되고 있다.

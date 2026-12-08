@@ -101,17 +101,19 @@
   - 뉴시스: [제주=뉴시스] 우장호 기자 = 대한항공과 아시아나항공의 공식 통합을 일주일 앞두고 제주국제공항 내 두 항공사의 탑승수속 창구가 한 곳으로 합쳐진다. 7일 대한항공 제주여객서비스지점에 따르면 오는 10일부터 제주공항 국내선 청사의 대한항공 체크인 카운터가 기존 A존에서 C존으로 자리를 
     https://www.newsis.com/view/NISX20261207_0003898292
 
+### 제주 탑동에 창업·문화관광 복합거점 조성…2천515억원 투입
+- 매체 2곳 · ㅍㅍㅅㅅ PPSS · 연합뉴스  ← 여러 곳이 썼다
+  - 연합뉴스: (세종=연합뉴스) 오진송 기자 = 제주 탑동 일대에 창업·기업 지원과 문화·관광 기능을 결합한 복합거점이 조성된다.
+    https://www.yna.co.kr/view/AKR20261207054000003
+  - ㅍㅍㅅㅅ PPSS: 국토교통부가 제주 탑동 일대에 창업과 기업 지원, 문화·관광 기능이 결합된 복합거점 조성을 본격화한다. 국토교통부는 7일, 제40차 도시재생특별위원회 심의에서 제주
+    https://www.ppss.kr/news/articleView.html?idxno=325221
+
 ### 트리니티항공, 인천·제주~마카오 노선 신규 취항
 - 매체 2곳 · 조선비즈 · 헤럴드경제  ← 여러 곳이 썼다
   - 조선비즈: 트리니티항공, 인천·제주~마카오 노선 신규 취항
     https://biz.chosun.com/industry/company/2026/12/01/ERD7EQP73RBATLBCXI77VJ2DMA/
   - 헤럴드경제: [헤럴드경제=서재근 기자] 트리니티항공이 이달부터 인천 및 제주에서 마카오 노선을 매일 운항한다고 1일 밝혔다. 먼저 인천-마카오 노선 출발편은 인천국제공항에서 오전
     https://biz.heraldcorp.com/article/10955190
-
-### 이제 제주를 ‘소리’로 여행한다
-- 매체 1곳 · 트래블데일리
-  - 트래블데일리: 김녕 바닷가 용천수의 물속 소리, 곶자왈 연못에서 울려 퍼지는 개구리 울음소리. 제주의 소리를 먼저 듣고 여행지를 선택하는 새로운 관광 콘텐츠가 등장했다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72937
 
 ## 일본
 
@@ -173,6 +175,13 @@
 - 매체 1곳 · 한국데이터경제신문
   - 한국데이터경제신문: 미래항공모빌리티(AAM) 시장의 주도권 경쟁이 기체 개발을 넘어 안전 인증 체계와 운항 관리 데이터의 국제 표준을 선점하는 단계로 넘어가고 있다. 각국 항공당국이
     https://www.dataeconomy.co.kr/news/articleView.html?idxno=44391
+
+### Thailand weather today, 7 December: thundershowers in 9 provinces
+- 매체 1곳 · The Thaiger  ← 여러 곳이 썼다
+  - The Thaiger: The Thai Meteorological Department forecasts thundershowers in 9 provinces today, with the lower South hit hardest. Bangkok stays cloudy with isolated rain and 
+    https://thethaiger.com/hot-news/weather/thailand-weather-today-7-december-2026
+  - The Thaiger: TMD's bulletin of 08 December 2026 expects thundershowers in 20 provinces. Bangkok: cloudy.
+    https://thethaiger.com/hot-news/weather/thailand-weather-today-8-december-2026
 
 ## 대만
 
@@ -499,6 +508,17 @@
 
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
+### [stage] 대구오페라하우스, 오페라 애호가 50명 초청 송년 갈라 콘서트
+- 매체 4곳 · dgn.kr · 매일신문 · 매일일보 · 양파티브이뉴스
+  - 매일신문: 지난 2025년 대구오페라하우스 '오페라데이' 현장 모습. ...
+    https://www.imaeil.com/page/view/2026120711403082487
+  - dgn.kr: 
+    http://dgn.kr/bbs/board.php?bo_table=news&wr_id=162797&me_id=&me_code=&type=web
+  - 매일일보: 매일일보 = 이인수 기자 | 대구문화예술진흥원 대구오페라하우스는 오는 18일 오후 7시 30분 오페라하우스 로비에서 올해 마지막 공연인 ‘송년 갈라 콘서트’를 개
+    https://www.m-i.kr/news/articleView.html?idxno=2028049
+  - 양파티브이뉴스: 대구오페라하우스가 오는 12월 18일 오후 7시 30분 대구오페라하우스 로비에서 ‘송년 갈라 콘서트’를 연다. 2026년 마지막 공연으로, 최근 3년간인 2024~2026년 대구오페라하우스 제작 오페라를 관람한 이력이 있는 관객을 대상으로 무료 관람 신청을 받는다.
+    http://www.yangpatv.kr/news/articleView.html?idxno=29670
+
 ### [stage] '가곡부터 오페라·뮤지컬까지 한 무대에' 청주오페라앙상블 '찾아가는 음악다방' 단양 공연
 - 매체 5곳 · 도민연합뉴스 · 동양일보 · 충북일보 · 충청매일 · 코리아타임뉴스
   - 코리아타임뉴스: 코리아타임뉴스 박찬식 기자 | 가곡과 오페라, 뮤지컬의 아름다운 선율이 단양의 겨울을 따뜻하게 물들인다. 오는 13일 일요일 오후 4시 단양문화예술회관에서 청주오페라앙상블의 ‘찾아가는 음악다방’ 공연이 열린다.
@@ -520,15 +540,6 @@
     https://www.newsworks.co.kr/news/articleView.html?idxno=905826
   - 철강금속신문: 포스코 포항제철소(소장 박남식)가 지난 5일 효자아트홀에서 포스필하모닉오케스트라의 2026년 정기연주회 ‘같이라서 행복한 동행 음악회’를 열었다. 이번 연주회는 포스코1%나눔재단의 후원과 초록우산의 협력으로 마련됐다.
     http://www.snmnews.com/news/articleView.html?idxno=578404
-
-### [stage] 대구오페라하우스, 오페라 애호가 50명 초청 송년 갈라 콘서트
-- 매체 3곳 · dgn.kr · 매일신문 · 매일일보
-  - 매일신문: 지난 2025년 대구오페라하우스 '오페라데이' 현장 모습. ...
-    https://www.imaeil.com/page/view/2026120711403082487
-  - dgn.kr: 
-    http://dgn.kr/bbs/board.php?bo_table=news&wr_id=162797&me_id=&me_code=&type=web
-  - 매일일보: 매일일보 = 이인수 기자 | 대구문화예술진흥원 대구오페라하우스는 오는 18일 오후 7시 30분 오페라하우스 로비에서 올해 마지막 공연인 ‘송년 갈라 콘서트’를 개
-    https://www.m-i.kr/news/articleView.html?idxno=2028049
 
 ### [stage] KBS교향악단, 연말 무대서 백건우·손민수와 협연
 - 매체 2곳 · 서울문화투데이 · 연합뉴스
@@ -576,10 +587,12 @@
   - 이데일리: 공연기획사 크레디아가 창사 33주년을 맞아 2027년 시즌 라인업을 공개했다. 베토벤 서거 200주기 기획을 중심으로 세계적 거장의 무대와 국제무대에서 활약하는 젊은 연주자들의 리사이틀을 올린다.
     https://www.edaily.co.kr/News/Read?newsId=02702726645676224&mediaCodeNo=257
 
-### [stage] 피아니스트 문지혜, 21일 금호아트홀 연세서 귀국 독주회 ‘RE:UNION’
-- 매체 1곳 · 뉴스코리아 NEWS KOREA
-  - 뉴스코리아 NEWS KOREA: (뉴스코리아=서울) 최신 기자 = 피아니스트 문지혜가 오는 21일 오후 7시 30분 서울 금호아트홀 연세에서 귀국 독주회 ‘RE:UNION(리유니언)’을 열고 관
-    https://www.newskorea.ne.kr/news/articleView.html?idxno=22260
+### [stage] 세종시립청소년교향악단, 12일 정기연주회 개최…전석 무료
+- 매체 2곳 · 내외일보 · 특급뉴스
+  - 특급뉴스: 세종시립청소년교향악단(단장 조상호)이 오는 12일 오후 5시 세종예술의전당에서 ‘제8회 정기연주회 윈터 하모니, 온(ON:溫)’을 개최한다. 이번 연주회는 ‘세종의 차세대 예술인이 만드는 따뜻한 하모니’를 주제로, 세종시립청소년교향악단과 지역 청소년 예술인, 어린이합창단이 함께하는 특별
+    https://www.expressnews.co.kr/news/articleView.html?idxno=333764
+  - 내외일보: [내외일보] 김주환 기자 = 세종 지역 청소년 예술인들이 클래식과 합창, 영화음악을 아우르는 겨울 무대로 시민들과 만난다. 세종시립청소년교향악단은 오는 12일 오후
+    https://www.naewoeilbo.com/news/articleView.html?idxno=2471946
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 33개 확인, 사진 줄 2개)
@@ -589,10 +602,12 @@
   - 부산일보: 지난 8월 미국 뉴저지주 메트라이프 스타디움에서 열린 BTS 아리랑 월드투어 콘서트에서 BTS가 공연하고 있다. 연합뉴스 그룹 방탄.
     https://www.busan.com/view/busan/view.php?code=2026120717455410862
 
-### 🔥 화제(매체 19곳) [movie] 영화 ’폭설’ 3주 연속 박스오피스 1위…’어벤져스: 둠스데이’ 예매율 독주
-- 매체 1곳 · 연합뉴스TV
+### 🔥 화제(매체 20곳) [movie] 영화 ’폭설’ 3주 연속 박스오피스 1위…’어벤져스: 둠스데이’ 예매율 독주
+- 매체 2곳 · 머니투데이 · 연합뉴스TV  ← 여러 곳이 썼다
   - 연합뉴스TV: 김윤석·구교환 주연의 스릴러 영화 ’폭설’이 3주 연속 주말 박스오피스 1위에 올랐습니다. 오늘 영화관입장권 통합전산망에 따르면 ’폭설’은 지난 주말 사흘간 15만 8천여 명의 관객을 모아 누적 관객 수 108만 5천여 명을 기록했습니다.
     https://www.yonhapnewstv.co.kr/news/AKR20261207122337lMh
+  - 머니투데이: 8일 영화관입장권 통합전산망에 따르면 영화 '폭설'이 지난 7일 하루 동안 2만7578명의 관객을 동원, 일별 박스오피스 1위에 올랐다. 지난 5일 누적 관객 수 100만명을 돌파했다.
+    https://www.mt.co.kr/entertainment/2026/12/08/2026120808017274956
 
 ### 🔥 화제(매체 15곳) [startrip] 투어스·넥스지, 베스트 댄스 퍼포먼스 수상 "큰 의미" [AAA 2026]
 - 매체 2곳 · iMBC 연예 · 스타뉴스  ← 여러 곳이 썼다
@@ -657,7 +672,7 @@
     https://www.donga.com/news/Society/article/all/20261206/135151497/1
 
 ---
-거리 112건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 113건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -667,31 +682,31 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## EXO-KASE 엑소-카이세훈 'Waking Up The City' MV
-- 채널 SMTOWN · 조회수 10,091,372회 · 6일 전
+- 채널 SMTOWN · 조회수 10,092,958회 · 6일 전
 - `@youtube wWvcqdz_jgE` · https://www.youtube.com/watch?v=wWvcqdz_jgE
 
 ## TAEYEON 태연 'Unspecial' MV
-- 채널 SMTOWN · 조회수 2,564,344회 · 7일 전
+- 채널 SMTOWN · 조회수 2,567,107회 · 7일 전
 - `@youtube facbcD1b2B4` · https://www.youtube.com/watch?v=facbcD1b2B4
 
 ## PLAVE X RIIZE 'Lowkey' MV
-- 채널 SMTOWN · 조회수 2,473,348회 · 7일 전
+- 채널 SMTOWN · 조회수 2,475,246회 · 7일 전
 - `@youtube e5CWgZVzsvQ` · https://www.youtube.com/watch?v=e5CWgZVzsvQ
 
 ## [#유퀴즈온더블럭] 13년 만의 〈연애의 조건〉 역주행 신화✨ 해체 후에도 놓지 않았던 꿈을 향한 베스티의 진심💗
-- 채널 tvN D ENT · 조회수 1,722,359회 · 4일 전
+- 채널 tvN D ENT · 조회수 1,724,020회 · 4일 전
 - `@youtube PXvE0DKRTD4` · https://www.youtube.com/watch?v=PXvE0DKRTD4
 
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 954,373회 · 7일 전
+- 채널 tvN DRAMA · 조회수 955,268회 · 7일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
 
 ## [MV] TNAGR (티네이저) _ Ballin'
-- 채널 1theK (원더케이) · 조회수 219,442회 · 5일 전
+- 채널 1theK (원더케이) · 조회수 219,992회 · 5일 전
 - `@youtube HPJVkdS5Svs` · https://www.youtube.com/watch?v=HPJVkdS5Svs
 
 ## [복면가왕 황금마스크 1회 예고] 황금마스크를 놓고 펼치는 음악 전쟁! 왕좌를 향한 복면 가수들의 승부🎭, MBC 261206 방송
-- 채널 MBCentertainment · 조회수 215,454회 · 6일 전
+- 채널 MBCentertainment · 조회수 215,441회 · 6일 전
 - `@youtube YQJC0-LZ6Fk` · https://www.youtube.com/watch?v=YQJC0-LZ6Fk
 
 ## [가족관계증명서 94회 예고] ＂얼마나 잘 살고 있는지＂, MBC 261204 방송
@@ -699,32 +714,32 @@
 - `@youtube -I8Tta3btDQ` · https://www.youtube.com/watch?v=-I8Tta3btDQ
 
 ## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 207,358회 · 2일 전
+- 채널 KBS Drama · 조회수 207,440회 · 2일 전
 - `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
 
 ## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 175,779회 · 1일 전
+- 채널 KBS Drama · 조회수 176,154회 · 1일 전
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
 
 ## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 174,192회 · 7일 전
+- 채널 KBS Drama · 조회수 174,207회 · 7일 전
 - `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
 
 ## [스페셜 예고] "사기 전과 2범을 누가 믿어주겠어요?" 새롭게 시작하는 그날의 진실 #두번째시그널
-- 채널 tvN DRAMA · 조회수 173,305회 · 4일 전
+- 채널 tvN DRAMA · 조회수 173,759회 · 4일 전
 - `@youtube dgXIaTwbvXg` · https://www.youtube.com/watch?v=dgXIaTwbvXg
 
 ## [MV] One Half(이분의일) _ DDAOMDDAOM(따옴따옴)
-- 채널 1theK (원더케이) · 조회수 164,599회 · 6일 전
+- 채널 1theK (원더케이) · 조회수 164,706회 · 6일 전
 - `@youtube qSufWayh8dQ` · https://www.youtube.com/watch?v=qSufWayh8dQ
 
 ## [Teaser] Nam Gyu ri(남규리) _ First Snow Blues(첫눈이 뭐길래)
-- 채널 1theK (원더케이) · 조회수 162,237회 · 5일 전
+- 채널 1theK (원더케이) · 조회수 163,036회 · 5일 전
 - `@youtube I9uTMOJd3ew` · https://www.youtube.com/watch?v=I9uTMOJd3ew
 
-## [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 158,816회 · 6일 전
-- `@youtube 7kmowznm0R8` · https://www.youtube.com/watch?v=7kmowznm0R8
+## [복면가왕 황금마스크 선공개] 완전히 달라진 스케일로 다시 돌아온 복면가왕 : 황금마스크👑 그 시작을 여는 가왕 강승윤의 무대, MBC 261206 방송
+- 채널 MBCentertainment · 조회수 156,676회 · 3일 전
+- `@youtube _1Vc3GIoqpE` · https://www.youtube.com/watch?v=_1Vc3GIoqpE
 
 
 
@@ -872,6 +887,31 @@ AI는 동상과 초상화, 남겨진 기록을 바탕으로 네 사람을 디지
 <안녕, 휴먼> 제작진은 "AI는 이미 우리 일상에 들어와 있지만, 이토록 낯선 지능과 함께 사는 법은 아직 누구도 배운 적이 없다"며 "AI가 탐색한 인류의 기록 속 공존의 역사를 통해, 우리 인간이 AI라는 새로운 이웃과 어떻게 살아갈 것인지 함께 고민해 보고 싶었다"고 밝혔다.
 AI가 직접 원고를 작성하고 프로그램을 구성함으로써, AI시대 인간과 인공지능의 공존을 묻는 EBS 다큐멘터리 <안녕, 휴먼> 3부 ‘우리 공존할 수 있을까요?’는 12월 9일(수) 저녁 6시 50분에 EBS 1TV에서 방송되며, EBS 홈페이지에서 다시 볼 수 있다. EBS <안녕, 휴먼>은 방송미디어통신위원회 한국방송통신전파진흥원 제작지원 프로그램이다.
 *관련 사진은 EBS 기관 홈페이지(abou
+
+## EBS 정경의 클래식클래식 — 12/09 방송
+- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005707725
+- 보도자료 제목: 왼손으로 써 내려가는 피아노의 무한한 가능성 [정경의 클래식 클래식] 피아니스트 이훈 출연
+
+왼손으로 써 내려가는 피아노의 무한한 가능성
+EBS FM <정경의 클래식 클래식> 수요 초대석, 피아니스트 이훈 출연
+-독일·네덜란드·미국에서 음악을 공부하고 박사학위를 취득한 피아니스트 이훈
+-뇌졸중 이후 왼손으로 다시 시작한 피아노, 10년간 이어온 연주와 도전
+-스크랴빈과 고도프스키의 왼손을 위한 작품으로 선보이는 스튜디오 라이브 연주
+*방송일시 : 2026년 12월 9일 (수) 오전 10시, EBS FM(수도권 기준 104.5MHz)
+피아노는 두 손으로 연주하는 악기라는 익숙한 생각을 넘어, 오직 왼손 하나로 피아노의 새로운 가능성을 보여주는 연주자가 있다. 뇌졸중으로 오른손을 자유롭게 사용할 수 없게 된 뒤에도 피아노를 놓지 않고, 왼손만으로 다시 음악의 길을 이어온 피아니스트 이훈이 EBS FM <정경의 클래식 클래식> ‘수요 초대석’에 출연한다.
+선화예술고등학교 재학 중 독일 유학길에 오른 이훈은 함부르크 국립음악대학을 수료하고 뤼베크 국립음악대학에서 디플롬을 취득한 뒤 네덜란드 위트레흐트 예술학교를 졸업했다. 이후 미국 신시내티 음악대학교에서 박사학위(DMA)를 취득했으며, 이탈리아 레 무제(Le Muse) 국제콩쿠르 입상과 예술의전당 및 롯데콘서트홀 독주회 등 국내외 무대에서 활동해 왔다. 그러나 유학과 학업을 이어가며 피아니스트로서의 미래를 그리던 그에게 갑작스러운 뇌졸중이 찾아왔다. 한때 피아노 앞에 다시 앉을 수 있을지조차 알 수 없었던 그는 스승 전영혜 교수의 권유로 왼손을 위한 피아노 작품이 있다는 사실을 알게 됐고, 다시 건반 앞에 섰다.
+그렇게 시작된 왼손 피아니스트로서의 시간도 어느덧 10년. 처음에는 재활의 과정이었던 피아노 연주가 다시 삶을 이어가는 이유이자 새로운 음악적 가능성을 발견하는 여정이 됐다. 왼손을 위한 작품을 꾸준히 발굴하고 자신만의 레퍼토리로 확장하며 여덟 차례의 독주회를 이어온 그는 저서 《나는 왼손 피아니스트입니다》를 출간하기도 했다. 최근에는 그의 삶을 바탕으로 제작된 장편영화 《왼손 피아니스트》가 극장 개봉해 관객과 만났으며, 2026 세계뇌졸중학회에서는 뇌졸중 생존자이자 음악가로서 회복과 도전의 경험을 발표해 큰 박수를 받았다.
+이번 방송에서는 왼손만으로 완성하는 피아노 음악의 매력을 라이브 연주로 확인할 수 있다. 이번 방송에서는 왼손만으로 완성하는 피아노 음악의 매력을 라이브 연주로 확인할 수 있다. 이훈은 스크랴빈의 ‘왼손을 위한 프렐류드 Op. 9 No. 1’과 ‘왼손을 위한 녹턴 Op. 9 No. 2’, 고도프스키의 ‘왼손을 위한 명상’을 차례로 들려준다. 한 손으로 선율과 반주를 동시에 만들어내는 왼손 피아노 작품들. 각기 다른 개성과 분위기를 지닌 세 곡을 통해 이훈의 섬세한 기교와 깊이 있는 음악성을 만날 수 있다.
+두 손으로 연주하던 시절과 왼손으로 다시 시작한 이후, 피아노를 대하는 마음은 어떻게 달라졌을까. 음악을 통해 삶의 기쁨을 다시 발견하고, 또 다른 이들에게 희망의 선율을 전하고 있는 이훈의 진솔한 이야기와 특별한 연주를 오는 12월 9일(수) 오전 10시 <정경의 클래식 클래식> ‘수요 초대석’에서 만날 수 있다.
+바리톤 정경이 DJ를 맡고 있는 EBS FM <정경의 클래식 클래식>은 매일 오전 10시부터 12시까지, EBS FM(수도권 기준 104.5MHz), EBS 인터넷 라디오 ‘반디’, 스마트폰 애플리케이션 ‘반디’를 통해 들을 수 있다.
+끝. (관련 사진 별첨)
+/kor/images/respond/sub/icon_file.jpg -->
+첨부파일
+[261208] 정경의 클래식 클래식_피아니스트 이훈.jpg
+[261208] 정경의 클래식 클래식 - 피아니스트 이훈 출연 (12월 9일 오전 10시, EBS FM).hwp이전글
+우리 아이 공부습관 흐트러지기 쉬운 겨울 방학, 처방은 EBS 초등 ‘겨울방학생활’로다음글
+택시 기사-콜센터 직원-스턴트맨의 뜻밖의 공통점은? 'EBS 다큐프라임 - AI 사피엔스'
+목록
 
 ## EBS 지식채널e — 12/09 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005698479

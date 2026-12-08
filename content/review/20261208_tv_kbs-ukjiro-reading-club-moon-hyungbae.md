@@ -8,12 +8,14 @@ kind: 해설
 title: KBS1 '억지로 독서 클럽' 2기, 문형배 전 헌법재판관이 펼친 '노인과 바다'
 source_name: ''
 source_url: ''
-summary: KBS1 '억지로 독서 클럽' 2기가 8일 저녁 7시 40분 방송된다. 문형배 전 헌법재판관이 두 번째 '책주인'으로 '노인과 바다'를 골랐다. 정상훈은 노량진에서 2기 회원 모집에 나선다.
+summary: KBS1 '억지로 독서 클럽' 2기가 8일 저녁 7시 40분 방송된다. 문형배 전 헌법재판관이 두 번째 '책주인'으로 '노인과 바다'를
+  골랐다. 정상훈은 노량진에서 2기 회원 모집에 나선다.
 sources:
 - https://program.kbs.co.kr/1tv/culture/ukjiro_reading
-status: approved
+status: published
+published_id: c-cb238b84c685b0fc604adce3203ff32b4cb4f3c0
+published_on: '2026-12-08'
 ---
-
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 억지로 독서 클럽 | 회차 · 2기
 > 방송 · 2026년 12월 8일(화) 저녁 7시 40분

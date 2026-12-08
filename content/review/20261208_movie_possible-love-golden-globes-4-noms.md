@@ -8,14 +8,16 @@ kind: 해설
 title: 이창동 '가능한 사랑', 골든글로브 4개 부문 후보…전도연 한국 배우 첫 여우주연상 후보
 source_name: ''
 source_url: ''
-summary: 이창동 감독의 '가능한 사랑'이 제84회 골든글로브 4개 부문 후보에 올랐다. 작품상·여우주연상(드라마)과 각본상, 비영어영화상이다. 한국 영화로는 가장 많은 부문 후보다.
+summary: 이창동 감독의 '가능한 사랑'이 제84회 골든글로브 4개 부문 후보에 올랐다. 작품상·여우주연상(드라마)과 각본상, 비영어영화상이다.
+  한국 영화로는 가장 많은 부문 후보다.
 sources:
 - https://www.donga.com/news/Culture/article/all/20261207/135159117/1
 - https://www.starnewskorea.com/movie/2026/12/07/2026120722285169624
 - https://www.hani.co.kr/arti/culture/culture_general/1290956.html
-status: approved
+status: published
+published_id: c-e67d91d2f9b139c79d751e5df6ef3a240eefe04d
+published_on: '2026-12-08'
 ---
-
 '가능한 사랑'이 골든글로브 후보 명단에 올랐다.
 한국 영화 가운데 가장 많은 부문의 후보다.
 전도연은 한국 배우로는 처음 여우주연상 후보에 올랐다.

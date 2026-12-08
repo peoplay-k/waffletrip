@@ -7,7 +7,8 @@ kind: 해설
 title: 정부, 방한객 3000만 명 목표 2028년으로 앞당겨…지방공항 5곳 관문으로
 source_name: ''
 source_url: ''
-summary: 정부가 7일 인천공항에서 제12차 국가관광전략회의를 열었다. 방한 외래객 3,000만 명 목표 시기를 2030년에서 2028년으로 당긴다. 청주·무안·양양·대구·김해 5개 지방공항을 새 관문으로 키운다.
+summary: 정부가 7일 인천공항에서 제12차 국가관광전략회의를 열었다. 방한 외래객 3,000만 명 목표 시기를 2030년에서 2028년으로
+  당긴다. 청주·무안·양양·대구·김해 5개 지방공항을 새 관문으로 키운다.
 sources:
 - https://www.newsis.com/view/NISX20261207_0003898442
 - https://www.mt.co.kr/estate/2026/12/07/2026120713361552743
@@ -18,9 +19,10 @@ sources:
 - https://m.ytn.co.kr/news_view.amp.php?param=0101_202612071508204020
 - https://www.joongang.co.kr/article/25485342
 - http://www.enewstoday.co.kr/news/articleView.html?idxno=2501730
-status: approved
+status: published
+published_id: c-76e8bd19c5a69aab1e2890f6a4045d115004466c
+published_on: '2026-12-08'
 ---
-
 외국인 관광객을 지방으로 보내는 길이 넓어진다.
 정부가 인천공항에 쏠린 입국 구조를 바꾸기로 했다.
 방한객 3,000만 명 목표 시기도 2년 앞당겼다.

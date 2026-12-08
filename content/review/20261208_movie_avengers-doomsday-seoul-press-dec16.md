@@ -8,7 +8,8 @@ kind: 해설
 title: '''어벤져스: 둠스데이'' 크리스 에반스·헴스워스 내한…16일 한국서 세계 최초 개봉'
 source_name: ''
 source_url: ''
-summary: '''어벤져스: 둠스데이'' 주역들이 7일 서울에서 내한 기자간담회를 열었다. 크리스 에반스·크리스 헴스워스와 케빈 파이기 프로듀서가 참석했다. 영화는 16일 한국에서 전 세계 최초로 개봉한다.'
+summary: '''어벤져스: 둠스데이'' 주역들이 7일 서울에서 내한 기자간담회를 열었다. 크리스 에반스·크리스 헴스워스와 케빈 파이기 프로듀서가
+  참석했다. 영화는 16일 한국에서 전 세계 최초로 개봉한다.'
 sources:
 - https://news.jkn.co.kr/post/1149545
 - https://enews.imbc.com/News/RetrieveNewsInfo/527350
@@ -18,9 +19,10 @@ sources:
 - https://news.jkn.co.kr/post/1149718
 - https://www.bizwnews.com/news/articleView.html?idxno=153455
 - https://www.yonhapnewstv.co.kr/news/AKR20261207122337lMh
-status: approved
+status: published
+published_id: c-97b209ffb7f70f1c7d9a8eacf28972ac324cbcf8
+published_on: '2026-12-08'
 ---
-
 '어벤져스'의 두 주역이 한국을 찾았다.
 신작 '어벤져스: 둠스데이'는 16일 한국에서 전 세계 최초로 개봉한다.
 
