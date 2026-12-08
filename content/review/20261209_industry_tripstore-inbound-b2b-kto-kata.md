@@ -7,16 +7,18 @@ kind: 해설
 title: 트립스토어, 방한 여행 B2B 진출…관광공사·여행업협회도 인바운드 판로 넓혀
 source_name: ''
 source_url: ''
-summary: 트립스토어가 외국인 대상 방한 여행 상품을 여행사에 공급한다. 한국관광공사는 내년 상반기 6개국 관광박람회 참가사를 모집한다. 한국여행업협회는 중국 쓰촨성 박람회에서 단체관광객 유치에 나섰다.
+summary: 트립스토어가 외국인 대상 방한 여행 상품을 여행사에 공급한다. 한국관광공사는 내년 상반기 6개국 관광박람회 참가사를 모집한다. 한국여행업협회는
+  중국 쓰촨성 박람회에서 단체관광객 유치에 나섰다.
 sources:
 - http://www.ttlnews.com/news/articleView.html?idxno=3170256
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72958
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72927
 - https://www.gukjenews.com/news/articleView.html?idxno=3774748
 - http://www.ttlnews.com/news/articleView.html?idxno=3170065
-status: approved
+status: published
+published_id: c-cea516978c272819ae9464406e149e644c12ee7e
+published_on: '2026-12-09'
 ---
-
 방한 외국인을 겨냥한 여행업계 움직임이 이어진다.
 해외 패키지 비교 플랫폼 트립스토어가 방한 여행 상품 공급에 뛰어들었다.
 한국관광공사와 한국여행업협회(KATA)도 해외 판로 넓히기에 나섰다.

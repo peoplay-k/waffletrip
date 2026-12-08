@@ -8,12 +8,14 @@ kind: 해설
 title: MBC '구해줘! 홈즈' 용인 편, 양상국·김대호·츄 '양대츄'의 숲세권 임장
 source_name: ''
 source_url: ''
-summary: MBC '구해줘! 홈즈'가 10일 밤 10시 경기도 용인 편을 방송한다. 양상국·김대호·츄가 '양대츄'로 처음 뭉친다. 같은 수지구 두 아파트의 맥시멀·미니멀 인테리어를 견준다.
+summary: MBC '구해줘! 홈즈'가 10일 밤 10시 경기도 용인 편을 방송한다. 양상국·김대호·츄가 '양대츄'로 처음 뭉친다. 같은 수지구
+  두 아파트의 맥시멀·미니멀 인테리어를 견준다.
 sources:
 - https://with.mbc.co.kr/pr/press/view.html?idx=37027
-status: approved
+status: published
+published_id: c-9bea0981faefe69a98c7112eb9a882cb92de096c
+published_on: '2026-12-09'
 ---
-
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 구해줘! 홈즈 | 회차 · 경기도 용인 편
 > 방송 · 2026년 12월 10일(목) 밤 10시

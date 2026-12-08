@@ -41,7 +41,7 @@
 ## 베트남
 
 ### 비엣젯항공, 호찌민~몰디브 노선 운항 개시
-- 매체 6곳 · 경상일보 · 뉴스플릭스(NewsFlix) · 데일리경제 · 스페셜타임스 · 시사의창 · 열린뉴스통신  ← 여러 곳이 썼다
+- 매체 7곳 · livesnews.com · 경상일보 · 뉴스플릭스(NewsFlix) · 데일리경제 · 스페셜타임스 · 시사의창 · 열린뉴스통신  ← 여러 곳이 썼다
   - 경상일보: 
     https://news.google.com/rss/articles/CBMibEFVX3lxTE0tTldtd185X1FocmJTLVlmUHYxS3lzZm1QSl9DZlpLTkJ1Z1VpSGw0NEJ0UjUtNjNuV3hrdVVNZWR1TFFNckhFNUlIb1VZUW51NjZJSlYtbjdNdVMzQlZyQnpTTkFtRFdqbm5OUQ?oc=5
   - 열린뉴스통신: 
@@ -377,7 +377,7 @@
   - 트래블데일리: 트래블테크 기업 트립스토어가 외국인 관광객을 위한 한국 여행 상품을 국내외 여행사에 공급하는 인바운드 사업을 시작했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72958
 
-## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 35건)
+## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 34건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
@@ -394,7 +394,7 @@
 - [2026-12-09·여행업계] 북미 교육여행·해외연수 경쟁력 강화한 이 랜드사
   미국·캐나다 전문 랜드사 레나투어(Lenna Tour)가 2027년 북미 교육여행 및 해외연수 시장 공략에 나선다. 한국과 미국에 전문 인력을 보강하고 국내 여행사의 입찰 준비 단계부터 현지 교육기관 및 기업 섭외, 행사 운영까지 지원 체계를 강화했다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500882
-- [2026-12-09·여행업계] 말레이시아 방문의 해 2027년까지 연장…한국 시장 공략 지속
+- ✅ [2026-12-09·여행업계] 말레이시아 방문의 해 2027년까지 연장…한국 시장 공략 지속
   말레이시아관광청이 ‘말레이시아 방문의 해(Visit Malaysia)’ 캠페인을 2027년 12월까지 연장하고 한국 시장 공략에 힘을 싣는다. 말레이시아관광청 서울사무소는 12월 3일 미디어 디너를 개최하고 내년도 관광 홍보 및 협력 방향을 공유했다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500877
 - [2026-12-09·여행업계] 우먼클럽 회원 300명 돌파…교류의 폭도 넓혔다
@@ -616,7 +616,7 @@
     https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043524
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 36개 확인, 사진 줄 3개)
+(자유 이용 사진: 이름 후보 36개 확인, 사진 줄 2개)
 
 ### 🔥 화제(매체 21곳) [startrip] '폭설', 빼앗긴 박스오피스 1위 자리 탈환 [박스오피스]
 - 매체 3곳 · ER 이코노믹리뷰 · 뉴스컬처 · 머니투데이  ← 여러 곳이 썼다
@@ -648,6 +648,13 @@
   - iMBC 연예: "역사에 남는 캐스팅" 엑소 카이가 사회복무요원 시절 길거리 캐스팅을 당했다고 밝혔다. 8일 방송된 SBS '틈만나면,'에는 엑소 카이, 세훈이 출연했다.
     https://enews.imbc.com/News/RetrieveNewsInfo/527530
 
+### 🔥 화제(매체 7곳) [music] [문화 이슈] 아일릿 미니 5집, 美 ‘빌보드 200’서 올해 K-팝 걸그룹 최장 차트인 앨범 기록
+- 매체 2곳 · bnt뉴스 · 비욘드포스트  ← 여러 곳이 썼다
+  - 비욘드포스트: 아일릿(ILLIT)이 미국 ‘빌보드 200’에서 올해 K-팝 걸그룹 최장 차트인 기록을 세웠다. 8일 미국 빌보드가 발표한 최신 차트(12월 12일 자)에 따르면 아일릿의 미니 5집 ‘BREAK EVEN’이 메인 앨범 차트인 ‘빌보드 200’ 139위에 올랐다.
+    https://www.beyondpost.co.kr/view.php?ud=202612090747402731d3244b4fed_30
+  - bnt뉴스: 
+    https://www.bntnews.co.kr/article/view/bnt202612090040
+
 ### 🔥 화제(매체 7곳) [startrip] 뉴진스 내년 상반기 컴백…혜인·해린 2인 참여
 - 매체 1곳 · 연합뉴스  ← 여러 곳이 썼다
   - 연합뉴스: (서울=연합뉴스) 이태수 기자 = 걸그룹 뉴진스가 내년 상반기 새 앨범을 내고 컴백한다.
@@ -670,7 +677,6 @@
 
 ### 🔥 화제(매체 6곳) [startrip] 뉴진스, 해린·혜인 ‘2진스’로 새 앨범···민지는 연기·하니 솔로 활동
 - 매체 1곳 · 경향신문
-- 사진(자유 이용, 민지): `![민지 · 사진 OLensglobal · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/d/d7/Minji_Olens_2024_FW_2.jpg)`
   - 경향신문: 걸그룹 뉴진스가 내년 상반기 새 앨범을 내고 해린·혜인 2인조로 복귀한다. 이어 "하니는 솔로 아티스트로서 음악 활동을 이어간다"며 "하니는 여러 자작곡을 선보여 왔으며, 앞으로도 자신의 생각과 취향을 오롯이 담은 음악을 발표할 수 있도록 준비 중"이라고 밝혔다.
     https://www.khan.co.kr/article/202612081419001
 
@@ -688,11 +694,6 @@
   - 재경일보: 넷플릭스 예능 ‘흑백요리사: 요리 계급 전쟁’ 시즌3가 2027년 1월 5일 공개된다. 이번 시즌에는 셰프 개인이 아닌 식당을 중심으로 팀을 꾸려 맞붙는 새로운 대결 방식이 도입된다.
     https://news.jkn.co.kr/post/1150695
 
-### 🔥 화제(매체 5곳) [music] 방탄소년단, '팬앤스타' 그룹랭킹 83주 연속 1위…빌보드 재팬 연간 차트 정상
-- 매체 1곳 · 더팩트
-  - 더팩트: 팬앤스타 12월 첫째 주 그룹랭킹 투표서 255만 7644표 득표그룹 방탄소년단이 지난 7일 팬앤스타 그룹랭킹에서 83주 연속 1위를 달성했다. /방탄소년단 공식 X[더팩트 | 손해리 ..
-    https://news.tf.co.kr/stars/read/starwars/2398037.htm
-
 ---
 거리 120건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
@@ -704,15 +705,27 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## EXO-KASE 엑소-카이세훈 'Waking Up The City' MV
-- 채널 SMTOWN · 조회수 10,169,604회 · 7일 전
+- 채널 SMTOWN · 조회수 10,169,797회 · 7일 전
 - `@youtube wWvcqdz_jgE` · https://www.youtube.com/watch?v=wWvcqdz_jgE
 
+## ILLIT (아일릿) - You’re Under Arrest (체포하겠어) | Show! MusicCore | MBC261205방송
+- 채널 MBCkpop · 조회수 1,736,268회 · 3일 전
+- `@youtube Kjw8Mggqyoc` · https://www.youtube.com/watch?v=Kjw8Mggqyoc
+
+## 체포하겠어 - 아일릿(ILLIT) [뮤직뱅크/Music Bank] | KBS 261204 방송
+- 채널 KBS Kpop · 조회수 450,439회 · 4일 전
+- `@youtube wnP27wBrSs8` · https://www.youtube.com/watch?v=wnP27wBrSs8
+
 ## [69회 선공개] 카이, ‘EXO 마지막 멤버’ 유재석 향해 날리는 끊임없는 구애↗
-- 채널 SBS Entertainment · 조회수 337,861회 · 1일 전
+- 채널 SBS Entertainment · 조회수 339,778회 · 1일 전
 - `@youtube _RIecqOXlLo` · https://www.youtube.com/watch?v=_RIecqOXlLo
 
+## (ENG)[MusicBank Interview Cam] 엔하이픈&아일릿 (ENHYPEN & ILLIT Interview) l @MusicBank KBS 261204
+- 채널 KBS Kpop · 조회수 244,158회 · 3일 전
+- `@youtube O6vlweKsl6U` · https://www.youtube.com/watch?v=O6vlweKsl6U
+
 ## Waking Up The City - EXO-KASE [뮤직뱅크/Music Bank] | KBS 261204 방송
-- 채널 KBS Kpop · 조회수 226,460회 · 4일 전
+- 채널 KBS Kpop · 조회수 226,500회 · 4일 전
 - `@youtube DGUa7Z_6DkE` · https://www.youtube.com/watch?v=DGUa7Z_6DkE
 
 ## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
@@ -720,48 +733,36 @@
 - `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
 
 ## [가족관계증명서 94회 예고] ＂얼마나 잘 살고 있는지＂, MBC 261204 방송
-- 채널 MBCdrama · 조회수 209,088회 · 6일 전
+- 채널 MBCdrama · 조회수 209,120회 · 6일 전
 - `@youtube -I8Tta3btDQ` · https://www.youtube.com/watch?v=-I8Tta3btDQ
 
 ## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 197,224회 · 2일 전
+- 채널 KBS Drama · 조회수 197,247회 · 2일 전
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
 
 ## [스페셜 예고] "사기 전과 2범을 누가 믿어주겠어요?" 새롭게 시작하는 그날의 진실 #두번째시그널
-- 채널 tvN DRAMA · 조회수 187,448회 · 5일 전
+- 채널 tvN DRAMA · 조회수 187,458회 · 5일 전
 - `@youtube dgXIaTwbvXg` · https://www.youtube.com/watch?v=dgXIaTwbvXg
 
 ## Na Yoon Kwon&KYUNGMIN (TWS) - Expectation｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 182,178회 · 5일 전
+- 채널 1theK Live - 원더케이 라이브 · 조회수 182,270회 · 5일 전
 - `@youtube sjtcd5u2prg` · https://www.youtube.com/watch?v=sjtcd5u2prg
 
 ## [MV] One Half(이분의일) _ DDAOMDDAOM(따옴따옴)
-- 채널 1theK (원더케이) · 조회수 168,406회 · 7일 전
+- 채널 1theK (원더케이) · 조회수 168,414회 · 7일 전
 - `@youtube qSufWayh8dQ` · https://www.youtube.com/watch?v=qSufWayh8dQ
 
-## [70화 예고] 각별한 사이거든요, 사적으로 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 159,381회 · 7일 전
-- `@youtube 7kmowznm0R8` · https://www.youtube.com/watch?v=7kmowznm0R8
-
 ## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 132,456회 · 2일 전
+- 채널 KBS Drama · 조회수 132,472회 · 2일 전
 - `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
 
 ## [73화 예고] 정말 고은설이 속아 줄까? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 113,348회 · 4일 전
+- 채널 KBS Drama · 조회수 113,357회 · 4일 전
 - `@youtube NS6bRdbI_Do` · https://www.youtube.com/watch?v=NS6bRdbI_Do
 
 ## EXO-KASE (엑소-카이세훈) - Waking Up The City | Show! MusicCore | MBC261205방송
-- 채널 MBCkpop · 조회수 98,407회 · 3일 전
+- 채널 MBCkpop · 조회수 98,437회 · 3일 전
 - `@youtube _5mAuqXM_Pw` · https://www.youtube.com/watch?v=_5mAuqXM_Pw
-
-## [레전드 SONG] 유재석의 험난한 엑소 플래닛 적응기ㅋㅋ 무한도전X엑소 댄싱킹 특집 MBC160917방송
-- 채널 MBCentertainment · 조회수 94,037회 · 2일 전
-- `@youtube rsp8J9ZR9vs` · https://www.youtube.com/watch?v=rsp8J9ZR9vs
-
-## [MV] KIM JONGHYEON(김종현) _ Happiness Score(행복지수)
-- 채널 1theK (원더케이) · 조회수 90,288회 · 4일 전
-- `@youtube 6hDHIKm0FQE` · https://www.youtube.com/watch?v=6hDHIKm0FQE
 
 
 

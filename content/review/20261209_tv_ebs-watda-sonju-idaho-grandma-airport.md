@@ -8,12 +8,14 @@ kind: 해설
 title: EBS '왔다! 내 손주', 캐리어 다섯 개 들고 美 아이다호 간 K-할매
 source_name: ''
 source_url: ''
-summary: EBS1 '왔다! 내 손주'가 10일 밤 9시 55분 방송된다. 전직 아나운서 박경혜 씨가 2년 만에 아이다호의 두 손주를 만난다. 가족들은 첩보 요원 차림으로 보이시 공항에 마중 나간다.
+summary: EBS1 '왔다! 내 손주'가 10일 밤 9시 55분 방송된다. 전직 아나운서 박경혜 씨가 2년 만에 아이다호의 두 손주를 만난다.
+  가족들은 첩보 요원 차림으로 보이시 공항에 마중 나간다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005711185
-status: approved
+status: published
+published_id: c-d95a86b4c433bf9b1fe4f80aac23db44df982cf2
+published_on: '2026-12-09'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 왔다! 내 손주 | 회차 · 은밀하게 요란하게! K-할매 마중 대작전
 > 방송 · 2026년 12월 10일(목) 밤 9시 55분

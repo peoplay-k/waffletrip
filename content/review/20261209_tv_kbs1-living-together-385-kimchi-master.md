@@ -8,12 +8,14 @@ kind: 해설
 title: KBS1 '황신혜의 같이 삽시다' 385회, 김치 명인 박미희의 '조기 김치' 김장 수업
 source_name: ''
 source_url: ''
-summary: KBS1 '황신혜의 같이 삽시다' 385회가 9일 저녁 7시 40분 방송된다. 연 매출 500억 원 김치 기업을 일군 박미희 명인이 싱글즈의 김장을 돕는다. 생조기를 통째로 넣는 '조기 김치' 비법을 공개한다.
+summary: KBS1 '황신혜의 같이 삽시다' 385회가 9일 저녁 7시 40분 방송된다. 연 매출 500억 원 김치 기업을 일군 박미희 명인이
+  싱글즈의 김장을 돕는다. 생조기를 통째로 넣는 '조기 김치' 비법을 공개한다.
 sources:
 - https://program.kbs.co.kr/1tv/enter/livetogether
-status: approved
+status: published
+published_id: c-d24f90cb985816b888174de6b0fc418e1ea67b4b
+published_on: '2026-12-09'
 ---
-
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 황신혜의 같이 삽시다 | 회차 · 385회
 > 방송 · 2026년 12월 9일(수) 저녁 7시 40분

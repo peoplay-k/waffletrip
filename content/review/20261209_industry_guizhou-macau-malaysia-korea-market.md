@@ -7,7 +7,8 @@ kind: 해설
 title: 中 구이저우, 200억 원 보조금 걸고 한국 관광객 유치…마카오·말레이시아도 공략
 source_name: ''
 source_url: ''
-summary: 중국 구이저우성이 약 200억 원 규모 관광 보조금을 내걸었다. 마카오정부관광청은 하나투어와 '3박 4일 마라톤 여행상품'을 내놨다. 말레이시아관광청은 '방문의 해'를 2027년 12월까지 늘렸다.
+summary: 중국 구이저우성이 약 200억 원 규모 관광 보조금을 내걸었다. 마카오정부관광청은 하나투어와 '3박 4일 마라톤 여행상품'을 내놨다.
+  말레이시아관광청은 '방문의 해'를 2027년 12월까지 늘렸다.
 sources:
 - http://www.travelnbike.com/news/articleView.html?idxno=92926
 - https://www.beyondpost.co.kr/view.php?ud=2026120814183158346a9e4dd7f_30
@@ -16,9 +17,10 @@ sources:
 - https://www.newstap.co.kr/news/articleView.html?idxno=339201
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72949
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500877
-status: approved
+status: published
+published_id: c-cb059a8afbd4774d296fecb644938beca4cc169c
+published_on: '2026-12-09'
 ---
-
 해외 관광지들이 연말 한국 여행시장 공략에 속도를 낸다.
 중국 구이저우성은 보조금을, 마카오는 스포츠 여행상품을 내걸었다.
 말레이시아는 국가 관광 캠페인 기간을 늘렸다.
