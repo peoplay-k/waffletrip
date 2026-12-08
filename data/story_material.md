@@ -5,6 +5,11 @@
 
 ## 괌
 
+### '문화·공연 관광'으로 외연 넓힌 괌…FIDAF 인증 댄스 축제 개최
+- 매체 1곳 · 열린뉴스통신
+  - 열린뉴스통신: (서울=열린뉴스통신) 박소연 기자 = 해양 휴양 중심의 여행지에서 문화예술 콘텐츠를 결합한 체류형 관광지로 보폭을 넓히려는 시도가 이어지고 있다.
+    http://www.onews.tv/news/articleView.html?idxno=293469
+
 ### [여행면 톱] 다시 뜨는 괌…‘비치클럽’에서 어른들의 밤이 열린다 [트래블ON]
 - 매체 1곳 · 헤럴드경제
   - 헤럴드경제: [헤럴드경제(괌)=김명상 기자] 인천공항을 이륙한 비행기가 4시간 30분 만에 괌 국제공항에 닿았다. 입국장을 빠져나오자 후끈한 서태평양의 바닷바람이 뺨을 스친다.
@@ -125,12 +130,12 @@
   - ㅍㅍㅅㅅ PPSS: 국토교통부가 제주 탑동 일대에 창업과 기업 지원, 문화·관광 기능이 결합된 복합거점 조성을 본격화한다. 국토교통부는 7일, 제40차 도시재생특별위원회 심의에서 제주
     https://www.ppss.kr/news/articleView.html?idxno=325221
 
-### 서귀포 섭지코지, 제주 유네스코 세계지질공원 대표명소 추가 지정
-- 매체 2곳 · 경향신문 · 파이낸셜뉴스  ← 여러 곳이 썼다
-  - 경향신문: 제주 서귀포시 성산읍의 해안 절경인 섭지코지가 제주도 유네스코 세계지질공원 대표명소로 추가 지정·고시됐다. 제주도는 서귀포시 성산읍 신양리 섭지코지 일원의 육상과 해양 1.01㎢를 세계지질공원 대표명소로 고시했다고 3일 밝혔다.
-    https://www.khan.co.kr/article/202612031233001
-  - 파이낸셜뉴스: 제주 동부 해안의 대표 관광지인 섭지코지가 주민 주도로 제주도 유네스코 세계지질공원 대표명소에 이름을 올렸다.
-    https://www.fnnews.com/news/202612061041154067
+### [오늘 날씨] 남부·제주 돌풍 동반 60mm 비…강원·경북 동해안 80mm, 전국 강풍 예상
+- 매체 2곳 · ㅍㅍㅅㅅ PPSS · 문화뉴스  ← 여러 곳이 썼다
+  - 문화뉴스: (더쎈뉴스 / The CEN News 이수현 기자) 오늘(7일) 전국에 비가 내리겠으며, 남부지방과 제주도에는 돌풍과 함께 시간당 10~20mm의 강한 비가 내릴 것으로 나타났다. 오후에 전라권과 경상권, 제주도에는 천둥·번개가 치고, 제주도에는 우박이 떨어지는 곳도 예상된다.
+    https://www.mhns.co.kr/news/articleView.html?idxno=771807
+  - ㅍㅍㅅㅅ PPSS: (PPSS 박은숙 기자) 내일(7일)은 전국에 비가 내릴 전망이며, 남부지방과 제주도를 중심으로 돌풍과 함께 천둥·번개가 치고, 전라권·경상권·제주도에는 강한 비
+    https://www.ppss.kr/news/articleView.html?idxno=325100
 
 ## 일본
 
@@ -340,8 +345,8 @@
     http://www.nbnnews.co.kr/news/articleView.html?idxno=1076041
   - 연합뉴스: (서울=연합뉴스) 김윤구 기자 = 에어프레미아는 지난 6일 인천∼닝보 노선에 신규 취항하며 첫 중국 본토 정기노선 운항을 시작했다고 8일 밝혔다. ..
     https://www.yna.co.kr/view/AKR20261208040300003
-  - 세계일보: 에어프레미아는 인천~닝보 노선에 신규 취항했다고 8일 밝혔다. 에어프레미아는 6일 인천국제공항 제1터미널에서 인천~닝보 노선 취항식을 열고 첫 운항을 시작했다.
-    https://www.segye.com/newsView/20261208505215?OutUrl=google
+  - 세계일보: 
+    https://news.google.com/rss/articles/CBMia0FVX3lxTE9MRjhfaFdWZ3ZmOW9iZTZybmxReWE4c1ZGV3VTejZjM3E4YXV3MjhYQnpMX0ZzV2RpMjhhdVhPNVd0RVpCd0U5VUYxSnhjQzRhc3U5aW92NmhoakNTSFpLNmNITEZWNUVTXzc40gFUQVVfeXFMTU02ZV9LYUU5NkdGYXF1S2p5aE9lMVJSZjJkd09hMmdKYklrNFQxSmo1dXlRV0ZlV2FJbmJ6bmMyaHo2U2VMcG9GNHlZRVA1QzlkSG0w?oc=5
 
 ### 경기국제공항, 정부 7차 공항계획 '검토 과제' 첫 명시
 - 매체 3곳 · 노컷뉴스 · 뉴시스 · 연합뉴스  ← 여러 곳이 썼다
@@ -358,8 +363,8 @@
     https://www.yna.co.kr/view/AKR20261207100200003
   - ㅍㅍㅅㅅ PPSS: (PPSS 신효은 인턴기자) 정부가 인천국제공항의 장래 항공 수요 증가에 대비해 제5활주로와 제3여객터미널을 건설하는 5단계 확장사업의 추진 시기를 검토한다. 국토
     https://www.ppss.kr/news/articleView.html?idxno=325269
-  - 대한경제: 인천공항 제2여객터미널 전경[대한경제=이재현 기자]정부가 2026년부터 2030년까지 5년간 공항 개발에 총 16조4000억원을 투입하는 중장기 계획을 내놨다. 인천공항 제5활주로와 제3여객터미널을 건설하는 5단계 확장사업 추진 시기를 검토하고, 청주공항의 민간 전용 ...
-    https://m.dnews.co.kr/m_home/view.jsp?idxno=202612071439586390274
+  - 대한경제: 
+    https://news.google.com/rss/articles/CBMic0FVX3lxTFAwNG5xdkpCR0JwdDBodFdWQmt4c1ViTVctV2xaX2VxYldhSVZSNGdHNVV4UHl6dkpvLTUtdENTMGtaR05ta1N3WXBSeldsSmtZMExtbEVkTW1CSXZ6clVZOFhXSlNMZndKVVFnS3pteUc5d00?oc=5
 
 ### APEC 효과 이어가는 경북… 외국인 관광객 466만 명 찾아
 - 매체 3곳 · 세계일보 · 연합뉴스 · 한국일보  ← 여러 곳이 썼다
@@ -595,6 +600,15 @@
   - 대구일보: 대구오페라하우스가 2026년 마지막 공연으로 ‘송년 갈라 콘서트’를 오는 18일 오후 7시 30분 대구오페[라하우스 로비에서 개최한다. 한 해동안 오페라를 사랑하고 응원해 준 관객들을 위해 마련한 연말 선물 무대이다.
     https://www.idaegu.com/news/articleView.html?idxno=667554
 
+### [stage] 대전예술의전당, 11~12일 발레 ‘호두까기인형’ 공연
+- 매체 3곳 · 뉴스밴드 - 가치를 만드는 뉴스 · 연합뉴스 · 타임뉴스
+  - 타임뉴스: 
+    https://www.timenews.co.kr/article/1783334
+  - 뉴스밴드 - 가치를 만드는 뉴스: [대전 뉴스밴드 = 이준희 기자]대전예술의전당(관장 이영신)이 크리스마스 시즌을 맞아 오는 12월 11일부터 12일까지 유니버설발레단 [호두까기인형]을 아트홀 무대에 올린다. 남녀노소 누구나 즐길 수 있는 대표적인 고전발레 작품으로, 어린이에게는 동화 속 꿈같은 세계를, 어른에게는 어린
+    http://www.newsband.kr/news/articleView.html?idxno=581004
+  - 연합뉴스: (대전=연합뉴스) 대전예술의전당은 오는 11일부터 이틀간 유니버설발레단의 호두까기인형을 무대에 올린다고 8일 밝혔다.
+    https://www.yna.co.kr/view/AKR20261208082600063
+
 ### [stage] 인천시립극단 ‘서푼짜리 오페라’ 관객 만족도 96%
 - 매체 2곳 · 인천게릴라뉴스 · 일간경기
   - 일간경기: [일간경기=이복수 기자] 인천시립극단의 제99회 정기공연 음악극 ‘서푼짜리 오페라’가 객석 점유율 88%, 관객 만족도 긍정 평가 96%를 기록했다. 1948년 서울을 배경으로 재해석한 브레히트의 작품은 한국적 풍자와 해학, 배우들의 연기와 라이브 연주를 통해 인간의 욕망과 사회적 모순
@@ -609,38 +623,29 @@
   - 이트레블뉴스: [이트레블뉴스=이소정 기자] 전북 남원의 대표 문화예술 공간인 남원시립김병종미술관이 새단장을 마치고 오는 12월 10일 다시 관람객을 맞이한다. 남원
     http://www.momonews.com/82247
 
-### [stage] 대전예술의전당, 11~12일 발레 ‘호두까기인형’ 공연
-- 매체 2곳 · 뉴스밴드 - 가치를 만드는 뉴스 · 타임뉴스
-  - 타임뉴스: 
-    https://www.timenews.co.kr/article/1783334
-  - 뉴스밴드 - 가치를 만드는 뉴스: [대전 뉴스밴드 = 이준희 기자]대전예술의전당(관장 이영신)이 크리스마스 시즌을 맞아 오는 12월 11일부터 12일까지 유니버설발레단 [호두까기인형]을 아트홀 무대에 올린다. 남녀노소 누구나 즐길 수 있는 대표적인 고전발레 작품으로, 어린이에게는 동화 속 꿈같은 세계를, 어른에게는 어린
-    http://www.newsband.kr/news/articleView.html?idxno=581004
-
-### [stage] 세종시립청소년교향악단, 12일 정기연주회 개최…전석 무료
-- 매체 3곳 · 내외일보 · 뉴스홈(newshome) · 특급뉴스
-  - 특급뉴스: 세종시립청소년교향악단(단장 조상호)이 오는 12일 오후 5시 세종예술의전당에서 ‘제8회 정기연주회 윈터 하모니, 온(ON:溫)’을 개최한다. 이번 연주회는 ‘세종의 차세대 예술인이 만드는 따뜻한 하모니’를 주제로, 세종시립청소년교향악단과 지역 청소년 예술인, 어린이합창단이 함께하는 특별
-    https://www.expressnews.co.kr/news/articleView.html?idxno=333764
-  - 내외일보: [내외일보] 김주환 기자 = 세종 지역 청소년 예술인들이 클래식과 합창, 영화음악을 아우르는 겨울 무대로 시민들과 만난다. 세종시립청소년교향악단은 오는 12일 오후
-    https://www.naewoeilbo.com/news/articleView.html?idxno=2471946
-  - 뉴스홈(newshome): 세종시립청소년교향악단은 오는 12일 오후 5시 세종예술의전당에서 제8회 정기연주회 ‘윈터 하모니, 온(ON:溫)’을 개최한다. 이번 공연은 ‘세종의 차세대 예술인이 만드는 따뜻한 하모니’를 주제로 청소년 연주자와 지역 예술인, 어린이합창단이 함께 무대를 꾸며 세대와 장르를 아우르는 음악
-    https://www.news-home.co.kr/news/articleView.html?idxno=81570
+### [stage] 울산 남구교향악단 정기연주회 '호두까기 인형' 15일 개최
+- 매체 1곳 · 뉴시스
+  - 뉴시스: [울산=뉴시스] 안정섭 기자 = 울산시 남구는 연말을 맞아 오는 15일 오후 7시 30분 울산문화예술회관 대공연장에서 남구 구립교향악단 제112회 정기연주회 '호두까기 인형'을 선보인다고 8일 밝혔다. 이번 연주회는 남구 구립교향악단의 웅장하고 섬세한 연주와 라엘발레컴퍼니의 다채로운 발
+    https://www.newsis.com/view/NISX20261208_0003900094
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 32개 확인, 사진 줄 2개)
+(자유 이용 사진: 이름 후보 34개 확인, 사진 줄 2개)
 
 ### 🔥 화제(매체 33곳) [music] BTS ‘재팬 연간차트 핫 앨범’ 1위, 2026 日 열도 삼켰다
 - 매체 1곳 · 부산일보
   - 부산일보: 지난 8월 미국 뉴저지주 메트라이프 스타디움에서 열린 BTS 아리랑 월드투어 콘서트에서 BTS가 공연하고 있다. 연합뉴스 그룹 방탄.
     https://www.busan.com/view/busan/view.php?code=2026120717455410862
 
-### 🔥 화제(매체 20곳) [movie] 영화 ’폭설’ 3주 연속 박스오피스 1위…’어벤져스: 둠스데이’ 예매율 독주
-- 매체 2곳 · 머니투데이 · 연합뉴스TV  ← 여러 곳이 썼다
+### 🔥 화제(매체 21곳) [movie] 영화 ’폭설’ 3주 연속 박스오피스 1위…’어벤져스: 둠스데이’ 예매율 독주
+- 매체 3곳 · 맥스무비닷컴 · 머니투데이 · 연합뉴스TV  ← 여러 곳이 썼다
   - 연합뉴스TV: 김윤석·구교환 주연의 스릴러 영화 ’폭설’이 3주 연속 주말 박스오피스 1위에 올랐습니다. 오늘 영화관입장권 통합전산망에 따르면 ’폭설’은 지난 주말 사흘간 15만 8천여 명의 관객을 모아 누적 관객 수 108만 5천여 명을 기록했습니다.
     https://www.yonhapnewstv.co.kr/news/AKR20261207122337lMh
   - 머니투데이: 8일 영화관입장권 통합전산망에 따르면 영화 '폭설'이 지난 7일 하루 동안 2만7578명의 관객을 동원, 일별 박스오피스 1위에 올랐다. 지난 5일 누적 관객 수 100만명을 돌파했다.
     https://www.mt.co.kr/entertainment/2026/12/08/2026120808017274956
+  - 맥스무비닷컴: 영화 '어벤져스: 둠스데이'가 예매 관객 66만여 명을 동원했다. 8일 영진위 영화관입장권 통합전산망 집계를 보면 이날 오전 10시 50분 기준 '어벤져스: 둠스데
+    https://www.maxmovie.com/news/articleView.html?idxno=503347
 
-### 🔥 화제(매체 18곳) [movie] ‘폭설’ 111만 관객 돌파하며 다시 1위…‘극장판 짱구는 못말려’ 2위 [12월 7일 영화 박스오피스]
+### 🔥 화제(매체 19곳) [movie] ‘폭설’ 111만 관객 돌파하며 다시 1위…‘극장판 짱구는 못말려’ 2위 [12월 7일 영화 박스오피스]
 - 매체 1곳 · ER 이코노믹리뷰
   - ER 이코노믹리뷰: ‘폭설’이 12월 7일 하루 2만7578명을 동원하며 하루 만에 박스오피스 1위 자리를 되찾았다. 누적 관객수는 111만3117명이다.
     https://www.econovill.com/news/articleView.html?idxno=759951
@@ -664,11 +669,6 @@
   - 국제뉴스: MBC 대표 음악 예능 프로그램 '복면가왕'이 기존 가왕 방어전 방식을 벗어나 18명의 복면 가수가 최후의 1인을 가리는 생존 경쟁 체제로 전면 개편해 시청자 곁으로 돌아온다. 6일 저녁 6시 첫 방송되는 MBC '복면가왕 : 황금마스크'는 지난 1월 4일 '더 파이널 마스크'를 끝으로
     https://www.gukjenews.com/news/articleView.html?idxno=3773715
 
-### 🔥 화제(매체 6곳) [music] 방탄소년단, '팬앤스타' 그룹랭킹 83주 연속 1위…빌보드 재팬 연간 차트 정상
-- 매체 1곳 · 더팩트
-  - 더팩트: 팬앤스타 12월 첫째 주 그룹랭킹 투표서 255만 7644표 득표그룹 방탄소년단이 지난 7일 팬앤스타 그룹랭킹에서 83주 연속 1위를 달성했다. /방탄소년단 공식 X[더팩트 | 손해리 ..
-    https://news.tf.co.kr/stars/read/starwars/2398037.htm
-
 ### 🔥 화제(매체 6곳) [movie] [포토] 크리스 에반스 ’11년만 내한’
 - 매체 3곳 · MHN스포츠 · iMBC 연예 · mhnse.com  ← 여러 곳이 썼다
   - mhnse.com: 
@@ -680,28 +680,31 @@
   - iMBC 연예: '어벤져스'의 두 주역이 한국을 찾았다. 12월 7일 오전 서울 영등포구 여의도동 콘래드 서울 호텔에서 영화 '어벤져스: 둠스데이' 내한 기자간담회가 열렸다.
     https://enews.imbc.com/News/RetrieveNewsInfo/527375
 
+### 🔥 화제(매체 5곳) [music] 방탄소년단, '팬앤스타' 그룹랭킹 83주 연속 1위…빌보드 재팬 연간 차트 정상
+- 매체 1곳 · 더팩트
+  - 더팩트: 팬앤스타 12월 첫째 주 그룹랭킹 투표서 255만 7644표 득표그룹 방탄소년단이 지난 7일 팬앤스타 그룹랭킹에서 83주 연속 1위를 달성했다. /방탄소년단 공식 X[더팩트 | 손해리 ..
+    https://news.tf.co.kr/stars/read/starwars/2398037.htm
+
 ### 🔥 화제(매체 5곳) [startrip] 조성진·아르헤리치·정명훈…크레디아, 2027년 공연 라인업 발표
 - 매체 1곳 · 한국경제
 - 사진(자유 이용, 정명훈): `![정명훈 · 사진 acrofan.com · CC BY-SA 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/1/16/Jung_Myung-Hoon_%28comedian%29_from_acrofan.jpg)`
   - 한국경제: 조성진·아르헤리치·정명훈…크레디아, 2027년 공연 라인업 발표, 조성진, 내년 7월 초 리사이틀 개최 아르헤리치는 1년 만에 다시 내한
     https://www.hankyung.com/article/202612073757i
 
-### 🔥 화제(매체 4곳) [movie] 金여사, 위안부 피해자 다룬 '여전히 찬란하게' 시사회 참석
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: (서울=연합뉴스) 임형섭 기자 = 이재명 대통령의 부인 김혜경 여사는 7일 오후 국회 의원회관에서 열린 일본군 '위안부' 피해자들을 다룬 영화 ...
-    https://www.yna.co.kr/view/AKR20261207163500001
+### 🔥 화제(매체 4곳) [startrip] 한효주·공명, 13년 전 첫사랑 재회…'너의 그라운드' 1차 티저 공개
+- 매체 2곳 · iMBC 연예 · 한국사회복지저널  ← 여러 곳이 썼다
+  - iMBC 연예: 13년 전 첫사랑으로 인연을 맺었던 한효주와 공명이 야구 그라운드에서 다시 만난다. 서로 다른 시간을 지나온 두 사람이 멈춰버린 꿈과 사랑을 어떻게 다시 이어갈지 관심이 쏠린다.
+    https://enews.imbc.com/News/RetrieveNewsInfo/526850
+  - 한국사회복지저널: MBC 새 금토드라마 ‘너의 그라운드’가 메인 포스터를 공개했습니다. 포스터에는 야구 경기를 응원하는 관중들 사이에서 서로를 바라보는 한효주와 공명의 모습이 담겼습니다.
+    http://www.ksw-news.com/news/articleView.html?idxno=3073787
 
-### 🔥 화제(매체 4곳) [startrip] 나나와단시 'AAA 2026 수상, 너무 좋아요'[★포토]
-- 매체 1곳 · 스타뉴스  ← 여러 곳이 썼다
-  - 스타뉴스: 일본 그룹 나니와단시가 5일 오후, 스타뉴스가 주최하고 AAA 조직위원회와 모티브(MOTIVE), 디쇼(D-SHOW)가 주관하는 '아시아 아티스트 어워즈 2026 (Asia Artist Awards 2026)'에서 AAA 베스트 아티스트상을 수상한 뒤 포즈를 취하고 있다.
-    https://www.starnewskorea.com/music/2026/12/06/2026120603275732008
-  - 스타뉴스: 그룹 엑스더너리이어로즈가 5일 오후, 스타뉴스가 주최하고 AAA 조직위원회와 모티브(MOTIVE), 디쇼(D-SOW)가 주관하는 '아시아 아티스트 어워즈 2026 (Asia Artist Awards 2026)'에서 베스트밴드상을 받고 소감을 말하고 있다.
-    https://www.starnewskorea.com/music/2026/12/05/2026120519120999068
-  - 스타뉴스: 하나은행 K리그 2026 대상 시상식이 7일 서울 광진구 그랜드 워커힐 서울 비스타홀에서 열렸다. FC 서울 김기동 감독이 K리그1 감독상 수상 후 기념촬영을 하고 있다.
-    https://www.starnewskorea.com/sports/2026/12/07/2026120716380456774
+### 🔥 화제(매체 4곳) [startrip] 넷플릭스 '흑백요리사' 시즌3, 내년 1월 5일 공개
+- 매체 1곳 · 연합뉴스
+  - 연합뉴스: (서울=연합뉴스) 장진리 기자 = 넷플릭스 '흑백요리사: 요리 계급 전쟁'이 세 번째 시즌으로 돌아온다.
+    https://www.yna.co.kr/view/AKR20261208070900005
 
 ---
-거리 116건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 117건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -711,79 +714,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## EXO-KASE 엑소-카이세훈 'Waking Up The City' MV
-- 채널 SMTOWN · 조회수 10,100,618회 · 6일 전
+- 채널 SMTOWN · 조회수 10,101,552회 · 6일 전
 - `@youtube wWvcqdz_jgE` · https://www.youtube.com/watch?v=wWvcqdz_jgE
-  EXO-KASE's 1st mini album "Waking Up The City" is out! Listen and download on your favorite platform: https://EXO-KASE.lnk.to/WakingUpTheCity [Tracklist] 01 Waking Up The City 02 Up & Gone 03 Cream 04 1 of them ones 05 Dirty On Me 06 Everybody Move 07 Wonder EXO-KASE Official https://www.youtube.com/weareoneEXO https://www.instagram.com/weareone.exo https://twitter.com/weareoneEXO https://www.tiktok.com/@weareone.exo_official https://www.facebook.com/weareoneEXO EXO-L Official https://weverse.io
 
 ## TAEYEON 태연 'Unspecial' MV
-- 채널 SMTOWN · 조회수 2,579,571회 · 7일 전
+- 채널 SMTOWN · 조회수 2,581,438회 · 7일 전
 - `@youtube facbcD1b2B4` · https://www.youtube.com/watch?v=facbcD1b2B4
-  TAEYEON's 4th album "Unspecial" is out! Listen and download on your favorite platform: https://TAEYEON.lnk.to/Unspecial [Tracklist] 01 Unspecial 02 In My Head 03 No Rules 04 Only Lover 05 Floating 06 Taxi 07 WDYLM 08 Toothache 09 Cheers 10 Hear Me Out 11 Parachute 12 Nobody’s Baby TAEYEON Official https://www.youtube.com/taeyeonofficial https://www.instagram.com/taeyeon.smofficial/ https://twitter.com/TAEYEONsmtown https://www.facebook.com/TAEYEON.smofficial/ S♡NE Official https://weverse.io/gir
-
-## PLAVE X RIIZE 'Lowkey' MV
-- 채널 SMTOWN · 조회수 2,482,562회 · 7일 전
-- `@youtube e5CWgZVzsvQ` · https://www.youtube.com/watch?v=e5CWgZVzsvQ
-  PLAVE, RIIZE's collaboration single "Lowkey" is out! Listen and download on your favorite platform: https://PLAVERIIZE.lnk.to/Lowkey PLAVE(플레이브) Official https://www.youtube.com/@plave_official https://plave.global/ https://link.weverse.io/plave_yt https://x.com/plave_official https://www.instagram.com/plave_official https://www.tiktok.com/@plave_official https://cafe.daum.net/plave RIIZE Official https://youtube.com/@RIIZE_official https://www.riizeofficial.com https://www.instagram.com/riize_o
-
-## [#유퀴즈온더블럭] 13년 만의 〈연애의 조건〉 역주행 신화✨ 해체 후에도 놓지 않았던 꿈을 향한 베스티의 진심💗
-- 채널 tvN D ENT · 조회수 1,728,966회 · 4일 전
-- `@youtube PXvE0DKRTD4` · https://www.youtube.com/watch?v=PXvE0DKRTD4
-  티빙에서 스트리밍 : https://tving.onelink.me/xHqC/9zc1k980 #유퀴즈온더블럭 #유퀴즈 #유재석 매주 수요일 저녁 8시 45분 tvN에서! we’re :DIGGLE family #티빙에서스트리밍
 
 ## [종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널
-- 채널 tvN DRAMA · 조회수 958,728회 · 7일 전
+- 채널 tvN DRAMA · 조회수 959,034회 · 7일 전
 - `@youtube 4BoKOq43TD0` · https://www.youtube.com/watch?v=4BoKOq43TD0
-  티빙에서 스트리밍 : https://tving.onelink.me/xHqC/ii9qteps "무전은 다시 시작될 거예요" 시그널, 그 두 번째 이야기 tvN 〈두번째 시그널〉 12/7 [월] 밤 10시 첫 방송 #tvN #두번째시그널 #SignalPart2 #즐거움엔20tvN #스트리밍은TVING #티빙에서스트리밍
 
 ## [MV] TNAGR (티네이저) _ Ballin'
-- 채널 1theK (원더케이) · 조회수 224,037회 · 5일 전
+- 채널 1theK (원더케이) · 조회수 224,792회 · 5일 전
 - `@youtube HPJVkdS5Svs` · https://www.youtube.com/watch?v=HPJVkdS5Svs
-  [MV] TNAGR (티네이저) _ Ballin' K-POP Wonderland, 1theK K-POP의 모든 즐거움을 1theK(원더케이)에서 만나보세요! :) Welcome to the official YouTube channel of K-POP Wonderland, 1theK "1theK Live" Subscribe 👉 https://www.youtube.com/@1theKLive [Notice] 1theK YouTube is also an official channel for the MV, and music shows will count the views from this channel too. [공지] 1theK YouTube는 MV를 유통하는 공식 채널로, 1theK에 업로드된 MV 조회수 또한 음악방송 순위에 반영됩니다. #NEWRELEASE#MV#1theK#원더케이 🗸Check out 1theK’s official channels! https://www.youtube.
 
 ## [가족관계증명서 94회 예고] ＂얼마나 잘 살고 있는지＂, MBC 261204 방송
-- 채널 MBCdrama · 조회수 208,073회 · 5일 전
+- 채널 MBCdrama · 조회수 208,057회 · 5일 전
 - `@youtube -I8Tta3btDQ` · https://www.youtube.com/watch?v=-I8Tta3btDQ
-  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
 
 ## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
 - 채널 KBS Drama · 조회수 207,572회 · 2일 전
 - `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
-  한결(윤하빈)이 집을 떠난 뒤 규림(안희연)은 애써 아무렇지 않은 척 일상을 이어가려 하고, 무진(하석진)은 그런 규림이 걱정돼 곁을 지킨다. 하지만 한결에 대한 그리움을 떨쳐내지 못한 규림은 결국 현범(양대혁)과 해정(최우정)을 직접 찾아가는데... 한편, 학교로 돌아온 희나(정보민)는 규오(배윤규)와의 관계를 둘러싼 문제에 더 이상 피하지 않기로 마음먹는다. Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://www.kbs
 
 ## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 177,453회 · 1일 전
+- 채널 KBS Drama · 조회수 177,563회 · 1일 전
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
-  한결(윤하빈)의 목소리가 자꾸 들리는 듯해 힘겨워하던 규림(안희연)은 무너지지 않으려 애써 버티며 다시 일상으로 돌아가고, 한결을 되찾기 위한 준비에도 나선다. 규영(박유나)은 흥식(배정남)이 자꾸만 의식되고, 정우(민진웅)에게 고백 아닌 고백을 받은 서현(이주연) 역시 혼란스러운데... 한편, 한결에게 사과하려고 연락한 옥선(진경)은 한결로부터 묘한 얘기를 듣게 되는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https:/
 
 ## [스페셜 예고] "사기 전과 2범을 누가 믿어주겠어요?" 새롭게 시작하는 그날의 진실 #두번째시그널
-- 채널 tvN DRAMA · 조회수 175,512회 · 4일 전
+- 채널 tvN DRAMA · 조회수 175,676회 · 4일 전
 - `@youtube dgXIaTwbvXg` · https://www.youtube.com/watch?v=dgXIaTwbvXg
-  티빙에서 스트리밍 : https://tving.onelink.me/xHqC/ii9qteps "무전은 다시 시작될 거예요" 시그널, 그 두 번째 이야기 tvN 〈두번째 시그널〉 12/7 [월] 밤 10시 첫 방송 #tvN #두번째시그널 #SignalPart2 #즐거움엔20tvN #스트리밍은TVING #티빙에서스트리밍
 
 ## [69화 예고] 엄마가 너무 늦게 알았어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 174,295회 · 7일 전
+- 채널 KBS Drama · 조회수 174,256회 · 7일 전
 - `@youtube vgIiUqDtJ40` · https://www.youtube.com/watch?v=vgIiUqDtJ40
-  은설은 마침내 정선과 서로를 알아본 뒤 미란에게 선전포고를 하고, 미란은 국철을 청마에 끌어들여 맞불을 놓는다. 한편 은설이 건넨 사진 한 장에 정선의 오랜 기억이 깨어나는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [욕망의 덫] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/yokmang/pc/index.html ＃장서희 ＃전혜원 ＃욕망의덫 살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극 욕망의 덫, A Trap Called Desire 장서희, 전혜원, 설정환, 주새벽, 윤해영, 유태웅 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.
 
 ## [Teaser] Nam Gyu ri(남규리) _ First Snow Blues(첫눈이 뭐길래)
-- 채널 1theK (원더케이) · 조회수 168,447회 · 5일 전
+- 채널 1theK (원더케이) · 조회수 169,242회 · 5일 전
 - `@youtube I9uTMOJd3ew` · https://www.youtube.com/watch?v=I9uTMOJd3ew
-  [Teaser] Nam Gyu ri(남규리) _ First Snow Blues(첫눈이 뭐길래) Artist : Nam Gyu ri(남규리) Title : First Snow Blues(첫눈이 뭐길래) Release : 2026.12.09 🗸Check out 1theK’s official channels! https://www.youtube.com/@1theK https://www.youtube.com/@1theKOriginals https://www.youtube.com/@1theKLive https://www.instagram.com/1thek/ https://www.instagram.com/1thek_live/ https://www.tiktok.com/@1thek https://twitter.com/1theK
 
 ## [MV] One Half(이분의일) _ DDAOMDDAOM(따옴따옴)
-- 채널 1theK (원더케이) · 조회수 165,070회 · 6일 전
+- 채널 1theK (원더케이) · 조회수 165,118회 · 7일 전
 - `@youtube qSufWayh8dQ` · https://www.youtube.com/watch?v=qSufWayh8dQ
-  [MV] One Half(이분의일) _ DDAOMDDAOM(따옴따옴) K-POP Wonderland, 1theK K-POP의 모든 즐거움을 1theK(원더케이)에서 만나보세요! :) Welcome to the official YouTube channel of K-POP Wonderland, 1theK "1theK Live" Subscribe 👉 https://www.youtube.com/@1theKLive [Notice] 1theK YouTube is also an official channel for the MV, and music shows will count the views from this channel too. [공지] 1theK YouTube는 MV를 유통하는 공식 채널로, 1theK에 업로드된 MV 조회수 또한 음악방송 순위에 반영됩니다. #NEWRELEASE#MV#1theK#원더케이 🗸Check out 1theK’s official channels! https://w
 
 ## Na Yoon Kwon&KYUNGMIN (TWS) - Expectation｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 159,163회 · 4일 전
+- 채널 1theK Live - 원더케이 라이브 · 조회수 159,543회 · 4일 전
 - `@youtube sjtcd5u2prg` · https://www.youtube.com/watch?v=sjtcd5u2prg
-  나윤권&경민 (TWS) - 기대｜야외녹음실｜Beyond the Studio｜LIVE #나윤권#경민#기대#Expectation#야외녹음실#BeyondtheStudio #New1theKOriginal#1theK#1theK_Live#원더케이#원더케이오리지널#원더케이라이브 K-POP의 모든 즐거움이 여기에, 1theK(원더케이)의 라이브 콘텐츠를 만나보세요! K-POP Wonderland, 1theK All the joys of K-pop here! 1theK has a wide variety of Original Live Content ▶1theK YouTube https://www.youtube.com/1theK ▶1theK Originals YouTube https://www.youtube.com/1theKOriginals ▶1theK Live YouTube https://www.youtube.com/@1theKLive ▶1theK Instagram https://www.instagr
 
 ## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 120,285회 · 1일 전
+- 채널 KBS Drama · 조회수 120,333회 · 1일 전
 - `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
-  상대등 수품이 의문의 죽음을 당한다. 신라가 혼란에 빠진 가운데, 기력이 쇠한 선덕여왕은 춘추에게 왕위를 물려주려 하지만, 이를 거절한 춘추는 신라를 위해 왜나라로 향한다. 그러자 그의 빈자리를 노린 비담이 반란을 일으키는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [문무] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/munmu/ ＃이현욱 ＃장혁 ＃문무 600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마 문무, Sword & Silence 이현욱, 장혁, 김강우, 박성웅, 정웅인 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : ht
+
+## [가족관계증명서 93회 예고] ＂내가 인연 끊자고 했지＂, MBC 261202 방송
+- 채널 MBCdrama · 조회수 113,633회 · 6일 전
+- `@youtube ic3o8wvupHQ` · https://www.youtube.com/watch?v=ic3o8wvupHQ
+
+## [73화 예고] 정말 고은설이 속아 줄까? [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 107,199회 · 3일 전
+- `@youtube NS6bRdbI_Do` · https://www.youtube.com/watch?v=NS6bRdbI_Do
 
 
 
@@ -865,7 +853,6 @@ EBS 다큐프라임 한지 1부 '결' 방송 (12월 8일 밤 10시 50분, EBS
 ## SBS 틈만나면, — 12/08 방송
 - 출처: SBS 보도자료(예능) · https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9488
 - 보도자료 제목: [SBS 틈만나면,] 유재석, 엑소 카이-세훈과 '댄싱킹' 이후 10년 만 재결합! 카이 "형은 우리 마지막 멤버"
-- 유튜브 예고(공식 SBS Entertainment): `@youtube H5baWn5lOUY` — [12월 8일 예고] 세훈×카이×유재석×유연석, 친해질수록 케미 폭발하며 기분 좋은 나들이★
 - 사진(자유 이용, 출연자 카이): `![카이 · 사진 티비텐 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/f/ff/210205_%EC%B9%B4%EC%9D%B4.png)`
 
 유재석X유연석 SBS <틈만나면,>
@@ -888,7 +875,6 @@ Copyright © SBS & SBSi. All rights reserved.
 ## SBS 너는 내 운명 — 12/08 방송
 - 출처: SBS 보도자료(예능) · https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9492
 - 보도자료 제목: [SBS 너는 내 운명] ‘결혼 25주년’ 장현성♥양희정, "결혼 3년 만에 이혼할 뻔했다" 고백...무슨 일?
-- 유튜브 예고(공식 SBS Entertainment): `@youtube uCnGDvaKG2U` — [12월 8일 예고] 장현성, 다정한 모습 속 감춰진 ‘아내’ 양희정의 속마음에 충격↘
 - 사진(자유 이용, 출연자 장현성): `![장현성 · 사진 K-POPIT 케이팝잇 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/7/7a/161202_%EC%9E%A5%ED%98%84%EC%84%B1_01.png)`
 
 '장항준♥김은희의 뮤즈' 장현성, '임수정 닮은꼴' 아내와 SBS ‘동상이몽 2’ 등판

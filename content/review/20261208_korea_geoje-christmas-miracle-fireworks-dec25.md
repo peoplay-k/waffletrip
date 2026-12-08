@@ -7,16 +7,18 @@ kind: 해설
 title: 거제, 25일 흥남철수기념공원서 '크리스마스의 기적' 기념행사·송년불꽃축제
 source_name: ''
 source_url: ''
-summary: 거제시가 25일 흥남철수기념공원에서 '크리스마스의 기적' 행사를 연다. 1950년 피란민 1만4500명을 태운 배의 입항을 기념한다. 같은 자리에서 송년불꽃축제도 열린다.
+summary: 거제시가 25일 흥남철수기념공원에서 '크리스마스의 기적' 행사를 연다. 1950년 피란민 1만4500명을 태운 배의 입항을 기념한다.
+  같은 자리에서 송년불꽃축제도 열린다.
 sources:
 - https://m.viva100.com/article/20261205500026
 - https://www.saegeoje.com/news/articleView.html?idxno=311568
 - https://www.geojenews.co.kr/news/articleView.html?idxno=98029
 - https://www.mhns.co.kr/news/articleView.html?idxno=771102
 - https://www.idomin.com/news/articleView.html?idxno=2021416
-status: approved
+status: published
+published_id: c-a7b268a70221cfd0821ce77b4849d9b5c7d694de
+published_on: '2026-12-08'
 ---
-
 거제시는 25일 흥남철수기념공원에서 기념행사와 송년불꽃축제를 연다.
 행사 이름은 '거제, 크리스마스의 기적'이다.
 메러디스 빅토리호 입항식과 불꽃축제가 한자리에서 열린다.

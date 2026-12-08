@@ -7,7 +7,8 @@ kind: 해설
 title: 경북문화관광공사, 12월 미식여행 '문경 농암 배추·울릉도 섭'과 전통시장 7곳 소개
 source_name: ''
 source_url: ''
-summary: 경북문화관광공사가 12월 미식여행 콘텐츠 'METI'를 공개했다. 제철 식재료는 문경 농암 배추와 울릉도 섭이다. 'MVTI' 12월호는 겨울 전통시장 7곳을 골랐다.
+summary: 경북문화관광공사가 12월 미식여행 콘텐츠 'METI'를 공개했다. 제철 식재료는 문경 농암 배추와 울릉도 섭이다. 'MVTI' 12월호는
+  겨울 전통시장 7곳을 골랐다.
 sources:
 - https://www.metroseoul.co.kr/article/20261207500023
 - https://www.kbmaeil.com/article/20261207500308
@@ -15,9 +16,10 @@ sources:
 - https://www.dailydgnews.com/news/article.html?no=271210
 - https://www.gjfocus.co.kr/news/articleView.html?idxno=31056
 - https://www.newsworks.co.kr/news/articleView.html?idxno=902619
-status: approved
+status: published
+published_id: c-3d9ac2947e0692182bc46f6f2d93f909cde71184
+published_on: '2026-12-08'
 ---
-
 경북문화관광공사가 12월 여행 콘텐츠 두 편을 내놨다.
 하나는 미식여행 'METI' 12월호다.
 다른 하나는 여행 콘텐츠 'MVTI' 12월호다.

@@ -7,7 +7,8 @@ kind: 해설
 title: 포항 구룡포에 해녀 쉼터·체험 공간 '해녀마당' 준공…55억 원 투입
 source_name: ''
 source_url: ''
-summary: 포항시가 7일 구룡포에 '해녀마당'을 준공했다. 사업비 55억 원이 든 해녀복지비즈니스타운이다. 해녀 쉼터에 요리체험·카페를 더해 관광객도 찾는다.
+summary: 포항시가 7일 구룡포에 '해녀마당'을 준공했다. 사업비 55억 원이 든 해녀복지비즈니스타운이다. 해녀 쉼터에 요리체험·카페를 더해
+  관광객도 찾는다.
 sources:
 - http://www.webplusnews.kr/news/articleView.html?idxno=46075
 - https://www.edaily.co.kr/News/Read?newsId=03414486645676224&mediaCodeNo=257
@@ -15,9 +16,10 @@ sources:
 - https://www.ajunews.com/view/20261208051112031
 - https://www.segye.com/newsView/20261207517242?OutUrl=google
 - https://www.munhwa.com/article/11635154
-status: approved
+status: published
+published_id: c-3aaf1512103400f2bd681a1585b144576620ecde
+published_on: '2026-12-08'
 ---
-
 포항시는 7일 구룡포읍 구룡포리에서 '해녀마당' 준공식을 열었다.
 정식 이름은 구룡포 해녀복지비즈니스타운이다.
 사업비 55억 원이 들었다.

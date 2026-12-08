@@ -7,7 +7,8 @@ kind: 해설
 title: 2027년 첫 해 맞이…강원 '신년 해돋이 열차'·남해 '상주 해넘이·해맞이 축제'
 source_name: ''
 source_url: ''
-summary: 코레일관광네트웍스가 31일 출발 '강원도 신년 해돋이 열차'를 운행한다. 무박 2일 4개 코스로 동해와 백두대간에서 첫 해를 본다. 남해 상주은모래비치에선 31일 제23회 해넘이·해맞이 축제가 열린다.
+summary: 코레일관광네트웍스가 31일 출발 '강원도 신년 해돋이 열차'를 운행한다. 무박 2일 4개 코스로 동해와 백두대간에서 첫 해를 본다.
+  남해 상주은모래비치에선 31일 제23회 해넘이·해맞이 축제가 열린다.
 sources:
 - https://www.discoverynews.kr/news/articleView.html?idxno=1108967
 - https://www.goodmorningcc.com/news/articleView.html?idxno=457263
@@ -16,9 +17,10 @@ sources:
 - http://www.ttlnews.com/news/articleView.html?idxno=3164429
 - https://www.mediagn.co.kr/news/articleView.html?idxno=31639
 - http://www.gndomin.com/news/articleView.html?idxno=500021
-status: approved
+status: published
+published_id: c-be0a518f79dd7cda951f1299500eea5e98668be8
+published_on: '2026-12-08'
 ---
-
 2027년은 정미년, 붉은 양의 해다.
 새해 첫 해를 보는 길이 동쪽과 남쪽에 하나씩 마련됐다.
 

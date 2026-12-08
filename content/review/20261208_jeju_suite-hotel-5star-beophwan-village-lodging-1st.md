@@ -7,15 +7,17 @@ kind: 해설
 title: 스위트호텔 제주 5성급 유지…서귀포 법환 어촌체험마을은 숙박 부문 전국 1위
 source_name: ''
 source_url: ''
-summary: 스위트호텔 제주가 호텔업 등급평가에서 5성급을 유지했다. 등급평가는 3년마다 1~5성으로 매긴다. 서귀포 법환 어촌체험휴양마을은 숙박 분야 전국 1위에 올랐다.
+summary: 스위트호텔 제주가 호텔업 등급평가에서 5성급을 유지했다. 등급평가는 3년마다 1~5성으로 매긴다. 서귀포 법환 어촌체험휴양마을은 숙박
+  분야 전국 1위에 올랐다.
 sources:
 - https://www.newspim.com/news/view/20261207000128
 - http://www.ttlnews.com/news/articleView.html?idxno=3169857
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72939
 - https://www.seoul.co.kr/news/society/accident/2026/12/07/20261207500127
-status: approved
+status: published
+published_id: c-a958181142ba5861b17cd92e26ce707555a59f25
+published_on: '2026-12-08'
 ---
-
 제주 숙소 두 곳이 나란히 평가 결과를 받았다.
 하나는 특급호텔, 하나는 어촌 마을 숙소다.
 
