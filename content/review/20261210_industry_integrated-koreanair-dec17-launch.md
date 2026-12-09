@@ -10,7 +10,7 @@ source_url: ''
 summary: "대한항공과 아시아나항공이 17일 '통합 대한항공'으로 출범한다. 중복 운항하던 일부 노선은 대한항공 단독 운항 체제로 바뀐다. 결합 조건으로 투입된 대체 항공사 가운데 운휴하거나 공급을 줄이는 곳도 나온다."
 sources:
   - https://www.traveltimes.co.kr/news/articleView.html?idxno=500871
-- http://www.inews24.com/view/2033101
+  - http://www.inews24.com/view/2033101
   - https://www.kmib.co.kr/article/20261202502338
   - https://www.traveltimes.co.kr/news/articleView.html?idxno=500859
 status: approved

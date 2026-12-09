@@ -11,7 +11,7 @@ source_url: ''
 summary: "대구오페라하우스가 18일 오후 7시 30분 로비에서 '송년 갈라 콘서트'를 연다. 올해 마지막 공연이다. 최근 3년간 제작 오페라를 본 관객을 대상으로 무료 신청을 받는다."
 sources:
   - https://www.m-i.kr/news/articleView.html?idxno=2028049
-- http://www.yangpatv.kr/news/articleView.html?idxno=29670
+  - http://www.yangpatv.kr/news/articleView.html?idxno=29670
   - https://www.yna.co.kr/view/AKR20261207093400053
   - https://www.pressian.com/pages/articles/2026120714321554292
 status: approved

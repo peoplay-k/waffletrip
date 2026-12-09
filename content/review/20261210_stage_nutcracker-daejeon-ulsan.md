@@ -11,7 +11,7 @@ source_url: ''
 summary: "대전예술의전당이 11~12일 유니버설발레단의 '호두까기인형'을 올린다. 울산 남구 구립교향악단은 15일 같은 작품의 음악을 연주한다. 울산 공연은 전석 무료다."
 sources:
   - https://www.yna.co.kr/view/AKR20261208082600063
-- http://www.newsband.kr/news/articleView.html?idxno=581004
+  - http://www.newsband.kr/news/articleView.html?idxno=581004
   - https://www.newsis.com/view/NISX20261208_0003900094
   - https://ujnews.co.kr/news/newsview.php?ncode=1065576611281346
 status: approved

@@ -12,7 +12,7 @@ sources:
   - https://www.chosun.com/national/regional/chungcheong/2026/12/08/5LTBZZPM5RAVDI33Z4X63JVSKE/
   - https://www.khan.co.kr/article/202612081139001
   - https://www.newsis.com/view/NISX20261208_0003899468
-- http://www.ttlnews.com/news/articleView.html?idxno=3170230
+  - http://www.ttlnews.com/news/articleView.html?idxno=3170230
 status: approved
 ---
 충북 진천 초평호가 스쳐 가는 곳에서 머무는 곳으로 바뀐다. 모노레일과 짚라인, 전망타워를 갖춘 대규모 체험시설이 들어선다.
