@@ -5,14 +5,17 @@ category: music
 region: ''
 section: news
 kind: 해설
-title: "방탄소년단, 빌보드 연간 '톱 투어' 1위…비욘세 기록 넘어 한국 가수 처음"
+title: 방탄소년단, 빌보드 연간 '톱 투어' 1위…비욘세 기록 넘어 한국 가수 처음
 source_name: ''
 source_url: ''
-summary: 방탄소년단이 빌보드 연말 '톱 투어' 차트에서 1위에 올랐다. 비욘세가 세운 연간 투어 매출 기록을 넘어섰다. 한국 가수가 이 차트 정상에 선 것은 처음이다.
+summary: 방탄소년단이 빌보드 연말 '톱 투어' 차트에서 1위에 올랐다. 비욘세가 세운 연간 투어 매출 기록을 넘어섰다. 한국 가수가 이 차트
+  정상에 선 것은 처음이다.
 sources:
 - https://www.yonhapnewstv.co.kr/news/AKR20261209151554mR3
 - https://www.yna.co.kr/view/AKR20261209060451005
-status: approved
+status: published
+published_id: c-546a0756a3e11a9328fc01b15ffb5433afc1cabe
+published_on: '2026-12-09'
 ---
 그룹 방탄소년단이 미국 빌보드 연말 결산 '톱 투어' 차트에서 1위에 올랐다. 한국 가수가 이 차트 정상에 선 것은 처음이다.
 

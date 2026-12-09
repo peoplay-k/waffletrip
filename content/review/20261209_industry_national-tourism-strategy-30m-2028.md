@@ -4,15 +4,18 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "정부, 방한객 3000만 명 목표 2028년으로 앞당겨…지방공항·교통망 확충"
+title: 정부, 방한객 3000만 명 목표 2028년으로 앞당겨…지방공항·교통망 확충
 source_name: ''
 source_url: ''
-summary: 정부가 방한 외국인 3000만 명 달성 시점을 2030년에서 2028년으로 당겼다. 7일 인천공항에서 제12차 국가관광전략회의가 열렸다. 지방공항과 교통망을 늘리고 비수도권 숙박과 콘텐츠를 보강한다.
+summary: 정부가 방한 외국인 3000만 명 달성 시점을 2030년에서 2028년으로 당겼다. 7일 인천공항에서 제12차 국가관광전략회의가 열렸다.
+  지방공항과 교통망을 늘리고 비수도권 숙박과 콘텐츠를 보강한다.
 sources:
 - https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22638
 - https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74698
 - https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74700
-status: approved
+status: published
+published_id: c-0b1218167d4ee62501dfee2d1d1adf031fc986e4
+published_on: '2026-12-09'
 ---
 정부가 연간 방한 외국인 관광객 3000만 명 달성 목표를 2030년에서 2028년으로 앞당겼다. 입국부터 체류와 소비까지 지역에서 이어지는 관광 구조를 만든다는 계획이다.
 

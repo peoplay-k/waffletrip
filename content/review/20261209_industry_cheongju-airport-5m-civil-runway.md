@@ -4,15 +4,18 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "청주공항 연간 이용객 500만 명 눈앞…민간전용 활주로 신설 계획안에 담겨"
+title: 청주공항 연간 이용객 500만 명 눈앞…민간전용 활주로 신설 계획안에 담겨
 source_name: ''
 source_url: ''
-summary: 청주국제공항 연간 이용객이 500만 명 돌파를 앞두고 있다. 제7차 공항개발 종합계획안에 민간전용 활주로 신설이 반영됐다. 충북도는 2030년 착공을 목표로 잡았다.
+summary: 청주국제공항 연간 이용객이 500만 명 돌파를 앞두고 있다. 제7차 공항개발 종합계획안에 민간전용 활주로 신설이 반영됐다. 충북도는
+  2030년 착공을 목표로 잡았다.
 sources:
 - https://www.newspim.com/news/view/20261209000678
 - https://www.newscj.com/news/articleView.html?idxno=3455496
 - https://www.hnlife.kr/news/articleView.html?idxno=351192
-status: approved
+status: published
+published_id: c-17d7054767144a2bfa9c8800cff7304e8680bc7b
+published_on: '2026-12-09'
 ---
 청주국제공항의 연간 이용객이 500만 명 돌파를 앞두고 있다. 국내선 이용객이 늘고 국제선 노선이 넓어지면서 중부권 거점공항으로서 성장세가 이어지고 있다.
 
