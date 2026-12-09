@@ -7,13 +7,15 @@ kind: 보도자료
 title: 호치민시, 첫 관광산업 통합 시상식 '바이브런트 어워드 2026' 출범
 source_name: ''
 source_url: ''
-summary: "호치민시 관광국이 7일 '바이브런트 어워드 2026'을 공식 출범했다고 밝혔다. 관광산업 전반을 아우르는 호치민시 첫 통합 시상식이다.
-  전문가 평가와 시민 투표를 결합해 우수 기업·서비스를 선정한다."
+summary: 호치민시 관광국이 7일 '바이브런트 어워드 2026'을 공식 출범했다고 밝혔다. 관광산업 전반을 아우르는 호치민시 첫 통합 시상식이다.
+  전문가 평가와 시민 투표를 결합해 우수 기업·서비스를 선정한다.
 sources:
-  - https://www.vietnam.vn/ko/tp-hcm-lan-dau-tien-mo-giai-thuong-lon-quy-mo-toan-nganh-du-lich
-  - https://www.vietnam.vn/ko/tphcm-gioi-thieu-giai-thuong-du-lich-vibrant-awards-2026
-  - https://www.vietnam.vn/ko/tp-hcm-khoi-dong-giai-thuong-du-lich-nam-2026
-status: approved
+- https://www.vietnam.vn/ko/tp-hcm-lan-dau-tien-mo-giai-thuong-lon-quy-mo-toan-nganh-du-lich
+- https://www.vietnam.vn/ko/tphcm-gioi-thieu-giai-thuong-du-lich-vibrant-awards-2026
+- https://www.vietnam.vn/ko/tp-hcm-khoi-dong-giai-thuong-du-lich-nam-2026
+status: published
+published_id: c-469bcf57d78a74a0e35a8b18343e09756a43e256
+published_on: '2026-12-09'
 ---
 호치민시가 관광산업 전체를 대상으로 한 첫 통합 시상식을 만들었다. 전문가 평가와 시민 투표를 결합해 도시 브랜드 가치를 높이는 기업과 서비스를 가린다.
 

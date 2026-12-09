@@ -37,6 +37,15 @@
     https://www.hawaiinewsnow.com/2026/12/08/first-alert-forecast-big-winds-big-surf/
   - Hawaii News Now: Gusty winds are expected statewide 25-35+, with gusts of 60 mph.
     https://www.hawaiinewsnow.com/2026/12/08/first-alert-weather-day-dangerous-winds-surf-expected-statewide/
+  - Hawaii News Now: Hawaiʻi’s weather pattern will remain windy over the next several days, with strong trade winds continuing through Thursday before easing slightly Friday into t
+    https://www.hawaiinewsnow.com/2026/12/09/first-alert-forecast-wind-advisory-red-flag-warning-high-surf-alerts-extended-into-wednesday/
+
+### PSPS Watch remains in effect for parts of Maui, Hawaiʻi Island and Oʻahu
+- 매체 1곳 · Maui Now  ← 여러 곳이 썼다
+  - Maui Now: The National Weather Service has extended its red flag warning through 6 p.m. Tuesday for leeward areas of West Maui and Central Maui.
+    https://mauinow.com/2026/12/07/psps-watch-remains-in-effect-for-parts-of-maui-hawai%ca%bbi-island-and-o%ca%bbahu/
+  - Maui Now: Hawaiian Electric’s Public Safety Power Shutoff Watch will continue overnight as teams monitor wind, humidity and other weather conditions on Maui, Hawaiʻi Isla
+    https://mauinow.com/2026/12/08/public-safety-power-shutoff-watch-continues-overnight-on-maui-hawai%ca%bbi-island-and-o%ca%bbahu/
 
 ### Ward Village Holiday Shopping: Local gifts with island roots
 - 매체 1곳 · Hawaii News Now  ← 여러 곳이 썼다
@@ -109,16 +118,6 @@
   - 트래비: 13년 만에 라오스를 여행했다. 비엔티안 그리고 루앙프라방.
     https://www.travie.com/news/articleView.html?idxno=56258
 
-### “AI와 이야기로 관광객 잡는다”…라오스 관광 마케팅 새 전략 모색
-- 매체 1곳 · 재외동포신문
-  - 재외동포신문: 디지털 기술과 인공지능(AI), 스토리텔링을 결합해 라오스 관광의 경쟁력을 높이고 한국인 관광객 유치 방안을 찾는 자리가 마련된다. 한-아세안센터(사무총장 김재신)는 12월 9일 라오스 비엔티안에서 라오스 정보문화관광부와 공동으로 '디지털 기술과 스토리텔링을 활용한 관광지 마케팅 전략'
-    https://www.dongponews.net/news/articleView.html?idxno=62151
-
-### 한-아세안센터, 라오스서 AI 활용 관광 홍보 전략 논의
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: (서울=연합뉴스) 정아란 기자 = 한-아세안센터가 관광 전문가들과 함께 데이터·인공지능(AI)을 활용한 라오스 관광지 홍보 방안을 논의한다.
-    https://www.yna.co.kr/amp/view/AKR20261207133400371
-
 ### 라오스로 떠나는 "보통 사람의 수퍼리치 여행"
 - 매체 1곳 · 조선일보
   - 조선일보: 헬스조선 비타투어가 라오스의 비엔티엔과 루앙프라방을 방문하는 6일간의 럭셔리 힐링 여행 프로그램을 출시했다. 5성급 호텔 숙박과 고속열차 1등석 등 품격 있는 서비스와 노쇼핑·노옵션·노가이드팁 원칙을 통해 차별화된 휴식을 제공할 예정이다.
@@ -127,9 +126,23 @@
 ### [지금부터 여행작가_여행의 단상 ①] 루앙프라방에서 받은 미소 하나
 - 매체 1곳 · 매일경제
   - 매일경제: 
-    https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzZ3VRTFJhUHk5ZFJiZlVJSk8wMkEwYUk2RkRQUkxNMEVtS2hQS2JYalNPRUdqLURBeF90VUJPM2I5eHZCbHRZNGdRZHRuaHhPbGdPVnhUck1vbzMwdUHSAWNBVV95cUxOVC1BVXFRRHIwVGZRLTVCU1pfRHBLTXlPTTZzUHpZdU5wZ29RR3V1bTh1UjlpUmdZamdLc3IxQ25WZ01tZmp5RnZWMlFuN3g4TWs3eU5xY3RJS0RzbzFwNkJhXzg?oc=5
+    https://tripplus.mk.co.kr/oversea/article/192626/
 
 ## 제주
+
+### 진에어, 친환경 기종 'A321neo' 김포~제주 노선 첫 투입…총 10대 순차 도입
+- 매체 2곳 · 아시아경제 · 컨슈머타임스(Consumertimes)  ← 여러 곳이 썼다
+  - 컨슈머타임스(Consumertimes): 컨슈머타임스=이정화 기자 | 진에어가 에어버스의 차세대 친환경 항공기 A321neo의 첫 운항을 개시했다. 진에어는 A321neo 1호기 운항을 개시한 데 이어 이달 중 2호기를 추가 들여오고, 내년 말까지 총 10대를 순차 도입할 계획이라고 9일 밝혔다.
+    https://www.cstimes.com/news/articleView.html?idxno=731291
+  - 아시아경제: 진에어가 기존 항공기보다 좌석을 16% 늘린 220석 규모의 새 항공기를 운항에 투입했다.
+    https://www.asiae.co.kr/article/2026120916372986839
+
+### 제주 항공여객 수요 전망 220만명 하향…정부 '2공항 사회적 공감' 강조
+- 매체 2곳 · 뉴스1 · 한국일보  ← 여러 곳이 썼다
+  - 뉴스1: 
+    https://www.news1.kr/local/jeju/6380113
+  - 한국일보: ① 국토교통부는 제7차 공항개발 종합계획안에서 제주 항공여객 수요 전망치를 5년 전 계획보다 낮췄습니다. ② 국토교통부는 제주 제2공항이 주민 찬반과 사회적 갈등으로 지연됐다고 보고 중앙정부와 제주도가 함께하는 갈등관리 체계를 만들기로 했습니다.
+    https://www.hankookilbo.com/news/article/A2026120915020004512
 
 ### [여행단신] 제주·트리니티·부산관공·에어프랑스
 - 매체 1곳 · 트래블데일리
@@ -146,16 +159,6 @@
   - 트래블데일리: 김녕 바닷가 용천수의 물속 소리, 곶자왈 연못에서 울려 퍼지는 개구리 울음소리. 제주의 소리를 먼저 듣고 여행지를 선택하는 새로운 관광 콘텐츠가 등장했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72937
 
-### 제주 생태·문화 지키는 친환경여행…유스 앰버서더 활동
-- 매체 1곳 · 뉴시스
-  - 뉴시스: [제주=뉴시스] 우장호 기자 = 제주의 생태와 지역 문화를 지키는 친환경 여행 방식을 전 세계에 알릴 다국적 청년 홍보대사들이 활동을 시작한다
-    https://mobile.newsis.com/view_amp.html?ar_id=NISX20261209_0003901972
-
-### [안전문화대상] 불법 숙박업소 단속·관광지 안전관리·범죄 예방 활동 추진
-- 매체 1곳 · 제주일보
-  - 제주일보: ‘2026 제주안전문화대상’ 사회안전 단체 부문 우수상을 차지한 제주특별자치도자치경찰단(단장 오충익)은 전국 유일의 자치경찰 모델로서 도민과 관광객이 체감할 수 있는 현장 중심의 치안 활동을 펼쳐왔다. 먼저 자치경찰단은 소상공인 보호를 위해 온라인 플랫폼을 모니터링해 불법 숙박업소 10
-    http://www.jejunews.com/news/articleView.html?idxno=2229337
-
 ## 일본
 
 ### "관광객은 버스비 더 내세요"…日 교토, 이중요금제 추진
@@ -164,8 +167,8 @@
     https://www.newsis.com/view/NISX20261208_0003900564
   - 국민일보: 일본의 대표적인 관광도시인 교토시가 교토시민과 외지인의 시내버스 요금을 차등 적용하는 방안을 추진한다. 과잉 관광(오버투어리즘) 문제를 해결하기 위한 것인데 관광객은 교토시민보다 1.8배 많은 요금을 내게 될 전망이다.
     https://www.kmib.co.kr/article/20261209500020
-  - 문화일보: 
-    https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UdkdYTnEtM29saFpXRkRVLXppSzhPLWdCSnNDdHdxZWt4eTdmSEpYbXdFNWs1anBHS3dXSVFVaVFLc3l1TldrTGVCazNLUnRX?oc=5
+  - 문화일보: 일본 교토(京都)시가 과잉관광(오버투어리즘)에 대응하기 위해 시민과 외지인의 시내버스 요금을 따로 매기기로 했다. 대중교통에 이중요금을 적용하는 것은 일본에서 처음이다.
+    https://www.munhwa.com/article/11637387
 
 ### 제주·오키나와 20년 우정, 교육여행·스포츠 관광으로 새로운 길 연다
 - 매체 3곳 · 뉴스N제주 · 제민일보 · 제주도민일보  ← 여러 곳이 썼다
@@ -238,11 +241,6 @@
   - vietnam.vn: 칸화성 인민위원회는 2026년부터 2030년까지 "칸화 - 네 개의 만을 통한 여행"이라는 관광 상품을 개발하기 위한 홍보 계획을 발표했습니다. 이 계획은 특색 있는 연계 관광 상품을 구축하고, 경쟁력을 강화하며, 국내외 관광객에게 칸화성을 매력적인 여행지로 홍보하는 것을 목표로 합니다
     https://www.vietnam.vn/ko/khanh-hoa-tao-dau-an-thuong-hieu-du-lich-tu-hai-trinh-tu-vinh
 
-### 대구광역시 수성문화재단, 대만 현지서 체험형 관광코스 ‘타임슬립여행’ 알렸다
-- 매체 1곳 · 문화뉴스
-  - 문화뉴스: (더쎈뉴스 / The CEN News) 허성호 기자대구광역시 수성문화재단은 지난 4일 대만 타이베이시 한국관광공사 타이베이지사 코리아플라자에서 ‘대구 타임슬립여행 in 수성’ 홍보설명회를 성공적으로 개최했다고 8일 밝혔다.
-    https://www.mhns.co.kr/news/articleView.html?idxno=772069
-
 ### 타이난카페 추천! 교토 스페셜티 커피의 첫 해외 매장 here Kyoto 台南｜開山・清水 방문기 (대만여행) | 김군의 여행스케치
 - 매체 1곳 · 뷰타임즈
   - 뷰타임즈: 
@@ -256,6 +254,15 @@
     https://en.traicy.com/posts/2026120643144/
 
 ## 국내
+
+### 전주도서관여행, 문화관광 콘텐츠 안착
+- 매체 3곳 · 전라매일인터넷신문 · 전민일보 · 전북금강일보  ← 여러 곳이 썼다
+  - 전라매일인터넷신문: 전주의 특색 있는 도서관과 책 문화공간을 연결한 전주도서관여행이 젊은 세대와 외부 관광객의 호응을 얻으며 지역 대표 문화관광 콘텐츠로 자리매김하고 있다. 전주시는 올해 ‘2026 전주도서관여행’을 총 164회 운영해 2,617명의 여행객이 참여하는 성과를 거뒀다고 9일 밝혔다.
+    http://www.jlmaeil.com/default/index_view_page.php?part_idx=179&idx=308838
+  - 전민일보: 전주의 특색 있는 도서관과 책 문화공간을 둘러보는 ‘전주도서관여행’이 젊은 세대와 외지 관광객들의 호응을 얻고 있다. 전주시는 올해 전주도서관여행 프로그램을 총 164회 운영한 결과 2617명이 참여했다고 9일 밝혔다.
+    http://www.jeonmin.co.kr/news/articleView.html?idxno=451990
+  - 전북금강일보: 
+    http://www.gkg.co.kr/197106
 
 ### ‘담양 산타축제’ 24~25일 메타세쿼이아랜드서 열린다
 - 매체 3곳 · MTN NEWS · 선데이뉴스신문 · 프레시안  ← 여러 곳이 썼다
@@ -293,15 +300,6 @@
   - 매일경제: 세라젬·핑크부스터 전용 공간 브랜드와 소비자 접점 넓혀 글로벌 호텔 체인과 협력도
     https://www.mk.co.kr/news/business/12228839
 
-### 국가유산, 관광명소로 키운다…고령·군산·밀양 첫 선정
-- 매체 3곳 · KBS 뉴스 · YTN · 아시아경제  ← 여러 곳이 썼다
-  - KBS 뉴스: 경북 고령과 전북 군산, 경남 밀양이 국가유산을 활용해 지역 관광과 상권을 활성화하는 사업의 첫 대상지. ..
-    https://news.kbs.co.kr/news/view.do?ncd=8732780
-  - 아시아경제: 국가유산청은 국가유산을 지역 관광과 경제의 자원으로 키우는 &#039;국가유산 기반 명소 재생&#039; 첫 대상지로 경북 고령.
-    https://www.asiae.co.kr/article/2026120718574155507
-  - YTN: 국가유산을 관광 명소로 육성하는 '국가유산 기반 명소 재생' 사업의 첫 대상지로 경북 고령과 전북 군산, 경남 밀양이 선정됐습니다. 국가유산청은 국가유산 매력도, 상권 확장 가능성, 민관 협력 네트워크 등에 대한 전문가 심사를 거쳐 이같이 결정했다고 오늘(8일) 밝혔습니다.
-    https://www.ytn.co.kr/_ln/0106_202612081141148589
-
 ## 여행업계
 
 ### 대한항공, 조종석서 비행 위험 미리 잡는다..플라이트펄스 도입
@@ -314,6 +312,28 @@
     https://www.news1.kr/photos/8252007
   - 파이낸셜뉴스: 대한항공이 통합 항공사 출범을 앞두고 조종사가 자신의 비행 기록을 직접 확인하고 점검할 수 있는 시스템을 도입한다. 비행을 마친 뒤에는 당시 상황을 애니메이션으로 돌려보고, 출발 전에는 공항과 노선별 위험 정보를 확인할 수 있다.
     https://www.fnnews.com/news/202612080907098727
+
+### 진에어, 좌석 공급 늘리고 운항 비용 줄인다…A321neo 내년까지 10대 도입
+- 매체 4곳 · 머니투데이 · 연합뉴스 · 중소기업신문 · 한국면세뉴스  ← 여러 곳이 썼다
+  - 한국면세뉴스: 진에어가 에어버스의 차세대 고효율 항공기 A321neo 운항을 시작하며 기단 현대화에 속도를 낸다. 여객 수요가 집중되는 노선의 좌석 공급을 확대하는 동시에 유류비와 정비 비용 부담을 낮춘다는 방침이다.
+    http://www.kdfnews.com/news/articleView.html?idxno=192040
+  - 중소기업신문: 진에어가 에어버스의 차세대 친환경 고효율 항공기 A321neo를 처음 띄우며 기단 현대화에 속도를 낸다. 진에어는 지난 8일 1호기 운항을 시작했으며, 이달 안에 2호기를 들여오고 내년 말까지 모두 10대를 순차 도입할 계획이다.
+    http://www.smedaily.co.kr/news/articleView.html?idxno=367303
+  - 연합뉴스: (서울=연합뉴스) 김윤구 기자 = 진에어[272450]는 에어버스의 차세대 고효율 항공기 A321네오 운항을 시작했다고 9일 밝혔다.
+    https://www.yna.co.kr/view/AKR20261209143000003
+  - 머니투데이: 진에어가 에어버스의 차세대 고효율 항공기 A321neo 운항을 시작하며 기단 현대화에 속도를 낸다. 제작사에 따르면 기존 동급 항공기 대비 좌석당 연료 소모량과 이산화탄소 배출량을 15% 이상 줄일 수 있다.
+    https://www.mt.co.kr/industry/2026/12/09/2026120915305535293
+
+### 청주공항 이용객 500만명 눈앞… 민간전용 활주로 신설 ‘청신호’
+- 매체 4곳 · 뉴스핌 · 대전일보 · 여론조사에 강한 신문- 천지일보 · 코리아방송  ← 여러 곳이 썼다
+  - 여론조사에 강한 신문- 천지일보: [천지일보 충북=김홍진 기자] 군과 활주로를 함께 쓰는 청주국제공항에 민간전용 활주로를 신설하는 방안이 정부의 공항개발계획안에 담겼다. 충북도는 2030년 착공을 목표로 제시했지만 계획 확정과 부지 선정, 예비타당성조사 면제 등 후속 절차는 남아 있다.
+    https://www.newscj.com/news/articleView.html?idxno=3455496
+  - 코리아방송: [코리아방송 최병열 기자] 충청북도는 7일 도청 브리핑룸에서 언론 브리핑을 열고, '제7차 공항개발 종합계획'에 청주국제공항 민간전용 활주로 건설이 반영된 데 대
+    https://www.hnlife.kr/news/articleView.html?idxno=351192
+  - 뉴스핌: [청주=뉴스핌] 백운학 기자 = 청주국제공항의 연간 이용객 500만명 돌파가 초읽기에 들어갔다. 국내선 이용객 증가와 국제선 노선 확충이 맞물리면서 중부권 거점공항으로서 성장세가 이어지고 있다.
+    https://www.newspim.com/news/view/20261209000678
+  - 대전일보: 
+    https://news.google.com/rss/articles/CBMib0FVX3lxTE5KVHZEME1XTzQ1eEUxLWN4TkFtTm85MTRWQng0Z2pvczd4RHhZRjgyY2FQempxQlM4endhdFJHcDRUTGZWMXN6eTNnZ0R4YlVSMHNCVW4zVk9hd3NKSzVkZ2o4QW9PUV9qZl9qczhjc9IBc0FVX3lxTE9NT3p3U2ZIc2I1TkxUU0doa2VGNWs5TlFMV3JqVlFqVGRTRXhvV1pFSTQ3bHFseW4yWVZMV0xxbTVGSzN6OVEySklTNG5MV0xSc1dFOFBpamVwVG0wWVVOUE95djgtblJBaHppZkMwV0d5X2M?oc=5
 
 ### 서울스카이로 떠나는 '듄' 여행
 - 매체 4곳 · 뉴스1 · 뉴스핌 · 중앙일보 · 충청일보  ← 여러 곳이 썼다
@@ -332,17 +352,8 @@
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72940
   - 트래블데일리: 호텔패스가 여행업계 B2B 파트너를 대상으로 연말 특별 프로모션 ‘굿바이 2026 호텔패스타’를 진행한다. 이번 이벤트는 한 해 동안 호텔패스와 함께한 여행업계 파트너들에게 감사의 마음을 전하고 연말 및 새해 호텔 예약 활성화를 지원하기 위해 마련됐다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72962
-  - 뉴스핌: 
-    https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zYkptSWFhZHBfX1FoaEFWRVdDSlRJcjB2UzJqYmV4TTB6OThoeGFwd0c4dzVfOW5NQmlUZTNvTEJkWm52bWs2bExkSDUxbm1zQ1hRaFRlTGROQ3JC?oc=5
-
-### 청주공항 이용객 500만명 눈앞… 민간전용 활주로 신설 ‘청신호’
-- 매체 3곳 · 뉴스핌 · 여론조사에 강한 신문- 천지일보 · 코리아방송  ← 여러 곳이 썼다
-  - 여론조사에 강한 신문- 천지일보: [천지일보 충북=김홍진 기자] 군과 활주로를 함께 쓰는 청주국제공항에 민간전용 활주로를 신설하는 방안이 정부의 공항개발계획안에 담겼다. 충북도는 2030년 착공을 목표로 제시했지만 계획 확정과 부지 선정, 예비타당성조사 면제 등 후속 절차는 남아 있다.
-    https://www.newscj.com/news/articleView.html?idxno=3455496
-  - 코리아방송: [코리아방송 최병열 기자] 충청북도는 7일 도청 브리핑룸에서 언론 브리핑을 열고, '제7차 공항개발 종합계획'에 청주국제공항 민간전용 활주로 건설이 반영된 데 대
-    https://www.hnlife.kr/news/articleView.html?idxno=351192
-  - 뉴스핌: 
-    https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Zc2EzQ1dzR1dPMHdXM1RpelE5S09uamFiV01QMEtudnBSTUdZM3ZhNERnTTVPQUtNOVV4NXdVQjljd2M3LV9CaU51NlhLaWdKSUZqNjhFeVBTYXMy?oc=5
+  - 뉴스핌: [서울=뉴스핌] 이나영 기자 = 노랑풍선이 중국의 무비자 입국 정책 연장에 맞춰 중국 여행 수요 확보에 나선다. 올해 동계시즌 중국 여행 예약이 전년 동기 대비 21.8% 증가한 가운데 내년 상반기 여행 수요를 겨냥한 프로모션을 마련했다.
+    https://www.newspim.com/news/view/20261209000181
 
 ### 진에어, 비행기록 3D로 되짚는다…‘플라이트펄스’ 도입
 - 매체 3곳 · ㅍㅍㅅㅅ PPSS · 매일일보 · 포인트데일리  ← 여러 곳이 썼다
@@ -354,13 +365,13 @@
     https://www.m-i.kr/news/articleView.html?idxno=2028684
 
 ### 대전교통공사, '빵지도'로 도시철도 관광객 잡는다
-- 매체 3곳 · 뉴데일리 충청세종 · 뉴스핌 · 한국철도일보  ← 여러 곳이 썼다
+- 매체 3곳 · 뉴데일리 · 뉴스핌 · 한국철도일보  ← 여러 곳이 썼다
   - 뉴스핌: [대전=뉴스핌] 오영균 기자 = 대전의 대표 관광콘텐츠로 자리 잡은 빵지도가 도시철도 이용객을 늘리고 지역 관광을 활성화하기 위한 수단으로 활용된다. 대전교통공사는 한국관광공사 대전충남지사와 협력해 도시철도 역사 내 대전 빵지도 안내 서비스를 운영한다고 8일 밝혔다.
     https://www.newspim.com/news/view/20261208000908
   - 한국철도일보: [한국철도일보 박지현 기자] 대전교통공사가 한국관광공사 대전충남지사와 함께 대전의 대표 관광콘텐츠인 '빵지도'를 활용해 도시철도 이용 활성화와 지역 관광객 유치에 나선다. 대전교통공사는 지난달 양 기관이 체결한 '지역관광 활성화 및 도시철도 이용 촉진을 위한 업무협약'의 첫 후속사업으로
     https://www.korearailroad.kr/news/articleView.html?idxno=227798
-  - 뉴데일리 충청세종: 
-    https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZMXY0aE53QlI2OTRtSWpoaUdzQTdQZVprRWFkUTludkFROHJFcjliWWJoQkZzM0ltclhOMGFfZU1VT1dMcldGRlpmYmRETllmQTFnRjJFWjJ4VTI0YzNFYW9sTlBRUi0xYnFoZy1WMWh2Q3NWREpwUEd30gF_QVVfeXFMTW1PMFpCX2NkUjJwWWpheEdablJGVWZVU1ZoVFpvcXNzOVJrblJua2RnV1dMclQxc1ZmVlpGOWVnUnNiSUtUUEczQWVZNzVTWmxhZjMwT3BxUTlYRVNyMGNqRmZYMXlXZzAtQWxPMUpWZ2pDS1l6Nm1JY1ZrRURLMA?oc=5
+  - 뉴데일리: 대전 지하철역에서 지역 유명 빵집과 관광명소 정보를 한눈에 볼 수 있는 ‘대전 빵지도’를 손쉽게 받아볼 수 있게 됐다. 대전교통공사는 한국관광공사 대전충남지사와 협력해 대전의 대표 관광콘텐츠인 ‘빵지도’를 활용한 도시철도 이용 활성화와 외지 관광객 유치에 나선다고 밝혔다.
+    https://cc.newdaily.co.kr/site/data/html/2026/12/08/2026120850241.html
 
 ### 경북문화관광공사, APEC 열기 이어 중국 관광시장 공략
 - 매체 3곳 · BBS불교방송 · 경상북도 정치, 시회, 경제, 단체행사, 읍면동 소식 및 생활정보 수록 · 세계일보  ← 여러 곳이 썼다
@@ -377,8 +388,8 @@
     https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74698
   - 호텔앤레스토랑: 정부가 연간 방한 외국인 관광객 3000만 명 달성 목표 시점을 2030년에서 2028년으로 앞당겼다. 지방공항과 지역 교통망을 확충해 방한객의 지역 유입을 늘리고, 비수도권 숙박시설과 관광 콘텐츠를 보강해 입국부터 체류·소비까지 지역에서 이어지는 관광 구조를 만든다는 계획이다.
     https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22638
-  - 대한민국 정책브리핑: 
-    https://news.google.com/rss/articles/CBMiakFVX3lxTFBWdGV1RzAtdUZYZ3EwMlJwQU9RWm52UFduYmFEaEtYeFBCanU2cUllWjdDeEtsbjBDR09sOWJ2UnNVQTJxdGljUGFka0hCYXU5c2lSUk9ielBQMUxQSVZHdGJTNklybG8yV2c?oc=5
+  - 대한민국 정책브리핑: 이재명 대통령이 12월 7일 영종도 인천국제공항 1터미널에 위치한 하이커 스테이션을 방문해 현장 관계자들을 격려하고 있다. ,이재명 대통령이 12월 7일 영종도 인천국제공항 1터미널에 - 정책브리핑 | 뉴스 | 사진
+    https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74700
 
 ### [기획·한중교류] 韓 에어프레미아, 中 본토 첫 하늘길 열었다...서울~닝보 정기노선 취항
 - 매체 3곳 · 내외뉴스통신 · 세계일보 · 연합뉴스  ← 여러 곳이 썼다
@@ -388,15 +399,6 @@
     https://www.yna.co.kr/view/AKR20261208040300003
   - 세계일보: 
     https://news.google.com/rss/articles/CBMia0FVX3lxTE9MRjhfaFdWZ3ZmOW9iZTZybmxReWE4c1ZGV3VTejZjM3E4YXV3MjhYQnpMX0ZzV2RpMjhhdVhPNVd0RVpCd0U5VUYxSnhjQzRhc3U5aW92NmhoakNTSFpLNmNITEZWNUVTXzc40gFUQVVfeXFMTU02ZV9LYUU5NkdGYXF1S2p5aE9lMVJSZjJkd09hMmdKYklrNFQxSmo1dXlRV0ZlV2FJbmJ6bmMyaHo2U2VMcG9GNHlZRVA1QzlkSG0w?oc=5
-
-### '여객기에 폭탄 설치' 협박에 크로아티아 수도 공항 한때 폐쇄
-- 매체 3곳 · YTN · 연합뉴스 · 파이낸셜뉴스  ← 여러 곳이 썼다
-  - 연합뉴스: (요하네스버그=연합뉴스) 나확진 특파원 = 크로아티아 수도 자그레브로 가던 튀르키예발 여객기에 폭탄이 설치됐다는 협박에 자그레브 프라뇨 투지만 ...
-    https://www.yna.co.kr/view/AKR20261207165900099
-  - 파이낸셜뉴스: 크로아티아 수도 자그레브로 향하던 튀르키예발 여객기에 폭탄이 설치됐다는 협박 전화가 걸려 와 자그레브 국제공항이 3시간 넘게 전면 폐쇄되는 소동이 빚어졌다. 경찰의 기내 정밀 수색 결과 폭발물이나 수상한 물체는 발견되지 않았다.
-    https://www.fnnews.com/news/202612080054199409
-  - YTN: 크로아티아 수도 자그레브로 가던 튀르키예발 여객기에 폭탄이 설치됐다는 협박에 자그레브 공항이 한때 폐쇄됐습니다. 자그레브 공항은 성명을 통해 현지 시간 7일 아침 튀르키예 이스탄불에서 출발한 터키항공 여객기에 폭탄이 설치됐다는 전화가 걸려 왔다고 밝혔습니다.
-    https://www.ytn.co.kr/_ln/0104_202612072322530266
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 34건)
 
@@ -639,7 +641,7 @@
     https://www.yna.co.kr/view/AKR20261208082600063
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 37개 확인, 사진 줄 2개)
+(자유 이용 사진: 이름 후보 37개 확인, 사진 줄 1개)
 
 ### 🔥 화제(매체 37곳) [startrip] '폭설', 빼앗긴 박스오피스 1위 자리 탈환 [박스오피스]
 - 매체 3곳 · ER 이코노믹리뷰 · 뉴스컬처 · 머니투데이  ← 여러 곳이 썼다
@@ -651,6 +653,12 @@
     https://www.nc.press/news/articleView.html?idxno=632854
   - ER 이코노믹리뷰: ‘폭설’이 12월 8일 하루 2만5104명을 동원하며 이틀 연속 박스오피스 1위를 지켰다. 누적 관객수는 113만8220명이다.
     https://www.econovill.com/news/articleView.html?idxno=760109
+
+### 🔥 화제(매체 22곳) [startrip] 방탄소년단, 비욘세 기록 넘었다…빌보드 연간 투어 매출 1위
+- 매체 1곳 · 연합뉴스TV
+- 사진(자유 이용, 비욘세): `![비욘세 · 사진 Raph_PH · CC BY 2.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg)`
+  - 연합뉴스TV: 그룹 방탄소년단(BTS)이 비욘세가 세운 빌보드 연간 투어 매출 기록을 갈아치웠습니다. 한국 가수가 빌보드 연말 결산 ‘톱 투어’ 차트에서 1위에 오른 건 처음입니다.
+    https://www.yonhapnewstv.co.kr/news/AKR20261209151554mR3
 
 ### 🔥 화제(매체 20곳) [startrip] BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)
 - 매체 1곳 · 연합뉴스
@@ -670,7 +678,6 @@
 
 ### 🔥 화제(매체 8곳) [startrip] '틈만나면' 엑소 카이 "최근 배우 소속사 사장님께 길거리 캐스팅 당해"
 - 매체 3곳 · SBS연예뉴스 · iMBC 연예 · 스타뉴스  ← 여러 곳이 썼다
-- 사진(자유 이용, 카이): `![카이 · 사진 티비텐 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/f/ff/210205_%EC%B9%B4%EC%9D%B4.png)`
   - SBS연예뉴스: 데뷔 15년 차를 맞은 그룹 엑소 멤버 카이가 최근 길거리 캐스팅을 당한 기막힌 일화를 공개한다. 오는 8일 화요일 밤 9시 방송되는 SBS 예능 '틈만나면,'에서는 '투유 MC' 유재석, 유연석과 함께 '틈친구'로 출격한 엑소 카이, 세훈이 서울 자양동의 틈새 시간을 찾아간다.
     https://ent.sbs.co.kr/news/article.do?article_id=E10010325613
   - 스타뉴스: 그룹 엑소 멤버 카이가 30대에 길거리 캐스팅을 당한 일화를 공개했다. 8일 방송된 SBS 예능 프로그램 '틈만나면,'에서는 유재석, 유연석이 엑소 카이, 세훈과 함께 서울 광진구 자양동을 찾았다.
@@ -694,7 +701,6 @@
 
 ### 🔥 화제(매체 7곳) [drama] 오윤아·안솔빈 ‘금지된 여자’ 대본 리딩 공개… 내년 1월 18일 첫 방송
 - 매체 2곳 · 여론조사에 강한 신문- 천지일보 · 한국경제  ← 여러 곳이 썼다
-- 사진(자유 이용, 오윤아): `![오윤아 · 사진 TV10 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/2/25/Oh_Yoon-ah_in_April_2026.png)`
   - 여론조사에 강한 신문- 천지일보: [천지일보=박선아 기자] 오윤아와 안솔빈이 욕망과 복수로 얽힌 모녀의 이야기로 안방극장을 찾는다. KBS 2TV 새 일일드라마 ‘금지된 여자’ 측은 8일 주요 출연진이 한자리에 모인 대본 리딩 현장을 공개했다.
     https://www.newscj.com/news/articleView.html?idxno=3455554
   - 한국경제: '흑백요리사3' 내년 1월 5일 공개, 김수영 기자, 연예
@@ -710,84 +716,75 @@
   - 경향신문: 걸그룹 뉴진스가 내년 상반기 새 앨범을 내고 해린·혜인 2인조로 복귀한다. 이어 "하니는 솔로 아티스트로서 음악 활동을 이어간다"며 "하니는 여러 자작곡을 선보여 왔으며, 앞으로도 자신의 생각과 취향을 오롯이 담은 음악을 발표할 수 있도록 준비 중"이라고 밝혔다.
     https://www.khan.co.kr/article/202612081419001
 
-### 🔥 화제(매체 5곳) [drama] MBC 새 일일드라마 '효녀 구복이' 대본리딩 공개…김시은·서준영·안내상 첫 호흡
-- 매체 2곳 · 뉴스버즈(newsbuzz) · 스페셜타임스  ← 여러 곳이 썼다
-  - 스페셜타임스: MBC 새 일일드라마 '효녀 구복이'가 주요 출연진이 모인 대본리딩 현장을 8일 공개했다. 이 작품은 '가족관계증명서' 후속으로 2027년 1월 첫 방송될 예정이다.
-    https://www.specialtimes.co.kr/news/articleView.html?idxno=495529
-  - 뉴스버즈(newsbuzz): 내년 1월 첫 방송을 앞둔 MBC 새 일일드라마 ‘효녀 구복이’가 주역 배우들의 뜨거운 연기 열정과 빈틈없는 호흡이 돋보인 첫 대본리딩 현장을 공개하며 안방극장 출격 준비에 속도를 내고 있다. 최근 방송가에 따르면 ‘가족관계증명서’ 후속으로 편성된 ‘효녀 구복이’는 집안의 사고뭉치로 취
-    https://www.newsbuzz.co.kr/news/articleView.html?idxno=27657
-  - 스페셜타임스: MBC 새 일일드라마 '효녀 구복이'가 주요 출연진이 총출동한 대본리딩 현장을 공개했다. 이 드라마는 2027년 1월 '가족관계증명서' 후속으로 첫 방송될 예정이다.
-    https://www.specialtimes.co.kr/news/articleView.html?idxno=496210
-
 ---
-거리 123건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 121건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
 
 관광청·방송사·소속사·배급사 공식 유튜브만 모았다. 영상 제목·설명의 사실로 기사를 쓰고,
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
-(검색어 34개 · 고른 영상 15개)
+(검색어 33개 · 고른 영상 15개)
 
 ## EXO-KASE 엑소-카이세훈 'Waking Up The City' MV
-- 채널 SMTOWN · 조회수 10,194,894회 · 7일 전
+- 채널 SMTOWN · 조회수 10,197,997회 · 7일 전
 - `@youtube wWvcqdz_jgE` · https://www.youtube.com/watch?v=wWvcqdz_jgE
 
-## [69회 선공개] 카이, ‘EXO 마지막 멤버’ 유재석 향해 날리는 끊임없는 구애↗
-- 채널 SBS Entertainment · 조회수 582,787회 · 1일 전
-- `@youtube _RIecqOXlLo` · https://www.youtube.com/watch?v=_RIecqOXlLo
-
-## Waking Up The City - EXO-KASE [뮤직뱅크/Music Bank] | KBS 261204 방송
-- 채널 KBS Kpop · 조회수 228,563회 · 4일 전
-- `@youtube DGUa7Z_6DkE` · https://www.youtube.com/watch?v=DGUa7Z_6DkE
-
 ## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 214,219회 · 3일 전
+- 채널 KBS Drama · 조회수 214,530회 · 3일 전
 - `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
 
 ## [가족관계증명서 94회 예고] ＂얼마나 잘 살고 있는지＂, MBC 261204 방송
-- 채널 MBCdrama · 조회수 209,186회 · 6일 전
+- 채널 MBCdrama · 조회수 209,267회 · 6일 전
 - `@youtube -I8Tta3btDQ` · https://www.youtube.com/watch?v=-I8Tta3btDQ
 
 ## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 200,237회 · 2일 전
+- 채널 KBS Drama · 조회수 200,696회 · 2일 전
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
 
 ## Na Yoon Kwon&KYUNGMIN (TWS) - Expectation｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 192,288회 · 5일 전
+- 채널 1theK Live - 원더케이 라이브 · 조회수 193,373회 · 5일 전
 - `@youtube sjtcd5u2prg` · https://www.youtube.com/watch?v=sjtcd5u2prg
 
 ## [스페셜 예고] "사기 전과 2범을 누가 믿어주겠어요?" 새롭게 시작하는 그날의 진실 #두번째시그널
-- 채널 tvN DRAMA · 조회수 189,609회 · 5일 전
+- 채널 tvN DRAMA · 조회수 189,842회 · 5일 전
 - `@youtube dgXIaTwbvXg` · https://www.youtube.com/watch?v=dgXIaTwbvXg
 
 ## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 134,383회 · 2일 전
+- 채널 KBS Drama · 조회수 134,660회 · 2일 전
 - `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
 
 ## [12월 15일 예고] 공명×한효주×유재석×유연석, 네 사람의 케미가 돋보이는 미션 정복기⭐
-- 채널 SBS Entertainment · 조회수 120,418회 · 1일 전
+- 채널 SBS Entertainment · 조회수 122,182회 · 1일 전
 - `@youtube M6Zz5WpiD54` · https://www.youtube.com/watch?v=M6Zz5WpiD54
 
 ## [가족관계증명서 93회 예고] ＂내가 인연 끊자고 했지＂, MBC 261202 방송
-- 채널 MBCdrama · 조회수 113,962회 · 7일 전
+- 채널 MBCdrama · 조회수 113,964회 · 7일 전
 - `@youtube ic3o8wvupHQ` · https://www.youtube.com/watch?v=ic3o8wvupHQ
 
 ## [73화 예고] 정말 고은설이 속아 줄까? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 113,856회 · 4일 전
+- 채널 KBS Drama · 조회수 113,808회 · 4일 전
 - `@youtube NS6bRdbI_Do` · https://www.youtube.com/watch?v=NS6bRdbI_Do
 
-## [레전드 SONG] 유재석의 험난한 엑소 플래닛 적응기ㅋㅋ 무한도전X엑소 댄싱킹 특집 MBC160917방송
-- 채널 MBCentertainment · 조회수 109,462회 · 2일 전
-- `@youtube rsp8J9ZR9vs` · https://www.youtube.com/watch?v=rsp8J9ZR9vs
-
-## EXO-KASE (엑소-카이세훈) - Waking Up The City | Show! MusicCore | MBC261205방송
-- 채널 MBCkpop · 조회수 100,573회 · 3일 전
-- `@youtube _5mAuqXM_Pw` · https://www.youtube.com/watch?v=_5mAuqXM_Pw
-
 ## [MV] KIM JONGHYEON(김종현) _ Happiness Score(행복지수)
-- 채널 1theK (원더케이) · 조회수 92,188회 · 4일 전
+- 채널 1theK (원더케이) · 조회수 92,482회 · 4일 전
 - `@youtube 6hDHIKm0FQE` · https://www.youtube.com/watch?v=6hDHIKm0FQE
+
+## [가족관계증명서 95회 예고] ＂나 없는 새 진짜 재밌는 짓 했더라?＂, MBC 261207 방송
+- 채널 MBCdrama · 조회수 84,730회 · 4일 전
+- `@youtube 455e-5nunp4` · https://www.youtube.com/watch?v=455e-5nunp4
+
+## [라이어 12회 예고] ＂민준호의 계획이라고요＂, MBC 261205 방송
+- 채널 MBCdrama · 조회수 78,873회 · 4일 전
+- `@youtube cVCzZ_8fK7c` · https://www.youtube.com/watch?v=cVCzZ_8fK7c
+
+## [8화 예고] 여기서 널 죽이는 게 어떨까 [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 72,849회 · 3일 전
+- `@youtube bEECZSPyE48` · https://www.youtube.com/watch?v=bEECZSPyE48
+
+## [가족관계증명서 96회 예고] ＂네가 그랬니?＂, MBC 261208 방송
+- 채널 MBCdrama · 조회수 66,115회 · 1일 전
+- `@youtube 6x5Cnrol6uw` · https://www.youtube.com/watch?v=6x5Cnrol6uw
 
 
 

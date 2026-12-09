@@ -8,12 +8,14 @@ kind: 보도자료
 title: 단양문화예술회관, 13일 청주오페라앙상블 '음악다방' 공연
 source_name: ''
 source_url: ''
-summary: "단양문화예술회관이 13일 청주오페라앙상블의 '찾아가는 음악다방' 공연을 연다. 성악가들이 첼로 연주에 맞춰 가곡과 오페라 아리아를
-  노래한다. 충북문화재단과 단양군이 주최하는 문예회관 활성화 지원사업의 하나다."
+summary: 단양문화예술회관이 13일 청주오페라앙상블의 '찾아가는 음악다방' 공연을 연다. 성악가들이 첼로 연주에 맞춰 가곡과 오페라 아리아를
+  노래한다. 충북문화재단과 단양군이 주최하는 문예회관 활성화 지원사업의 하나다.
 sources:
-  - https://www.ccdn.co.kr/news/articleView.html?idxno=1116138
-  - https://www.inews365.com/news/article.html?no=946819
-status: approved
+- https://www.ccdn.co.kr/news/articleView.html?idxno=1116138
+- https://www.inews365.com/news/article.html?no=946819
+status: published
+published_id: c-b824a8af6c545458ea5d8a647d36d5fd48f2ca5c
+published_on: '2026-12-09'
 ---
 단양에서 첼로 선율에 맞춘 성악 공연을 만날 수 있게 됐다. 가곡부터 오페라 아리아까지 귀에 익은 곡으로 꾸려졌다.
 

@@ -10,9 +10,11 @@ source_url: ''
 summary: 한-아세안센터가 라오스 정보문화관광부와 9일 비엔티안에서 관광 마케팅 전략을 논의한다. 디지털 기술과 인공지능, 스토리텔링을 결합해
   라오스 관광의 경쟁력을 높이는 방안이 핵심이다. 한국인 관광객 유치 방안도 함께 모색한다.
 sources:
-  - https://www.dongponews.net/news/articleView.html?idxno=62151
-  - https://www.yna.co.kr/amp/view/AKR20261207133400371
-status: approved
+- https://www.dongponews.net/news/articleView.html?idxno=62151
+- https://www.yna.co.kr/amp/view/AKR20261207133400371
+status: published
+published_id: c-e8ecb45aa0867d6075a083ffbb13201205623398
+published_on: '2026-12-09'
 ---
 라오스 관광을 디지털 기술로 알리는 방안이 논의된다. 데이터와 인공지능, 스토리텔링을 결합해 한국인 관광객 유치 전략을 구체화하는 자리다.
 

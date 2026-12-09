@@ -11,10 +11,12 @@ source_url: ''
 summary: 뉴진스가 내년 상반기 새 앨범으로 3년 만에 컴백한다. 그룹 활동은 해린과 혜인 2인조로 이어진다. 하니는 솔로 음악 활동을, 민지는
   연기 활동을 이어간다.
 sources:
-  - https://www.yna.co.kr/view/AKR20261208113500005
-  - https://www.yna.co.kr/view/AKR20261208113552005
-  - https://www.khan.co.kr/article/202612081419001
-status: approved
+- https://www.yna.co.kr/view/AKR20261208113500005
+- https://www.yna.co.kr/view/AKR20261208113552005
+- https://www.khan.co.kr/article/202612081419001
+status: published
+published_id: c-454354e575d62b5aa8c9aac6f9ee3f9da9b7d4c7
+published_on: '2026-12-09'
 ---
 뉴진스가 3년 만에 새 앨범으로 돌아온다. 다만 다섯 멤버가 함께 서는 무대는 아니다.
 

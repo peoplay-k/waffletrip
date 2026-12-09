@@ -7,12 +7,14 @@ kind: 보도자료
 title: 대전교통공사, 도시철도역에 '빵지도' 안내서비스 도입
 source_name: ''
 source_url: ''
-summary: "대전교통공사가 도시철도 역사에 '빵지도' 안내 서비스를 들였다. 한국관광공사 대전충남지사와 함께 지역관광 활성화 협약의 첫 사업이다.
-  이용객은 역에서 유명 빵집과 주변 관광지를 잇는 경로를 확인할 수 있다."
+summary: 대전교통공사가 도시철도 역사에 '빵지도' 안내 서비스를 들였다. 한국관광공사 대전충남지사와 함께 지역관광 활성화 협약의 첫 사업이다.
+  이용객은 역에서 유명 빵집과 주변 관광지를 잇는 경로를 확인할 수 있다.
 sources:
-  - https://www.newspim.com/news/view/20261208000908
-  - https://www.korearailroad.kr/news/articleView.html?idxno=227798
-status: approved
+- https://www.newspim.com/news/view/20261208000908
+- https://www.korearailroad.kr/news/articleView.html?idxno=227798
+status: published
+published_id: c-77fe875f64133ad761878a6938424908290522cb
+published_on: '2026-12-09'
 ---
 대전 도시철도역에서 유명 빵집과 관광지를 잇는 길을 바로 찾을 수 있게 됐다. 대전의 대표 관광콘텐츠로 자리 잡은 '빵지도'를 대중교통 이용 활성화 수단으로 끌어왔다.
 

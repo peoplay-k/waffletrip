@@ -8,12 +8,14 @@ kind: 보도자료
 title: 기생충박물관, '기생충 탐정단' 체험형 특별전 개최
 source_name: ''
 source_url: ''
-summary: "한국건강관리협회가 기생충박물관에서 체험형 특별기획전을 연다. 관람객이 탐정이 돼 증상과 단서로 감염 경로를 추리하는 방식이다.
-  전시는 내년 10월 30일까지 서울 강서구에서 열린다."
+summary: 한국건강관리협회가 기생충박물관에서 체험형 특별기획전을 연다. 관람객이 탐정이 돼 증상과 단서로 감염 경로를 추리하는 방식이다. 전시는
+  내년 10월 30일까지 서울 강서구에서 열린다.
 sources:
-  - https://www.jeonmae.co.kr/news/articleView.html?idxno=1320472
-  - https://newsyonhap.com/news/144035
-status: approved
+- https://www.jeonmae.co.kr/news/articleView.html?idxno=1320472
+- https://newsyonhap.com/news/144035
+status: published
+published_id: c-73759cee77ea577e010819a8d62701731bbe0acf
+published_on: '2026-12-09'
 ---
 관람객이 직접 탐정이 되어 몸속 기생충 사건을 추리하는 전시가 열린다. 체험으로 감염 경로를 알아보는 방식이다.
 

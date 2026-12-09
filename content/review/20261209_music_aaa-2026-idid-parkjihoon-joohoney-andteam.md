@@ -5,17 +5,19 @@ category: music
 region: ''
 section: news
 kind: 해설
-title: "'AAA 2026', 아이딧·박지훈·주헌·&TEAM 수상"
+title: '''AAA 2026'', 아이딧·박지훈·주헌·&TEAM 수상'
 source_name: ''
 source_url: ''
-summary: "'아시아 아티스트 어워즈 2026'이 5일 대만 가오슝에서 열렸다. 아이딧은 넥스트 제너레이션, 박지훈은 올해의 배우 대상을 받았다.
-  몬스타엑스 주헌과 &TEAM도 각각 솔로 무대와 베스트 아티스트상으로 이름을 올렸다."
+summary: '''아시아 아티스트 어워즈 2026''이 5일 대만 가오슝에서 열렸다. 아이딧은 넥스트 제너레이션, 박지훈은 올해의 배우 대상을
+  받았다. 몬스타엑스 주헌과 &TEAM도 각각 솔로 무대와 베스트 아티스트상으로 이름을 올렸다.'
 sources:
-  - https://enews.imbc.com/News/RetrieveNewsInfo/527211
-  - https://www.newspim.com/news/view/20261207000039
-  - https://www.starnewskorea.com/music/2026/12/08/2026120810081041005
-  - https://enews.imbc.com/News/RetrieveNewsInfo/527250
-status: approved
+- https://enews.imbc.com/News/RetrieveNewsInfo/527211
+- https://www.newspim.com/news/view/20261207000039
+- https://www.starnewskorea.com/music/2026/12/08/2026120810081041005
+- https://enews.imbc.com/News/RetrieveNewsInfo/527250
+status: published
+published_id: c-16ddfa4b11830c0109af920508cabe77c5348cf5
+published_on: '2026-12-09'
 ---
 '아시아 아티스트 어워즈 2026(AAA 2026)'에서 여러 아티스트가 상을 받았다. 시상식은 5일 대만 가오슝 내셔널 스타디움에서 열렸다.
 

@@ -10,10 +10,12 @@ source_url: ''
 summary: 담양군이 24~25일 메타세쿼이아랜드에서 제8회 담양 산타축제를 연다. 크리스마스 연휴에 맞춰 공연과 체험, 야간경관을 결합했다.
   메타세쿼이아길은 크리스마스 조명으로 꾸며진다.
 sources:
-  - https://news.mtn.co.kr/article/2026120913274235989
-  - https://www.pressian.com/pages/articles/2026120911411104997
-  - http://newssunday.co.kr/news/view.php?no=257242
-status: approved
+- https://news.mtn.co.kr/article/2026120913274235989
+- https://www.pressian.com/pages/articles/2026120911411104997
+- http://newssunday.co.kr/news/view.php?no=257242
+status: published
+published_id: c-5b7a5c3368fcbbccb910116b75ecd5f0b2a36f02
+published_on: '2026-12-09'
 ---
 담양에서 크리스마스 연휴를 겨울 축제로 보낼 수 있게 됐다. 공연과 체험, 야간경관을 한데 묶은 행사다.
 
