@@ -7,15 +7,17 @@ kind: 해설
 title: 신라 금동귀걸이 나온 단양 적성고분군, 133억 들여 역사문화 관광거점으로
 source_name: ''
 source_url: ''
-summary: 단양군이 적성고분군 일원을 역사문화 관광거점으로 만든다. 국가유산청 공모에 선정돼 2030년까지 133억 원을 들인다. 17만5192㎡ 부지에서 탐방센터 등 14개 사업이 추진된다.
+summary: 단양군이 적성고분군 일원을 역사문화 관광거점으로 만든다. 국가유산청 공모에 선정돼 2030년까지 133억 원을 들인다. 17만5192㎡
+  부지에서 탐방센터 등 14개 사업이 추진된다.
 sources:
 - https://www.khan.co.kr/article/202612091326001
 - https://www.newspim.com/news/view/20261209000427
 - https://www.yna.co.kr/view/AKR20261209111300064
 - https://www.inews365.com/news/article.html?no=947241
-status: approved
+status: published
+published_id: c-9ef5c4e531890900f01666875a5548ef0ad96dfb
+published_on: '2026-12-10'
 ---
-
 충북 단양군이 적성고분군 일원을 관광거점으로 키운다. 군은 국가유산청이 주관한 '2027년 역사문화권 정비사업' 공모에 선정됐다고 9일 밝혔다.
 
 ## 4년간 133억, 14개 사업

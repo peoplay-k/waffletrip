@@ -7,15 +7,17 @@ kind: 해설
 title: 전주도서관여행 올해 164회 운영에 2617명 참여…책 읽으며 하룻밤 '전주서 스테이' 첫선
 source_name: ''
 source_url: ''
-summary: 전주시가 올해 '전주도서관여행'을 164회 운영해 2617명이 참여했다. 책을 읽으며 하룻밤 머무는 '전주서 스테이'도 처음 선보였다. 참여자 만족도는 평균 96.83점이었다.
+summary: 전주시가 올해 '전주도서관여행'을 164회 운영해 2617명이 참여했다. 책을 읽으며 하룻밤 머무는 '전주서 스테이'도 처음 선보였다.
+  참여자 만족도는 평균 96.83점이었다.
 sources:
 - http://www.jeonmin.co.kr/news/articleView.html?idxno=451990
 - http://www.inews24.com/view/2035516
 - https://www.domin.co.kr/news/articleView.html?idxno=1578391
 - https://www.yna.co.kr/view/AKR20261209064200055
-status: approved
+status: published
+published_id: c-46a27ce33bb694d283b4b8c4b095d2754f3e8ff0
+published_on: '2026-12-10'
 ---
-
 전북 전주시가 올해 '전주도서관여행'을 마무리했다. 시는 9일 올해 프로그램을 모두 164회 운영했다고 밝혔다. 참여자는 2617명이다.
 
 ## 도서관에서 서점·정원으로

@@ -7,15 +7,17 @@ kind: 해설
 title: 파크 하얏트, 베트남 첫 리조트 푸꾸옥에 열었다…APEC 앞둔 섬에 고급 숙소 늘어
 source_name: ''
 source_url: ''
-summary: 파크 하얏트가 베트남 첫 리조트를 푸꾸옥에 열었다. 65헥타르 해변 부지에 베트남 전통 마을을 본떠 지었다. 푸꾸옥은 2027년 APEC 고위급 회의를 앞두고 공항 확장도 진행 중이다.
+summary: 파크 하얏트가 베트남 첫 리조트를 푸꾸옥에 열었다. 65헥타르 해변 부지에 베트남 전통 마을을 본떠 지었다. 푸꾸옥은 2027년 APEC
+  고위급 회의를 앞두고 공항 확장도 진행 중이다.
 sources:
 - https://e.vnexpress.net/news/travel/park-hyatt-opens-first-resort-in-vietnam-on-phu-quoc-5153905.html
 - https://www.vietnam.vn/ko/pho-bi-thu-tinh-uy-dinh-van-noi-du-khai-truong-khu-nghi-duong-ven-bien-park-hyatt-phu-quoc
 - https://www.vietnam.vn/ko/apec-2027-bai-1-co-hoi-nang-tam-phu-quoc-thanh-diem-den-hoi-nghi-quoc-te
 - https://www.vietnam.vn/ko/abb-cung-cap-giai-phap-ha-tang-dien-tin-cay-cho-san-bay-phu-quoc-huong-toi-apec-2027
-status: approved
+status: published
+published_id: c-5299bf0349587c124eecd8168279c82f40e21c7c
+published_on: '2026-12-10'
 ---
-
 '파크 하얏트 푸꾸옥'이 문을 열었다. 파크 하얏트 브랜드가 베트남에 낸 첫 리조트다. 개장식에는 딘 반 노이 성 당위원회 부서기가 참석했다.
 
 ## 65헥타르 해변에 마을처럼

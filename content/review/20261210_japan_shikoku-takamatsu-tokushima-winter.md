@@ -7,15 +7,17 @@ kind: 해설
 title: 시코쿠 가는 길 넓어진다…에어서울 다카마쓰 편도 8만9200원, 도쿠시마는 겨울 전세기
 source_name: ''
 source_url: ''
-summary: 에어서울이 인천~다카마쓰 항공권을 편도 총액 8만9200원부터 판다. 특가에도 위탁 수하물 15kg이 무료다. 도쿠시마에는 대한항공 전세기 상품이 나왔다.
+summary: 에어서울이 인천~다카마쓰 항공권을 편도 총액 8만9200원부터 판다. 특가에도 위탁 수하물 15kg이 무료다. 도쿠시마에는 대한항공
+  전세기 상품이 나왔다.
 sources:
 - https://thetravelnews.co.kr/2026/12/air-seoul-takamatsu-christmas-promotion-2026/
 - https://www.news1.kr/industry/general-industry/6381435
 - https://www.straightnews.co.kr/news/articleView.html?idxno=316344
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72942
-status: approved
+status: published
+published_id: c-6305b33f7c286b12ce7f79aee6bfab36e3ca8070
+published_on: '2026-12-10'
 ---
-
 일본 시코쿠로 가는 겨울 선택지가 늘었다. 정기편이 뜨는 다카마쓰에는 특가가 나왔다. 정기편이 없는 도쿠시마에는 전세기가 들어간다.
 
 ## 다카마쓰, 편도 8만9200원부터
