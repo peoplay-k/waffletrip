@@ -4,18 +4,20 @@ channel: travel
 region: industry
 section: flight
 kind: 해설
-title: "진에어, 'A321neo' 1호기 김포~제주 노선 투입…내년 말까지 10대 도입"
+title: 진에어, 'A321neo' 1호기 김포~제주 노선 투입…내년 말까지 10대 도입
 source_name: ''
 source_url: ''
-summary: 진에어가 8일 에어버스 'A321neo' 1호기 운항을 시작했다. 이달 안에 2호기를 들여오고 내년 말까지 10대를 순차 도입한다. 좌석은 기존 기종보다 16% 늘어난 220석이다.
+summary: 진에어가 8일 에어버스 'A321neo' 1호기 운항을 시작했다. 이달 안에 2호기를 들여오고 내년 말까지 10대를 순차 도입한다.
+  좌석은 기존 기종보다 16% 늘어난 220석이다.
 sources:
-  - https://www.yna.co.kr/view/AKR20261209143000003
-  - https://www.cstimes.com/news/articleView.html?idxno=731291
-  - https://www.asiae.co.kr/article/2026120916372986839
-  - https://www.mt.co.kr/industry/2026/12/09/2026120915305535293
-status: approved
+- https://www.yna.co.kr/view/AKR20261209143000003
+- https://www.cstimes.com/news/articleView.html?idxno=731291
+- https://www.asiae.co.kr/article/2026120916372986839
+- https://www.mt.co.kr/industry/2026/12/09/2026120915305535293
+status: published
+published_id: c-43ca8a0138eab301972a0ff73ac6612de5a80ed3
+published_on: '2026-12-10'
 ---
-
 진에어가 에어버스의 차세대 항공기 'A321neo'를 처음 띄웠다. 김포~제주 노선에 1호기를 투입하며 기단 교체에 속도를 낸다.
 
 진에어는 9일 지난 8일 'A321neo' 1호기 운항을 시작했다고 밝혔다. 이달 안에 2호기를 추가로 들여오면 올해 안에 두 대가 운항에 나선다. 내년 말까지는 모두 10대를 순차적으로 도입할 계획이다.

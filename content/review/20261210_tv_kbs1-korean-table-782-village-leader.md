@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS1 '한국인의 밥상' 782회, 마을을 돌보는 이장들에게 주민이 차린 '정(情) 밥상'"
+title: KBS1 '한국인의 밥상' 782회, 마을을 돌보는 이장들에게 주민이 차린 '정(情) 밥상'
 source_name: ''
 source_url: ''
-summary: KBS1 '한국인의 밥상' 782회가 10일 저녁 7시 40분 방송된다. 전북 완주, 충남 부여·예산의 이장 세 명을 위해 주민들이 한 상을 차린다. 최수종이 프리젠터를 맡았다.
+summary: KBS1 '한국인의 밥상' 782회가 10일 저녁 7시 40분 방송된다. 전북 완주, 충남 부여·예산의 이장 세 명을 위해 주민들이
+  한 상을 차린다. 최수종이 프리젠터를 맡았다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/table
-status: approved
+- https://program.kbs.co.kr/1tv/culture/table
+status: published
+published_id: c-0b57de04c619c4c578a8c38e9febd20eab523d93
+published_on: '2026-12-10'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 한국인의 밥상 | 회차 · 782회

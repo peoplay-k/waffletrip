@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '명의' 11일 방송, 내시경에서 놓치기 쉬운 '미만형 위암'을 다룬다"
+title: EBS '명의' 11일 방송, 내시경에서 놓치기 쉬운 '미만형 위암'을 다룬다
 source_name: ''
 source_url: ''
-summary: EBS1 '명의'가 11일 밤 9시 55분 '내시경을 속이는 위암이 있다?' 편을 방송한다. 소화기내과 박재명 교수가 미만형과 장형 위암의 차이를 설명한다. 유형에 따라 달라지는 치료법도 짚는다.
+summary: EBS1 '명의'가 11일 밤 9시 55분 '내시경을 속이는 위암이 있다?' 편을 방송한다. 소화기내과 박재명 교수가 미만형과 장형
+  위암의 차이를 설명한다. 유형에 따라 달라지는 치료법도 짚는다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005711184
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005711184
+status: published
+published_id: c-c39f90b8c26ed5f0f5263c8ebf6278b380db11db
+published_on: '2026-12-10'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 명의
