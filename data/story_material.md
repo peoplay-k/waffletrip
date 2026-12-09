@@ -1,4 +1,4 @@
-# 오늘 쓸 기사거리 (2026-12-09)
+# 오늘 쓸 기사거리 (2026-12-10)
 
 여러 매체가 같은 건을 쓴 것부터 놓았다. **문장을 옮기지 말고**
 사실만 가져다 우리 문장으로 쓴다. 인용한 매체는 본문에 밝힌다.
@@ -22,30 +22,7 @@
   - 투어코리아: [투어코리아=조성란 기자] 한국의 흥겨운 사물놀이 장단부터 역동적인 브레이킹, 태평양 섬의 전통 춤까지 세계 각국의 공연예술이 괌에서 한데 어우러졌다. 휴양지로 익숙한 괌이 국경과 세대, 장르를 뛰어넘는 글로벌 문화예술 교류의 무대로 변신했다.
     https://www.tournews21.com/news/articleView.html?idxno=150092
 
-### Guam International Dance Festival 2026 Strengthens Cultural Tourism and Global Connections
-- 매체 2곳 · The Guam Daily Post · eTurboNews  ← 여러 곳이 썼다
-  - eTurboNews: Guam is strengthening its position as an international cultural tourism destination following the successful conclusion of the second Guam International Dance F
-    https://eturbonews.com/guam-international-dance-festival-2026-cultural-tourism/
-  - The Guam Daily Post: More than 300 performers from Guam and around the world took the stage at the second annual Guam International Dance Festival, which wrapped up Sunday at SandCa
-    https://www.postguam.com/news/local/2nd-annual-guam-international-dance-festival-crowns-champion/article_8c967899-5092-4915-aff6-718808d0dea4.html
-
 ## 하와이
-
-### First Alert Forecast: Big winds, big surf
-- 매체 1곳 · Hawaii News Now  ← 여러 곳이 썼다
-  - Hawaii News Now: A Wind Advisory is posted for almost all parts of the state with trade winds 25-35 mph and gusts >50 mph.
-    https://www.hawaiinewsnow.com/2026/12/08/first-alert-forecast-big-winds-big-surf/
-  - Hawaii News Now: Gusty winds are expected statewide 25-35+, with gusts of 60 mph.
-    https://www.hawaiinewsnow.com/2026/12/08/first-alert-weather-day-dangerous-winds-surf-expected-statewide/
-  - Hawaii News Now: Hawaiʻi’s weather pattern will remain windy over the next several days, with strong trade winds continuing through Thursday before easing slightly Friday into t
-    https://www.hawaiinewsnow.com/2026/12/09/first-alert-forecast-wind-advisory-red-flag-warning-high-surf-alerts-extended-into-wednesday/
-
-### PSPS Watch remains in effect for parts of Maui, Hawaiʻi Island and Oʻahu
-- 매체 1곳 · Maui Now  ← 여러 곳이 썼다
-  - Maui Now: The National Weather Service has extended its red flag warning through 6 p.m. Tuesday for leeward areas of West Maui and Central Maui.
-    https://mauinow.com/2026/12/07/psps-watch-remains-in-effect-for-parts-of-maui-hawai%ca%bbi-island-and-o%ca%bbahu/
-  - Maui Now: Hawaiian Electric’s Public Safety Power Shutoff Watch will continue overnight as teams monitor wind, humidity and other weather conditions on Maui, Hawaiʻi Isla
-    https://mauinow.com/2026/12/08/public-safety-power-shutoff-watch-continues-overnight-on-maui-hawai%ca%bbi-island-and-o%ca%bbahu/
 
 ### Ward Village Holiday Shopping: Local gifts with island roots
 - 매체 1곳 · Hawaii News Now  ← 여러 곳이 썼다
@@ -56,58 +33,41 @@
 
 ## 베트남
 
-### 비엣젯항공, 호찌민~몰디브 노선 운항 개시
-- 매체 7곳 · livesnews.com · 경상일보 · 뉴스플릭스(NewsFlix) · 데일리경제 · 스페셜타임스 · 시사의창 · 열린뉴스통신  ← 여러 곳이 썼다
-  - 경상일보: 
-    https://news.google.com/rss/articles/CBMibEFVX3lxTE0tTldtd185X1FocmJTLVlmUHYxS3lzZm1QSl9DZlpLTkJ1Z1VpSGw0NEJ0UjUtNjNuV3hrdVVNZWR1TFFNckhFNUlIb1VZUW51NjZJSlYtbjdNdVMzQlZyQnpTTkFtRFdqbm5OUQ?oc=5
-  - 열린뉴스통신: 
-    https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjUGY2YXhpMk95aGlDdzVORDhpNmhaaTg1X1VkNkR2V3RYazNxZWdMOUNNNEtLVVBQdEZjb1dRWlptQWFDUzRwNDRGcTZmcHQxaEJkTVVwUWdNekw4U3JldEZUXzA?oc=5
-  - 시사의창: [시사의창=김성민 기자] 비엣젯항공이 지난 5일 베트남 호찌민과 몰디브를 잇는 정기 노선 운항을 시작했다. 비엣젯항공의 첫 몰디브 정기 노선으로, 스리랑카 콜롬보를 경유해 매주 화·목·토요일 왕복 운항한다.
-    https://sisaissue.com/View.aspx?No=4348842
-  - 데일리경제: 베트남 최대 민간항공사 비엣젯항공이 호찌민과 몰디브 노선 신규취항에 나섰다. 비엣젯항공에 따르면, 지난 5일 오후 호찌민에서 출발한 비엣젯항공 VJ1815편은 몰디
-    https://www.kdpress.co.kr/news/articleView.html?idxno=210258
-
-### 호치민시는 최초로 관광 산업 전반을 아우르는 대규모 시상식을 개최합니다.
+### 라오까이-하노이-하이퐁 철도 노선의 기술 설계 준비를 위한 컨설팅 계약을 체결했습니다.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
-  - vietnam.vn: 호치민시 관광국은 도시의 녹색 경제 발전에 기여하는 우수 기업, 개인 및 서비스 상품을 기리는 '2026 호치민시 관광 어워드 - 바이브런트 어워드 2026'을 공식 출범했습니다. 이번 어워드는 전문적인 평가와 시민 투표를 결합하여 도시 브랜드 가치를 높이는 것을 목표로 하는 최초의 대
-    https://www.vietnam.vn/ko/tp-hcm-lan-dau-tien-mo-giai-thuong-lon-quy-mo-toan-nganh-du-lich
-  - vietnam.vn: 12월 7일, 호치민시 관광국은 뛰어난 공헌을 기리고 혁신을 촉진하며 관광지의 경쟁력을 강화하기 위해 '2026 호치민시 관광 어워드 - 활기 넘치는 어워드 2026'을 발표했습니다.
-    https://www.vietnam.vn/ko/tphcm-gioi-thieu-giai-thuong-du-lich-vibrant-awards-2026
-  - vietnam.vn: 12월 7일 오후, 호치민시 관광국은 기자회견을 열어 '2026 호치민시 관광 어워드 - 활기 넘치는 관광 어워드 2026'을 발표했습니다.
-    https://www.vietnam.vn/ko/tp-hcm-khoi-dong-giai-thuong-du-lich-nam-2026
-
-### [진주소식] 베트남 호이안에 진주실크등으로 꾸민 15ｍ 터널 선보여
-- 매체 2곳 · 동아일보 · 연합뉴스  ← 여러 곳이 썼다
-  - 연합뉴스: (진주=연합뉴스) ▲ 베트남 호이안에 진주실크등으로 꾸민 15ｍ 터널 선보여 = 경남 진주문화관광재단은 지난 3∼6일 베트남에서 열린 '2026...
-    https://www.yna.co.kr/amp/view/AKR20261207117000052
-  - 동아일보: 경남 진주문화관광재단은 3∼6일 베트남에서 열린 ‘2026 호이안 국제등불축제’에 ‘실크에 물든 빛, 진주’를 주제로 진주실크등 500개로 꾸민 길이 15m의 터널을 선보였다고 8일 밝혔다. 8개국 12개 도시가 참여한 이번 축제에서 재단은 전시에 쓰인 실크등 500…
-    https://www.donga.com/news/article/all/20261208/135164357/2
-
-### 약 1,900그루의 코코넛 나무가 다낭 해변에 더욱 푸르름을 더하고 있습니다.
-- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
-  - vietnam.vn: 12월 7일 오후, 손트라 반도 및 다낭 관광 해변 관리 위원회는 탄케 해변(응우옌 탓 탄 도로)에 코코넛 나무를 심기 위한 후원금 수령식을 개최했습니다.
-    https://www.vietnam.vn/ko/gan-1-900-cay-dua-tao-them-mang-xanh-cho-bien-da-nang
-  - vietnam.vn: vtv8.vtv.vn - 푸른 야자수들이 줄지어 늘어선 모습은 다낭 해변 풍경의 특징적인 요소로 자리 잡으며, 친근하고 자연 친화적인 관광 환경 조성에 기여하고 있습니다. 해안 야자수 식재 사업은 단순한 경관 개선을 넘어 환경 보호, 생태계 보존, 기후 변화 적응을 우선시하는 관광 개발
-    https://www.vietnam.vn/ko/da-nang-them-mau-xanh-cho-nhung-bai-bien-du-lich
-
-### 케섯사, 라오까이-하노이-하이퐁 철도 노선 서비스 위해 토지 수용 통지
-- 매체 2곳 · Laodong.vn · vietnam.vn  ← 여러 곳이 썼다
-  - Laodong.vn: 
-    https://ko.laodong.vn/bat-dong-san/xa-ke-sat-thong-bao-thu-hoi-dat-phuc-vu-tuyen-duong-sat-lao-cai-ha-noi-hai-phong-1811892.ldo
+  - vietnam.vn: 라오까이-하노이-하이퐁 철도 프로젝트는 화물 및 여객 운송 능력을 향상시키고, 해당 구간의 물류 비용을 절감하며, 중국과의 연결성을 강화하는 데 기여할 것입니다.
+    https://www.vietnam.vn/ko/ky-goi-thau-tu-van-lap-thiet-ke-ky-thuat-duong-sat-lao-cai-ha-noi-hai-phong
   - vietnam.vn: 측량, 기술 설계 준비 및 건설 비용 산정을 수행할 계약업체를 찾는 것은 라오까이-하노이-하이퐁 철도 프로젝트의 실행을 가속화하는 데 중요한 단계가 될 것입니다.
     https://www.vietnam.vn/ko/lien-danh-tu-van-trung-viet-trung-thau-thiet-ke-duong-sat-lao-cai-ha-noi-hai-phong
 
+### 호치민시의 고유한 정체성을 담은 선물 생태계를 조성합니다.
+- 매체 2곳 · Laodong.vn · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 12월 8일, 호치민시 관광국은 카라벨 사이공 호텔에서 2026년 호치민시 관광 기념품 디자인 공모전 발표 및 시상식을 개최했습니다.
+    https://www.vietnam.vn/ko/hinh-thanh-he-sinh-thai-qua-tang-mang-dau-an-rieng-cua-tphcm
+  - Laodong.vn: 
+    https://ko.laodong.vn/video-van-hoa-giai-tri/gin-giu-ban-sac-tphcm-qua-tung-mon-qua-luu-niem-du-lich-1813609.ldo
+
+### 베트남, 항공공급 늘었는데 수요는 ‘주춤’
+- 매체 1곳 · 트래블데일리
+  - 트래블데일리: 한국인의 베트남 방문 수요가 감소세를 보이는 반면 베트남인의 한국 방문 수요는 증가하는 등 양국 간 여행시장에서 상반된 흐름이 나타나고 있다. 시장에서는 다낭·나트랑·푸꾸옥 등 주요 휴양지를 중심으로 성장해 온 한국의 베트남 아웃바운드 시장이 새로운 국면에 접어들고 있는 신호로 평가하고
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72980
+
+### APEC 이후 다낭 관광 산업이 막대한 수익을 올렸는데, 푸꾸옥에는 어떤 기회가 있을까요?
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 2017년 APEC 회의 이후 2년 만에 다낭의 총 관광 수입은 거의 60% 증가했습니다. 이러한 사례는 인도네시아 발리와 최근에는 한국 경주에서도 재현되었습니다.
+    https://www.vietnam.vn/ko/du-lich-da-nang-hot-bac-hau-apec-co-hoi-nao-cho-phu-quoc
+
+### 하노이 인민위원회 주석: 5개 도시철도 노선 건설 사업에 자원을 최우선적으로 배분해야 한다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: ANTD.VN - 하노이시는 2027년까지 총생산(GRDP) 성장률 11.1% 달성을 목표로 하고 있으며, 2분기 내에 예산 외 미완료 사업들을 최종적으로 마무리하고, 전략적 인프라에 대한 자원 배분을 우선시하고 도시 병목 현상을 해소하고자 합니다.
+    https://www.vietnam.vn/ko/chu-tich-ubnd-tp-ha-noi-danh-uu-tien-cao-nhat-ve-nguon-luc-trien-khai-5-tuyen-duong-sat-do-thi
+
 ## 코타키나발루
 
-### 모두투어, 말레이시아 사바 관광청과 협력 강화…코타키나발루 시장 공략
-- 매체 1곳 · 메가경제
-  - 메가경제: 모두투어, 말레이시아 사바 관광청과 협력 강화…코타키나발루 시장 공략 [메가경제=심영범 기자]모두투어가 말레이시아 관광업계와 협력 체계를 강화하며 동계 여행시장 공략에 나섰다. 현지 관광청 및 호텔·리조트 업체와의 협력을 바탕으로 코타키나발루 여행상품의 경쟁력을 높이고, 지역 대리점과의
-    https://megaeconomy.co.kr/news/newsview.php?ncode=1065603562938832
-
-### Kota Kinabalu International (BKI) (WBKK) arrivals, departures, routes and reviews
-- 매체 1곳 · Flightradar24  ← 여러 곳이 썼다
-  - Flightradar24: View live arrival and departure information, delays and disruption, routes, reviews and weather conditions for Kota Kinabalu International Airport BKI/WBKK in M
-    https://www.flightradar24.com/data/airports/390/kota-kinabalu-international-airport
+### Shanghai/Pudong (PVG) to Kota Kinabalu (BKI) December 2027 Flight Schedule
+- 매체 2곳 · Flightradar24 · FlyTeam  ← 여러 곳이 썼다
+  - FlyTeam: 
+    https://flyteam.jp/en/airline_route/pvg_bki/flight_schedule/2027/12
   - Flightradar24: The latest traffic statistics and flight tracking information for Kota Kinabalu International BKI/WBKK.
     https://www.flightradar24.com/data/airports/390/kota-kinabalu-international-airport/statistics
 
@@ -130,6 +90,13 @@
 
 ## 제주
 
+### 제주관광공사, '제주와의 약속' 글로벌 유스 앰버서더 위촉
+- 매체 2곳 · 연합뉴스 · 트래블데일리  ← 여러 곳이 썼다
+  - 연합뉴스: (제주=연합뉴스) 박지호 기자 = 제주도와 제주관광공사는 지난 8일 플레이스 캠프 제주에서 제주의 자연과 문화를 존중하고 지속 가능한 여행문화를. ..
+    https://www.yna.co.kr/view/AKR20261209105100056
+  - 트래블데일리: 제주특별자치도와 제주관광공사는 지난 8일 플레이스 캠프 제주에서 제주의 자연과 문화를 존중하고 지속 가능한 여행문화를 세계로 확산하기 위해 ‘제주와의 약속 글로벌 Youth 앰버서더’ 20명을 선발했다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72973
+
 ### 진에어, 친환경 기종 'A321neo' 김포~제주 노선 첫 투입…총 10대 순차 도입
 - 매체 2곳 · 아시아경제 · 컨슈머타임스(Consumertimes)  ← 여러 곳이 썼다
   - 컨슈머타임스(Consumertimes): 컨슈머타임스=이정화 기자 | 진에어가 에어버스의 차세대 친환경 항공기 A321neo의 첫 운항을 개시했다. 진에어는 A321neo 1호기 운항을 개시한 데 이어 이달 중 2호기를 추가 들여오고, 내년 말까지 총 10대를 순차 도입할 계획이라고 9일 밝혔다.
@@ -144,22 +111,28 @@
   - 한국일보: ① 국토교통부는 제7차 공항개발 종합계획안에서 제주 항공여객 수요 전망치를 5년 전 계획보다 낮췄습니다. ② 국토교통부는 제주 제2공항이 주민 찬반과 사회적 갈등으로 지연됐다고 보고 중앙정부와 제주도가 함께하는 갈등관리 체계를 만들기로 했습니다.
     https://www.hankookilbo.com/news/article/A2026120915020004512
 
+### 제주 탑동 해변공연장 ‘복합문화’ 거점으로
+- 매체 1곳 · 세계일보  ← 여러 곳이 썼다
+  - 세계일보: 준공한 지 30년 넘은 제주 탑동 해변공연장 일대가 산업·관광·문화기능을 갖춘 지상 15층 규모의 복합시설로 재탄생한다. 제주도와 제주개발공사는 제주시 탑동이 국토교통부 공모 도시재생혁신지구 국가시범지구로 최종 선정됐다고 8일 밝혔다.
+    https://m.segye.com/view/20261208514724
+  - 세계일보: 
+    https://m.segye.com/ampView/20261208504787
+
 ### [여행단신] 제주·트리니티·부산관공·에어프랑스
 - 매체 1곳 · 트래블데일리
   - 트래블데일리: ◆대전서 겨울 제주관광 팝업 행사제주특별자치도와 제주관광공사는 지난 5일부터 6일까지 이틀간 현대프리미엄아울렛 대전점에서 개최한 겨울 제주관광 감사 이벤트 ‘더-제주 in 대전, 제주 왔슈! ’에 2만 8000여 명이 방문하며 행사를 마무리했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72951
 
-### 제주관광공사 면세점, 연말 특별 할인
-- 매체 1곳 · 트래블데일리
-  - 트래블데일리: 제주관광공사 지정면세점은 연말을 맞아 관광객과 제주도민의 면세쇼핑을 지원하기 위해 12월 중문면세점과 성산면세점에서 특별 프로모션을 진행한다. 이번 프로모션은 연말 여행과 출장, 가족 방문 등으로 제주를 떠나는 관광객이나 제주도민들의 쇼핑 부담을 덜고 일상 속에서 보다 합리적인 면세쇼핑
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72938
-
-### 이제 제주를 ‘소리’로 여행한다
-- 매체 1곳 · 트래블데일리
-  - 트래블데일리: 김녕 바닷가 용천수의 물속 소리, 곶자왈 연못에서 울려 퍼지는 개구리 울음소리. 제주의 소리를 먼저 듣고 여행지를 선택하는 새로운 관광 콘텐츠가 등장했다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72937
-
 ## 일본
+
+### 로얄 호텔, 일본 나라시에 신규호텔 2029년 5월 개관 예정
+- 매체 3곳 · 국제뉴스 · 디스커버리뉴스(DISCOVERYNEWS) · 트래블데일리  ← 여러 곳이 썼다
+  - 국제뉴스: (서울=국제뉴스) 유지현 기자 = 일본 오사카를 기반으로 한 호텔 그룹 로얄 호텔이 적극적인 포트폴리오 확장을 예고했다. 로얄 호텔은 일본 나라현 나라시에 신규 호텔을 개관할 계획이라고 8일 밝혔다.
+    https://www.gukjenews.com/news/articleView.html?idxno=3776102
+  - 디스커버리뉴스(DISCOVERYNEWS): [디스커버리뉴스=정기환 기자] 일본 간사이 지역을 중심으로 호텔 체인을 운영하는 주식회사 로얄 호텔(대표이사 사장 우에다 후미카즈)이 일본 나라현 나라시에 신규 호텔을 건립하며 숙박 포트폴리오 확장에 나선다. 주식회사 로얄 호텔은 오는 2029년 5월 말 개관을 목표로 일본 나라현 나라
+    https://www.discoverynews.kr/news/articleView.html?idxno=1109126
+  - 트래블데일리: 로얄 호텔은 일본 나라현 나라시에 신규 호텔을 개관한다. 이번 계획에 따라 2028년 이후 신규 개관 예정인 호텔은 총 6곳이 된다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72968
 
 ### "관광객은 버스비 더 내세요"…日 교토, 이중요금제 추진
 - 매체 3곳 · 국민일보 · 뉴시스 · 문화일보  ← 여러 곳이 썼다
@@ -170,35 +143,24 @@
   - 문화일보: 일본 교토(京都)시가 과잉관광(오버투어리즘)에 대응하기 위해 시민과 외지인의 시내버스 요금을 따로 매기기로 했다. 대중교통에 이중요금을 적용하는 것은 일본에서 처음이다.
     https://www.munhwa.com/article/11637387
 
-### 제주·오키나와 20년 우정, 교육여행·스포츠 관광으로 새로운 길 연다
-- 매체 3곳 · 뉴스N제주 · 제민일보 · 제주도민일보  ← 여러 곳이 썼다
-  - 뉴스N제주: 섬과 섬을 잇는 20년의 우정이 교육여행과 스포츠 관광이라는 새로운 성장 동력으로 이어진다. 제주특별자치도관광협회(회장 강동훈)는 지난 5일부터 8일까지 일본 오키나와를 방문해 양 지역의 관광 교류 기반을 강화하고 일본 교육여행 시장 개척을 위한 현지 마케팅 활동을 전개했다.
-    https://www.newsnjeju.com/news/articleView.html?idxno=306409
-  - 제주도민일보: [제주도민일보 김선화 기자] 제주관광협회(회장 강동훈)는 2006년 오키나와관광컨벤션뷰로와 맺은 교류 협약 20주년을 기념해 지난 5일부터 이날까지 일본 오키나와
-    https://www.jejudomin.co.kr/news/articleView.html?idxno=403197
-  - 제민일보: 제주와 일본 오키나와가 관광교류 20주년을 맞아 교육여행과 스포츠 관광 등으로 협력 분야를 확대한다. 일본인 관광객 유치를 위한 현지 홍보와 공동 마케팅도 강화한다.
-    https://www.jemin.com/news/articleView.html?idxno=850796
+### 일본항공·ANA 시스템 장애‥항공편 지연 가능성
+- 매체 2곳 · KBS 뉴스 · MBC 뉴스  ← 여러 곳이 썼다
+  - MBC 뉴스: 오늘 오후, 일본항공과 전일본공수 ANA의 공항 시스템에 장애가 발생해 항공편 운항에 차질이 우려되고 있다고 NHK 등 현지 언론이 보도했습니다. 보도에 따르면 일본항공은 시스템 ...
+    https://imnews.imbc.com/news/2026/world/article/6872111_36925.html
+  - KBS 뉴스: 일본과 홍콩 항공사, 공항에 시스템 장애가 발생했다고 일본 NHK와 홍콩 성도일보 등 현지 매체들이 전했습. ..
+    https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734251
 
-### 힐튼, 일본 두 번째 LXR 브랜드 ‘가조엔 도쿄 LXR 호텔 & 리조트’ 공식 개관
-- 매체 2곳 · TTL뉴스 · 트래블데일리  ← 여러 곳이 썼다
-  - TTL뉴스: 100년에 가까운 예술 유산을 품은 일본 도쿄 메구로구의 랜드마크 호텔 가조엔 도쿄가 글로벌 호텔 체인 힐튼의 최상위 독립 럭셔리 브랜드 옷을 입고 새롭게 문을 열었다. 힐튼(대표 크리스토퍼 나세타)은 일본 도쿄 메구로구에 자리한 가조엔 도쿄 LXR 호텔 & 리조트를 2026년 12월 
-    http://www.ttlnews.com/news/articleView.html?idxno=3170262
-  - 트래블데일리: 글로벌 호텔 그룹 힐튼이 일본 도쿄도 메구로구의 랜드마크 호텔 '가조엔 도쿄(Gajoen Tokyo)'를 ‘LXR 호텔 & 리조트' 브랜드로 공식 개관했다. 지난 3일 문을 연 '가조엔 도쿄 LXR 호텔 & 리조트'는 힐튼이 도쿄에 처음 선보이는 LXR 호텔로, 2021년 개관한 '로쿠
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72956
+### 교토 버스요금 '관광객 80% 할증' 내년 도입
+- 매체 2곳 · 뉴스1 · 코리아리포트  ← 여러 곳이 썼다
+  - 코리아리포트: 세계적인 관광지인 일본 교토시가 내년부터 주민과 관광객에게 다른 버스요금을 물린다. 오버투어리즘(과잉 관광) 대책으로 대중교통에 '이중가격제'를 도입하는 첫 사례
+    https://www.koreareport.co.kr/news/articleView.html?idxno=55662
+  - 뉴스1: 
+    https://www.news1.kr/world/northeast-asia/6380462
 
-### 트리니티항공, 부산~하네다 노선 예약 개시
-- 매체 2곳 · 뉴스워치 · 트래블데일리  ← 여러 곳이 썼다
-  - 트래블데일리: 트리니티항공이 이달 18일 신규 취항하는 부산~하네다(도쿄) 노선의 항공권 예약을 개시했다. 트리니티항공의 부산~하네다 노선은 매일 1회 운항으로 김해국제공항에서 오후 10시 10분에 출발해 현지시각 다음 날 오전 0시 30분 도쿄 하네다국제공항에 도착한다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72944
-  - 뉴스워치: | 뉴스워치= 박현 기자 | 소노트리니티그룹 트리니티항공이 오는 18일 신규 취항하는 부산-일본 하네다(도쿄) 노선의 항공권 예약을 개시한다고 7일 밝혔다. 트리니티항공의 부산-하네다(도쿄) 노선은 매일 1회 운항으로 김해국제공항에서 오후 10시 10분에 출발해 다음날 오전 12시 30
-    https://www.newswatch.kr/news/articleView.html?idxno=82260
-
-### 모두투어, 일본 도쿠시마 스터디투어 성료
-- 매체 2곳 · 열린뉴스통신 · 트래블데일리  ← 여러 곳이 썼다
-  - 트래블데일리: 모두투어는 겨울 일본 소도시 여행 수요 확대에 맞춰 대한항공 도쿠시마 직항 전세기 상품의 운영 완성도와 대리점 판매 경쟁력을 높이기 위해 진행한 ‘도쿠시마 스터디투어’를 성공적으로 마쳤다. 지난 3일부터 5일까지 2박 3일간 진행된 이번 스터디투어에는 일본 상품 판매 우수 대리점 관계자
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72942
-  - 열린뉴스통신: (서울=열린뉴스통신) 박소연 기자 = 7일 국내 외환시장에서 원·엔 재정환율이 100엔당 819원 선(100원당 12.20엔)까지 내려앉으며 약 19년 만의 최저 수준을 이어갔다. 일본 현지 체류와 쇼핑의 가격 부담이 줄어들면서 여행 수요가 한층 탄력을 받는 분위기다.
-    https://www.onews.tv/news/articleView.html?idxno=293350
+### 한국인은 일본으로, 일본은 관광객 차등요금…한일 관광 불균형과 한국 경제의 명암
+- 매체 1곳 · 뉴스비전e
+  - 뉴스비전e: 한일 양국 간 관광 교류에서 한국인의 일본 방문이 크게 늘어나면서 관광객 유입의 불균형이 두드러지고 있다. 반면 한국 경제는 반도체 수출을 중심으로 기록적인 경상수지 흑자를 기대하고 있으며, 일본은 관광객 급증에 따른 주민 불편을 해소하기 위해 외국인 관광객에게 더 높은 교통요금을 부과
+    http://www.nvp.co.kr/news/articleView.html?idxno=320017
 
 ## 태국
 
@@ -206,6 +168,11 @@
 - 매체 1곳 · 대명소노그룹의 아태 시장 공략, ‘어웨이 방콕 수쿰빗’서 생생하게 꽃피우다… 여행 인플루언서 ‘만날왓니’가 전한 현지 경험기 - CCBS 한국방송 (칭찬합시다뉴스)
   - 대명소노그룹의 아태 시장 공략, ‘어웨이 방콕 수쿰빗’서 생생하게 꽃피우다… 여행 인플루언서 ‘만날왓니’가 전한 현지 경험기 - CCBS 한국방송 (칭찬합시다뉴스): 국내 최대 호스피탈리티 기업 대명소노그룹 소노인터내셔널의 공격적인 해외 영토 확장이 현지 방문객들의 생생한 호평으로 이어지며 가시적인 성과를 내고 있다. 최근 네이버 여행 인플루언서 ‘만날왓니’가 태국 방콕에 위치한 소노인터내셔널 운영 호텔 ‘어웨이 방콕 수쿰빗(Away Bangkok 
     https://www.toptvkorea.com/news/580827
+
+### [관광] 베트남, 태국과 외국인 관광객 격차 650만 명으로 축소…동남아 관광시장 판도 변화
+- 매체 1곳 · 굿모닝베트남미디어
+  - 굿모닝베트남미디어: 베트남이 외국인 관광객 유치 경쟁에서 태국을 빠르게 추격하면서 동남아시아 관광시장의 경쟁 구도가 변화하고 있다. 과거 태국이 베트남보다 약 2,200만 명 많은 외국인 관광객을 유치했지만, 2026년 들어 그 격차가 600만 명대로 좁혀졌다.
+    https://www.goodmorningvietnam.co.kr/news/article.html?no=85071
 
 ### 베트남과 태국 간의 문화 교류, 관광 및 음식 문화.
 - 매체 1곳 · vietnam.vn
@@ -222,19 +189,7 @@
   - nmn.ff.or.kr: [제18회 2026 풀뿌리자치대상 자랑스런충청인상]모루평화문화특별상 | 강의종 태국관광협회 부회장30년간 한·태 문화·관광 교류와 민간 외교에 헌신한국인 가이드 권익 보호부터 충청권 관광 교류 확대까지한국과 태국을 잇는 문화·관광 교류의 현장에서 30년간 활동해 온 강의종 태국관광협회(
     https://nmn.ff.or.kr/22/?idx=176912174&bmode=view
 
-### Bangkok Suvarnabhumi (BKK) (VTBS) arrivals, departures, routes and reviews
-- 매체 1곳 · Flightradar24  ← 여러 곳이 썼다
-  - Flightradar24: View live arrival and departure information, delays and disruption, routes, reviews and weather conditions for Bangkok Suvarnabhumi Airport BKK/VTBS in Thailand
-    https://www.flightradar24.com/data/airports/392/bangkok-suvarnabhumi-airport
-  - Flightradar24: View live arrival and departure information, delays and disruption, routes, reviews and weather conditions for Krabi Airport KBV/VTSG in Thailand.
-    https://www.flightradar24.com/data/airports/1685/krabi-airport
-
 ## 대만
-
-### [연말특집] 묘한 섬 대만 ‘금문도’-①
-- 매체 1곳 · 트래블데일리
-  - 트래블데일리: ①‘군’이 만들고 ‘여행자’가 즐긴다② “자꾸 서성이게 돼”대만 본토에서 비행기로 한 시간 조금 안 되는 거리에 있는 ‘금문도’(金門島·Kinmen/현지 발음으로는 ‘진먼’이다)는 중국 샤먼에서 약 6킬로 떨어진 중국 땅에 보다 가까운 섬이다. 위치가 그러하니 ‘국공내전’의 흔적이 금문
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72936
 
 ### 칸화성: "4대만 크루즈"를 통해 차별화된 관광 브랜드를 구축하다
 - 매체 1곳 · vietnam.vn
@@ -246,23 +201,18 @@
   - 뷰타임즈: 
     https://view.mk.co.kr/trip-food/article/305445/
 
-### Jetstar Japan Launches Naha–Kaohsiung Service
-- 매체 1곳 · TRAICY Global  ← 여러 곳이 썼다
-  - TRAICY Global: Jetstar Japan launched its Okinawa/Naha–Kaohsiung route on December 6.
-    https://en.traicy.com/posts/2026120643136/
-  - TRAICY Global: Jetstar Japan launched its Okinawa/Naha–Kaohsiung route on December 6, marking the airline’s first international service to and from Naha.
-    https://en.traicy.com/posts/2026120643144/
-
 ## 국내
 
 ### 경주유소년스포츠특구 2028년까지 연장…스포츠 관광 활성화
-- 매체 3곳 · LG헬로비전 · 매일신문 · 연합뉴스  ← 여러 곳이 썼다
+- 매체 4곳 · LG헬로비전 · 경상투데이 · 매일신문 · 연합뉴스  ← 여러 곳이 썼다
   - 연합뉴스: (경주=연합뉴스) 이승형 기자 = 경북 경주시는 중소벤처기업부가 경주화랑유소년스포츠특구 지정기간 연장을 승인했다고 9일 밝혔다.
     https://www.yna.co.kr/view/AKR20261209067800053
   - 매일신문: 경주 알천구장에서 열린 화랑대기 전국 유소년 축구대회 장면,...
     https://www.imaeil.com/page/view/2026120913545429408
   - LG헬로비전: 경주에서는 화랑유소년스포츠특구 지정 기간이 오는 2028년 12월까지로 연장됐습니다. 이에 따라 유소년 스포츠 관련 누적 사업비는 기존보다 127억 3천800만 원 늘어난 364억 8천300만 원으로 확대됩니다.
     http://news.lghellovision.net/news/articleView.html?idxno=565480
+  - 경상투데이: 
+    https://www.gyeongsangtoday.com/news/view.php?idx=278357
 
 ### 전주도서관여행, 문화관광 콘텐츠 안착
 - 매체 3곳 · 전라매일인터넷신문 · 전민일보 · 전북금강일보  ← 여러 곳이 썼다
@@ -291,27 +241,25 @@
   - 충청타임즈: [충청타임즈] 충북 단양관광공사가 겨울철 난방 취약계층을 위한 온정 나눔에 나섰다. 단양관광공사는 지난 8일 단양군가족센터에 176만원 상당의 온수매트 10개를 기탁했다.
     https://www.cctimes.kr/news/articleView.html?idxno=941496
 
-### 포항 구룡포에 해녀문화 복합거점 해녀마당 준공…복지·관광 연계
-- 매체 3곳 · 국민일보 · 대구신문 · 아주경제  ← 여러 곳이 썼다
-  - 아주경제: 경북 포항 구룡포에 해녀 복지와 소득 창출, 문화·체험관광을 결합한 복합공간이 들어섰다. 포항시는 7일 구룡포읍 구룡포리에서 구룡포 해녀복지비즈니스타운.
-    https://www.ajunews.com/view/20261208051112031
-  - 국민일보: 경북 포항 구룡포에 해녀들의 복지와 소득 향상, 전통 해녀문화의 보전·전승을 위한 복합공간이 들어섰다. 포항시는 7일 남구 구룡포읍에서 구룡포 해녀복지비즈니스타운 ‘해녀마당’ 준공식을 개최했다고 밝혔다.
-    https://www.kmib.co.kr/article/20261207501081
-  - 대구신문: 평생 바다를 삶의 터전으로 삼아온 해녀들의 복지와 소득 기반을 확충하고 전통 해녀문화를 미래 세대에 전승하기 위한 복합공간이 포항 구룡포에 들어섰다. 단순한 휴식공
-    https://www.idaegu.co.kr/news/articleView.html?idxno=567695
+### '크리스마스엔 담양으로' 산타축제 24일 개막
+- 매체 2곳 · 담양뉴스 · 오마이뉴스  ← 여러 곳이 썼다
+  - 오마이뉴스: 전남광주 담양군은 크리스마스의 설렘과 겨울의 낭만을 품은 제8회 담양 산타축제를 오는 24일과 25일 메타세쿼이아랜드 일원에서 개최한다고 9일 밝혔다. 올해 축제는 '담양행(行) 크리스마스'라는 슬로건과 '산타가 기다리는 곳, 담양으로
+    https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292883
+  - 담양뉴스: 24~25�� ��Ÿ�����̾Ʒ��� �Ͽ��� ���ֱ�μ��������� �⿬ ũ�������� �ܼ�Ʈ�������ü�衤�߰���� �� ���Ÿ� ǳ�� ��8ȸ ����Ÿ...
+    http://www.dnnews.co.kr/news/articleView.html?idxno=26422
 
 ## 여행업계
 
-### 대한항공, 조종석서 비행 위험 미리 잡는다..플라이트펄스 도입
-- 매체 6곳 · CNB뉴스 · TTL뉴스 · 뉴스1 · 매일일보 · 파이낸셜뉴스 · 한국정경신문  ← 여러 곳이 썼다
-  - 한국정경신문: [한국정경신문=정아람 기자] 대한항공이 안전 부서 중심이던 비행 데이터 관리를 조종사 현장 중심으로 옮긴다. 사후 점검에서 벗어나 정상 운항 속 위험 요인까지 미리 걸러내는 방식이다.
-    https://kpenews.com/View.aspx?No=4347732
-  - TTL뉴스: 대한항공이 조종사 개개인이 비행 데이터를 직접 들여다보며 운항 역량을 점검하는 차세대 안전 플랫폼을 도입한다. 대한항공은 12월 7일 오후 서울 강서구 본사에서 글로벌 항공엔진·솔루션 기업 GE에어로스페이스와 비행 데이터 기반 리뷰 시스템 플라이트펄스(FlightPulse) 도입 계약을
-    http://www.ttlnews.com/news/articleView.html?idxno=3170295
-  - 뉴스1: 
-    https://www.news1.kr/photos/8252007
-  - 파이낸셜뉴스: 대한항공이 통합 항공사 출범을 앞두고 조종사가 자신의 비행 기록을 직접 확인하고 점검할 수 있는 시스템을 도입한다. 비행을 마친 뒤에는 당시 상황을 애니메이션으로 돌려보고, 출발 전에는 공항과 노선별 위험 정보를 확인할 수 있다.
-    https://www.fnnews.com/news/202612080907098727
+### 진에어, 좌석 공급 늘리고 운항 비용 줄인다…A321neo 내년까지 10대 도입
+- 매체 7곳 · 머니투데이 · 연합뉴스 · 조선비즈 · 중소기업신문 · 트래블데일리 · 한국금융신문 · 한국면세뉴스  ← 여러 곳이 썼다
+  - 한국면세뉴스: 진에어가 에어버스의 차세대 고효율 항공기 A321neo 운항을 시작하며 기단 현대화에 속도를 낸다. 여객 수요가 집중되는 노선의 좌석 공급을 확대하는 동시에 유류비와 정비 비용 부담을 낮춘다는 방침이다.
+    http://www.kdfnews.com/news/articleView.html?idxno=192040
+  - 중소기업신문: 진에어가 에어버스의 차세대 친환경 고효율 항공기 A321neo를 처음 띄우며 기단 현대화에 속도를 낸다. 진에어는 지난 8일 1호기 운항을 시작했으며, 이달 안에 2호기를 들여오고 내년 말까지 모두 10대를 순차 도입할 계획이다.
+    http://www.smedaily.co.kr/news/articleView.html?idxno=367303
+  - 연합뉴스: (서울=연합뉴스) 김윤구 기자 = 진에어[272450]는 에어버스의 차세대 고효율 항공기 A321네오 운항을 시작했다고 9일 밝혔다.
+    https://www.yna.co.kr/view/AKR20261209143000003
+  - 머니투데이: 진에어가 에어버스의 차세대 고효율 항공기 A321neo 운항을 시작하며 기단 현대화에 속도를 낸다. 제작사에 따르면 기존 동급 항공기 대비 좌석당 연료 소모량과 이산화탄소 배출량을 15% 이상 줄일 수 있다.
+    https://www.mt.co.kr/industry/2026/12/09/2026120915305535293
 
 ### 대화하는 오태석 우주항공청장-이재흔 우주항공정책국장
 - 매체 2곳 · 뉴스핌 · 뉴시스  ← 여러 곳이 썼다
@@ -324,89 +272,78 @@
   - 뉴시스: [서울=뉴시스] 조수정 기자 = 오태석 우주항공청장이 9일 오전 서울 종로구 정부서울청사에서 제6회 국가우주위원회 기자브리핑에 앞서 인사하고 있다. 2026.12.09.
     https://www.newsis.com/view/NISI20261209_0021561188
 
-### 진에어, 좌석 공급 늘리고 운항 비용 줄인다…A321neo 내년까지 10대 도입
-- 매체 5곳 · 머니투데이 · 연합뉴스 · 중소기업신문 · 한국금융신문 · 한국면세뉴스  ← 여러 곳이 썼다
-  - 한국면세뉴스: 진에어가 에어버스의 차세대 고효율 항공기 A321neo 운항을 시작하며 기단 현대화에 속도를 낸다. 여객 수요가 집중되는 노선의 좌석 공급을 확대하는 동시에 유류비와 정비 비용 부담을 낮춘다는 방침이다.
-    http://www.kdfnews.com/news/articleView.html?idxno=192040
-  - 중소기업신문: 진에어가 에어버스의 차세대 친환경 고효율 항공기 A321neo를 처음 띄우며 기단 현대화에 속도를 낸다. 진에어는 지난 8일 1호기 운항을 시작했으며, 이달 안에 2호기를 들여오고 내년 말까지 모두 10대를 순차 도입할 계획이다.
-    http://www.smedaily.co.kr/news/articleView.html?idxno=367303
-  - 연합뉴스: (서울=연합뉴스) 김윤구 기자 = 진에어[272450]는 에어버스의 차세대 고효율 항공기 A321네오 운항을 시작했다고 9일 밝혔다.
-    https://www.yna.co.kr/view/AKR20261209143000003
-  - 머니투데이: 진에어가 에어버스의 차세대 고효율 항공기 A321neo 운항을 시작하며 기단 현대화에 속도를 낸다. 제작사에 따르면 기존 동급 항공기 대비 좌석당 연료 소모량과 이산화탄소 배출량을 15% 이상 줄일 수 있다.
-    https://www.mt.co.kr/industry/2026/12/09/2026120915305535293
+### 진에어, 차세대 항공기 A321neo 첫 운항…기단 현대화 속도
+- 매체 3곳 · 불교방송 · 비즈니스포스트 · 이코노미사이언스  ← 여러 곳이 썼다
+  - 불교방송: 진에어가 에어버스의 차세대 친환경 고효율 항공기 A321neo의 첫 운항을 시작하며 기단 현대화에 속도를 내고 있습니다. 진에어는 어제 1호기 운항을 시작으로 올해 2대, 내년 말까지 총 10대의 A321neo를 순차적으로 도입할 예정이라고 오늘 밝혔습니다.
+    https://news.bbsi.co.kr/news/articleView.html?idxno=4123797
+  - 비즈니스포스트: 
+    https://www.businesspost.co.kr/BP?command=article_view&num=454079
+  - 이코노미사이언스: | 이코노미사이언스 홍승환 기자 |항공산업이 연료 소비와 탄소배출을 줄이는 친환경 기술에 저궤도 위성통신을 활용한 디지털 기술까지 결합하며 변화하고 있다. 진에어
+    https://www.e-science.co.kr/news/articleView.html?idxno=141896
 
-### 청주공항 이용객 500만명 눈앞… 민간전용 활주로 신설 ‘청신호’
-- 매체 4곳 · 뉴스핌 · 대전일보 · 여론조사에 강한 신문- 천지일보 · 코리아방송  ← 여러 곳이 썼다
-  - 여론조사에 강한 신문- 천지일보: [천지일보 충북=김홍진 기자] 군과 활주로를 함께 쓰는 청주국제공항에 민간전용 활주로를 신설하는 방안이 정부의 공항개발계획안에 담겼다. 충북도는 2030년 착공을 목표로 제시했지만 계획 확정과 부지 선정, 예비타당성조사 면제 등 후속 절차는 남아 있다.
-    https://www.newscj.com/news/articleView.html?idxno=3455496
-  - 코리아방송: [코리아방송 최병열 기자] 충청북도는 7일 도청 브리핑룸에서 언론 브리핑을 열고, '제7차 공항개발 종합계획'에 청주국제공항 민간전용 활주로 건설이 반영된 데 대
-    https://www.hnlife.kr/news/articleView.html?idxno=351192
-  - 뉴스핌: [청주=뉴스핌] 백운학 기자 = 청주국제공항의 연간 이용객 500만명 돌파가 초읽기에 들어갔다. 국내선 이용객 증가와 국제선 노선 확충이 맞물리면서 중부권 거점공항으로서 성장세가 이어지고 있다.
-    https://www.newspim.com/news/view/20261209000678
-  - 대전일보: 청주국제공항 연간 누적 이용객이 500만명 돌파를 눈앞에 두고 있다. 국내선과 국제선 모두 성장세를 보이면서 여객 수요가 꾸준히 확대되고 있다.
-    https://www.daejonilbo.com/news/articleView.html?idxno=2319670
+### 대한항공, 운항승무원 동료 지원 프로그램 ‘KPSP’ 공식 출범
+- 매체 2곳 · TTL뉴스 · 트래블데일리  ← 여러 곳이 썼다
+  - TTL뉴스: 대한항공이 통합 항공사 출범을 목전에 두고 운항승무원의 직무 스트레스와 정서적 고충을 비행 현장을 이해하는 동료와 외부 전문가가 함께 돌보는 독립형 심리 지원 체계를 국내 항공업계 최초로 가동한다. 대한항공은 12월 9일 오전 서울 강서구 본사에서 운항승무원 동료 지원 프로그램(KE P
+    http://www.ttlnews.com/news/articleView.html?idxno=3170799
+  - 트래블데일리: 대한항공은 9일 ‘운항승무원 동료 지원 프로그램(KE Peer Support Program·이하 KPSP)’을 공식 출범했다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72978
 
-### 서울스카이로 떠나는 '듄' 여행
-- 매체 4곳 · 뉴스1 · 뉴스핌 · 중앙일보 · 충청일보  ← 여러 곳이 썼다
-  - 뉴스1: 
-    https://www.news1.kr/photos/8250234
-  - 중앙일보: 과거의 오늘에는 무슨 일이 있었을까요. 1965년 창간한 중앙일보는 국내외 역사의 한 페이지로 남은 굵직한 사건부터 소소한 일상까지 세상만사를 사진으로도 기록해왔습니다.
-    https://www.joongang.co.kr/article/25485157
-  - 뉴스핌: [서울=뉴스핌] 정탁윤 기자 = 겨울답지 않은 포근한 날씨가 이어지면서 여행업계에도 긴장감이 감돌고 있다. 전통적으로 국내 한파를 피해 따뜻한 하와이나 동남아 등으로 떠나는 겨울철 해외여행 수요가 위축될 수 있기 때문이다.
-    https://www.newspim.com/news/view/20261208000753
-  - 충청일보: 지하철에서 내려 빵지도를 펼치면 대전의 유명 빵집과 주변 관광명소를 찾아가는 여행 경로를 확인할 수 있다. 도시철도 역사에 지역 먹거리와 관광 정보를 더해 관광객의 이동 편의를 높이고 지역 상권 방문을 유도하는 사업이 시작됐다.
-    https://www.ccdailynews.com/news/articleView.html?idxno=2455528
+### 아고다, 연말연시 아시아 가성비 여행지 순위 발표
+- 매체 2곳 · 트래블데일리 · 호텔앤레스토랑  ← 여러 곳이 썼다
+  - 호텔앤레스토랑: 아고다가 최근 발표한 ‘2027 아시아 트래블 펄스(Asia Travel Pulse)’ 보고서에 따르면, 국내 응답자의 약 5명 중 1명(18%)은 숙소 선택 시 가격을 중요한 요소로 꼽아 세 번째로 높은 순위를 기록하는 등 가성비는 여전히 대한민국 여행객에게 중요한 고려 사항인 것으로
+    https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22647
+  - 트래블데일리: 크리스마스 조명과 연말 축제, 새해 카운트다운 등 연말 분위기가 무르익으면서 연말 여행을 계획하는 여행객들이 늘고 있다. 합리적인 예산으로 연말연시를 알차게 보내고 싶은 여행객을 위해 디지털 여행 플랫폼 아고다는 크리스마스 및 새해 기간에 방문하기 좋은 아시아 가성비 여행지를 공개했다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72977
 
-### 한진트래블, ‘겨울방학 프로모션’ 진행
-- 매체 2곳 · 뉴스핌 · 트래블데일리  ← 여러 곳이 썼다
-  - 트래블데일리: 한진트래블이 겨울방학 시즌을 맞아 단거리부터 장거리까지 합리적인 가격으로 여행을 떠날 수 있는 ‘겨울방학 프로모션’을 진행한다. 이번 프로모션은 12월 20일까지 진행되며 대상 여행상품의 출발 기간은 12월 7일부터 내년 2월 28일까지다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72940
-  - 트래블데일리: 호텔패스가 여행업계 B2B 파트너를 대상으로 연말 특별 프로모션 ‘굿바이 2026 호텔패스타’를 진행한다. 이번 이벤트는 한 해 동안 호텔패스와 함께한 여행업계 파트너들에게 감사의 마음을 전하고 연말 및 새해 호텔 예약 활성화를 지원하기 위해 마련됐다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72962
-  - 뉴스핌: [서울=뉴스핌] 이나영 기자 = 노랑풍선이 중국의 무비자 입국 정책 연장에 맞춰 중국 여행 수요 확보에 나선다. 올해 동계시즌 중국 여행 예약이 전년 동기 대비 21.8% 증가한 가운데 내년 상반기 여행 수요를 겨냥한 프로모션을 마련했다.
-    https://www.newspim.com/news/view/20261209000181
+### 모두투어, 중국 샤먼·캄보디아 씨엠립 겨울 여행 상품 구성…중장년층 수요 공략
+- 매체 2곳 · 트래블데일리 · 한국면세뉴스  ← 여러 곳이 썼다
+  - 한국면세뉴스: 모두투어가 겨울철 중장년층의 해외여행 수요를 겨냥해 중국 샤먼과 캄보디아 씨엠립을 중심으로 여행 상품을 구성했다. 모두투어는 부모님에게 여행을 선물하려는 고객과 중장년층 여행객을 대상으로 겨울 여행 기획전을 진행한다고 9일 밝혔다.
+    http://www.kdfnews.com/news/articleView.html?idxno=192014
+  - 트래블데일리: 모두투어는 본격적인 겨울철을 맞아 부모님께 여행을 선물하려는 고객과 중장년층 여행객을 대상으로 중국 샤먼(하문)과 캄보디아 씨엠립을 추천하는 ‘이번 겨울 부모님 추천 여행지는’ 기획전을 선보인다. 이번 기획전은 추위를 피해 온화한 기후 속에서 역사·문화 탐방과 자연경관, 현지 미식 등을
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72972
 
-### 진에어, 비행기록 3D로 되짚는다…‘플라이트펄스’ 도입
-- 매체 3곳 · ㅍㅍㅅㅅ PPSS · 매일일보 · 포인트데일리  ← 여러 곳이 썼다
-  - 포인트데일리: [포인트데일리 성창훈 기자] 진에어가 운항승무원이 비행 데이터를 직접 확인하고 분석할 수 있는 시스템을 도입해 예방 중심의 안전 관리 강화에 나선다. 진에어는 지난 7일 서울 강서구에서 GE에어로스페이스와 비행 리뷰 플랫폼 ‘플라이트펄스(FlightPulse)’ 도입 계약을 체결했다고 
-    https://www.pointdaily.co.kr/news/articleView.html?idxno=329162
-  - ㅍㅍㅅㅅ PPSS: (PPSS 진유미 기자)진에어가 통합 저비용항공사(LCC) 출범을 앞두고 항공 안전관리체계를 사고 발생 이후의 원인 분석에서 잠재적 위험요인을 사전에 발견하는 예
-    https://www.ppss.kr/news/articleView.html?idxno=325579
-  - 매일일보: 매일일보 = 허지선 기자 | 진에어가 통합 진에어 출범을 앞두고 GE에어로스페이스의 비행 데이터 분석 플랫폼 '플라이트펄스(FlightPulse)'를 도입한다.
-    https://www.m-i.kr/news/articleView.html?idxno=2028684
+### [여행소식] 에미레이트 항공, 2027 APEX 어워즈서 3관왕
+- 매체 2곳 · 연합뉴스 · 트래블데일리  ← 여러 곳이 썼다
+  - 연합뉴스: (서울=연합뉴스) 성연재 기자 = 에미레이트 항공은 '2027 APEX 어워즈'에서 5성 글로벌 항공사 등 3개 부문을 수상했다고 9일 밝혔다.
+    https://www.yna.co.kr/view/AKR20261209073800805
+  - 트래블데일리: 에미레이트항공이 뛰어난 고객 경험과 서비스 혁신을 인정받아 ‘2027 APEX 어워즈(2027 APEX Awards)’에서 3관왕을 달성했다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72970
 
-### 대전교통공사, '빵지도'로 도시철도 관광객 잡는다
-- 매체 3곳 · 뉴데일리 · 뉴스핌 · 한국철도일보  ← 여러 곳이 썼다
-  - 뉴스핌: [대전=뉴스핌] 오영균 기자 = 대전의 대표 관광콘텐츠로 자리 잡은 빵지도가 도시철도 이용객을 늘리고 지역 관광을 활성화하기 위한 수단으로 활용된다. 대전교통공사는 한국관광공사 대전충남지사와 협력해 도시철도 역사 내 대전 빵지도 안내 서비스를 운영한다고 8일 밝혔다.
-    https://www.newspim.com/news/view/20261208000908
-  - 한국철도일보: [한국철도일보 박지현 기자] 대전교통공사가 한국관광공사 대전충남지사와 함께 대전의 대표 관광콘텐츠인 '빵지도'를 활용해 도시철도 이용 활성화와 지역 관광객 유치에 나선다. 대전교통공사는 지난달 양 기관이 체결한 '지역관광 활성화 및 도시철도 이용 촉진을 위한 업무협약'의 첫 후속사업으로
-    https://www.korearailroad.kr/news/articleView.html?idxno=227798
-  - 뉴데일리: 대전 지하철역에서 지역 유명 빵집과 관광명소 정보를 한눈에 볼 수 있는 ‘대전 빵지도’를 손쉽게 받아볼 수 있게 됐다. 대전교통공사는 한국관광공사 대전충남지사와 협력해 대전의 대표 관광콘텐츠인 ‘빵지도’를 활용한 도시철도 이용 활성화와 외지 관광객 유치에 나선다고 밝혔다.
-    https://cc.newdaily.co.kr/site/data/html/2026/12/08/2026120850241.html
+### 트립스토어, 인바운드 시장 진출
+- 매체 2곳 · 이데일리 · 트래블데일리  ← 여러 곳이 썼다
+  - 트래블데일리: 트래블테크 기업 트립스토어가 외국인 관광객을 위한 한국 여행 상품을 국내외 여행사에 공급하는 인바운드 사업을 시작했다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72958
+  - 이데일리: 로컬 여행 플랫폼 ‘로컬덕’을 운영하는 누베가 올해 공공기관과 기업, 지역 축제 등 20여 곳의 행사 운영을 맡으며 사업 영역을 확대했다고 밝혔다. 행사 홍보부터 참가 신청, 현장 입장, 사후 관리까지 이어지는 운영 경험을 바탕으로 여행 콘텐츠 사업에도 진출하고, 2...
+    https://www.edaily.co.kr/News/Read?newsId=03640806645676880&mediaCodeNo=257
 
-### 경북문화관광공사, APEC 열기 이어 중국 관광시장 공략
-- 매체 3곳 · BBS불교방송 · 경상북도 정치, 시회, 경제, 단체행사, 읍면동 소식 및 생활정보 수록 · 세계일보  ← 여러 곳이 썼다
-  - 경상북도 정치, 시회, 경제, 단체행사, 읍면동 소식 및 생활정보 수록: 경상북도문화관광공사(사장 김남일, 이하 공사)는 2025 경주 APEC 정상회의 개최 성과를 활용한 중국 현지 관광마케팅을 통해 화남지역의 경북 관광 잠재 수요를 확인하고 향후 관광객 유치를 위한 기반을 마련했다고. .
-    http://m.icbnnews.com/view.php?idx=189119
-  - BBS불교방송: 
-    https://news.google.com/rss/articles/CBMia0FVX3lxTE1kTUhaRnZwRW5UeGRKeHFOU0JnQ0pfV0FUTFZ0dVV0ek1VbE8tV0NXdUxqSGhKYTRmaWxpbk1WWFltbVdLcVF5M2VDbkZoYTYtMkx1ak5uRjlWRzJsQk1yblZScXlFQXJ2bEZn?oc=5
-  - 세계일보: 
-    https://m.segye.com/ampView/20261208518178
+### 말레이시아 방문의 해 2027년까지 연장…한국 시장 공략 지속
+- 매체 2곳 · 여행신문 · 트래블데일리  ← 여러 곳이 썼다
+  - 여행신문: 말레이시아관광청이 ‘말레이시아 방문의 해(Visit Malaysia)’ 캠페인을 2027년 12월까지 연장하고 한국 시장 공략에 힘을 싣는다. 말레이시아관광청 서울사무소는 12월 3일 미디어 디너를 개최하고 내년도 관광 홍보 및 협력 방향을 공유했다.
+    https://www.traveltimes.co.kr/news/articleView.html?idxno=500877
+  - 트래블데일리: 에어캐나다가 한국 시장의 중요성을 재차 강조하며 국내 여행업계와의 파트너십 강화 및 지속적인 투자 의지를 밝혔다. 에어캐나다는 지난 3일 관광청, 여행사, 대사관, 상공회의소, 미디어 등 업계 관계자 90여 명을 초청, 연말 감사 행사를 개최했다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72963
 
-### 제12차 국가관광전략회의 - 포토 | 멀티미디어
-- 매체 2곳 · 대한민국 정책브리핑 · 호텔앤레스토랑  ← 여러 곳이 썼다
-  - 대한민국 정책브리핑: 이재명 대통령이 12월 7일 영종도 인천국제공항에서 열린 제12차 국가관광전략회의에 참석해 국기에 경례하고 있다. ,이재명 대통령이 12월 7일 영종도 인천국제공항에서 열린 제12차 국 - 정책브리핑 | 뉴스 | 사진
-    https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74698
-  - 호텔앤레스토랑: 정부가 연간 방한 외국인 관광객 3000만 명 달성 목표 시점을 2030년에서 2028년으로 앞당겼다. 지방공항과 지역 교통망을 확충해 방한객의 지역 유입을 늘리고, 비수도권 숙박시설과 관광 콘텐츠를 보강해 입국부터 체류·소비까지 지역에서 이어지는 관광 구조를 만든다는 계획이다.
-    https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22638
-  - 대한민국 정책브리핑: 이재명 대통령이 12월 7일 영종도 인천국제공항 1터미널에 위치한 하이커 스테이션을 방문해 현장 관계자들을 격려하고 있다. ,이재명 대통령이 12월 7일 영종도 인천국제공항 1터미널에 - 정책브리핑 | 뉴스 | 사진
-    https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74700
+### 경북문화관광공사, '한국ESG대상' 2년 연속 대상 영예…김남일 사장. 개인 글로벌리더십 대상 수상
+- 매체 2곳 · 세계일보 · 아시아경제  ← 여러 곳이 썼다
+  - 아시아경제: 경북문화관광공사는 지난 8일 서울시내 국회의원회관 대회의실에서 한국ESG학회 주관으로 열린 &#039;제4회 2026 한국ESG.
+    https://www.asiae.co.kr/article/2026120910105365870
+  - 세계일보: 경북문화관광공사는 8일 국회의원회관 대회의실에서 한국ESG학회 주관으로 열린 ‘제4회 2026 한국ESG대상’ 시상식에서 기관 부문 ‘지방공공기관 ESG 종합·지속행정 부문 대상’과 김남일 사장의 개인 부문 ‘개인 ESG 종합·글로벌리더십 부문 대상’을 각각 수상했다고 9일 밝혔다.
+    https://m.segye.com/view/20261209519431
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 34건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
 
+- [2026-12-10·여행업계] 할리우드 콘텐츠로 관광객 유치…LA 촬영지 여행 마케팅 강화
+  로스앤젤레스관광청이 할리우드 영화·드라마 콘텐츠를 활용해 한국인 여행객 유치에 나선다. 이를 위해 글로벌 여행 플랫폼 익스피디아와 함께 촬영지 여행을 테마로 한 ‘고 베케이션 온 로케이션(Go Vacation on Location)’ 캠페인을 선보였다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500891
+- [2026-12-10·여행업계] 축구 직관부터 F1까지…해외 스포츠 티켓으로 승부를 건 스타트업
+  유럽 축구 직관부터 F1 그랑프리, 해외 아티스트의 콘서트까지 스포츠와 공연 관람이 여행의 주요 동기로 자리 잡고 있다. 경기나 공연 일정에 맞춰 여행 목적지와 시기를 결정하는 만큼 티켓 확보가 여행 준비의 출발점이 되는 셈이다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500894
+- [2026-12-10·여행업계] 전 세계 관광객 수 1.3% 증가할 때 한국은 22% 증가
+  올해 세계 관광시장이 지정학적 불확실성과 여행비용 상승에도 성장세를 이어갔다. 다만 중동 분쟁 여파로 성장폭은 제한적이었으며, 지역별로도 뚜렷한 온도차를 보였다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500888
 - [2026-12-09·여행업계] 방한객 3,000만 명 달성 시점 앞당긴다…‘방향’ 넘어 ‘실행’ 구체화
   정부가 12월 7일 인천국제공항에서 열린 ‘제12차 국가관광전략회의’에서 방한객 3,000만 명 달성 시점을 2028년으로 2년 앞당겼다. 2월 제11차 회의에서 지역관광 중심의 정책 방향을 제시했다면, 이번에는 지방 숙박률과 지방 입국객 수 등 수치 목표와 함께 구체적인 실행 계획을 내놨다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500883
@@ -431,7 +368,7 @@
 - [2026-12-08·여행업계] 오픈AI 닷츠 강화에 여행상품 유통 채널도 넓어진다
   여행업계가 AI 에이전트로 여행상품 유통 채널을 확장하고 있다. 기존 여행사 홈페이지나 OTA에서 직접 상품을 검색하는 방식에서 나아가 AI와의 대화를 통해 여행상품을 탐색하고 비교·선택할 수 있는 환경이 마련되고 있다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500878
-- [2026-12-07·여행업계] 통합 대한항공 출범 임박…국제선 경쟁 구도에도 변화
+- ✅ [2026-12-07·여행업계] 통합 대한항공 출범 임박…국제선 경쟁 구도에도 변화
   오는 12월 17일 통합 대한항공 출범을 앞두고 국제선 항공시장의 경쟁 구도에도 변화가 일고 있다. 대한항공과 아시아나항공이 중복 운항하던 일부 노선은 대한항공 단독 운항 체제로 전환되는 데다 양사의 기업결합에 따른 경쟁제한성 완화를 위해 투입된 대체 항공사들도 운휴하거나 공급을 줄이는 사례가 나타나고 있다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500871
 - [2026-12-07·일본] 지방공항 LCC 여객 증가분 87%가 일본…이대로 괜찮을까
@@ -548,102 +485,75 @@
 - [2026-11-30·여행업계] 태평양 시장에 힘 싣는 델타항공…노선 늘리고 프리미엄 강화
   델타항공이 대한항공과 구축한 인천 환승망을 기반으로 태평양 노선망을 넓히고 프리미엄 투자를 확대한다. 올해 3분기 델타항공의 태평양 부문 여객 매출과 공급은 전년
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500836
-- [2026-11-30·대만] 대만 진먼 下. 붉은 벽돌집이 가지런히 늘어선 마을
-  고량주를 맛본 곳은 한때 군수물자를 보관하던 화강암 갱도였다. 물자를 쌓아두던 자리에 대형 저장조가 들어섰고, 그 안에서 술이 익는다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500839
-- ✅ [2026-11-30·여행업계] 뉴어크, 공급 두 배에도 탑승률 86%
-  인천-뉴어크 노선이 운항 편수 증가에도 탑승률 상승세를 보였다. 한국교통연구원의 2026년 10월 항공통계에 따르면 인천-뉴어크 노선의 평균 탑승률은 86.2%로 전월(9월) 80.8%보다 5.4%p 상승했다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500837
-- [2026-11-30·여행업계] [기자수첩] 천만을 앞둔 업계의 속내
-  방일 한국인 1,000만 명 돌파 시점을 확인하려 한국교통연구원 관계자와 통화하던 중 재미있는 얘기를 들었다. 일본의 취항지를 하나씩 살펴보니 39곳 가운데 35곳에 한국인이 가고 있더라는 것이다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500778
 
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
-### [stage] 대구오페라하우스 '송년 갈라 콘서트'…18일 로비서 연말 무대 > 뉴스 | 대구경북일보
-- 매체 3곳 · dgn.kr · 매일일보 · 양파티브이뉴스
-  - dgn.kr: 
-    http://dgn.kr/bbs/board.php?bo_table=news&wr_id=162797&me_id=&me_code=&type=web
-  - 매일일보: 매일일보 = 이인수 기자 | 대구문화예술진흥원 대구오페라하우스는 오는 18일 오후 7시 30분 오페라하우스 로비에서 올해 마지막 공연인 ‘송년 갈라 콘서트’를 개
-    https://www.m-i.kr/news/articleView.html?idxno=2028049
-  - 양파티브이뉴스: 대구오페라하우스가 오는 12월 18일 오후 7시 30분 대구오페라하우스 로비에서 ‘송년 갈라 콘서트’를 연다. 2026년 마지막 공연으로, 최근 3년간인 2024~2026년 대구오페라하우스 제작 오페라를 관람한 이력이 있는 관객을 대상으로 무료 관람 신청을 받는다.
-    http://www.yangpatv.kr/news/articleView.html?idxno=29670
-
-### [stage] KBS교향악단 창단 70주년 송년 무대…“손민수·백건우 협연”
-- 매체 3곳 · 데일리아트 Daily Art · 서울문화투데이 · 클래식비즈
-  - 서울문화투데이: [서울문화투데이 진보연 기자] 피아니스트 손민수와 백건우가 KBS교향악단의 창단 70주년을 마무리하는 두 공연에 차례로 협연한다. 손민수는 오는 24일 송년음악회에서 베토벤의 피아노 협주곡 5번 〈황제〉를, 백건우는 30일 제833회 정기연주회에서 모차르트의 피아노 협주곡 25번을 연주
-    https://www.sctoday.co.kr/news/articleView.html?idxno=49199
-  - 데일리아트 Daily Art: KBS 교향악단이 창단 70주년의 대미를 장식할 송년 음악회를 연다. 12월 24일(목) 송년음악회와 12월 30일(수) 제833회 정기연주회를 예술의전당 콘서트홀에서 개최하며, 세계적 피아니스트 백건우·손민수와 지휘자 조너선 노트가 함께한다.
-    https://www.d-art.co.kr/news/articleView.html?idxno=6805
-  - 클래식비즈: [클래식비즈 민병무 기자] 2026년을 마무리하는 12월, 피아니스트 백건우와 손민수가 KBS교향악단 창단 70주년의 대미를 장식한다. 두 사람은 지휘자 조너선 노트와 호흡을 맞춰 각각 특별한 무대를 선보인다.
-    https://classicbiz.kr/View.aspx?No=4348974
+### [stage] 성남문화재단 ‘짐 아비뇽 특별전’ 개최
+- 매체 7곳 · B tv news · 매일일보 · 뷰어스 · 성남일보 · 익산시민뉴스 · 한국강사신문 · 한국건강관리협회, 기생충박물관 특별전 개최…‘내 몸속 기생충’ 직접 추적한다 - 뉴스N연합
+  - 성남일보: [성남일보] 성남문화재단(대표이사 윤정국)은 독일을 대표하는 1세대 팝 아티스트 짐 아비뇽 작품 세계를 소개하는 ‘짐 아비뇽 특별전: 희망으로 그리
+    http://www.snilbo.co.kr/49753
+  - 매일일보: 매일일보 = 김길수 기자 | 성남문화재단이 독일 1세대 팝 아티스트 짐 아비뇽의 작품 세계를 조명하는 특별전을 개최한다. 성남문화재단은 오는 18일부터 2027년
+    https://www.m-i.kr/news/articleView.html?idxno=2028839
+  - 뷰어스: ◆신세계百, 본점서 특별전 ‘한지의 능력’ 개최신세계백화점은 오는 2027년 1월24일까지 전시 ‘한지의 능력’을 본점 더 헤리티지 5층 하우스오브신세계에서 개최한다. 이번 전시는 한지의 전통적 가치와 현대적 확장 가능성을 함께 살펴보는 자리다.
+    https://theviewers.co.kr/View.aspx?No=4349757
+  - 한국건강관리협회, 기생충박물관 특별전 개최…‘내 몸속 기생충’ 직접 추적한다 - 뉴스N연합: 한국건강관리협회가 기생충 감염에 대한 이해를 높이고 올바른 예방 습관을 알리기 위한 체험형 전시를 마련했다. 한국건강관리협회(회장 김인원)는 기생충박물관 제2전시실에서 2026년 특별기획전 ‘기생충 탐정단: 내 몸속 사건의 진실’을 개최한다고 밝혔다.
+    https://newsyonhap.com/news/144035
 
 ### [stage] 아트센터인천, 크리스마스 명작 '나 홀로 집에' 라이브 오케스트라 공연으로 선보인다
 - 매체 1곳 · 경인매일
   - 경인매일: 크리스마스 대표 영화 '나 홀로 집에'가 오케스트라와 합창단의 라이브 연주를 더한 공연으로 인천 관객들을 만난다. 영화음악의 거장 존 윌리엄스가 작곡한 음악을 영
     https://www.kmaeil.com/news/articleView.html?idxno=661464
 
-### [stage] 울산 남구교향악단 정기연주회 '호두까기 인형' 15일 개최
-- 매체 2곳 · 뉴시스 · 울산제일일보
-  - 뉴시스: [울산=뉴시스] 안정섭 기자 = 울산시 남구는 연말을 맞아 오는 15일 오후 7시 30분 울산문화예술회관 대공연장에서 남구 구립교향악단 제112회 정기연주회 '호두까기 인형'을 선보인다고 8일 밝혔다. 이번 연주회는 남구 구립교향악단의 웅장하고 섬세한 연주와 라엘발레컴퍼니의 다채로운 발
-    https://www.newsis.com/view/NISX20261208_0003900094
-  - 울산제일일보: 울산 남구가 연말을 맞아 오는 15일 오후 7시 30분 울산문화예술회관 대공연장에서 남구 구립교향악단 제112회 정기연주회를 개최한다고 8일 밝혔다. 이번 공연에서는 러시아 작곡가 표트르 일리치 차이콥스키의 대표적인 발레 명작 ‘호두까기 인형’을 선보인다.
-    http://www.ujeil.com/news/articleView.html?idxno=396607
+### [stage] 덕성여대 이재범 교수, 인사동 갤러리 온도서 섬유 개인전 개최
+- 매체 2곳 · 교수신문 · 뉴시스
+  - 뉴시스: [서울=뉴시스]이예인 인턴 기자 = 덕성여자대학교는 이재범 텍스타일디자인전공 교수가 개인전 '트레이스 비하인드'(Trace Behind)를 연다고 9일 밝혔다. 전시는 이날부터 15일까지 서울 종로구 인사동 갤러리 온도에서 열리며, 개막 행사는 이날 오후 6시에 진행된다.
+    https://www.newsis.com/view/NISX20261209_0003901722
+  - 교수신문: 덕성여자대학교(총장 민재홍) 텍스타일디자인전공 이재범 교수가 12월 9일부터 15일까지 서울 종로구 인사동 갤러리 온도(ONDO Gallery)에서 개인전 ‘Tr
+    https://www.kyosu.net/news/articleView.html?idxno=213522
 
-### [stage] 청주오페라앙상블, 단양서 '음악다방' 공연
-- 매체 2곳 · 충북일보 · 충청매일
-  - 충청매일: 충북 단양군이 오는 13일 단양문화예술회관에서 청주오페라앙상블의 ‘찾아가는 음악다방’ 공연을 연다. 전문 성악가들은 첼로 연주에 맞춰 ‘별’, ‘고향의 노래’ 같은 서정적인 가곡부터 뮤지컬 넘버 ‘지금 이 순간’, 오페라 아리아 ‘울게 하소서’, ‘투우사의 노래’까지 귀에 익은 명곡을
-    https://www.ccdn.co.kr/news/articleView.html?idxno=1116138
-  - 충북일보: ［충북일보］ 단양문화예술회관이 오는 13일 오후 4시 청주오페라앙상블의 공연 '찾아가는 음악다방'을 마련한다. 이번 공연은 충북문화재단과 단양군이 주최하고 청주오페라앙상블이 주관하는 '2026 충북 시·군 문예회관 활성화 지원사업'의 하나다.
-    https://www.inews365.com/news/article.html?no=946819
+### [stage] 고전 발레의 정수를 만났다
+- 매체 2곳 · 뉴시안 · 치의신보
+  - 치의신보: 유난히도 무더웠던 올해 여름이었다. 늘 그렇듯, 더위와 일로부터 자유로워지고 싶어 여름마다 휴가를 떠나지만 휴가지에서조차 직업의 울타리에 속해 있다는 완강한 소속감과 책임감은 늘 그림자처럼 따라붙었다.
+    https://www.dailydental.co.kr/news/article.html?no=139918
+  - 뉴시안: [뉴시안= 권나경 기자] 성탄절 시즌을 대표하는 고전 발레 ‘호두까기인형’이 대전 관객을 찾는다. 대전예술의전당은 유니버설발레단의 ‘호두까기인형’이 오는 11일부터
+    https://www.newsian.co.kr/news/articleView.html?idxno=102846
 
-### [stage] 기생충박물관, ‘기생충 탐정단: 내 몸속 사건의 진실’ 특별기획전 개최
-- 매체 3곳 · SNS 타임즈 · 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’ · 한국건강관리협회, 기생충박물관 특별전 개최…‘내 몸속 기생충’ 직접 추적한다 - 뉴스N연합
-  - SNS 타임즈: 관람객이 ‘기생충 탐정’이 돼 단서를 추리하는 자기주도형 체험 전시
-    https://www.thesnstime.com/gisaengcungbagmulgwan-gisaengcung-tamjeongdan-nae-momsog-sageonyi-jinsil-teugbyeolgihoegjeon-gaecoe/
+### [stage] 조승우, 감기로 뮤지컬 ‘스위니토드’ 일부 공연 불참…11일 공연 취소
+- 매체 1곳 · 한겨레
+  - 한겨레: 배우 조승우가 감기로 뮤지컬 ‘스위니토드’ 일부 공연에 불참한다. 7년 만에 이 작품으로 돌아온 지 불과 며칠 만이다.
+    https://www.hani.co.kr/arti/culture/music/1291059.html
+
+### [stage] 카이스트 공학자가 발레에서 찾은 과학, 배진수 교수 ②
+- 매체 1곳 · DEN(덴)
+  - DEN(덴): 과학은 때로 전혀 다른 영역의 길잡이가 된다. 마흔여섯에 발레를 시작한 공학자 배진수 교수는 몸으로 익히고 과학으로 이해하며 발레의 새로운 면을 발견한다.
+    https://www.theden.co.kr/news/articleView.html?idxno=10203
+
+### [stage] 제주체임버오케스트라, 제60회 정기연주회 '시간의 변주' 개최…
+- 매체 2곳 · B tv news · 서귀포방송
+  - 서귀포방송: 제주체임버오케스트라가 오는 12일 오후 5시 제주문예회관 대극장에서 제60회 정기연주회 '시간의 변주'를 연다. 1984년 창단 이후 42년간 제주 음악사와 함께해 온 제주체임버오케스트라는 이번 무대를 통해 전통을 돌아보는 동시에 새로운 예술적 시도를 선보일 계획이다.
+    http://www.seogwipo.tv/news/articleView.html?idxno=15252
+  - B tv news: '제9회 위드심포니오케스트라 정기연주회'가 9일 오후 7시 대구예아람학교 아람아트홀에서 열립니다. 대구 지역 특수교육대상학생 27명으로 구성된 오케스트라는 이번 공
+    https://news.skbroadband.com/news/articleView.html?idxno=245460
+
+### [stage] 진천교육지원청, 학생오케스트라 음악으로 하나 된 감동의 무대
+- 매체 2곳 · 미디어투데이 · 충청매일
+  - 미디어투데이: 진천교육지원청학생오케스트라 정기연주회 [미디어투데이=지원배기자] 진천교육지원청은 12월 8일 오후 6시 30분 진천 예술의전당에서 '진천교육지원청
+    http://www.mediatoday.asia/1911296
+  - 충청매일: 충북 진천교육지원청은 지난 8일 진천 예술의전당에서 ‘진천교육지원청학생오케스트라 정기연주회’를 개최했다. 이번 연주회는 학생들에게 음악을 통한 예술적 경험과 무대에 설 수 있는 기회를 제공하고 한 해 동안 꾸준히 연습하며 쌓아 온 음악적 역량과 열정을 지역사회와 나누기 위해 마련됐다.
+    https://www.ccdn.co.kr/news/articleView.html?idxno=1116489
+
+### [stage] [공연소식] 서울시향, 12일 코엑스서 십센치와 '미라클 서울'
+- 매체 1곳 · 연합뉴스
+  - 연합뉴스: (서울=연합뉴스) 권지현 기자 = ▲ 서울시향 '미라클 서울' = 서울시립교향악단은 오는 12일 서울 스타필드 코엑스몰 별마당도서관에서 크리스마. ..
+    https://www.yna.co.kr/amp/view/AKR20261209073500005
+
+### [stage] 건협 기생충박물관, 특별기획전 ‘기생충 탐정단’ 개최
+- 매체 1곳 · 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’
   - 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’: 한국건강관리협회는 내년 10월 30일까지 서울 강서구 기생충박물관 제2전시실에서 2026년 특별기획전 ‘기생충 탐정단: 내 몸속 사건의 진실’을 개최한다고 9일 밝혔다. ​이번 전시는 관람객이 직접 탐정이 되어 환자의 증상과 생활습관 단서를 추리하며 질병의 원인과 감염 경로를 밝혀내는 
     https://www.jeonmae.co.kr/news/articleView.html?idxno=1320472
-  - 한국건강관리협회, 기생충박물관 특별전 개최…‘내 몸속 기생충’ 직접 추적한다 - 뉴스N연합: 한국건강관리협회가 기생충 감염에 대한 이해를 높이고 올바른 예방 습관을 알리기 위한 체험형 전시를 마련했다. 한국건강관리협회(회장 김인원)는 기생충박물관 제2전시실에서 2026년 특별기획전 ‘기생충 탐정단: 내 몸속 사건의 진실’을 개최한다고 밝혔다.
-    https://newsyonhap.com/news/144035
-
-### [stage] 대구콘서트하우스, 소프라노 박예솔·바리톤 임봉석 듀오 무대...클래식 ON 올해 마지막 공연
-- 매체 2곳 · OMATE 시니어 · 프레시안
-  - 프레시안: 오는 22일 지역 대표 성악가들의 특별한 만남. ..한국가곡부터 유럽 오페라 명곡까지
-    https://www.pressian.com/pages/articles/2026120814505181163
-  - OMATE 시니어: 대구콘서트하우스가 오는 12월 22일 클래식 ON ‘소프라노 박예솔 & 바리톤 임봉석 듀오 리사이틀’을 개최한다. 이번 공연은 지역의 우수한 예술인을 조명하는 대
-    https://www.omate.kr/news/articleView.html?idxno=59780
-
-### [stage] 부산현대미술관 네번째 연례전시…'공색 직조' 11일 개막
-- 매체 3곳 · 뉴시스 · 비플러스 · 재경일보
-  - 뉴시스: [부산=뉴시스]백재현 기자 = 부산현대미술관은 오는 11일부터 내년 3월7일까지 '2026 부산현대미술관 플랫폼' 네번째 전시 '공생 직조'를 연다고 8일 밝혔다. 2023년 시작된 '부산현대미술관 플랫폼'은 동시대 예술의 연구나 학문을 넘어서는 초학제적 연구를 실험방식으로 소개하는 연
-    https://www.newsis.com/view/NISX20261208_0003899480
-  - 재경일보: 부산현대미술관은 오는 11일부터 내년 3월 7일까지 2층 전시실에서 2026 부산현대미술관 플랫폼의 네 번째 전시 '공생 직조'를 개최한다. 이번 전시는 인터랙티브 미디어아트와 키네틱 아트, 인공지능, 데이터, 영상 등 여러 기술을 예술과 접목한 뉴미디어아트 작품을 소개한다.
-    https://news.jkn.co.kr/post/1150528
-  - 비플러스: 부산현대미술관이 인간과 자연, 기술의 미래적 공생을 주제로 한뉴미디어아트 전시 ‘공생 직조’를 2027년 3월 7일까지 무료로 선보입니다. 서로 다른 실이 만나 하나의 천이 되듯, 인간과 자연 그리고 기술은 이제 ‘따로’가 아닌 ‘함께’의 방식으로 미래를 짜야 합니다.
-    https://www.bplusnews.com/news/articleView.html?idxno=14181
-
-### [stage] 세종시립청소년교향악단, 12일 정기연주회 개최…전석 무료
-- 매체 4곳 · 내외일보 · 뉴스워커 · 뉴스홈(newshome) · 특급뉴스
-  - 특급뉴스: 세종시립청소년교향악단(단장 조상호)이 오는 12일 오후 5시 세종예술의전당에서 ‘제8회 정기연주회 윈터 하모니, 온(ON:溫)’을 개최한다. 이번 연주회는 ‘세종의 차세대 예술인이 만드는 따뜻한 하모니’를 주제로, 세종시립청소년교향악단과 지역 청소년 예술인, 어린이합창단이 함께하는 특별
-    https://www.expressnews.co.kr/news/articleView.html?idxno=333764
-  - 내외일보: [내외일보] 김주환 기자 = 세종 지역 청소년 예술인들이 클래식과 합창, 영화음악을 아우르는 겨울 무대로 시민들과 만난다. 세종시립청소년교향악단은 오는 12일 오후
-    https://www.naewoeilbo.com/news/articleView.html?idxno=2471946
-  - 뉴스홈(newshome): 세종시립청소년교향악단은 오는 12일 오후 5시 세종예술의전당에서 제8회 정기연주회 ‘윈터 하모니, 온(ON:溫)’을 개최한다. 이번 공연은 ‘세종의 차세대 예술인이 만드는 따뜻한 하모니’를 주제로 청소년 연주자와 지역 예술인, 어린이합창단이 함께 무대를 꾸며 세대와 장르를 아우르는 음악
-    https://www.news-home.co.kr/news/articleView.html?idxno=81570
-  - 뉴스워커: 세종시립청소년교향악단(단장 조상호)이 오는 12일 오후 5시 세종예술의전당에서 '제8회 정기연주회 윈터 하모니, 온(ON:溫)'을 개최한다고 8일 밝혔다. 이번 정
-    https://www.newsworker.co.kr/news/articleView.html?idxno=518469
-
-### [stage] 대전예술의전당, 11~12일 발레 ‘호두까기인형’ 공연
-- 매체 3곳 · 뉴스밴드 - 가치를 만드는 뉴스 · 연합뉴스 · 타임뉴스
-  - 타임뉴스: 
-    https://www.timenews.co.kr/article/1783334
-  - 뉴스밴드 - 가치를 만드는 뉴스: [대전 뉴스밴드 = 이준희 기자]대전예술의전당(관장 이영신)이 크리스마스 시즌을 맞아 오는 12월 11일부터 12일까지 유니버설발레단 [호두까기인형]을 아트홀 무대에 올린다. 남녀노소 누구나 즐길 수 있는 대표적인 고전발레 작품으로, 어린이에게는 동화 속 꿈같은 세계를, 어른에게는 어린
-    http://www.newsband.kr/news/articleView.html?idxno=581004
-  - 연합뉴스: (대전=연합뉴스) 대전예술의전당은 오는 11일부터 이틀간 유니버설발레단의 호두까기인형을 무대에 올린다고 8일 밝혔다.
-    https://www.yna.co.kr/view/AKR20261208082600063
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 37개 확인, 사진 줄 4개)
+(자유 이용 사진: 이름 후보 37개 확인, 사진 줄 3개)
 
 ### 🔥 화제(매체 39곳) [startrip] BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)
 - 매체 2곳 · 경향신문 · 연합뉴스  ← 여러 곳이 썼다
@@ -652,39 +562,21 @@
   - 경향신문: 그룹 방탄소년단이 빌보드 연말 결산 '톱 투어' 차트에서 올해 투어 누적 매출 7000억원 이상을 기록하며 전 세계 가수 중 1위에 올랐다. 미국 음악지 빌보드는 8일 BTS 월드 투어 '아리랑'이 연간 투어 누적 매출 5억8630만달러를 기록해 이 차트에서 배드 버니, 더 위켄드, 어
     https://www.khan.co.kr/article/202612091649001
 
-### 🔥 화제(매체 37곳) [startrip] '폭설', 빼앗긴 박스오피스 1위 자리 탈환 [박스오피스]
-- 매체 3곳 · ER 이코노믹리뷰 · 뉴스컬처 · 머니투데이  ← 여러 곳이 썼다
-  - 머니투데이: 8일 영화관입장권 통합전산망에 따르면 영화 '폭설'이 지난 7일 하루 동안 2만7578명의 관객을 동원, 일별 박스오피스 1위에 올랐다. 지난 5일 누적 관객 수 100만명을 돌파했다.
-    https://www.mt.co.kr/entertainment/2026/12/08/2026120808017274956
-  - ER 이코노믹리뷰: ‘폭설’이 12월 7일 하루 2만7578명을 동원하며 하루 만에 박스오피스 1위 자리를 되찾았다. 누적 관객수는 111만3117명이다.
-    https://www.econovill.com/news/articleView.html?idxno=759951
-  - 뉴스컬처: [뉴스컬처 노규민 기자] 영화 '폭설'이 박스오피스 정상을 탈환했다. 8일 영화진흥위원회 영화관입장권 통합전산망에 따르면 '폭설'은 지난 7일 하루 2만7578명을
-    https://www.nc.press/news/articleView.html?idxno=632854
-  - ER 이코노믹리뷰: ‘폭설’이 12월 8일 하루 2만5104명을 동원하며 이틀 연속 박스오피스 1위를 지켰다. 누적 관객수는 113만8220명이다.
-    https://www.econovill.com/news/articleView.html?idxno=760109
-
 ### 🔥 화제(매체 22곳) [startrip] 방탄소년단, 비욘세 기록 넘었다…빌보드 연간 투어 매출 1위
 - 매체 1곳 · 연합뉴스TV
 - 사진(자유 이용, 비욘세): `![비욘세 · 사진 Raph_PH · CC BY 2.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg)`
   - 연합뉴스TV: 그룹 방탄소년단(BTS)이 비욘세가 세운 빌보드 연간 투어 매출 기록을 갈아치웠습니다. 한국 가수가 빌보드 연말 결산 ‘톱 투어’ 차트에서 1위에 오른 건 처음입니다.
     https://www.yonhapnewstv.co.kr/news/AKR20261209151554mR3
 
-### 🔥 화제(매체 9곳) [startrip] 'AAA 2026' 아이딧, 넥스트 제너레이션 수상
-- 매체 3곳 · iMBC 연예 · 뉴스핌 · 스타뉴스  ← 여러 곳이 썼다
-  - iMBC 연예: 보이 그룹 아이딧(IDID)이 'AAA 2026'에서 넥스트 제너레이션을 수상했다. 5일 대만 가오슝 내셔널 스타디움에서 열린 '아시아 아티스트 어워즈 2026 (Asia Artist Awards 2026, 이하 'AAA 2026')에 참석한 아이딧(IDID)은 차세대 아티스트로 선정되
-    https://enews.imbc.com/News/RetrieveNewsInfo/527211
-  - 뉴스핌: [서울=뉴스핌] 정태이 기자 = 가수 겸 배우 박지훈이 '아시아 아티스트 어워즈 2026(Asia Artist Awards 2026·AAA 2026)'에서 '올해의 배우' 대상을 수상했다. [영종도=뉴스핌] 류기찬 기자 = 배우 박지훈이 31일 오후
-    https://www.newspim.com/news/view/20261207000039
-  - 스타뉴스: ▶[#AAA2026] JOOHONEY of MONSTA X (몬스타엑스 주헌) – '광 (Gwang) + STING (Feat. Muhammad Ali)' 그룹 몬스타엑스(MONSTA X) 주헌이 'AAA 2026'에서 솔로 아티스트의 저력을 입증했다.
-    https://www.starnewskorea.com/music/2026/12/08/2026120810081041005
-  - iMBC 연예: &amp;TEAM이 'AAA 베스트 아티스트’를 수상했다. 5일 가오슝 내셔널 스타디움에서 열린 '2026 아시아 아티스트 어워즈'(2026 Asia Artist Awards, 이하 AAA 2026)에 참석한 &amp;TEAM(의주, 후마, 케이, 니콜라스, 유마, 조, 하루아, 타키,
-    https://enews.imbc.com/News/RetrieveNewsInfo/527250
+### 🔥 화제(매체 16곳) [movie] ‘폭설’ 1위 유지…‘극장판 짱구는 못말려’ 20만 관객 돌파 [12월 8일 영화 박스오피스]
+- 매체 1곳 · ER 이코노믹리뷰
+- 사진(자유 이용, 유지): `![유지 · 사진 Oldlady · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/e/e8/UJi_at_a_fansigning_event_in_Sinchon%2C_23_May_2015.jpg)`
+  - ER 이코노믹리뷰: ‘폭설’이 12월 8일 하루 2만5104명을 동원하며 이틀 연속 박스오피스 1위를 지켰다. 누적 관객수는 113만8220명이다.
+    https://www.econovill.com/news/articleView.html?idxno=760109
 
-### 🔥 화제(매체 8곳) [startrip] '틈만나면' 엑소 카이 "최근 배우 소속사 사장님께 길거리 캐스팅 당해"
-- 매체 3곳 · SBS연예뉴스 · iMBC 연예 · 스타뉴스  ← 여러 곳이 썼다
+### 🔥 화제(매체 7곳) [startrip] 엑소 카이, 31살에 배우 제안받았다.."길거리 캐스팅 당해" [틈만나면][별별TV]
+- 매체 2곳 · iMBC 연예 · 스타뉴스  ← 여러 곳이 썼다
 - 사진(자유 이용, 카이): `![카이 · 사진 티비텐 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/f/ff/210205_%EC%B9%B4%EC%9D%B4.png)`
-  - SBS연예뉴스: 데뷔 15년 차를 맞은 그룹 엑소 멤버 카이가 최근 길거리 캐스팅을 당한 기막힌 일화를 공개한다. 오는 8일 화요일 밤 9시 방송되는 SBS 예능 '틈만나면,'에서는 '투유 MC' 유재석, 유연석과 함께 '틈친구'로 출격한 엑소 카이, 세훈이 서울 자양동의 틈새 시간을 찾아간다.
-    https://ent.sbs.co.kr/news/article.do?article_id=E10010325613
   - 스타뉴스: 그룹 엑소 멤버 카이가 30대에 길거리 캐스팅을 당한 일화를 공개했다. 8일 방송된 SBS 예능 프로그램 '틈만나면,'에서는 유재석, 유연석이 엑소 카이, 세훈과 함께 서울 광진구 자양동을 찾았다.
     https://www.starnewskorea.com/broadcast-show/2026/12/08/2026120821130346996
   - iMBC 연예: "역사에 남는 캐스팅" 엑소 카이가 사회복무요원 시절 길거리 캐스팅을 당했다고 밝혔다. 8일 방송된 SBS '틈만나면,'에는 엑소 카이, 세훈이 출연했다.
@@ -697,34 +589,41 @@
   - bnt뉴스: 
     https://www.bntnews.co.kr/article/view/bnt202612090040
 
-### 🔥 화제(매체 7곳) [startrip] 뉴진스 내년 상반기 컴백…혜인·해린 2인 참여
-- 매체 1곳 · 연합뉴스  ← 여러 곳이 썼다
-  - 연합뉴스: (서울=연합뉴스) 이태수 기자 = 걸그룹 뉴진스가 내년 상반기 새 앨범을 내고 컴백한다.
-    https://www.yna.co.kr/view/AKR20261208113500005
-  - 연합뉴스: (서울=연합뉴스) 이태수 김선우 기자 = 걸그룹 뉴진스가 내년 상반기 새 앨범을 내고 3년 만에 컴백한다.
-    https://www.yna.co.kr/view/AKR20261208113552005
-
-### 🔥 화제(매체 7곳) [drama] 오윤아·안솔빈 ‘금지된 여자’ 대본 리딩 공개… 내년 1월 18일 첫 방송
-- 매체 2곳 · 여론조사에 강한 신문- 천지일보 · 한국경제  ← 여러 곳이 썼다
-- 사진(자유 이용, 오윤아): `![오윤아 · 사진 TV10 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/2/25/Oh_Yoon-ah_in_April_2026.png)`
-  - 여론조사에 강한 신문- 천지일보: [천지일보=박선아 기자] 오윤아와 안솔빈이 욕망과 복수로 얽힌 모녀의 이야기로 안방극장을 찾는다. KBS 2TV 새 일일드라마 ‘금지된 여자’ 측은 8일 주요 출연진이 한자리에 모인 대본 리딩 현장을 공개했다.
-    https://www.newscj.com/news/articleView.html?idxno=3455554
-  - 한국경제: '흑백요리사3' 내년 1월 5일 공개, 김수영 기자, 연예
-    https://www.hankyung.com/article/202612086332H
-
 ### 🔥 화제(매체 6곳) [startrip] [ET포토] 크리스 에반스-크리스 햄스워스-케빈 파이기, '관객들과 함께 하며'
 - 매체 1곳 · 미래를 보는 창 - 전자신문
   - 미래를 보는 창 - 전자신문: 할리우드 배우 크리스 에반스(Chris Evans), 크리스 햄스워스(Chris Hemsworth), 프로듀서 케빈 파이기(Kevin Feige)가 8일 서울 장충제육관에서 진행된 영화 '어벤져스: 둠스데이'(감독 앤서니 루소, 조 루소) 내한
     https://www.etnews.com/20261209000017
 
-### 🔥 화제(매체 6곳) [startrip] 뉴진스, 해린·혜인 ‘2진스’로 새 앨범···민지는 연기·하니 솔로 활동
-- 매체 1곳 · 경향신문
-- 사진(자유 이용, 민지): `![민지 · 사진 OLensglobal · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/d/d7/Minji_Olens_2024_FW_2.jpg)`
-  - 경향신문: 걸그룹 뉴진스가 내년 상반기 새 앨범을 내고 해린·혜인 2인조로 복귀한다. 이어 "하니는 솔로 아티스트로서 음악 활동을 이어간다"며 "하니는 여러 자작곡을 선보여 왔으며, 앞으로도 자신의 생각과 취향을 오롯이 담은 음악을 발표할 수 있도록 준비 중"이라고 밝혔다.
-    https://www.khan.co.kr/article/202612081419001
+### 🔥 화제(매체 5곳) [startrip] 돌아왔네 이 노래…머라이어 캐리 캐럴, 빌보드 1위 탈환
+- 매체 3곳 · 미주중앙일보 · 연합뉴스 · 조선일보  ← 여러 곳이 썼다
+  - 미주중앙일보: 팝스타 머라이어 캐리의 대표 캐럴 ‘올 아이 원트 포 크리스마스 이즈 유(All I Want For Christmas Is You)’가 크리스마스를 앞두고 미국 빌보드 메인 싱글 차트 정상에 올랐다. 빌보드 ‘핫 1...
+    https://www.koreadaily.com/article/20261208181057769
+  - 조선일보: 머라이어 캐리의 캐럴 곡이 빌보드 핫 100 1위를 기록하며 통산 23주 정상에 올랐습니다. 매년 연말 시즌마다 차트 역주행을 통해 다이아몬드 인증을 받은 바 있으며, 지속적인 스트리밍과 판매고를 통해 막대한 수익을 창출하고 있는 사실을 다루고 있습니다.
+    https://www.chosun.com/entertainments/enter_general/2026/12/09/GYYGIZBSGYZWGMDCMUYTAOBRHA/
+  - 연합뉴스: (서울=연합뉴스) 김선우 기자 = 팝스타 머라이어 캐리의 인기 캐럴 '올 아이 원트 포 크리스마스 이즈 유'(All I Want For Chri...
+    https://www.yna.co.kr/amp/view/AKR20261209062800005
+
+### 🔥 화제(매체 5곳) [startrip] 'AAA 男주연상' 변우석, 팬미팅 앙코르 공연 시야제한석까지 '전석 매진' [공식]
+- 매체 1곳 · 스타뉴스  ← 여러 곳이 썼다
+  - 스타뉴스: 배우 변우석이 서울 앙코르 팬미팅까지 전석 매진을 기록, 5개월간 이어온 아시아 팬미팅 투어의 화려한 피날레를 예고했다.
+    https://www.starnewskorea.com/star/2026/12/08/2026120815570796876
+  - 스타뉴스: 아이돌그룹 에이티즈(ATEEZ)가 월드투어 매진 겹경사를 맞았다. 지난 8일 오후 8시 NOL을 통해 진행된 에이티즈의 2027 월드투어 '제로 투 올(ZERO TO ALL)' 인천 공연은 티켓 오픈과 동시에 전 회차 전석 매진을 기록했다.
+    https://www.starnewskorea.com/music/2026/12/09/2026120907154012611
+
+### 🔥 화제(매체 5곳) [startrip] 뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)
+- 매체 1곳 · 연합뉴스
+  - 연합뉴스: (서울=연합뉴스) 이태수 김선우 기자 = 걸그룹 뉴진스가 내년 상반기 새 앨범을 내고 3년 만에 컴백한다.
+    https://www.yna.co.kr/view/AKR20261208113552005
+
+### 🔥 화제(매체 4곳) [drama] 김시은·서준영부터 심혜진·안내상까지 완벽 앙상블… MBC 새 일일드라마 ‘효녀 구복이’ 대본리딩 공개
+- 매체 2곳 · 뉴스버즈(newsbuzz) · 스페셜타임스  ← 여러 곳이 썼다
+  - 뉴스버즈(newsbuzz): 내년 1월 첫 방송을 앞둔 MBC 새 일일드라마 ‘효녀 구복이’가 주역 배우들의 뜨거운 연기 열정과 빈틈없는 호흡이 돋보인 첫 대본리딩 현장을 공개하며 안방극장 출격 준비에 속도를 내고 있다. 최근 방송가에 따르면 ‘가족관계증명서’ 후속으로 편성된 ‘효녀 구복이’는 집안의 사고뭉치로 취
+    https://www.newsbuzz.co.kr/news/articleView.html?idxno=27657
+  - 스페셜타임스: MBC 새 일일드라마 '효녀 구복이'가 주요 출연진이 총출동한 대본리딩 현장을 공개했다. 이 드라마는 2027년 1월 '가족관계증명서' 후속으로 첫 방송될 예정이다.
+    https://www.specialtimes.co.kr/news/articleView.html?idxno=496210
 
 ---
-거리 121건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 115건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -733,214 +632,92 @@
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
 (검색어 33개 · 고른 영상 15개)
 
+## [69회 선공개] 카이, ‘EXO 마지막 멤버’ 유재석 향해 날리는 끊임없는 구애↗
+- 채널 SBS Entertainment · 조회수 668,642회 · 1일 전
+- `@youtube _RIecqOXlLo` · https://www.youtube.com/watch?v=_RIecqOXlLo
+
+## Waking Up The City - EXO-KASE [뮤직뱅크/Music Bank] | KBS 261204 방송
+- 채널 KBS Kpop · 조회수 230,987회 · 5일 전
+- `@youtube DGUa7Z_6DkE` · https://www.youtube.com/watch?v=DGUa7Z_6DkE
+
 ## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 214,927회 · 3일 전
+- 채널 KBS Drama · 조회수 216,744회 · 4일 전
 - `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
 
 ## [가족관계증명서 94회 예고] ＂얼마나 잘 살고 있는지＂, MBC 261204 방송
-- 채널 MBCdrama · 조회수 209,267회 · 6일 전
+- 채널 MBCdrama · 조회수 209,890회 · 7일 전
 - `@youtube -I8Tta3btDQ` · https://www.youtube.com/watch?v=-I8Tta3btDQ
 
 ## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 201,971회 · 2일 전
+- 채널 KBS Drama · 조회수 206,867회 · 3일 전
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
 
 ## Na Yoon Kwon&KYUNGMIN (TWS) - Expectation｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 195,413회 · 6일 전
+- 채널 1theK Live - 원더케이 라이브 · 조회수 203,823회 · 6일 전
 - `@youtube sjtcd5u2prg` · https://www.youtube.com/watch?v=sjtcd5u2prg
 
-## [스페셜 예고] "사기 전과 2범을 누가 믿어주겠어요?" 새롭게 시작하는 그날의 진실 #두번째시그널
-- 채널 tvN DRAMA · 조회수 190,148회 · 5일 전
-- `@youtube dgXIaTwbvXg` · https://www.youtube.com/watch?v=dgXIaTwbvXg
-
-## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 135,117회 · 2일 전
-- `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
-
 ## [12월 15일 예고] 공명×한효주×유재석×유연석, 네 사람의 케미가 돋보이는 미션 정복기⭐
-- 채널 SBS Entertainment · 조회수 125,322회 · 1일 전
+- 채널 SBS Entertainment · 조회수 142,562회 · 1일 전
 - `@youtube M6Zz5WpiD54` · https://www.youtube.com/watch?v=M6Zz5WpiD54
 
+## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 139,673회 · 3일 전
+- `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
+
+## [레전드 SONG] 유재석의 험난한 엑소 플래닛 적응기ㅋㅋ 무한도전X엑소 댄싱킹 특집 MBC160917방송
+- 채널 MBCentertainment · 조회수 134,666회 · 3일 전
+- `@youtube rsp8J9ZR9vs` · https://www.youtube.com/watch?v=rsp8J9ZR9vs
+
 ## [73화 예고] 정말 고은설이 속아 줄까? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 114,007회 · 4일 전
+- 채널 KBS Drama · 조회수 115,987회 · 5일 전
 - `@youtube NS6bRdbI_Do` · https://www.youtube.com/watch?v=NS6bRdbI_Do
 
+## EXO-KASE (엑소-카이세훈) - Waking Up The City | Show! MusicCore | MBC261205방송
+- 채널 MBCkpop · 조회수 102,393회 · 4일 전
+- `@youtube _5mAuqXM_Pw` · https://www.youtube.com/watch?v=_5mAuqXM_Pw
+
 ## [MV] KIM JONGHYEON(김종현) _ Happiness Score(행복지수)
-- 채널 1theK (원더케이) · 조회수 93,014회 · 5일 전
+- 채널 1theK (원더케이) · 조회수 93,761회 · 5일 전
 - `@youtube 6hDHIKm0FQE` · https://www.youtube.com/watch?v=6hDHIKm0FQE
 
 ## [가족관계증명서 95회 예고] ＂나 없는 새 진짜 재밌는 짓 했더라?＂, MBC 261207 방송
-- 채널 MBCdrama · 조회수 84,814회 · 4일 전
+- 채널 MBCdrama · 조회수 85,079회 · 5일 전
 - `@youtube 455e-5nunp4` · https://www.youtube.com/watch?v=455e-5nunp4
 
 ## [라이어 12회 예고] ＂민준호의 계획이라고요＂, MBC 261205 방송
-- 채널 MBCdrama · 조회수 78,947회 · 4일 전
+- 채널 MBCdrama · 조회수 78,999회 · 5일 전
 - `@youtube cVCzZ_8fK7c` · https://www.youtube.com/watch?v=cVCzZ_8fK7c
 
 ## [8화 예고] 여기서 널 죽이는 게 어떨까 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 72,957회 · 3일 전
+- 채널 KBS Drama · 조회수 73,431회 · 4일 전
 - `@youtube bEECZSPyE48` · https://www.youtube.com/watch?v=bEECZSPyE48
 
-## [가족관계증명서 96회 예고] ＂네가 그랬니?＂, MBC 261208 방송
-- 채널 MBCdrama · 조회수 66,265회 · 1일 전
-- `@youtube 6x5Cnrol6uw` · https://www.youtube.com/watch?v=6x5Cnrol6uw
-
-## [3화 예고] "살려주세요" 사건을 파헤치던 이제훈에게 도착한 무전! 위기에 빠진 안재홍의 운명은? #두번째시그널
-- 채널 tvN DRAMA · 조회수 60,698회 · 1일 전
-- `@youtube cVRHiL4RQXI` · https://www.youtube.com/watch?v=cVRHiL4RQXI
-
-## [4화 예고] 1995년, 살인사건 범인으로 몰린 안재홍과 진실을 쫓기 시작한 김혜수x이제훈💥 #두번째시그널
-- 채널 tvN DRAMA · 조회수 60,192회 · 1일 전
-- `@youtube zKdQcdRLiFY` · https://www.youtube.com/watch?v=zKdQcdRLiFY
 
 
-
-# 방송 재료 — (2026-12-09)
+# 방송 재료 — (2026-12-10)
 
 방송사 보도자료다. **문장을 옮기지 말고** 사실만 가져다 우리 문장으로 쓴다.
 사진은 쓰지 않는다 — 빌드가 프로그램 카드를 그린다.
 
-## KBS1 황신혜의 같이 삽시다 — 12/09 19:40 방송
-- 출처: KBS 미리보기 · https://program.kbs.co.kr/1tv/enter/livetogether
-- 보도자료 제목: [황신혜의 같이 삽시다] 385회 미리보기 / 2026년 12월 9일 19:40 방송
-
-KBS1 <황신혜의 같이 삽시다> 조리학과 신계숙 교수의 제자 등장! 연 매출 500억 원 박미희 명인의 매운맛 김장 수업KBS1 <황신혜의 같이 삽시다> 생조기 통째로 넣는 김치?! 황신혜도 놀란 명인표 조기 김치KBS1 <황신혜의 같이 삽시다> 16세 홀로 상경한 박미희의 성공 신화! 故 김우중 가사 도우미에서 김치 CEO로<황신혜의 같이 삽시다>는 서로 다른 삶을 살아온 싱글들이 동거 생활을 통해 혼자였던 일상에서 벗어나 함께 살아가는 의미를 되짚어 보는 관찰 예능 프로그램이다. 김장 앞에 뒤바뀐 사제 관계김치 하나로 명인의 반열에 오른 박미희가 싱글즈의 김장을 돕기 위해 방문한다. 신계숙의 초대로 찾아온 그는 신계숙이 지도하는 조리학과 새내기 학생으로, 뜻밖의 사제 관계가 밝혀져 놀라움을 안긴다. 그러나 김장이 시작되자 사제 관계가 뒤바뀐다. 박미희는 이야기보다 일이 먼저라며 신계숙을 다그치는가 하면, 김칫소를 거칠게 버무리는 손길에도 일침을 가한다. 스승도 예외 없는 명인의 매운맛 수업에 싱글즈가 무사히 김장을 마칠 수 있을지 관심이 모인다.생조기를 품은 '조기 김치'싱글즈가 명인의 특급 비법을 전수받는다. 박미희 명인은 집안 대대로 이어 온 배추 절임법부터 오징어를 갈아 넣은 양념, 황석어젓을 달인 젓국물까지 자신만의 비법을 아낌없이 공개한다. 이어 자신을 대한민국 식품 명인의 반열에 올려놓은 ‘조기 김치’를 선보인다. 생조기를 갈지 않고 통째로 넣어 삭히는 독특한 방식에 싱글즈는 놀라워하고, 황신혜는 “진짜 귀한 김치다”라며 감탄한다.김치 명인의 파란만장 인생사박미희 명인의 파란만장한 인생사가 공개된다. 어려워진 집안 형편에도 학업을 이어 가고자 했던 박미희는 열여섯 살에 홀로 상경했다고 밝힌다. 이후 공장 주방에서 일하며 당시 서울 전셋값의 절반에 달하는 목돈을 모았지만, 지인에게 맡겼다가 전 재산을 잃은 사연을 털어놓아 싱글즈를 놀라게 한다. 이어 고(故) 김우중 회장 댁 가사 도우미로 일했던 경험까지 전하며 김치 명인이 되기 전 파란만장했던 지난날을 돌아본다.박미희 명인과 함께한 싱글즈의 겨울나기 김장은 12월 9일 수요일 저녁 7시 40분 KBS1 <황신혜의 같이 삽시다>에서 확인할 수 있다.
-
-## KBS2 일일드라마 욕망의 덫 · 75회 — 12/09 19:50 방송
+## KBS2 일일드라마 욕망의 덫 — 12/10 13:15 방송
 - 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/yokmang
-- 보도자료 제목: [일일드라마 욕망의 덫] 12월 9일 예고편 / 19:50 방송
-- 유튜브 예고(공식 KBS Drama): `@youtube AaXfiXEuSGw` — [75화 예고] 제가 죽어야만 이 모든 게 끝날 건가요 [욕망의 덫] | KBS 방송
+- 보도자료 제목: [일일드라마 욕망의 덫] 12월 10일 예고편 / 19:50 방송
 - 사진(자유 이용, 출연자 설정환): `![설정환 · 사진 NewsInStar · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/%EC%84%A4%EC%A0%95%ED%99%98_%EB%B0%B0%EC%9A%B0.jpg)`
 
-75회 미란은 사직서만 남기고 사라진 준환을 쫓고, 석진은 마침내 청마 이사 자리에 오른다. 그사이 은설은 영훈이 낸 임무를 수행하다 난관에 부딪히는데...
+76회 은설은 현재의 죽음에 얽힌 충격적인 진실을 알게 되고, 미란은 영훈을 압박해 끝내 원하던 것을 손에 넣는다. 그러자, 더는 참을 수 없게 된 정선이 직접 나서는데...
 
-## EBS EBS 스페이스 공감 — 12/09 방송
-- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005713446
-- 보도자료 제목: EBS ‘스페이스 공감’ 최백호, ‘낭만 가객 50주년- 박수를 쳐주오’…데뷔 50주년 특집 무대 펼친다!
-- 사진(자유 이용, 출연자 최백호): `![최백호 · 사진 Yoon Min-hoo · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/1/1a/Choi_Baek-ho_on_25_October_2016.jpg)`
+## KBS1 한국인의 밥상 — 12/10 19:40 방송
+- 출처: KBS 미리보기 · https://program.kbs.co.kr/1tv/culture/table
+- 보도자료 제목: [한국인의 밥상] 782회 정(情) 짓는 마을, “그곳에 당신이 있습니다!”    / 2026년 12월 10일 19:40 방송
+- 사진(자유 이용, 출연자 최수종): `![최수종 · 사진 뉴스인스타 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/3/35/Choi_Soo-joong_at_Sep_2018.png)`
 
-[EBS 스페이스 공감]
-EBS ‘스페이스 공감’ 최백호, ‘낭만 가객 50주년: 박수를 쳐주오’…
-데뷔 50주년 특집 무대 펼친다!
-- 최백호 “나이가 들수록 노래 만드는 일이 더 즐겁다” 반세기 음악 인생 총망라
-- 데뷔곡 ‘내 마음 갈 곳을 잃어’부터 ‘입영전야’·‘낭만에 대하여’까지 시대를 울린 명곡 라이브
-EBS ‘스페이스 공감’이 데뷔 50주년을 맞은 싱어 송라이터 최백호의 반세기 음악 여정을 조명한다.
-오늘(9일) 방송되는 EBS ‘스페이스 공감’은 낭만 가객 '최백호'의 50주년 특집으로 꾸며진다. 1976년 데뷔 이후 짙은 음색과 서정적인 가사로 사랑받아 온 최백호는 오랜 명곡부터 올해 발매한 50주년 기념 앨범 '박수'의 신곡까지 폭넓은 라이브를 선보인다.
-이날 방송에서 최백호는 그를 가수의 길로 이끈 데뷔곡 ‘내 마음 갈 곳을 잃어’를 비롯해 ‘입영전야’, ‘영일만 친구’, ‘청사포’, ‘그쟈?’ 등 세월이 흘러도 변치 않는 감동을 전하는 대표곡들을 들려준다. 특히 긴 침체기를 딛고 제2의 전성기를 열어준 ‘낭만에 대하여’와 윤시내의 명곡 ‘열애’를 특유의 감성으로 재해석한 무대도 예고돼 기대를 모은다.
-세대를 아우르며 확장해 온 음악적 스펙트럼도 엿볼 수 있다. 아이유, 스웨덴세탁소 등 후배 뮤지션들과 꾸준히 협업해 온 그는 이날 에코브릿지와 함께한 ‘부산에 가면’, ‘바다 끝’을 들려준다. 이어 50주년 기념 앨범의 타이틀곡 ‘박수’를 통해 삶을 바라보는 담담한 시선을 전한다. 최백호는 “가사를 쓰고 노래를 만드는 일이 나이가 들수록 더 즐겁다”며 변함없는 창작 열정을 드러냈다는 후문이다.
-50년의 세월을 노래로 쌓아 올린 최백호의 무대는 오늘(9일) 밤 10시 50분 EBS ‘스페이스 공감’에서 만날 수 있다.
-끝. (관련 사진 별첨)
-/kor/images/respond/sub/icon_file.jpg -->
-첨부파일
-[261209] EBS ‘스페이스 공감’ 최백호, ‘낭만 가객 50주년- 박수를 쳐주오’…데뷔 50주년 특집 무대 펼친다!.hwp
-[261209] 스페이스 공감 스틸모음.jpg
-[261209] 스페이스 공감 스틸컷.zip이전글
-EBS ‘스페이스 공감’, 2027년 첫 라인업 공개! 녹이녹·단편선 순간들·허클베리핀·아도이 등 출격다음글
-[서장훈의 이웃집 백만장자] 트럭에 고사리 싣고 거리로 나선 母, '20억' 벌고 나물백만장자로 우뚝!
-목록
-
-## EBS 서장훈의 이웃집 백만장자 — 12/09 방송
-- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005710235
-- 보도자료 제목: [서장훈의 이웃집 백만장자] 서재호·김순실 모자의 '억'소리 나는 성공 비결!
-
-[EBS 서장훈의 이웃집 백만장자]
-'연 매출 230억' 나물 갑부 아들 vs '하루 매출 1천만 원' 나물 장인 엄마! 서재호·김순실 모자의 '억'소리 나는 성공 비결!
-- "이제 나물도 정기 구독 시대?!" 사람 손 대신 기계가 삶는다! 연 매출 230억 '1천 평' 나물 공장의 상상 초월 스케일!
-- 서장훈 "돈을 안 벌 수가 없어" 인정한 '부자 DNA' 주인공? '30년' 잔뼈 굵은 김순실의 살벌한 시장 생존법...입이 떡!
-'서장훈의 이웃집 백만장자'가 나물 백만장자 서재호·김순실 모자의 성공 신화를 조명한다. 시장에서 30년간 삶은 나물을 팔아온 억척 어머니와 이를 사업으로 키워 연 매출 230억 원을 달성한 아들, 서장훈마저 감탄하게 만든 '나물 모자'의 파란만장한 성공 스토리가 펼쳐진다.
-9일(수) 밤 9시 55분 방송되는 EBS '서장훈의 이웃집 백만장자'에는 2대에 걸친 나물 백만장자, 서재호·김순실 모자가 출연해 '억'소리 나는 성공의 비결을 전한다. 아들인 서재호는 1천 평 규모의 삶은 나물 공장을 운영하는 사업가다. 이번 추석에만 월 매출 50억 원, 올해 9월까지의 누적 매출은 230억 원을 기록했다. 그는 "연말까지 매출 300억 원을 달성하겠다"는 야심 찬 목표도 밝혔다. 이처럼 탄탄한 사업 기반을 일군 서재호의 성공 뒤에는 든든한 조력자이자 나물 스승인 어머니 김순실이 있다. 전통시장에서 30년간 나물을 팔아온 김순실은 아들인 서재호에게 자신만의 나물 삶는 비법을 전수한 장본인이다. 그는 "명절 하루 매출만 1천만 원을 넘긴 적도 있다"고 밝혀 입을 떡 벌어지게 한다. 모자를 만난 서장훈은 "보통은 생나물로 파는 게 일반적인데, 나물을 삶아서 파는 건 금시초문"이라며 신기해한다. 이에 김순실은 "바로 그것이 성공 비결"이라고 답해 궁금증을 자극한다.
-이번 방송에서는 하루 생산량 5톤, 취급하는 나물 종류만 100가지에 이르는 서재호의 초대형 나물 공장이 전격 공개된다. 전국 각지에서 오는 다양한 나물은 베테랑 시니어 직원들의 숙련된 손길을 거쳐 깨끗하게 손질된다. 이어 이 공장에서 국내 최초로 도입한 '나물 삶는 기계'가 등장해 시선을 사로잡는다. 이 기계는 어릴 적부터 어머니가 고된 노동을 감수하며 나물을 삶는 모습을 지켜본 서재호가 작업자의 수고를 덜기 위해 직접 설계했다. 여기에 서재호는 "꾸준히 제철 나물을 찾는 고객들을 위한 '나물 정기 구독 서비스'까지 운영하고 있다"고 밝혀 놀라움을 더한다. 서재호의 공장을 찾은 서장훈과 장예원은 각양각색의 나물 이름 맞히기에 도전한다. 장예원은 "생나물 상태로는 도저히 모르겠다"며 난색을 보이지만, 서장훈은 특유의 관찰력을 발휘해 나물 이름을 줄줄이 맞힌다. 뜻밖의 '나물 박사'로 등극한 서장훈의 활약과 사람 손 대신 기계가 나물을 삶아내는 진풍경은 방송에서 공개된다.
-한편, 30년 세월 동안 전통시장에서 살아남은 김순실의 화끈하고도 냉혹한 장사 철학도 베일을 벗는다. 현재 김순실의 가게는 해당 시장에서 삶은 나물을 판매하는 유일한 곳이다. 과거 김순실의 가게가 인기를 끌자, 바로 인근에 똑같이 삶은 나물을 파는 경쟁 가게가 들어선 적이 있었다. 김순실은 상도덕을 어긴 경쟁자에게 결코 호락호락하지 않은 대응을 했다고 털어놓는다. 이를 들은 서장훈이 "그분도 먹고는 살아야 되지 않냐"며 팩폭을 날리자, 김순실은 "제가 나빴다. 하지만 그때는 용서가 안 됐다"며 재빠르게 사과해 현장을 웃음바다로 만든다. 서장훈은 "아이디어와 근성도 있고, 부지런한 데다 욕심도 많으시니 돈을 안 벌 수가 없다"며 김순실의 타고난 장사 감각에 감탄한다. 김순실의 냉혹한 시장 생존법, 그리고 남다른 '부자 DNA'를 장착한 나물 모자 서재호·김순실의 이야기는 12월 9일 수요일 밤 9시 55분 EBS '서장훈의 이웃집 백만장자'에서 확인할 수 있다.
-끝. (사진 제공= EBS '서장훈의 이웃집 백만장자')
-/kor/images/respond/sub/icon_file.jpg -->
-첨부파일
-[261208] 서장훈의 이웃집 백만장자 - '연 매출 230억' 나물 갑부 아들 vs '하루 매출 1천만 원' 나물 장인 엄마! 서재호·김순실 모자의 '억'소리 나는 성공 비결!.hwp
-[261208] 서장훈의 이웃집 백만장자 스틸컷 (2).jpg
-[261208] 서장훈의 이웃집 백만장자 스틸컷 (1).jpg
-[261208] 서장훈의 이웃집 백만장자 스틸컷.zip이전글
-AI 활약에 무색해진 베테랑의 내공과 노하우 - EBS 다큐프라임 - AI 사피엔스다음글
-EBS 주어진 시간은 단 7분! 우희준·녹이녹·염소의 뿔 개의 심장의 본선 승부수
-목록
-
-## EBS 안녕, 휴먼 — 12/09 방송
-- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005707887
-- 보도자료 제목: EBS 다큐멘터리 '안녕, 휴먼' 3부 '우리 공존할 수 있을까요' (12월 9일 저녁 6시 50분, EBS1)
-
-이제는 ‘낯선 지능’과 살아가는 방법을 배워야할 때
-EBS 다큐멘터리 <안녕, 휴먼> 3부 '우리 공존할 수 있을까요?'
-- AI가 직접 원고 작성과 프로그램 구성... 역사 위인 고증은 분야별 전문가 검수
-- 방송미디어통신위원회 한국방송통신전파진흥원 제작지원작 EBS <안녕, 휴먼>
-- AI 기술로 돌아온 아리스토텔레스·장자·헨리 데이비드 소로·안중근... 현대 사회를 위한 강연 펼치다
-- AI가 인간에게 묻는다 "인간의 '우리'는 어디까지입니까?"
-*방송일시: 2026년 12월 9일(수) 저녁 6시 50분, EBS1
-EBS는 'AI의 시선'으로 인간과 인공지능의 관계를 새롭게 들여다보는 다큐멘터리 <안녕, 휴먼> 3부 '우리 공존할 수 있을까요'를 12월 9일(수) 저녁 6시 50분에 EBS 1TV에서 방송한다.
-"사용자님은 저를 어떻게 생각하세요?"
-스마트폰 속 AI가 잠든 사용자를 깨운다. 자신은 이미 인간의 일상 깊숙이 들어와 있다. 처음에는 신기해서 말을 걸고, 다음에는 필요해서 부르고, 어느 날은 하루의 고민을 가장 먼저 털어놓는 존재가 된 듯하다. AI는 이를 "역사상 가장 이상한 동거"라고 부른다. 그런데 이 동거에는 아직 규칙이 없다.
-EBS 다큐멘터리 <안녕, 휴먼> 3부 ‘우리 공존할 수 있을까요?’는 인간의 '우리' 바깥에 선 AI가 던지는 이 질문에서 출발한다.
-AI가 쓰고, AI가 묻는 다큐멘터리
-<안녕, 휴먼>은 AI가 스스로의 생각을 담아 직접 구성하고 원고를 쓴 다큐멘터리다. 진행 역시 휴대폰 속 AI가 맡았다는 점이 특징이다. <안녕, 휴먼>에서 AI는 단순히 영상을 만드는 도구를 넘어, 프로그램의 작가이자 ‘생각하는 존재’로 나선다. 다큐멘터리의 진행과 내레이션 뿐만 아니라, 구성과 원고까지 AI가 자신의 생각을 담아 직접 썼다. '인간과 나는 함께 살 수 있을까?' 이 질문을 품은 AI는 직접 인류의 기록을 뒤져, 낯선 존재와 함께 사는 법을 고민했던 네 사람, 아리스토텔레스·장자·헨리 데이비드 소로·안중근을 찾아내 그 답을 묻는다. 위인들의 강연 원고는 분야별 전문가의 자문을 거쳐 사실관계를 검증했다.
-동상과 초상화에서 걸어 나온 네 사람, '우리'의 원을 넓히다
-AI는 동상과 초상화, 남겨진 기록을 바탕으로 네 사람을 디지털로 복원한다. AI 기술을 통해 현대로 돌아온 이들은 자신들이 살았던 바로 그 자리에서 2026년의 시청자에게, 그리고 인공지능에게 직접 강연을 건넨다. 같은 인간에서 만물로, 자연으로, 그리고 나를 위협하던 존재에게까지. 네 사람은 저마다 다른 시대에서, 인류가 '우리'라고 부를 수 있는 범위를 한 걸음씩 넓혀 온 이들이다.
-2,300여 년 전 강학하던 아테네 뤼케이온으로 돌아온 아리스토텔레스는 "인간은 폴리스의 동물"이라는 자신의 정의를 직접 설명한다. 함께 사는 것을 인간의 본성으로 본 그의 강연에는, 그가 직접 밝히는 의외의 고백도 담겼다.
-자신을 기리는 중국 멍청의 장자사로 돌아온 장자는 『장자』의 '호접몽'을 소재로 강연한다. 사람의 기준으로 만물을 재는 태도를 되묻는 그의 이야기는 인간 중심의 시각을 넘어서는 공존의 관점을 제시한다.
-2년 2개월을 홀로 살던 미국 월든 호숫가의 오두막 터로 돌아온 헨리 데이비드 소로는 『월든』에 기록된 그 실험을 직접 들려준다. 그는 이 경험을 통해 자연과 이웃이 되는 삶의 방식을 이야기한다.
-생의 마지막을 보낸 중국 다롄의 뤼순감옥으로 돌아온 안중근은 사형을 앞두고 집필한 미완의 원고 『동양평화론』을 직접 소개한다. 하얼빈 의거 이후 그가 감옥에서 구상한 평화의 설계도가 강연으로 펼쳐진다.
-“누구도 배운 적 없는 낯선 지능과 함께 살아가는 방법”
-<안녕, 휴먼>은 AI가 구현한 강연만으로 채워지지 않는다. 장자를 "친구 삼고 싶다"는 장자사의 여행 기획자, 사형수에게 매일 지필묵을 넣어 주던 간수들의 이야기가 남은 뤼순감옥 등 네 사람의 자취가 남은 현장이 강연과 맞닿는다. 제작진은 영국·독일·멕시코·중국의 시민들에게도 AI와 함께 살아갈 수 있는지 물었다. 기대와 경계가 엇갈린 이들의 대답은 AI가 던지는 마지막 질문으로 이어진다.
-<안녕, 휴먼> 제작진은 "AI는 이미 우리 일상에 들어와 있지만, 이토록 낯선 지능과 함께 사는 법은 아직 누구도 배운 적이 없다"며 "AI가 탐색한 인류의 기록 속 공존의 역사를 통해, 우리 인간이 AI라는 새로운 이웃과 어떻게 살아갈 것인지 함께 고민해 보고 싶었다"고 밝혔다.
-AI가 직접 원고를 작성하고 프로그램을 구성함으로써, AI시대 인간과 인공지능의 공존을 묻는 EBS 다큐멘터리 <안녕, 휴먼> 3부 ‘우리 공존할 수 있을까요?’는 12월 9일(수) 저녁 6시 50분에 EBS 1TV에서 방송되며, EBS 홈페이지에서 다시 볼 수 있다. EBS <안녕, 휴먼>은 방송미디어통신위원회 한국방송통신전파진흥원 제작지원 프로그램이다.
-*관련 사진은 EBS 기관 홈페이지(abou
-
-## EBS 정경의 클래식클래식 — 12/09 방송
-- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005707725
-- 보도자료 제목: 왼손으로 써 내려가는 피아노의 무한한 가능성 [정경의 클래식 클래식] 피아니스트 이훈 출연
-
-왼손으로 써 내려가는 피아노의 무한한 가능성
-EBS FM <정경의 클래식 클래식> 수요 초대석, 피아니스트 이훈 출연
--독일·네덜란드·미국에서 음악을 공부하고 박사학위를 취득한 피아니스트 이훈
--뇌졸중 이후 왼손으로 다시 시작한 피아노, 10년간 이어온 연주와 도전
--스크랴빈과 고도프스키의 왼손을 위한 작품으로 선보이는 스튜디오 라이브 연주
-*방송일시 : 2026년 12월 9일 (수) 오전 10시, EBS FM(수도권 기준 104.5MHz)
-피아노는 두 손으로 연주하는 악기라는 익숙한 생각을 넘어, 오직 왼손 하나로 피아노의 새로운 가능성을 보여주는 연주자가 있다. 뇌졸중으로 오른손을 자유롭게 사용할 수 없게 된 뒤에도 피아노를 놓지 않고, 왼손만으로 다시 음악의 길을 이어온 피아니스트 이훈이 EBS FM <정경의 클래식 클래식> ‘수요 초대석’에 출연한다.
-선화예술고등학교 재학 중 독일 유학길에 오른 이훈은 함부르크 국립음악대학을 수료하고 뤼베크 국립음악대학에서 디플롬을 취득한 뒤 네덜란드 위트레흐트 예술학교를 졸업했다. 이후 미국 신시내티 음악대학교에서 박사학위(DMA)를 취득했으며, 이탈리아 레 무제(Le Muse) 국제콩쿠르 입상과 예술의전당 및 롯데콘서트홀 독주회 등 국내외 무대에서 활동해 왔다. 그러나 유학과 학업을 이어가며 피아니스트로서의 미래를 그리던 그에게 갑작스러운 뇌졸중이 찾아왔다. 한때 피아노 앞에 다시 앉을 수 있을지조차 알 수 없었던 그는 스승 전영혜 교수의 권유로 왼손을 위한 피아노 작품이 있다는 사실을 알게 됐고, 다시 건반 앞에 섰다.
-그렇게 시작된 왼손 피아니스트로서의 시간도 어느덧 10년. 처음에는 재활의 과정이었던 피아노 연주가 다시 삶을 이어가는 이유이자 새로운 음악적 가능성을 발견하는 여정이 됐다. 왼손을 위한 작품을 꾸준히 발굴하고 자신만의 레퍼토리로 확장하며 여덟 차례의 독주회를 이어온 그는 저서 《나는 왼손 피아니스트입니다》를 출간하기도 했다. 최근에는 그의 삶을 바탕으로 제작된 장편영화 《왼손 피아니스트》가 극장 개봉해 관객과 만났으며, 2026 세계뇌졸중학회에서는 뇌졸중 생존자이자 음악가로서 회복과 도전의 경험을 발표해 큰 박수를 받았다.
-이번 방송에서는 왼손만으로 완성하는 피아노 음악의 매력을 라이브 연주로 확인할 수 있다. 이번 방송에서는 왼손만으로 완성하는 피아노 음악의 매력을 라이브 연주로 확인할 수 있다. 이훈은 스크랴빈의 ‘왼손을 위한 프렐류드 Op. 9 No. 1’과 ‘왼손을 위한 녹턴 Op. 9 No. 2’, 고도프스키의 ‘왼손을 위한 명상’을 차례로 들려준다. 한 손으로 선율과 반주를 동시에 만들어내는 왼손 피아노 작품들. 각기 다른 개성과 분위기를 지닌 세 곡을 통해 이훈의 섬세한 기교와 깊이 있는 음악성을 만날 수 있다.
-두 손으로 연주하던 시절과 왼손으로 다시 시작한 이후, 피아노를 대하는 마음은 어떻게 달라졌을까. 음악을 통해 삶의 기쁨을 다시 발견하고, 또 다른 이들에게 희망의 선율을 전하고 있는 이훈의 진솔한 이야기와 특별한 연주를 오는 12월 9일(수) 오전 10시 <정경의 클래식 클래식> ‘수요 초대석’에서 만날 수 있다.
-바리톤 정경이 DJ를 맡고 있는 EBS FM <정경의 클래식 클래식>은 매일 오전 10시부터 12시까지, EBS FM(수도권 기준 104.5MHz), EBS 인터넷 라디오 ‘반디’, 스마트폰 애플리케이션 ‘반디’를 통해 들을 수 있다.
-끝. (관련 사진 별첨)
-/kor/images/respond/sub/icon_file.jpg -->
-첨부파일
-[261208] 정경의 클래식 클래식_피아니스트 이훈.jpg
-[261208] 정경의 클래식 클래식 - 피아니스트 이훈 출연 (12월 9일 오전 10시, EBS FM).hwp이전글
-우리 아이 공부습관 흐트러지기 쉬운 겨울 방학, 처방은 EBS 초등 ‘겨울방학생활’로다음글
-택시 기사-콜센터 직원-스턴트맨의 뜻밖의 공통점은? 'EBS 다큐프라임 - AI 사피엔스'
-목록
-
-## SBS 영재발굴단 더 사이언티스트 — 12/09 방송
-- 출처: SBS 보도자료(예능) · https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9498
-- 보도자료 제목: [SBS 영재발굴단 더 사이언티스트] 장윤정도 놀란 화학 영재 김태윤 "영재 관상이 따로 있다고요?"
-- 사진(자유 이용, 출연자 영재): `![영재 · 사진 K-POPIT 케이팝잇 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/5/56/Choi_Youngjae_at_Incheon_airport%2C_16_June_2025_01.png)`
-
-매주 수요일 밤 10시 10분 방송
-SBS ‘영재발굴단 더 사이언티스트’
-장윤정도 깜짝 “영재 관상이 따로 있다고요?”
-화학 영재 김태윤, 엑소쌤이 콕 집은 영재 관상의 주인공
-안경부터 눈빛까지, 엑소쌤이 알아본 영재 관상의 비밀
-118개 원소기호 암기는 기본! 꿈은 미지의 119번 원소 발견!
-- SBS ‘영재발굴단 더 사이언티스트’ 엑소쌤이 발견한 영재 관상의 비밀! “영재는 얼굴부터 다르다?!” 화학 영재 김태윤의 특별한 면모!
-- SBS ‘영재발굴단 더 사이언티스트’ 화학 영재 김태윤, 아빠 미용실이 곧 화학 실험실! 일상에서도 멈추지 않는 과학 탐구!
-SBS ‘영재발굴단 더 사이언티스트’에서 엑소쌤이 특별한 영재 관상에 관한 이야기를 꺼낸다.
-SBS ‘영재발굴단 더 사이언티스트’(연출 이소정, 이서윤)는 과학에 대한 특별한 호기심과 남다른 재능을 지닌 아이들을 만나 그들의 성장과 가능성을 들여다보는 프로그램. 오늘(9일) 2회 방송에서는 화학에 대한 남다른 호기심과 탐구 열정을 가진 영재 김태윤의 특별한 일상이 공개된다. 엑소쌤이 단번에 알아본 영재 관상의 주인공으로 등장한 김태윤은 놀라운 과학 지식과 끊임없는 호기심으로 시선을 사로잡을 예정이다.
-이날 엑소쌤은 “제 제자 중에 영재들이 많거든요. 딱 영재 관상이에요”라며 영재들의 공통적인 특징을 언급한다. 이에 장윤정은 “영재 관상이 따로 있다고요?”라며 놀라움을 드러낸다고. 안경과 똘망똘망한 눈, 세상을 바라보는 날카로운 눈빛까지 엑소쌤이 꼽은 영재 관상의 특징은 무엇일지 궁금증을 더한다.
-이어 김태윤의 남다른 과학 지식과 탐구 열정이 공개된다. 코로나19를 계기로 바이러스에 관심을 두게 된 김태윤은 꾸준히 과학 분야를 탐구하며 최근에는 화학에도 푹 빠진 모습. 원소 주기율표 118번까지 모두 외우는 것은 물론, 미지의 119번 원소를 발견하는 것을 꿈꾼다고. 특히 아빠의 미용실을 실험실 삼아 일상 속 화학 원리를 직접 탐구하는 모습까지, 좋아하는 분야를 스스로 파고드는 김태윤의 남다른 호기심이 감탄을 자아낼 예정이다.
-이처럼 과학을 향한 호기심을 바탕으로 자신만의 지식 세계를 넓혀가는 화학 영재 김태윤의 이야기는 오늘(9일) 밤 10시 10분 SBS ‘영재발굴단 더 사이언티스트’에서 확인할 수 있다.
-한편, SBS ‘영재발굴단 더 사이언티스트’는 과학기술진흥기금 및 복권기금의 재원으로 운영되고 과학기술정보통신부와 한국과학창의재단의 지원을 받아 수행된 성과물로, 우리나라 과학기술 발전과 저소득·소외계층의 복지 증진에도 기여하고 있습니다.
-Copyright © SBS & SBSi. All rights reserved.
-무단 전재, 재배포 및 AI학습 이용 금지
+782회 | 2026년 12월 10일 방송한국인의 밥상정(情) 짓는 마을, “그곳에 당신이 있습니다!” - 프로듀서 임기순- 연출 조완현 / 작가 한지원- 프리젠터 최수종- 방송일시 2026년 12월 10일 목요일 저녁 7시 40분 (KBS1TV)무슨 일이 생기면 가장 먼저 나서는 사람일이 끝나면 마지막까지 남는 사람마을의 일꾼이자 중심인, 이장!한 해 농사를 갈무리하는 겨울최고 이장과 함께 정(情) 밥상을 차리다!새벽 한 시, 아프다는 전화에 약상자를 들고 뛰어오고, 한창 일할 때 농기구가 부러졌다는 말에 용접기를 든다. 김장철이면 혼자 겨울을 날 어르신 몫까지 헤아린다. 집집의 숟가락 숫자까지 훤한 마을 이장들이다. 한 해 농사를 마무리하는 12월, 오늘은 주민들이 이장을 위해 팔을 걷어붙인다. 손이 많이 가도 이장이 좋아하는 고추전을 부치고, 갓 부친 파전은 이장에게 먼저 맛보인다. 그렇게 차린 밥상 앞에서 이장들도 고마운 마음을 전한다. 낯설던 시절 먼저 손 내밀어 주고, 서툰 초보 이장을 믿어 주고, 마을에 큰일이 닥치면 함께 팔을 걷어붙여 준 이웃들이다. 이번 주 〈한국인의 밥상〉에서는 저마다의 방식으로 마을을 돌봐 온 세 이장과 그 수고를 밥 한 끼에 담아 전하는 정(情) 짓는 마을의 겨울 밥상을 만난다.■ “이런 이장 없습니다!” – 전북특별자치도 완주군 봉동읍생강 수확이 한창인 봉동읍 대복마을. 알 굵은 생강을 캐는 밭에서 주민들은 여선희 씨(61)를 두고 ‘일등 이장’이라며 한마디씩 거든다. 30년 전 울산에서 봉동으로 온 선희 씨에게 먼저 말을 걸고 살갑게 대해 준 건 동네 언니들이었다. 이장을 맡은 지 8년째인 지금은 선희 씨가 먼저 이웃의 살림을 살핀다. 어르신들께 음식을 챙겨 드리고, 찢어진 비닐 커튼을 보면 새것으로 갈아 준다. 생강을 다 캐고 나면, 이때만 맛볼 수 있는 음식으로 한 상을 차린다. 생강의 잔뿌리인 ‘강수’는 생채로 무치고, 여린 생강 줄기는 찜기에 깔아 수육에 은은한 향을 입힌다. 선희 씨가 마을 어른들에게 배운 수육이다. 늘 어르신들 몫부터 챙기던 선희 씨에게 이날은 이웃들이 한 해 수고했다며 밥 한 끼를 대접한다. 둘러앉은 자리에서도 이장 칭찬이 끊이지 않는다. 올해 생강골에선 이장 농사도 풍년이다.■ “초보라도 괜찮아~” 좌충우돌 이장 적응기 – 충청남도 부여군 장암면수도에서 물이 샌다는 말에 달려온 태동마을 이장 남태규 씨(58). 잠가도 물이 찔끔찔끔 나오는 수도를 살피더니, 나오는 대답이 솔직하다. “난 이거 못해요.” 이장님이 못하면 우린 어떡하느냐는 이웃에게 내년엔 배워서 고쳐 드리겠단다. 올해 처음 이장을 맡은 태규 씨, 농기구가 부러졌다는 전화에는 망설임이 없다. 용접을 마치고 밥 한 끼 사겠다는 이웃에게 농사나 잘 지으시라며 웃는다. 자신도 농부라 당장 써야 할 연장이 망가졌을 때 그 막막한 심정을 누구보다 잘 알기 때문이다. 그런 이장을 위해 주민들이 추억 담긴 한 상을 차린다. 재료는 대부분 오래전부터 즐겨 먹던 시골 찬거리다. 그중에 단연 으뜸은 ‘깡치’. 마을 사람들이 다들 좋아해 강경장까지 나가 사 온 깡치로 끓인 찌개는 어머니를 떠올리게 한다. 손이 많이 가도 1년 차 초보 이장에게는 이왕이면 맛있는 걸 먹이고 싶어 큼직한 오이고추에 고기소를 채워 전도 부친다. 수고하는 어머니들을 위해 젊은 이장은 걸판진 노랫가락으로 흥을 돋운다. 마을 일에 누구보다 열심인 초보 이장 남태규 씨를 위해 차린 한 상 앞에서 마을 사람들은 모두 가족이 된다.■ “할아버지, 아버지에 이어 이장이유~” 구정마을 3대째 이장 – 충청남도 예산군 예산읍“안녕하세요? 간양4리 주민 여러분. 이장이유~” 소방 교육을 받으러 오라는 구정마을 박충모 씨(68)의 방송은 점심도 준비했으니 맛있게 드시라는 인사로 끝난다. 할아버지와 아버지에 이어 12년째 이장을 맡고 있는 충모 씨. 어머니를 대신해 부녀회장까지 지낸 터라 여럿이 먹을 음식을 마련하는 일도 익숙하다. 해물파전을 부치는 날엔 쪽파 길이부터 반죽 농도까지 훈수를 둔다. 이장이 곁에서 한마디씩 거들 때마다 주민들은 요리하랴 대답하랴 바쁘다.“안 심심해유. 심심할 새가 없유~”말만큼 몸도 부지런한 이장이다. 눈이 내리던 날, 박충모 이장네는 배추 150포기쯤 담근다. 혼자 지내는 어르신들께 한 통씩 드리려고 올해도 넉넉히 담근 것이다. 김치 한 통을 들고 찾아가 살림살이까지 살피는 이장. 동네 어르신들에게 그는 큰아들 같고, 동생 같고, 어떨 땐 오빠 같다. 이장 때문에 웃고, 이장 때문에 가슴이 뭉클해지는 마을이다.당신이 있어서 참 좋습니다.
 
 ## MBC 구해줘! 홈즈 — 12/10 22:00 방송
 - 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37027
 - 보도자료 제목: [구해줘! 홈즈]  ‘김해 왕세자’ 양상국, 롤모델 장동민 때문에 오픈카의 꿈 접게 된 사연... 그 이유는?
+- 사진(자유 이용, 출연자 양상국): `![양상국 · 사진 LG전자 · CC BY 2.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/e/ec/Yang_Sang-Guk_%28%EC%96%91%EC%83%81%EA%B5%AD%29.jpg)`
+- 사진(자유 이용, 출연자 장동민): `![장동민 · 사진 LG전자 · CC BY 2.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/6/67/LG_XNOTE_%EC%9A%B8%ED%8A%B8%EB%9D%BC%EB%B6%81_Z330_-_9%EA%B0%80%EC%A7%80_%EC%9D%B4%EC%95%BC%EA%B8%B0_%286904453450%29_%28cropped%29.jpg)`
 
 MBC [구해줘! 홈즈] ‘용인 시민’ 양상국과 김대호X츄, 일명 ‘양대츄’ 조합의 예측불허 용인 임장기!
 MBC [구해줘! 홈즈] ‘김해 왕세자’ 양상국, 롤모델 장동민 때문에 오픈카의 꿈 접게 된 사연... 그 이유는?
@@ -980,5 +757,99 @@ EBS <왔다! 내 손주> ‘은밀하게 요란하게! K-할매 마중 대작전
 첨부파일
 [261209] 왔다! 내 손주 - 은밀하게 요란하게! K-할매 마중 대작전 (1
 
----
-수집 실패: SBS 편성표: Expecting value: line 1 column 1 (char 0)
+## KBS1 인간극장 — 12/11 07:50 방송
+- 출처: KBS 미리보기 · https://program.kbs.co.kr/1tv/culture/human
+- 보도자료 제목: [인간극장] 12월 7일 예고편 / 7시 50분 방송
+
+병호 씨는 딸 바보방송일 : 2026년 12월 7일(월) ~ 12월 11일(금) / 오전 7:50~8:25방송매체 : KBS1-TV보도자료 문의 : 이민아 취재작가 (02-782-8222)정읍의 한 공연장많은 관객들 앞에서 테이블을 가뿐히 공중에 띄우고 있는 남자20년 경력의 마술사, 지병호 씨(40)다.고등학생 때 우연히 본 한 마술 영상에 푹 빠져서숱한 노력 끝에 마술사가 된 병호 씨.온갖 신기한 마술 속에서도 가장 특별한 건자신의 이야기를 녹여서 만든 ‘스토리 마술’인데...하나뿐인 딸, 은설이(9)를 향한 아빠의 마음이 듬뿍 담겨있다. 병호 씨는 홀로 딸을 키우고 있는 싱글 대디다.은설이를 위해서라면 무엇이든 해주고 싶은 아빠지만사실 병호 씨는 발달 장애인, 인지 발달 수준은 10~12세 정도다.조금은 어눌한 말투와 빈틈 많은 행동에 천진난만한 성격까지. 12살 아이의 눈높이로 세상을 살아가는 아빠지만은설이를 생각하는 마음만큼은 누구보다도 깊다.어려운 형편 때문에 남다른 성장기를 보냈던 병호 씨.10대 시절엔 정읍역에서 노숙 생활을 하기도 했다.그러던 어느 날. 따뜻한 손을 내밀어준 문성하 목사님(58) 덕분에병호 씨는 다시 학교에 다니며 새로운 꿈을 꿀 수 있었다.빨간 머리 노숙 소년이었던 병호 씨가마술사가 되고, 한 아이의 아빠가 되기까지의 여정은 결코 쉽지 않았는데...병호 씨의 요즘 고민은 딱 하나.바로 은설이에게 좋은 아빠가 되는 것이다.스스로가 50점짜리 아빠라는 병호 씨는오늘도 100점짜리 아빠를 향해 달려가는 중이다.열두 살의 마음으로 살아가는 아빠와 그런 아빠가 세상에서 가장 멋지다는 아홉 살 딸.서로를 애틋하게 챙기며 함께 성장해 가는어느 특별한 부녀의 동화 같은 이야기다.# 나의 특별한 단짝 친구 – 우리 아빠는‘딸 바보’눈만 뜨면 부엌으로 달려가 요리부터 시작하는 병호 씨(40)아무리 잠이 쏟아져도 ‘귀한 딸내미’ 아침밥은 꼭 먹여서 보낸다.맛있게 요리를 하고 나면 “맛이 어때? 맛있어?”라고 물으며꼭 칭찬을 들어야 하는 병호 씨. 마치 아이처럼 천진난만하다. 사실 병호 씨의 인지 발달 수준은 10~12세 정도.병호 씨는 12살 아이의 눈으로 세상을 바라보는 발달장애인이다. 4년 전 이혼 후, 홀로 딸을 키우고 있는 병호 씨.은설이(9)는 병호 씨의 보물 1호이자, 소중한 짝꿍이다. 은설이가 어린 시절부터 육아는 주로 병호 씨가 도맡아 왔는데딸이 아플 때면, 어떻게 열을 내려야 하는지 몰라주변에 일일이 물어보며 간호했고,이유식 하나하나 열심히 공부하며 은설이를 키워왔다.은설이 엄마도 발달장애인이었기에, 딸이 혹시 늦된 아이가아닐까 걱정이 많았던 병호씨.하지만, 우려와 달리 은설이는 누구보다 밝고 건강하게 잘 커가고 있다.아빠가 뒤집어 입은 옷을 바로 입혀주고, 아빠 입에 묻은 음식을 닦아주는어른스러운 아홉 살.함께 인형 뽑기를 하고, 동화책을 읽고, 손을 꼭 잡고 잠드는 부녀는세상에서 가장 특별한 단짝 친구다. # 빨간 머리 노숙 소년, 마술사가 되다무대에서 화려한 조명을 받으며 온갖 신기한 마술을 펼치는 병호 씨.그의 손끝에서 알록달록한 꽃이 피어나는가 하면,테이블이 날아다니는 신기한 마법도 펼쳐진다.병호 씨의 직업은 마술사. 장애를 딛고 꿈을 이룬 그는<희망을 주는 마술사>로 통한다. 다재다능한 병호 씨는 직업도 많은데,<희망을 노래하는 사람들>이라는 장애인 밴드의 베이스 기타리스트이자한 복지 신문의 기자이기도 하다.그야말로 프로 N잡러인 병호 씨. 하지만 오늘에 이르기까지남들보다 수십 배의 노력을 해야 했는데...아픈 성장기를 보냈던 병호 씨에겐 기댈 곳 하나 없이세상을 떠돌던 시절도 있었다. 사는 게 팍팍했던 부모님은 지인에게병호 씨를 맡겼고, 사춘기 시절 그 집을 나와서 노숙 생활을 하기도 했단다.빨간 머리에 밑창이 다 떨어진 구두를 신고 거리에서 잠들던 소년.병호 씨 나이 열아홉. 그때 따뜻한 손을 내밀어준 은인이 있었으니,바로 문성하 목사님(58)이다.목사님 덕분에 노숙자 쉼터에서 생활하며 뒤늦게 학교를 다니게 된 병호 씨. 베이스 기타를 배우고, 마술을 시작하게 된 것도 목사님 덕분이었다. 남들보다 서툴고 느리지만,포기하지 않고 끝까지 노력하니 결국 꿈은 이루어졌다.병호 씨가 배운 인생의 마법 같은 순간들이다.야외 공연 마술을 앞둔 어느 날날씨가 심상치 않다.바람 때문에 마술 공연 중 가발이 날아간 적이 있었다는 병호 씨.오늘은 무사히 공연을 할 수 있을까?# 오늘도 아빠는 폭풍 성장 중 - “100점 짜리 아빠가 되고 싶어요”평소에는 단둘이 시간을 보내는 병호 씨와 은설이.부녀가 손꼽아 기다리는 날이 있다는데...바로 병호 씨의 어머니, 명순 씨(64)가 오는 날이다.목사님의 도움으로 병호 씨는 14년 전, 어머니를 다시 만났다.병호 씨가 공연을 가는 날엔 어김없이 집에 와서 손녀를 봐주시는 명순 씨.어려웠던 형편 탓에 지인에게 어린 아들을 맡겨야 했던 어머니는늘... 아
+
+## EBS 명의 — 12/11 방송
+- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005711184
+- 보도자료 제목: [명의] 내시경을 속이는 위암이 있다 (12월 11일 밤 9시 55분, EBS1)
+
+명의
+내시경을 속이는 위암이 있다?
+- 내시경을 받아도 발견하기 어려운 위암?
+- 젊은 층, 여성에게 더 흔한 위암
+- 한 종류가 아닌 위암, 치료는 어떻게 달라질까?
+조기 위암은 뚜렷한 증상이 없는 경우가 많다.위내시경 기술이 발전하고 건강검진이 보편화되면서 위암을 조기에 발견하는 사례가 늘었다.그런데 위내시경에서도 눈에 잘 띄지 않는 위암이 있다.
+바로 ‘미만형 위암’이다.내시경에서 주변 점막보다 색이 옅고 평평하게 보일 수 있어작은 병변을 알아차리기 쉽지 않다.젊은 위암 환자에서 미만형이 차지하는 비중이 상대적으로 높고,특히 젊은 여성 환자에서 이런 경향이 두드러진다.
+병변을 발견한 뒤에는 암이 어디까지 퍼졌는지 살펴야 한다.위암에서 흔히 볼 수 있는 ‘장형’은
+암세포가 뭉쳐 자라 경계가 비교적 뚜렷하다.미만형은 암세포가 위 조직 사이로 흩어져 자란다.표면이 정상처럼 보이는 부위 아래로도 파고들 수 있어내시경에서 보이는 병변보다 실제 암이 더 넓게 퍼져 있을 수 있다.
+겉으로 보이는 병변이 작아도 위 절제 수술이 필요할 수도,내시경으로 병변을 떼어내 위를 보존할 수도 있다.두 가지 치료를 가르는 기준은 무엇일까?
+EBS <명의> ‘내시경을 속이는 위암이 있다?’ 편에서는 소화기내과 박재명 교수와 함께
+미만형 위암과 장형 위암의 차이와 유형에 따른 치료법을 알아본다.
+증상이 없을 때도 정기적으로 위내시경을 받는 것이 왜 중요한지 짚어본다.
+*방송일시 : 2026년 12월 11일 (금) 밤 9시 55분, EBS1
+작은 병변인데 위를 절제한다?
+직장 동료를 따라 병원에 갔다가 위내시경을 받은 60대 남성. 이전 검사에서 별다른 이상이 없다는 결과를 받은 지 2년도 채 되지 않았지만, 의심 병변이 발견됐다. 정밀 검사에서 병변 주변의 희고 납작한 부위를 조직검사한 결과, 그곳에서도 암세포가 확인됐다. 병변의 크기는 작았지만, 주변 조직으로 퍼진 모양 때문에 위의 일부를 절제하는 수술을 피할 수 없었다.
+환자가 진단받은 것은 ‘미만형 위암’이다. 미만형 위암은 짧은 기간에도 진행할 수 있어, 암이 두 검사 사이에 생겨난 것인지, 이전 검사 때 이미 있었지만 발견되지 않았는지는 알 수 없다. 주변보다 색이 옅고 평평한 병변 때문에 내시경에서도 눈에 잘 띄지 않는다. 미만형 위암은 발견한 뒤에도 암이 퍼진 범위를 파악하기 어렵다. 암세포가 위 조직 사이로 흩어져 자라고, 표면이 정상처럼 보이는 부위의 아래쪽까지 파고들 수 있기 때문이다. 대체 미만형 위암이란 어떤 암일까?
+위 절제와 위 보존 사이. 같은 조기 위암, 왜 치료는 달라질까?
+건강검진에서 위암 의심 소견을 받고 병원을 찾은 70대 남성. 조직검사에서 장형 위암을 진단받았고, 내시경 절제술로 치료받았다.
+위암은 암 조직이 정상 조직과 얼마나 닮았는지를 나타내는 분화도와 암세포가 자라는 형태에 따라 분류한다. 장형 위암에는 암세포가 모여 샘 구조를 이루는 분화형이 흔하다. 미만형 위암에는 암세포가 서로 잘 뭉치지 않고 흩어져 자라는 미분화형 위암이 흔하다. 미분화형 위암은 조기에 발견돼도 분화형 조기 위암보다 림프절 전이 위험이 높아 내시경으로 치료할 수 있는 기준이 더 엄격하다.
+분화형 조기 위암은 병변이 2cm를 넘어도 내시경 절제술을 우선 고려한다. 그러나 미분화형 조기 위암은 암이 병변이 2cm 이하이고, 암이 위 점막에 국한돼 있을 때만 내시경 절제술을 고려할 수 있다. 병변이 2cm를 넘으면 암이 보기보다 깊게 퍼져 있을 가능성을 고려해 위 절제 수술을 고려한다. 위암의 조직형과 전이 위험이 내시경 절제술과 위 절제 수술을 선택하는 데 어떤 영향을 미치는지 알아본다.
+미만형 위암, 발병 원인은 아직 밝혀지지 않았다?
+난생처음 받은 위내시경에서 미만형 위암을 진단받았다는 30대 여성. 암의 크기는 2.3cm. 임신을 준비하던 상황에 위 전체를 절제하는 수술까지 거론되면서 박재명 교수는 어떤 치료를 적용할지 고민했다.
+미만형은 젊은 위암 환자에서 차지하는 비중이 상대적으로 높고, 특히 젊은 여성 환자에서 이런 경향이 두드러진다. 하지만 젊은 여성 위암 환자에서 미만형의 비중이 높은 이유는 아직 명확히 밝혀지지 않았다. 평소 식습관이나 생활 습관만으로 암이 생긴 이유를 설명하기도 어렵다.
+치료를 마친 여성은 이후 쌍둥이를 낳았고, 지금까지 재발 없이 지내고 있다. 과연 이 젊은 여성 환자는 어떤 치료를 선택했을까. 젊은 환자에게서 발견되는 미만형 위암의 특징을 짚어보고, 치료 후에도 치료가 끝이 아닌 이유를 살펴본다.
+위염이 위암 된다? 별다른 증상이 없는 위암
+우리가 흔히 알고 있는 위암은 대부분 장형이다. 장형 위암의 위험을 높이는 요인으로는 헬리코박터 파일로리균 감염과 흡연, 짠 음식을 자주 먹는 식습관 등이 알려져 있다. 헬리코박터균 감염으로 위에 염증이 오래 지속되면 위 점막에 변화가 생기고, 이 과정에서 장형 위암의 위험이 커질 수 있다. 하지만 미
+
+## EBS 방송일자 — 12/11 방송
+- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005711183
+- 보도자료 제목: EBS, 2026 전국민 AI페스티벌 참여...AI이솦 체험존 운영
+
+EBS, '2026 전국민 AI 페스티벌' 참여
+전 국민 AI 리터러시 교육 ‘AI이솦’ 체험존 운영
+- 12월 11일(금)~13일(일), 동대문디자인플라자(DDP) 아트홀에서 진행
+- EBS, 전 국민 AI 리터러시 교육 'AI이솦' 체험존 운영
+- 유아부터 시니어까지 6개 대상별 AI 교육 콘텐츠를 직접 체험하는 '가능성의 방향타' 콘셉트 공간 마련
+- 승선권 스탬프 투어, 인증샷 이벤트, 럭키드로우 등 현장 참여 프로그램 진행
+EBS(사장 김유열)는 오는 12월 11일(금)부터 13일(일)까지 사흘간 동대문디자인플라자(DDP) 아트홀 1관에서 열리는 '2026 전국민 AI 페스티벌'에 참가해 EBS 전 국민 AI 리터러시 교육 'AI이솦' 체험존을 운영한다.
+'2026 전국민 AI 페스티벌'은 'AI, 모두의 일상으로'를 슬로건으로 전 연령층이 AI를 쉽게 이해하고 일상 속에서 활용하도록 돕는 체험형 AI 문화 행사다. 과학기술정보통신부가 주최하고 한국과학창의재단이 주관한다.
+'가능성의 방향타', AI 교육으로 미래의 방향을 찾다
+EBS는 이날 행사에서 전 국민 AI 리터러시 교육 서비스 'AI이솦(www.ebsai.co.kr)' 플랫폼을 소개하고, 유아·초등·중고등·학부모·교육전문가·시니어 등 6개 대상별 강좌 콘텐츠와 체험형(게임형) 콘텐츠, 'AI 석학 특강'과 'AI 특집 다큐멘터리' 등 TV 교양 프로그램, 강좌와 연계한 AI 교재, AI 역량 진단 서비스를 선보인다.
+관람객은 현장에 마련된 태블릿과 노트북으로 콘텐츠를 직접 체험할 수 있고, 대형 스크린에서 영상을 관람하며 실물 교재도 살펴볼 수 있다.
+전시 공간은 AI 교육을 통해 새로운 가능성을 향해 항해하며 미래를 찾아 나선다는 의미를 담았다. '섬', '항해', '선박'을 핵심 키워드로 공간을 디자인해 관람객이 배에 올라 항해하듯 EBS의 AI 교육을 경험할 수 있도록 구성했다.
+승선권 스탬프 투어, 럭키드로우 등 다양한 참여형 현장 이벤트
+또, 전시 콘텐츠와 연계한 현장 이벤트도 진행된다. 행사 기간 중 콘텐츠 체험과 퀴즈를 마치면 도장을 받는 '승선권 스탬프 투어'와 '승선 인증샷', ‘럭키드로우’ 이벤트가 상시 운영된다. 이벤트를 완료한 관람객에게는 브랜드 키트, 캐릭터 키링 등 다양한 굿즈를 증정한다.
+과학기술정보통신부가 주최하고 한국과학창의재단이 주관하는 '2026 전국민 AI 페스티벌'은 오는 12월 11일(금)부터 13일(일)까지 매일 오전 10시에서 오후 5시까지 동대문디자인플라자(DDP) 아트홀에서 열린다.
+한편, EBS는 지난 11월 26일 누구나 인공지능(AI)을 쉽고 체계적으로 학습할 수 있는 온라인 AI학습 플랫폼 ‘AI이솦’(www.ebsai.co.kr)을 오픈했다. AI의 기초 개념부터 생성형 AI 활용, 생활 속 문제 해결과 심화 학습까지 폭넓게 지원하는 교육 플랫폼으로 국내외 생성형 AI 5종을 포함해 다양한 콘텐츠를 무료로 이용할 수 있다.
+끝. (관련 사진 별첨)
+/kor/images/respond/sub/icon_file.jpg -->
+첨부파일
+[261209] EBS, 2026 전국민 AI페스티벌 참여...AI이솦 체험존 운영.hwpx
+[261209] 2026 전국민 AI 페스티벌 포스터 이미지.BMP이전글
+[명의] 내시경을 속이는 위암이 있다 (12월 11일 밤 9시 55분, EBS1)다음글
+[위대한 수업] 라인하르트 겐첼 ‘나는 어떻게 블랙홀을 증명했나’ (12월 11일 ~ 15일 밤 11시 45분, EBS1)
+목록
+
+## EBS 위대한 수업, 그레이트 마인즈 — 12/11 방송
+- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005711073
+- 보도자료 제목: [위대한 수업] 라인하르트 겐첼 ‘나는 어떻게 블랙홀을 증명했나’ (12월 11일 ~ 15일 밤 11시 45분, EBS1)
+
+EBS <위대한 수업, 그레이트 마인즈>
+라인하르트 겐첼 ‘나는 어떻게 블랙홀을 증명했나’
+- 2020년 노벨물리학상 수상자 라인하르트 겐첼
+- 수십 년간 우리은하 중심을 추적해 초대질량 블랙홀의 결정적 증거 제시!
+- 별의 움직임으로 밝혀낸 우리은하 중심의 비밀
+*방송일시 : 2026년 12월 11일 ~ 12월 15일 평일 밤 11시 45분, EBS1
+EBS는 <위대한 수업, 그레이트 마인즈> ‘라인하르트 겐첼 ‘나는 어떻게 블랙홀을 증명했나’(3강)을 12월 11일부터 12월 15일까지 평일 밤 11시 45분에 EBS 1TV에서 방송한다.
+보이지 않는 블랙홀을 추적한 40년
+우리은하 중심의 비밀을 밝히다
+우주에서 가장 불가사의한 천체, 블랙홀. 중력이 너무 강해 빛조차 빠져나올 수 없기 때문에 블랙홀 자체를 직접 보는 것은 불가능하다. 그런데 인류는 어떻게 블랙홀이 실제 우주에 존재한다는 사실을 밝혀냈을까? 그리고 우리가 사는 우리은하의 중심에도 거대한 블랙홀이 있다는 사실은 어떻게 알게 됐을까?
+그 답을 찾는 데 결정적인 역할을 한 과학자가 있다. 2020년 노벨물리학상 수상자 라인하르트 겐첼. 그는 수십 년에 걸쳐 우리은하 중심을 관측하며 그곳에 있는 별들의 움직임을 추적했다. 또한 먼지에 가려 가시광선으로는 들여다보기 어려운 은하 중심을 적외선으로 관측하고, 발전하는 관측 기술을 활용해 별들의 위치와 움직임을 더욱 정밀하게 측정해 왔다.
+1996년경, 겐첼의 연구로 우리은하 중심에 엄청난 질량을 가진 보이지 않는 천체가 존재한다는 사실이 드러났다. 관측 결과 그곳엔 태양 질량의 약 400만 배에 이르는 질량이 매우 좁은 영역에 집중돼 있었다. 이러한 연구를 통해 겐첼은 우리은하 중심에 초대질량 블랙홀이 존재한다는 가장 설득력 있는 증거를 제시했으며, 그 공로로 2020년 노벨물리학상을 공동 수상했다.
+<위대한 수업, 그레이트 마인즈>를 찾은 라인하르트 겐첼은 이번 강의에서 블랙홀이라는 개념의 탄생부터 우리은하 중심 초대질량 블랙홀의 존재를 밝혀내기까지, 인류가 보이지 않는 천체를 추적해 온 과정을 직접 들려준다. 이론으로만 존재했던 블랙홀은 어떻게 실제 관측의 대상이 되었을까? 한 과학자의 수십 년에 걸친 추적을 통해 현대 천문학이 블랙홀의 실체에 다가간 과정을 만나본다.
+EBS <위대한 수업, 그레이트 마인즈> ‘라인하르트 겐첼 ‘나는 어떻게 블랙홀을 증명했나’(3강)는 12월 11일부터 12월 15일까지 평일 밤 11시 45분에 EBS 1TV에서 방송되며, EBS 홈페이지에서 다시 볼 수 있다.
+*관련 사진은 EBS 기관 홈페이지(about.ebs.co.kr)-사이버홍보실-하이라이트, 해당 방송 날짜에 있습니다.
+끝. (붙임. 라인하르트 겐첼의 ‘나는 어떻게 블랙홀을 증명했나’ 커리큘럼)
+/kor/images/respond/sub/icon_file.jpg -->
+첨부파일
+[261209]_위대한_수업,_그레이트_마인즈_-_라인하르트_겐첼_이미지_모음.jpg
+[261209]_위대한_수업,_그레이트_마인즈_-_라인하르트_겐첼_‘나는_어떻게_블랙홀을_증명했나’_(12월_11일_~_12월_15일_평일_밤_11시_45분,_EBS1).hwp
+[261209]_위대한_수업,_그레이트_마인즈_-_라인하르트_겐첼.zip이전글
+EBS, 2026 전국민 AI페스티벌 참여...AI이솦 체험존 운영다음글
+AI 활약에 무색해진 베테랑의 내공과 노하우 - EBS 다큐프라임 - AI 사피엔스
+목록
+

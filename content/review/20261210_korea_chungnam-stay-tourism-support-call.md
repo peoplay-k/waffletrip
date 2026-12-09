@@ -4,15 +4,18 @@ channel: travel
 region: korea
 section: news
 kind: 보도자료
-title: "충남도, 인구감소지역 9개 시군 대상 '체류형 관광산업 육성 지원사업' 공모"
+title: 충남도, 인구감소지역 9개 시군 대상 '체류형 관광산업 육성 지원사업' 공모
 source_name: ''
 source_url: ''
-summary: "충남도가 인구감소지역 9개 시군을 대상으로 '2027년 체류형 관광산업 육성 지원사업' 공모를 한다. 신청은 30일까지 받는다. 숙박·체험·소비 중심으로 관광을 바꿔 생활인구를 늘리는 것이 목표다."
+summary: 충남도가 인구감소지역 9개 시군을 대상으로 '2027년 체류형 관광산업 육성 지원사업' 공모를 한다. 신청은 30일까지 받는다. 숙박·체험·소비
+  중심으로 관광을 바꿔 생활인구를 늘리는 것이 목표다.
 sources:
-  - https://www.kmib.co.kr/article/20261203500884
-  - https://www.donga.com/news/article/all/20261206/135151326/2
-  - https://theleader.mt.co.kr/articleView?no=2026120317417847432
-status: approved
+- https://www.kmib.co.kr/article/20261203500884
+- https://www.donga.com/news/article/all/20261206/135151326/2
+- https://theleader.mt.co.kr/articleView?no=2026120317417847432
+status: published
+published_id: c-fd89cdf30d8c88ccc7176eda02171d3e4fc2cdd2
+published_on: '2026-12-10'
 ---
 충남도가 인구감소지역의 관광을 머무는 방식으로 바꾸는 사업에 나선다. 도내 9개 시군이 공모 대상이다.
 
