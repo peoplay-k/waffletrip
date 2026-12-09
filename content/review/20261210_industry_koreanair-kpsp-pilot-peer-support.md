@@ -7,16 +7,18 @@ kind: 해설
 title: 대한항공, 운항승무원 동료 지원 프로그램 'KPSP' 출범…국내 항공업계 처음
 source_name: ''
 source_url: ''
-summary: 대한항공이 9일 운항승무원 동료 지원 프로그램 'KPSP'를 출범했다. 국내 항공업계에서 처음 도입하는 독립형 심리 지원 체계다. 동료와 외부 전문가가 함께 승무원의 직무 스트레스를 돌본다.
+summary: 대한항공이 9일 운항승무원 동료 지원 프로그램 'KPSP'를 출범했다. 국내 항공업계에서 처음 도입하는 독립형 심리 지원 체계다.
+  동료와 외부 전문가가 함께 승무원의 직무 스트레스를 돌본다.
 sources:
 - http://www.ttlnews.com/news/articleView.html?idxno=3170799
 - http://www.kdfnews.com/news/articleView.html?idxno=192036
 - https://www.yna.co.kr/view/AKR20261209083700003
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72978
 - https://m.dnews.co.kr/m_home/view.jsp?idxno=202612091501510730657
-status: approved
+status: published
+published_id: c-cd4319b5aea5505334324fa3e48b9b65eba36526
+published_on: '2026-12-10'
 ---
-
 대한항공이 조종사의 마음 건강을 챙기는 제도를 만들었다.
 비행을 아는 동료와 외부 전문가가 함께 고충을 듣는 방식이다.
 국내 항공업계에서는 처음이다.

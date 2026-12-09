@@ -8,12 +8,14 @@ kind: 보도자료
 title: EBS '위대한 수업' 노벨물리학상 겐첼, '나는 어떻게 블랙홀을 증명했나'
 source_name: ''
 source_url: ''
-summary: EBS1 '위대한 수업, 그레이트 마인즈'가 11일부터 라인하르트 겐첼 편을 방송한다. 2020년 노벨물리학상 수상자가 우리은하 중심 블랙홀 추적기를 들려준다. 15일까지 평일 밤 11시 45분, 3강이다.
+summary: EBS1 '위대한 수업, 그레이트 마인즈'가 11일부터 라인하르트 겐첼 편을 방송한다. 2020년 노벨물리학상 수상자가 우리은하 중심
+  블랙홀 추적기를 들려준다. 15일까지 평일 밤 11시 45분, 3강이다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005711073
-status: approved
+status: published
+published_id: c-44549d636fe26585d29d4ffb478ef4e9914b23d1
+published_on: '2026-12-10'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 위대한 수업, 그레이트 마인즈 | 편 · 라인하르트 겐첼 '나는 어떻게 블랙홀을 증명했나'(3강)
 > 방송 · 2026년 12월 11일(금)~15일 평일 밤 11시 45분

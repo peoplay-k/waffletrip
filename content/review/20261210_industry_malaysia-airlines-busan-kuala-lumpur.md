@@ -7,7 +7,8 @@ kind: 해설
 title: 말레이시아항공, 부산~쿠알라룸푸르 직항 28년 만에 재개…주 4회
 source_name: ''
 source_url: ''
-summary: 말레이시아항공이 부산~쿠알라룸푸르 직항을 28년 만에 다시 띄웠다. 김해국제공항에서 주 4회 운항한다. 김해시와 말레이시아관광청도 양국 여행객 유치에 나섰다.
+summary: 말레이시아항공이 부산~쿠알라룸푸르 직항을 28년 만에 다시 띄웠다. 김해국제공항에서 주 4회 운항한다. 김해시와 말레이시아관광청도
+  양국 여행객 유치에 나섰다.
 sources:
 - http://www.ttlnews.com/news/articleView.html?idxno=3169572
 - https://biz.chosun.com/industry/company/2026/12/07/UXHGBTMUJFHQRKQJC6AH6PBJAI/
@@ -15,9 +16,10 @@ sources:
 - https://www.newsis.com/view/NISX20261202_0003892068
 - https://www.etnews.com/20261204000305
 - https://www.tournews21.com/news/articleView.html?idxno=149973
-status: approved
+status: published
+published_id: c-6ad17cf537ecc3f328758b8329f157a6f84ce1f3
+published_on: '2026-12-10'
 ---
-
 부산과 쿠알라룸푸르를 잇는 직항이 다시 열렸다.
 말레이시아 국적 항공사 말레이시아항공의 노선이다.
 28년 만의 재개다.

@@ -4,16 +4,19 @@ channel: travel
 region: korea
 section: news
 kind: 해설
-title: "진천군, 초평호에 546억 투입…모노레일·짚라인 갖춘 체류형 관광지 조성"
+title: 진천군, 초평호에 546억 투입…모노레일·짚라인 갖춘 체류형 관광지 조성
 source_name: ''
 source_url: ''
-summary: "진천군이 초평호 일대에 546억 원을 들여 관광 체험시설을 짓는다. 모노레일과 짚라인, 전망타워가 들어선다. 내년 11월 착공해 2029년 완공이 목표다."
+summary: 진천군이 초평호 일대에 546억 원을 들여 관광 체험시설을 짓는다. 모노레일과 짚라인, 전망타워가 들어선다. 내년 11월 착공해 2029년
+  완공이 목표다.
 sources:
-  - https://www.chosun.com/national/regional/chungcheong/2026/12/08/5LTBZZPM5RAVDI33Z4X63JVSKE/
-  - https://www.khan.co.kr/article/202612081139001
-  - https://www.newsis.com/view/NISX20261208_0003899468
-  - http://www.ttlnews.com/news/articleView.html?idxno=3170230
-status: approved
+- https://www.chosun.com/national/regional/chungcheong/2026/12/08/5LTBZZPM5RAVDI33Z4X63JVSKE/
+- https://www.khan.co.kr/article/202612081139001
+- https://www.newsis.com/view/NISX20261208_0003899468
+- http://www.ttlnews.com/news/articleView.html?idxno=3170230
+status: published
+published_id: c-8de2c21a808cef15b9c9ed9e0c5b8120fc2de22d
+published_on: '2026-12-10'
 ---
 충북 진천 초평호가 스쳐 가는 곳에서 머무는 곳으로 바뀐다. 모노레일과 짚라인, 전망타워를 갖춘 대규모 체험시설이 들어선다.
 

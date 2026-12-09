@@ -8,16 +8,18 @@ kind: 해설
 title: 배두나 '가족계획2' 18일 공개…쿠팡플레이 첫 시즌제 시리즈
 source_name: ''
 source_url: ''
-summary: 쿠팡플레이 시리즈 '가족계획' 시즌2가 18일 공개된다. 쿠팡플레이가 처음 내놓는 시즌제 작품이다. 배두나·백윤식이 주연하고 박병은·로몬·이수현이 함께한다.
+summary: 쿠팡플레이 시리즈 '가족계획' 시즌2가 18일 공개된다. 쿠팡플레이가 처음 내놓는 시즌제 작품이다. 배두나·백윤식이 주연하고 박병은·로몬·이수현이
+  함께한다.
 sources:
 - https://www.asiatoday.co.kr/kn/view.php?key=20261209010003654
 - https://www.newdaily.co.kr/site/data/html/2026/12/09/2026120950185.amp.html
 - https://www.ajunews.com/view/20261209121931537
 - https://www.joynews24.com/view/2035482
 - http://www.breaknews.com/1257706
-status: approved
+status: published
+published_id: c-389c8b7541bb1ba284194cfc1e35dbc95aaa9680
+published_on: '2026-12-10'
 ---
-
 '가족계획'이 2년 만에 돌아온다.
 쿠팡플레이의 첫 시즌제 시리즈다.
 시즌2는 18일 공개된다.
