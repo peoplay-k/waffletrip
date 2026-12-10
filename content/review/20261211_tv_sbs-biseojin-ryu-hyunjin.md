@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "SBS '비서진', 류현진·배지현 부부와 만난 수발기…유소년 야구 재단 행사 일손 돕는다"
+title: SBS '비서진', 류현진·배지현 부부와 만난 수발기…유소년 야구 재단 행사 일손 돕는다
 source_name: ''
 source_url: ''
-summary: "SBS '비서진'이 11일 밤 11시 10분 방송된다. 류현진과 배지현 부부가 'my 스타'로 나선다. 이서진과 김광규가 유소년 야구 재단 행사를 돕는다."
+summary: SBS '비서진'이 11일 밤 11시 10분 방송된다. 류현진과 배지현 부부가 'my 스타'로 나선다. 이서진과 김광규가 유소년 야구
+  재단 행사를 돕는다.
 sources:
-  - https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9504
-status: approved
+- https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9504
+status: published
+published_id: c-6f6844d91385f68f4be50fa094afaf64e1d29fb7
+published_on: '2026-12-11'
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 무엇이든 해줄지니 - 비서진

@@ -3,7 +3,7 @@
     "kind": "title",
     "narration": "안녕하세요, 피플로드입니다. 이번 주 여행 뉴스를 정리해 드립니다.",
     "headline": "이번 주 여행 뉴스",
-    "sub": "2026년 12월 10일 · 피플로드",
+    "sub": "2026년 12월 11일 · 피플로드",
     "cover": {
       "regions": [
         "일본",
@@ -15,7 +15,7 @@
       ],
       "count": 17,
       "photos": [
-        "assets/photos/vietnam/n_PEO_6585_ff8ec7.webp",
+        "assets/photos/vietnam/PEO_3317.webp",
         "assets/photos/jeju/DSC01484.webp"
       ]
     }
@@ -25,7 +25,7 @@
     "rows": [
       [
         "일본",
-        "100 JPY = 약 821원"
+        "100 JPY = 약 819원"
       ],
       [
         "베트남",
@@ -37,7 +37,7 @@
       ],
       [
         "대만",
-        "1 TWD = 약 40.0원"
+        "1 TWD = 약 39.9원"
       ],
       [
         "괌",
@@ -60,7 +60,7 @@
         "100 LAK = 약 5.9원"
       ]
     ],
-    "narration": "먼저 오늘의 환율입니다. 일본은 100 JPY = 약 821원, 베트남은 100 VND = 약 5.1원, 태국은 1 THB = 약 39.0원. 환율과 날씨는 저희가 매일 직접 만드는 값입니다."
+    "narration": "먼저 오늘의 환율입니다. 일본은 100 JPY = 약 819원, 베트남은 100 VND = 약 5.1원, 태국은 1 THB = 약 39.0원. 환율과 날씨는 저희가 매일 직접 만드는 값입니다."
   },
   {
     "kind": "section",
@@ -102,7 +102,7 @@
     "region": "vietnam",
     "count": 3,
     "narration": "베트남 소식입니다.",
-    "photo": "assets/photos/vietnam/n_PEO_6574_a57e72.webp"
+    "photo": "assets/photos/vietnam/PEO_3330.webp"
   },
   {
     "kind": "story",
@@ -112,7 +112,7 @@
     "summary": "파크 하얏트가 베트남 첫 리조트를 푸꾸옥에 열었다. 65헥타르 해변 부지에 베트남 전통 마을을 본떠 지었다. 푸꾸옥은 2027년 APEC 고위급 회의를 앞두고 공항 확장도 진행 중이다",
     "outlet": "",
     "narration": "파크 하얏트가 베트남 첫 리조트를 푸꾸옥에 열었다. 65헥타르 해변 부지에 베트남 전통 마을을 본떠 지었다.",
-    "photo": "assets/photos/vietnam/PEO_3318.webp"
+    "photo": "assets/photos/vietnam/n_PEO_1949_b28eee.webp"
   },
   {
     "kind": "story",
@@ -122,7 +122,7 @@
     "summary": "호치민시 관광국이 7일 '바이브런트 어워드 2026'을 공식 출범했다고 밝혔다. 관광산업 전반을 아우르는 호치민시 첫 통합 시상식이다. 전문가 평가와 시민 투표를 결합해 우수 기업·서비스를 선정한다",
     "outlet": "",
     "narration": "호치민시 관광국이 7일 '바이브런트 어워드 2026'을 공식 출범했다고 밝혔다. 관광산업 전반을 아우르는 호치민시 첫 통합 시상식이다.",
-    "photo": "assets/photos/vietnam/n_PEO_2572_76cbff.webp"
+    "photo": "assets/photos/vietnam/n_PEO_0203_26fc42.webp"
   },
   {
     "kind": "story",
@@ -132,7 +132,7 @@
     "summary": "비엣젯항공이 5일 호찌민~몰디브 정기노선에 처음 취항했다. 스리랑카 콜롬보를 거쳐 매주 화·목·토요일 왕복한다. 비엣젯이 몰디브에 정기편을 띄우는 것은 이번이 처음이다",
     "outlet": "",
     "narration": "비엣젯항공이 5일 호찌민~몰디브 정기노선에 처음 취항했다. 스리랑카 콜롬보를 거쳐 매주 화·목·토요일 왕복한다.",
-    "photo": "assets/photos/vietnam/n_PEO_0010_fcfbb9.webp"
+    "photo": "assets/photos/vietnam/n_PEO_0018_260e6c.webp"
   },
   {
     "kind": "section",
@@ -233,7 +233,7 @@
     "region": "guam",
     "count": 3,
     "narration": "괌 소식입니다.",
-    "photo": "assets/photos/guam/n_PEO_3233_4b39ce.webp"
+    "photo": "assets/photos/guam/KakaoTalk_20250404_072316086_11.webp"
   },
   {
     "kind": "story",
@@ -243,7 +243,7 @@
     "summary": "괌정부관광청이 5~6일 '괌 국제 댄스 페스티벌'을 열었다. 괌과 세계 각지 공연자 300명 넘게 무대에 섰다. 사물놀이·브레이킹부터 태평양 섬 전통 춤까지 펼쳐졌다",
     "outlet": "",
     "narration": "괌정부관광청이 5~6일 '괌 국제 댄스 페스티벌'을 열었다. 괌과 세계 각지 공연자 300명 넘게 무대에 섰다.",
-    "photo": "assets/photos/guam/n_PEO_3345_970075.webp"
+    "photo": "assets/photos/guam/KakaoTalk_20250404_072926245_07.webp"
   },
   {
     "kind": "story",
@@ -253,7 +253,7 @@
     "summary": "에어서울이 겨울철 괌 가족 여행객 프로모션을 진행한다. 3박 요금으로 4박을 묵고 유모차는 무상으로 빌린다. 리조나레 괌 2박 이상 투숙 시 객실 50% 할인 제휴도 이어진다",
     "outlet": "",
     "narration": "에어서울이 겨울철 괌 가족 여행객 프로모션을 진행한다. 3박 요금으로 4박을 묵고 유모차는 무상으로 빌린다.",
-    "photo": "assets/photos/guam/n_PEO_3437_8da181.webp"
+    "photo": "assets/photos/guam/n_PEO_8238_be82f3.webp"
   },
   {
     "kind": "story",
@@ -263,7 +263,7 @@
     "summary": "괌정부관광청 한국사무소가 게임 'GTA' 주인공 칼 존슨을 SNS 홍보에 내세웠다. 겨울에는 대한항공, 국내 여행사 10곳과 공동 프로모션도 벌인다. H.I.S.와 일본 수요 확대 협약을 맺고 38만 명이 찾은 대만 박람회에도 나섰다",
     "outlet": "",
     "narration": "괌정부관광청 한국사무소가 게임 'GTA' 주인공 칼 존슨을 SNS 홍보에 내세웠다. 겨울에는 대한항공, 국내 여행사 10곳과 공동 프로모션도 벌인다.",
-    "photo": "assets/photos/guam/guam_beach_letters.webp"
+    "photo": "assets/photos/guam/n_PEO_8271_96e107.webp"
   },
   {
     "kind": "title",
