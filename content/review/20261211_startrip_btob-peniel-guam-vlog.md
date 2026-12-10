@@ -8,12 +8,14 @@ kind: 해설
 title: 비투비 프니엘, 개인 유튜브에 '괌 여행 브이로그' 예고
 source_name: ''
 source_url: ''
-summary: 비투비 프니엘이 괌 여행 사진을 올렸다. 오는 월요일 개인 유튜브 채널에 괌 여행 브이로그를 공개한다. 최근에는 디지털 싱글 '우리 다시'에도 참여했다.
+summary: 비투비 프니엘이 괌 여행 사진을 올렸다. 오는 월요일 개인 유튜브 채널에 괌 여행 브이로그를 공개한다. 최근에는 디지털 싱글 '우리
+  다시'에도 참여했다.
 sources:
 - https://www.topstarnews.net/news/articleView.html?idxno=16294478
-status: approved
+status: published
+published_id: c-b45625aea41fe47d01599a17201fdb2320da8d8d
+published_on: '2026-12-11'
 ---
-
 그룹 비투비의 프니엘이 괌 여행기를 공개한다.
 무대는 개인 유튜브 채널이다.
 

@@ -8,7 +8,8 @@ kind: 해설
 title: 전도연, '2026 올해의 여성영화인상' 수상…염혜란 연기상·정호연 신인연기상
 source_name: ''
 source_url: ''
-summary: 전도연이 '2026 올해의 여성영화인상'을 받았다. 염혜란은 연기상, 정호연은 신인연기상을 탔다. 시상식은 9일 한국영상자료원에서 열렸다.
+summary: 전도연이 '2026 올해의 여성영화인상'을 받았다. 염혜란은 연기상, 정호연은 신인연기상을 탔다. 시상식은 9일 한국영상자료원에서
+  열렸다.
 sources:
 - https://enews.imbc.com/News/RetrieveNewsInfo/527626
 - https://enews.imbc.com/News/RetrieveNewsInfo/527623
@@ -17,9 +18,10 @@ sources:
 - https://www.joynews24.com/view/2035777
 - https://www.joynews24.com/view/2035779
 - https://www.joynews24.com/view/2035761
-status: approved
+status: published
+published_id: c-0bf34bc14ad3515f9dc0080152c8d2f3262ffa1f
+published_on: '2026-12-11'
 ---
-
 배우 전도연이 올해의 여성영화인으로 뽑혔다.
 수상작은 영화 '가능한 사랑'이다.
 염혜란과 정호연도 연기 부문 트로피를 안았다.

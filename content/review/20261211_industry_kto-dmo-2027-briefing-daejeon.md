@@ -7,15 +7,17 @@ kind: 해설
 title: 한국관광공사, 대전서 DMO 성과 공유…2027 사업 공모 설명회
 source_name: ''
 source_url: ''
-summary: 한국관광공사가 11일 대전 KW컨벤션에서 DMO 성과를 공유한다. 2027 DMO 사업 공모 2차 설명회도 함께 연다. 설명회는 대전과 대구를 돌며 열린다.
+summary: 한국관광공사가 11일 대전 KW컨벤션에서 DMO 성과를 공유한다. 2027 DMO 사업 공모 2차 설명회도 함께 연다. 설명회는 대전과
+  대구를 돌며 열린다.
 sources:
 - https://www.yna.co.kr/view/AKR20261210037000030
 - https://www.ttlnews.com/news/articleView.html?idxno=3171108
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72990
 - https://biz.heraldcorp.com/article/10964889
-status: approved
+status: published
+published_id: c-a4a38894d6228372106fcc43b71734945fa17b8b
+published_on: '2026-12-11'
 ---
-
 한국관광공사가 지역관광추진조직(DMO)의 한 해 성과를 공유한다.
 내년 사업에 참여할 조직도 새로 모집한다.
 

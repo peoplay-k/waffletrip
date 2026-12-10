@@ -13,9 +13,9 @@
         "제주",
         "괌"
       ],
-      "count": 17,
+      "count": 15,
       "photos": [
-        "assets/photos/vietnam/n_PEO_7109_f136ec.webp",
+        "assets/photos/vietnam/n_PEO_6585_ff8ec7.webp",
         "assets/photos/jeju/DSC01484.webp"
       ]
     }
@@ -102,7 +102,7 @@
     "region": "vietnam",
     "count": 3,
     "narration": "베트남 소식입니다.",
-    "photo": "assets/photos/vietnam/n_PEO_2833_171db2.webp"
+    "photo": "assets/photos/vietnam/n_PEO_6574_a57e72.webp"
   },
   {
     "kind": "story",
@@ -112,7 +112,7 @@
     "summary": "파크 하얏트가 베트남 첫 리조트를 푸꾸옥에 열었다. 65헥타르 해변 부지에 베트남 전통 마을을 본떠 지었다. 푸꾸옥은 2027년 APEC 고위급 회의를 앞두고 공항 확장도 진행 중이다",
     "outlet": "",
     "narration": "파크 하얏트가 베트남 첫 리조트를 푸꾸옥에 열었다. 65헥타르 해변 부지에 베트남 전통 마을을 본떠 지었다.",
-    "photo": "assets/photos/vietnam/n_PEO_6570_3563b8.webp"
+    "photo": "assets/photos/vietnam/PEO_3317.webp"
   },
   {
     "kind": "story",
@@ -122,7 +122,7 @@
     "summary": "호치민시 관광국이 7일 '바이브런트 어워드 2026'을 공식 출범했다고 밝혔다. 관광산업 전반을 아우르는 호치민시 첫 통합 시상식이다. 전문가 평가와 시민 투표를 결합해 우수 기업·서비스를 선정한다",
     "outlet": "",
     "narration": "호치민시 관광국이 7일 '바이브런트 어워드 2026'을 공식 출범했다고 밝혔다. 관광산업 전반을 아우르는 호치민시 첫 통합 시상식이다.",
-    "photo": "assets/photos/vietnam/PEO_3327.webp"
+    "photo": "assets/photos/vietnam/PEO_3330.webp"
   },
   {
     "kind": "story",
@@ -172,26 +172,17 @@
     "kind": "section",
     "name": "대만",
     "region": "taiwan",
-    "count": 2,
+    "count": 1,
     "narration": "대만 소식입니다."
   },
   {
     "kind": "story",
     "n": 1,
-    "total": 2,
+    "total": 1,
     "headline": "부산관광공사, 타이베이시 관광전파국과 관광협력 업무협약 체결",
     "summary": "부산관광공사가 지난달 29일 타이베이시 관광전파국과 업무협약을 맺었다. 협약 상대인 대만은 부산 관광의 최대 인바운드 시장이다. 부산 외국인 관광객은 1~9월 393만 명으로 지난해 연간 수치를 넘었다",
     "outlet": "",
     "narration": "부산관광공사가 지난달 29일 타이베이시 관광전파국과 업무협약을 맺었다. 협약 상대인 대만은 부산 관광의 최대 인바운드 시장이다."
-  },
-  {
-    "kind": "story",
-    "n": 2,
-    "total": 2,
-    "headline": "부산 도시철도, '라인페이 대만' 결제 도입…환전 없이 승차",
-    "summary": "부산교통공사가 3일 '라인페이 대만'과 협약을 맺고 도시철도 결제를 시작했다. 1~4호선 모든 역에서 환전이나 교통카드 없이 탈 수 있다. 올해 9월까지 방한 대만인의 43.9%가 부산을 찾았다",
-    "outlet": "",
-    "narration": "부산교통공사가 3일 '라인페이 대만'과 협약을 맺고 도시철도 결제를 시작했다. 1~4호선 모든 역에서 환전이나 교통카드 없이 탈 수 있다."
   },
   {
     "kind": "section",
@@ -231,39 +222,29 @@
     "kind": "section",
     "name": "괌",
     "region": "guam",
-    "count": 3,
+    "count": 2,
     "narration": "괌 소식입니다.",
-    "photo": "assets/photos/guam/PEO_3167.webp"
+    "photo": "assets/photos/guam/n__MG_1693_692cda.webp"
   },
   {
     "kind": "story",
     "n": 1,
-    "total": 3,
+    "total": 2,
     "headline": "괌정부관광청, 제2회 '괌 국제 댄스 페스티벌' 마쳐…300명 넘게 무대에",
     "summary": "괌정부관광청이 5~6일 '괌 국제 댄스 페스티벌'을 열었다. 괌과 세계 각지 공연자 300명 넘게 무대에 섰다. 사물놀이·브레이킹부터 태평양 섬 전통 춤까지 펼쳐졌다",
     "outlet": "",
     "narration": "괌정부관광청이 5~6일 '괌 국제 댄스 페스티벌'을 열었다. 괌과 세계 각지 공연자 300명 넘게 무대에 섰다.",
-    "photo": "assets/photos/guam/PEO_3343.webp"
+    "photo": "assets/photos/guam/n__MG_2068_dd2292.webp"
   },
   {
     "kind": "story",
     "n": 2,
-    "total": 3,
+    "total": 2,
     "headline": "에어서울, 겨울 괌 가족 여행객에 '3박 요금으로 4박'…유모차 무료",
     "summary": "에어서울이 겨울철 괌 가족 여행객 프로모션을 진행한다. 3박 요금으로 4박을 묵고 유모차는 무상으로 빌린다. 리조나레 괌 2박 이상 투숙 시 객실 50% 할인 제휴도 이어진다",
     "outlet": "",
     "narration": "에어서울이 겨울철 괌 가족 여행객 프로모션을 진행한다. 3박 요금으로 4박을 묵고 유모차는 무상으로 빌린다.",
-    "photo": "assets/photos/guam/n_PEO_8278_8f280d.webp"
-  },
-  {
-    "kind": "story",
-    "n": 3,
-    "total": 3,
-    "headline": "괌정부관광청, 'GTA 칼 존슨' 앞세워 괌 명소 SNS 홍보",
-    "summary": "괌정부관광청 한국사무소가 게임 'GTA' 주인공 칼 존슨을 SNS 홍보에 내세웠다. 겨울에는 대한항공, 국내 여행사 10곳과 공동 프로모션도 벌인다. H.I.S.와 일본 수요 확대 협약을 맺고 38만 명이 찾은 대만 박람회에도 나섰다",
-    "outlet": "",
-    "narration": "괌정부관광청 한국사무소가 게임 'GTA' 주인공 칼 존슨을 SNS 홍보에 내세웠다. 겨울에는 대한항공, 국내 여행사 10곳과 공동 프로모션도 벌인다.",
-    "photo": "assets/photos/guam/n__MG_1693_692cda.webp"
+    "photo": "assets/photos/guam/n_PEO_0538_cbbeb3.webp"
   },
   {
     "kind": "title",

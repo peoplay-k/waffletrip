@@ -7,7 +7,8 @@ kind: 해설
 title: 중국 무비자 연장에 노랑풍선 상반기 얼리버드, 여기어때 베이징 할인
 source_name: ''
 source_url: ''
-summary: 중국 무비자 입국이 2028년 말까지 연장되자 상품이 잇따른다. 노랑풍선은 2027년 상반기 '얼리버드 기획전'을 연다. 여기어때는 베이징시 문화관광국과 최대 13만원 혜택을 내놨다.
+summary: 중국 무비자 입국이 2028년 말까지 연장되자 상품이 잇따른다. 노랑풍선은 2027년 상반기 '얼리버드 기획전'을 연다. 여기어때는
+  베이징시 문화관광국과 최대 13만원 혜택을 내놨다.
 sources:
 - https://www.newspim.com/news/view/20261209000181
 - https://www.pinpointnews.co.kr/news/articleView.html?idxno=512342
@@ -15,9 +16,10 @@ sources:
 - https://weekly.hankooki.com/news/articleView.html?idxno=7198266
 - https://www.thepowernews.co.kr/view.php?ud=202612101052466488de3f0aa1be_7
 - https://www.startuptoday.co.kr/news/articleView.html?idxno=821517
-status: approved
+status: published
+published_id: c-881181731dbdff76148f52c6e396cc24a019e6b7
+published_on: '2026-12-11'
 ---
-
 중국 무비자 입국 연장에 맞춘 여행 상품이 나오고 있다.
 노랑풍선은 내년 상반기 출발 상품을 미리 판다.
 여기어때는 베이징시와 손잡고 겨울 할인에 나섰다.

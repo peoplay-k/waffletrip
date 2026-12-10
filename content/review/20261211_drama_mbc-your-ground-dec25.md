@@ -8,7 +8,8 @@ kind: 해설
 title: 한효주·공명 MBC '너의 그라운드' 25일 첫 방송…2차 티저 공개
 source_name: ''
 source_url: ''
-summary: MBC 새 금토드라마 '너의 그라운드'가 25일 첫 방송한다. 한효주와 공명이 13년 전 첫사랑으로 다시 만난다. 10일 2차 티저 영상이 공개됐다.
+summary: MBC 새 금토드라마 '너의 그라운드'가 25일 첫 방송한다. 한효주와 공명이 13년 전 첫사랑으로 다시 만난다. 10일 2차 티저
+  영상이 공개됐다.
 sources:
 - http://www.specialtimes.co.kr/news/articleView.html?idxno=496593
 - https://sisatoday.co.kr/article/1065572190207274
@@ -17,9 +18,10 @@ sources:
 - https://enews.imbc.com/News/RetrieveNewsInfo/525707
 - https://enews.imbc.com/News/RetrieveNewsInfo/525941
 - https://www.youtube.com/watch?v=Sm-s0VuzTmQ
-status: approved
+status: published
+published_id: c-0d049ddbd94dddcafb52311fd2a8d905f693e7d2
+published_on: '2026-12-11'
 ---
-
 한효주와 공명이 야구장에서 다시 만난다.
 MBC 새 금토드라마 '너의 그라운드'가 크리스마스인 25일 첫 방송한다.
 두 사람은 13년 전 첫사랑 사이로 나온다.

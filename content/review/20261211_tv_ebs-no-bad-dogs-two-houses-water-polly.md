@@ -8,12 +8,14 @@ kind: 보도자료
 title: EBS '세상에 나쁜 개는 없다' 두 집 살림 엄마의 개집살이, '철벽견' 워터와 폴리
 source_name: ''
 source_url: ''
-summary: EBS1 '세상에 나쁜 개는 없다'가 12일(토) 밤 10시 방송된다. 두 집에서 개들을 돌보는 보호자의 사연이다. 경계심 강한 워터와 폴리의 마음을 여는 과정을 담는다.
+summary: EBS1 '세상에 나쁜 개는 없다'가 12일(토) 밤 10시 방송된다. 두 집에서 개들을 돌보는 보호자의 사연이다. 경계심 강한 워터와
+  폴리의 마음을 여는 과정을 담는다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005714172
-status: approved
+status: published
+published_id: c-7babf8bf766c251e691b87e4d51d7ed891c437c5
+published_on: '2026-12-11'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세상에 나쁜 개는 없다 | 편 · 두 집 살림 엄마의 개집살이
 > 방송 · 2026년 12월 12일(토) 밤 10시
