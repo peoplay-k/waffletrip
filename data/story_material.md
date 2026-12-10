@@ -143,10 +143,10 @@
 - 매체 4곳 · 뉴스1 · 연합뉴스 · 제주도민일보 · 제주일보  ← 여러 곳이 썼다
   - 제주일보: 제주를 찾는 싱가포르 관광객이 크게 늘고 있다. 10일 제주특별자치도에 따르면 올해 들어 지난달까지 제주를 방문한 싱가포르 관광객은 5만8874명으로, 지난해 같은 기간보다 53.9%나 증가했다.
     http://www.jejunews.com/news/articleView.html?idxno=2229357
-  - 연합뉴스: 
-    https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnZkc3UzNDeG5hcmxlZDZVZ1pXRy1SVm5EUEtoazUtN0tHM01oUWY4b18zb2ZLcG9ocVk2WXdVaTV2S2d3a1VON0FjSy1jR3J5NlhkeGdjM1I2dlnSAWBBVV95cUxOWFE5TW5aRHJBWTRLaUU2cHFzMHlwXzZfOUZxVjl2TXZRQ29SajNpdWRPTWJhTnpZQ3N5S2lOTnV4SDFmaDgxcGdnaklaaGZjQUtWX0wzZFNkeDdscGJZd2Q?oc=5
+  - 연합뉴스: (제주=연합뉴스) 변지철 기자 = 올해 들어 11월까지 제주를 찾은 싱가포르 관광객이 지난해 같은 기간보다 50% 이상 늘어난 것으로 집계됐다.
+    https://www.yna.co.kr/view/AKR20261210083600056
   - 뉴스1: 
-    https://news.google.com/rss/articles/CBMiUEFVX3lxTE9McG1YLXEzS2JPMlNvUzFxa0Fhd1RMLWprVWp2WWtjQ3JlV1htZmI3VHFhVVhESDJZVUEwZ3pLYXBQVU4xeTFNVEJpbFMyc3A4?oc=5
+    https://www.news1.kr/local/jeju/6382253
   - 제주도민일보: 
     https://news.google.com/rss/articles/CBMib0FVX3lxTE1aNmo1WmVYc2NXLTNWblpFdFBuSmNCNzAySEtldXNreDVjNk1XRUpsdnl1emNUNDVkT0NzRG4tZllKckdpbFRXMElCRXlQODJZUjhkVzdJa3hCTDY0enI3N1pTUDJMb3hFZkUwbmV1bw?oc=5
 
@@ -189,6 +189,24 @@
   - 트래블데일리: 로얄 호텔은 일본 나라현 나라시에 신규 호텔을 개관한다. 이번 계획에 따라 2028년 이후 신규 개관 예정인 호텔은 총 6곳이 된다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72968
 
+### 에어로케이, 한화이글스 선수단 오키나와 전지훈련 수송
+- 매체 3곳 · 뉴스홈(newshome) · 세종충청뉴스 · 포인트데일리  ← 여러 곳이 썼다
+  - 포인트데일리: [포인트데일리 성창훈 기자] 에어로케이항공이 2027시즌을 준비하는 프로야구 한화이글스 선수단의 일본 오키나와 전지훈련을 지원한다. 에어로케이는 한화이글스 선수와 코치진 등 80여 명이 내년 2월 19일 청주국제공항에서 출발하는 항공편을 이용해 오키나와 전지훈련길에 오른다고 밝혔다.
+    https://www.pointdaily.co.kr/news/articleView.html?idxno=329330
+  - 뉴스홈(newshome): 에어로케이항공이 프로야구 한화이글스 선수단의 2027시즌 대비 오키나와 전지훈련 이동을 지원한다. 이번 전지훈련에는 선수와 코치진 등 80여 명이 참여한다.
+    https://www.news-home.co.kr/news/articleView.html?idxno=81749
+  - 세종충청뉴스: [보령=세종충청뉴스] 김형철 기자 = 프로야구 한화이글스 선수단이 2027시즌을 앞두고 에어로케이항공을 이용해 일본 오키나와로 전지훈련을 떠난다. 에어로케이항공(대
+    https://www.sj-ccnews.com/news/articleView.html?idxno=64194
+
+### 에어서울, 日 다카마쓰 항공권 8만9200원부터…연말 프로모션
+- 매체 3곳 · 뉴스1 · 여행레저신문 · 이트레블뉴스  ← 여러 곳이 썼다
+  - 뉴스1: 
+    https://www.news1.kr/industry/general-industry/6381435
+  - 여행레저신문: 에어서울이 인천~다카마쓰 항공권을 편도 총액 8만9200원부터 판매한다. 특가 운임에도 위탁 수하물 15kg을 무료 제공하며 현지 크리스마스 마켓에서는 머그컵과 음료를 증정한다.
+    https://thetravelnews.co.kr/2026/12/air-seoul-takamatsu-christmas-promotion-2026/
+  - 이트레블뉴스: [이트레블뉴스=박소영 기자] 에어서울이 연말연시를 맞아 주요 일본 소도시 노선인 인천~다카마쓰 특별 프로모션을 진행한다고 밝혔다. 크리스마스 분
+    https://www.momonews.com/82284
+
 ### "관광객은 버스비 더 내세요"…日 교토, 이중요금제 추진
 - 매체 3곳 · 국민일보 · 뉴시스 · 문화일보  ← 여러 곳이 썼다
   - 뉴시스: [서울=뉴시스]김혜경 기자 = 일본의 대표적인 관광도시 교토시가 과잉 관광(오버투어리즘) 문제를 해결하기 위해 시민과 관광객 등 외지인에게 시내버스 요금을 차등 적용하는 방안을 추진한다. 8일 일본 MBS방송에 따르면 교토시의회는 이날 교토시민과 시민이 아닌 사람에게 서로 다른 시내버스
@@ -198,26 +216,12 @@
   - 문화일보: 일본 교토(京都)시가 과잉관광(오버투어리즘)에 대응하기 위해 시민과 외지인의 시내버스 요금을 따로 매기기로 했다. 대중교통에 이중요금을 적용하는 것은 일본에서 처음이다.
     https://www.munhwa.com/article/11637387
 
-### 에어서울, 日 다카마쓰 항공권 8만9200원부터…연말 프로모션
-- 매체 2곳 · 뉴스1 · 여행레저신문  ← 여러 곳이 썼다
-  - 뉴스1: 
-    https://www.news1.kr/industry/general-industry/6381435
-  - 여행레저신문: 에어서울이 인천~다카마쓰 항공권을 편도 총액 8만9200원부터 판매한다. 특가 운임에도 위탁 수하물 15kg을 무료 제공하며 현지 크리스마스 마켓에서는 머그컵과 음료를 증정한다.
-    https://thetravelnews.co.kr/2026/12/air-seoul-takamatsu-christmas-promotion-2026/
-
 ### 일본항공·ANA 시스템 장애‥항공편 지연 가능성
 - 매체 2곳 · KBS 뉴스 · MBC 뉴스  ← 여러 곳이 썼다
   - MBC 뉴스: 오늘 오후, 일본항공과 전일본공수 ANA의 공항 시스템에 장애가 발생해 항공편 운항에 차질이 우려되고 있다고 NHK 등 현지 언론이 보도했습니다. 보도에 따르면 일본항공은 시스템 ...
     https://imnews.imbc.com/news/2026/world/article/6872111_36925.html
   - KBS 뉴스: 일본과 홍콩 항공사, 공항에 시스템 장애가 발생했다고 일본 NHK와 홍콩 성도일보 등 현지 매체들이 전했습. ..
     https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734251
-
-### 에어로케이, 한화이글스 선수단 오키나와 전지훈련 수송
-- 매체 2곳 · 뉴스홈(newshome) · 포인트데일리  ← 여러 곳이 썼다
-  - 포인트데일리: [포인트데일리 성창훈 기자] 에어로케이항공이 2027시즌을 준비하는 프로야구 한화이글스 선수단의 일본 오키나와 전지훈련을 지원한다. 에어로케이는 한화이글스 선수와 코치진 등 80여 명이 내년 2월 19일 청주국제공항에서 출발하는 항공편을 이용해 오키나와 전지훈련길에 오른다고 밝혔다.
-    https://www.pointdaily.co.kr/news/articleView.html?idxno=329330
-  - 뉴스홈(newshome): 에어로케이항공이 프로야구 한화이글스 선수단의 2027시즌 대비 오키나와 전지훈련 이동을 지원한다. 이번 전지훈련에는 선수와 코치진 등 80여 명이 참여한다.
-    https://www.news-home.co.kr/news/articleView.html?idxno=81749
 
 ## 태국
 
@@ -348,6 +352,15 @@
   - 서울경제: 중국 정부의 한국인 대상 무비자 입국 허용 이후 주요 여행사의 중국 여행 수요가 늘고 있다. 베이징과 상하이 등 기존 인기 관광지뿐 아니라 샤먼과 웨이하이 등으로 여행지도 다변화하는 추세다.
     https://www.sedaily.com/article/20124536
 
+### 울산 강동관광단지 일원, 토지거래허가구역 재지정
+- 매체 3곳 · 연합뉴스 · 파이낸셜뉴스 · 한국일보  ← 여러 곳이 썼다
+  - 연합뉴스: (울산=연합뉴스) 허광무 기자 = 울산시는 북구 강동관광단지 일원을 토지거래허가구역으로 재지정한다고 10일 밝혔다.
+    https://www.yna.co.kr/view/AKR20261210122300057
+  - 한국일보: ① 울산시는 강동관광단지 일원을 2027년 12월 31일까지 토지거래허가구역으로 재지정했습니다. ② 허가구역 안에서 일정 규모 이상 토지를 거래하려면 북구청장 허가를 받아야 하며 실수요자만 살 수 있습니다.
+    https://www.hankookilbo.com/news/article/A2026121011420003050
+  - 파이낸셜뉴스: 내년 7월 개장할 예정인 울산 롯데리조트 주변 지역이 토지거래허가구역으로 재지정됐다.
+    https://www.fnnews.com/news/202612101321193994
+
 ### 청주공항 年 이용객 500만 시대 성큼
 - 매체 3곳 · 중부매일 - 충청권 대표 뉴스 플랫폼 · 천안신문 · 충청매일  ← 여러 곳이 썼다
   - 충청매일: 정부 수요예측을 뛰어넘는 성장세를 보인 청주국제공항이 개항 29년 만에 연간 이용객 500만명 시대를 눈앞에 뒀다. 국제선 약진에 힘입어 한때 ‘동네공항’으로 불리던 청주공항은 어엿한 중부권 관문공항으로 거듭나고 있다.
@@ -356,6 +369,24 @@
     https://www.jbnews.com/news/articleView.html?idxno=1518005
   - 천안신문: 
     https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1QVWs3al9NdUxWUnE5V0VBUnVzbGx1Tms3dV9HYlhIMHV3Q1RSeWZuR0VaWll1aWJjYVZTN2M5LXVoN3M?oc=5
+
+### 진에어, 통합 LCC 출범 앞두고 예방 안전체계 강화…‘플라이트펄스’ 도입
+- 매체 3곳 · ㅍㅍㅅㅅ PPSS · 매일일보 · 여행레저신문  ← 여러 곳이 썼다
+  - ㅍㅍㅅㅅ PPSS: (PPSS 진유미 기자)진에어가 통합 저비용항공사(LCC) 출범을 앞두고 항공 안전관리체계를 사고 발생 이후의 원인 분석에서 잠재적 위험요인을 사전에 발견하는 예
+    https://www.ppss.kr/news/articleView.html?idxno=325579
+  - 매일일보: 매일일보 = 허지선 기자 | 진에어가 통합 진에어 출범을 앞두고 GE에어로스페이스의 비행 데이터 분석 플랫폼 '플라이트펄스(FlightPulse)'를 도입한다.
+    https://www.m-i.kr/news/articleView.html?idxno=2028684
+  - 여행레저신문: 진에어가 220석 규모의 에어버스 A321neo를 김포~제주 노선에 투입했다. 2027년 말까지 10대 도입을 추진하며 타이베이·후쿠오카 국제선 확대, 스타링크 무료 와이파이와 통합 저비용항공사 출범을 준비한다.
+    https://thetravelnews.co.kr/2026/12/jin-air-a321neo-first-flight-fleet-modernization/
+
+### 청주공항 이용객 500만명 눈앞…국제선 확장에 활주로 확충 탄력
+- 매체 3곳 · 뉴스핌 · 대전일보 · 아시아투데이  ← 여러 곳이 썼다
+  - 뉴스핌: [청주=뉴스핌] 백운학 기자 = 청주국제공항의 연간 이용객 500만명 돌파가 초읽기에 들어갔다. 국내선 이용객 증가와 국제선 노선 확충이 맞물리면서 중부권 거점공항으로서 성장세가 이어지고 있다.
+    https://www.newspim.com/news/view/20261209000678
+  - 대전일보: 청주국제공항 연간 누적 이용객이 500만명 돌파를 눈앞에 두고 있다. 국내선과 국제선 모두 성장세를 보이면서 여객 수요가 꾸준히 확대되고 있다.
+    https://www.daejonilbo.com/news/articleView.html?idxno=2319670
+  - 아시아투데이: 
+    https://news.google.com/rss/articles/CBMibkFVX3lxTE1TZ2lmT1UzYTZQUmxXaDFTS0h6VTZPY0czMGl5VUlFTFdOajhGSlB4SHJubDNBZmtRWHRhRy02UnB0Zy1VQXNNTnZFUFRBRzF2OEs2QU1nU012Z1hwZ2FSUGNxZGlqeXh5TkxyVU53?oc=5
 
 ### 진에어, 차세대 항공기 A321neo 첫 운항…기단 현대화 속도
 - 매체 3곳 · 불교방송 · 비즈니스포스트 · 이코노미사이언스  ← 여러 곳이 썼다
@@ -379,27 +410,6 @@
     https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22647
   - 트래블데일리: 크리스마스 조명과 연말 축제, 새해 카운트다운 등 연말 분위기가 무르익으면서 연말 여행을 계획하는 여행객들이 늘고 있다. 합리적인 예산으로 연말연시를 알차게 보내고 싶은 여행객을 위해 디지털 여행 플랫폼 아고다는 크리스마스 및 새해 기간에 방문하기 좋은 아시아 가성비 여행지를 공개했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72977
-
-### [여행소식] 에미레이트 항공, 2027 APEX 어워즈서 3관왕
-- 매체 2곳 · 연합뉴스 · 트래블데일리  ← 여러 곳이 썼다
-  - 연합뉴스: (서울=연합뉴스) 성연재 기자 = 에미레이트 항공은 '2027 APEX 어워즈'에서 5성 글로벌 항공사 등 3개 부문을 수상했다고 9일 밝혔다.
-    https://www.yna.co.kr/view/AKR20261209073800805
-  - 트래블데일리: 에미레이트항공이 뛰어난 고객 경험과 서비스 혁신을 인정받아 ‘2027 APEX 어워즈(2027 APEX Awards)’에서 3관왕을 달성했다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72970
-
-### 트립스토어, 인바운드 시장 진출
-- 매체 2곳 · 이데일리 · 트래블데일리  ← 여러 곳이 썼다
-  - 트래블데일리: 트래블테크 기업 트립스토어가 외국인 관광객을 위한 한국 여행 상품을 국내외 여행사에 공급하는 인바운드 사업을 시작했다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72958
-  - 이데일리: 로컬 여행 플랫폼 ‘로컬덕’을 운영하는 누베가 올해 공공기관과 기업, 지역 축제 등 20여 곳의 행사 운영을 맡으며 사업 영역을 확대했다고 밝혔다. 행사 홍보부터 참가 신청, 현장 입장, 사후 관리까지 이어지는 운영 경험을 바탕으로 여행 콘텐츠 사업에도 진출하고, 2...
-    https://www.edaily.co.kr/News/Read?newsId=03640806645676880&mediaCodeNo=257
-
-### 말레이시아 방문의 해 2027년까지 연장…한국 시장 공략 지속
-- 매체 2곳 · 여행신문 · 트래블데일리  ← 여러 곳이 썼다
-  - 여행신문: 말레이시아관광청이 ‘말레이시아 방문의 해(Visit Malaysia)’ 캠페인을 2027년 12월까지 연장하고 한국 시장 공략에 힘을 싣는다. 말레이시아관광청 서울사무소는 12월 3일 미디어 디너를 개최하고 내년도 관광 홍보 및 협력 방향을 공유했다.
-    https://www.traveltimes.co.kr/news/articleView.html?idxno=500877
-  - 트래블데일리: 에어캐나다가 한국 시장의 중요성을 재차 강조하며 국내 여행업계와의 파트너십 강화 및 지속적인 투자 의지를 밝혔다. 에어캐나다는 지난 3일 관광청, 여행사, 대사관, 상공회의소, 미디어 등 업계 관계자 90여 명을 초청, 연말 감사 행사를 개최했다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72963
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 34건)
 
@@ -560,7 +570,7 @@
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
 ### [stage] 성남문화재단 ‘짐 아비뇽 특별전’ 개최
-- 매체 8곳 · B tv news · 매일일보 · 뷰어스 · 서울뉴스통신 · 성남일보 · 익산시민뉴스 · 한국강사신문 · 한국건강관리협회, 기생충박물관 특별전 개최…‘내 몸속 기생충’ 직접 추적한다 - 뉴스N연합
+- 매체 9곳 · B tv news · 매일일보 · 뷰어스 · 서울뉴스통신 · 성남일보 · 웹이코노미 · 익산시민뉴스 · 한국강사신문 · 한국건강관리협회, 기생충박물관 특별전 개최…‘내 몸속 기생충’ 직접 추적한다 - 뉴스N연합
   - 성남일보: [성남일보] 성남문화재단(대표이사 윤정국)은 독일을 대표하는 1세대 팝 아티스트 짐 아비뇽 작품 세계를 소개하는 ‘짐 아비뇽 특별전: 희망으로 그리
     http://www.snilbo.co.kr/49753
   - 매일일보: 매일일보 = 김길수 기자 | 성남문화재단이 독일 1세대 팝 아티스트 짐 아비뇽의 작품 세계를 조명하는 특별전을 개최한다. 성남문화재단은 오는 18일부터 2027년
@@ -622,17 +632,17 @@
   - 서울문화투데이: [서울문화투데이 진보연 기자] 지휘자 이반 피셔와 부다페스트 페스티벌 오케스트라가 베토벤 서거 200주년을 맞는 내년, 교향곡 6번 〈전원〉을 들고 한국을 찾는다. 2019년 피아니스트 조성진과 협연한 뒤 8년 만의 내한이다.
     https://www.sctoday.co.kr/news/articleView.html?idxno=49234
 
-### [stage] ‘승리의 여신: 니케’ 제3회 오케스트라 콘서트, 15일 예매 시작
-- 매체 3곳 · 게임동아 · 테크M · 플레이포럼
-  - 플레이포럼: ‘승리의 여신: 니케’가 지난 4년간 선보인 OST와 캐릭터 테마곡을 오케스트라로 들려주는 세 번째 콘서트를 2027년 3월 고양에서 개최한다. 레벨 인피니트는 시
-    https://www.playforum.net/news/articleView.html?idxno=636075
-  - 테크M: 
-    https://www.techm.kr/news/articleView.html?idxno=158227
-  - 게임동아: 
-    https://news.google.com/rss/articles/CBMiREFVX3lxTE1RVlZNZjExWmdadVhSbXk0ZUJ6N2lCdGRtX0E0R05GZ3F0Sl81c0tneXFoVTNYSS1FbTFRc3lZRHNMZGYz?oc=5
+### [stage] 제주체임버오케스트라, 제60회 정기연주회 '시간의 변주' 개최…
+- 매체 3곳 · B tv news · 김해일보 · 서귀포방송
+  - 서귀포방송: 제주체임버오케스트라가 오는 12일 오후 5시 제주문예회관 대극장에서 제60회 정기연주회 '시간의 변주'를 연다. 1984년 창단 이후 42년간 제주 음악사와 함께해 온 제주체임버오케스트라는 이번 무대를 통해 전통을 돌아보는 동시에 새로운 예술적 시도를 선보일 계획이다.
+    http://www.seogwipo.tv/news/articleView.html?idxno=15252
+  - B tv news: '제9회 위드심포니오케스트라 정기연주회'가 9일 오후 7시 대구예아람학교 아람아트홀에서 열립니다. 대구 지역 특수교육대상학생 27명으로 구성된 오케스트라는 이번 공
+    https://news.skbroadband.com/news/articleView.html?idxno=245460
+  - 김해일보: 김해시립청소년교향악단(지휘자 이효상)은 오는 19일 오후 5시 김해문화의전당 마루홀에서 제29회 정기연주회를 개최한다고 10일 밝혔다. 이번 연주회는 한 해를 마무
+    https://www.gimhaeilbo.com/news/articleView.html?idxno=35730
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 37개 확인, 사진 줄 4개)
+(자유 이용 사진: 이름 후보 36개 확인, 사진 줄 3개)
 
 ### 🔥 화제(매체 59곳) [startrip] BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)
 - 매체 3곳 · 경향신문 · 아세안익스프레스 · 연합뉴스  ← 여러 곳이 썼다
@@ -662,6 +672,13 @@
   - 뉴스핌: [서울=뉴스핌] 이지은 기자 = 하이브 소속 레이블 그룹 방탄소년단(BTS)이 한국 가수 최초로 미국 빌보드 연말 결산 '톱 투어' 차트 정상에 올랐다. 방탄소년단의 월드투어 '아리랑(ARIRANG)'은 지난 8일(현지시간) 미국 음악 전문 매체 빌보드가 발표한
     https://www.newspim.com/news/view/20261209000748
 
+### 🔥 화제(매체 10곳) [music] 트와이스, 빌보드 연말 차트 ‘톱 투어’ 11위..K팝 걸그룹 유일
+- 매체 2곳 · bnt뉴스 · 브레이크뉴스  ← 여러 곳이 썼다
+  - 브레이크뉴스: 브레이크뉴스 박동제 기자= 트와이스가 여섯 번째 월드투어로 올해 K팝 걸그룹 투어 성과 1위에 올랐다. 10일 소속사 JYP엔터테인먼트에 따르면, 그룹 트와
+    http://breaknews.com/1258469
+  - bnt뉴스: 
+    https://www.bntnews.co.kr/article/view/bnt202612100068
+
 ### 🔥 화제(매체 7곳) [startrip] 엑소 카이, 31살에 배우 제안받았다.."길거리 캐스팅 당해" [틈만나면][별별TV]
 - 매체 2곳 · iMBC 연예 · 스타뉴스  ← 여러 곳이 썼다
 - 사진(자유 이용, 카이): `![카이 · 사진 티비텐 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/f/ff/210205_%EC%B9%B4%EC%9D%B4.png)`
@@ -682,31 +699,17 @@
   - 미래를 보는 창 - 전자신문: 할리우드 배우 크리스 에반스(Chris Evans), 크리스 햄스워스(Chris Hemsworth), 프로듀서 케빈 파이기(Kevin Feige)가 8일 서울 장충제육관에서 진행된 영화 '어벤져스: 둠스데이'(감독 앤서니 루소, 조 루소) 내한
     https://www.etnews.com/20261209000017
 
+### 🔥 화제(매체 5곳) [drama] "옥살이→복수 다짐까지"… 안솔빈, '금지된 여자' 홍은파 첫 스틸 공개
+- 매체 1곳 · 뉴스버즈(newsbuzz)
+  - 뉴스버즈(newsbuzz): 안솔빈이 KBS 2TV 새 일일드라마 '금지된 여자'를 통해 당당함과 강인함을 겸비한 캐릭터 변신에 나선다. 오는 2027년 1월 18일 첫 방송 예정인 '금지된 여자'(연출 김수진, 극본 오상희, 제작 얼반웍스·스튜디오그르르·MDS스피어)는 가짜 신분으로 재벌가 며느리가 된 여자(엄마
+    https://www.newsbuzz.co.kr/news/articleView.html?idxno=27721
+
 ### 🔥 화제(매체 5곳) [startrip] 'AAA 2026'서 무대 최초 공개..슈퍼주니어 D&E, 내년 1월 4일 컴백 확정
 - 매체 2곳 · 스타뉴스 · 조이뉴스24  ← 여러 곳이 썼다
-- 사진(자유 이용, 슈퍼주니어): `![슈퍼주니어 · 사진 LG전자 · CC BY 2.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/f/f1/Super_Junior_for_LG_Optimus_%28Crop%29.jpg)`
   - 스타뉴스: 'AAA 2026' 2관왕을 차지한 그룹 슈퍼주니어-D&E(SUPER JUNIOR-D&E, 동해&은혁)가 컴백 카운트다운에 돌입했다. 슈퍼주니어-D&E는 9일 공식 SNS 채널을 통해 두 번째 정규앨범 'THE 15/15 Part 1(더 피프틴 피프틴 파트 원)'의 스케줄러를 공개했다.
     https://www.starnewskorea.com/music/2026/12/09/2026120914472414033
   - 조이뉴스24: 슈퍼주니어-D&E가 2027년 1월 4일 두 번째 정규앨범 'THE 15/15 Part 1'로 컴백을 확정했다. 16일에는 선공개곡 'FACE CHECK' 뮤직비디오가 공개되며, 이 곡은 앞서 5일 AAA 2026에서 최초 공개됐다.
     https://www.joynews24.com/view/2035392
-
-### 🔥 화제(매체 5곳) [drama] 배두나, 쿠팡플레이 첫 시즌제 ‘가족계획2’ 이끈다
-- 매체 3곳 · 아시아투데이 · 아주경제 · 쿠키뉴스  ← 여러 곳이 썼다
-  - 아시아투데이: 배우 배두나가 한층 강렬해진 복수극으로 돌아온다. 쿠팡플레이의 첫 시즌제 작품인 ‘가족계획2’를 통해서다.
-    https://www.asiatoday.co.kr/kn/view.php?key=20261209010003654
-  - 아주경제: 잔혹하고, 괴랄하며, 기묘하게 웃긴 가족계획이 2년 만에 한층 커진 판으로 돌아온다. 공개 당시 역대 쿠팡플레이 시리즈 첫 주 시청자 수 1위, 시청량 425% ...
-    https://www.ajunews.com/view/20261209121931537
-  - 쿠키뉴스: 
-    https://www.kukinews.com/article/view/kuk202612090084
-
-### 🔥 화제(매체 5곳) [startrip] 돌아왔네 이 노래…머라이어 캐리 캐럴, 빌보드 1위 탈환
-- 매체 3곳 · 미주중앙일보 · 연합뉴스 · 조선일보  ← 여러 곳이 썼다
-  - 미주중앙일보: 팝스타 머라이어 캐리의 대표 캐럴 ‘올 아이 원트 포 크리스마스 이즈 유(All I Want For Christmas Is You)’가 크리스마스를 앞두고 미국 빌보드 메인 싱글 차트 정상에 올랐다. 빌보드 ‘핫 1...
-    https://www.koreadaily.com/article/20261208181057769
-  - 조선일보: 머라이어 캐리의 캐럴 곡이 빌보드 핫 100 1위를 기록하며 통산 23주 정상에 올랐습니다. 매년 연말 시즌마다 차트 역주행을 통해 다이아몬드 인증을 받은 바 있으며, 지속적인 스트리밍과 판매고를 통해 막대한 수익을 창출하고 있는 사실을 다루고 있습니다.
-    https://www.chosun.com/entertainments/enter_general/2026/12/09/GYYGIZBSGYZWGMDCMUYTAOBRHA/
-  - 연합뉴스: (서울=연합뉴스) 김선우 기자 = 팝스타 머라이어 캐리의 인기 캐럴 '올 아이 원트 포 크리스마스 이즈 유'(All I Want For Chri...
-    https://www.yna.co.kr/amp/view/AKR20261209062800005
 
 ---
 거리 122건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
@@ -719,64 +722,64 @@
 (검색어 32개 · 고른 영상 15개)
 
 ## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 220,648회 · 4일 전
+- 채널 KBS Drama · 조회수 220,993회 · 4일 전
 - `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
 
 ## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 217,259회 · 3일 전
+- 채널 KBS Drama · 조회수 217,955회 · 3일 전
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
 
 ## [가족관계증명서 94회 예고] ＂얼마나 잘 살고 있는지＂, MBC 261204 방송
-- 채널 MBCdrama · 조회수 210,216회 · 7일 전
+- 채널 MBCdrama · 조회수 210,220회 · 7일 전
 - `@youtube -I8Tta3btDQ` · https://www.youtube.com/watch?v=-I8Tta3btDQ
 
 ## [스페셜 예고] "사기 전과 2범을 누가 믿어주겠어요?" 새롭게 시작하는 그날의 진실 #두번째시그널
-- 채널 tvN DRAMA · 조회수 195,065회 · 6일 전
+- 채널 tvN DRAMA · 조회수 195,206회 · 6일 전
 - `@youtube dgXIaTwbvXg` · https://www.youtube.com/watch?v=dgXIaTwbvXg
 
 ## [12월 15일 예고] 공명×한효주×유재석×유연석, 네 사람의 케미가 돋보이는 미션 정복기⭐
-- 채널 SBS Entertainment · 조회수 177,630회 · 1일 전
+- 채널 SBS Entertainment · 조회수 179,332회 · 1일 전
 - `@youtube M6Zz5WpiD54` · https://www.youtube.com/watch?v=M6Zz5WpiD54
 
 ## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 146,675회 · 3일 전
+- 채널 KBS Drama · 조회수 147,273회 · 3일 전
 - `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
 
+## 크로스 2 | 공식 예고편 | 넷플릭스
+- 채널 Netflix Korea 넷플릭스 코리아 · 조회수 120,640회 · 0일 전
+- `@youtube KtoOnubCMWg` · https://www.youtube.com/watch?v=KtoOnubCMWg
+
 ## [73화 예고] 정말 고은설이 속아 줄까? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 117,348회 · 5일 전
+- 채널 KBS Drama · 조회수 117,189회 · 5일 전
 - `@youtube NS6bRdbI_Do` · https://www.youtube.com/watch?v=NS6bRdbI_Do
 
 ## [Live Clip] Junggigo(정기고) _ Misty
-- 채널 1theK (원더케이) · 조회수 87,626회 · 2일 전
+- 채널 1theK (원더케이) · 조회수 90,251회 · 2일 전
 - `@youtube NlFaL6ChrN8` · https://www.youtube.com/watch?v=NlFaL6ChrN8
 
 ## MJ (ASTRO) - A Whale in Grey｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 86,181회 · 3일 전
+- 채널 1theK Live - 원더케이 라이브 · 조회수 87,266회 · 3일 전
 - `@youtube T1OtZkK-wfg` · https://www.youtube.com/watch?v=T1OtZkK-wfg
 
 ## [가족관계증명서 95회 예고] ＂나 없는 새 진짜 재밌는 짓 했더라?＂, MBC 261207 방송
-- 채널 MBCdrama · 조회수 85,831회 · 5일 전
+- 채널 MBCdrama · 조회수 85,991회 · 6일 전
 - `@youtube 455e-5nunp4` · https://www.youtube.com/watch?v=455e-5nunp4
 
 ## [76화 예고] 저한테 맞는 자리를 가져야겠어요 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 80,946회 · 1일 전
+- 채널 KBS Drama · 조회수 82,391회 · 1일 전
 - `@youtube YptT3jcercQ` · https://www.youtube.com/watch?v=YptT3jcercQ
 
 ## [라이어 12회 예고] ＂민준호의 계획이라고요＂, MBC 261205 방송
-- 채널 MBCdrama · 조회수 79,262회 · 5일 전
+- 채널 MBCdrama · 조회수 79,266회 · 5일 전
 - `@youtube cVCzZ_8fK7c` · https://www.youtube.com/watch?v=cVCzZ_8fK7c
 
 ## [74화 예고] 고은설, 우리 편으로 끌어들이면 어때? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 76,505회 · 2일 전
+- 채널 KBS Drama · 조회수 76,641회 · 2일 전
 - `@youtube _EiqCI8pIc0` · https://www.youtube.com/watch?v=_EiqCI8pIc0
 
 ## [8화 예고] 여기서 널 죽이는 게 어떨까 [문무] | KBS 방송
 - 채널 KBS Drama · 조회수 73,954회 · 4일 전
 - `@youtube bEECZSPyE48` · https://www.youtube.com/watch?v=bEECZSPyE48
-
-## [4화 예고] 1995년, 살인사건 범인으로 몰린 안재홍과 진실을 쫓기 시작한 김혜수x이제훈💥 #두번째시그널
-- 채널 tvN DRAMA · 조회수 70,281회 · 1일 전
-- `@youtube zKdQcdRLiFY` · https://www.youtube.com/watch?v=zKdQcdRLiFY
 
 
 

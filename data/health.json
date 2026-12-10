@@ -577,15 +577,19 @@
     },
     {
       "date": "2026-12-10",
-      "collected": 4410,
-      "published": 795,
+      "collected": 4245,
+      "published": 852,
       "ours": 17,
       "failed_sources": [
+        "gn_ent_stage_festival",
+        "gn_japan",
+        "gn_korea_gyeongbuk",
+        "gn_korea_honam",
         "guam_pdn",
+        "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
-        "saipan_tribune",
         "thailand_bangkokpost_travel"
       ]
     }
