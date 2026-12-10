@@ -5,15 +5,18 @@ category: stage
 region: ''
 section: news
 kind: 해설
-title: "서울 '미라, 봉인된 신비'·부산 《세상은 어떻게 읽히는가》, 11일 나란히 개막"
+title: 서울 '미라, 봉인된 신비'·부산 《세상은 어떻게 읽히는가》, 11일 나란히 개막
 source_name: ''
 source_url: ''
-summary: "예술의전당 서예박물관에서 브루클린박물관 소장 이집트 유물 150여 점을 보는 특별전이 11일 열린다. 부산현대미술관은 같은 날 국제 기획전을 연다. 부산 전시는 내년 3월 28일까지다."
+summary: 예술의전당 서예박물관에서 브루클린박물관 소장 이집트 유물 150여 점을 보는 특별전이 11일 열린다. 부산현대미술관은 같은 날 국제
+  기획전을 연다. 부산 전시는 내년 3월 28일까지다.
 sources:
-  - https://www.abcn.kr/news/articleView.html?idxno=95547
-  - https://news.jkn.co.kr/post/1153479
-  - https://www.ikbn.news/news/article.html?no=218640
-status: approved
+- https://www.abcn.kr/news/articleView.html?idxno=95547
+- https://news.jkn.co.kr/post/1153479
+- https://www.ikbn.news/news/article.html?no=218640
+status: published
+published_id: c-69d78f70c0be77d2ffbb20111105c12b695e4b57
+published_on: '2026-12-11'
 ---
 11일 서울과 부산에서 큰 전시가 문을 연다.
 서울에서는 고대 이집트 미라를, 부산에서는 글과 이미지를 다룬 국제 기획전을 볼 수 있다.

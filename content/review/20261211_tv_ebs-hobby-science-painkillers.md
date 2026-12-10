@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '취미는 과학' 11일 방송, 진통제 내성과 엔도르핀의 진실을 묻는다"
+title: EBS '취미는 과학' 11일 방송, 진통제 내성과 엔도르핀의 진실을 묻는다
 source_name: ''
 source_url: ''
-summary: "EBS1 '취미는 과학'이 11일 밤 10시 50분 '진통제, 많이 먹어도 되나?' 편을 방송한다. 경상국립대 백승만 교수가 진통제의 원리와 올바른 용법을 설명한다. 마약성 진통제의 쓰임도 짚는다."
+summary: EBS1 '취미는 과학'이 11일 밤 10시 50분 '진통제, 많이 먹어도 되나?' 편을 방송한다. 경상국립대 백승만 교수가 진통제의
+  원리와 올바른 용법을 설명한다. 마약성 진통제의 쓰임도 짚는다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005713889
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005713889
+status: published
+published_id: c-30d423a16e375cf549c20072cd7a332b427f20bd
+published_on: '2026-12-11'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학

@@ -4,14 +4,17 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "모두투어, 중국 패키지 전 등급 '노쇼핑' 전면 시행"
+title: 모두투어, 중국 패키지 전 등급 '노쇼핑' 전면 시행
 source_name: ''
 source_url: ''
-summary: "모두투어가 중국 지역 전체 패키지 상품에 '노쇼핑' 정책을 전면 시행한다. 쇼핑센터 의무 방문 일정을 없앤다. 노팁 상품 비중도 90% 이상으로 넓힌다."
+summary: 모두투어가 중국 지역 전체 패키지 상품에 '노쇼핑' 정책을 전면 시행한다. 쇼핑센터 의무 방문 일정을 없앤다. 노팁 상품 비중도 90%
+  이상으로 넓힌다.
 sources:
-  - http://www.ttlnews.com/news/articleView.html?idxno=3171399
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=72994
-status: approved
+- http://www.ttlnews.com/news/articleView.html?idxno=3171399
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=72994
+status: published
+published_id: c-f3e6160b58fbabe20978e9305809bf309ebd3a38
+published_on: '2026-12-11'
 ---
 모두투어가 중국 패키지여행의 쇼핑센터 의무 방문을 없앤다.
 중국 지역 전체 패키지 상품에 '노쇼핑' 정책을 전면 시행한다.

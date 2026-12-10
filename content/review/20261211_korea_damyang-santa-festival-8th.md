@@ -4,17 +4,20 @@ channel: travel
 region: korea
 section: news
 kind: 보도자료
-title: "담양군, 제8회 '담양 산타축제' 24~25일 메타세쿼이아랜드서 개최"
+title: 담양군, 제8회 '담양 산타축제' 24~25일 메타세쿼이아랜드서 개최
 source_name: ''
 source_url: ''
-summary: "담양군이 24일과 25일 메타세쿼이아랜드에서 제8회 '담양 산타축제'를 연다. 슬로건은 '담양행 크리스마스'다. 올해는 '프러포즈 이벤트'가 처음 열린다."
+summary: 담양군이 24일과 25일 메타세쿼이아랜드에서 제8회 '담양 산타축제'를 연다. 슬로건은 '담양행 크리스마스'다. 올해는 '프러포즈
+  이벤트'가 처음 열린다.
 sources:
-  - https://www.jnilbo.com/news/articleView.html?idxno=90000091540
-  - https://news.bbsi.co.kr/news/articleView.html?idxno=4123811
-  - https://www.thekorea.kr/news/576801
-  - https://www.newspim.com/news/view/20261210001189
-  - https://www.thepowernews.co.kr/view.php?ud=2026120917434364426d16d784a7_7
-status: approved
+- https://www.jnilbo.com/news/articleView.html?idxno=90000091540
+- https://news.bbsi.co.kr/news/articleView.html?idxno=4123811
+- https://www.thekorea.kr/news/576801
+- https://www.newspim.com/news/view/20261210001189
+- https://www.thepowernews.co.kr/view.php?ud=2026120917434364426d16d784a7_7
+status: published
+published_id: c-72e43b2413a19ecce131670b7c376dd225b489a2
+published_on: '2026-12-11'
 ---
 전남광주통합특별시 담양군이 크리스마스 연휴에 맞춰 겨울 축제를 연다.
 제8회 '담양 산타축제'가 24일과 25일 이틀간 메타세쿼이아랜드 일원에서 열린다.

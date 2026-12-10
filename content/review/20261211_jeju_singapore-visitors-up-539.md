@@ -4,15 +4,18 @@ channel: travel
 region: jeju
 section: news
 kind: 해설
-title: "제주 찾은 싱가포르 관광객 5만8874명, 1년 새 53.9% 늘었다"
+title: 제주 찾은 싱가포르 관광객 5만8874명, 1년 새 53.9% 늘었다
 source_name: ''
 source_url: ''
-summary: "올해 11월까지 제주를 찾은 싱가포르 관광객은 5만8874명이다. 지난해 같은 기간보다 53.9% 늘었다. 제주도는 체류형 상품 개발과 현지 홍보를 강화한다."
+summary: 올해 11월까지 제주를 찾은 싱가포르 관광객은 5만8874명이다. 지난해 같은 기간보다 53.9% 늘었다. 제주도는 체류형 상품 개발과
+  현지 홍보를 강화한다.
 sources:
-  - http://www.jejunews.com/news/articleView.html?idxno=2229357
-  - https://www.yna.co.kr/view/AKR20261210083600056
-  - https://www.news1.kr/local/jeju/6382253
-status: approved
+- http://www.jejunews.com/news/articleView.html?idxno=2229357
+- https://www.yna.co.kr/view/AKR20261210083600056
+- https://www.news1.kr/local/jeju/6382253
+status: published
+published_id: c-fdb1bc386e03f4c22d7f23f2331d63875b23c27a
+published_on: '2026-12-11'
 ---
 제주를 찾는 싱가포르 관광객이 가파르게 늘고 있다.
 올해 11월까지 방문객은 5만8874명으로 1년 전보다 53.9% 많다.

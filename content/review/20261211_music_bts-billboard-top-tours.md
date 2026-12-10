@@ -5,17 +5,20 @@ category: music
 region: ''
 section: news
 kind: 해설
-title: "BTS, 한국 가수 최초 빌보드 연말 '톱 투어' 1위…트와이스는 11위"
+title: BTS, 한국 가수 최초 빌보드 연말 '톱 투어' 1위…트와이스는 11위
 source_name: ''
 source_url: ''
-summary: "BTS 월드투어 '아리랑'이 빌보드 연말 '톱 투어' 차트 1위에 올랐다. 한국 가수가 이 차트 정상에 선 것은 처음이다. 트와이스는 11위로 K팝 걸그룹 중 가장 높다."
+summary: BTS 월드투어 '아리랑'이 빌보드 연말 '톱 투어' 차트 1위에 올랐다. 한국 가수가 이 차트 정상에 선 것은 처음이다. 트와이스는
+  11위로 K팝 걸그룹 중 가장 높다.
 sources:
-  - https://www.newspim.com/news/view/20261209000748
-  - https://www.aseanexpress.co.kr/news/article.html?no=13345
-  - https://www.khan.co.kr/article/202612091649001
-  - http://breaknews.com/1258469
-  - https://www.bntnews.co.kr/article/view/bnt202612100068
-status: approved
+- https://www.newspim.com/news/view/20261209000748
+- https://www.aseanexpress.co.kr/news/article.html?no=13345
+- https://www.khan.co.kr/article/202612091649001
+- http://breaknews.com/1258469
+- https://www.bntnews.co.kr/article/view/bnt202612100068
+status: published
+published_id: c-23801b5fab164bedc324e0bb29f15a1dd34929a8
+published_on: '2026-12-11'
 ---
 방탄소년단(BTS)이 한국 가수 최초로 빌보드 연말 결산 '톱 투어' 차트 1위에 올랐다.
 월드투어 '아리랑'이 올해 가장 많은 티켓 매출을 낸 투어로 집계됐다.
