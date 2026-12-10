@@ -4,15 +4,17 @@ channel: travel
 region: japan
 section: news
 kind: 보도자료
-title: "일본 로얄 호텔, 나라시에 99실 신규 호텔…2029년 5월 개관 목표"
+title: 일본 로얄 호텔, 나라시에 99실 신규 호텔…2029년 5월 개관 목표
 source_name: ''
 source_url: ''
-summary: 일본 호텔 그룹 로얄 호텔이 나라시에 신규 호텔을 짓는다. 규모는 99실, 개관 목표는 2029년 5월 말이다. 2028년 이후 문을 열 이 회사 호텔은 모두 6곳이 된다.
+summary: 일본 호텔 그룹 로얄 호텔이 나라시에 신규 호텔을 짓는다. 규모는 99실, 개관 목표는 2029년 5월 말이다. 2028년 이후 문을
+  열 이 회사 호텔은 모두 6곳이 된다.
 sources:
 - https://www.gukjenews.com/news/articleView.html?idxno=3776102
 - https://www.discoverynews.kr/news/articleView.html?idxno=1109126
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72968
-status: approved
+status: duplicate
+duplicate_of: 20261209_japan_hilton-gajoen-tokyo-lxr.md
 ---
 오사카에 기반을 둔 호텔 그룹 로얄 호텔이 나라현 나라시에 새 호텔을 낸다.
 객실은 99실 규모이고, 개관 목표는 2029년 5월 말이다.

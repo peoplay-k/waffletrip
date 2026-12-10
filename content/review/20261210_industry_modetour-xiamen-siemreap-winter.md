@@ -4,15 +4,18 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "모두투어, 샤먼·씨엠립 겨울 기획전…중장년층 월동 여행 수요 겨냥"
+title: 모두투어, 샤먼·씨엠립 겨울 기획전…중장년층 월동 여행 수요 겨냥
 source_name: ''
 source_url: ''
-summary: 모두투어가 '이번 겨울 부모님 추천 여행지는' 기획전을 연다. 중국 샤먼과 캄보디아 씨엠립이 중심이다. 12~2월 샤먼 예약은 42% 늘었다.
+summary: 모두투어가 '이번 겨울 부모님 추천 여행지는' 기획전을 연다. 중국 샤먼과 캄보디아 씨엠립이 중심이다. 12~2월 샤먼 예약은 42%
+  늘었다.
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72972
 - http://www.kdfnews.com/news/articleView.html?idxno=192014
 - http://www.onews.tv/news/articleView.html?idxno=293571
-status: approved
+status: published
+published_id: c-8ba7e2406a2ee625c7842b5d3cd7bfb95994ddb1
+published_on: '2026-12-10'
 ---
 모두투어가 중장년층을 겨냥한 겨울 해외여행 기획전을 연다.
 무대는 중국 샤먼과 캄보디아 씨엠립이다.

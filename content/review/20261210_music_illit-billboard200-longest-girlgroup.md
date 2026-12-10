@@ -5,15 +5,18 @@ category: music
 region: ''
 section: news
 kind: 해설
-title: "아일릿 미니 5집 'BREAK EVEN', 빌보드 200 139위…올해 K팝 걸그룹 최장 차트인"
+title: 아일릿 미니 5집 'BREAK EVEN', 빌보드 200 139위…올해 K팝 걸그룹 최장 차트인
 source_name: ''
 source_url: ''
-summary: 아일릿 미니 5집 'BREAK EVEN'이 빌보드 200 139위에 올랐다. 올해 K팝 걸그룹 앨범 가운데 가장 오래 차트에 머문 기록이다. 직전 주보다 39계단 뛰었다.
+summary: 아일릿 미니 5집 'BREAK EVEN'이 빌보드 200 139위에 올랐다. 올해 K팝 걸그룹 앨범 가운데 가장 오래 차트에 머문
+  기록이다. 직전 주보다 39계단 뛰었다.
 sources:
 - https://www.beyondpost.co.kr/view.php?ud=202612090747402731d3244b4fed_30
 - https://www.bntnews.co.kr/article/view/bnt202612090040
 - https://enews.imbc.com/News/RetrieveNewsInfo/527540
-status: approved
+status: published
+published_id: c-c96f8b50fc43f09860c54a6a57763720de08f5c5
+published_on: '2026-12-10'
 ---
 그룹 아일릿의 미니 5집 'BREAK EVEN'이 미국 빌보드 메인 앨범 차트에서 다시 올랐다.
 올해 K팝 걸그룹 앨범 가운데 가장 오래 차트에 머문 기록도 이어 쓴다.

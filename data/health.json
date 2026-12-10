@@ -577,14 +577,11 @@
     },
     {
       "date": "2026-12-10",
-      "collected": 4239,
-      "published": 319,
-      "ours": 15,
+      "collected": 4410,
+      "published": 795,
+      "ours": 17,
       "failed_sources": [
-        "gn_ent_top",
-        "gn_okinawa",
         "guam_pdn",
-        "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
