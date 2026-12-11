@@ -4,17 +4,19 @@ channel: travel
 region: japan
 section: flight
 kind: 보도자료
-title: "에어로케이, 한화이글스 오키나와 전지훈련 수송…내년 2월 19일 청주 출발"
+title: 에어로케이, 한화이글스 오키나와 전지훈련 수송…내년 2월 19일 청주 출발
 source_name: ''
 source_url: ''
-summary: 에어로케이항공이 한화이글스의 2027시즌 오키나와 전지훈련 이동을 지원한다. 선수와 코치진 등 80여 명이 내년 2월 19일 청주국제공항에서 출발한다. 팬들도 같은 항공편을 이용할 수 있다.
+summary: 에어로케이항공이 한화이글스의 2027시즌 오키나와 전지훈련 이동을 지원한다. 선수와 코치진 등 80여 명이 내년 2월 19일 청주국제공항에서
+  출발한다. 팬들도 같은 항공편을 이용할 수 있다.
 sources:
-  - https://www.news-home.co.kr/news/articleView.html?idxno=81749
-  - https://www.sj-ccnews.com/news/articleView.html?idxno=64194
-  - https://www.pointdaily.co.kr/news/articleView.html?idxno=329330
-status: approved
+- https://www.news-home.co.kr/news/articleView.html?idxno=81749
+- https://www.sj-ccnews.com/news/articleView.html?idxno=64194
+- https://www.pointdaily.co.kr/news/articleView.html?idxno=329330
+status: published
+published_id: c-4396ece65972cfa085661b9f335a6119eb4ee0cd
+published_on: '2026-12-12'
 ---
-
 프로야구 한화이글스가 청주에서 오키나와로 전지훈련을 떠난다.
 에어로케이항공은 2027시즌을 준비하는 한화이글스 선수단의 오키나와 전지훈련 이동을 지원한다고 밝혔다.
 

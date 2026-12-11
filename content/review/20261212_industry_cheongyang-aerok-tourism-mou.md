@@ -4,19 +4,21 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "청양군, 에어로케이항공과 해외 관광객 유치·지역관광 활성화 업무협약"
+title: 청양군, 에어로케이항공과 해외 관광객 유치·지역관광 활성화 업무협약
 source_name: ''
 source_url: ''
-summary: 청양군이 에어로케이항공과 해외 관광객 유치를 위한 업무협약을 맺었다. 청주국제공항 국제노선과 청양의 관광자원을 잇는다. 양 기관은 협력체계를 구축한다.
+summary: 청양군이 에어로케이항공과 해외 관광객 유치를 위한 업무협약을 맺었다. 청주국제공항 국제노선과 청양의 관광자원을 잇는다. 양 기관은
+  협력체계를 구축한다.
 sources:
-  - https://www.newsis.com/view/NISX20261211_0003904842
-  - https://www.yna.co.kr/amp/view/AKR20261211124200063
-  - https://www.gocj.net/news/articleView.html?idxno=155367
-  - https://www.newsntalk.co.kr/news/articleView.html?idxno=6052
-  - http://www.newspago.com/125383
-status: approved
+- https://www.newsis.com/view/NISX20261211_0003904842
+- https://www.yna.co.kr/amp/view/AKR20261211124200063
+- https://www.gocj.net/news/articleView.html?idxno=155367
+- https://www.newsntalk.co.kr/news/articleView.html?idxno=6052
+- http://www.newspago.com/125383
+status: published
+published_id: c-a57e978f4a1d0e0abdb073abb1d3e6e3e295b495
+published_on: '2026-12-12'
 ---
-
 충남 청양군이 항공사와 손잡고 해외 관광객 유치에 나선다.
 청양군은 에어로케이항공과 해외 관광객 유치 확대 및 지역관광 활성화를 위한 업무협약을 체결했다고 11일 밝혔다.
 

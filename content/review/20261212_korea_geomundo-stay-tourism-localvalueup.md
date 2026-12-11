@@ -4,20 +4,22 @@ channel: travel
 region: korea
 section: news
 kind: 해설
-title: "여수 거문도, 'K-관광 섬' 로컬밸류업으로 체류형 관광 콘텐츠 선보여"
+title: 여수 거문도, 'K-관광 섬' 로컬밸류업으로 체류형 관광 콘텐츠 선보여
 source_name: ''
 source_url: ''
-summary: 여수시가 'K-관광 섬 육성사업'으로 '거문도 로컬밸류업 프로그램'을 운영했다. 해양 레저와 언플러그드 스테이, 독서섬 프로그램을 내놨다. 다이빙 투어는 비수기 방문객을 겨냥한다.
+summary: 여수시가 'K-관광 섬 육성사업'으로 '거문도 로컬밸류업 프로그램'을 운영했다. 해양 레저와 언플러그드 스테이, 독서섬 프로그램을
+  내놨다. 다이빙 투어는 비수기 방문객을 겨냥한다.
 sources:
-  - https://www.netongs.com/news/articleView.html?idxno=336937
-  - https://www.news21tongsin.co.kr/news/312673
-  - https://www.webeconomy.co.kr/news/articleView.html?idxno=2411270
-  - https://www.momonews.com/82303
-  - https://www.k-today.com/news/articleView.html?idxno=11104
-  - https://www.newswire.co.kr/newsRead.php?no=1049137
-status: approved
+- https://www.netongs.com/news/articleView.html?idxno=336937
+- https://www.news21tongsin.co.kr/news/312673
+- https://www.webeconomy.co.kr/news/articleView.html?idxno=2411270
+- https://www.momonews.com/82303
+- https://www.k-today.com/news/articleView.html?idxno=11104
+- https://www.newswire.co.kr/newsRead.php?no=1049137
+status: published
+published_id: c-fd9f30ed1de808cbc683cd901a0f4b151f853342
+published_on: '2026-12-12'
 ---
-
 여수 거문도가 머물며 즐기는 섬 여행지로 거듭나고 있다.
 여수시는 'K-관광 섬 육성사업'의 하나로 '2026년 거문도 로컬밸류업 프로그램'을 추진해 체류형 관광 콘텐츠를 선보였다고 밝혔다.
 

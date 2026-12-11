@@ -4,18 +4,20 @@ channel: travel
 region: korea
 section: news
 kind: 보도자료
-title: "순천시, 18~20일 '순천만 흑두루미 탐조' 생태체험 운영…45명 모집"
+title: 순천시, 18~20일 '순천만 흑두루미 탐조' 생태체험 운영…45명 모집
 source_name: ''
 source_url: ''
-summary: 순천시가 18일부터 20일까지 '2026 순천만 흑두루미 탐조' 프로그램을 운영한다. 회차마다 15명씩 모두 45명을 모집한다. 신청은 18일까지 포스터 QR코드로 받는다.
+summary: 순천시가 18일부터 20일까지 '2026 순천만 흑두루미 탐조' 프로그램을 운영한다. 회차마다 15명씩 모두 45명을 모집한다. 신청은
+  18일까지 포스터 QR코드로 받는다.
 sources:
-  - https://www.sunchon123.com/news.php?slug=%EC%88%9C%EC%B2%9C%EC%8B%9C-2026-%EC%88%9C%EC%B2%9C%EB%A7%8C-%ED%9D%91%EB%91%90%EB%A3%A8%EB%AF%B8-%ED%83%90%EC%A1%B0-%EC%83%9D%ED%83%9C%EC%B2%B4%ED%97%98%EA%B4%80%EA%B4%91-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9A%B4%EC%98%81-68a81
-  - http://www.jntimes.kr/news/articleView.html?idxno=95556
-  - https://www.asiae.co.kr/article/2026121108015176860
-  - https://sisaissue.com/View.aspx?No=4352564
-status: approved
+- https://www.sunchon123.com/news.php?slug=%EC%88%9C%EC%B2%9C%EC%8B%9C-2026-%EC%88%9C%EC%B2%9C%EB%A7%8C-%ED%9D%91%EB%91%90%EB%A3%A8%EB%AF%B8-%ED%83%90%EC%A1%B0-%EC%83%9D%ED%83%9C%EC%B2%B4%ED%97%98%EA%B4%80%EA%B4%91-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9A%B4%EC%98%81-68a81
+- http://www.jntimes.kr/news/articleView.html?idxno=95556
+- https://www.asiae.co.kr/article/2026121108015176860
+- https://sisaissue.com/View.aspx?No=4352564
+status: published
+published_id: c-d323e3c6e7545f3c058649176f9d64042592d778
+published_on: '2026-12-12'
 ---
-
 겨울 순천만에서 흑두루미를 가까이 볼 수 있는 탐조 프로그램이 열린다.
 순천시는 10일 모집 계획을 밝히며, 18일부터 20일까지 사흘간 '2026 순천만 흑두루미 탐조' 생태체험관광 프로그램을 운영한다고 알렸다.
 
