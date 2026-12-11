@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "MBC '인생도 각본이 필요해' 6회, '옷소매 붉은 끝동' 속 정조의 병증과 마그네슘 이야기"
+title: MBC '인생도 각본이 필요해' 6회, '옷소매 붉은 끝동' 속 정조의 병증과 마그네슘 이야기
 source_name: ''
 source_url: ''
-summary: MBC '인생도 각본이 필요해'가 12일 오전 8시 10분 시즌2 6회를 방송한다. 사극 '옷소매 붉은 끝동'을 통해 정조의 마지막과 종기를 짚는다. 만성피로를 달랠 마그네슘 이야기도 나온다.
+summary: MBC '인생도 각본이 필요해'가 12일 오전 8시 10분 시즌2 6회를 방송한다. 사극 '옷소매 붉은 끝동'을 통해 정조의 마지막과
+  종기를 짚는다. 만성피로를 달랠 마그네슘 이야기도 나온다.
 sources:
 - https://with.mbc.co.kr/pr/press/view.html?idx=37039
-status: approved
+status: published
+published_id: c-a910363e235b8ee66c8d46bc5aed686b239df515
+published_on: '2026-12-11'
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 인생도 각본이 필요해

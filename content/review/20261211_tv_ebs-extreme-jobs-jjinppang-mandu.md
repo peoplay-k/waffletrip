@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '극한직업' 찐빵과 만두 편, 횡성 안흥찐빵마을과 부천 김치만두전골집을 찾는다"
+title: EBS '극한직업' 찐빵과 만두 편, 횡성 안흥찐빵마을과 부천 김치만두전골집을 찾는다
 source_name: ''
 source_url: ''
-summary: EBS1 '극한직업'이 12일 밤 9시 5분 '찬바람 불면 생각난다! 찐빵과 만두' 편을 방송한다. 강원 횡성에서는 하루 6천 개 찐빵을 손으로 빚는다. 경기 부천에서는 하루 3천 개 김치만두를 만든다.
+summary: EBS1 '극한직업'이 12일 밤 9시 5분 '찬바람 불면 생각난다! 찐빵과 만두' 편을 방송한다. 강원 횡성에서는 하루 6천 개
+  찐빵을 손으로 빚는다. 경기 부천에서는 하루 3천 개 김치만두를 만든다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005716557
-status: approved
+status: published
+published_id: c-b0f442fe02e3a99f3ef93e77c74af008ed8d7a1f
+published_on: '2026-12-11'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 극한직업
