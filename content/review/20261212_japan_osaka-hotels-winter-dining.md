@@ -7,15 +7,17 @@ kind: 해설
 title: 오사카 호텔들, 겨울 한정 미식 잇달아…평일 밤 애프터눈 티·하룻밤 가이세키
 source_name: ''
 source_url: ''
-summary: 오사카 호텔들이 겨울 한정 식음 상품을 잇달아 내놨다. 쉐라톤 미야코 호텔 오사카는 평일 저녁 일본식 '애프터눈 티'를 1인 8000엔에 낸다. 호텔 플라자 오사카는 할랄 와규 코스와 무료 기모노 체험을 묶었다.
+summary: 오사카 호텔들이 겨울 한정 식음 상품을 잇달아 내놨다. 쉐라톤 미야코 호텔 오사카는 평일 저녁 일본식 '애프터눈 티'를 1인 8000엔에
+  낸다. 호텔 플라자 오사카는 할랄 와규 코스와 무료 기모노 체험을 묶었다.
 sources:
 - https://www.haveagood-holiday.com/ko/articles/sheraton-miyako-hotel-osaka-night-wa-sweets-afternoon-tea-2027
 - https://www.haveagood-holiday.com/ko/articles/sheraton-miyako-hotel-osaka-uemachi-winter-kaiseki-january-2027
 - https://www.haveagood-holiday.com/ko/articles/swissotel-nankai-osaka-hanagoyomi-sake-bar-sakesake
 - https://www.haveagood-holiday.com/ko/articles/hotel-plaza-osaka-kaden-halal-wagyu-kimono-experience
-status: approved
+status: published
+published_id: c-401f91f0a2a8294ecdd81d626fc8601c0f903c76
+published_on: '2026-12-12'
 ---
-
 오사카 호텔들이 겨울 미식 상품을 꺼냈다.
 디저트와 가이세키, 사케, 와규까지 갈래가 다양하다.
 

@@ -7,15 +7,17 @@ kind: 해설
 title: 마리아나관광청, 사이판 영어 연수 프로그램 2종 소개…학교·기업 단체와 가족 겨냥
 source_name: ''
 source_url: ''
-summary: 마리아나관광청이 사이판 영어 연수 프로그램 2종을 소개했다. 단체는 '마리아나 교육관광 프로그램', 가족은 겨울방학 영어캠프다. 비행 약 4시간 30분 거리의 미국령이라는 점을 앞세웠다.
+summary: 마리아나관광청이 사이판 영어 연수 프로그램 2종을 소개했다. 단체는 '마리아나 교육관광 프로그램', 가족은 겨울방학 영어캠프다. 비행
+  약 4시간 30분 거리의 미국령이라는 점을 앞세웠다.
 sources:
 - http://www.ttlnews.com/news/articleView.html?idxno=3171712
 - https://www.tournews21.com/news/articleView.html?idxno=150279
 - https://www.financialpost.co.kr/news/articleView.html?idxno=306287
 - https://www.edaily.co.kr/News/Read?newsId=01262806645677536&mediaCodeNo=257
-status: approved
+status: published
+published_id: c-7ac936ad5ebc03e8501104402a4bfa85263e0324
+published_on: '2026-12-12'
 ---
-
 마리아나관광청이 사이판 영어 연수 프로그램을 내놨다.
 겨울방학과 기업·기관 연수 시즌을 겨냥했다.
 참가자의 연령과 목적에 따라 과정을 나눴다.

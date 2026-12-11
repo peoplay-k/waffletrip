@@ -7,16 +7,18 @@ kind: 해설
 title: 서울·방콕 친선결연 20주년…오세훈 시장, 방콕시장과 야간관광·보행안전 협력 논의
 source_name: ''
 source_url: ''
-summary: 오세훈 서울시장이 9일 방콕에서 찻찻 싯티판 방콕시장을 만났다. 두 도시는 '친선결연 20주년'을 맞아 야간경제·문화관광 협력을 넓히기로 했다. 방콕시는 광화문 '감사의 정원'에 석재를 기증한다.
+summary: 오세훈 서울시장이 9일 방콕에서 찻찻 싯티판 방콕시장을 만났다. 두 도시는 '친선결연 20주년'을 맞아 야간경제·문화관광 협력을 넓히기로
+  했다. 방콕시는 광화문 '감사의 정원'에 석재를 기증한다.
 sources:
 - https://news.ifm.kr/news/articleView.html?idxno=486941
 - https://www.news1.kr/local/moi/6381775
 - https://www.etoday.co.kr/news/view/2659019
 - https://amp.seoul.co.kr/go/20261210500286
 - https://www.discoverynews.kr/news/articleView.html?idxno=1109532
-status: approved
+status: published
+published_id: c-bf04b076f4e0d0d6fb8ecb676713a682f6b1635c
+published_on: '2026-12-12'
 ---
-
 서울과 방콕이 밤 관광으로 손을 잡는다.
 두 도시가 친선결연을 맺은 지 올해로 20년이다.
 

@@ -7,7 +7,8 @@ kind: 해설
 title: 트리니티항공 제주지점, 주제주일본국총영사관 표창…제주~일본 하늘길 확대 공로
 source_name: ''
 source_url: ''
-summary: 트리니티항공 제주지점이 주제주일본국총영사관 표창을 받았다. 제주~일본 항공 네트워크 확대와 교류 활성화 공로다. 트리니티항공은 18일 일본 고베·나고야에도 새로 취항한다.
+summary: 트리니티항공 제주지점이 주제주일본국총영사관 표창을 받았다. 제주~일본 항공 네트워크 확대와 교류 활성화 공로다. 트리니티항공은 18일
+  일본 고베·나고야에도 새로 취항한다.
 sources:
 - https://www.m-i.kr/news/articleView.html?idxno=2030112
 - https://news.bbsi.co.kr/news/articleView.html?idxno=4124261
@@ -16,9 +17,10 @@ sources:
 - https://m.dnews.co.kr/m_home/view.jsp?idxno=202612111638127250987
 - https://www.mt.co.kr/industry/2026/12/10/2026121014133840152
 - https://www.fnnews.com/news/202612100847172546
-status: approved
+status: published
+published_id: c-af93cfe622e6250799a245e06ab80fcbb4925b93
+published_on: '2026-12-12'
 ---
-
 트리니티항공 제주지점이 일본 정부 기관에서 상을 받았다.
 주제주일본국총영사관이 주는 총영사 표창이다.
 트리니티항공은 옛 티웨이항공이다.

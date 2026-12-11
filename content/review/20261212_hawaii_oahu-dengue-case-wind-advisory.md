@@ -7,7 +7,8 @@ kind: 해설
 title: 오아후서 여행 관련 뎅기열 확진…마노아·카파훌루·카이무키 모기 방제, 주말까지 강풍
 source_name: ''
 source_url: ''
-summary: 하와이 주 보건부가 오아후에서 여행 관련 뎅기열 환자를 확인했다. 마노아·카파훌루·카이무키 일대에서 모기 방제를 벌인다. 하와이 전역에는 강풍 주의보가 내려졌고 주말까지 소나기가 이어진다.
+summary: 하와이 주 보건부가 오아후에서 여행 관련 뎅기열 환자를 확인했다. 마노아·카파훌루·카이무키 일대에서 모기 방제를 벌인다. 하와이 전역에는
+  강풍 주의보가 내려졌고 주말까지 소나기가 이어진다.
 sources:
 - https://mauinow.com/2026/12/09/doh-confirms-travel-related-dengue-case-on-o%ca%bbahu-brining-state-total-to-12-cases-in-2026/
 - https://www.hawaiinewsnow.com/2026/12/10/travel-related-dengue-case-reported-uh-manoa-kapahulu-kaimuki-areas/
@@ -15,9 +16,10 @@ sources:
 - https://mauinow.com/2026/12/09/overnight-monitoring-continues-for-potential-public-safety-power-shutoff/
 - https://www.hawaiinewsnow.com/2026/12/10/first-alert-forecast-winds-expected-weaken-slightly-through-weekend-with-more-scattered-showers/
 - https://www.hawaiinewsnow.com/2026/12/11/first-alert-forecast-breezy-winds-with-scattered-showers-expected-linger-over-weekend/
-status: approved
+status: published
+published_id: c-5628336a6cbc076ffe036406a45c0ffbcd9a39a5
+published_on: '2026-12-12'
 ---
-
 오아후에서 뎅기열 환자가 나왔다.
 여행 중 감염된 것으로 분류된 사례다.
 하와이 섬들에는 강풍도 이어지고 있다.
