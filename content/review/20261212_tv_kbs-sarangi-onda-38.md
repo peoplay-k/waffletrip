@@ -5,16 +5,18 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS2 '사랑이 온다' 38회, 한결 되찾기 위해 나서는 규림"
+title: KBS2 '사랑이 온다' 38회, 한결 되찾기 위해 나서는 규림
 source_name: ''
 source_url: ''
-summary: KBS2 주말드라마 '사랑이 온다'가 12일 밤 8시 38회를 방송한다. 규림은 무너지지 않으려 버티며 한결을 되찾을 준비에 나선다. 규영은 흥식이 자꾸 의식되고, 옥선은 한결에게서 묘한 이야기를 듣는다.
+summary: KBS2 주말드라마 '사랑이 온다'가 12일 밤 8시 38회를 방송한다. 규림은 무너지지 않으려 버티며 한결을 되찾을 준비에 나선다.
+  규영은 흥식이 자꾸 의식되고, 옥선은 한결에게서 묘한 이야기를 듣는다.
 sources:
-  - https://program.kbs.co.kr/2tv/drama/loveonthemenu
-  - https://www.youtube.com/watch?v=5j-BFBNcbvo
-status: approved
+- https://program.kbs.co.kr/2tv/drama/loveonthemenu
+- https://www.youtube.com/watch?v=5j-BFBNcbvo
+status: published
+published_id: c-11d2af79d2db9eef5615ad21466b6ac2308c3615
+published_on: '2026-12-12'
 ---
-
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 사랑이 온다 | 회차 · 38회
 > 방송 · 2026년 12월 12일(토) 밤 8시

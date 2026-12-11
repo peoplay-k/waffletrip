@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS2 대하드라마 '문무' 9회 '야욕의 향연'…상대등 수품 죽음, 비담 반란"
+title: KBS2 대하드라마 '문무' 9회 '야욕의 향연'…상대등 수품 죽음, 비담 반란
 source_name: ''
 source_url: ''
-summary: KBS2 대하드라마 '문무'가 12일 밤 9시 20분 9회 '야욕의 향연'을 방송한다. 상대등 수품이 의문의 죽음을 당해 신라가 혼란에 빠진다. 춘추가 왜나라로 떠난 틈을 타 비담이 반란을 일으킨다.
+summary: KBS2 대하드라마 '문무'가 12일 밤 9시 20분 9회 '야욕의 향연'을 방송한다. 상대등 수품이 의문의 죽음을 당해 신라가 혼란에
+  빠진다. 춘추가 왜나라로 떠난 틈을 타 비담이 반란을 일으킨다.
 sources:
-  - https://program.kbs.co.kr/2tv/drama/munmu
-status: approved
+- https://program.kbs.co.kr/2tv/drama/munmu
+status: published
+published_id: c-a63dc97aa0a49ce5178814c8be1dc9da0e284140
+published_on: '2026-12-12'
 ---
-
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 문무 | 회차 · 9회
 > 방송 · 2026년 12월 12일(토) 밤 9시 20분

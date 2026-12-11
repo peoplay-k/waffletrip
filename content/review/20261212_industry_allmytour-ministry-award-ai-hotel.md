@@ -4,17 +4,19 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "올마이투어, 과기정통부 장관 표창…국내 호텔 해외 판로·AI 운영 성과 인정"
+title: 올마이투어, 과기정통부 장관 표창…국내 호텔 해외 판로·AI 운영 성과 인정
 source_name: ''
 source_url: ''
-summary: 숙박 유통 플랫폼 올마이투어가 과학기술정보통신부 장관 표창을 받았다. 국내 중소 호텔의 해외 판로를 넓히고 AI로 숙박업 인력난을 덜어 준 공로다. 시상은 지난 8일 서울 서초구에서 열린 '2026년 디지털 이노페스타'에서 이뤄졌다.
+summary: 숙박 유통 플랫폼 올마이투어가 과학기술정보통신부 장관 표창을 받았다. 국내 중소 호텔의 해외 판로를 넓히고 AI로 숙박업 인력난을
+  덜어 준 공로다. 시상은 지난 8일 서울 서초구에서 열린 '2026년 디지털 이노페스타'에서 이뤄졌다.
 sources:
-  - https://www.sedaily.com/article/20125536
-  - http://www.ttlnews.com/news/articleView.html?idxno=3171550
-  - https://m.ekn.kr/view.php?key=20261211025011940
-status: approved
+- https://www.sedaily.com/article/20125536
+- http://www.ttlnews.com/news/articleView.html?idxno=3171550
+- https://m.ekn.kr/view.php?key=20261211025011940
+status: published
+published_id: c-b66b481e8e09d28b5b150145190c642813f6bd24
+published_on: '2026-12-12'
 ---
-
 숙박 유통 플랫폼 올마이투어가 과학기술정보통신부 장관 표창을 받았다.
 국내 중소 호텔의 해외 판로를 넓히고, 인공지능(AI)으로 숙박업계 인력난을 덜어 준 공로를 인정받았다.
 
