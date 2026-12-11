@@ -8,16 +8,18 @@ kind: 해설
 title: '''어벤져스: 둠스데이'' 개봉 전 예매 94만 장…올해 개봉작 최다'
 source_name: ''
 source_url: ''
-summary: '''어벤져스: 둠스데이'' 사전 예매가 94만 장을 넘었다. 올해 개봉작 가운데 개봉 전 예매량이 가장 많다. 극장가 1위 ''폭설''은 누적 120만 명을 돌파했다.'
+summary: '''어벤져스: 둠스데이'' 사전 예매가 94만 장을 넘었다. 올해 개봉작 가운데 개봉 전 예매량이 가장 많다. 극장가 1위 ''폭설''은
+  누적 120만 명을 돌파했다.'
 sources:
 - https://www.newsinstar.com/news/article.html?no=84501
 - https://enews.imbc.com/News/RetrieveNewsInfo/527813
 - https://www.maxmovie.com/news/articleView.html?idxno=503388
 - https://www.econovill.com/news/articleView.html?idxno=760581
 - https://www.2news.co.kr/news/articleView.html?idxno=35360
-status: approved
+status: published
+published_id: c-95958750cb31e7d5b89583a763e82ddbe33c1a32
+published_on: '2026-12-12'
 ---
-
 영화 '어벤져스: 둠스데이'가 개봉 전 예매에서 올해 최고 기록을 세웠다.
 16일 개봉을 닷새 앞두고 국내 사전 예매가 94만 장을 넘었다.
 

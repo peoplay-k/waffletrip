@@ -140,15 +140,15 @@
   - 매일경제: 엔·위안 결제, 달러·유로 2배 멀고 비싼 美·유럽 여행 줄고 엔저·中무비자에 아시아 인기 후쿠오카 넘어 도쿄·홋카이도 같은 국가서 목적지 다양해져
     https://www.mk.co.kr/news/economy/12232448
 
+### 편의점에 들어온 일본 여행 필수템…해외 디저트 직수입 경쟁
+- 매체 1곳 · (주) 서울경제티브이
+  - (주) 서울경제티브이: 해외여행에서 맛봤던 디저트를 국내 편의점에서도 쉽게 만날 수 있게 됐다. 편의점 업계가 일본을 비롯한 해외 인기 디저트를 직접 들여오는 '글로벌
+    https://www.sentv.co.kr/article/view/sentv202612110096
+
 ### 트리니티항공, 日총영사로부터 ‘소프트파워 외교’ 표창장 받은 비결은
 - 매체 1곳 · 이코노미트리뷴
   - 이코노미트리뷴: [이코노미트리뷴 = 김민구 기자] 트리니티항공(옛 티웨이항공)이 최근 주(駐)제주일본국총영사관으로부터 상을 받아 그 배경에 눈길이 쏠린다. 트리니티항공은 11일 제
     https://www.economytribune.co.kr/news/articleView.html?idxno=3904671
-
-### 호텔 1박 53만원인데 “지원금으론 방도 못 잡아”…출장 기피하는 日 직장인들
-- 매체 1곳 · 서울경제
-  - 서울경제: 엔화 가치가 떨어지고 글로벌 호텔 숙박료가 치솟으면서 일본 직장인들이 해외 출장길에서 뜻밖의 고민에 빠졌다. 회사가 정한 숙박비 지원 한도로는 현지 호텔조차 제대로 예약하기 어려워졌기 때문이다.
-    https://www.sedaily.com/article/20125838
 
 ## 태국
 
@@ -609,27 +609,23 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 249,258회 · 5일 전
+- 채널 KBS Drama · 조회수 249,337회 · 5일 전
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
 
 ## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 228,353회 · 6일 전
+- 채널 KBS Drama · 조회수 228,369회 · 6일 전
 - `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
 
 ## [MV] Nam Gyu ri(남규리) _ First Snow Blues(첫눈이 뭐길래)
-- 채널 1theK (원더케이) · 조회수 194,447회 · 2일 전
+- 채널 1theK (원더케이) · 조회수 194,900회 · 2일 전
 - `@youtube bIAnW7s7Q94` · https://www.youtube.com/watch?v=bIAnW7s7Q94
 
 ## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 165,942회 · 5일 전
+- 채널 KBS Drama · 조회수 165,972회 · 5일 전
 - `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
 
-## [관리팀 티저] 좌천 당한 김도훈, 아저씨 아니 대선배 차승원의 손을 잡다!🫱🏻‍🫲🏼 난이도 최상 팀플 스타트🚨 #은퇴요원+관리팀 EP.0
-- 채널 tvN DRAMA · 조회수 147,881회 · 2일 전
-- `@youtube cb2LV-IbhH4` · https://www.youtube.com/watch?v=cb2LV-IbhH4
-
 ## MJ (ASTRO) - A Whale in Grey｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 123,104회 · 4일 전
+- 채널 1theK Live - 원더케이 라이브 · 조회수 123,190회 · 4일 전
 - `@youtube T1OtZkK-wfg` · https://www.youtube.com/watch?v=T1OtZkK-wfg
 
 ## [73화 예고] 정말 고은설이 속아 줄까? [욕망의 덫] | KBS 방송
@@ -637,36 +633,40 @@
 - `@youtube NS6bRdbI_Do` · https://www.youtube.com/watch?v=NS6bRdbI_Do
 
 ## [Live Clip] Junggigo(정기고) _ Misty
-- 채널 1theK (원더케이) · 조회수 112,250회 · 3일 전
+- 채널 1theK (원더케이) · 조회수 112,252회 · 3일 전
 - `@youtube NlFaL6ChrN8` · https://www.youtube.com/watch?v=NlFaL6ChrN8
 
-## [대본리딩] 시작부터 파격적으로 재밌는 휴먼 성장 스토리✨ ＜금지된 여자＞ 1월 18일 첫 방송! [금지된 여자] | KBS 방송
-- 채널 KBS Drama · 조회수 99,905회 · 4일 전
-- `@youtube abJM3H3C4KE` · https://www.youtube.com/watch?v=abJM3H3C4KE
-
 ## [77화 예고] 이번엔 정말 믿어도 되는거죠? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 95,325회 · 1일 전
+- 채널 KBS Drama · 조회수 95,352회 · 1일 전
 - `@youtube n3PqvRDKgtA` · https://www.youtube.com/watch?v=n3PqvRDKgtA
 
 ## [76화 예고] 저한테 맞는 자리를 가져야겠어요 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 91,768회 · 2일 전
+- 채널 KBS Drama · 조회수 91,777회 · 2일 전
 - `@youtube YptT3jcercQ` · https://www.youtube.com/watch?v=YptT3jcercQ
 
 ## [3화 예고] "네 방식은 완전 틀려먹었어" 시작부터 부딪히는 김우빈 VS 서은수💥 #기프트 EP.3
-- 채널 tvN DRAMA · 조회수 86,636회 · 5일 전
+- 채널 tvN DRAMA · 조회수 86,661회 · 5일 전
 - `@youtube JcOREcENM64` · https://www.youtube.com/watch?v=JcOREcENM64
 
 ## 신의 구슬 3회 예고편 - 적장의 이름을 아느냐
-- 채널 JTBC Drama · 조회수 80,216회 · 5일 전
+- 채널 JTBC Drama · 조회수 80,240회 · 5일 전
 - `@youtube XKJ13QRVTNI` · https://www.youtube.com/watch?v=XKJ13QRVTNI
 
 ## [74화 예고] 고은설, 우리 편으로 끌어들이면 어때? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 79,233회 · 4일 전
+- 채널 KBS Drama · 조회수 79,247회 · 4일 전
 - `@youtube _EiqCI8pIc0` · https://www.youtube.com/watch?v=_EiqCI8pIc0
 
 ## [8화 예고] 여기서 널 죽이는 게 어떨까 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 75,090회 · 6일 전
+- 채널 KBS Drama · 조회수 75,092회 · 6일 전
 - `@youtube bEECZSPyE48` · https://www.youtube.com/watch?v=bEECZSPyE48
+
+## [가족관계증명서 96회 예고] ＂네가 그랬니?＂, MBC 261208 방송
+- 채널 MBCdrama · 조회수 67,956회 · 4일 전
+- `@youtube 6x5Cnrol6uw` · https://www.youtube.com/watch?v=6x5Cnrol6uw
+
+## [3화 예고] "살려주세요" 사건을 파헤치던 이제훈에게 도착한 무전! 위기에 빠진 안재홍의 운명은? #두번째시그널
+- 채널 tvN DRAMA · 조회수 63,969회 · 3일 전
+- `@youtube cVRHiL4RQXI` · https://www.youtube.com/watch?v=cVRHiL4RQXI
 
 
 

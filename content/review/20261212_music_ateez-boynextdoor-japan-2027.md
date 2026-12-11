@@ -8,13 +8,15 @@ kind: 해설
 title: 에이티즈·보이넥스트도어, 내년 상반기 일본 무대 잇따라 예고
 source_name: ''
 source_url: ''
-summary: 에이티즈가 2월 10일 일본 싱글 6집 'AIM FOR MORE'를 낸다. 보이넥스트도어는 4월 17~18일 일본 앙코르 공연을 연다. 파이널은 5월 29~30일 인천문학경기장이다.
+summary: 에이티즈가 2월 10일 일본 싱글 6집 'AIM FOR MORE'를 낸다. 보이넥스트도어는 4월 17~18일 일본 앙코르 공연을 연다.
+  파이널은 5월 29~30일 인천문학경기장이다.
 sources:
 - https://www.starnewskorea.com/music/2026/12/11/2026121108490177355
 - https://www.joynews24.com/view/2035588
-status: approved
+status: published
+published_id: c-a658f19f3258da1a05046928afe5380742189cfd
+published_on: '2026-12-12'
 ---
-
 K팝 보이그룹 두 팀이 내년 상반기 일본 활동 계획을 내놓았다.
 에이티즈는 일본 싱글과 투어를, 보이넥스트도어는 월드투어 앙코르 공연을 예고했다.
 
