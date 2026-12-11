@@ -7,7 +7,8 @@ kind: 해설
 title: 노랑풍선, 태국관광청과 '이달의 옐로Pick, 태국' 기획전…지역·동행자별로 나눴다
 source_name: ''
 source_url: ''
-summary: 노랑풍선이 태국관광청과 '이달의 옐로Pick, 태국' 기획전을 열었다. 상품을 지역별·동행자별로 나눠 보여 준다. 방콕·푸켓 위주 일정에 소도시 상품을 더했다.
+summary: 노랑풍선이 태국관광청과 '이달의 옐로Pick, 태국' 기획전을 열었다. 상품을 지역별·동행자별로 나눠 보여 준다. 방콕·푸켓 위주
+  일정에 소도시 상품을 더했다.
 sources:
 - https://weekly.hankooki.com/news/articleView.html?idxno=7198271
 - https://www.discoverynews.kr/news/articleView.html?idxno=1109271
@@ -15,9 +16,10 @@ sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72984
 - https://www.geconomy.co.kr/news/article.html?no=326844
 - https://www.pinpointnews.co.kr/news/articleView.html?idxno=512830
-status: approved
+status: published
+published_id: c-c06381eb8851e46b91e39549972f94764f6330c8
+published_on: '2026-12-11'
 ---
-
 노랑풍선이 태국관광청(TAT)과 함께 태국 기획전을 열었다. 상품을 가는 지역과 함께 가는 사람에 따라 나눠 소개한다.
 
 ## 지역별·동행자별로 나눈 상품

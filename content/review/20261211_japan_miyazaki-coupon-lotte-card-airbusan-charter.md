@@ -4,19 +4,21 @@ channel: travel
 region: japan
 section: news
 kind: 해설
-title: "미야자키 숙박 50% 쿠폰·롯데카드 일본 쿠폰북 11종…에어부산은 미야자키 전세기"
+title: 미야자키 숙박 50% 쿠폰·롯데카드 일본 쿠폰북 11종…에어부산은 미야자키 전세기
 source_name: ''
 source_url: ''
-summary: 라쿠텐트래블이 12월 미야자키 숙박 50% 쿠폰 1,119장을 다시 풀었다. 롯데카드는 일본 쇼핑 가맹점 할인 '일본 여행 쿠폰북' 11종을 내놨다. 에어부산은 내년 2~3월 부산~미야자키 골프 전세기를 6항차 띄운다.
+summary: 라쿠텐트래블이 12월 미야자키 숙박 50% 쿠폰 1,119장을 다시 풀었다. 롯데카드는 일본 쇼핑 가맹점 할인 '일본 여행 쿠폰북'
+  11종을 내놨다. 에어부산은 내년 2~3월 부산~미야자키 골프 전세기를 6항차 띄운다.
 sources:
 - https://www.thetrippick.com/news/articleView.html?idxno=4779
 - https://www.onews.tv/news/articleView.html?idxno=293668
 - https://www.todaymild.com/news/articleView.html?idxno=42226
 - https://www.segye.com/newsView/20261210516263
 - https://www.mk.co.kr/news/society/12230815
-status: approved
+status: published
+published_id: c-bb570ee910007284441f059226c62c8de60b6d2e
+published_on: '2026-12-11'
 ---
-
 연말 일본 여행을 겨냥한 할인이 잇따라 나왔다. 미야자키 숙박 쿠폰과 현지 쇼핑 쿠폰북이다. 봄 골프 시즌을 노린 미야자키 전세기도 나왔다.
 
 ## 미야자키 12월 숙박 반값

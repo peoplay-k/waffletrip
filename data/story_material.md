@@ -12,6 +12,11 @@
 
 ## 사이판
 
+### 이랜드파크 사이판 호텔 3곳, 부산발 전세기 취항 프로모션
+- 매체 1곳 · 뉴스핌
+  - 뉴스핌: [서울=뉴스핌] 김용석 기자 = 이랜드파크의 해외 호텔·리조트 법인 마이크로네시아 리조트(MRI)가 부산~사이판 직항 전세기 취항을 기념해 켄싱턴호텔 사이판, PIC 사이판, 코럴 오션 리조트 사이판에서 프로모션을 연다. 인천까지 이동해야 했던 영
+    https://www.newspim.com/news/view/20261211000084
+
 ### 사이판 행 관광객 급감에 줄폐업 공포 휩싸인 '韓 리조트'
 - 매체 1곳 · 이데일리
   - 이데일리: 지난 10월 한국~괌 노선 이용객은 4만 453명으로 전년 동월 대비 48% 급감했다. 수요가 반토막 났는데도 대한항공 등 결합 항공사들은 기업결합 시정조치에 따라 연간 공급좌석을 2019년의 90% 이상 유지해야 한다.
@@ -153,15 +158,15 @@
   - yonhaptv.co.kr: 
     http://www.yonhaptv.co.kr/news/52684
 
-### 라쿠텐 트래블, 일본 인기 글램핑 숙소 TOP 3 공개
-- 매체 1곳 · 트래블데일리
-  - 트래블데일리: 라쿠텐 트래블(Rakuten Travel)이 실제 투숙객 리뷰 평점을 바탕으로 ‘2026 인기 일본 글램핑 숙소 랭킹’을 발표했다. 이번 랭킹은 2025년 10월 20일부터 2026년 10월 19일까지 약 1년간 라쿠텐 트래블에 등록된 투숙객 리뷰를 분석해 산출됐다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72989
-
 ### 리가 로얄 호텔즈, 일본 나라 신규 호텔 개관
 - 매체 1곳 · 트래블데일리
   - 트래블데일리: 로얄 호텔은 일본 나라현 나라시에 신규 호텔을 개관한다. 이번 계획에 따라 2028년 이후 신규 개관 예정인 호텔은 총 6곳이 된다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72968
+
+### 일본 칼과 다르네…伊미슐랭 레스토랑 주방에 등장한 '한국 대장간' 칼
+- 매체 1곳 · 머니투데이
+  - 머니투데이: 한국 여행 중 전통 대장간에서 칼 47자루를 구매해 화제를 모았던 이탈리아 미슐랭 셰프의 근황이 공개됐다. 한국에서 가져간 칼을 레스토랑 주방에서 사용하는 것은 물론 직접 된장을 담그고 직원들에게 한국식 라면을 대접하는 등 한국에 대한 애정을 드러냈다.
+    https://www.mt.co.kr/entertainment/2026/12/11/2026121106512687321
 
 ## 태국
 
@@ -195,6 +200,13 @@
 - 매체 1곳 · 연합뉴스
   - 연합뉴스: (방콕=연합뉴스) 김동규 기자 = 악어고기를 굽는 상인 옆으로 태국 전통 과자와 디저트를 판매하는 가게들이 이어진다. 곤충 튀김과 열대과일 등 ...
     https://www.yna.co.kr/view/AKR20261210018400004
+
+## 대만
+
+### 허니제이, 남편과 불화설일리가…대만 여행 사진 공개하며 "1+1=LOVE"
+- 매체 1곳 · 조선비즈
+  - 조선비즈: 허니제이, 남편과 불화설일리가대만 여행 사진 공개하며 1+1=LOVE
+    https://biz.chosun.com/entertainment/enter_general/2026/12/11/MRQTOOBWGJSGCODDGI3DQMBVGU/
 
 ## 국내
 
@@ -308,11 +320,11 @@
     https://www.donga.com/news/Physical%20AI/article/all/20261210/135179676/2
 
 ### [게시판] 소방청, 항공·법무 전문인력 면접시험
-- 매체 2곳 · 연합뉴스 · 정책브리핑  ← 여러 곳이 썼다
+- 매체 2곳 · 서울Pn · 연합뉴스  ← 여러 곳이 썼다
   - 연합뉴스: ▲ 소방청은 재난현장 대응역량을 강화하기 위해 10∼11일 '2026년 하반기 소방공무원 항공·법무 분야 및 전문경력관 채용 면접시험'을 실시한. ..
     https://www.yna.co.kr/view/AKR20261210041100530
-  - 정책브리핑: ﻿소방청, 국민안전을 책임질 항공·법무 분야 전문인재 선발- 재난현장 항공 대응역량 강화 및 전문적인 소방행정 구현- 12월 10~11일, 구조화 면접을 통해 직무 전문성과 공 - 정책브리핑 | 브리핑룸 | 보도자료
-    https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793280&pWise=main&pWiseMain=L1
+  - 서울Pn: …
+    https://go.seoul.co.kr/news/prnewsView.php?id=461812
 
 ### 이재환 전 관광공사 부사장, 신간에서 관광 산업 미래 전략 제시
 - 매체 2곳 · CWN뉴스 · 더페어  ← 여러 곳이 썼다
@@ -629,7 +641,7 @@
     https://enews.imbc.com/News/RetrieveNewsInfo/527626
 
 ---
-거리 114건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 116건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -638,65 +650,65 @@
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
 (검색어 34개 · 고른 영상 15개)
 
+## Na Yoon Kwon&KYUNGMIN (TWS) - Expectation｜Beyond the Studio｜LIVE
+- 채널 1theK Live - 원더케이 라이브 · 조회수 231,035회 · 7일 전
+- `@youtube sjtcd5u2prg` · https://www.youtube.com/watch?v=sjtcd5u2prg
+
 ## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 224,121회 · 4일 전
+- 채널 KBS Drama · 조회수 224,276회 · 4일 전
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
 
 ## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 223,756회 · 5일 전
+- 채널 KBS Drama · 조회수 223,976회 · 5일 전
 - `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
 
 ## [12월 15일 예고] 공명×한효주×유재석×유연석, 네 사람의 케미가 돋보이는 미션 정복기⭐
-- 채널 SBS Entertainment · 조회수 200,279회 · 2일 전
+- 채널 SBS Entertainment · 조회수 201,120회 · 2일 전
 - `@youtube M6Zz5WpiD54` · https://www.youtube.com/watch?v=M6Zz5WpiD54
 
 ## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 153,703회 · 4일 전
+- 채널 KBS Drama · 조회수 153,836회 · 4일 전
 - `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
 
 ## [73화 예고] 정말 고은설이 속아 줄까? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 118,432회 · 6일 전
+- 채널 KBS Drama · 조회수 118,420회 · 6일 전
 - `@youtube NS6bRdbI_Do` · https://www.youtube.com/watch?v=NS6bRdbI_Do
 
 ## [Live Clip] Junggigo(정기고) _ Misty
-- 채널 1theK (원더케이) · 조회수 109,976회 · 2일 전
+- 채널 1theK (원더케이) · 조회수 110,425회 · 2일 전
 - `@youtube NlFaL6ChrN8` · https://www.youtube.com/watch?v=NlFaL6ChrN8
 
 ## 단순 피부병인 줄 알았는데 망막이 분리됐다. 30대에 벌써 눈 수술 3번이나 하게 된 이유｜4명 중 3명이 여성이라는 자가면역질환의 공포｜다큐프라임｜#골라듄다큐
-- 채널 EBSDocumentary (EBS 다큐) · 조회수 100,458회 · 0일 전
+- 채널 EBSDocumentary (EBS 다큐) · 조회수 102,343회 · 1일 전
 - `@youtube 3_shjdW8msU` · https://www.youtube.com/watch?v=3_shjdW8msU
 
+## MJ (ASTRO) - A Whale in Grey｜Beyond the Studio｜LIVE
+- 채널 1theK Live - 원더케이 라이브 · 조회수 97,933회 · 3일 전
+- `@youtube T1OtZkK-wfg` · https://www.youtube.com/watch?v=T1OtZkK-wfg
+
 ## [MV] Nam Gyu ri(남규리) _ First Snow Blues(첫눈이 뭐길래)
-- 채널 1theK (원더케이) · 조회수 96,510회 · 1일 전
+- 채널 1theK (원더케이) · 조회수 97,299회 · 1일 전
 - `@youtube bIAnW7s7Q94` · https://www.youtube.com/watch?v=bIAnW7s7Q94
 
 ## [대본리딩] 시작부터 파격적으로 재밌는 휴먼 성장 스토리✨ ＜금지된 여자＞ 1월 18일 첫 방송! [금지된 여자] | KBS 방송
-- 채널 KBS Drama · 조회수 93,190회 · 3일 전
+- 채널 KBS Drama · 조회수 93,341회 · 3일 전
 - `@youtube abJM3H3C4KE` · https://www.youtube.com/watch?v=abJM3H3C4KE
 
 ## [76화 예고] 저한테 맞는 자리를 가져야겠어요 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 89,185회 · 1일 전
+- 채널 KBS Drama · 조회수 89,246회 · 1일 전
 - `@youtube YptT3jcercQ` · https://www.youtube.com/watch?v=YptT3jcercQ
 
-## [라이어 12회 예고] ＂민준호의 계획이라고요＂, MBC 261205 방송
-- 채널 MBCdrama · 조회수 79,418회 · 6일 전
-- `@youtube cVCzZ_8fK7c` · https://www.youtube.com/watch?v=cVCzZ_8fK7c
-
 ## [74화 예고] 고은설, 우리 편으로 끌어들이면 어때? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 77,091회 · 3일 전
+- 채널 KBS Drama · 조회수 77,101회 · 3일 전
 - `@youtube _EiqCI8pIc0` · https://www.youtube.com/watch?v=_EiqCI8pIc0
 
 ## [4화 예고] 1995년, 살인사건 범인으로 몰린 안재홍과 진실을 쫓기 시작한 김혜수x이제훈💥 #두번째시그널
-- 채널 tvN DRAMA · 조회수 76,096회 · 2일 전
+- 채널 tvN DRAMA · 조회수 76,225회 · 2일 전
 - `@youtube zKdQcdRLiFY` · https://www.youtube.com/watch?v=zKdQcdRLiFY
 
 ## [MV] CHUU(츄) _ Christmas Tree
-- 채널 1theK (원더케이) · 조회수 74,899회 · 2일 전
+- 채널 1theK (원더케이) · 조회수 75,163회 · 2일 전
 - `@youtube piM25o0qx74` · https://www.youtube.com/watch?v=piM25o0qx74
-
-## [8화 예고] 여기서 널 죽이는 게 어떨까 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 74,385회 · 5일 전
-- `@youtube bEECZSPyE48` · https://www.youtube.com/watch?v=bEECZSPyE48
 
 
 
@@ -800,6 +812,20 @@ EBS <취미는 과학> ‘진통제, 많이 먹어도 되나?’
 [세상에 나쁜 개는 없다] 두 집 살림 엄마의 개집살이 (12월 12일 밤 10시, EBS1)다음글
 [AI 드라마 - 부활수업] '오스카 와일드 편' (12월 13일 밤 11시, EBS1)
 목록
+
+## MBC 인생도 각본이 필요해 — 12/12 08:10 방송
+- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37039
+- 보도자료 제목: [인생도 각본이 필요해] 시청자의 마음을 울린 궁중 로맨스 <옷소매 붉은 끝동>, 정조를 끝까지 괴롭힌 병증의 정체는?
+
+* 방송 : 12월 12일(토) 오전 8시 10분
+MBC <인생도 각본이 필요해>(진행: 송일국, 박지민)가 여섯 번째 이야기로 명작 사극 <옷소매 붉은 끝동>을 만나, 무너진 면역력과 지친 몸을 되살리는 방법을 알아본다.
+<인생도 각본이 필요해>는 시청자의 기억에 남은 MBC 명작 드라마를 통해 건강 이슈를 풀어내는 건강 교양 프로그램이다. 2021년 방영된 <옷소매 붉은 끝동>은 세손 이산(이준호)과 궁녀 성덕임(이세영)의 궁중 로맨스를 그렸다. 첫 회 5.7%였던 시청률이 최종회 17.4%까지 세 배 넘게 오르며 큰 사랑을 받았다.
+드라마는 두 사람이 다시 손을 맞잡으며 끝났지만, 실제 정조의 마지막은 훨씬 쓸쓸했다. 이번 방송은 드라마가 다 보여주지 못한 정조의 마지막을 따라간다.
+정조는 해 뜨기 전에 일어나 밤늦도록 정사를 돌본 조선 최고의 워커홀릭이었다. 통증과 고열에 시달리면서도 지방 수령들의 근무 평가서를 당장 살피겠다며 신하를 곁에 대기시켰을 정도다. 『정조실록』에는 그가 잠깐 눈을 붙인 사이 종기의 피고름이 속적삼을 적시고 이부자리까지 번졌다는 기록이 남아 있다. 의원들은 수은을 태운 연기를 쐬는 연훈방까지 썼지만 끝내 왕을 살리지 못했다.
+사극 전문 배우 송일국이 왕의 목소리로 이 기록을 읽어 내려가자, 정조의 안타까운 마지막이 더욱 생생하게 전해졌다는 후문이다.
+가장 좋은 음식을 먹고 최고의 의원을 곁에 둔 왕은 왜 종기 하나를 이겨내지 못했을까. 방송은 그 답을 따라가며 종기가 자주 나거나 잘 낫지 않을 때 살펴봐야 할 몸의 신호를 짚는다.
+쉴 틈 없이 일하던 정조의 모습은 만성피로와 수면 부족에 시달리는 현대인과도 닮아 있다. 가정의학과 김시완 전문의와 내과 안건태 전문의는 방전된 몸을 다시 깨울 열쇠로 마그네슘을 꼽는다. 지친 몸에 마그네슘이 왜 필요한지는 방송에서 공개된다.
+MBC <인생도 각본이 필요해> 시즌2 6회는 12월 12일 토요일 오전 8시 10분에 방송된다.
 
 ## EBS 나눔 0700 — 12/12 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005716636

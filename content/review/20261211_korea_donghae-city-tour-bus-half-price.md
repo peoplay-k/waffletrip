@@ -7,7 +7,8 @@ kind: 해설
 title: 동해문화관광재단, 시티투어버스 12~20일 반값…올해 이용객 6223명
 source_name: ''
 source_url: ''
-summary: 동해시티투어버스 요금이 12일부터 20일까지 절반이 된다. 할인은 이 기간 주말 운행분에 적용된다. 올해 들어 11월 말까지 6223명이 이 버스를 탔다.
+summary: 동해시티투어버스 요금이 12일부터 20일까지 절반이 된다. 할인은 이 기간 주말 운행분에 적용된다. 올해 들어 11월 말까지 6223명이
+  이 버스를 탔다.
 sources:
 - https://www.yna.co.kr/view/AKR20261210068500062
 - https://www.newspim.com/news/view/20261210000769
@@ -15,9 +16,10 @@ sources:
 - https://www.news1.kr/local/kangwon/6378284
 - https://mapp.nocutnews.co.kr/news/6617804
 - https://www.newspim.com/news/view/20261208000698
-status: approved
+status: published
+published_id: c-7694f620de719500314720dd582acec75667e150
+published_on: '2026-12-11'
 ---
-
 강원 동해시의 시티투어버스가 연말 반값 행사를 연다. 겨울철 관광객을 붙잡으려는 행사다. 시의회는 한섬 관광지 지정 등 내년 관광 예산을 들여다봤다.
 
 ## 12~20일 주말 운행분 반값

@@ -7,7 +7,8 @@ kind: 해설
 title: 제주도, 도심항공교통 연합체 새로 꾸린다…'하늘 관광택시' 2029년 12월 상용화 목표
 source_name: ''
 source_url: ''
-summary: 제주도가 도심항공교통(UAM) 민관 연합체를 다시 꾸린다. 버티포트·교통관리·기체 운용 세 분야로 나눠 내년 1월이 목표다. 관광용 '하늘 관광택시' 상용화 시점은 2029년 12월로 잡았다.
+summary: 제주도가 도심항공교통(UAM) 민관 연합체를 다시 꾸린다. 버티포트·교통관리·기체 운용 세 분야로 나눠 내년 1월이 목표다. 관광용
+  '하늘 관광택시' 상용화 시점은 2029년 12월로 잡았다.
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=509104
 - https://www.newsis.com/view/NISX20261209_0003901474
@@ -15,9 +16,10 @@ sources:
 - https://www.news1.kr/local/jeju/6382539
 - https://marketin.edaily.co.kr/News/ReadE?newsId=02020486645676224
 - https://www.jejusori.net/news/articleView.html?idxno=508462
-status: approved
+status: published
+published_id: c-c02d2cd738ad3988fb5c042e0c1814da15b1b991
+published_on: '2026-12-11'
 ---
-
 제주도가 관광형 도심항공교통(UAM) 사업의 판을 다시 짠다. 민간과 함께할 연합체를 새로 꾸리고 시범운용 계획도 공고했다.
 
 ## 연합체를 세 분야로

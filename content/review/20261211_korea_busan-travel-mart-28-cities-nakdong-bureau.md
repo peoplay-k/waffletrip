@@ -7,7 +7,8 @@ kind: 해설
 title: 부산 국제 트래블마트 역대 최대…해외 28개 도시와 판로, 낙동강 전담 조직도 신설
 source_name: ''
 source_url: ''
-summary: 부산시와 부산관광공사가 제6회 부산 국제 트래블마트를 역대 최대 규모로 마쳤다. 해외 19개국 28개 도시와 협력망을 만들었다. 부산시는 서부산 관광을 맡을 '낙동강미래전략국'도 신설한다.
+summary: 부산시와 부산관광공사가 제6회 부산 국제 트래블마트를 역대 최대 규모로 마쳤다. 해외 19개국 28개 도시와 협력망을 만들었다. 부산시는
+  서부산 관광을 맡을 '낙동강미래전략국'도 신설한다.
 sources:
 - https://www.busan.com/view/busan/view.php?code=2026120914440179749
 - https://www.wbcb.co.kr/news/articleView.html?idxno=108346
@@ -17,9 +18,10 @@ sources:
 - https://www.newscj.com/news/articleView.html?idxno=3455893
 - https://www.asiae.co.kr/article/2026120913353153975
 - https://www.munhwa.com/article/11637342
-status: approved
+status: published
+published_id: c-4af43a8d5ccba245a41ce021f8d772283037eb43
+published_on: '2026-12-11'
 ---
-
 부산이 해외 관광업계와의 협력망을 넓히고 서부산 관광 키우기에 나섰다. 국제 트래블마트 성과를 발표했고, 낙동강 전담 조직도 만든다.
 
 ## 19개국 28개 도시와 협력망
