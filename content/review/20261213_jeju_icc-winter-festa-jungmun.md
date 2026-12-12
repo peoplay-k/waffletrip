@@ -7,14 +7,16 @@ kind: 해설
 title: 제주국제컨벤션센터, 13일까지 'ICC JEJU 윈터페스타'…책·선물전·공연
 source_name: ''
 source_url: ''
-summary: 제주국제컨벤션센터가 12~13일 'ICC JEJU 윈터페스타'를 연다. 크리스마스 선물전과 '제주 북케이션 위크' 등 세 갈래다. 독립서점·출판사·호텔이 함께 꾸몄다.
+summary: 제주국제컨벤션센터가 12~13일 'ICC JEJU 윈터페스타'를 연다. 크리스마스 선물전과 '제주 북케이션 위크' 등 세 갈래다.
+  독립서점·출판사·호텔이 함께 꾸몄다.
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=509194
 - https://www.seoul.co.kr/news/society/2026/12/11/20261211500179
 - https://www.fnnews.com/news/202612110851311837
-status: approved
+status: published
+published_id: c-2ed47099e5f8531614ffcb31bc4138377b28481f
+published_on: '2026-12-13'
 ---
-
 제주국제컨벤션센터(ICC JEJU)가 12일부터 13일까지 'ICC JEJU 윈터페스타'를 연다. 장소는 중문관광단지 안 ICC JEJU 2센터다.
 
 연말을 맞아 도민과 관광객이 함께 즐기도록 마련한 행사다. 이틀 동안 공연과 체험, 북토크, 강연이 이어진다.

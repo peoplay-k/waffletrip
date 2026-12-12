@@ -7,15 +7,17 @@ kind: 해설
 title: 켄싱턴호텔 사이판 24일 다시 문 연다…필리핀항공 마닐라~사이판은 연말까지 결항
 source_name: ''
 source_url: ''
-summary: 켄싱턴호텔 사이판이 넉 달 가까운 휴업을 끝내고 24일 재개장한다. 이랜드파크는 PIC 사이판 워터파크를 묶은 겨울 숙박 상품을 내놨다. 필리핀항공은 마닐라~사이판 노선을 10~31일 모두 결항한다.
+summary: 켄싱턴호텔 사이판이 넉 달 가까운 휴업을 끝내고 24일 재개장한다. 이랜드파크는 PIC 사이판 워터파크를 묶은 겨울 숙박 상품을 내놨다.
+  필리핀항공은 마닐라~사이판 노선을 10~31일 모두 결항한다.
 sources:
 - https://marianaspress.com/news/article/kensingtons-christmas-eve-reopening-a-boost-to-cnmi-tourism
 - https://www.ddaily.co.kr/page/view/2026121110215057947
 - https://www.manilatimes.net/2026/12/10/news/pal-cancels-manila-saipan-flights-until-year-end/2487705
 - https://www.guampdn.com/news/pal-cancels-saipan-flights-through-dec-31-offers-guam-rerouting/article_a003cb79-fc45-49a9-a8e4-0351b80e32a6.html
-status: approved
+status: published
+published_id: c-e358868ce1d1cf087a1f10a154ba43ecf7b3b6cb
+published_on: '2026-12-13'
 ---
-
 켄싱턴호텔 사이판이 크리스마스이브인 24일 손님과 직원을 다시 맞는다. 넉 달 가까이 문을 닫았다가 영업을 재개한다.
 
 북마리아나제도 관광업계가 어려움을 겪는 가운데 나온 재개장이다. 현지에서는 이번 재개장이 침체한 관광에 힘이 될 것으로 본다.

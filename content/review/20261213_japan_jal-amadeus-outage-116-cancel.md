@@ -7,7 +7,8 @@ kind: 해설
 title: 아마데우스 시스템 장애로 일본항공 국내선 116편 결항…대한항공·아시아나도 차질
 source_name: ''
 source_url: ''
-summary: 9일 아마데우스 시스템 장애로 일본항공 국내선 116편이 취소됐다. 같은 시스템을 쓰는 대한항공·아시아나항공도 예약·발권에 차질을 빚었다. 아마데우스는 오류를 고쳤고 사이버 공격은 아니라고 밝혔다.
+summary: 9일 아마데우스 시스템 장애로 일본항공 국내선 116편이 취소됐다. 같은 시스템을 쓰는 대한항공·아시아나항공도 예약·발권에 차질을
+  빚었다. 아마데우스는 오류를 고쳤고 사이버 공격은 아니라고 밝혔다.
 sources:
 - https://www.newsyonhap.com/news/145116
 - https://www.vietnam.vn/ko/su-co-he-thong-khien-116-chuyen-bay-tai-nhat-ban-bi-huy
@@ -16,9 +17,10 @@ sources:
 - https://www.gokorea.kr/news/articleView.html?idxno=888758
 - https://imnews.imbc.com/news/2026/econo/article/6872167_36932.html
 - https://www.ebn.co.kr/news/articleView.html?idxno=1734307
-status: approved
+status: published
+published_id: c-55e2f04edd513936954a986fa2727ad47dd4ecac
+published_on: '2026-12-13'
 ---
-
 9일 낮 일본 각지 공항에서 탑승권을 읽는 전산 장치에 이상이 생겼다. 일본항공(JAL)에서만 국내선 116편이 취소됐다.
 
 이날 오후 4시 30분까지 일본항공 승객 1만4천 명 이상의 일정이 영향을 받았다.

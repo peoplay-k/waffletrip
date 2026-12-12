@@ -7,7 +7,8 @@ kind: 해설
 title: 평창 기차여행하면 운임 50% 돌려준다…'지역사랑 철도여행' 평창으로 확대
 source_name: ''
 source_url: ''
-summary: 평창군과 코레일이 '평창군 지역사랑 철도여행' 상품을 본격 운영한다. 열차로 평창을 여행하면 운임 50%를 할인쿠폰으로 돌려준다. 인구감소지역 철도관광을 키우려는 사업이다.
+summary: 평창군과 코레일이 '평창군 지역사랑 철도여행' 상품을 본격 운영한다. 열차로 평창을 여행하면 운임 50%를 할인쿠폰으로 돌려준다.
+  인구감소지역 철도관광을 키우려는 사업이다.
 sources:
 - https://www.asiatoday.co.kr/kn/view.php?key=20261211010004761
 - https://www.yna.co.kr/view/AKR20261211051300062
@@ -15,9 +16,10 @@ sources:
 - https://www.reporternside.com/news/articleView.html?idxno=440077
 - https://biz.heraldcorp.com/article/10962898
 - https://www.gukjenews.com/news/articleView.html?idxno=3772830
-status: approved
+status: published
+published_id: c-3e603b495358f36b99e592ffd10f14e47273912a
+published_on: '2026-12-13'
 ---
-
 강원 평창군은 한국철도공사(코레일)와 함께 '평창군 지역사랑 철도여행' 상품을 본격 운영한다고 11일 밝혔다. KTX 등 열차를 타고 평창을 여행하면 운임의 50%를 돌려주는 상품이다.
 
 돌려받는 방식은 할인쿠폰이다. 철도와 지역 관광자원을 묶어 관광객을 늘리려는 취지다.

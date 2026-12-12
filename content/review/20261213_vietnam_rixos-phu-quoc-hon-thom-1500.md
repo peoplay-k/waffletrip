@@ -7,7 +7,8 @@ kind: 해설
 title: 썬그룹, 푸꾸옥 혼텀섬에 '릭소스 푸꾸옥' 1단계 개장…객실 약 1500개
 source_name: ''
 source_url: ''
-summary: 썬그룹이 푸꾸옥 혼텀섬에 '릭소스 푸꾸옥 베트남' 1단계를 열었다. 객실 약 1,500개의 올인클루시브 리조트다. 2027년 APEC을 앞둔 푸꾸옥의 숙소·항공 확충이 이어진다.
+summary: 썬그룹이 푸꾸옥 혼텀섬에 '릭소스 푸꾸옥 베트남' 1단계를 열었다. 객실 약 1,500개의 올인클루시브 리조트다. 2027년 APEC을
+  앞둔 푸꾸옥의 숙소·항공 확충이 이어진다.
 sources:
 - https://e.vnexpress.net/news/travel/sun-group-opens-rixos-phu-quoc-vietnam-bringing-luxury-all-inclusive-model-to-southeast-asia-5154799.html
 - https://www.vietnam.vn/ko/khach-san-phu-quoc-tang-toc-truoc-them-apec-2027
@@ -15,9 +16,10 @@ sources:
 - https://www.vietnam.vn/ko/sun-phuquoc-airways-se-mo-62-duong-bay-quoc-te-trong-nam-2027
 - https://www.vietnam.vn/ko/phu-quoc-tang-toc-thi-cong-dai-du-an-phuong-hoang-lua-sai-canh
 - https://www.vietnam.vn/ko/day-nhanh-tien-do-thi-cong-duong-sat-o-phu-quoc-yeu-cau-khat-khe-toi-tung-milimet
-status: approved
+status: published
+published_id: c-d39a27f11955b29fdf8edd591a92bbe19afe79c1
+published_on: '2026-12-13'
 ---
-
 베트남 썬그룹이 푸꾸옥 혼텀섬에 '릭소스 푸꾸옥 베트남' 1단계를 개장했다. 객실은 약 1,500개다.
 
 썬그룹은 릭소스 브랜드의 럭셔리 올인클루시브 리조트 모델을 동남아시아에 처음 들여왔다.

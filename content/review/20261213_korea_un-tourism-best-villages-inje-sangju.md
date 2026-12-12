@@ -7,16 +7,18 @@ kind: 해설
 title: 인제 하추리·상주 함창명주마을, 유엔관광기구 '최우수 관광 마을' 선정
 source_name: ''
 source_url: ''
-summary: 인제 하추리산촌마을과 상주 함창명주마을이 유엔관광기구 '최우수 관광 마을'에 뽑혔다. 산촌 먹거리·농사 문화와 명주 짜기 체험이 인정받았다. 올해 선정 마을은 전 세계 49곳이다.
+summary: 인제 하추리산촌마을과 상주 함창명주마을이 유엔관광기구 '최우수 관광 마을'에 뽑혔다. 산촌 먹거리·농사 문화와 명주 짜기 체험이 인정받았다.
+  올해 선정 마을은 전 세계 49곳이다.
 sources:
 - https://www.yna.co.kr/view/AKR20261211027300030
 - https://www.fnnews.com/news/202612110316339828
 - https://www.newsis.com/view/NISX20261211_0003905265
 - https://www.nc.press/news/articleView.html?idxno=633125
 - https://e.vnexpress.net/news/travel/places/vietnam-absent-as-asian-neighbors-dominate-world-s-best-tourism-villages-in-2026-5155279.html
-status: approved
+status: published
+published_id: c-95416088e594b43ce30f5d2a667e3d0a46f697c6
+published_on: '2026-12-13'
 ---
-
 문화체육관광부는 강원 인제 하추리산촌마을과 경북 상주 함창명주마을이 유엔관광기구(UN Tourism)의 '2026년 최우수 관광 마을'로 선정됐다고 밝혔다. 상주시도 11일 같은 소식을 알렸다.
 
 선정 결과는 아르헨티나 부에노스아이레스에서 열린 시상식에서 발표됐다. 현지시간 10일이다.

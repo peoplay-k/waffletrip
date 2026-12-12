@@ -582,13 +582,21 @@
     },
     {
       "date": "2026-12-13",
-      "collected": 4015,
-      "published": 150,
-      "ours": 10,
+      "collected": 3724,
+      "published": 191,
+      "ours": 16,
       "failed_sources": [
+        "gn_ent_stage_musical",
+        "gn_ent_top",
+        "gn_guam_en",
+        "gn_newsis",
+        "gn_segye",
+        "gn_tokyo",
+        "guam_pdn",
         "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
+        "kr_ppss",
         "kr_travelpress",
         "thailand_bangkokpost_travel"
       ]
