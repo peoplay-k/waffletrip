@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS2 '사랑이 온다' 39회, 선을 긋는 한결과 그 이유를 쫓는 무진"
+title: KBS2 '사랑이 온다' 39회, 선을 긋는 한결과 그 이유를 쫓는 무진
 source_name: ''
 source_url: ''
-summary: "KBS2 주말드라마 '사랑이 온다'가 13일 밤 8시 39회를 방송한다. 재회한 한결이 규림에게 선을 긋는다. 무진은 그 이유를 알아보려 한결을 찾아간다."
+summary: KBS2 주말드라마 '사랑이 온다'가 13일 밤 8시 39회를 방송한다. 재회한 한결이 규림에게 선을 긋는다. 무진은 그 이유를 알아보려
+  한결을 찾아간다.
 sources:
 - https://program.kbs.co.kr/2tv/drama/loveonthemenu
-status: approved
+status: published
+published_id: c-74111de8ccf4810fe97aa0b602ad427707feeb3d
+published_on: '2026-12-13'
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 사랑이 온다 | 회차 · 39회

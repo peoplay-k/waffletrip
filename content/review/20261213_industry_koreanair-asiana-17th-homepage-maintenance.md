@@ -4,14 +4,16 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "대한항공, 아시아나항공과 통합 시스템 가동하는 17일 홈페이지 점검…체크인은 가능"
+title: 대한항공, 아시아나항공과 통합 시스템 가동하는 17일 홈페이지 점검…체크인은 가능
 source_name: ''
 source_url: ''
-summary: "대한항공이 아시아나항공과의 통합 시스템을 가동하는 17일 홈페이지 점검에 들어간다. 이날 일부 항공권 환불과 마일리지 예매는 받지 않는다. 예약 조회와 체크인은 점검 중에도 쓸 수 있다."
+summary: 대한항공이 아시아나항공과의 통합 시스템을 가동하는 17일 홈페이지 점검에 들어간다. 이날 일부 항공권 환불과 마일리지 예매는 받지
+  않는다. 예약 조회와 체크인은 점검 중에도 쓸 수 있다.
 sources:
 - http://www.jemin.com/news/articleView.html?idxno=851470
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500871
-status: approved
+status: duplicate
+duplicate_of: 20261210_industry_integrated-koreanair-dec17-launch.md
 ---
 대한항공이 17일 홈페이지 점검에 들어간다.
 아시아나항공과의 통합 시스템을 가동하는 날이다.

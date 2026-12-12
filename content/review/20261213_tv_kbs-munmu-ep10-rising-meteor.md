@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS2 대하드라마 '문무' 10회 '떠오르는 유성'…법민의 계략, 갈라진 신라군"
+title: KBS2 대하드라마 '문무' 10회 '떠오르는 유성'…법민의 계략, 갈라진 신라군
 source_name: ''
 source_url: ''
-summary: "KBS2 대하드라마 '문무'가 13일 밤 9시 20분 10회 '떠오르는 유성'을 방송한다. 법민이 계략으로 비담의 반란군을 흔든다. 갈라진 신라군이 맞서는 순간 밤하늘에 유성이 뜬다."
+summary: KBS2 대하드라마 '문무'가 13일 밤 9시 20분 10회 '떠오르는 유성'을 방송한다. 법민이 계략으로 비담의 반란군을 흔든다.
+  갈라진 신라군이 맞서는 순간 밤하늘에 유성이 뜬다.
 sources:
 - https://program.kbs.co.kr/2tv/drama/munmu
-status: approved
+status: published
+published_id: c-e6c70f69b89a63b17fa503303b3f89f44810e75d
+published_on: '2026-12-13'
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 문무 | 회차 · 10회

@@ -21,30 +21,30 @@
 
 ## 베트남
 
+### 나트랑은 바다와 섬을 위한 자선 달리기 행사 기간 동안 눈부시게 빛납니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: VHO - 2026 나트랑 나이트 런 산네스트(Sanest, Sanvinest - BKH)에는 5,200명이 넘는 국내외 선수들이 참가하여 아름다운 해안 코스를 경험했습니다. 이번 대회는 해안 도시의 아름다움을 홍보하고 야간 관광을 발전시키며 "바다와 섬에 대한 사랑"이라는 메시지를 전
+    https://www.vietnam.vn/ko/nha-trang-ruc-sang-trong-dem-hoi-chay-bo-vi-bien-dao
+
+### 호치민시는 동탑성에서 스포츠 관광과 결합된 MICE 관광 프로그램 개발을 적극적으로 추진하고 있습니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: (동탑 관광청) 12월 12일 저녁, 동탑성 다오탄동 미토 마리나에서 호치민시 관광협회는 동탑성 관광협회와 공동으로 "스포츠 교류 - 비즈니스 네트워킹 - 관광 개발"을 주제로 "메콩 픽 & 비즈 플러스" 갈라 나이트를 개최했습니다.
+    https://www.vietnam.vn/ko/tp-ho-chi-minh-day-manh-lien-ket-phat-trien-cac-chuong-trinh-du-lich-mice-ket-hop-voi-du-lich-the-thao-tai-dong-thap
+
+### 해안 도시 나트랑의 중심부에 펼쳐진 꽝찌성의 생동감 넘치는 문화적 색채.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 꽝찌성의 문화와 관광을 칸화성에서 홍보하고 소개하는 프로그램의 일환으로, 꽝찌성은 12월 11일부터 15일까지 4월 2일 광장(냐짱 동)에 꽝찌성의 문화, 관광, 음식, 특산품을 홍보하는 공간을 마련했습니다.
+    https://www.vietnam.vn/ko/sac-mau-van-hoa-quang-tri-giua-long-pho-bien-nha-trang
+
+### 푸꾸옥 호텔 업계, 2027년 APEC 개최를 앞두고 성장세 가속화.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 약 1,500개의 객실을 갖춘 릭소스 리조트가 푸꾸옥에 1단계 개장을 마쳤습니다. 이는 푸꾸옥이 2027년 APEC 회의를 위한 숙박 시설 마련 준비를 가속화하는 가운데 나온 조치입니다.
+    https://www.vietnam.vn/ko/khach-san-phu-quoc-tang-toc-truoc-them-apec-2027
+
 ### 베트남과 한국 간 관광 교류가 수교 35주년을 향해 더욱 활발해지고 있다.
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: 2027년은 베트남과 한국이 수교 35주년을 맞이하는 해입니다. 이 뜻깊은 기념일을 앞두고 양국 관광업계는 홍보 활동, 비즈니스 네트워킹, 상호 관광 상품 개발에 박차를 가하며 인적 교류와 양국 협력을 더욱 활성화할 전망입니다.
     https://www.vietnam.vn/ko/du-lich-viet-nam-han-quoc-tang-toc-ket-noi-huong-toi-dau-moc-35-nam-quan-he-ngoai-giao
-
-### 12월 말부터 하이퐁에서 하노이로 가는 버스 노선 4개의 종착역이 변경됩니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 2026년 12월 31일 이전에 하이퐁에서 하노이로 가는 4개 버스 노선이 기존의 지압밧 및 느억응암 버스 정류장에서 옌소 버스 정류장으로 승하차 장소를 변경합니다.
-    https://www.vietnam.vn/ko/4-tuyen-xe-khach-hai-phong-di-ha-noi-doi-ben-den-tu-cuoi-thang-12
-
-### 호치민시에서 빈까지 설 연휴 항공권 가격이 3천만~4천만 VND에 달해 세 가족이 가기에는 "너무 부담스럽다"고 합니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 2027년 설 연휴 기간 동안 호치민시에서 베트남 중부 및 북부 지역으로 가는 일부 노선의 항공권 가격이 편도 500만 VND를 넘어섰습니다. 저렴한 항공권은 일찍 매진되었지만, 많은 승객들이 공식 연휴 일정을 기다리면서 항공편 선택의 폭이 좁아지고 일반석 티켓 구매도 어려워졌습니다.
-    https://www.vietnam.vn/ko/ve-may-bay-tet-tu-tphcm-ve-vinh-ton-30-40-trieu-nha-3-nguoi-qua-ap-luc
-
-### 베트남은 한국 관광객들이 동남아시아에서 가장 많이 찾는 시장 중 하나입니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: (Chinhphu.vn) - 2026년에도 한국인 관광객의 베트남 방문은 긍정적인 성장세를 이어갈 것으로 전망된다. 2026년 10월 말 기준, 한국은 51만 2천 명 이상의 베트남 관광객을 맞이했으며, 이는 전년 동기 대비 10.2% 증가한 수치다.
-    https://www.vietnam.vn/ko/viet-nam-la-mot-trong-nhung-thi-truong-nguon-hang-dau-cua-du-lich-han-quoc-tai-dong-nam-a
-
-### 다낭시는 해안 관광 도로에서 오후 10시 이후 쓰레기 수거를 시행합니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 다낭시는 12월 12일부터 다낭 해변 관광지에서 오후 10시 이후 쓰레기 수거 및 운반을 시행할 예정이다.
-    https://www.vietnam.vn/ko/da-nang-trien-khai-thu-gom-rac-sau-22-gio-tai-cac-tuyen-duong-du-lich-bien
 
 ## 코타키나발루
 
@@ -140,17 +140,27 @@
   - 시선뉴스: 글로벌 럭셔리 여행 네트워크 버츄오소의 ‘2027 럭스 리포트’에 따르면, 다세대 가족여행과 일반 가족여행이 2027년 주요 여행 트렌드 1위와 2위를 차지했다. 가족여행은 구성원마다 연령대와 체력, 휴양 방식이 다른 만큼 숙소의 서비스와 객실 구조, 부대시설 등을 종합적으로 고려해야
     https://www.sisunnews.co.kr/news/articleView.html?idxno=251350
 
+### 새로운 관광 접근 방식을 통해 태국 문화를 보존합니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: GD&TĐ - 루 티 토안 씨는 6년간 간호사로 일하며 안정적인 수입을 얻었음에도 불구하고 고향인 디엔비엔으로 돌아와 사업을 시작하기로 결심했습니다.
+    https://www.vietnam.vn/ko/giu-lua-van-hoa-thai-bang-tu-duy-lam-du-lich-moi
+
 ### 방콕엔 한강라면, 서울엔 빛 축제… 손잡은 두 도시의 밤
 - 매체 1곳 · 파이낸셜뉴스
   - 파이낸셜뉴스: 지난 9일(현지시간) 태국 방콕 도심에 위치한 룸피니공원. 서울 한강공원에서 볼 법한 피크닉 풍경이 눈앞에 펼쳐졌다.
     https://www.fnnews.com/news/202612101814291602
 
-### Tomorrowland boosts Pattaya hotel occupancy to 90%, with 6 billion baht in economic impact forecast
-- 매체 2곳 · Khaosod English · The Thaiger  ← 여러 곳이 썼다
-  - Khaosod English: Festivalgoers filled roads around Wisdom Valley on opening day, as Thai and international fans arrived for the first full-scale Tomorrowland festival in Asia.
-    https://www.khaosodenglish.com/featured/2026/12/11/tomorrowland-boosts-pattaya-hotel-occupancy-to-90-with-6-billion-baht-in-economic-impact-forecast/
-  - The Thaiger: Central Pattaya hotels are 90% full during Tomorrowland Thailand, and the Chon Buri Tourism Federation expects the festival to generate about 6 billion baht.
-    https://thethaiger.com/news/pattaya/tomorrowland-pattaya-hotel-occupancy-90-percent
+### “서울과 방콕은 20년지기 친구”… 오세훈, 짜오프라야 빛 축제와 야오와랏 미식거리 방문
+- 매체 1곳 · 매일경제
+  - 매일경제: 8일 방콕시장과 야오와랏 미식거리 방문 서울의밤 팝업행사·감사의정원 석재 기증식 개최
+    https://www.mk.co.kr/news/politics/12230769
+
+### HSIA authorities offload Salman Muqtadir from Bangkok-bound flight
+- 매체 2곳 · Daily Sun · The Business Standard  ← 여러 곳이 썼다
+  - Daily Sun: 
+    https://www.daily-sun.com/bangladesh/914450/hsia-authorities-offload-salman-muqtadir-from-bangkok-bound-flight
+  - The Business Standard: Popular Bangladeshi youtuber and actor Salman Muqtadir was offloaded by immigration authorities at Hazrat Shahjalal International Airport in Dhaka while prepari
+    https://www.tbsnews.net/videos/tbs-today/salman-muktadir-offloaded-bangkok-bound-flight-1631246
 
 ## 국내
 
@@ -168,22 +178,36 @@
   - 뉴스타운: 부산관광공사(사장 이정실)는 11일 웨스틴조선 서울 그랜드볼룸에서 열린 ‘2026 TV조선 경영대상’에서 일자리창출경영 부문 워라밸 분야 고용노동부 장관상을 수상했다고 밝혔다. 이번 수상은 일과 생활의 균형을 위한 제도적 지원과 조직문화 개선 노력을 인정받은 결과다.
     https://www.newstown.co.kr/news/articleView.html?idxno=725348
 
-### 경남창조경제혁신센터, 거제시 로컬크리에이터 육성사업 성과공유회 개최
-- 매체 1곳 · 문화뉴스
-  - 문화뉴스: 거제의 특색 있는 지역자원을 활용한 창업기업들이 사업화 성과를 공유하고 지속 가능한 성장과 판로 확대 방안을 모색하는 자리가 마련됐다. 경남창조경제혁신센터는 지난 8일 거제삼성호텔에서 ‘2026년 거제시 로컬크리에이터 육성사업 최종성과공유회’를 개최했다고 밝혔다.
-    https://www.mhns.co.kr/news/articleView.html?idxno=772505
+### 홍콩 오늘 경마 축제, 론진 홍콩 국제 경주…G.E.M. 공연 + 불꽃쇼
+- 매체 1곳 · 데일리홍콩
+  - 데일리홍콩: 세계 정상급 경주마가 출전하는 2026 론진 홍콩 국제 경주가 오늘 샤틴에서 열린다. G.E.M.
+    https://dailyhongkong.com/2026/12/13/horse-racing-festival-in-hong-kong-today-longines-hong-kong-international-races-featuring-a-performance-by-g-e-m-and-a-fireworks-show/
 
-### 장작불에 밤 굽고 곶감 따 먹고... 논산 양촌서 즐기는 겨울 추억여행
-- 매체 1곳 · 오마이뉴스
-  - 오마이뉴스: 장작불 위에서 밤이 익어가고 림보 게임을 즐기며 매달린 곶감을 따 먹느라 여념이 없다. 한쪽에선 떡메를 내리치는 소리가 들리고, 다른 한쪽에선 곶감에 호두와 크림치즈를 넣어 돌돌 만다.
-    https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293780
+### 겨울 관광도시 제천에 힘 싣는 금융권…지역 축제 상생 나눔 동참
+- 매체 1곳 · 중도일보
+  - 중도일보: 겨울철 관광객 맞이를 준비하는 제천에 지역 금융권의 따뜻한 지원이 이어지면서 지역사회와 함께하는 축제 분위기가 조성되고 있다. 제천시는 오는 23일부터 2027년 1월 30일까지.
+    http://m.joongdo.co.kr/view.php?key=20261213010004259
 
-### 부여 홍산 보부상 시간여행길, 국토부 지역개발 우수사례 선정
-- 매체 1곳 · 충남일보
-  - 충남일보: [충남일보 김현수 기자] 충남 부여군이 지역 고유의 역사·문화자원을 활용한 공간 재생과 주민 주도형 지역개발 성과를 인정받았다. 국토교통부는 지난 11일 충북 청주 오스코에서 열린 ‘2026 대한민국 지방시대 엑스포’에서 지역개발사업 우수사례 경진대회를 열고 부여군의 ‘천년 봇짐장수 홍
-    https://www.chungnamilbo.co.kr/news/articleView.html?idxno=926393
+### 서면·문현·범일동 '삼색 동천'…부산시의회 "관광벨트 연구"
+- 매체 1곳 · 뉴시스
+  - 뉴시스: [부산=뉴시스]원동화 기자 = 서면·전포 상권과 문현금융단지, 범일동 일대 산업유산을 동천 물길을 따라 잇는 도심 관광벨트 구상이 나왔다. 부산시의회는 동천의 수질 개선과 악취 저감을 전제로 구간별 관광 콘텐츠와 단계별 실행 방안을 마련하기로 했다.
+    https://www.newsis.com/view/NISX20261211_0003905720
 
 ## 여행업계
+
+### 여기어때, 여행 커뮤니티 '트립홀릭' 시즌7 멤버 1000명 모집
+- 매체 2곳 · 브레이크뉴스 · 비즈월드  ← 여러 곳이 썼다
+  - 브레이크뉴스: 
+    http://breaknews.com/1259178
+  - 비즈월드: [비즈월드] 여기어때(대표 정명훈)가 국내외 여행 경험을 후기로 공유하는 여행 커뮤니티의 새 멤버를 모집한다. 여기어때는 이달 말까지 ‘트립홀릭’ 시즌7에서 활동할 멤버 약 1000명을 선발한다고 13일 밝혔다.
+    http://www.bizwnews.com/news/articleView.html?idxno=154965
+
+### 제주항공 참사 희생자 넋 기린 합동천도재…"진실 밝혀지길"
+- 매체 2곳 · SBS 뉴스 · 연합뉴스  ← 여러 곳이 썼다
+  - 연합뉴스: (무안=연합뉴스) 민현기 기자 = 12·29 제주항공 여객기 참사 초기 수습 과정에서 누락됐다가 재수색을 통해 추가로 수습된 희생자 유해의 안식. ..
+    https://www.yna.co.kr/view/AKR20261212042300054
+  - SBS 뉴스: #제주항공 여객기 참사 태그가 달린 SBS 숏뉴스 영상 목록입니다. 매일 쌓이는 뉴스, 핵심만 담은 숏폼으로 짧지만 깊이 있게 만나보세요.
+    https://news.sbs.co.kr/news/shorts.do?tag=%EC%A0%9C%EC%A3%BC%ED%95%AD%EA%B3%B5%20%EC%97%AC%EA%B0%9D%EA%B8%B0%20%EC%B0%B8%EC%82%AC
 
 ### 싱가포르 창이공항 제쳤다…인천공항 10년 연속 1위 [항공+]
 - 매체 2곳 · 뉴스1 · 매일경제  ← 여러 곳이 썼다
@@ -232,20 +256,10 @@
   - 트래블데일리: 비엔나의 겨울은 왈츠의 선율을 타고 찾아온다. 지난 11월 11일 오전 11시 11분, 그라벤(Graben) 거리 한복판을 수놓은 공개 왈츠로 무도회 시즌이 막이 올랐고 새해의 첫 아침이 밝으면 무지크페라인(Musikverein) 황금홀에서 웅장한 신년 음악회의 첫 음이 울린다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72995
 
-### 대한항공·아시아나항공 통합, 17일 새벽 홈페이지 점검…체크인은 가능
-- 매체 1곳 · 제민일보
-  - 제민일보: 대한항공이 아시아나항공과의 통합 시스템을 가동하는 17일, 홈페이지에서 일부 항공권의 환불과 마일리지 예매를 받지 않는다. 예약 조회와 체크인은 점검 중에도 이용할 수 있다.
-    http://www.jemin.com/news/articleView.html?idxno=851470
-
-### 물 달라는 승객에 '따뜻한 물'…中노선서 빛나는 베테랑 승무원들
-- 매체 1곳 · 한국경제
-  - 한국경제: 물 달라는 승객에 '따뜻한 물'…中노선서 빛나는 베테랑 승무원들, 中동방항공 출신 승무원 3인 외항사 경력 살려 중국 승객과 소통 안전 안내부터 맞춤형 서비스까지
-    https://www.hankyung.com/article/202612113730g
-
-### 남태평양 사모아, 낙원이 존재한다면 바로 여기 [여행자의 뷰파인더]
-- 매체 1곳 · 주간조선
-  - 주간조선: “탈로파 준(Talofa Jun)!”난생처음 듣는 인사말과 함께 남태평양의 작은 섬나라 사모아 여행이 시작됐다. 지난해 사모아를 방문한 한국인 수는 겨우 360명
-    https://weekly.chosun.com/news/articleView.html?idxno=60645
+### 비행기 탔는데 “인터넷 연결” 깜짝…대한항공 스타링크 써보니
+- 매체 1곳 · 중앙일보
+  - 중앙일보: “인터넷이 연결되었습니다. ” 10일 김포공항에서 김해공항으로 향하는 대한항공 보잉 777-300ER 항공기 안.
+    https://www.joongang.co.kr/article/25487003
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 31건)
 
@@ -425,6 +439,11 @@
   - 뉴시스: [서울=뉴시스] 조기용 기자 = 바흐가 생전 27년간 지휘한 독일 라이프치히 성 토마스 합창단과 세계 최고(最古) 관현악단으로 꼽히는 독일 라이프치히 게반트하우스 오케스트라가 11년 만에 동반 내한한다. 공연기획사 빈체로에 따르면 내년 3월 13일 서울 서초구 예술의전당에서 두 단체가 
     https://www.newsis.com/view/NISX20261211_0003906013
 
+### [stage] 부산현대미술관 ‘공생 직조’ 개막…미래 의복 전시·실팔찌 체험 무료
+- 매체 1곳 · 제민일보
+  - 제민일보: 부산현대미술관이 미래의 옷과 제작 방식을 다룬 ‘공생 직조’ 전시를 11일 사하구 하단동 미술관에서 열었다. 공모를 거쳐 선정된 다섯 팀의 작품과 연구 자료를 전시한다.
+    http://www.jemin.com/news/articleView.html?idxno=851487
+
 ### [stage] 대전선사박물관, 노은동 청동기 집 특별전 개최…출토 유물 첫 공개
 - 매체 1곳 · 주간한국
   - 주간한국: [대전충청본부 = 주간한국 임덕철 기자] 대전선사박물관이 노은지구 택지개발 과정에서 발굴한 집터 유물을 선보인다. 2026년도 특별전 ‘노은동, 청동기시대의 집’은 2층 기획전시실에서 지난 9일부터 내년 5월 30일까지 열린다.
@@ -434,6 +453,11 @@
 - 매체 1곳 · 자치의정브리핑
   - 자치의정브리핑: 계양구의회 백승화 자치도시위원장이 구립교향악단의 정기 연습과 공연 운영 기준을 개선해 한정된 예산으로 주민에게 더 많은 공연 기회를 제공하는 방안을 제안했다. 공연이 집중되는 시기와 그렇지 않은 시기의 차이를 고려해 연습 일정과 수당 편성 방식을 탄력적으로 운영하자는 것이다.
     https://www.jachiuijeong.co.kr/ko-kr/articles/8351
+
+### [stage] 인천광역시교육청학생교육문화회관, 삶의 의미와 가능성을 탐색하는 가온갤러리 기획전 ‘그리고’ 개최
+- 매체 1곳 · 일간투데이
+  - 일간투데이: [일간투데이 김용기 기자] 인천광역시교육청학생교육문화회관(관장 김기찬)은 오는 15일부터 2027년 1월 8일까지 가온갤러리에서 2026년 기획전 ‘그리고’를 개최한다. 이번 전시는 인천에서 미술교사로 일하며 작품 활동을 하고 있는 강혁 작가의 개인전이다.
+    https://www.dtoday.co.kr/news/articleView.html?idxno=810022
 
 ### [stage] 홍콩고궁박물관 실크로드 특별전 개막…한국 AI 기술로 되살린 바미안 석불
 - 매체 1곳 · ACN아시아콘텐츠뉴스
@@ -445,18 +469,8 @@
   - 뉴시스: [서울=뉴시스] 최희정 기자 = 성동문화재단은 연말 대표 클래식 발레 레퍼토리인 '호두까기 인형'을 오는 18일 오후 7시 30분과 19일 오후 3시 서울 성동구 소월아트홀 무대에 올린다.
     https://www.newsis.com/view/NISX20261211_0003905578
 
-### [stage] 정들돌·하지민, 그블루갤러리에서 ‘식스팩 접기’ 전시
-- 매체 1곳 · 한국미술신문
-  - 한국미술신문: 정들돌, 하지민의 전시 《식스팩 접기》가 오는 12월 12일부터 1월 3일까지 그블루갤러리에서 열린다. 정들돌 작가와 하지민 작가는 상반된 두 상태를 모두 원하는 욕망을 작업의 바탕으로 삼는다.
-    https://kmisul.com/article/202612121209002
-
-### [stage] 셔터 넘어 무대로…그가 담는 ‘바그너의 빛’
-- 매체 1곳 · 중앙일보
-  - 중앙일보: 초연 150주년을 맞아 전 세계에서 공연 열풍인 바그너 4부작 오페라 ‘니벨룽의 반지’(이하 링 사이클) 대장정이 강릉에서도 닻을 올린다. (18~19일 강릉아트센터) 지난 10월 국립오페라단이 국내 프로덕션 최초로 시동을 건 링 사이클 전막 완주를 강릉시향이 추격에 나선 것.
-    https://www.joongang.co.kr/article/25486895
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 38개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 38개 확인, 사진 줄 2개)
 
 ### 🔥 화제(매체 59곳) [startrip] 공연 1회당 약 166억 매출…BTS, 빌보드·폴스타 연말 투어 차트 1위
 - 매체 2곳 · 경향신문 · 한겨레  ← 여러 곳이 썼다
@@ -485,6 +499,12 @@
   - 뉴스인스타: 영화 ‘어벤져스: 둠스데이’가 개봉을 닷새 앞두고 국내 사전 예매 94만 장을 넘어섰다. 배급사 월트디즈니 컴퍼니 코리아는 올해 국내 개봉작 가운데 개봉 전 예매량이 가장 많다고 11일 밝혔다.
     https://www.newsinstar.com/news/article.html?no=84501
 
+### 🔥 화제(매체 3곳) [startrip] “해린·혜인만 컴백” 발표에…민희진, ‘뉴진스는 5명’ 의미심장 SNS
+- 매체 1곳 · 스타투데이
+- 사진(자유 이용, 민희진): `![민희진 · 사진 티비텐 TV10 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/9e/Min_Hee-jin_in_May_2024_1.png)`
+  - 스타투데이: 
+    https://www.mk.co.kr/news/musics/12232697
+
 ### 🔥 화제(매체 3곳) [movie] 포켓몬 영화 신작, 포켓몬: 와일드카드 2027년 여름 개봉 예고
 - 매체 1곳 · 베타뉴스
 - 사진(자유 이용, 여름): `![여름 · 사진 디스패치 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/0/0b/190324_%EC%9A%B0%EC%A3%BC%EC%86%8C%EB%85%80_%EC%97%AC%EB%A6%84_%282%29.jpg)`
@@ -506,13 +526,8 @@
   - 브레이크뉴스: 
     http://breaknews.com/1259403
 
-### [startrip] [공식] 아이브, 美 빌보드 관계자 선정 '2026 최고 K팝 앨범' 랭크
-- 매체 1곳 · 스타뉴스
-  - 스타뉴스: 그룹 아이브가 미국 빌보드의 '2026 최고 K팝 앨범'에 랭크되며 글로벌 음악 시장에서 존재감을 발산했다. 미국 음악 전문 매체 빌보드는 11일(현지시각) 공식 홈페이지를 통해 '2026년 최고의 K팝 앨범 25선: 스태프 선정(The 25 Best K-Pop Albums of 202
-    https://www.starnewskorea.com/star/2026/12/12/2026121211351269640
-
 ---
-거리 110건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 112건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -521,65 +536,65 @@
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
 (검색어 34개 · 고른 영상 15개)
 
-## [38화 선공개] 국가 허가 제대로 받은 슈퍼맨 하자 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 343,693회 · 1일 전
-- `@youtube 9IAgpZ_fXds` · https://www.youtube.com/watch?v=9IAgpZ_fXds
+## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 303,619회 · 6일 전
+- `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
 
 ## [MV] Nam Gyu ri(남규리) _ First Snow Blues(첫눈이 뭐길래)
-- 채널 1theK (원더케이) · 조회수 271,518회 · 3일 전
+- 채널 1theK (원더케이) · 조회수 280,221회 · 3일 전
 - `@youtube bIAnW7s7Q94` · https://www.youtube.com/watch?v=bIAnW7s7Q94
 
-## [나 혼자 산다 678회 예고] 크리스마스를 준비하는 김민🎄 & 배우 구성환의 촬영 쉬는 날?!👬, MBC 261218 방송
-- 채널 MBCentertainment · 조회수 230,345회 · 1일 전
-- `@youtube 4GmlnjKus98` · https://www.youtube.com/watch?v=4GmlnjKus98
+## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 234,544회 · 7일 전
+- `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
 
-## 크로스 2 | 공식 예고편 | 넷플릭스
-- 채널 Netflix Korea 넷플릭스 코리아 · 조회수 193,285회 · 2일 전
-- `@youtube KtoOnubCMWg` · https://www.youtube.com/watch?v=KtoOnubCMWg
+## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 180,322회 · 6일 전
+- `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
 
 ## oftheblue "out of the blue" Trailer : How to Bring Happiness (FULL ver.)
-- 채널 oftheblue 및 JYP Entertainment · 조회수 129,073회 · 1일 전
+- 채널 oftheblue 및 JYP Entertainment · 조회수 162,230회 · 1일 전
 - `@youtube jET_a8vA_d0` · https://www.youtube.com/watch?v=jET_a8vA_d0
 
+## MJ (ASTRO) - A Whale in Grey｜Beyond the Studio｜LIVE
+- 채널 1theK Live - 원더케이 라이브 · 조회수 149,860회 · 5일 전
+- `@youtube T1OtZkK-wfg` · https://www.youtube.com/watch?v=T1OtZkK-wfg
+
+## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 123,056회 · 0일 전
+- `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
+
 ## [Live Clip] Junggigo(정기고) _ Misty
-- 채널 1theK (원더케이) · 조회수 112,370회 · 4일 전
+- 채널 1theK (원더케이) · 조회수 112,450회 · 4일 전
 - `@youtube NlFaL6ChrN8` · https://www.youtube.com/watch?v=NlFaL6ChrN8
 
-## [MV] CHUU(츄) _ Christmas Tree
-- 채널 1theK (원더케이) · 조회수 101,852회 · 4일 전
-- `@youtube piM25o0qx74` · https://www.youtube.com/watch?v=piM25o0qx74
+## TNAGR 'Ballin'’｜On the Spot
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 100,451회 · 1일 전
+- `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
 
 ## 신의 구슬 3회 예고편 - 적장의 이름을 아느냐
-- 채널 JTBC Drama · 조회수 94,864회 · 6일 전
+- 채널 JTBC Drama · 조회수 100,246회 · 6일 전
 - `@youtube XKJ13QRVTNI` · https://www.youtube.com/watch?v=XKJ13QRVTNI
 
+## [77화 예고] 이번엔 정말 믿어도 되는거죠? [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 98,905회 · 2일 전
+- `@youtube n3PqvRDKgtA` · https://www.youtube.com/watch?v=n3PqvRDKgtA
+
 ## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 94,228회 · 1일 전
+- 채널 KBS Drama · 조회수 97,999회 · 1일 전
 - `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
 
 ## [3화 예고] "네 방식은 완전 틀려먹었어" 시작부터 부딪히는 김우빈 VS 서은수💥 #기프트 EP.3
-- 채널 tvN DRAMA · 조회수 93,867회 · 6일 전
+- 채널 tvN DRAMA · 조회수 95,124회 · 6일 전
 - `@youtube JcOREcENM64` · https://www.youtube.com/watch?v=JcOREcENM64
 
-## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 91,161회 · 1일 전
-- `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
+## [76화 예고] 저한테 맞는 자리를 가져야겠어요 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 92,891회 · 3일 전
+- `@youtube YptT3jcercQ` · https://www.youtube.com/watch?v=YptT3jcercQ
 
-## [가족관계증명서 100회 예고] ＂감옥 가는 거야?＂, MBC 261214 방송
-- 채널 MBCdrama · 조회수 67,287회 · 1일 전
-- `@youtube Nu43mGlvRbI` · https://www.youtube.com/watch?v=Nu43mGlvRbI
-
-## [3화 예고] "살려주세요" 사건을 파헤치던 이제훈에게 도착한 무전! 위기에 빠진 안재홍의 운명은? #두번째시그널
-- 채널 tvN DRAMA · 조회수 64,353회 · 4일 전
-- `@youtube cVRHiL4RQXI` · https://www.youtube.com/watch?v=cVRHiL4RQXI
-
-## [가족관계증명서 99회 예고] ＂죽었나 봐...＂, MBC 261211 방송
-- 채널 MBCdrama · 조회수 61,472회 · 2일 전
-- `@youtube 18L0J8lfvOk` · https://www.youtube.com/watch?v=18L0J8lfvOk
-
-## [가족관계증명서 97회 예고] ＂지니도 맛봐야죠＂, MBC 261209 방송
-- 채널 MBCdrama · 조회수 54,095회 · 4일 전
-- `@youtube 5nJxDoCXml4` · https://www.youtube.com/watch?v=5nJxDoCXml4
+## [4화 예고] 1995년, 살인사건 범인으로 몰린 안재홍과 진실을 쫓기 시작한 김혜수x이제훈💥 #두번째시그널
+- 채널 tvN DRAMA · 조회수 86,982회 · 4일 전
+- `@youtube zKdQcdRLiFY` · https://www.youtube.com/watch?v=zKdQcdRLiFY
 
 
 
@@ -646,8 +661,9 @@ Copyright © SBS & SBSi. All rights reserved.
 - 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/loveonthemenu
 - 보도자료 제목: [주말드라마 사랑이 온다] 12월 13일 예고편 / 20:00 방송
 - 유튜브 예고(공식 KBS Drama): `@youtube jPtevTS56Eo` — ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
+- 사진(자유 이용, 출연자 하석진): `![하석진 · 사진 디스패치 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/0/0b/190604_%ED%95%98%EC%84%9D%EC%A7%84.jpg)`
+- 사진(자유 이용, 출연자 안희연): `![안희연 · 사진 Cheer on LE · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/d/db/180802_2018_%EC%BD%94%EB%A6%AC%EC%95%84_%EB%AE%A4%EC%A7%81_%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%28KMF%29_%EA%B3%A0%EC%B2%99%EB%8F%94_EXID_%ED%95%98%EB%8B%88_%EC%A7%81%EC%B0%8D_%281%29.jpg)`
 - 사진(자유 이용, 출연자 박유나): `![박유나 · 사진 WIP엔터테인먼트 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/7/73/Parkyoona2019.png)`
-- 사진(자유 이용, 출연자 배정남): `![배정남 · 사진 디스패치 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/2/21/%27%EC%9C%A0%EB%8B%88%EB%B2%84%EC%85%9C_%EC%9B%8D%EC%8A%A4%27_%ED%8F%AC%ED%86%A0%EC%9B%94_%EB%B0%B0%EC%A0%95%EB%82%A8.jpg)`
 
 39회한결(윤하빈)과의 재회에 감격한 것도 잠시, 한결은 규림(안희연)에게 선을 그으며 한 발짝 더 멀어진다. 석연치 않은 한결의 말과 행동이 마음에 걸린 무진(하석진)은 그 이유를 알아보기 위해 한결을 찾아가고...한편, 흥식(배정남)과 윤진(미람)의 관계가 자꾸만 신경 쓰이는 규영(박유나)은 자신도 알 수 없는 마음에 혼란스러워지는데...
 

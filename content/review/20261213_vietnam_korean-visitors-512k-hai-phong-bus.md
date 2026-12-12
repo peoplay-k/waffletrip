@@ -4,15 +4,18 @@ channel: travel
 region: vietnam
 section: data
 kind: 해설
-title: "한국인 방문객 10월 말 51만 명, 전년보다 10.2% 증가…내년 수교 35주년"
+title: 한국인 방문객 10월 말 51만 명, 전년보다 10.2% 증가…내년 수교 35주년
 source_name: ''
 source_url: ''
-summary: "10월 말까지 베트남을 찾은 한국인은 51만 2천 명이 넘는다. 전년 같은 기간보다 10.2% 늘었다. 내년 수교 35주년을 앞두고 양국 관광업계가 교류 확대에 나섰다."
+summary: 10월 말까지 베트남을 찾은 한국인은 51만 2천 명이 넘는다. 전년 같은 기간보다 10.2% 늘었다. 내년 수교 35주년을 앞두고
+  양국 관광업계가 교류 확대에 나섰다.
 sources:
 - https://www.vietnam.vn/ko/viet-nam-la-mot-trong-nhung-thi-truong-nguon-hang-dau-cua-du-lich-han-quoc-tai-dong-nam-a
 - https://www.vietnam.vn/ko/du-lich-viet-nam-han-quoc-tang-toc-ket-noi-huong-toi-dau-moc-35-nam-quan-he-ngoai-giao
 - https://www.vietnam.vn/ko/4-tuyen-xe-khach-hai-phong-di-ha-noi-doi-ben-den-tu-cuoi-thang-12
-status: approved
+status: published
+published_id: c-e05715667d8415ab6b13cd63668a56330bc267f7
+published_on: '2026-12-13'
 ---
 베트남을 찾는 한국인 관광객이 올해도 늘고 있다.
 2026년 10월 말까지 베트남을 방문한 한국인은 51만 2천 명이 넘는다.
