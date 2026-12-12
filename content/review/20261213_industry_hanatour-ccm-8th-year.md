@@ -4,14 +4,17 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "하나투어, 소비자중심경영 지정사업자 8회 연속 선정"
+title: 하나투어, 소비자중심경영 지정사업자 8회 연속 선정
 source_name: ''
 source_url: ''
-summary: "하나투어가 '2026 소비자중심경영(CCM)' 지정사업자로 선정됐다고 11일 밝혔다. 8회 연속 선정이다. 항공권 취소 수수료를 AI로 확인하는 등 디지털 기술로 고객 경험을 개선하고 있다."
+summary: 하나투어가 '2026 소비자중심경영(CCM)' 지정사업자로 선정됐다고 11일 밝혔다. 8회 연속 선정이다. 항공권 취소 수수료를 AI로
+  확인하는 등 디지털 기술로 고객 경험을 개선하고 있다.
 sources:
-  - https://www.tournews21.com/news/articleView.html?idxno=150294
-  - https://www.kukinews.com/article/view/kuk202612110134
-status: approved
+- https://www.tournews21.com/news/articleView.html?idxno=150294
+- https://www.kukinews.com/article/view/kuk202612110134
+status: published
+published_id: c-38485bdc9a7fd1a394c3dc5dbe772daf49af2665
+published_on: '2026-12-13'
 ---
 하나투어가 '2026 소비자중심경영(CCM)' 지정사업자로 선정됐다. 8회 연속 선정으로, 디지털 기술을 활용한 고객 경험 개선이 평가 배경에 놓였다.
 

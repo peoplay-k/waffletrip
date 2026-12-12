@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS 'AI 드라마 부활수업' 오스카 와일드 편, 파리 호텔방의 마지막 고백"
+title: EBS 'AI 드라마 부활수업' 오스카 와일드 편, 파리 호텔방의 마지막 고백
 source_name: ''
 source_url: ''
-summary: "EBS1 'AI 드라마 - 부활수업'이 13일 밤 11시 '오스카 와일드' 편을 방송한다. 1900년 파리의 낡은 호텔방에서 세상을 떠나기 한 달 전 그가 마지막 이야기를 털어놓는다. 대사는 전기와 편지, '옥중기' 등 기록을 바탕으로 재구성했다."
+summary: EBS1 'AI 드라마 - 부활수업'이 13일 밤 11시 '오스카 와일드' 편을 방송한다. 1900년 파리의 낡은 호텔방에서 세상을
+  떠나기 한 달 전 그가 마지막 이야기를 털어놓는다. 대사는 전기와 편지, '옥중기' 등 기록을 바탕으로 재구성했다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005713807
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005713807
+status: published
+published_id: c-d737137cf13dcc55eaf3e0f2290744c06864f4ff
+published_on: '2026-12-13'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · AI 드라마 - 부활수업 | 편 · 오스카 와일드

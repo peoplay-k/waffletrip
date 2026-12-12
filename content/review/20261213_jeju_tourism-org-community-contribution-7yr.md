@@ -4,15 +4,18 @@ channel: travel
 region: jeju
 section: news
 kind: 보도자료
-title: "제주관광공사, 도내 공기업 최초 7년 연속 '지역 사회공헌 인정기업' 선정"
+title: 제주관광공사, 도내 공기업 최초 7년 연속 '지역 사회공헌 인정기업' 선정
 source_name: ''
 source_url: ''
-summary: "제주관광공사가 도내 공기업 가운데 처음으로 7년 연속 '지역 사회공헌 인정기업'에 올랐다. 11일 제주시에서 열린 '제주지역 사회공헌 인정의 날'에서 인정패를 받았다. 같은 날 제주 생태관광지원센터는 동백동산 에코촌에서 합동워크숍을 열었다."
+summary: 제주관광공사가 도내 공기업 가운데 처음으로 7년 연속 '지역 사회공헌 인정기업'에 올랐다. 11일 제주시에서 열린 '제주지역 사회공헌
+  인정의 날'에서 인정패를 받았다. 같은 날 제주 생태관광지원센터는 동백동산 에코촌에서 합동워크숍을 열었다.
 sources:
-  - https://www.jejusori.net/news/articleView.html?idxno=509209
-  - https://www.newsis.com/view/NISX20261211_0003905530
-  - https://www.jejusori.net/news/articleView.html?idxno=509234
-status: approved
+- https://www.jejusori.net/news/articleView.html?idxno=509209
+- https://www.newsis.com/view/NISX20261211_0003905530
+- https://www.jejusori.net/news/articleView.html?idxno=509234
+status: published
+published_id: c-ec68029368d9e84f89952e9bedb0740619f01e36
+published_on: '2026-12-13'
 ---
 제주관광공사가 도내 공기업 가운데 처음으로 7년 연속 '지역 사회공헌 인정기업'에 이름을 올렸다.
 

@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "SBS '런닝맨' 월동 준비 레이스, '영포티 금지 목록'에 발끈한 멤버들"
+title: SBS '런닝맨' 월동 준비 레이스, '영포티 금지 목록'에 발끈한 멤버들
 source_name: ''
 source_url: ''
-summary: "SBS '런닝맨'이 13일 오후 6시 10분 월동 준비를 주제로 한 레이스를 방송한다. 오프닝에서는 MZ세대가 꼽은 '영포티 금지 목록'이 화제에 오른다. 멤버들은 겨울용품 질문에 답하고 미션으로 시드머니를 불린다."
+summary: SBS '런닝맨'이 13일 오후 6시 10분 월동 준비를 주제로 한 레이스를 방송한다. 오프닝에서는 MZ세대가 꼽은 '영포티 금지
+  목록'이 화제에 오른다. 멤버들은 겨울용품 질문에 답하고 미션으로 시드머니를 불린다.
 sources:
-  - https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9510
-status: approved
+- https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9510
+status: published
+published_id: c-eccdb3491d8e57674cec243d61f5aa525e05a5b8
+published_on: '2026-12-13'
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 런닝맨
