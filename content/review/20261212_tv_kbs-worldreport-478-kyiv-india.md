@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'특파원 보고 세계는 지금' 478회, 키이우 맹폭과 러시아의 위기…인도 모디 총리의 개헌 승부수"
+title: '''특파원 보고 세계는 지금'' 478회, 키이우 맹폭과 러시아의 위기…인도 모디 총리의 개헌 승부수'
 source_name: ''
 source_url: ''
-summary: KBS1 '특파원 보고 세계는 지금' 478회가 12일 밤 9시 30분 방송된다. 키이우 공습과 러시아 내부의 휘발유 부족, 병력난을 짚는다. 인도 의회가 통과시킨 하원 의석 확대 개헌안도 다룬다.
+summary: KBS1 '특파원 보고 세계는 지금' 478회가 12일 밤 9시 30분 방송된다. 키이우 공습과 러시아 내부의 휘발유 부족, 병력난을
+  짚는다. 인도 의회가 통과시킨 하원 의석 확대 개헌안도 다룬다.
 sources:
-  - https://program.kbs.co.kr/1tv/news/worldreport
-status: approved
+- https://program.kbs.co.kr/1tv/news/worldreport
+status: published
+published_id: c-88fe1f8f4f6ae678f9df93686f3aa1c4bb309ebe
+published_on: '2026-12-12'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 특파원 보고 세계는 지금 | 회차 · 478회

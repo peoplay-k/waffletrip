@@ -32,6 +32,8 @@
     https://www.hawaiinewsnow.com/2026/12/10/first-alert-forecast-winds-expected-weaken-slightly-through-weekend-with-more-scattered-showers/
   - Hawaii News Now: First Alert Forecast: Breezy winds with scattered showers expected to linger over the weekend
     https://www.hawaiinewsnow.com/2026/12/11/first-alert-forecast-breezy-winds-with-scattered-showers-expected-linger-over-weekend/
+  - Hawaii News Now: Conditions for the multiple events that make up the Honolulu Marathon this weekend may not be ideal, but pretty close. The trade winds will be moderate to local
+    https://www.hawaiinewsnow.com/2026/12/12/first-alert-forecast-good-weather-honolulu-marathon-weekend/
 
 ## 베트남
 
@@ -61,6 +63,15 @@
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: (현장 점검) - 12월 11일, 호치민시 관광국은 꼰다오 경제특구 인민위원회와 공동으로 호치민시 서가거리(사이공동 응우옌반빈 거리)에서 "꼰다오 - 유산이 이어지는 곳"이라는 주제로 2026년 꼰다오 경제특구 관광을 홍보, 소개 및 연계하기 위한 컨퍼런스를 개최했습니다.
     https://www.vietnam.vn/ko/quang-ba-du-lich-ve-nguon-va-di-san-con-dao-tai-duong-sach-tphcm
+
+## 코타키나발루
+
+### Penang flood evacuees rise to 41 as heavy rain continues
+- 매체 1곳 · New Straits Times  ← 여러 곳이 썼다
+  - New Straits Times: BUKIT MERTAJAM: The number of flood evacuees in Penang has risen to 41 from 19 families tonight as heavy rain continues.
+    https://www.nst.com.my/news/regional/2026/12/1597251/penang-flood-evacuees-rise-41-heavy-rain-continues
+  - New Straits Times: GEORGE TOWN: The number of flood evacuees in Penang has dropped to 37 people from 13 families this afternoon, down from 41 people from 19 families last night.
+    https://www.nst.com.my/news/regional/2026/12/1597602/penang-flood-evacuees-drop-37-situation-improves
 
 ## 라오스
 
@@ -104,20 +115,20 @@
   - 국민일보: 대한항공이 아시아나항공과의 통합을 앞두고 오는 10일부터 국내선 체크인 카운터를 기존 A존에서 C존으로 이전한다고 7일 밝혔다. 이번 조치는 17일 통합 대한항공 출범에 대비해 공항 현장의 혼선을 최소화하기 위한 것이다.
     https://www.kmib.co.kr/article/20261207500308
 
+### [오늘 날씨] 강원산지 5~20cm 눈…제주도·남부 10~50mm 비, 시속 55km 강풍
+- 매체 1곳 · 문화뉴스
+  - 문화뉴스: (더쎈뉴스 / The CEN News 이수현 기자) 오늘(12일)은 전국이 대체로 맑다가 오후부터 구름이 많아지겠고, 강원영동 지역은 구름이 많은 상태가 이어질 전망이다. 낮 최고기온은 5도~13도로 평년보다 높겠다.
+    https://www.mhns.co.kr/news/articleView.html?idxno=772479
+
+### 제주 생태관광인 한자리에…‘생태관광인의 날’ 열려
+- 매체 1곳 · 제주의소리
+  - 제주의소리: 제주 생태관광 현장을 지켜 온 사람들이 한자리에 모여 한 해를 돌아봤다. 제주특별자치도 생태관광지원센터(센터장 임형묵)는 11일 오후 제주시 조천읍 동백동산 에코촌 유스호스텔에서 ‘2026 제주 생태관광 합동워크숍’을 개최했다.
+    https://www.jejusori.net/news/articleView.html?idxno=509234
+
 ### [내일 날씨] 전국 곳곳 영하권 추위…내륙 짙은 안개·강풍, 제주도 30mm 비 예보
 - 매체 1곳 · 문화뉴스
   - 문화뉴스: (더쎈뉴스 / The CEN News 이수현 기자) 내일(12일) 전국은 아침에 중부지방과 남부내륙을 중심으로 기온이 -5도~4도로 떨어지고, 모레(13일)도 중부와 경북내륙에 -2도~6도의 영하권 추위가 이어지겠다.
     https://www.mhns.co.kr/news/articleView.html?idxno=772452
-
-### 고현정, 제주 2박 3일 여행인데 바지만 최소 5개
-- 매체 1곳 · 조선일보
-  - 조선일보: 배우 고현정이 개인 유튜브를 통해 스태프들과 함께 떠난 제주도 여행 준비 과정을 공개했습니다. 2박 3일의 짧은 일정에도 불구하고 다량의 바지를 챙긴 모습이 눈길을 끌었습니다.
-    https://www.chosun.com/entertainments/broadcast/2026/12/11/GYYDONJWHBRDANRTMI2TCMDCMY/
-
-### "제주공항서만 만나요"…한국공항公, 에스더버니 한정판 키링 출시
-- 매체 1곳 · 파이낸셜뉴스
-  - 파이낸셜뉴스: 한국공항공사가 제주도의 지역 특색과 인기 캐릭터를 결합한 공항 한정판 기념품을 선보였다. 기존 먹거리 중심의 공항 특화상품을 캐릭터 상품으로 확대해 여행객들의 구매 선택지를 넓히고 지역 관광 활성화에도 기여한다는 전략이다.
-    https://www.fnnews.com/news/202612111252071443
 
 ## 일본
 
@@ -320,12 +331,12 @@
   - 아시아경제: 경기 여주시(시장 이충우가 2027년을 &#039;관광 확산의 해&#039;로 정하고 관광객 유치 중심의 관광정책을 체류와 소비 중심.
     https://www.asiae.co.kr/article/2026121115084442093
 
-## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 32건)
+## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 31건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
 
-- [2026-12-11·여행업계] 중국 패키지여행에 쇼핑센터 싹 빠진다…과감한 결정 내린 여행사는?
+- ✅ [2026-12-11·여행업계] 중국 패키지여행에 쇼핑센터 싹 빠진다…과감한 결정 내린 여행사는?
   모두투어가 중국 패키지여행 시장에 ‘노쇼핑’으로 승부수를 던졌다. 상품 가격대와 등급을 불문하고 중국 패키지 전 상품에 노쇼핑 정책을 적용하기로 했다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500913
 - ✅ [2026-12-11·여행업계] 기금사업예산 두 배 확보한 KATA, 65억 원 어디에 쓰나?
@@ -599,7 +610,7 @@
     https://www.hankookilbo.com/news/article/amp/A2026120914280001354
 
 ---
-거리 115건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 116건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -609,64 +620,64 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 249,337회 · 5일 전
+- 채널 KBS Drama · 조회수 272,870회 · 5일 전
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
 
+## [38화 선공개] 국가 허가 제대로 받은 슈퍼맨 하자 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 259,911회 · 0일 전
+- `@youtube 9IAgpZ_fXds` · https://www.youtube.com/watch?v=9IAgpZ_fXds
+
 ## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 228,369회 · 6일 전
+- 채널 KBS Drama · 조회수 230,010회 · 6일 전
 - `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
 
 ## [MV] Nam Gyu ri(남규리) _ First Snow Blues(첫눈이 뭐길래)
-- 채널 1theK (원더케이) · 조회수 194,900회 · 2일 전
+- 채널 1theK (원더케이) · 조회수 219,234회 · 3일 전
 - `@youtube bIAnW7s7Q94` · https://www.youtube.com/watch?v=bIAnW7s7Q94
 
 ## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 165,972회 · 5일 전
+- 채널 KBS Drama · 조회수 172,172회 · 5일 전
 - `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
 
 ## MJ (ASTRO) - A Whale in Grey｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 123,190회 · 4일 전
+- 채널 1theK Live - 원더케이 라이브 · 조회수 134,859회 · 5일 전
 - `@youtube T1OtZkK-wfg` · https://www.youtube.com/watch?v=T1OtZkK-wfg
 
+## [75화 예고] 제가 죽어야만 이 모든 게 끝날 건가요 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 121,228회 · 3일 전
+- `@youtube AaXfiXEuSGw` · https://www.youtube.com/watch?v=AaXfiXEuSGw
+
 ## [73화 예고] 정말 고은설이 속아 줄까? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 119,432회 · 7일 전
+- 채널 KBS Drama · 조회수 119,671회 · 7일 전
 - `@youtube NS6bRdbI_Do` · https://www.youtube.com/watch?v=NS6bRdbI_Do
 
 ## [Live Clip] Junggigo(정기고) _ Misty
-- 채널 1theK (원더케이) · 조회수 112,252회 · 3일 전
+- 채널 1theK (원더케이) · 조회수 112,314회 · 4일 전
 - `@youtube NlFaL6ChrN8` · https://www.youtube.com/watch?v=NlFaL6ChrN8
 
 ## [77화 예고] 이번엔 정말 믿어도 되는거죠? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 95,352회 · 1일 전
+- 채널 KBS Drama · 조회수 97,626회 · 1일 전
 - `@youtube n3PqvRDKgtA` · https://www.youtube.com/watch?v=n3PqvRDKgtA
 
 ## [76화 예고] 저한테 맞는 자리를 가져야겠어요 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 91,777회 · 2일 전
+- 채널 KBS Drama · 조회수 92,523회 · 2일 전
 - `@youtube YptT3jcercQ` · https://www.youtube.com/watch?v=YptT3jcercQ
 
 ## [3화 예고] "네 방식은 완전 틀려먹었어" 시작부터 부딪히는 김우빈 VS 서은수💥 #기프트 EP.3
-- 채널 tvN DRAMA · 조회수 86,661회 · 5일 전
+- 채널 tvN DRAMA · 조회수 91,413회 · 5일 전
 - `@youtube JcOREcENM64` · https://www.youtube.com/watch?v=JcOREcENM64
 
 ## 신의 구슬 3회 예고편 - 적장의 이름을 아느냐
-- 채널 JTBC Drama · 조회수 80,240회 · 5일 전
+- 채널 JTBC Drama · 조회수 88,372회 · 5일 전
 - `@youtube XKJ13QRVTNI` · https://www.youtube.com/watch?v=XKJ13QRVTNI
 
-## [74화 예고] 고은설, 우리 편으로 끌어들이면 어때? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 79,247회 · 4일 전
-- `@youtube _EiqCI8pIc0` · https://www.youtube.com/watch?v=_EiqCI8pIc0
+## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 86,683회 · 1일 전
+- `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
 
 ## [8화 예고] 여기서 널 죽이는 게 어떨까 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 75,092회 · 6일 전
+- 채널 KBS Drama · 조회수 75,339회 · 6일 전
 - `@youtube bEECZSPyE48` · https://www.youtube.com/watch?v=bEECZSPyE48
-
-## [가족관계증명서 96회 예고] ＂네가 그랬니?＂, MBC 261208 방송
-- 채널 MBCdrama · 조회수 67,956회 · 4일 전
-- `@youtube 6x5Cnrol6uw` · https://www.youtube.com/watch?v=6x5Cnrol6uw
-
-## [3화 예고] "살려주세요" 사건을 파헤치던 이제훈에게 도착한 무전! 위기에 빠진 안재홍의 운명은? #두번째시그널
-- 채널 tvN DRAMA · 조회수 63,969회 · 3일 전
-- `@youtube cVRHiL4RQXI` · https://www.youtube.com/watch?v=cVRHiL4RQXI
 
 
 

@@ -4,18 +4,19 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "모두투어, 중국 패키지 전 상품 '노쇼핑' 전면 시행…노팁 상품 비중 90% 이상으로"
+title: 모두투어, 중국 패키지 전 상품 '노쇼핑' 전면 시행…노팁 상품 비중 90% 이상으로
 source_name: ''
 source_url: ''
-summary: 모두투어가 중국 지역 모든 패키지 상품에서 쇼핑센터 방문 일정을 없앤다. 그동안 일부 고가 상품에만 적용하던 '노쇼핑'을 일반 패키지까지 넓힌 것이다. '노팁' 상품 비중도 90% 이상으로 끌어올린다.
+summary: 모두투어가 중국 지역 모든 패키지 상품에서 쇼핑센터 방문 일정을 없앤다. 그동안 일부 고가 상품에만 적용하던 '노쇼핑'을 일반 패키지까지
+  넓힌 것이다. '노팁' 상품 비중도 90% 이상으로 끌어올린다.
 sources:
-  - https://www.traveltimes.co.kr/news/articleView.html?idxno=500913
-  - https://www.kmib.co.kr/article/20261210501519
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=72994
-  - http://www.ttlnews.com/news/articleView.html?idxno=3171399
-status: approved
+- https://www.traveltimes.co.kr/news/articleView.html?idxno=500913
+- https://www.kmib.co.kr/article/20261210501519
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=72994
+- http://www.ttlnews.com/news/articleView.html?idxno=3171399
+status: duplicate
+duplicate_of: 20261211_industry_modetour-china-no-shopping.md
 ---
-
 모두투어가 중국 지역 전체 패키지 상품에서 쇼핑센터 의무 방문 일정을 없앤다. 상품 가격대와 등급을 가리지 않고 '노쇼핑' 정책을 적용하고, 가이드 팁이 따로 들지 않는 '노팁' 상품 비중도 90% 이상으로 넓힌다.
 
 그동안 '노쇼핑'은 일부 고가 상품에만 붙던 조건이었다. 모두투어는 이를 일반 패키지까지 확대하기로 했다. 쇼핑 일정을 고객이 받아들이는 방식에서 상품 구성 단계에서 빼는 방식으로 바꾼 셈이다.
