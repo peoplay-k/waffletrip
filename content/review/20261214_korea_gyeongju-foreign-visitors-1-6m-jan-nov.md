@@ -4,14 +4,17 @@ channel: travel
 region: korea
 section: data
 kind: 해설
-title: "경주 외국인 관광객 1~11월 160만 명 돌파…지난해보다 31만 명 늘어"
+title: 경주 외국인 관광객 1~11월 160만 명 돌파…지난해보다 31만 명 늘어
 source_name: ''
 source_url: ''
-summary: 경주시가 올해 1~11월 외국인 방문객이 160만8,366명으로 집계됐다고 밝혔다. 지난해 같은 기간보다 31만여 명 늘었다. 경주시는 연간 180만 명 달성도 기대한다.
+summary: 경주시가 올해 1~11월 외국인 방문객이 160만8,366명으로 집계됐다고 밝혔다. 지난해 같은 기간보다 31만여 명 늘었다. 경주시는
+  연간 180만 명 달성도 기대한다.
 sources:
-  - https://www.gukjenews.com/news/articleView.html?idxno=3780468
-  - https://m.ekn.kr/view.php?key=20261213023082523
-status: approved
+- https://www.gukjenews.com/news/articleView.html?idxno=3780468
+- https://m.ekn.kr/view.php?key=20261213023082523
+status: published
+published_id: c-c9701800f02d84af88210573ec3fe164df49e5bc
+published_on: '2026-12-14'
 ---
 경북 경주시를 찾은 올해 외국인 관광객이 11월까지 160만 명을 넘어섰다. 지난해 같은 기간보다 31만 명가량 늘었고, 경주시는 연간 180만 명 달성도 가능하다고 본다.
 

@@ -4,14 +4,17 @@ channel: travel
 region: vietnam
 section: flight
 kind: 해설
-title: "리엔쿠옹 공항, 12월 항공편 72편 증편…제11회 달랏 꽃 축제 수요 대응"
+title: 리엔쿠옹 공항, 12월 항공편 72편 증편…제11회 달랏 꽃 축제 수요 대응
 source_name: ''
 source_url: ''
-summary: 베트남 달랏의 리엔쿠옹 공항이 12월에 전월보다 72편을 더 운항한다. 달랏 꽃 축제와 연말 관광 시즌의 수요에 맞춘 증편이다. 축제 기간에는 숙박·관광지 화재 예방 점검도 강화된다.
+summary: 베트남 달랏의 리엔쿠옹 공항이 12월에 전월보다 72편을 더 운항한다. 달랏 꽃 축제와 연말 관광 시즌의 수요에 맞춘 증편이다. 축제
+  기간에는 숙박·관광지 화재 예방 점검도 강화된다.
 sources:
-  - https://www.vietnam.vn/ko/san-bay-lien-khuong-tang-chuyen-phuc-vu-festival-hoa-da-lat-2026
-  - https://www.vietnam.vn/ko/chu-dong-phong-chay-bao-dam-an-toan-mua-festival-hoa-da-lat
-status: approved
+- https://www.vietnam.vn/ko/san-bay-lien-khuong-tang-chuyen-phuc-vu-festival-hoa-da-lat-2026
+- https://www.vietnam.vn/ko/chu-dong-phong-chay-bao-dam-an-toan-mua-festival-hoa-da-lat
+status: published
+published_id: c-a87531dbfdac030f37ab95863cfbcf99a353e48b
+published_on: '2026-12-14'
 ---
 베트남 달랏의 관문인 리엔쿠옹 공항이 12월 항공편을 늘린다. 전월보다 72편이 더 뜨며, 달랏 꽃 축제와 연말 관광 수요에 대비한 조치다.
 

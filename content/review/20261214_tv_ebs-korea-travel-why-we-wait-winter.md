@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '한국기행' 겨울이 기다려지는 이유, 지리산 장터목대피소 마지막 겨울부터 모슬포 대방어까지"
+title: EBS '한국기행' 겨울이 기다려지는 이유, 지리산 장터목대피소 마지막 겨울부터 모슬포 대방어까지
 source_name: ''
 source_url: ''
-summary: EBS1 '한국기행'이 14일부터 18일까지 평일 밤 9시 35분 '겨울이 기다려지는 이유'를 방송한다. 첫 편은 내년 공사를 앞둔 지리산 장터목대피소의 마지막 겨울이다. 정선 오지와 제주 모슬포, 세종 조치원 호떡집도 찾아간다.
+summary: EBS1 '한국기행'이 14일부터 18일까지 평일 밤 9시 35분 '겨울이 기다려지는 이유'를 방송한다. 첫 편은 내년 공사를 앞둔
+  지리산 장터목대피소의 마지막 겨울이다. 정선 오지와 제주 모슬포, 세종 조치원 호떡집도 찾아간다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005717667
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005717667
+status: published
+published_id: c-e5400e991c59e198a4576f63c4a65fee8ed947a3
+published_on: '2026-12-14'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 편 · 겨울이 기다려지는 이유

@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '세계테마기행' 중국고사유랑3, 저장·푸젠·장시성 산수를 4일간 유람"
+title: EBS '세계테마기행' 중국고사유랑3, 저장·푸젠·장시성 산수를 4일간 유람
 source_name: ''
 source_url: ''
-summary: EBS1 '세계테마기행'이 14일부터 17일까지 '중국고사유랑3'을 방송한다. 저장성·푸젠성·장시성의 산수와 수향을 찾아간다. 중어중문학 김성곤 교수가 큐레이터를 맡는다.
+summary: EBS1 '세계테마기행'이 14일부터 17일까지 '중국고사유랑3'을 방송한다. 저장성·푸젠성·장시성의 산수와 수향을 찾아간다. 중어중문학
+  김성곤 교수가 큐레이터를 맡는다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005717694
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005717694
+status: published
+published_id: c-cd3ef250c9f01df96884707d14f218985d4a2009
+published_on: '2026-12-14'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 편 · 중국고사유랑3
