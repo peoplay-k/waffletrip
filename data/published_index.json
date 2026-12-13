@@ -2749,6 +2749,7 @@
     "10555953573b7ee9432b9cb4f1ea532d33528588",
     "10557afe791976583362d2bdb97f454d4f46573a",
     "1055860184ed25bd85b308f52e827d4e85814ed1",
+    "1057b6a4ded97fcf08f84f5fc490fd2f4f40203d",
     "10592c46c97ab962f4471c9647bae50d858e9d03",
     "1059872083726dc3b7b63efbad7deed3e4d5c5e2",
     "105a98761ed4039a184dfec2c3c77d3bc06074d2",
@@ -3465,6 +3466,7 @@
     "14be48e033216c920c8e0ec082d20491a9b8fd05",
     "14beb817b3d03099cf0fa8c99e54d61daea4f275",
     "14bfc2f8549f8229ac6c438e77c87658bced6504",
+    "14c262266b44da8a08033986e83b51a2c5c6af9f",
     "14c5a2b80c07776e392c80e50f5d85f277a64ca2",
     "14c638761b1df2879260b58b16118d5f0b2c6d26",
     "14c6eb41c6c1369c16cbc5a7299eb79fcb3d0477",
@@ -32301,6 +32303,7 @@
     "c-196f265862f84568f1f888ae6a10357f9d3cbd46",
     "c-1980376ae96700944ff7af53ab703146db8e7635",
     "c-19972971961aacb5459076b757ba4992b02ce5f4",
+    "c-19a736cf4b7598fb165d60006ca320cfddc85b67",
     "c-19b2efe6d1a63e99439af673a27a4f8ee127fc3d",
     "c-19b8f35ff3853ebca206dfa6afb98619586db20f",
     "c-19c7cb5ae2ea2186ef70e420009959fdf282333b",
@@ -32792,6 +32795,7 @@
     "c-6f63594988f16f4cf1c7d706d082c80114e725cc",
     "c-6f6844d91385f68f4be50fa094afaf64e1d29fb7",
     "c-6f6858cfd4bb56223154468c2adbef887f62c6c2",
+    "c-6f737b315ebc70f646e80bc689293bf39a85cfc0",
     "c-6f96e3e94fbe94e6f822a3155dcc23420e00b645",
     "c-706bbc8503717ca6c651830e82aaaf639401830c",
     "c-7070b2933ebac58e6de81b6419aa0e18c9347556",
@@ -32863,6 +32867,7 @@
     "c-7907bb3f0e578c02f08c2f81c99816ee11a2a3c0",
     "c-79184ca80313da16d38554e4bb3c958f5090626f",
     "c-79833b870541e851a2c70975d9d3b4bc5277d573",
+    "c-7985f19dda6a74be73737c44c408376b49eda722",
     "c-79afe6702bb24f1272018b4467a2c4faa8ad852f",
     "c-79b6bba5f7e35e939a3763a0ec8cd378f0b75043",
     "c-79c077694eba6acce7b9c97d78bd048dc20ed8a4",
@@ -33070,6 +33075,7 @@
     "c-9b5b166c8085e57e179e50bddb9d7431fab98c56",
     "c-9b5f2304315a6dc4a75c0e7e61ee10e023193b91",
     "c-9bb13e66c171396c66c28b55b430da00c6347542",
+    "c-9bdeadb86810e38dc5223db67d9cf0afeb1e68d5",
     "c-9bea0981faefe69a98c7112eb9a882cb92de096c",
     "c-9c00be4778f5c66b005ceb0e8817a031eb144779",
     "c-9c36d9f73f07555ab530709018ddd0e8697703af",
@@ -33523,6 +33529,7 @@
     "c-e9777269e1cdea9815e8f3301bb6900ba211c122",
     "c-e9af423d6c19c2ee35b94f9bc2abda57d761a908",
     "c-e9e0692fab5df589a86505d3657c2a3dfd144c26",
+    "c-ea03dea27f1913f2124366f16b6d961a1c33af09",
     "c-ea06933d49d961fd271509f1cfb950e077ce22af",
     "c-ea2f7df1be621ca16dac7c4a57be1f5ed73d340d",
     "c-ea6a1f045965dd90ab5f7f8acc07981f77afd186",
@@ -33598,6 +33605,7 @@
     "c-f59d324759d192bd560dd76b4bac976a00527051",
     "c-f5a7456d3b763aa6834dddc09ec5ec42472b85a8",
     "c-f5bd5d220a224f2fc098b714c5553ccfdcd30b1d",
+    "c-f5ff697e7f70b6e80703b33a191f355db21b53bb",
     "c-f691403f81d2a27c54ce635ff6b0365641bcdf41",
     "c-f6ae0158a15a48066f5b0dfbf8a8d7e6d323f711",
     "c-f6b4f3118cff091f44efcb459b02be023eb00915",
@@ -204193,6 +204201,62 @@
       "title": "푸꾸옥 경전철 노선은 2027년 6월 30일 이전에 시범 운행을 실시할 예정이다.",
       "date": "2026-12-14",
       "region": "vietnam",
+      "grade": "B"
+    },
+    {
+      "id": "c-6f737b315ebc70f646e80bc689293bf39a85cfc0",
+      "title": "아시아나항공, 16일 하네다발 OZ1035편 끝으로 38년 독자 운항 마침표",
+      "date": "2026-12-14",
+      "region": "industry",
+      "grade": "C"
+    },
+    {
+      "id": "c-7985f19dda6a74be73737c44c408376b49eda722",
+      "title": "출국납부금 개편 전 발권했다면…관광기금 3000원·질병퇴치기금 1000원 환급",
+      "date": "2026-12-14",
+      "region": "industry",
+      "grade": "C"
+    },
+    {
+      "id": "c-f5ff697e7f70b6e80703b33a191f355db21b53bb",
+      "title": "인천공항, 글로벌트래블러 '아시아 최고 공항' 10년 연속 1위",
+      "date": "2026-12-14",
+      "region": "industry",
+      "grade": "C"
+    },
+    {
+      "id": "c-ea03dea27f1913f2124366f16b6d961a1c33af09",
+      "title": "아이브 장원영, '뮤직뱅크 글로벌 페스티벌 인 재팬' MC…5년 연속 KBS 연말 무대",
+      "date": "2026-12-14",
+      "region": "",
+      "grade": "C"
+    },
+    {
+      "id": "c-19a736cf4b7598fb165d60006ca320cfddc85b67",
+      "title": "세븐틴 V8 미니 1집, 빌보드 '2026 K팝 최고의 앨범 25선' 1위",
+      "date": "2026-12-14",
+      "region": "",
+      "grade": "C"
+    },
+    {
+      "id": "c-9bdeadb86810e38dc5223db67d9cf0afeb1e68d5",
+      "title": "EBS '지식채널e' 14일 '120년째 추적 중', 알츠하이머 연구 120년…가짜 노동·AI 상담까지",
+      "date": "2026-12-14",
+      "region": "",
+      "grade": "C"
+    },
+    {
+      "id": "1057b6a4ded97fcf08f84f5fc490fd2f4f40203d",
+      "title": "Christmas spending budget in Japan up 9.9% as consumers celebrate at home",
+      "date": "2026-12-14",
+      "region": "japan",
+      "grade": "B"
+    },
+    {
+      "id": "14c262266b44da8a08033986e83b51a2c5c6af9f",
+      "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
+      "date": "2026-12-14",
+      "region": "japan",
       "grade": "B"
     }
   ]

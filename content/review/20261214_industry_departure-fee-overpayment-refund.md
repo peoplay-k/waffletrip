@@ -7,16 +7,18 @@ kind: 해설
 title: 출국납부금 개편 전 발권했다면…관광기금 3000원·질병퇴치기금 1000원 환급
 source_name: ''
 source_url: ''
-summary: 출국납부금 인하·폐지 전에 항공권을 사고 시행일 뒤 출국했다면 과납분을 돌려받는다. 관광진흥개발기금은 3000원, 어린이는 1만 원이다. 국제질병퇴치기금은 1000원으로 최대 1만1000원이다.
+summary: 출국납부금 인하·폐지 전에 항공권을 사고 시행일 뒤 출국했다면 과납분을 돌려받는다. 관광진흥개발기금은 3000원, 어린이는 1만 원이다.
+  국제질병퇴치기금은 1000원으로 최대 1만1000원이다.
 sources:
 - https://www.etoday.co.kr/news/view/2658513
 - https://www.vegannews.co.kr/news/article.html?no=420711
 - https://www.gukjenews.com/news/articleView.html?idxno=3779919
 - https://newneek.co/@saltylife/article/48958
 - https://www.koreaiin.com/news/995965
-status: approved
+status: published
+published_id: c-7985f19dda6a74be73737c44c408376b49eda722
+published_on: '2026-12-14'
 ---
-
 해외여행을 다녀온 여행객은 항공권 값에 들어 있던 출국납부금 일부를 돌려받을 수 있다.
 출국납부금이 내리고 국제질병퇴치기금이 없어지면서 생긴 과납분이다.
 신청은 온라인으로 한다.

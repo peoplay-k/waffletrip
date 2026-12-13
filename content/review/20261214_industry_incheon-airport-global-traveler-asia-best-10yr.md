@@ -7,16 +7,18 @@ kind: 해설
 title: 인천공항, 글로벌트래블러 '아시아 최고 공항' 10년 연속 1위
 source_name: ''
 source_url: ''
-summary: 인천국제공항이 글로벌트래블러 독자 평가에서 '아시아 최고 공항'에 뽑혔다. 10년 연속 1위다. 11월 국제선 여객은 656만 명으로 역대 최대였다.
+summary: 인천국제공항이 글로벌트래블러 독자 평가에서 '아시아 최고 공항'에 뽑혔다. 10년 연속 1위다. 11월 국제선 여객은 656만 명으로
+  역대 최대였다.
 sources:
 - https://www.mk.co.kr/news/culture/12232649
 - https://www.dt.co.kr/article/12099734
 - https://www.etoday.co.kr/news/view/2659810
 - https://www.khan.co.kr/article/202612101125001
 - https://www.1gan.co.kr/news/articleView.html?idxno=431550
-status: approved
+status: published
+published_id: c-f5ff697e7f70b6e80703b33a191f355db21b53bb
+published_on: '2026-12-14'
 ---
-
 인천국제공항이 미국 글로벌트래블러 독자 설문에서 '아시아 최고 공항' 1위에 올랐다.
 10년 연속이다.
 싱가포르 창이, 대만 타오위안, 일본 하네다공항을 앞섰다.

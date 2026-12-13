@@ -529,79 +529,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## [4K] 전도연, 수상 후 눈물… "'칸의 여왕' 무게 견디기 쉽지 않았다" | Jeon Doyeon '2026 올해의 여성영화인상' 시상식
-- 채널 iMBC연예 · 조회수 420,544회 · 4일 전
+- 채널 iMBC연예 · 조회수 420,611회 · 4일 전
 - `@youtube oNogZNZmsD8` · https://www.youtube.com/watch?v=oNogZNZmsD8
-  ---------------------------------------------------------------------------- #전도연 #가능한사랑 #iMBC연예뉴스 비즈니스 광고 문의 : imbcenews@imbc.co.kr ★iMBC 연예뉴스 공식 홈페이지 ☞ iMBC연예 : http://enews.imbc.com ★구독! 좋아요! iMBC연예뉴스 영상 취재 ☞ https://www.youtube.com/@imbc_news ★ 연예가 핫소식 iMBC 연예 트위터 ☞ https://x.com/imbcenews
 
 ## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
 - 채널 KBS Drama · 조회수 317,034회 · 7일 전
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
-  한결(윤하빈)의 목소리가 자꾸 들리는 듯해 힘겨워하던 규림(안희연)은 무너지지 않으려 애써 버티며 다시 일상으로 돌아가고, 한결을 되찾기 위한 준비에도 나선다. 규영(박유나)은 흥식(배정남)이 자꾸만 의식되고, 정우(민진웅)에게 고백 아닌 고백을 받은 서현(이주연) 역시 혼란스러운데... 한편, 한결에게 사과하려고 연락한 옥선(진경)은 한결로부터 묘한 얘기를 듣게 되는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https:/
 
 ## [12월 15일 예고] 공명×한효주×유재석×유연석, 네 사람의 케미가 돋보이는 미션 정복기⭐
-- 채널 SBS Entertainment · 조회수 263,649회 · 5일 전
+- 채널 SBS Entertainment · 조회수 263,719회 · 5일 전
 - `@youtube M6Zz5WpiD54` · https://www.youtube.com/watch?v=M6Zz5WpiD54
-  예 능 | 틈만 나면, 70회 본방송 | 12월 15일 화요일 밤 9시 #틈만나면 #공명 #한효주 Copyright ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지
 
 ## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 222,636회 · 1일 전
+- 채널 KBS Drama · 조회수 222,809회 · 1일 전
 - `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
-  한결(윤하빈)과의 재회에 감격한 것도 잠시, 한결은 규림(안희연)에게 선을 그으며 한 발짝 더 멀어진다. 석연치 않은 한결의 말과 행동이 마음에 걸린 무진(하석진)은 그 이유를 알아보기 위해 한결을 찾아가고... 한편, 흥식(배정남)과 윤진(미람)의 관계가 자꾸만 신경 쓰이는 규영(박유나)은 자신도 알 수 없는 마음에 혼란스러워지는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wav
 
 ## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
 - 채널 KBS Drama · 조회수 185,334회 · 7일 전
 - `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
-  상대등 수품이 의문의 죽음을 당한다. 신라가 혼란에 빠진 가운데, 기력이 쇠한 선덕여왕은 춘추에게 왕위를 물려주려 하지만, 이를 거절한 춘추는 신라를 위해 왜나라로 향한다. 그러자 그의 빈자리를 노린 비담이 반란을 일으키는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [문무] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/munmu/ ＃이현욱 ＃장혁 ＃문무 600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마 문무, Sword & Silence 이현욱, 장혁, 김강우, 박성웅, 정웅인 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : ht
 
 ## MJ (ASTRO) - A Whale in Grey｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 176,820회 · 6일 전
+- 채널 1theK Live - 원더케이 라이브 · 조회수 177,401회 · 6일 전
 - `@youtube T1OtZkK-wfg` · https://www.youtube.com/watch?v=T1OtZkK-wfg
-  MJ (엠제이) - 아스팔트 위의 고래｜야외녹음실｜Beyond the Studio｜LIVE #MJ#엠제이#아스팔트위의고래#AWhaleinGrey#야외녹음실#BeyondtheStudio#New1theKOriginal#1theK#1theK_Live#원더케이#원더케이오리지널#원더케이라이브 K-POP의 모든 즐거움이 여기에, 1theK(원더케이)의 라이브 콘텐츠를 만나보세요! K-POP Wonderland, 1theK All the joys of K-pop here! 1theK has a wide variety of Original Live Content ▶1theK YouTube https://www.youtube.com/1theK ▶1theK Originals YouTube https://www.youtube.com/1theKOriginals ▶1theK Live YouTube https://www.youtube.com/@1theKLive ▶1theK Instagram https://w
 
 ## [10화 예고] 결국 네가 그렇게 탐내던 왕좌에 앉았구나 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 169,479회 · 1일 전
+- 채널 KBS Drama · 조회수 169,726회 · 1일 전
 - `@youtube b4gbcRD2pDA` · https://www.youtube.com/watch?v=b4gbcRD2pDA
-  법민은 계략으로 비담의 반란군을 흔들지만 접전을 막을 순 없다. 둘로 갈라진 신라군이 서로를 향해 칼을 겨누기 직전, 밤하늘 위로 유성이 떠오르는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [문무] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/munmu/ ＃이현욱 ＃장혁 ＃문무 600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마 문무, Sword & Silence 이현욱, 장혁, 김강우, 박성웅, 정웅인 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
 ## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 154,830회 · 2일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 156,083회 · 2일 전
 - `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
-  티네이저 TNAGR 'Ballin'’｜On the Spot｜온더스팟 #티네이저#TNAGR#Ballin#온더스팟#OntheSpot #New1theKOriginal#1theK#원더케이#원더케이오리지널 K-POP Wonderland, 1theK K-POP의 모든 즐거움이 여기에, 다양한 원더케이 오리지널 컨텐츠를 만나보세요! K-POP Wonderland, 1theK All the joys of K-pop here! 1theK has a wide variety of Original Content ▶1theK YouTube https://www.youtube.com/1theK ▶1theK Originals YouTube https://www.youtube.com/1theKOriginals ▶1theK Live YouTube https://www.youtube.com/@1theKLive ▶1theK Instagram https://www.instagram.com/1thek/ ▶1theK Li
 
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 113,207회 · 0일 전
+- 채널 KBS Drama · 조회수 119,604회 · 0일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
-  현범(양대혁)은 울면서 규림(안희연)에게 그동안 말하지 못했던 솔직한 속마음을 털어놓고, 예상치 못한 그의 진심에 규림은 복잡한 마음에 휩싸인다. 한편, 무진(하석진)을 찾아온 현범은 뜻밖의 부탁을 하고, 마주 앉은 두 사람 사이에는 묘한 신경전이 흐르는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : http
 
 ## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 110,923회 · 2일 전
+- 채널 KBS Drama · 조회수 111,070회 · 2일 전
 - `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
-  [78화 예고] 당연히 받아야 할 벌을 받은 거야 Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [욕망의 덫] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/yokmang/pc/index.html ＃장서희 ＃전혜원 ＃욕망의덫 살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극 욕망의 덫, A Trap Called Desire 장서희, 전혜원, 설정환, 주새벽, 윤해영, 유태웅 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
 ## 신의 구슬 3회 예고편 - 적장의 이름을 아느냐
-- 채널 JTBC Drama · 조회수 108,432회 · 7일 전
+- 채널 JTBC Drama · 조회수 108,476회 · 7일 전
 - `@youtube XKJ13QRVTNI` · https://www.youtube.com/watch?v=XKJ13QRVTNI
-  신의 구슬 3회 예고편 - 적장의 이름을 아느냐 몽골 사신단이 호송대 중 한 명의 시신을 돌려주며 항복을 재차 요구하고, 조정 내에서는 호송대의 생사 확인을 두고 큰 논쟁이 벌어진다. 백결(안보현)은 자신의 명령을 제대로 따르지 않는 호송대와의 불편한 관계가 지속되고, 호송대원들은 명주로 가야하는 임무의 진짜 이유가 무엇인지 의문을 가진다. 한편, 백결과 최구(이성민)는 몽골군에게서 정보를 알아내는 과정에서 걸승(하윤경)이 연관되어 있다는 사실을 알게 되는데... JTBC 토일드라마 〈신의 구슬〉 12월 12일(토) 밤 10시 40분 방송 #신의구슬 #JTBC토일드라마 #안보현 #이성민 #수현 #하윤경 #윤균상
 
 ## [77화 예고] 이번엔 정말 믿어도 되는거죠? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 100,591회 · 3일 전
+- 채널 KBS Drama · 조회수 100,545회 · 3일 전
 - `@youtube n3PqvRDKgtA` · https://www.youtube.com/watch?v=n3PqvRDKgtA
-  미란이 전무에 올라 이사진을 등에 업고 세를 넓히는 사이, 은설은 미란의 뒤를 본격적으로 캐기 시작한다. 한편, 석진이 끝내 마음을 굳히자, 소연은 홀로 영훈을 찾아가는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [욕망의 덫] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/yokmang/pc/index.html ＃장서희 ＃전혜원 ＃욕망의덫 살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극 욕망의 덫, A Trap Called Desire 장서희, 전혜원, 설정환, 주새벽, 윤해영, 유태웅 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.fa
 
 ## [가족관계증명서 100회 예고] ＂감옥 가는 거야?＂, MBC 261214 방송
-- 채널 MBCdrama · 조회수 94,290회 · 2일 전
+- 채널 MBCdrama · 조회수 94,583회 · 2일 전
 - `@youtube Nu43mGlvRbI` · https://www.youtube.com/watch?v=Nu43mGlvRbI
-  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
 
 ## [가족관계증명서 96회 예고] ＂네가 그랬니?＂, MBC 261208 방송
 - 채널 MBCdrama · 조회수 68,260회 · 6일 전
 - `@youtube 6x5Cnrol6uw` · https://www.youtube.com/watch?v=6x5Cnrol6uw
-  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
 
-## [3화 예고] "살려주세요" 사건을 파헤치던 이제훈에게 도착한 무전! 위기에 빠진 안재홍의 운명은? #두번째시그널
-- 채널 tvN DRAMA · 조회수 64,930회 · 5일 전
-- `@youtube cVRHiL4RQXI` · https://www.youtube.com/watch?v=cVRHiL4RQXI
-  티빙에서 스트리밍 : https://tving.onelink.me/xHqC/ii9qteps "무전은 다시 시작될 거예요" 시그널, 그 두 번째 이야기 tvN 〈두번째 시그널〉 [월화] 밤 10시 방송 #tvN #두번째시그널 #SignalPart2 #즐거움엔20tvN #스트리밍은TVING #티빙에서스트리밍
+## [가족관계증명서 99회 예고] ＂죽었나 봐...＂, MBC 261211 방송
+- 채널 MBCdrama · 조회수 62,942회 · 3일 전
+- `@youtube 18L0J8lfvOk` · https://www.youtube.com/watch?v=18L0J8lfvOk
 
 
 
@@ -832,6 +817,34 @@
 자세한 이야기는 12월 14일 월요일 오전 10시 30분, SBS <세상에서 가장 아름다운 여행>을 통해 확인할 수 있다.
 Copyright © SBS & SBSi. All rights reserved.
 무단 전재, 재배포 및 AI학습 이용 금지
+
+## EBS 다큐프라임 — 12/15 방송
+- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005717940
+- 보도자료 제목: EBS 다큐프라임 한지 2부 '숨' 방송 (12월 15일 밤 10시 50분, EBS1)
+
+“‘결’로 빚어, ‘숨’으로 깨어나, 마침내 ‘길’로 흐르다”
+현대인과 한지의 시대를 뛰어넘은 공존
+EBS <다큐프라임 – 한지> 통해
+오늘의 일상에 깃든 ‘한지의 숨’을 느끼다
+- 출판계·도서전 등 MZ세대 감성을 저격한 한지의 세련된 변신
+- 사찰 제지부터 불교 의례용 지화(紙花)까지 … 불교계의 변함없는 한지 사랑
+- 현대 건축에 스며든 한옥의 온기 ... 건축계 사로잡은 한지의 재발견
+* 방송일시 : 2026년 12월 15일 (화) 밤 10시 50분, EBS1
+우리의 한지가 유네스코 인류무형문화유산에 등재되었다.
+장인의 섬세한 손길과 공동체 정신, 그리고 친환경적 제조 기술이 담긴 한지의 독창적 가치가 세계적으로 높게 평가받은 것이다. 최근에는 한지가 세대를 막론하고 사랑받는 문화유산으로 거듭나고 있는 가운데, EBS는 현대인의 일상에 깊이 스며든 한지의 다채로운 매력을 살펴보는 다큐멘터리 <다큐프라임 - 한지> 3부작을 방송한다.
+과거에 왕실과 사대부만이 향유할 수 있을 만큼 귀한 대접을 받았던 한지는 오늘날 현대인의 삶 가장 가까운 곳에서 함께 살아 숨 쉬며 그 진가를 빛내고 있다. 최근 서울국제도서전 등 주요 도서 행사에서 가격 문턱을 낮춘 기계 한지 인쇄 서적이 확산되면서, 한지는 전통의 가치를 유지한 채 MZ세대에게도 친근한 소재로 자리매김했다.
+역사적으로 국내 주요 사찰들은 불경 간행과 기록 보존을 위해 한지 제작 기술을 고도화하며 우리 종이의 문화를 선도해 왔다. 이러한 전통은 오늘날까지 사찰 제지 연구와 불교 의례용 꽃인 ‘지화(紙花)’ 제작 등을 통해 그 맥을 굳건히 잇고 있다. 시들지 않으면서 자연으로 환원되는 친환경적 특성의 한지는 예부터 현재까지 불교계와 깊은 인연을 맺으며 변함없이 사랑받고 있다.
+한지는 우리 일상 속 건축 공간과 라이프스타일 전반에도 깊이 스며들고 있다. 벽과 장판, 창호에 한옥 특유의 포근함을 담은 한지 마감재가 현대 건축 공간에도 폭넓게 적용되며, 도심 속 현대인들에게 치유와 휴식을 선사하는 것이다. 전통의 미학과 현대적 실용성을 모두 아우르는 한지는 건축과 주거 공간을 넘어 그 활동 무대를 넓혀갈 전망이다.
+오늘날 한지는 과거에 머무르지 않고 현대인의 일상에서 살아 숨 쉬며 젊은 세대의 감성까지 사로잡으며 대중화의 물결을 확산시키고 있다. 문화체육관광부가 주최하고 한국공예·디자인문화진흥원 주관으로 기획된 EBS <다큐프라임 - 한지> 2부 ‘숨’에서는 일상에 깃든 한지의 무궁무진한 매력을 담아낸다. EBS <다큐프라임 - 한지> 2부 ‘숨’은 12월 15일(화) 밤 10시 50분 EBS 1TV에서 방송되며, EBS 홈페이지에서 다시 볼 수 있다.
+*관련 사진은 EBS 기관 홈페이지(about.ebs.co.kr)-사이버홍보실-하이라이트, 해당 방송 날짜에 있습니다.끝.
+/kor/images/respond/sub/icon_file.jpg -->
+첨부파일
+[261214]_EBS_다큐프라임_한지_2부_'숨'_방송_(12월_15일_밤_10시_50분,_EBS1).hwp
+[261214]_다큐프라임_한지_스틸모음.jpg
+[261214]_다큐프라임_한지_스틸컷.zip이전글
+이전 게시글이 없습니다.다음글
+[세계테마기행] 중국고사유랑遊浪3 (12월 14일 ~ 12월 17일 저녁 8시 40분, EBS1)
+목록
 
 ---
 수집 실패: MBC 목록: timed out

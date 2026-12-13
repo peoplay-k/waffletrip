@@ -7,16 +7,18 @@ kind: 해설
 title: 아시아나항공, 16일 하네다발 OZ1035편 끝으로 38년 독자 운항 마침표
 source_name: ''
 source_url: ''
-summary: 아시아나항공 편명의 마지막 항공편은 16일 밤 김포에 내리는 'OZ1035'편이다. 조종사노조와 노동조합은 이날 김포공항에서 고별 행사를 연다. 17일부터 제휴카드 마일리지는 0.82 비율로 스카이패스에 쌓인다.
+summary: 아시아나항공 편명의 마지막 항공편은 16일 밤 김포에 내리는 'OZ1035'편이다. 조종사노조와 노동조합은 이날 김포공항에서 고별
+  행사를 연다. 17일부터 제휴카드 마일리지는 0.82 비율로 스카이패스에 쌓인다.
 sources:
 - http://www.ggilbo.com/news/articleView.html?idxno=1198457
 - https://www.sedaily.com/article/20126082
 - https://www.mk.co.kr/news/business/12232798
 - https://www.hankookilbo.com/news/article/A2026121116000002217
 - https://www.mt.co.kr/finance/2026/12/12/2026121114502483399
-status: approved
+status: published
+published_id: c-6f737b315ebc70f646e80bc689293bf39a85cfc0
+published_on: '2026-12-14'
 ---
-
 아시아나항공이 16일 마지막 비행으로 38년 독자 운항을 마친다.
 17일부터는 대한항공과 한 회사로 하늘을 난다.
 

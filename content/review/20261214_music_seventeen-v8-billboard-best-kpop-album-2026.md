@@ -8,14 +8,16 @@ kind: 해설
 title: 세븐틴 V8 미니 1집, 빌보드 '2026 K팝 최고의 앨범 25선' 1위
 source_name: ''
 source_url: ''
-summary: 세븐틴 유닛 'V8'의 미니 1집이 올해 최고의 K팝 앨범으로 꼽혔다. 빌보드가 11일 발표한 '25선'에서 1위다. V8은 디에잇과 버논이 함께한 유닛이다.
+summary: 세븐틴 유닛 'V8'의 미니 1집이 올해 최고의 K팝 앨범으로 꼽혔다. 빌보드가 11일 발표한 '25선'에서 1위다. V8은 디에잇과
+  버논이 함께한 유닛이다.
 sources:
 - https://enews.imbc.com/News/RetrieveNewsInfo/527945
 - https://www.yna.co.kr/view/AKR20261210143600005
 - https://www.chosun.com/entertainments/music/2026/12/11/HA4GEMZRGIYWKM3EMJSTGNDBGQ/
-status: approved
+status: published
+published_id: c-19a736cf4b7598fb165d60006ca320cfddc85b67
+published_on: '2026-12-14'
 ---
-
 그룹 세븐틴의 유닛 V8이 올해 최고의 K팝 앨범을 낸 팀으로 꼽혔다.
 V8은 디에잇과 버논 두 멤버로 꾸린 유닛이다.
 미국 빌보드 스태프가 고른 올해의 K팝 앨범 목록에서 첫 줄을 차지했다.

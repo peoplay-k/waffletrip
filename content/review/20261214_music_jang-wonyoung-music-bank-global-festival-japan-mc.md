@@ -8,14 +8,16 @@ kind: 해설
 title: 아이브 장원영, '뮤직뱅크 글로벌 페스티벌 인 재팬' MC…5년 연속 KBS 연말 무대
 source_name: ''
 source_url: ''
-summary: 아이브 장원영이 '2026 뮤직뱅크 글로벌 페스티벌 인 재팬' MC를 맡았다. 5년 연속 KBS 연말 음악 축제 진행이다. 무대는 13일 도쿄 국립경기장이고 배우 김재원과 함께 진행을 맡았다.
+summary: 아이브 장원영이 '2026 뮤직뱅크 글로벌 페스티벌 인 재팬' MC를 맡았다. 5년 연속 KBS 연말 음악 축제 진행이다. 무대는
+  13일 도쿄 국립경기장이고 배우 김재원과 함께 진행을 맡았다.
 sources:
 - https://enews.imbc.com/News/RetrieveNewsInfo/528012
 - https://www.starnewskorea.com/music/2026/12/10/2026121010215763800
 - https://www.starnewskorea.com/star/2026/12/12/2026121211351269640
-status: approved
+status: published
+published_id: c-ea03dea27f1913f2124366f16b6d961a1c33af09
+published_on: '2026-12-14'
 ---
-
 그룹 아이브의 장원영이 KBS 연말 음악 축제 진행을 5년 연속 맡았다.
 올해 무대는 일본 도쿄였다.
 

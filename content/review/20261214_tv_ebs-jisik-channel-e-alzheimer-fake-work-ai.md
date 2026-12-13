@@ -8,12 +8,14 @@ kind: 보도자료
 title: EBS '지식채널e' 14일 '120년째 추적 중', 알츠하이머 연구 120년…가짜 노동·AI 상담까지
 source_name: ''
 source_url: ''
-summary: EBS1 '지식채널e'가 14일부터 16일까지 밤 12시 40분 세 편을 내보낸다. 첫날은 알츠하이머병 연구 120년을 되짚는다. 이어 '가짜 노동'과 AI 상담 서비스를 다룬다.
+summary: EBS1 '지식채널e'가 14일부터 16일까지 밤 12시 40분 세 편을 내보낸다. 첫날은 알츠하이머병 연구 120년을 되짚는다.
+  이어 '가짜 노동'과 AI 상담 서비스를 다룬다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005717647
-status: approved
+status: published
+published_id: c-9bdeadb86810e38dc5223db67d9cf0afeb1e68d5
+published_on: '2026-12-14'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 지식채널e | 주제 · 알츠하이머·가짜 노동·AI 상담
 > 방송 · 2026년 12월 14일(월)~16일(수) 밤 12시 40분
