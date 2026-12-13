@@ -11,7 +11,9 @@ summary: 대한항공이 아시아나항공과의 통합 시스템을 가동하�
   않는다. 예약 조회와 체크인은 점검 중에도 쓸 수 있다.
 sources:
 - http://www.jemin.com/news/articleView.html?idxno=851470
-status: approved
+status: published
+published_id: c-ad2037a6391462f375b844612c28b931c43cef7f
+published_on: '2026-12-13'
 ---
 대한항공이 17일 홈페이지 점검에 들어간다.
 아시아나항공과의 통합 시스템을 가동하는 날이다.

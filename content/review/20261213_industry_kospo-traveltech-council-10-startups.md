@@ -13,9 +13,10 @@ sources:
 - https://www.mt.co.kr/future/2026/12/10/2026121010061264719
 - https://www.hankyung.com/article/202612100929i
 - https://www.fnnews.com/news/202612101010213511
-status: approved
+status: published
+published_id: c-daa15def8c58b187db0a5bc5ab59a905e5234731
+published_on: '2026-12-13'
 ---
-
 외국인 관광객을 상대하는 여행 스타트업 10곳이 정책 창구를 따로 만들었다. 숙박과 여행 예약, 액티비티, 이동 서비스 기업들이 한데 모였다.
 
 ## 코스포 산하 협의체로 출범

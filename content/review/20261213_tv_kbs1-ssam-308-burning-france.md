@@ -8,12 +8,14 @@ kind: 보도자료
 title: '''이슈 PICK 쌤과 함께'' 308회, 불타는 프랑스…유럽은 왜 분노하는가'
 source_name: ''
 source_url: ''
-summary: KBS1 '이슈 PICK 쌤과 함께' 308회가 13일 저녁 7시 10분 방송된다. 윤석준 교수가 프랑스 대규모 시위의 배경을 짚는다. 불평등과 '문화자본', 정치 양극화를 차례로 다룬다.
+summary: KBS1 '이슈 PICK 쌤과 함께' 308회가 13일 저녁 7시 10분 방송된다. 윤석준 교수가 프랑스 대규모 시위의 배경을 짚는다.
+  불평등과 '문화자본', 정치 양극화를 차례로 다룬다.
 sources:
 - https://program.kbs.co.kr/1tv/culture/ssam
-status: approved
+status: published
+published_id: c-cd9bce1fa4cb4edf79563bbfdb575a4c6ad6166d
+published_on: '2026-12-13'
 ---
-
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 이슈 PICK 쌤과 함께 | 회차 · 308회
 > 방송 · 2026년 12월 13일(일) 저녁 7시 10분

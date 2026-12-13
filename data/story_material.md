@@ -204,13 +204,6 @@
   - 비즈월드: [비즈월드] 여기어때(대표 정명훈)가 국내외 여행 경험을 후기로 공유하는 여행 커뮤니티의 새 멤버를 모집한다. 여기어때는 이달 말까지 ‘트립홀릭’ 시즌7에서 활동할 멤버 약 1000명을 선발한다고 13일 밝혔다.
     http://www.bizwnews.com/news/articleView.html?idxno=154965
 
-### 12.29 무안공항 제주항공 여객기참사 희생자 합동 천도재
-- 매체 2곳 · YTN · 뉴시스  ← 여러 곳이 썼다
-  - 뉴시스: [무안=뉴시스] 이현행 기자 = 12일 오후 전남광주 무안국제공항 활주로에서 12.29 무안공항 제주항공 여객기참사 희생자 합동 천도재가 열리고 있다. 2026.12.12.
-    https://www.newsis.com/view/NISI20261212_0021565961
-  - YTN: 2년 가까이 시간 멈춰 선 무안공항 콘크리트 둔덕 / 8개월 동안 유해 재수색…1,800여 점 추가 발견 / 유해 감식·신원 확인 종료…합동 천도재 봉행
-    https://www.ytn.co.kr/_ln/0115_202612122308215858
-
 ### 제주항공 참사 희생자 넋 기린 합동천도재…"진실 밝혀지길"
 - 매체 2곳 · SBS 뉴스 · 연합뉴스  ← 여러 곳이 썼다
   - 연합뉴스: (무안=연합뉴스) 민현기 기자 = 12·29 제주항공 여객기 참사 초기 수습 과정에서 누락됐다가 재수색을 통해 추가로 수습된 희생자 유해의 안식. ..
@@ -266,6 +259,11 @@
     https://news.bizwatch.co.kr/article/industry/2026/12/08/0003
   - 조선비즈: 대한항공, GE에어로 비행 리뷰 플랫폼 도입 안전 운항 강화
     https://biz.chosun.com/industry/company/2026/12/08/BE34QGV3D5EENBUCRG535NNFJE/
+
+### [주말판] 겨울 비엔나를 거니는 완벽한 동선
+- 매체 1곳 · 트래블데일리
+  - 트래블데일리: 비엔나의 겨울은 왈츠의 선율을 타고 찾아온다. 지난 11월 11일 오전 11시 11분, 그라벤(Graben) 거리 한복판을 수놓은 공개 왈츠로 무도회 시즌이 막이 올랐고 새해의 첫 아침이 밝으면 무지크페라인(Musikverein) 황금홀에서 웅장한 신년 음악회의 첫 음이 울린다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=72995
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 31건)
 
@@ -440,6 +438,11 @@
   - 강원도민일보: 
     https://www.kado.net/news/articleView.html?idxno=2090815
 
+### [stage] [Pocus 서울 공연 해설] 《식스 더 뮤지컬》 12월 15일 개막… 토니상 2관왕의 80분 팝 콘서트
+- 매체 1곳 · 유스연합
+  - 유스연합: 2026년 12월 15일 홍익대 대학로 아트센터 대극장에서 개막하는 《식스 더 뮤지컬》의 3년 만의 한국 시즌 소식, 80분 라이브 팝 콘서트 형식과 12인 더블 캐스팅, 티켓 가격과 관람 연령·예매처 확인 사항을 정리했다. 목차▪️ 3년 만에 돌아온 토니상 2관왕 팝 뮤지컬, 아시아 
+    https://www.youthassembly.kr/news/1070911
+
 ### [stage] 바흐 '성 토마스 합창단' 내년 3월 내한…'마태수난곡' 연주
 - 매체 1곳 · 뉴시스
   - 뉴시스: [서울=뉴시스] 조기용 기자 = 바흐가 생전 27년간 지휘한 독일 라이프치히 성 토마스 합창단과 세계 최고(最古) 관현악단으로 꼽히는 독일 라이프치히 게반트하우스 오케스트라가 11년 만에 동반 내한한다. 공연기획사 빈체로에 따르면 내년 3월 13일 서울 서초구 예술의전당에서 두 단체가 
@@ -469,11 +472,6 @@
 - 매체 1곳 · ACN아시아콘텐츠뉴스
   - ACN아시아콘텐츠뉴스: 2001년 탈레반에 의해 파괴된 아프가니스탄 바미안 석불이 한국의 인공지능(AI) 기술로 되살아나 홍콩 관람객과 만났다. 홍콩고궁박물관은 지난 11일 특별전 ‘실크로드의 문화교류와 불교미술(Cultural Exchange and Buddhist Art along the Silk Road
     http://www.acn-news.com/news/articleView.html?idxno=13456
-
-### [stage] 반값에 즐기는 정통 발레…소월아트홀 '호두까기 인형'
-- 매체 1곳 · 뉴시스
-  - 뉴시스: [서울=뉴시스] 최희정 기자 = 성동문화재단은 연말 대표 클래식 발레 레퍼토리인 '호두까기 인형'을 오는 18일 오후 7시 30분과 19일 오후 3시 서울 성동구 소월아트홀 무대에 올린다.
-    https://www.newsis.com/view/NISX20261211_0003905578
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 38개 확인, 사진 줄 2개)
@@ -511,6 +509,11 @@
   - 스타투데이: 
     https://www.mk.co.kr/news/musics/12232697
 
+### 🔥 화제(매체 3곳) [startrip] 뉴진스, 해린·혜인 컴백 앞두고 꾸준한 상승세..누적 84억 스트리밍ing
+- 매체 1곳 · 미주중앙일보
+  - 미주중앙일보: 2인조 컴백을 공식화한 그룹 뉴진스가 공백기에도 꾸준한 인기를 이어가고 있다. 소속사 어도어에 따르면 뉴진스는 내년 상반기에 해린과 혜인이 참여한 새 앨범을 발표하고 컴백한다.
+    https://www.koreadaily.com/article/20261211211743796
+
 ### 🔥 화제(매체 3곳) [movie] 포켓몬 영화 신작, 포켓몬: 와일드카드 2027년 여름 개봉 예고
 - 매체 1곳 · 베타뉴스
 - 사진(자유 이용, 여름): `![여름 · 사진 디스패치 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/0/0b/190324_%EC%9A%B0%EC%A3%BC%EC%86%8C%EB%85%80_%EC%97%AC%EB%A6%84_%282%29.jpg)`
@@ -527,11 +530,6 @@
   - iMBC 연예: 배우 채종협이 ‘2026 그리메상’ 시상식에서 최우수상의 영광을 안았다. 12월 11일 서울 한국방송회관에서 열린 ‘2026 그리메상’ 시상식에서 채종협은 MBC 드라마 ‘찬란한 너의 계절에’로 최우수 남자연기자상 트로피를 거머쥐었다.
     https://enews.imbc.com/News/RetrieveNewsInfo/527946
 
-### [movie] 아덴 조 제작·출연 영화 ‘퍼펙트 걸’, 2027 선댄스영화제 공식 초청
-- 매체 1곳 · 브레이크뉴스
-  - 브레이크뉴스: 
-    http://breaknews.com/1259403
-
 ---
 거리 112건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
@@ -543,11 +541,11 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 303,995회 · 6일 전
+- 채널 KBS Drama · 조회수 304,326회 · 6일 전
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
 
 ## [MV] Nam Gyu ri(남규리) _ First Snow Blues(첫눈이 뭐길래)
-- 채널 1theK (원더케이) · 조회수 281,498회 · 3일 전
+- 채널 1theK (원더케이) · 조회수 282,728회 · 3일 전
 - `@youtube bIAnW7s7Q94` · https://www.youtube.com/watch?v=bIAnW7s7Q94
 
 ## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
@@ -555,52 +553,52 @@
 - `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
 
 ## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 180,471회 · 6일 전
+- 채널 KBS Drama · 조회수 180,572회 · 6일 전
 - `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
 
-## [깜짝 엔딩] ＂엄마!＂안희연 앞에 나타난 윤하빈 [사랑이 온다] | KBS 261212 방송
-- 채널 KBS Drama · 조회수 168,922회 · 0일 전
-- `@youtube IjcVC0w6Nck` · https://www.youtube.com/watch?v=IjcVC0w6Nck
-
 ## oftheblue "out of the blue" Trailer : How to Bring Happiness (FULL ver.)
-- 채널 oftheblue 및 JYP Entertainment · 조회수 165,139회 · 1일 전
+- 채널 oftheblue 및 JYP Entertainment · 조회수 166,482회 · 1일 전
 - `@youtube jET_a8vA_d0` · https://www.youtube.com/watch?v=jET_a8vA_d0
 
-## MJ (ASTRO) - A Whale in Grey｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 150,435회 · 5일 전
-- `@youtube T1OtZkK-wfg` · https://www.youtube.com/watch?v=T1OtZkK-wfg
-
 ## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 128,226회 · 0일 전
+- 채널 KBS Drama · 조회수 132,579회 · 0일 전
 - `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
-
-## [75화 예고] 제가 죽어야만 이 모든 게 끝날 건가요 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 121,485회 · 4일 전
-- `@youtube AaXfiXEuSGw` · https://www.youtube.com/watch?v=AaXfiXEuSGw
 
 ## [Live Clip] Junggigo(정기고) _ Misty
 - 채널 1theK (원더케이) · 조회수 112,450회 · 4일 전
 - `@youtube NlFaL6ChrN8` · https://www.youtube.com/watch?v=NlFaL6ChrN8
 
 ## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 101,742회 · 1일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 103,017회 · 1일 전
 - `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
 
-## 신의 구슬 3회 예고편 - 적장의 이름을 아느냐
-- 채널 JTBC Drama · 조회수 100,391회 · 6일 전
-- `@youtube XKJ13QRVTNI` · https://www.youtube.com/watch?v=XKJ13QRVTNI
-
 ## Yeon Woo-shin, who taught vocals to BTS's Jungkook and Suga in the past 😎 [The Seasons - Sung Si-...
-- 채널 KBS Kpop · 조회수 100,183회 · 1일 전
+- 채널 KBS Kpop · 조회수 100,731회 · 1일 전
 - `@youtube G9Ehnh2VMJk` · https://www.youtube.com/watch?v=G9Ehnh2VMJk
 
+## 신의 구슬 3회 예고편 - 적장의 이름을 아느냐
+- 채널 JTBC Drama · 조회수 100,510회 · 6일 전
+- `@youtube XKJ13QRVTNI` · https://www.youtube.com/watch?v=XKJ13QRVTNI
+
 ## [77화 예고] 이번엔 정말 믿어도 되는거죠? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 98,988회 · 2일 전
+- 채널 KBS Drama · 조회수 99,024회 · 2일 전
 - `@youtube n3PqvRDKgtA` · https://www.youtube.com/watch?v=n3PqvRDKgtA
 
 ## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
 - 채널 KBS Drama · 조회수 97,999회 · 1일 전
 - `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
+
+## [3화 예고] "네 방식은 완전 틀려먹었어" 시작부터 부딪히는 김우빈 VS 서은수💥 #기프트 EP.3
+- 채널 tvN DRAMA · 조회수 95,216회 · 6일 전
+- `@youtube JcOREcENM64` · https://www.youtube.com/watch?v=JcOREcENM64
+
+## [10화 예고] 결국 네가 그렇게 탐내던 왕좌에 앉았구나 [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 90,116회 · 0일 전
+- `@youtube b4gbcRD2pDA` · https://www.youtube.com/watch?v=b4gbcRD2pDA
+
+## [4화 예고] 1995년, 살인사건 범인으로 몰린 안재홍과 진실을 쫓기 시작한 김혜수x이제훈💥 #두번째시그널
+- 채널 tvN DRAMA · 조회수 87,157회 · 4일 전
+- `@youtube zKdQcdRLiFY` · https://www.youtube.com/watch?v=zKdQcdRLiFY
 
 
 

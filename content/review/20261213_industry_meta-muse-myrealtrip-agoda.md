@@ -7,7 +7,8 @@ kind: 해설
 title: 메타 AI 비서 '뮤즈' 국내 출시…마이리얼트립·아고다 여행 상품 연동
 source_name: ''
 source_url: ''
-summary: 메타의 개인 AI 비서 '뮤즈'가 10일 국내에 나왔다. 마이리얼트립은 항공권·숙박·투어 상품 정보를 연동했다. 아고다도 검색과 예약을 연결했다.
+summary: 메타의 개인 AI 비서 '뮤즈'가 10일 국내에 나왔다. 마이리얼트립은 항공권·숙박·투어 상품 정보를 연동했다. 아고다도 검색과 예약을
+  연결했다.
 sources:
 - http://www.ttlnews.com/news/articleView.html?idxno=3171298
 - https://www.mt.co.kr/future/2026/12/10/2026121009233728294
@@ -16,9 +17,10 @@ sources:
 - https://www.donga.com/news/Physical%20AI/article/all/20261210/135179676/2
 - https://www.newsis.com/view/ALSX20261210_0000008528
 - https://www.newspim.com/news/view/20261211000370
-status: approved
+status: published
+published_id: c-e4fa48c1e9279baf339817d7d4003b336d0c1380
+published_on: '2026-12-13'
 ---
-
 메타의 개인 AI 비서 '뮤즈(Muse)'가 국내에 출시되면서 여행 플랫폼들이 잇따라 연동에 나섰다. 대화만으로 항공권과 숙소, 현지 투어를 한꺼번에 찾아볼 수 있게 됐다.
 
 ## 쇼핑·배달·여행 예약을 대신
