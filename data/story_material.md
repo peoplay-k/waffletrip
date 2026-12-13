@@ -112,6 +112,11 @@
 
 ## 일본
 
+### 강원-일본 나가노 우호 교류 10주년 축제...특산품 판매도 제안
+- 매체 1곳 · YTN
+  - YTN: 강원특별자치도와 일본 나가노현의 우호 교류 10주년을 기념하는 한일문화교류 축제가 나가노현 현지에서 열렸습니다. 강원도는 오늘(13일) 오후 일본 마쓰모토시에서 두 지역 관계자와 현지 주민 등 300여 명이 참석한 가운데 기념 축제를 개최했습니다.
+    https://www.ytn.co.kr/_ln/0115_202612131753566152
+
 ### 서경덕, 日 전 항공막료장 '태평양전쟁 미화'에 "침략전쟁 부정"
 - 매체 1곳 · 더팩트
   - 더팩트: 다모가미 전 항공막료장 백인 국가 침략 막기 위한 전쟁 서 교수 일본 침략 전쟁 부정…역사로 여론 호도해선 안 돼 서경덕 성신여대 교수가 태평양전쟁을 백인 국가의 침략…
@@ -131,11 +136,6 @@
 - 매체 1곳 · 파이낸셜뉴스
   - 파이낸셜뉴스: 미국 플로리다주 마이애미에서 오는 14일(현지시간) 개최되는 주요 20개국(G20) 정상회의를 놓고 논란이 빚어지고 있다. 회의 개최 장소가 도널드 트럼프 대통령의 호화 골프 리조트이기 때문이다.
     https://www.fnnews.com/news/202612130220574002
-
-### 쇼골프, 일본 골프장 M&A·매매중개 사업 진출…한·일 골프 가교 확대
-- 매체 1곳 · 국민일보
-  - 국민일보: 국내 골프 통합 플랫폼 쇼골프가 일본 현지 골프장 인수·운영 경험을 바탕으로 일본 골프장 매매중개 및 인수합병(M&A) 자문 사업에 진출한다. 쇼골프는 최근 일본 현지 금융기관과 골프장 소유주, 업계 관계자들로부터 매각 대상 골프장 정보와 사업 협력 문의가 잇따르면서
-    https://www.kmib.co.kr/article/20261213500107
 
 ## 태국
 
@@ -163,6 +163,15 @@
 - 매체 1곳 · 매일경제
   - 매일경제: 8일 방콕시장과 야오와랏 미식거리 방문 서울의밤 팝업행사·감사의정원 석재 기증식 개최
     https://www.mk.co.kr/news/politics/12230769
+
+## 대만
+
+### Taiwan’s China Airlines ends in-flight duty-free sales
+- 매체 1곳 · Taiwan News  ← 여러 곳이 썼다
+  - Taiwan News: 
+    https://www.taiwannews.com.tw/en/news/6487999
+  - Taiwan News: 
+    https://www.taiwannews.com.tw/en/news/6488213
 
 ## 국내
 
@@ -488,7 +497,7 @@
     https://www.industrynews.co.kr/news/articleView.html?idxno=91395
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 38개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 38개 확인, 사진 줄 2개)
 
 ### 🔥 화제(매체 59곳) [startrip] 공연 1회당 약 166억 매출…BTS, 빌보드·폴스타 연말 투어 차트 1위
 - 매체 2곳 · 경향신문 · 한겨레  ← 여러 곳이 썼다
@@ -519,6 +528,7 @@
 
 ### 🔥 화제(매체 3곳) [startrip] “해린·혜인만 컴백” 발표에…민희진, ‘뉴진스는 5명’ 의미심장 SNS
 - 매체 1곳 · 스타투데이
+- 사진(자유 이용, 민희진): `![민희진 · 사진 티비텐 TV10 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/9e/Min_Hee-jin_in_May_2024_1.png)`
   - 스타투데이: 
     https://www.mk.co.kr/news/musics/12232697
 
@@ -544,74 +554,14 @@
     https://enews.imbc.com/News/RetrieveNewsInfo/527946
 
 ---
-거리 112건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 113건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
 
 관광청·방송사·소속사·배급사 공식 유튜브만 모았다. 영상 제목·설명의 사실로 기사를 쓰고,
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
-(검색어 34개 · 고른 영상 15개)
-
-## [#두번째시그널] 다시 무전이 울리기까지ㅣ제작기 & 코멘터리
-- 채널 tvN DRAMA · 조회수 346,820회 · 4일 전
-- `@youtube hnlk6QQLmxA` · https://www.youtube.com/watch?v=hnlk6QQLmxA
-
-## [나 혼자 산다 678회 예고] 크리스마스를 준비하는 김민🎄 & 배우 구성환의 촬영 쉬는 날?!👬, MBC 261218 방송
-- 채널 MBCentertainment · 조회수 318,340회 · 1일 전
-- `@youtube 4GmlnjKus98` · https://www.youtube.com/watch?v=4GmlnjKus98
-
-## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 310,157회 · 6일 전
-- `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
-
-## [12월 15일 예고] 공명×한효주×유재석×유연석, 네 사람의 케미가 돋보이는 미션 정복기⭐
-- 채널 SBS Entertainment · 조회수 259,477회 · 4일 전
-- `@youtube M6Zz5WpiD54` · https://www.youtube.com/watch?v=M6Zz5WpiD54
-
-## [39화 선공개] 입 맞춰달라 그랬잖아요! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 239,295회 · 0일 전
-- `@youtube 7uFvHM4bgjQ` · https://www.youtube.com/watch?v=7uFvHM4bgjQ
-
-## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 235,472회 · 7일 전
-- `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
-
-## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 189,275회 · 1일 전
-- `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
-
-## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 182,749회 · 6일 전
-- `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
-
-## [관리팀 티저] 좌천 당한 김도훈, 아저씨 아니 대선배 차승원의 손을 잡다!🫱🏻‍🫲🏼 난이도 최상 팀플 스타트🚨 #은퇴요원+관리팀 EP.0
-- 채널 tvN DRAMA · 조회수 181,513회 · 3일 전
-- `@youtube cb2LV-IbhH4` · https://www.youtube.com/watch?v=cb2LV-IbhH4
-
-## MJ (ASTRO) - A Whale in Grey｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 162,214회 · 6일 전
-- `@youtube T1OtZkK-wfg` · https://www.youtube.com/watch?v=T1OtZkK-wfg
-
-## [10화 예고] 결국 네가 그렇게 탐내던 왕좌에 앉았구나 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 146,596회 · 1일 전
-- `@youtube b4gbcRD2pDA` · https://www.youtube.com/watch?v=b4gbcRD2pDA
-
-## [전지적 참견 시점 429회 예고] 사랑도 우정도 흘러넘치는 솔비의 하루💖 & 최민수를 휘어잡는 테토녀 강주은🤗, MBC 261219 방송
-- 채널 MBCentertainment · 조회수 134,078회 · 1일 전
-- `@youtube wfEBNwpxg8Q` · https://www.youtube.com/watch?v=wfEBNwpxg8Q
-
-## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 126,540회 · 1일 전
-- `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
-
-## Yeon Woo-shin, who taught vocals to BTS's Jungkook and Suga in the past 😎 [The Seasons - Sung Si-...
-- 채널 KBS Kpop · 조회수 108,821회 · 1일 전
-- `@youtube G9Ehnh2VMJk` · https://www.youtube.com/watch?v=G9Ehnh2VMJk
-
-## 신의 구슬 3회 예고편 - 적장의 이름을 아느냐
-- 채널 JTBC Drama · 조회수 104,168회 · 6일 전
-- `@youtube XKJ13QRVTNI` · https://www.youtube.com/watch?v=XKJ13QRVTNI
+(검색어 34개 · 고른 영상 0개)
 
 
 
