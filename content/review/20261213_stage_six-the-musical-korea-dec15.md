@@ -5,13 +5,16 @@ category: stage
 region: ''
 section: news
 kind: 해설
-title: "'식스 더 뮤지컬' 3년 만의 한국 시즌, 15일 대학로 아트센터 개막"
+title: '''식스 더 뮤지컬'' 3년 만의 한국 시즌, 15일 대학로 아트센터 개막'
 source_name: ''
 source_url: ''
-summary: 토니상 2관왕 팝 뮤지컬 '식스 더 뮤지컬'이 15일 홍익대 대학로 아트센터 대극장에서 개막한다. 3년 만에 돌아오는 한국 시즌이다. 80분짜리 라이브 팝 콘서트 형식에 12인 더블 캐스팅으로 꾸린다.
+summary: 토니상 2관왕 팝 뮤지컬 '식스 더 뮤지컬'이 15일 홍익대 대학로 아트센터 대극장에서 개막한다. 3년 만에 돌아오는 한국 시즌이다.
+  80분짜리 라이브 팝 콘서트 형식에 12인 더블 캐스팅으로 꾸린다.
 sources:
 - https://www.youthassembly.kr/news/1070911
-status: approved
+status: published
+published_id: c-2a62b1e33bac18b7d721a1e5de38d3bb28391164
+published_on: '2026-12-13'
 ---
 토니상 2관왕에 오른 팝 뮤지컬 '식스 더 뮤지컬'이 15일 홍익대 대학로 아트센터 대극장에서 막을 올린다. 한국 관객과는 3년 만의 만남이다.
 

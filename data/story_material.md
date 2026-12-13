@@ -18,33 +18,35 @@
     https://www.hawaiinewsnow.com/2026/12/11/first-alert-forecast-breezy-winds-with-scattered-showers-expected-linger-over-weekend/
   - Hawaii News Now: Conditions for the multiple events that make up the Honolulu Marathon this weekend may not be ideal, but pretty close. The trade winds will be moderate to local
     https://www.hawaiinewsnow.com/2026/12/12/first-alert-forecast-good-weather-honolulu-marathon-weekend/
+  - Hawaii News Now: Drier weather is expected to dominate the rest of the coming week.
+    https://www.hawaiinewsnow.com/2026/12/13/first-alert-forecast-breezy-trades-morning-showers-honolulu-marathon-sunday/
 
 ## 베트남
 
-### 나트랑은 바다와 섬을 위한 자선 달리기 행사 기간 동안 눈부시게 빛납니다.
+### 리엔쿠옹 공항은 2026년 달랏 꽃 축제를 위해 항공편을 증편합니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: VHO - 2026 나트랑 나이트 런 산네스트(Sanest, Sanvinest - BKH)에는 5,200명이 넘는 국내외 선수들이 참가하여 아름다운 해안 코스를 경험했습니다. 이번 대회는 해안 도시의 아름다움을 홍보하고 야간 관광을 발전시키며 "바다와 섬에 대한 사랑"이라는 메시지를 전
-    https://www.vietnam.vn/ko/nha-trang-ruc-sang-trong-dem-hoi-chay-bo-vi-bien-dao
+  - vietnam.vn: 12월에는 리엔쿠옹 공항이 전월 대비 72편의 항공편을 추가로 운항할 예정이며, 이는 2026년 달랏 꽃 축제와 연말 관광 시즌 동안 증가하는 관광객 수요를 충족하기 위한 것입니다.
+    https://www.vietnam.vn/ko/san-bay-lien-khuong-tang-chuyen-phuc-vu-festival-hoa-da-lat-2026
 
-### 호치민시는 동탑성에서 스포츠 관광과 결합된 MICE 관광 프로그램 개발을 적극적으로 추진하고 있습니다.
+### 라오까이: 12개 면과 동에서는 라오까이-하노이-하이퐁 철도 노선 건설을 위한 토지 정리 작업에 집중하고 있다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: (동탑 관광청) 12월 12일 저녁, 동탑성 다오탄동 미토 마리나에서 호치민시 관광협회는 동탑성 관광협회와 공동으로 "스포츠 교류 - 비즈니스 네트워킹 - 관광 개발"을 주제로 "메콩 픽 & 비즈 플러스" 갈라 나이트를 개최했습니다.
-    https://www.vietnam.vn/ko/tp-ho-chi-minh-day-manh-lien-ket-phat-trien-cac-chuong-trinh-du-lich-mice-ket-hop-voi-du-lich-the-thao-tai-dong-thap
+  - vietnam.vn: 2026년 12월 31일 이전에 라오까이-하노이-하이퐁 철도 노선이 지나는 라오까이성의 12개 면과 동에서는 사업 범위에 포함되는 농지, 산림지, 공공용지의 토지 정리 작업을 완료하기 위해 노력하고 있습니다.
+    https://www.vietnam.vn/ko/lao-cai-12-xa-phuong-tap-trung-giai-phong-mat-bang-tuyen-duong-sat-lao-cai-ha-noi-hai-phong
 
-### 해안 도시 나트랑의 중심부에 펼쳐진 꽝찌성의 생동감 넘치는 문화적 색채.
+### 달랏 꽃 축제 기간 동안 안전을 확보하기 위한 적극적인 화재 예방 조치.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 꽝찌성의 문화와 관광을 칸화성에서 홍보하고 소개하는 프로그램의 일환으로, 꽝찌성은 12월 11일부터 15일까지 4월 2일 광장(냐짱 동)에 꽝찌성의 문화, 관광, 음식, 특산품을 홍보하는 공간을 마련했습니다.
-    https://www.vietnam.vn/ko/sac-mau-van-hoa-quang-tri-giua-long-pho-bien-nha-trang
+  - vietnam.vn: 성수기 및 2026년 제11회 달랏 꽃 축제 기간 동안 발생할 수 있는 화재 사고를 사전에 예방하기 위해, 해당 지역의 사업장, 숙박 시설 및 관광지에서 화재 예방 및 진압(PCCC) 활동이 강조되고 있습니다.
+    https://www.vietnam.vn/ko/chu-dong-phong-chay-bao-dam-an-toan-mua-festival-hoa-da-lat
 
-### 베트남과 한국 간 관광 교류가 수교 35주년을 향해 더욱 활발해지고 있다.
+### 베트남은 아시아 태평양 지역 최고의 역사적인 호텔로 선정되었습니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 2027년은 베트남과 한국이 수교 35주년을 맞이하는 해입니다. 이 뜻깊은 기념일을 앞두고 양국 관광업계는 홍보 활동, 비즈니스 네트워킹, 상호 관광 상품 개발에 박차를 가하며 인적 교류와 양국 협력을 더욱 활성화할 전망입니다.
-    https://www.vietnam.vn/ko/du-lich-viet-nam-han-quoc-tang-toc-ket-noi-huong-toi-dau-moc-35-nam-quan-he-ngoai-giao
+  - vietnam.vn: 125년 역사를 자랑하는 소피텔 레전드 메트로폴 하노이가 2026년 아시아 태평양 지역 최고의 역사적인 호텔로 선정되면서 국제 관광 지도에 또 하나의 이정표를 세웠습니다.
+    https://www.vietnam.vn/ko/khach-san-lich-su-tot-nhat-chau-a-thai-binh-duong-goi-ten-viet-nam
 
-### 12월 말부터 하이퐁에서 하노이로 가는 버스 노선 4개의 종착역이 변경됩니다.
+### "호찌민 주석에 관한 이야기를 들려주는 관광 가이드" 경연대회 요약 및 시상식
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 2026년 12월 31일 이전에 하이퐁에서 하노이로 가는 4개 버스 노선이 기존의 지압밧 및 느억응암 버스 정류장에서 옌소 버스 정류장으로 승하차 장소를 변경합니다.
-    https://www.vietnam.vn/ko/4-tuyen-xe-khach-hai-phong-di-ha-noi-doi-ben-den-tu-cuoi-thang-12
+  - vietnam.vn: 12월 12일 오후, 문화체육관광부는 성립박물관도서관에서 스피크업 스킬즈 앤 커뮤니케이션 센터와 협력하여 "호찌민 주석에 대한 이야기를 들려주는 관광 가이드" 경연대회 폐막식 및 시상식을 개최하고, "호찌민 - 한 인간의 초상" 미술 전시회를 소개했습니다.
+    https://www.vietnam.vn/ko/tong-ket-va-trao-giai-cuoc-thi-thuyet-minh-vien-ke-chuyen-bac-ho
 
 ## 코타키나발루
 
@@ -88,54 +90,59 @@
   - 문화뉴스: (더쎈뉴스 / The CEN News 이수현 기자) 오늘(13일) 전국 대부분 지역이 흐리겠고, 아침부터 제주도와 경북남부동해안, 오후부터 남부지방, 강원동해안·산지에 비가 시작될 전망이다. 오늘 밤부터 모레(15일)까지 강원산지에는 10cm~30cm, 많은 곳은 40cm 이상의 눈이 
     https://www.mhns.co.kr/news/articleView.html?idxno=772511
 
-### 해외여행 갈 필요 있나요…먹고 놀고 쇼핑까지 多 되는 제주 호캉스
-- 매체 1곳 · 매일경제
-  - 매일경제: 고유가·고환율로 항공권 부담까지 겹친 연말, 휴가를 즐기려는 발길이 제주로 향하고 있다. 추위를 피해 따뜻한 공간에서 휴식과 미식, 쇼핑까지 누리려는 여행객에게 제격인 곳이 있다.
-    https://www.mk.co.kr/news/culture/12232671
+### 우산 쓰고 용두암 산책
+- 매체 1곳 · 제주일보
+  - 제주일보: 13일 제주시 용두암을 찾은 관광객들이 내리는 비를 피해 우산을 쓰고 둘러보고 있다. 고봉수 기자
+    http://www.jejunews.com/news/articleView.html?idxno=2229395
 
-### 제주 생태관광인 한자리에…‘생태관광인의 날’ 열려
-- 매체 1곳 · 제주의소리
-  - 제주의소리: 제주 생태관광 현장을 지켜 온 사람들이 한자리에 모여 한 해를 돌아봤다. 제주특별자치도 생태관광지원센터(센터장 임형묵)는 11일 오후 제주시 조천읍 동백동산 에코촌 유스호스텔에서 ‘2026 제주 생태관광 합동워크숍’을 개최했다.
-    https://www.jejusori.net/news/articleView.html?idxno=509234
+### ‘제65회 탐라문화제’ 흥행 기대치 못미쳐
+- 매체 1곳 · 제주일보
+  - 제주일보: 지난 10월 제주시민복지타운광장 일대에서 열린 ‘제65회 탐라문화제’가 같은 시기 개최된 축제로 관람객이 분산되며 기대한 만큼 흥행을 거두지 못했다는 평가가 나왔다. 한국예총 제주특별자치도연합회(회장 김선영, 제주예총)는 13일 제65회 탐라문화제 평가보고회 결과를 공개했다.
+    http://www.jejunews.com/news/articleView.html?idxno=2229407
 
-### 고현정, 제주 2박 3일 여행인데 바지만 최소 5개
-- 매체 1곳 · 조선일보
-  - 조선일보: 배우 고현정이 개인 유튜브를 통해 스태프들과 함께 떠난 제주도 여행 준비 과정을 공개했습니다. 2박 3일의 짧은 일정에도 불구하고 다량의 바지를 챙긴 모습이 눈길을 끌었습니다.
-    https://www.chosun.com/entertainments/broadcast/2026/12/11/GYYDONJWHBRDANRTMI2TCMDCMY/
+### 계속되는 비...겨울장마로 농가 '직격탄'
+- 매체 1곳 · 제주일보
+  - 제주일보: 주말 소강 상태를 보였던 제주지역 비날씨가 일요일부터 이어지고 있다. 13일 제주지방기상청에 따르면 이날부터 시작된 비가 14일부터 17일까지 계속된다.
+    http://www.jejunews.com/news/articleView.html?idxno=2229406
 
-### "제주공항서만 만나요"…한국공항公, 에스더버니 한정판 키링 출시
-- 매체 1곳 · 파이낸셜뉴스
-  - 파이낸셜뉴스: 한국공항공사가 제주도의 지역 특색과 인기 캐릭터를 결합한 공항 한정판 기념품을 선보였다. 기존 먹거리 중심의 공항 특화상품을 캐릭터 상품으로 확대해 여행객들의 구매 선택지를 넓히고 지역 관광 활성화에도 기여한다는 전략이다.
-    https://www.fnnews.com/news/202612111252071443
+### [사설] 감귤, 잦은 비로 수확 지연…품질·가격↓‘걱정’
+- 매체 1곳 · 제주일보
+  - 제주일보: 잦은 비날씨로 제때 노지감귤 수확을 하지 못한 감귤농가들의 시름만 깊어지고 있다. 지난달부터 이틀이 멀다하고 내리는 비로 인해 감귤 수확을 하지 못하는 것은 물론 감귤이 부풀어 오르는 부피과 발생으로 품질 저하도 우려되고 있기 때문이다.
+    http://www.jejunews.com/news/articleView.html?idxno=2229400
 
 ## 일본
+
+### 서경덕, 日 전 항공막료장 '태평양전쟁 미화'에 "침략전쟁 부정"
+- 매체 1곳 · 더팩트
+  - 더팩트: 다모가미 전 항공막료장 백인 국가 침략 막기 위한 전쟁 서 교수 일본 침략 전쟁 부정…역사로 여론 호도해선 안 돼 서경덕 성신여대 교수가 태평양전쟁을 백인 국가의 침략…
+    https://news.tf.co.kr/read/life/2400400.htm
+
+### 전 日 항공막료장 "日덕에 평등한 세상"…서경덕 "여론 호도 안 돼"
+- 매체 1곳 · 뉴시스
+  - 뉴시스: [서울=뉴시스]이수지 기자 = 일본 극우 논객인 전 항공자위대 항공막료장의 태평양전쟁 미화 망언이 논란이 되고 있다. 서경덕 성신여대 교수는 13일 자신의 인스타그램에 올린 글에서 “지난 9일 다모가미 도시오 전 일본 항공자위대 항공막료장(공군참모총장)이 자신의 SNS에 망언을 내뱉어 
+    https://www.newsis.com/view/NISX20261213_0003906683
+
+### "일본이 싸워 인종 평등" 200만뷰 육박에…서경덕 '분노'
+- 매체 1곳 · 한국경제
+  - 한국경제: "일본이 싸워 인종 평등" 200만뷰 육박에…서경덕 '분노', 다모가미 前 항공막료장 글 조회수 200만회 서경덕 "침략 전쟁 명백히 부정하는 꼴"
+    https://www.hankyung.com/article/2026121362567
 
 ### 트럼프 호화 리조트서 열리는 G20…日, 미국과 정상회의 조율
 - 매체 1곳 · 파이낸셜뉴스
   - 파이낸셜뉴스: 미국 플로리다주 마이애미에서 오는 14일(현지시간) 개최되는 주요 20개국(G20) 정상회의를 놓고 논란이 빚어지고 있다. 회의 개최 장소가 도널드 트럼프 대통령의 호화 골프 리조트이기 때문이다.
     https://www.fnnews.com/news/202612130220574002
 
-### 美해병대, 오키나와서 MV-22B 전방 급유훈련…인도태평양 신속 항공작전 점검
-- 매체 1곳 · 세상을 읽는 힘, 시사월드
-  - 세상을 읽는 힘, 시사월드: [세상을 읽는 힘, 시사월드 =by 이안]=미 해병대가 일본 오키나와 이에시마에서 MV-22B 오스프리를 동원한 전방 무장·급유거점(FARP) 운용 훈련을 실시했
-    https://www.sisaworld.kr/news/articleView.html?idxno=27096
-
-### "약 받는 곳으로 굳어질라"…한국인 관광객 늘자 日 당국 나섰다
-- 매체 1곳 · 뉴시스
-  - 뉴시스: [서울=뉴시스]전민영 인턴 기자 = 비만 치료제인 '마운자로'를 구입하려는 한국인들이 일본을 찾는 사례가 늘자 현지 당국이 관광업계에 의약품 수령에 관여하지 말라고 당부했다.
-    https://www.newsis.com/view/NISX20261212_0003906268
-
-### “휴가때 유럽 갔다가 비행기안에서 3일”…가깝고 싼 日·中 뜬다
-- 매체 1곳 · 매일경제
-  - 매일경제: 엔·위안 결제, 달러·유로 2배 멀고 비싼 美·유럽 여행 줄고 엔저·中무비자에 아시아 인기 후쿠오카 넘어 도쿄·홋카이도 같은 국가서 목적지 다양해져
-    https://www.mk.co.kr/news/economy/12232448
-
-### 시애틀 사람들이 내년에 가장 가고 싶은 곳은 '도쿄'…검색 27% 급증
-- 매체 1곳 · 시애틀코리안데일리
-  - 시애틀코리안데일리: 시애틀 지역 여행객이 내년에 가장 많이 찾아본 여행지는 일본 도쿄였다. ◈ 도쿄 검색 27% 늘어…마우이·호놀룰루가 뒤이어악시오스 시애틀이 여행 검색 사이트 카약(Kayak)의 자료를 분석한 결과, 시애틀 지역 이용자가 2027년 여행지로 가장 많이 검색한 곳은 ▲도쿄 ▲마우이(카훌루이
-    https://www.seattlekdaily.com/news/articleView.html?idxno=23872
+### 쇼골프, 일본 골프장 M&A·매매중개 사업 진출…한·일 골프 가교 확대
+- 매체 1곳 · 국민일보
+  - 국민일보: 국내 골프 통합 플랫폼 쇼골프가 일본 현지 골프장 인수·운영 경험을 바탕으로 일본 골프장 매매중개 및 인수합병(M&A) 자문 사업에 진출한다. 쇼골프는 최근 일본 현지 금융기관과 골프장 소유주, 업계 관계자들로부터 매각 대상 골프장 정보와 사업 협력 문의가 잇따르면서
+    https://www.kmib.co.kr/article/20261213500107
 
 ## 태국
+
+### 인도 관광객들은 태국에서보다 베트남에서 거의 두 배나 많은 돈을 쓴다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 여행 플랫폼 CREW의 데이터에 따르면 인도 관광객들은 베트남 여행 시 평균 3,650만 VND를 지출하는데, 이는 태국에서 지출하는 금액의 거의 두 배에 달합니다.
+    https://www.vietnam.vn/ko/khach-an-do-tieu-tien-tai-viet-nam-gan-gap-doi-thai-lan
 
 ### 해외 가족여행, 글로벌 호텔 브랜드 어디가 좋을까? 몰디브·발리·코사무이 비교
 - 매체 1곳 · 시선뉴스
@@ -157,14 +164,14 @@
   - 매일경제: 8일 방콕시장과 야오와랏 미식거리 방문 서울의밤 팝업행사·감사의정원 석재 기증식 개최
     https://www.mk.co.kr/news/politics/12230769
 
-### HSIA authorities offload Salman Muqtadir from Bangkok-bound flight
-- 매체 2곳 · Daily Sun · The Business Standard  ← 여러 곳이 썼다
-  - Daily Sun: 
-    https://www.daily-sun.com/bangladesh/914450/hsia-authorities-offload-salman-muqtadir-from-bangkok-bound-flight
-  - The Business Standard: Popular Bangladeshi youtuber and actor Salman Muqtadir was offloaded by immigration authorities at Hazrat Shahjalal International Airport in Dhaka while prepari
-    https://www.tbsnews.net/videos/tbs-today/salman-muktadir-offloaded-bangkok-bound-flight-1631246
-
 ## 국내
+
+### 부산경제진흥원, 의료·웰니스관광 융합 경쟁력 강화
+- 매체 2곳 · 뉴스타운 · 영남신문 | 경남·경북·영남지역 뉴스  ← 여러 곳이 썼다
+  - 뉴스타운: 부산시와 부산경제진흥원은 지난 10일 아바니 센트럴 부산호텔에서 의료관광과 웰니스관광의 연계·협력 확대를 위한 ‘2026 부산 의료·웰니스관광 세미나’를 개최했다고 11일 밝혔다. 이번 행사는 지역 의료기관과 외국인환자 유치사업자, 웰니스관광지 관계자들이 올해 주요 성과를 공유하고 협력
+    https://www.newstown.co.kr/news/articleView.html?idxno=725354
+  - 영남신문 | 경남·경북·영남지역 뉴스: 부산시와 부산경제진흥원은 12월 10일(목) 오후 4시 아바니 센트럴 부산호텔에서 부산 의료관광과 웰니스관광의 연계·협력을 확대를 위한 「2026 부산 의료·웰니스관광 세미나」를 개최했다고 밝혔다.
+    https://www.ynamnews.co.kr/news/articleView.html?idxno=150009
 
 ### 단양관광호텔에서 단양군, 130여 관광업 종사자에게 환대 교육 실시
 - 매체 2곳 · 뉴스팟 · 한국사회복지저널  ← 여러 곳이 썼다
@@ -180,22 +187,62 @@
   - 뉴스타운: 부산관광공사(사장 이정실)는 11일 웨스틴조선 서울 그랜드볼룸에서 열린 ‘2026 TV조선 경영대상’에서 일자리창출경영 부문 워라밸 분야 고용노동부 장관상을 수상했다고 밝혔다. 이번 수상은 일과 생활의 균형을 위한 제도적 지원과 조직문화 개선 노력을 인정받은 결과다.
     https://www.newstown.co.kr/news/articleView.html?idxno=725348
 
-### 홍콩 오늘 경마 축제, 론진 홍콩 국제 경주…G.E.M. 공연 + 불꽃쇼
-- 매체 1곳 · 데일리홍콩
-  - 데일리홍콩: 세계 정상급 경주마가 출전하는 2026 론진 홍콩 국제 경주가 오늘 샤틴에서 열린다. G.E.M.
-    https://dailyhongkong.com/2026/12/13/horse-racing-festival-in-hong-kong-today-longines-hong-kong-international-races-featuring-a-performance-by-g-e-m-and-a-fireworks-show/
+### "APEC 이후 세계가 찾는 경주"…외국인 관광객 31만명 늘었다
+- 매체 1곳 · 국제뉴스
+  - 국제뉴스: (경주=국제뉴스) 김진태 기자 = 경북 경주시의 올해 외국인 관광객이 11월까지 160만 명을 돌파하며 연간 180만 명 달성에 대한 기대감이 높아지고 있다. 경주시는 한국관광공사 관광데이터랩 자료를 분석한 결과, 올해 1월부터 11월까지 경주를 찾은 외국인 방문객이 160만8,366명
+    https://www.gukjenews.com/news/articleView.html?idxno=3780468
 
-### 겨울 관광도시 제천에 힘 싣는 금융권…지역 축제 상생 나눔 동참
-- 매체 1곳 · 중도일보
-  - 중도일보: 겨울철 관광객 맞이를 준비하는 제천에 지역 금융권의 따뜻한 지원이 이어지면서 지역사회와 함께하는 축제 분위기가 조성되고 있다. 제천시는 오는 23일부터 2027년 1월 30일까지.
-    http://m.joongdo.co.kr/view.php?key=20261213010004259
-
-### 서면·문현·범일동 '삼색 동천'…부산시의회 "관광벨트 연구"
-- 매체 1곳 · 뉴시스
-  - 뉴시스: [부산=뉴시스]원동화 기자 = 서면·전포 상권과 문현금융단지, 범일동 일대 산업유산을 동천 물길을 따라 잇는 도심 관광벨트 구상이 나왔다. 부산시의회는 동천의 수질 개선과 악취 저감을 전제로 구간별 관광 콘텐츠와 단계별 실행 방안을 마련하기로 했다.
-    https://www.newsis.com/view/NISX20261211_0003905720
+### [패트롤]경주시-칠곡군-칠곡군의회-달서구-경북문화관광공사
+- 매체 1곳 · 에너지경제신문
+  - 에너지경제신문: 경주=에너지경제신문 손중모기자 올해 1~11월 경주를 찾은 외국인 방문객이 160만명을 넘어섰다. 지난해 같은 기간보다 31만여명 늘었으며, 증가분의 절반 가까이가 9~11월 석.
+    https://m.ekn.kr/view.php?key=20261213023082523
 
 ## 여행업계
+
+### 겨울이라 더 좋은 호캉스 ②워커힐 호텔앤리조트
+- 매체 1곳 · 뉴시스  ← 여러 곳이 썼다
+  - 뉴시스: 추위에 움츠러들기 쉬운 겨울이지만 호텔가는 오히려 이 계절을 기다린다. 도심 야경을 배경으로 즐기는 스케이팅, 겨울 숲에서 듣는 캐럴, 숙면과 웰니스, 온 가족이 함께하는 체험, 클래식 공연과 미식….국내 주요 호텔이 저마다의 강점을 살린 겨울 호캉스 상품을 내놓고 연말연시 여행객 맞이
+    https://www.newsis.com/view/NISX20261213_0003906805
+  - 뉴시스: 추위에 움츠러들기 쉬운 겨울이지만 호텔가는 오히려 이 계절을 기다린다. 도심 야경을 배경으로 즐기는 스케이팅, 겨울 숲에서 듣는 캐럴, 숙면과 웰니스, 온 가족이 함께하는 체험, 클래식 공연과 미식….국내 주요 호텔이 저마다의 강점을 살린 겨울 호캉스 상품을 내놓고 연말연시 여행객 맞이
+    https://www.newsis.com/view/NISX20261213_0003906762
+  - 뉴시스: 추위에 움츠러들기 쉬운 겨울이지만 호텔가는 오히려 이 계절을 기다린다. 도심 야경을 배경으로 즐기는 스케이팅, 겨울 숲에서 듣는 캐럴, 숙면과 웰니스, 온 가족이 함께하는 체험, 클래식 공연과 미식….국내 주요 호텔이 저마다의 강점을 살린 겨울 호캉스 상품을 내놓고 연말연시 여행객 맞이
+    https://www.newsis.com/view/NISX20261213_0003906860
+  - 뉴시스: 추위에 움츠러들기 쉬운 겨울이지만 호텔가는 오히려 이 계절을 기다린다. 도심 야경을 배경으로 즐기는 스케이팅, 겨울 숲에서 듣는 캐럴, 숙면과 웰니스, 온 가족이 함께하는 체험, 클래식 공연과 미식….국내 주요 호텔이 저마다의 강점을 살린 겨울 호캉스 상품을 내놓고 연말연시 여행객 맞이
+    https://www.newsis.com/view/NISX20261213_0003906916
+
+### [포토]'환호하는' 대한항공 선수들
+- 매체 1곳 · 머니투데이  ← 여러 곳이 썼다
+  - 머니투데이: 케트진스키와 대한항공 선수들이 13일 계양체육관에서 열리는 2026-27 V리그 남자부 대한항공과 OK저축은행 경기에서 득점에 성공며 환호하고 있다. 2026.12.13 케트진스키와 대한항공 선수들이 13일 계양체육관에서 열리는 2026-27 V리그 남자부 대한항공과 OK저축은행 경기에
+    https://www.mt.co.kr/sports/2026/12/13/2026121315231076881
+  - 머니투데이: 정한용의 득점으로 3세트를 따낸 대한항공 선수들이 13일 계양체육관에서 열리는 2026-27 V리그 남자부 대한항공과 OK저축은행 경기에서 셧아웃으로 승리하며 환호하고 있다. 2026.12.13
+    https://www.mt.co.kr/sports/2026/12/13/2026121315565796488
+  - 머니투데이: 정한용의 득점으로 3세트를 따낸 대한항공 선수들이 13일 계양체육관에서 열리는 2026-27 V리그 남자부 대한항공과 OK저축은행 경기에서 셧아웃으로 승리하며 환호하고 있다. 2026.12.13
+    https://www.mt.co.kr/sports/2026/12/13/2026121315572375277
+  - 머니투데이: 대한항공 헤난 감독이 13일 계양체육관에서 열리는 2026-27 V리그 남자부 대한항공과 OK저축은행 경기에서 득점에 성공하자 환호하고 있다. 2026.12.13
+    https://www.mt.co.kr/sports/2026/12/13/2026121314533387706
+
+### 손화정 영종구청장 “인천공항 5단계 사업 확정 반영해야”
+- 매체 3곳 · 경인신문 · 경향신문 · 일간경기  ← 여러 곳이 썼다
+  - 일간경기: [일간경기=이복수 기자] 인천공항 국제선 여객이 역대 최대를 기록한 가운데 6조원 규모의 5단계 확장사업 추진 시기가 불투명하다. 손화정 영종구청장은 2033년 시설 포화에 대비해 제7차 공항개발 종합계획에 사업을 반영하고 공항 수익의 지역환원과 광역교통망 확충, 소음 피해 대책을 마련
+    https://www.1gan.co.kr/news/articleView.html?idxno=431550
+  - 경인신문: [경인신문=이광일 기자] 손화정 인천 영종구청장이 11일 “인천국제공항은 대한민국의 관문이자 국가 경제의 핵심 동력”이라며 ‘제7차 공항개발 종합계획(2026~2030)’에 ‘인천공항 5단계 건설사업’이 반드시 반영돼야 한다고 촉구했다.
+    https://www.asn24.com/news/articleView.html?idxno=600981
+  - 경향신문: 국토교통부가 제7차 공항개발 종합계획에서 인천공항 5단계 확장사업의 추진 시기를 '계획 검토'로 사실상 제외한 것에 대해 인천 지역의 반발이 거세다.
+    https://www.khan.co.kr/article/202612131340001
+
+### 외국인 18만명 찾은 대전 중구… 관광특구 지정 추진되나
+- 매체 2곳 · 금강일보 · 뉴스프리존  ← 여러 곳이 썼다
+  - 뉴스프리존: 대전 중구를 관광특구로 지정해 원도심 활성화의 새로운 동력으로 삼아야 한다는 제안이 나왔다. 성심당을 비롯한 지역 관광자원에 외국인 관광객이 늘고 있는 만큼 관광특구 지정을 통해 정부 지원과 교통 인프라 확충을 끌어내야 한다는 주장이다.
+    https://www.newsfreezone.co.kr/news/articleView.html?idxno=724054
+  - 금강일보: 대전 중구가 관광특구 지정을 위한 기준치를 충족했다. 본격적인 특구 지정을 위한 움직임이 시작될 것으로 보이지만 넘어야 할 산도 적잖다.
+    https://www.ggilbo.com/news/articleView.html?idxno=1199113
+
+### 트리니티항공, 내년 국제선 조기 예약 프로모션 실시
+- 매체 2곳 · 뉴시스 · 한국면세뉴스  ← 여러 곳이 썼다
+  - 한국면세뉴스: 트리니티항공이 내년 해외여행 수요를 겨냥해 국제선 조기 예약(얼리버드) 프로모션을 진행한다. 이번 프로모션은 12월 20일까지 진행되며 탑승 대상 기간은 일부 기간을 제외한 내년 3월 1일부터 10월 30일까지다.
+    http://www.kdfnews.com/news/articleView.html?idxno=192194
+  - 뉴시스: [대구=뉴시스] 박준 기자 = 트리니티항공은 20일까지 공식 홈페이지 및 모바일 앱(웹)에서 국제선 얼리버드 프로모션을 진행한다. 이번 프로모션의 탑승 기간은 일부기간을 제외한 내년 3월1일부터 10월30일까지다.
+    https://www.newsis.com/view/NISX20261213_0003906688
 
 ### 여기어때, 여행 커뮤니티 '트립홀릭' 시즌7 멤버 1000명 모집
 - 매체 2곳 · 브레이크뉴스 · 비즈월드  ← 여러 곳이 썼다
@@ -231,39 +278,6 @@
     https://news.sbs.co.kr/news/endPage.do?news_id=N1008889502&plink=RSSLINK&cooper=GSTAND
   - 한겨레: 에마뉘엘 마크롱 프랑스 대통령과 찰스 3세 영국 국왕의 차남인 해리 왕자 가족, 샘 올트먼 오픈에이아이(AI) 최고경영자(CEO) 등 세계 주요 인사들의 여권 정보가 유출됐다는 주장이 제기됐다. 로이터 통신과 비비시(BBC) 등은 11일(현지시각) 미국의 독립 사이버
     https://www.hani.co.kr/arti/economy/it/1291703.html
-
-### 손화정 영종구청장 “인천공항 5단계 사업 확정 반영해야”
-- 매체 2곳 · 경인신문 · 일간경기  ← 여러 곳이 썼다
-  - 일간경기: [일간경기=이복수 기자] 인천공항 국제선 여객이 역대 최대를 기록한 가운데 6조원 규모의 5단계 확장사업 추진 시기가 불투명하다. 손화정 영종구청장은 2033년 시설 포화에 대비해 제7차 공항개발 종합계획에 사업을 반영하고 공항 수익의 지역환원과 광역교통망 확충, 소음 피해 대책을 마련
-    https://www.1gan.co.kr/news/articleView.html?idxno=431550
-  - 경인신문: [경인신문=이광일 기자] 손화정 인천 영종구청장이 11일 “인천국제공항은 대한민국의 관문이자 국가 경제의 핵심 동력”이라며 ‘제7차 공항개발 종합계획(2026~2030)’에 ‘인천공항 5단계 건설사업’이 반드시 반영돼야 한다고 촉구했다.
-    https://www.asn24.com/news/articleView.html?idxno=600981
-
-### 같은 편도 등돌렸다⋯범여권·시민단체까지 “한준호, 자진 사퇴”
-- 매체 1곳 · 국민일보  ← 여러 곳이 썼다
-  - 국민일보: 국회 인사청문회 이후에도 한준호 행정안전부 장관 후보자를 둘러싼 논란이 가라앉지 않고 있다. 더불어민주당은 “그간 제기된 의혹을 소상히 설명했다”며 엄호에 나섰으나, 범여권인 조국혁신당과 진보당은 물론 진보 성향 시민단체인 참여연대까지 사퇴를 촉구했다.
-    https://www.kmib.co.kr/article/20261211500538
-  - 국민일보: 국회 인사청문회 이후에도 한준호 행정안전부 장관 후보자를 둘러싼 논란이 가라앉지 않고 있다. 더불어민주당은 “그간 제기된 의혹을 소상히 설명했다”며 엄호에 나섰으나, 범여권인 조국혁신당과 진보당은 물론 진보 성향 시민단체인 참여연대까지 사퇴를 촉구했다.
-    https://www.kmib.co.kr/article/20261211500285
-
-### 증평군, 청주공항 민간 활주로 신설 환영…"공항경제권 선점"
-- 매체 2곳 · 뉴스핌 · 연합뉴스  ← 여러 곳이 썼다
-  - 뉴스핌: [증평=뉴스핌] 백운학 기자 = 증평군이 청주국제공항 민간전용 활주로 신설 사업의 국가계획 반영을 계기로 공항 배후도시 육성에 나선다. 활주로 확충을 지역 산업과 관광, 교통망 발전으로 연결하겠다는 구상이다.
-    https://www.newspim.com/news/view/20261210000346
-  - 연합뉴스: 
-    https://www.yna.co.kr/view/RPR20261210004100353
-
-### 대한항공, 자기주도형 비행 리뷰로 운항 안전 강화한다
-- 매체 2곳 · 비즈니스워치 · 조선비즈  ← 여러 곳이 썼다
-  - 비즈니스워치: 대한항공이 통합 항공사 출범을 앞두고 안전 운항 체계를 더욱 공고히 한다. 대한항공은 8일 GE에어로스페이스)의 &#39;플라이트펄스(FlightPulse)&#39;를 새롭게 도입한다고 8일 밝혔다.
-    https://news.bizwatch.co.kr/article/industry/2026/12/08/0003
-  - 조선비즈: 대한항공, GE에어로 비행 리뷰 플랫폼 도입 안전 운항 강화
-    https://biz.chosun.com/industry/company/2026/12/08/BE34QGV3D5EENBUCRG535NNFJE/
-
-### [주말판] 겨울 비엔나를 거니는 완벽한 동선
-- 매체 1곳 · 트래블데일리
-  - 트래블데일리: 비엔나의 겨울은 왈츠의 선율을 타고 찾아온다. 지난 11월 11일 오전 11시 11분, 그라벤(Graben) 거리 한복판을 수놓은 공개 왈츠로 무도회 시즌이 막이 올랐고 새해의 첫 아침이 밝으면 무지크페라인(Musikverein) 황금홀에서 웅장한 신년 음악회의 첫 음이 울린다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=72995
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 31건)
 
@@ -428,6 +442,11 @@
   - 데일리아트 Daily Art: LG아트센터 서울이 10일 2027년 기획공연 시즌 'CoMPAS 27' 라인업을 공개했다. 오는 2027년 3월 18일 개막해 11월 28일까지 이어지는 이번 시즌에는 연극 5편, 무용 3편, 엔터테인먼트 2편, 음악 3편 등 총 13편의 작품이 오른다.
     https://www.d-art.co.kr/news/articleView.html?idxno=6822
 
+### [stage] “역사 바꾼 혁신의 순간”…KB금융, ‘스타프렌즈’ 특별전 개최
+- 매체 1곳 · 월요신문
+  - 월요신문: KB금융그룹이 그룹 대표 캐릭터 ‘스타프렌즈’를 활용한 미술 특별전을 개최한다. KB금융은 오는 14일부터 서울 여의도 KB국민은행 신관 KB아트갤러리에서 ‘세상을
+    https://www.wolyo.co.kr/news/articleView.html?idxno=322062
+
 ### [stage] 대구콘서트하우스, 크리스마스 특별공연 ‘메리 그린 크리스마스’ 개최
 - 매체 1곳 · OMATE 시니어
   - OMATE 시니어: 대구문화예술진흥원 대구콘서트하우스는 오는 12월 24일 오후 7시 30분 그랜드홀에서 크리스마스 특별 연주회 ‘메리 그린 크리스마스(Merry Green Chri
@@ -438,43 +457,38 @@
   - 강원도민일보: 
     https://www.kado.net/news/articleView.html?idxno=2090815
 
+### [stage] 울산시립미술관, ‘산업의 꿈, 사람의 시간’전시 연계 특별강연 개최
+- 매체 1곳 · 글로벌뉴스통신GNA
+  - 글로벌뉴스통신GNA: [울산=글로벌뉴스통신] 울산시립미술관은 12월 12일(금) 오후 2시 울산시립미술관 1층 다목적홀에서 울산광역시 승격 30주년 기념전 ‘산업의 꿈, 사람의 시간’
+    https://www.globalnewsagency.kr/news/articleView.html?idxno=510681
+
 ### [stage] [Pocus 서울 공연 해설] 《식스 더 뮤지컬》 12월 15일 개막… 토니상 2관왕의 80분 팝 콘서트
 - 매체 1곳 · 유스연합
   - 유스연합: 2026년 12월 15일 홍익대 대학로 아트센터 대극장에서 개막하는 《식스 더 뮤지컬》의 3년 만의 한국 시즌 소식, 80분 라이브 팝 콘서트 형식과 12인 더블 캐스팅, 티켓 가격과 관람 연령·예매처 확인 사항을 정리했다. 목차▪️ 3년 만에 돌아온 토니상 2관왕 팝 뮤지컬, 아시아 
     https://www.youthassembly.kr/news/1070911
+
+### [stage] 고대 이집트 특별전 개막…미라 실물 유물 150점 전시
+- 매체 1곳 · 재경일보
+  - 재경일보: 
+    https://news.jkn.co.kr/post/1162239
 
 ### [stage] 바흐 '성 토마스 합창단' 내년 3월 내한…'마태수난곡' 연주
 - 매체 1곳 · 뉴시스
   - 뉴시스: [서울=뉴시스] 조기용 기자 = 바흐가 생전 27년간 지휘한 독일 라이프치히 성 토마스 합창단과 세계 최고(最古) 관현악단으로 꼽히는 독일 라이프치히 게반트하우스 오케스트라가 11년 만에 동반 내한한다. 공연기획사 빈체로에 따르면 내년 3월 13일 서울 서초구 예술의전당에서 두 단체가 
     https://www.newsis.com/view/NISX20261211_0003906013
 
-### [stage] 부산현대미술관 ‘공생 직조’ 개막…미래 의복 전시·실팔찌 체험 무료
-- 매체 1곳 · 제민일보
-  - 제민일보: 부산현대미술관이 미래의 옷과 제작 방식을 다룬 ‘공생 직조’ 전시를 11일 사하구 하단동 미술관에서 열었다. 공모를 거쳐 선정된 다섯 팀의 작품과 연구 자료를 전시한다.
-    http://www.jemin.com/news/articleView.html?idxno=851487
+### [stage] 교동미술관, 연말 기획전 2건 동시 개최... 예술로 전하는 위로와 나눔
+- 매체 1곳 · 전민일보
+  - 전민일보: 한 해의 끝자락, 예술이 전하는 위로와 나눔을 함께 만날 수 있는 전시가 교동미술관에서 펼쳐진다. 사회적기업 교동미술관은 본관 1·2전시실에서 두 개의 연말 기획전 ‘물성 변주: 엮어내는 방법’과 ‘HELLO ARTS : PRESENT’를 동시에 선보인다.
+    http://jeonmin.co.kr/news/articleView.html?idxno=452202
 
-### [stage] 대전선사박물관, 노은동 청동기 집 특별전 개최…출토 유물 첫 공개
-- 매체 1곳 · 주간한국
-  - 주간한국: [대전충청본부 = 주간한국 임덕철 기자] 대전선사박물관이 노은지구 택지개발 과정에서 발굴한 집터 유물을 선보인다. 2026년도 특별전 ‘노은동, 청동기시대의 집’은 2층 기획전시실에서 지난 9일부터 내년 5월 30일까지 열린다.
-    https://weekly.hankooki.com/news/articleView.html?idxno=7198591
-
-### [stage] 백승화 자치도시위원장, 구립교향악단 연습·공연수당 탄력 운영 제안…문화예산 효율화 주문
-- 매체 1곳 · 자치의정브리핑
-  - 자치의정브리핑: 계양구의회 백승화 자치도시위원장이 구립교향악단의 정기 연습과 공연 운영 기준을 개선해 한정된 예산으로 주민에게 더 많은 공연 기회를 제공하는 방안을 제안했다. 공연이 집중되는 시기와 그렇지 않은 시기의 차이를 고려해 연습 일정과 수당 편성 방식을 탄력적으로 운영하자는 것이다.
-    https://www.jachiuijeong.co.kr/ko-kr/articles/8351
-
-### [stage] 인천광역시교육청학생교육문화회관, 삶의 의미와 가능성을 탐색하는 가온갤러리 기획전 ‘그리고’ 개최
-- 매체 1곳 · 일간투데이
-  - 일간투데이: [일간투데이 김용기 기자] 인천광역시교육청학생교육문화회관(관장 김기찬)은 오는 15일부터 2027년 1월 8일까지 가온갤러리에서 2026년 기획전 ‘그리고’를 개최한다. 이번 전시는 인천에서 미술교사로 일하며 작품 활동을 하고 있는 강혁 작가의 개인전이다.
-    https://www.dtoday.co.kr/news/articleView.html?idxno=810022
-
-### [stage] 홍콩고궁박물관 실크로드 특별전 개막…한국 AI 기술로 되살린 바미안 석불
-- 매체 1곳 · ACN아시아콘텐츠뉴스
-  - ACN아시아콘텐츠뉴스: 2001년 탈레반에 의해 파괴된 아프가니스탄 바미안 석불이 한국의 인공지능(AI) 기술로 되살아나 홍콩 관람객과 만났다. 홍콩고궁박물관은 지난 11일 특별전 ‘실크로드의 문화교류와 불교미술(Cultural Exchange and Buddhist Art along the Silk Road
-    http://www.acn-news.com/news/articleView.html?idxno=13456
+### [stage] LG전자, TV 아트 플랫폼 ‘갤러리 플러스’에 인도 컬렉션 추가
+- 매체 1곳 · 인더스트리뉴스
+  - 인더스트리뉴스: [인더스트리뉴스 문기수 기자] LG전자가 스마트 TV 기반 아트 콘텐츠 서비스 ‘LG 갤러리 플러스(LG Gallery+)’에 인도 전통문화를 현대미술로 재해석한
+    https://www.industrynews.co.kr/news/articleView.html?idxno=91395
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 38개 확인, 사진 줄 2개)
+(자유 이용 사진: 이름 후보 38개 확인, 사진 줄 1개)
 
 ### 🔥 화제(매체 59곳) [startrip] 공연 1회당 약 166억 매출…BTS, 빌보드·폴스타 연말 투어 차트 1위
 - 매체 2곳 · 경향신문 · 한겨레  ← 여러 곳이 썼다
@@ -505,7 +519,6 @@
 
 ### 🔥 화제(매체 3곳) [startrip] “해린·혜인만 컴백” 발표에…민희진, ‘뉴진스는 5명’ 의미심장 SNS
 - 매체 1곳 · 스타투데이
-- 사진(자유 이용, 민희진): `![민희진 · 사진 티비텐 TV10 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/9e/Min_Hee-jin_in_May_2024_1.png)`
   - 스타투데이: 
     https://www.mk.co.kr/news/musics/12232697
 
@@ -540,65 +553,65 @@
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
 (검색어 34개 · 고른 영상 15개)
 
+## [#두번째시그널] 다시 무전이 울리기까지ㅣ제작기 & 코멘터리
+- 채널 tvN DRAMA · 조회수 346,820회 · 4일 전
+- `@youtube hnlk6QQLmxA` · https://www.youtube.com/watch?v=hnlk6QQLmxA
+
+## [나 혼자 산다 678회 예고] 크리스마스를 준비하는 김민🎄 & 배우 구성환의 촬영 쉬는 날?!👬, MBC 261218 방송
+- 채널 MBCentertainment · 조회수 318,340회 · 1일 전
+- `@youtube 4GmlnjKus98` · https://www.youtube.com/watch?v=4GmlnjKus98
+
 ## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 304,326회 · 6일 전
+- 채널 KBS Drama · 조회수 310,157회 · 6일 전
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
 
-## [MV] Nam Gyu ri(남규리) _ First Snow Blues(첫눈이 뭐길래)
-- 채널 1theK (원더케이) · 조회수 282,728회 · 3일 전
-- `@youtube bIAnW7s7Q94` · https://www.youtube.com/watch?v=bIAnW7s7Q94
+## [12월 15일 예고] 공명×한효주×유재석×유연석, 네 사람의 케미가 돋보이는 미션 정복기⭐
+- 채널 SBS Entertainment · 조회수 259,477회 · 4일 전
+- `@youtube M6Zz5WpiD54` · https://www.youtube.com/watch?v=M6Zz5WpiD54
+
+## [39화 선공개] 입 맞춰달라 그랬잖아요! [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 239,295회 · 0일 전
+- `@youtube 7uFvHM4bgjQ` · https://www.youtube.com/watch?v=7uFvHM4bgjQ
 
 ## ［37회 예고］결이 다시 돌려줘 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 234,559회 · 7일 전
+- 채널 KBS Drama · 조회수 235,472회 · 7일 전
 - `@youtube J5bh6YKuCoA` · https://www.youtube.com/watch?v=J5bh6YKuCoA
 
-## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 180,572회 · 6일 전
-- `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
-
-## oftheblue "out of the blue" Trailer : How to Bring Happiness (FULL ver.)
-- 채널 oftheblue 및 JYP Entertainment · 조회수 166,482회 · 1일 전
-- `@youtube jET_a8vA_d0` · https://www.youtube.com/watch?v=jET_a8vA_d0
-
 ## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 132,579회 · 0일 전
+- 채널 KBS Drama · 조회수 189,275회 · 1일 전
 - `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
 
-## [Live Clip] Junggigo(정기고) _ Misty
-- 채널 1theK (원더케이) · 조회수 112,450회 · 4일 전
-- `@youtube NlFaL6ChrN8` · https://www.youtube.com/watch?v=NlFaL6ChrN8
+## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 182,749회 · 6일 전
+- `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
+
+## [관리팀 티저] 좌천 당한 김도훈, 아저씨 아니 대선배 차승원의 손을 잡다!🫱🏻‍🫲🏼 난이도 최상 팀플 스타트🚨 #은퇴요원+관리팀 EP.0
+- 채널 tvN DRAMA · 조회수 181,513회 · 3일 전
+- `@youtube cb2LV-IbhH4` · https://www.youtube.com/watch?v=cb2LV-IbhH4
+
+## MJ (ASTRO) - A Whale in Grey｜Beyond the Studio｜LIVE
+- 채널 1theK Live - 원더케이 라이브 · 조회수 162,214회 · 6일 전
+- `@youtube T1OtZkK-wfg` · https://www.youtube.com/watch?v=T1OtZkK-wfg
+
+## [10화 예고] 결국 네가 그렇게 탐내던 왕좌에 앉았구나 [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 146,596회 · 1일 전
+- `@youtube b4gbcRD2pDA` · https://www.youtube.com/watch?v=b4gbcRD2pDA
+
+## [전지적 참견 시점 429회 예고] 사랑도 우정도 흘러넘치는 솔비의 하루💖 & 최민수를 휘어잡는 테토녀 강주은🤗, MBC 261219 방송
+- 채널 MBCentertainment · 조회수 134,078회 · 1일 전
+- `@youtube wfEBNwpxg8Q` · https://www.youtube.com/watch?v=wfEBNwpxg8Q
 
 ## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 103,017회 · 1일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 126,540회 · 1일 전
 - `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
 
 ## Yeon Woo-shin, who taught vocals to BTS's Jungkook and Suga in the past 😎 [The Seasons - Sung Si-...
-- 채널 KBS Kpop · 조회수 100,731회 · 1일 전
+- 채널 KBS Kpop · 조회수 108,821회 · 1일 전
 - `@youtube G9Ehnh2VMJk` · https://www.youtube.com/watch?v=G9Ehnh2VMJk
 
 ## 신의 구슬 3회 예고편 - 적장의 이름을 아느냐
-- 채널 JTBC Drama · 조회수 100,510회 · 6일 전
+- 채널 JTBC Drama · 조회수 104,168회 · 6일 전
 - `@youtube XKJ13QRVTNI` · https://www.youtube.com/watch?v=XKJ13QRVTNI
-
-## [77화 예고] 이번엔 정말 믿어도 되는거죠? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 99,024회 · 2일 전
-- `@youtube n3PqvRDKgtA` · https://www.youtube.com/watch?v=n3PqvRDKgtA
-
-## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 97,999회 · 1일 전
-- `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
-
-## [3화 예고] "네 방식은 완전 틀려먹었어" 시작부터 부딪히는 김우빈 VS 서은수💥 #기프트 EP.3
-- 채널 tvN DRAMA · 조회수 95,216회 · 6일 전
-- `@youtube JcOREcENM64` · https://www.youtube.com/watch?v=JcOREcENM64
-
-## [10화 예고] 결국 네가 그렇게 탐내던 왕좌에 앉았구나 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 90,116회 · 0일 전
-- `@youtube b4gbcRD2pDA` · https://www.youtube.com/watch?v=b4gbcRD2pDA
-
-## [4화 예고] 1995년, 살인사건 범인으로 몰린 안재홍과 진실을 쫓기 시작한 김혜수x이제훈💥 #두번째시그널
-- 채널 tvN DRAMA · 조회수 87,157회 · 4일 전
-- `@youtube zKdQcdRLiFY` · https://www.youtube.com/watch?v=zKdQcdRLiFY
 
 
 
