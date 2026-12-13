@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS1 '인간극장' 14일부터 5부작, 전직 아나운서 김선근 씨의 다시 달리기"
+title: KBS1 '인간극장' 14일부터 5부작, 전직 아나운서 김선근 씨의 다시 달리기
 source_name: ''
 source_url: ''
-summary: "KBS1 '인간극장'이 14일부터 18일까지 매일 오전 7시 50분 5부작 '달려라 김선근'을 방송한다. 방송인으로 일하다 큰 빚을 진 김선근 씨의 가족 이야기다. 아내와 두 딸과 함께 다시 일어서는 과정을 담는다."
+summary: KBS1 '인간극장'이 14일부터 18일까지 매일 오전 7시 50분 5부작 '달려라 김선근'을 방송한다. 방송인으로 일하다 큰 빚을
+  진 김선근 씨의 가족 이야기다. 아내와 두 딸과 함께 다시 일어서는 과정을 담는다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/human
-status: approved
+- https://program.kbs.co.kr/1tv/culture/human
+status: published
+published_id: c-f59d324759d192bd560dd76b4bac976a00527051
+published_on: '2026-12-14'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 편 · 달려라 김선근

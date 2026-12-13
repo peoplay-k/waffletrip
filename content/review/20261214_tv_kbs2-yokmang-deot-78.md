@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS2 '욕망의 덫' 78회, 수술을 마친 영훈과 빈자리를 노리는 미란"
+title: KBS2 '욕망의 덫' 78회, 수술을 마친 영훈과 빈자리를 노리는 미란
 source_name: ''
 source_url: ''
-summary: "KBS2 일일드라마 '욕망의 덫'이 14일 저녁 7시 50분 78회를 방송한다. 은설의 수혈로 영훈이 수술을 무사히 마친다. 미란은 그 틈에 영훈의 자리를 노린다."
+summary: KBS2 일일드라마 '욕망의 덫'이 14일 저녁 7시 50분 78회를 방송한다. 은설의 수혈로 영훈이 수술을 무사히 마친다. 미란은
+  그 틈에 영훈의 자리를 노린다.
 sources:
-  - https://program.kbs.co.kr/2tv/drama/yokmang
-status: approved
+- https://program.kbs.co.kr/2tv/drama/yokmang
+status: published
+published_id: c-61a1483051c4e358c99b183b3503f969b71861eb
+published_on: '2026-12-14'
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 욕망의 덫 | 회차 · 78회

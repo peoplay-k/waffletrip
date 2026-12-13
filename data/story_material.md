@@ -6,9 +6,16 @@
 ## 사이판
 
 ### 마리아나관광청, 사이판 영어 프로그램 2종 소개
-- 매체 1곳 · 트래블데일리
+- 매체 2곳 · 이로운뉴스 · 트래블데일리  ← 여러 곳이 썼다
   - 트래블데일리: 마리아나관광청은 영어 수업과 현지 문화 체험을 함께 즐길 수 있는 사이판 영어 프로그램 두 가지를 소개한다. 단체를 대상으로 하는 북마리아나대학교(Northern Marianas College, 이하 NMC)의 '마리아나 교육관광 프로그램'과, 개인이나 가족 단위로 참가할 수 있는 와우
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73003
+  - 이로운뉴스: [이로운뉴스 : 허승규 국장]마리아나관광청(MVA, Marianas Visitors Authority·주디 C. 토레스(Judy C.
+    https://www.erounews.kr/news/articleView.html?idxno=5866
+
+### 중국 예산까지 끌어다 제주항공에 6.6억…사이판 '매일 운항' 승인
+- 매체 1곳 · 한국신용신문
+  - 한국신용신문: 
+    https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdTQyZkYyakRMdGo3MEN0cHdKVUV5ejhzMnhMdUhzUDJXN2xkLUlsUDVuY2pWRzVJLXRRX21HcnJ0cEtpWko0M2dFcnVaUGtFZUVRbHR5OFJnWmNrNm1VNmh3RXpPNkNFeHZF?oc=5
 
 ## 하와이
 
@@ -160,17 +167,6 @@
 
 ## 여행업계
 
-### 제주항공 여객기 참사
-- 매체 4곳 · SBS 뉴스 · 뉴시스 · 연합뉴스 · 조선일보  ← 여러 곳이 썼다
-  - SBS 뉴스: #제주항공 여객기 참사 태그가 달린 SBS 숏뉴스 영상 목록입니다. 매일 쌓이는 뉴스, 핵심만 담은 숏폼으로 짧지만 깊이 있게 만나보세요.
-    https://news.sbs.co.kr/news/shorts.do?tag=%EC%A0%9C%EC%A3%BC%ED%95%AD%EA%B3%B5%20%EC%97%AC%EA%B0%9D%EA%B8%B0%20%EC%B0%B8%EC%82%AC
-  - 연합뉴스: (무안=연합뉴스) 민현기 기자 = 12일 오후 전남광주 무안국제공항에서 대한불교조계종 총무원장 진우 스님과 김유진 12·29 제주항공 여객기 참. ..
-    https://www.yna.co.kr/view/PYH20261212041700054
-  - 뉴시스: [서울=뉴시스]이수지 기자 = 대한불교조계종 총무원장 진우 스님이 12·29 제주항공 여객기 참사 2주기를 앞두고 진상규명과 생명 존중 사회 실현을 촉구했다. 조계종은 제주항공 참사 2주기를 앞두고 희생자들의 극락왕생을 기원하는 합동천도재를 12일 전남 무안국제공항 참사 현장인 방위각시
-    https://www.newsis.com/view/NISX20261213_0003906594
-  - 조선일보: 12·29 제주항공 참사 추가 수습 유해 1420점의 감식이 완료되어 무안공항에서 합동 천도재가 열렸다. 유가족은 진상 규명 지연과 부실 수습 책임 문제를 제기하며 정부 주관 2주기 추모식 불참과 자체 추모식 개최를 예고했다.
-    https://www.chosun.com/national/regional/honam/2026/12/13/IKUMTNEJ6ZEJ3BPNOHR3S6LXMA/
-
 ### 겨울이라 더 좋은 호캉스 ②워커힐 호텔앤리조트
 - 매체 1곳 · 뉴시스  ← 여러 곳이 썼다
   - 뉴시스: 추위에 움츠러들기 쉬운 겨울이지만 호텔가는 오히려 이 계절을 기다린다. 도심 야경을 배경으로 즐기는 스케이팅, 겨울 숲에서 듣는 캐럴, 숙면과 웰니스, 온 가족이 함께하는 체험, 클래식 공연과 미식….국내 주요 호텔이 저마다의 강점을 살린 겨울 호캉스 상품을 내놓고 연말연시 여행객 맞이
@@ -181,6 +177,17 @@
     https://www.newsis.com/view/NISX20261213_0003906860
   - 뉴시스: 추위에 움츠러들기 쉬운 겨울이지만 호텔가는 오히려 이 계절을 기다린다. 도심 야경을 배경으로 즐기는 스케이팅, 겨울 숲에서 듣는 캐럴, 숙면과 웰니스, 온 가족이 함께하는 체험, 클래식 공연과 미식….국내 주요 호텔이 저마다의 강점을 살린 겨울 호캉스 상품을 내놓고 연말연시 여행객 맞이
     https://www.newsis.com/view/NISX20261213_0003906916
+
+### 제주항공 여객기 참사
+- 매체 4곳 · SBS 뉴스 · 뉴시스 · 연합뉴스 · 조선일보  ← 여러 곳이 썼다
+  - SBS 뉴스: #제주항공 여객기 참사 태그가 달린 SBS 숏뉴스 영상 목록입니다. 매일 쌓이는 뉴스, 핵심만 담은 숏폼으로 짧지만 깊이 있게 만나보세요.
+    https://news.sbs.co.kr/news/shorts.do?tag=%EC%A0%9C%EC%A3%BC%ED%95%AD%EA%B3%B5%20%EC%97%AC%EA%B0%9D%EA%B8%B0%20%EC%B0%B8%EC%82%AC
+  - 연합뉴스: (무안=연합뉴스) 민현기 기자 = 12일 오후 전남광주 무안국제공항에서 대한불교조계종 총무원장 진우 스님과 김유진 12·29 제주항공 여객기 참. ..
+    https://www.yna.co.kr/view/PYH20261212041700054
+  - 뉴시스: [서울=뉴시스]이수지 기자 = 대한불교조계종 총무원장 진우 스님이 12·29 제주항공 여객기 참사 2주기를 앞두고 진상규명과 생명 존중 사회 실현을 촉구했다. 조계종은 제주항공 참사 2주기를 앞두고 희생자들의 극락왕생을 기원하는 합동천도재를 12일 전남 무안국제공항 참사 현장인 방위각시
+    https://www.newsis.com/view/NISX20261213_0003906594
+  - 조선일보: 12·29 제주항공 참사 추가 수습 유해 1420점의 감식이 완료되어 무안공항에서 합동 천도재가 열렸다. 유가족은 진상 규명 지연과 부실 수습 책임 문제를 제기하며 정부 주관 2주기 추모식 불참과 자체 추모식 개최를 예고했다.
+    https://www.chosun.com/national/regional/honam/2026/12/13/IKUMTNEJ6ZEJ3BPNOHR3S6LXMA/
 
 ### [포토]'환호하는' 대한항공 선수들
 - 매체 1곳 · 머니투데이  ← 여러 곳이 썼다
@@ -199,6 +206,13 @@
     https://www.ccdailynews.com/news/articleView.html?idxno=2456289
   - 충청투데이: [충청투데이 김동진 기자] 청주국제공항 연간 이용객이 개항 이후 처음으로 500만명을 돌파하며 중부권 거점공항으로 확실한 자리매김을 하고 있다. 충북도와 청주공항 등에 따르면 올들어 10일 현재 청주공항 누적 이용객이 501만 1469명으로 조사됐다.
     https://www.cctoday.co.kr/news/articleView.html?idxno=2242048
+
+### '케트진스키 23점' 대한항공, OK저축은행 완파하고 2연승
+- 매체 2곳 · 노컷뉴스 · 연합뉴스  ← 여러 곳이 썼다
+  - 연합뉴스: (서울=연합뉴스) 이대호 기자 = 남자 프로배구 대한항공이 외국인 주포 케트진스키 센더(등록명 케트진스키)의 화력을 앞세워 2연승을 달렸다.
+    https://www.yna.co.kr/view/AKR20261213037400007
+  - 노컷뉴스: 
+    https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nTkN0RTRnRllhZEdYYUF0VjdQbURKeklyZDUyVlphVmRpVDVoWFA5Z0JSTmlaS1JpOHdvYWRRS2d2OExxVl9La2gxWEFZdm04TVE?oc=5
 
 ### 외국인 18만명 찾은 대전 중구… 관광특구 지정 추진되나
 - 매체 2곳 · 금강일보 · 뉴스프리존  ← 여러 곳이 썼다
@@ -232,11 +246,6 @@
 - 매체 1곳 · 여행신문
   - 여행신문: 미국 국립공원 입장료 정책이 또다시 미주 여행 시장의 악재로 떠올랐다. 2027년 1월 1일부터 단체여행객의 국립공원 연간 패스를 통한 비거주자 추가 입장료 면제 혜택이 사라지면서 미서부 패키지 여행상품의 가격 인상이 불가피해졌다.
     https://www.traveltimes.co.kr/news/articleView.html?idxno=500919
-
-### 하늘길 막히고 유가·환율 치솟고…‘준 코로나’로 뒤집힌 봄
-- 매체 1곳 · 여행신문
-  - 여행신문: 2026년 여행업계는 기대와 긴장 속에 문을 열었다. 고환율·고물가와 지정학적 리스크가 부담이었지만, 업계는 올해를 급격한 반등 대신 ‘완만한 성장 속 구조적 전환’의 해로 내다봤다.
-    https://www.traveltimes.co.kr/news/articleView.html?idxno=500899
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 37건)
 
@@ -397,9 +406,11 @@
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
 ### [stage] “역사 바꾼 혁신의 순간”…KB금융, ‘스타프렌즈’ 특별전 개최
-- 매체 1곳 · 월요신문
+- 매체 2곳 · 월요신문 · 코리아리포트
   - 월요신문: KB금융그룹이 그룹 대표 캐릭터 ‘스타프렌즈’를 활용한 미술 특별전을 개최한다. KB금융은 오는 14일부터 서울 여의도 KB국민은행 신관 KB아트갤러리에서 ‘세상을
     https://www.wolyo.co.kr/news/articleView.html?idxno=322062
+  - 코리아리포트: 
+    https://news.google.com/rss/articles/CBMicEFVX3lxTE1GcTdkMFpoQmRtOVhzZUZRUTRuS1dQdXZCV2NFVXFLYURkREVfb2p5Z0JTS0YtZDJyZWdnaWY4NXkwcG8tOFptRWpFS0ZtTzQ0TnZUcmdsaUlGZmM5QkhtaDU2TGVFMTJTRE1qalk4UEg?oc=5
 
 ### [stage] 18일 울산시립교향악단 송년음악회 '환희의 송가'
 - 매체 1곳 · 울산신문
@@ -451,11 +462,13 @@
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 37개 확인, 사진 줄 2개)
 
-### 🔥 화제(매체 33곳) [startrip] BTS ‘투어 매출’만 1조 원, 브루노 마스도 넘었다···빌보드 이어 폴스타 연말 투어 차트도 1위
-- 매체 1곳 · 경향신문
+### 🔥 화제(매체 62곳) [startrip] BTS ‘투어 매출’만 1조 원, 브루노 마스도 넘었다···빌보드 이어 폴스타 연말 투어 차트도 1위
+- 매체 2곳 · 경향신문 · 조선일보  ← 여러 곳이 썼다
 - 사진(자유 이용, 브루노): `![브루노 · 사진 Multishow · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/3/3e/Bruno_Gagliasso_2018.jpg)`
   - 경향신문: 그룹 방탄소년단의 월드투어 '아리랑'이 미국 빌보드에 이어 공연·라이브 엔터테인먼트 전문 매 체 폴스타의 연말 투어 차트에서도 1위를 기록했다. 폴스타는 "2026년은 기록을 갈아치운 해였다.
     https://www.khan.co.kr/article/202612121709001
+  - 조선일보: 방탄소년단이 2026년 폴스타 연말 결산 월드와이드 톱 투어링 아티스트 부문 1위에 올랐습니다. 한국 가수 최초의 기록으로, 62회 공연을 통해 약 1조 237억 원의 매출을 기록하며 브루노 마스 등 세계적인 팝스타들을 제치고 글로벌 공연 시장에서의 독보적인 위상을 입증했습니다.
+    https://www.chosun.com/entertainments/music/2026/12/12/GQZTSZTBMY2DANZXMJRDCMLGMI/
 
 ### 🔥 화제(매체 10곳) [movie] ‘극장판 짱구는 못말려’ 1위 탈환…누적 30만명 돌파 [12월 12일 영화 박스오피스]
 - 매체 1곳 · ER 이코노믹리뷰
@@ -506,7 +519,7 @@
     https://enews.imbc.com/News/RetrieveNewsInfo/527486
 
 ---
-거리 107건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 108건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -516,64 +529,79 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## [4K] 전도연, 수상 후 눈물… "'칸의 여왕' 무게 견디기 쉽지 않았다" | Jeon Doyeon '2026 올해의 여성영화인상' 시상식
-- 채널 iMBC연예 · 조회수 419,758회 · 4일 전
+- 채널 iMBC연예 · 조회수 420,544회 · 4일 전
 - `@youtube oNogZNZmsD8` · https://www.youtube.com/watch?v=oNogZNZmsD8
-
-## [39화 선공개] 입 맞춰달라 그랬잖아요! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 317,738회 · 1일 전
-- `@youtube 7uFvHM4bgjQ` · https://www.youtube.com/watch?v=7uFvHM4bgjQ
+  ---------------------------------------------------------------------------- #전도연 #가능한사랑 #iMBC연예뉴스 비즈니스 광고 문의 : imbcenews@imbc.co.kr ★iMBC 연예뉴스 공식 홈페이지 ☞ iMBC연예 : http://enews.imbc.com ★구독! 좋아요! iMBC연예뉴스 영상 취재 ☞ https://www.youtube.com/@imbc_news ★ 연예가 핫소식 iMBC 연예 트위터 ☞ https://x.com/imbcenews
 
 ## ［38회 예고］어떤 것도 날 무너뜨리지 못해 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 316,435회 · 7일 전
+- 채널 KBS Drama · 조회수 317,034회 · 7일 전
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
+  한결(윤하빈)의 목소리가 자꾸 들리는 듯해 힘겨워하던 규림(안희연)은 무너지지 않으려 애써 버티며 다시 일상으로 돌아가고, 한결을 되찾기 위한 준비에도 나선다. 규영(박유나)은 흥식(배정남)이 자꾸만 의식되고, 정우(민진웅)에게 고백 아닌 고백을 받은 서현(이주연) 역시 혼란스러운데... 한편, 한결에게 사과하려고 연락한 옥선(진경)은 한결로부터 묘한 얘기를 듣게 되는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https:/
 
 ## [12월 15일 예고] 공명×한효주×유재석×유연석, 네 사람의 케미가 돋보이는 미션 정복기⭐
-- 채널 SBS Entertainment · 조회수 262,800회 · 5일 전
+- 채널 SBS Entertainment · 조회수 263,649회 · 5일 전
 - `@youtube M6Zz5WpiD54` · https://www.youtube.com/watch?v=M6Zz5WpiD54
+  예 능 | 틈만 나면, 70회 본방송 | 12월 15일 화요일 밤 9시 #틈만나면 #공명 #한효주 Copyright ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지
 
 ## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 221,735회 · 1일 전
+- 채널 KBS Drama · 조회수 222,636회 · 1일 전
 - `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
-
-## oftheblue "out of the blue" Trailer : How to Bring Happiness (FULL ver.)
-- 채널 oftheblue 및 JYP Entertainment · 조회수 199,216회 · 2일 전
-- `@youtube jET_a8vA_d0` · https://www.youtube.com/watch?v=jET_a8vA_d0
+  한결(윤하빈)과의 재회에 감격한 것도 잠시, 한결은 규림(안희연)에게 선을 그으며 한 발짝 더 멀어진다. 석연치 않은 한결의 말과 행동이 마음에 걸린 무진(하석진)은 그 이유를 알아보기 위해 한결을 찾아가고... 한편, 흥식(배정남)과 윤진(미람)의 관계가 자꾸만 신경 쓰이는 규영(박유나)은 자신도 알 수 없는 마음에 혼란스러워지는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wav
 
 ## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 184,844회 · 7일 전
+- 채널 KBS Drama · 조회수 185,334회 · 7일 전
 - `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
+  상대등 수품이 의문의 죽음을 당한다. 신라가 혼란에 빠진 가운데, 기력이 쇠한 선덕여왕은 춘추에게 왕위를 물려주려 하지만, 이를 거절한 춘추는 신라를 위해 왜나라로 향한다. 그러자 그의 빈자리를 노린 비담이 반란을 일으키는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [문무] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/munmu/ ＃이현욱 ＃장혁 ＃문무 600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마 문무, Sword & Silence 이현욱, 장혁, 김강우, 박성웅, 정웅인 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : ht
 
 ## MJ (ASTRO) - A Whale in Grey｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 172,736회 · 6일 전
+- 채널 1theK Live - 원더케이 라이브 · 조회수 176,820회 · 6일 전
 - `@youtube T1OtZkK-wfg` · https://www.youtube.com/watch?v=T1OtZkK-wfg
+  MJ (엠제이) - 아스팔트 위의 고래｜야외녹음실｜Beyond the Studio｜LIVE #MJ#엠제이#아스팔트위의고래#AWhaleinGrey#야외녹음실#BeyondtheStudio#New1theKOriginal#1theK#1theK_Live#원더케이#원더케이오리지널#원더케이라이브 K-POP의 모든 즐거움이 여기에, 1theK(원더케이)의 라이브 콘텐츠를 만나보세요! K-POP Wonderland, 1theK All the joys of K-pop here! 1theK has a wide variety of Original Live Content ▶1theK YouTube https://www.youtube.com/1theK ▶1theK Originals YouTube https://www.youtube.com/1theKOriginals ▶1theK Live YouTube https://www.youtube.com/@1theKLive ▶1theK Instagram https://w
 
 ## [10화 예고] 결국 네가 그렇게 탐내던 왕좌에 앉았구나 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 166,787회 · 1일 전
+- 채널 KBS Drama · 조회수 169,479회 · 1일 전
 - `@youtube b4gbcRD2pDA` · https://www.youtube.com/watch?v=b4gbcRD2pDA
+  법민은 계략으로 비담의 반란군을 흔들지만 접전을 막을 순 없다. 둘로 갈라진 신라군이 서로를 향해 칼을 겨누기 직전, 밤하늘 위로 유성이 떠오르는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [문무] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/munmu/ ＃이현욱 ＃장혁 ＃문무 600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마 문무, Sword & Silence 이현욱, 장혁, 김강우, 박성웅, 정웅인 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
 ## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 145,982회 · 2일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 154,830회 · 2일 전
 - `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
+  티네이저 TNAGR 'Ballin'’｜On the Spot｜온더스팟 #티네이저#TNAGR#Ballin#온더스팟#OntheSpot #New1theKOriginal#1theK#원더케이#원더케이오리지널 K-POP Wonderland, 1theK K-POP의 모든 즐거움이 여기에, 다양한 원더케이 오리지널 컨텐츠를 만나보세요! K-POP Wonderland, 1theK All the joys of K-pop here! 1theK has a wide variety of Original Content ▶1theK YouTube https://www.youtube.com/1theK ▶1theK Originals YouTube https://www.youtube.com/1theKOriginals ▶1theK Live YouTube https://www.youtube.com/@1theKLive ▶1theK Instagram https://www.instagram.com/1thek/ ▶1theK Li
+
+## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 113,207회 · 0일 전
+- `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
+  현범(양대혁)은 울면서 규림(안희연)에게 그동안 말하지 못했던 솔직한 속마음을 털어놓고, 예상치 못한 그의 진심에 규림은 복잡한 마음에 휩싸인다. 한편, 무진(하석진)을 찾아온 현범은 뜻밖의 부탁을 하고, 마주 앉은 두 사람 사이에는 묘한 신경전이 흐르는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : http
 
 ## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 109,157회 · 2일 전
+- 채널 KBS Drama · 조회수 110,923회 · 2일 전
 - `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
+  [78화 예고] 당연히 받아야 할 벌을 받은 거야 Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [욕망의 덫] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/yokmang/pc/index.html ＃장서희 ＃전혜원 ＃욕망의덫 살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극 욕망의 덫, A Trap Called Desire 장서희, 전혜원, 설정환, 주새벽, 윤해영, 유태웅 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
 ## 신의 구슬 3회 예고편 - 적장의 이름을 아느냐
-- 채널 JTBC Drama · 조회수 107,539회 · 7일 전
+- 채널 JTBC Drama · 조회수 108,432회 · 7일 전
 - `@youtube XKJ13QRVTNI` · https://www.youtube.com/watch?v=XKJ13QRVTNI
+  신의 구슬 3회 예고편 - 적장의 이름을 아느냐 몽골 사신단이 호송대 중 한 명의 시신을 돌려주며 항복을 재차 요구하고, 조정 내에서는 호송대의 생사 확인을 두고 큰 논쟁이 벌어진다. 백결(안보현)은 자신의 명령을 제대로 따르지 않는 호송대와의 불편한 관계가 지속되고, 호송대원들은 명주로 가야하는 임무의 진짜 이유가 무엇인지 의문을 가진다. 한편, 백결과 최구(이성민)는 몽골군에게서 정보를 알아내는 과정에서 걸승(하윤경)이 연관되어 있다는 사실을 알게 되는데... JTBC 토일드라마 〈신의 구슬〉 12월 12일(토) 밤 10시 40분 방송 #신의구슬 #JTBC토일드라마 #안보현 #이성민 #수현 #하윤경 #윤균상
 
 ## [77화 예고] 이번엔 정말 믿어도 되는거죠? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 100,485회 · 3일 전
+- 채널 KBS Drama · 조회수 100,591회 · 3일 전
 - `@youtube n3PqvRDKgtA` · https://www.youtube.com/watch?v=n3PqvRDKgtA
-
-## [3화 예고] "네 방식은 완전 틀려먹었어" 시작부터 부딪히는 김우빈 VS 서은수💥 #기프트 EP.3
-- 채널 tvN DRAMA · 조회수 96,425회 · 7일 전
-- `@youtube JcOREcENM64` · https://www.youtube.com/watch?v=JcOREcENM64
+  미란이 전무에 올라 이사진을 등에 업고 세를 넓히는 사이, 은설은 미란의 뒤를 본격적으로 캐기 시작한다. 한편, 석진이 끝내 마음을 굳히자, 소연은 홀로 영훈을 찾아가는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [욕망의 덫] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/yokmang/pc/index.html ＃장서희 ＃전혜원 ＃욕망의덫 살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극 욕망의 덫, A Trap Called Desire 장서희, 전혜원, 설정환, 주새벽, 윤해영, 유태웅 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.fa
 
 ## [가족관계증명서 100회 예고] ＂감옥 가는 거야?＂, MBC 261214 방송
-- 채널 MBCdrama · 조회수 92,203회 · 2일 전
+- 채널 MBCdrama · 조회수 94,290회 · 2일 전
 - `@youtube Nu43mGlvRbI` · https://www.youtube.com/watch?v=Nu43mGlvRbI
+  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
+
+## [가족관계증명서 96회 예고] ＂네가 그랬니?＂, MBC 261208 방송
+- 채널 MBCdrama · 조회수 68,260회 · 6일 전
+- `@youtube 6x5Cnrol6uw` · https://www.youtube.com/watch?v=6x5Cnrol6uw
+  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
+
+## [3화 예고] "살려주세요" 사건을 파헤치던 이제훈에게 도착한 무전! 위기에 빠진 안재홍의 운명은? #두번째시그널
+- 채널 tvN DRAMA · 조회수 64,930회 · 5일 전
+- `@youtube cVRHiL4RQXI` · https://www.youtube.com/watch?v=cVRHiL4RQXI
+  티빙에서 스트리밍 : https://tving.onelink.me/xHqC/ii9qteps "무전은 다시 시작될 거예요" 시그널, 그 두 번째 이야기 tvN 〈두번째 시그널〉 [월화] 밤 10시 방송 #tvN #두번째시그널 #SignalPart2 #즐거움엔20tvN #스트리밍은TVING #티빙에서스트리밍
 
 
 
