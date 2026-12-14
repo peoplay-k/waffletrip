@@ -38,32 +38,55 @@
 
 ## 베트남
 
+### 베트남, 내년 외래관광객 2,900만 명 유치 목표…양적 성장서 질적 성장으로
+- 매체 1곳 · 인사이드비나
+  - 인사이드비나: 베트남이 내년 외국인 관광객 2,800만~2,900만 명 유치를 목표로 내걸었다. 방문객 수를 늘리는 데서 한발 나아가 1인당 지출과 체류 기간을 늘리는 쪽으로
+    https://www.insidevina.com/news/articleView.html?idxno=44748
+
+### K-금융이 판 짜고 신라호텔 품었다…베트남에 우뚝 선 IFC 하노이
+- 매체 1곳 · 아시아투데이
+  - 아시아투데이: 베트남 수도 하노이 서호 북서쪽의 신흥 행정·업무 중심지 스타레이크시티(떠이호떠이) 한복판에 들어선 지상 35층 쌍둥이 타워 ‘IFC 하노이(IFC Hanoi)’가 내년 1월 그랜드 오프닝을 앞두고 본격적인 운영 궤도에 올랐다. 올해 3월 프라임 오피스가 문을 연 데.
+    https://www.asiatoday.co.kr/kn/view.php?key=20261214010005471
+
 ### 나트랑 신상 호텔 추천, 한겨울에 떠나기 좋은 오션뷰 휴양지
 - 매체 1곳 · 코스모폴리탄 코리아
   - 코스모폴리탄 코리아: 나트랑 호텔을 고민 중이라면 에디터가 2박 3일간 직접 머문 5성급 신상 호텔, 멜리아 아우레아 나트랑에 주목하세요. 눈뜨자마자 마주하는 오션뷰부터 아침이 기다려지는 조식, 애주가의 마음을 사로잡은 칵테일 아워, 여행의 피로를 말끔히 풀어주는 스파까지!
     https://www.cosmopolitan.co.kr/article/1914691
 
-### 베트남 다낭 겨울여행, 왕복 30만원대 항공권부터 온수풀 리조트까지
-- 매체 1곳 · 여행레저신문
-  - 여행레저신문: 베트남 다낭 겨울여행을 준비하는 여행객을 위해 인천발 직항 항공권 가격과 12월·1월의 기후, 온수풀 리조트 선택 요령을 살펴본다. 미케비치와 호이안 올드타운, 바나힐, 손짜반도 린응사를 연계한 가족여행 정보도 소개한다.
-    https://thetravelnews.co.kr/2026/12/vietnam-danang-winter-travel-heated-pool/
-
-### 달랏에서 열린 꽃 수레 행렬에서 8만 송이의 싱싱한 꽃들이 아름다움을 뽐냈습니다.
+### 다낭의 문화, 스포츠 및 관광 분야: 수많은 뛰어난 성과를 거둔 획기적인 한 해였습니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 12월 13일 오전, 달랏 시내 중심가에서 달랏 하스팜(Dalat Hasfarm Co., Ltd.)은 "우리가 세상을 색칠한다 - 함께 세상을 장식한다"라는 주제로 꽃 수레 행렬을 개최하여 2026년 제11회 달랏 꽃 축제를 맞이하는 활기차고 다채로운 분위기를 조성하는 데 기여했습니다.
-    https://www.vietnam.vn/ko/80-000-canh-hoa-tuoi-khoe-sac-trong-le-dieu-hanh-xe-hoa-tai-da-lat
+  - vietnam.vn: VHO - 문화유산 보존 및 대규모 문화·스포츠 행사 개최에서의 괄목할 만한 성과부터 인상적인 관광 성장까지, 2026년은 다낭의 문화, 스포츠, 관광 부문이 강력한 성장세를 보인 해였으며, 2027년에는 더욱 큰 발전을 기대하게 합니다.
+    https://www.vietnam.vn/ko/nganh-vhttdl-da-nang-mot-nam-but-pha-voi-nhieu-dau-an-noi-bat
 
-### 리엔쿠옹 공항은 2026년 달랏 꽃 축제를 위해 항공편을 증편합니다.
+### 호치민시는 미국 시장에서 관광 홍보 활동을 강화하고 있다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 12월에는 리엔쿠옹 공항이 전월 대비 72편의 항공편을 추가로 운항할 예정이며, 이는 2026년 달랏 꽃 축제와 연말 관광 시즌 동안 증가하는 관광객 수요를 충족하기 위한 것입니다.
-    https://www.vietnam.vn/ko/san-bay-lien-khuong-tang-chuyen-phuc-vu-festival-hoa-da-lat-2026
-
-### 라오까이: 12개 면과 동에서는 라오까이-하노이-하이퐁 철도 노선 건설을 위한 토지 정리 작업에 집중하고 있다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 2026년 12월 31일 이전에 라오까이-하노이-하이퐁 철도 노선이 지나는 라오까이성의 12개 면과 동에서는 사업 범위에 포함되는 농지, 산림지, 공공용지의 토지 정리 작업을 완료하기 위해 노력하고 있습니다.
-    https://www.vietnam.vn/ko/lao-cai-12-xa-phuong-tap-trung-giai-phong-mat-bang-tuyen-duong-sat-lao-cai-ha-noi-hai-phong
+  - vietnam.vn: VHO - 미국은 호치민시의 주요 국제 관광 시장 중 하나로, 호치민시의 관광객 유입 시장에서 꾸준히 상위 3위 안에 드는 곳입니다. 올해 첫 11개월 동안에만 약 529,800명의 미국 관광객이 호치민시를 방문하여, 도시의 국제 관광 시장 중 두 번째로 큰 규모를 기록했습니다.
+    https://www.vietnam.vn/ko/tp-hcm-day-manh-xuc-tien-du-lich-tai-thi-truong-my
 
 ## 제주
+
+### 코람코자산운용, 제주 '메종글래드 호텔' 2200억원에 인수
+- 매체 3곳 · 뉴스핌 · 매일경제 · 머니투데이  ← 여러 곳이 썼다
+  - 뉴스핌: [서울=뉴스핌] 송현도 기자 =코람코자산운용이 파라다이스그룹과 공동 투자 형태로 제주 대표 도심형 특급호텔인 '메종글래드 제주'를 약 2200억원에 사들이며 호텔 부문 운용자산 확대에 속도를 내고 있다. ​14일 코람코자산운용(이하 코람코)은 '코람코어반호텔일반사모부동산
+    https://www.newspim.com/news/view/20261214000170
+  - 매일경제: 코람코자산운용이 파라다이스와 손잡고 제주 5성급 호텔 ‘메종글래드 제주’를 2200억원에 인수한다. 14일 코람코자산운용은 ‘코람코어반호텔일반사모부동산투자신탁제3호’를 통해 DL그룹 계열사인 글래드호텔앤리조트와 메종글래드 제주 매매계약을 체결했다고 밝혔다.
+    https://www.mk.co.kr/news/realestate/12233435
+  - 매일경제: 파라다이스그룹도 인수 참여
+    https://www.mk.co.kr/article/12233936
+  - 머니투데이: 코람코자산운용(이하 코람코)이 제주 '메종글래드 호텔'을 약 2200억원에 인수한다고 14일 밝혔다. 지난 7월 동대문 머큐어 앰배서더 호텔을 개장하고 서울 홍대 호텔 개발 자산을 파라다이스그룹과 공동 인수한 데 이은 세 번째 호텔 투자사업이다.
+    https://www.mt.co.kr/stock/2026/12/14/2026121410365357920
+
+### [오늘 날씨] 강원산지 밤부터 40cm 이상 폭설…제주·남부 60mm 비·순간풍속 70km/h 강풍
+- 매체 2곳 · YTN · 문화뉴스  ← 여러 곳이 썼다
+  - 문화뉴스: (더쎈뉴스 / The CEN News 이수현 기자) 오늘(13일) 전국 대부분 지역이 흐리겠고, 아침부터 제주도와 경북남부동해안, 오후부터 남부지방, 강원동해안·산지에 비가 시작될 전망이다. 오늘 밤부터 모레(15일)까지 강원산지에는 10cm~30cm, 많은 곳은 40cm 이상의 눈이 
+    https://www.mhns.co.kr/news/articleView.html?idxno=772511
+  - YTN: 종일 하늘빛이 흐린 가운데, 울릉도와 제주도를 중심으로 비가 이어지고 있습니다. 모레까지 40cm 이상의 폭설이 예보된 강원 산간은 밤부터 강한 눈에 대한 대비가 필요합니다.
+    https://www.ytn.co.kr/_ln/0108_202612131636197699
+
+### 광주공항서 제주행 여객기, 안전점검으로 4시간 출발 지연(종합)
+- 매체 1곳 · 연합뉴스
+  - 연합뉴스: (전남광주=연합뉴스) 정다움 기자 = 광주공항에서 제주로 향할 예정이던 여객기가 안전 점검으로 출발이 지연되면서 승객들이 불편을 겪었다.
+    https://www.yna.co.kr/view/AKR20261214087851054
 
 ### [내일 날씨] 강원산지 최대 20cm 눈…제주·경북해안 30mm 비, 전국 강풍 주의
 - 매체 1곳 · 문화뉴스
@@ -75,34 +98,24 @@
   - 제주일보: 국토교통부가 최근 발표한 ‘제7차 공항개발 종합계획2026~2030)안’ 내용에 대해 수요예측이 근거 없이 부풀려졌다는 주장이 제기됐다.
     http://www.jejunews.com/news/articleView.html?idxno=2229438
 
-### 내년 개교하는 ‘제주미래고’, 80명 모집에 300명 지원
-- 매체 1곳 · 제주일보
-  - 제주일보: 내년 3월 특성화고등학교로 개교하는 제주미래고 신입생 모집 경쟁률이 3.75 대 1을 기록했다. 한림항공우주고, 한국뷰티고도 지원자가 정원을 넘어섰다.
-    http://www.jejunews.com/news/articleView.html?idxno=2229432
-
-### 한준호 행안부 장관‧강유정 문체부 장관 임명
-- 매체 1곳 · 제주일보
-  - 제주일보: G20 정상회의 참석차 미국을 방문 중인 이재명 대통령이 한준호 행정안전부 장관과 강유정 문화체육관광부 장관 임명안을 재가했다. 김성완 청와대 대변인은 14일 이재명 대통령이 인사청문경과보고서가 채택된 한준호 행정안전부 장관, 강유정 문화체육관광부 장관 임명안을 재가했다고 밝혔다.
-    http://www.jejunews.com/news/articleView.html?idxno=2229427
-
-### 강정마을서 박치치 단독 콘서트 ‘이글이글 우리 지노라’
-- 매체 1곳 · 제주의소리
-  - 제주의소리: 시인이자 영화감독, 다큐멘터리 제작자, 싱어송라이터로 활동하는 박치치 단독 콘서트가 서귀포시 강정마을에서 열린다. 예술단체 이상의 이상과 강정피스앤뮤직캠프 조직위원회, 평화운동 단체 강정친구들은 오는 18일 오후 7시 강정마을 ‘카페 공간 ()’에서 박치치 콘서트 ‘이글이글 우리 지노라
-    https://www.jejusori.net/news/articleView.html?idxno=509290
-
 ## 일본
 
 ### 일본 소도시 갈 땐 여기어때…돗토리현 항공·숙소 모두 할인
 - 매체 2곳 · 로이슈 · 오늘경제  ← 여러 곳이 썼다
   - 오늘경제: 대한민국 종합 여행·여가 플랫폼 여기어때(대표 정명훈)가 일본 ‘돗토리현’과 손잡고 국내 여행객의 소도시 여행 수요를 겨냥한 공동 프로모션을 선보인다. 돗토리현행
     https://www.startuptoday.co.kr/news/articleView.html?idxno=821806
-  - 로이슈: 
-    https://news.google.com/rss/articles/CBMieEFVX3lxTE5BOXBkc1g0V25MRlAzZ1RMcE5XSFU5LWVUQ1BaMllrNmFZODRqalI5cnByVTFSbG5SNVRBLVVkNFFxZ3pxZlYyM2RzZGpjZU5ycW5IQTJKMExwazVuWlB4YUJGcEVjVVFPQ0xubTRvYWRsOVZQcWN1Nw?oc=5
+  - 로이슈: 여기어때가 일본 돗토리현과 협력해 현지 여행 수요 확대에 나선다. 항공과 숙박 상품을 연계한 공동 프로모션을 통해 국내 여행객의 소도시 여행을 겨냥했다.
+    https://www.lawissue.co.kr/view.php?ud=20261214085123626204ead0791_12
 
 ### 시가고원 프린스호텔, 시즌 운영 연장…5월까지 일본 스키 여행
 - 매체 1곳 · 매일일보
   - 매일일보: 매일일보 = 강소슬 기자 | 세이부 프린스 호텔스 앤 리조츠가 봄철 스키 여행객 수요 확보에 나선다. 세이부 프린스 호텔스 앤 리조츠는 일본 나가노현 시가고원 프린
     https://www.m-i.kr/news/articleView.html?idxno=2030900
+
+### '유가 급락에 엔저' 항공株 투심↑…대한·제주항공 신고가
+- 매체 1곳 · 머니투데이
+  - 머니투데이: 국제유가 급락과 엔화 약세로 항공사들의 실적 기대감이 커지면서 14일 항공주가 급등했다. 이날 오후 1시30분 기준 대한항공은 전 거래일 대비 1800원(5.75%) 오른 3만3500원에 거래되고 있다.
+    https://www.mt.co.kr/stock/2026/12/14/2026121411201586235
 
 ### [글로벌 여행경제] 한때 세계 관광시장의 큰손 일본, 해외여행도 부담스러운 시대
 - 매체 1곳 · 관광레저신문
@@ -113,11 +126,6 @@
 - 매체 1곳 · 라이센스뉴스
   - 라이센스뉴스: 라이센스뉴스 = 최은경 기자 | 여행업계가 해외 지역 관광 상품과 국내 관광시설의 접근성 개선을 각각 추진하고 있다. 민간 플랫폼은 일본 지방 도시를 찾는 여행객
     https://www.lcnews.co.kr/news/articleView.html?idxno=213031
-
-### [지금 일본은] 대동특수강 항공용 고합금 고품질화…일철 발전용 단조품 20% 증산
-- 매체 1곳 · 페로타임즈(FerroTimes)
-  - 페로타임즈(FerroTimes): 대동특수강, 항공우주용 고합금 단조품 고품질화대동특수강은 11일 군마현 시부카와공장에 신설한 대구경 자유단조품 가공·검사라인의 가동을 시작했다고 발표했다. 지난 11월 24일 현지에서 준공식을 개최했다.
-    https://www.ferrotimes.com/news/articleView.html?idxno=52056
 
 ## 태국
 
@@ -160,7 +168,21 @@
   - ㅍㅍㅅㅅ PPSS: (PPSS 신효은 인턴기자) 하루가 대만에서 신곡을 녹음하기 위해 12월14일 오전9시 비행기를 타고 출국했다. 이번 녹음을 통해 대만 음악 시장 진출에 나선다.
     https://www.ppss.kr/news/articleView.html?idxno=326406
 
+### Mandarin Airlines to end Kaohsiung-Hualien route over low demand
+- 매체 2곳 · Focus Taiwan · Taiwan News  ← 여러 곳이 썼다
+  - Taiwan News: 
+    https://www.taiwannews.com.tw/en/news/6488468
+  - Focus Taiwan: 
+    https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nTkc4cF9tWUFUMTVTaG5LUVo3c3JjTmg2UC0xdzIxQ0ZncTFndkpVdEFvcEIwMHBYUHF3NVotdFp0SlhFT2FTSW43WlU4Uzd1Ymtnc2FJUQ?oc=5
+
 ## 국내
+
+### 밀양문화관광재단 '밀양 자전거여행' 성료…1박2일 코스 운영
+- 매체 2곳 · 국제뉴스 · 울산신문  ← 여러 곳이 썼다
+  - 국제뉴스: (밀양=국제뉴스) 홍성만 기자= 경남 밀양의 자전거길과 자연, 그리고 지역 명소를 연계한 체험형 관광상품이 수도권 자전거 동호인과 관광객을 대상으로 1박 2일간 운영됐다. 밀양문화관광재단은 이번 프로그램을 통해 참가자들이 숙박과 식사를 포함한 다양한 지역 관광 소비를 경험할 수 있도록 
+    https://www.gukjenews.com/news/articleView.html?idxno=3781061
+  - 울산신문: 밀양문화관광재단이 수도권 자전거 동호인과 관광객을 대상으로 운영한 1박2일 자전거 관광상품이 마무리됐다. 재단은 지난 12일부터 13일까지 서울·경기 지역 참가자들과 함께 '밀양 자전거여행'을 운영했다고 14일 밝혔다.
+    https://www.ulsanpress.net/news/articleView.html?idxno=588952
 
 ### 경주 외국인 관광객 160만명 돌파…전년 대비 24% 증가
 - 매체 2곳 · 더리더 · 웹플러스뉴스  ← 여러 곳이 썼다
@@ -189,13 +211,6 @@
     https://www.newscj.com/news/articleView.html?idxno=3457235
   - 매일경제: 외국인 관광객 1000만 시대 겨냥 민간 3개사 2030년까지 2000억 목표
     https://www.mk.co.kr/news/society/12233494
-
-### 단양관광공사 사장 '사적 업무 지시·예산 유용' 의혹…진실 공방
-- 매체 2곳 · CEO저널 · 충북일보  ← 여러 곳이 썼다
-  - 충북일보: ［충북일보］ 단양관광공사 사장을 둘러싸고 사적 업무 지시와 예산 집행의 적정성, 조직 운영 등을 둘러싼 내부 의혹이 제기돼 논란이 일고 있다. 공사 내부 직원으로 추정되는 익명의 제보자는 지난 1일 단양군수와 감사담당관, 감사팀장에게 L 사장의 직무 관련 부적정 행위에 대한 민원을 제출
-    https://www.inews365.com/news/article.html?no=947654
-  - CEO저널: 이관표 사장이 이끄는 단양관광공사를 둘러싸고 갑질과 예산 사적 사용 의혹을 놓고 진실 공방이 벌어지고 있다. 한 지역 언론 보도에 따르면 이 사장에 대한 여러 의혹이 제보됐고,
-    http://www.ceojhn.com/news/articleView.html?idxno=11494
 
 ## 여행업계
 
@@ -243,14 +258,41 @@
   - 머니투데이: 대한항공 헤난 감독이 13일 계양체육관에서 열리는 2026-27 V리그 남자부 대한항공과 OK저축은행 경기에서 득점에 성공하자 환호하고 있다. 2026.12.13
     https://www.mt.co.kr/sports/2026/12/13/2026121314533387706
 
+### 「M포토」 인청서 인사말하는 강유정 문화체육관광부 장관 후보자
+- 매체 3곳 · M이코노미뉴스 · 재경일보 · 투어코리아  ← 여러 곳이 썼다
+  - M이코노미뉴스: 인터넷 뉴스, 경제매거진 잡지 전문업체, 이슈, 칼럼, 경제소식 등 정보 제공
+    https://www.m-economynews.com/news/article.html?no=74293
+  - 재경일보: 
+    https://news.jkn.co.kr/post/1164555
+  - 투어코리아: [투어코리아=유경훈 기자 ] G20 정상회의 참석차 미국을 방문 중인 이재명 대통령은 14일(현지시간) 강유정 문화체육관광부 장관을 임명했다. 김성완 청와대 대변인은 이날 공지를 통해 국회에서 인사청문경과보고서가 채택된 강 장관의 임명안을 재가했다고 밝혔다.
+    https://www.tournews21.com/news/articleView.html?idxno=150398
+
+### 아시아나항공 38년 독자 운항 마침표…17일 대한항공과 통합
+- 매체 2곳 · ER 이코노믹리뷰 · 재경일보  ← 여러 곳이 썼다
+  - 재경일보: 
+    https://news.jkn.co.kr/post/1161485
+  - 재경일보: 
+    https://news.jkn.co.kr/post/1161429
+  - ER 이코노믹리뷰: 아시아나항공이 38년간 이어온 운항을 마무리하고 대한항공에 흡수합병된다. 14일 항공업계에 따르면 아시아나항공의 마지막 항공편은 오는 16일 오후 8시 일본 도쿄 나리타공항을 출발해 오후 10시30분 인천국제공항에 도착하는 OZ1073편이다.
+    https://www.econovill.com/news/articleView.html?idxno=760762
+
+### "물류업계 유일"… 롯데글로벌로지스, 소비자중심경영 사업자 재지정
+- 매체 3곳 · 아시아경제 · 파이낸셜뉴스 · 헤럴드경제  ← 여러 곳이 썼다
+  - 아시아경제: 롯데글로벌로지스가 국내 물류기업 가운데 유일하게 소비자중심경영 사업자 자격을 유지했다.
+    https://www.asiae.co.kr/article/2026121408384360122
+  - 헤럴드경제: [헤럴드경제=권제인 기자] 롯데글로벌로지스(롯데택배)가 소비자중심경영(CCM) 사업자로 재지정됐다고 14일 밝혔다. 롯데글로벌로지스는 지난 11일 서울 잠실 롯데호텔월드
+    https://biz.heraldcorp.com/article/10968378
+  - 파이낸셜뉴스: 롯데글로벌로지스가 소비자중심경영(CCM) 사업자로 재지정됐다. 인공지능(AI) 챗봇과 보이스봇, 사고 배상 심사 자동화 등 디지털 기술을 고객 서비스에 접목하고 소비자 중심의 경영 체계를 구축한 점이 긍정적인 평가를 받았다.
+    https://www.fnnews.com/news/202612140937357022
+
 ### '케트진스키 23점' 대한항공, OK저축은행 완파하고 2연승
 - 매체 2곳 · 노컷뉴스 · 연합뉴스  ← 여러 곳이 썼다
   - 연합뉴스: (서울=연합뉴스) 이대호 기자 = 남자 프로배구 대한항공이 외국인 주포 케트진스키 센더(등록명 케트진스키)의 화력을 앞세워 2연승을 달렸다.
     https://www.yna.co.kr/view/AKR20261213037400007
   - 노컷뉴스: 
     https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nTkN0RTRnRllhZEdYYUF0VjdQbURKeklyZDUyVlphVmRpVDVoWFA5Z0JSTmlaS1JpOHdvYWRRS2d2OExxVl9La2gxWEFZdm04TVE?oc=5
-  - 연합뉴스: 
-    https://news.google.com/rss/articles/CBMiYEFVX3lxTE83WTV4Q0NrNDZqRm9LVm9qa29xczhweGItQ0NEaS1IX0UxVjRTOXVKdS0wanFVQlVQWENnS2N2Yi1hd0Y4VG1CWnVmWXJhcy03bEF3aWxiTGp0eDJWcExHatIBYEFVX3lxTE83WTV4Q0NrNDZqRm9LVm9qa29xczhweGItQ0NEaS1IX0UxVjRTOXVKdS0wanFVQlVQWENnS2N2Yi1hd0Y4VG1CWnVmWXJhcy03bEF3aWxiTGp0eDJWcExHag?oc=5
+  - 연합뉴스: V리그 남자부 대한항공이 2연승을 달렸습니다. 대한항공은 인천 계양체육관에서 열린 홈 경기에서 OK저축은행을 세트점수 3-0으로 완파했습니다.
+    https://www.yna.co.kr/amp/view/MYH20261214002500038
 
 ### 트리니티항공, 내년 국제선 조기 예약 프로모션 실시
 - 매체 3곳 · 뉴시스 · 비즈니스플러스 · 한국면세뉴스  ← 여러 곳이 썼다
@@ -261,33 +303,12 @@
   - 비즈니스플러스: 
     https://www.businessplus.kr/news/articleView.html?idxno=121373
 
-### 모두투어, ‘72시간 자유여행 에어텔’ 기획전 출시…17개 여행지 구성
-- 매체 2곳 · TTL뉴스 · 중소기업신문  ← 여러 곳이 썼다
-  - TTL뉴스: 주말과 짧은 연차를 결합해 3일에서 4일 만에 해외를 다녀오는 초단기 자유여행 시장이 여행업계의 핵심 격전지로 떠올랐다. 긴 휴가를 내기 어려운 직장인들 사이에서 이동 부담이 적은 근거리 도시로 짧고 굵게 떠나는 소비 패턴이 자리 잡으면서, 항공권과 숙박만 결합해 현지 자율성을 보장하는
-    http://www.ttlnews.com/news/articleView.html?idxno=3172049
-  - 중소기업신문: 
-    https://news.google.com/rss/articles/CBMibEFVX3lxTE85TDBGSElqaV9EQ09jOUY3eW9QRWIxQmYwLUJWalVnamx4cHBhczdGMUtlb3ltMUNFazA2LVQyUUppTWNIWGc4WENYSk8wbC04d2FGX2JyVWF4UF9kN3U1cU00dU94RkQwckRhWA?oc=5
-
-### 대한항공, 시장 지배력 확대… 개척한 노선마저 접는 LCC [‘메가’ 대한항공 승객은 없다]
-- 매체 1곳 · 서울신문  ← 여러 곳이 썼다
-  - 서울신문: 대한항공과 아시아나항공 통합을 앞두고 국내 항공시장에서 독과점 우려가 커지고 있다. 이스타항공은 대한항공의 전세기 운항 결정으로 인천~도쿠시마 노선을 중단하기로 했고, 트리니티항공도 인천~프랑크푸르트 노선을 멈췄다.
-    https://www.seoul.co.kr/news/plan/no-passengers-KoreanAir/2026/12/14/20261214010002
-  - 서울신문: 
-    https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjUzWnBZYnhWOUNMOEN5dkpDMkpUS2Q0em5ZdVltb2xMYVJBbmluajZUZXFkMFpVcF9ScGZGajFzQk45bmN0Ui05aU5TX3FLUkFDM3dtWGJYVG5oNXBBVFJ6Q3J2VXFJSGRzVHhtZ0NKVC1LM29KWlloc0JTaFZnWWFCcmZ3WmRJejY4?oc=5
-
-### 「M포토」 인청서 인사말하는 강유정 문화체육관광부 장관 후보자
-- 매체 2곳 · M이코노미뉴스 · 재경일보  ← 여러 곳이 썼다
-  - M이코노미뉴스: 인터넷 뉴스, 경제매거진 잡지 전문업체, 이슈, 칼럼, 경제소식 등 정보 제공
-    https://www.m-economynews.com/news/article.html?no=74293
-  - 재경일보: 
-    https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yOUdzR3ZqS2gwUHhhc1VqS3F1b01iU25WSmtPa1FiXzd6V2ozejE5cXNValpYZGFUZi0wVTZzZzU5V1ktWWFKZTYzbw?oc=5
-
-### 하정우♥︎차정원, 10년 열애 끝 오늘(13일) 신라호텔서 결혼..주지훈∙김남길 사회→성시경∙잔나비 축가 [핫피플]
-- 매체 2곳 · 뉴스핌 · 조선일보  ← 여러 곳이 썼다
-  - 조선일보: 배우 하정우와 차정원이 10년의 열애 끝에 서울 신라호텔에서 비공개 결혼식을 올린다. 김남길과 주지훈이 사회를 맡고 성시경과 잔나비가 축가를 부를 예정이다.
-    https://www.chosun.com/entertainments/broadcast/2026/12/13/ME3WEODFG4YDKZRQGEZGEZLDHA/
-  - 뉴스핌: 
-    https://news.google.com/rss/articles/CBMiXEFVX3lxTE41dHVKdnAyZGRUbjhHbkl4WWp2TzNIdGR0Mkxmb19waUxzVF90Mzg1MGNUZE9xX2txNUVwM05YaWhteklzZVpJU1hRVVNoNjMtQW5EQ1RkbmpEcVpl?oc=5
+### 中대사, 北마식령스키장 방문…"동계스포츠·관광개발 협력"
+- 매체 2곳 · 뉴시스 · 연합뉴스  ← 여러 곳이 썼다
+  - 연합뉴스: (베이징=연합뉴스) 정성조 특파원 = 북한 주재 중국대사가 북한의 대표적인 관광지인 '마식령스키장'을 방문해 북·중 관광 협력 필요성을 강조했다. ..
+    https://www.yna.co.kr/view/AKR20261214134500083
+  - 뉴시스: [베이징=뉴시스]박정규 특파원 = 김정은 북한 국무위원장의 방중으로 북·중 간 협력 전망이 커진 가운데 북한 주재 중국대사가 북한의 관광지 중 한 곳인 마식령스키장을 방문해 관광 협력에 대한 기대감을 나타냈다. 14일 주북한 중국대사관 소셜미디어(SNS) 위챗 계정에 따르면 왕 대사는 
+    https://www.newsis.com/view/NISX20261214_0003908305
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 37건)
 
@@ -456,59 +477,61 @@
   - 일간투데이: [일간투데이 박선영 기자] KB금융그룹은 여의도 KB국민은행 신관 KB아트갤러리에서 미술 특별전 '세상을 바꾼 순간들'을 개최한다고 14일 밝혔다. 이번 전시는 그룹 대표 캐릭터 '스타프렌즈'를 주인공으로 인류의 역사와 문명을 바꾼 혁신의 순간들을 재해석한 것이
     https://www.dtoday.co.kr/news/articleView.html?idxno=810270
 
+### [stage] IBK기업은행, 중소기업 근로자·소상공인 오케스트라 연말 공연 성료
+- 매체 2곳 · 불교방송 · 파이낸셜투데이
+  - 불교방송: IBK기업은행이 중소기업 근로자와 소상공인으로 구성된 오케스트라의 연말 연주회를 성황리에 마쳤습니다. IBK기업은행은 그제 한국메세나협회와 함께 부천아트센터에서 오케스트라 ‘IBK TOGETHER 2026’ 연말 연주회를 개최했다고 오늘 밝혔습니다.
+    https://news.bbsi.co.kr/news/articleView.html?idxno=4124678
+  - 파이낸셜투데이: IBK기업은행이 중소기업 근로자와 소상공인 47명으로 구성된 오케스트라의 연말 공연을 열었다. 기업은행은 지난 12일 한국메세나협회와 함께 경기 부천 부천아트센터에서 ‘IBK TOGETHER 2026’ 연말 연주회를 개최했다고 14일 밝혔다.
+    http://www.ftoday.co.kr/news/articleView.html?idxno=371994
+
 ### [stage] 김홍도미술관, 나신영·히노-하이노 개인전 동시 개최
 - 매체 1곳 · 경기신문
   - 경기신문: 안산문화재단 김홍도미술관은 오는 16일부터 내년 1월 31일까지 2관에서 나신영 개인전 '조용한 기록'과 히노-하이노 개인전 '검은풍경-0의 무게'를 동시에 개최한다고 14일 밝혔다. 이번 전시는 경기문화재단 '2026 경기예술지원 시각예술 생애 첫 지원' 선정작으로, 두 작가가 기록과
     https://www.kgnews.co.kr/news/article.html?no=923617
-
-### [stage] IBK기업은행, 중소기업 근로자·소상공인 오케스트라 연말 공연 성료
-- 매체 1곳 · BBS
-  - BBS: 
-    https://news.google.com/rss/articles/CBMia0FVX3lxTE56enhUM0V3b2ozRkxvZjg2V3g4Q3FCZF9uUkh4X3cwbmNUQ0draFhMWVhHU3BzaDllY3pHbS12RVNJY2l4dWZkQmV6TlREeWd5R0V5YWNZbDUtdmRCOEFlUlFfOTVsNDBQaDYw?oc=5
 
 ### [stage] 창원시립마산박물관, 기획전시 ‘이상한 물고기의 바다, 우해’ 개최
 - 매체 1곳 · 문화뉴스
   - 문화뉴스: 조선 후기 마산의 바다를 배경으로 탄생한 우리나라 최초의 어보를 통해 지역의 해양생태와 어로 문화, 바닷가 사람들의 옛 생활상을 살펴볼 수 있는 전시가 열린다. 창원특례시는 오는 15일부터 2027년 3월 31일까지 창원시립마산박물관에서 하반기 기획전시 ‘이상한 물고기의 바다, 우해’를
     https://www.mhns.co.kr/news/articleView.html?idxno=772597
 
+### [stage] 이적, 첫 시드니 단독 공연…'특별 공연장'은?!
+- 매체 2곳 · 미래를 보는 창 - 전자신문 · 이데일리
+  - 미래를 보는 창 - 전자신문: 가수 이적이 데뷔 30여 년 만에 처음으로 호주 시드니에서 단독 무대에 선다. 이적은 2027년 3월 27일 호주 시드니 도심의 시티 리사이틀홀(City Recital Hall)에서 단독 공연 'Lee Juck Sydney Live Concert'를
+    https://www.etnews.com/20261214000416
+  - 이데일리: 가수 이적이 데뷔 30여 년 만에 호주 시드니에서 첫 단독 콘서트를 연다. 최근 패닉 콘서트를 성황리에 마친 이적은 그룹 활동의 여운을 뒤로하고 솔로 아티스트로서 해외 관객과의 접점을 넓혀간다.
+    https://www.edaily.co.kr/News/Read?newsId=01430086645678520&mediaCodeNo=257
+
+### [stage] 디오오케스트라, 차세대 클래식 연주자 찾는다...제3회 영 아티스트 콩쿠르 개최
+- 매체 1곳 · 프레시안
+  - 프레시안: 유치부부터 대학부까지 현악·관악 부문 모집. ..수상자에게 대구콘서트하우스 협연 기회
+    https://www.pressian.com/pages/articles/2026121414293543670
+
 ### [stage] 국립경주박물관 30년 만에 200만 명 돌파…국립중앙박물관도 700만 명 눈앞
 - 매체 1곳 · 문화뉴스
   - 문화뉴스: 국립경주박물관과 국립중앙박물관이 올해 관람객 증가세를 보이며 국내 박물관 관람 문화의 새로운 흐름을 보여주고 있다. 국립경주박물관은 연간 관람객 200만 명을 넘어섰고, 국립중앙박물관도 700만 명 돌파를 앞두고 있어 주요 국립박물관의 관람객 규모가 확대되는 모습이다.
     https://www.mhns.co.kr/news/articleView.html?idxno=772624
 
-### [stage] 목포 노적봉예술공원미술관, 고야 김병고 조명 특별전 개최
-- 매체 1곳 · 뉴스21 통신
-  - 뉴스21 통신: 제공 : 목포시[뉴스21 통신=박민창 ] 목포시 노적봉예술공원미술관이 오는 2027년 3월 21일까지 ‘2026 목포 미술 조명 시리즈’ 두 번째 전시인 《세 번, 그리고 네 번: 고야 김병고》를 개최한다.
-    https://www.news21tongsin.co.kr/news/312931
-
-### [stage] 이적, 첫 시드니 단독 공연…'특별 공연장'은?!
-- 매체 2곳 · 이데일리 · 전자신문
-  - 전자신문: 
-    https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VZDNnVEhXNlVjeDZHVS01NTJYUnFqeDZtZFNHcnRMc24taWVzTWZESGY2cmxZX0xHenlONWFqS3o3SXNaaERGcGlrbXdmUQ?oc=5
-  - 이데일리: 
-    https://news.google.com/rss/articles/CBMigAFBVV95cUxOUERuNE9YakU0U25TZ1RUUkpWOWtIZTZhb090Y3k2eG9kYjlBeW9ia1lNNUk4S0JhU2RsVmZLTFJhUkNHYWFsX1ROYjRTRXd2WExVczlrWG5uZjY2MjBiZ0c5SVU5LWNmV21tdlZrdzE4bUszMlF3T0J3YzByeHEzdQ?oc=5
-
-### [stage] 디오오케스트라, 차세대 클래식 연주자 찾는다...제3회 영 아티스트 콩쿠르 개최
-- 매체 1곳 · 프레시안
-  - 프레시안: 
-    https://news.google.com/rss/articles/CBMia0FVX3lxTE42TDU5dC1nS2puc3l2WElJZzlTQ3dXVjdTNWxMaERBY3NucnBKUEVEZ05QUUVXcXhsRWNGZUdNMDFEc1ZRcVp2RkpKMmV0LXV1MU1wM0RiNFpfY1I2RVNuT243SDVxczVvMkUw?oc=5
-
 ### [stage] 공연/ ●달빛아레콘서트 ‘호두까기 인형 with 발레’ 외
-- 매체 2곳 · www.ctn25.co.kr · 동양일보
+- 매체 2곳 · CTN25문화관광 · 동양일보
   - 동양일보: ●달빛아레콘서트 ‘호두까기 인형 with 발레’=16일(수) 오후 7시 30분 제천예술의전당 ●12월 금요문화 정거장 팝페라 공연=18일(금) 오후 7시 단양군올누림센터 ●2회 통기타 공연=18일(금) 오후 1시 시민회관 광장 ●명화배달부=19일(토) 오전 11시 제천예술의전당 ●202
     https://www.dynews.co.kr/news/articleView.html?idxno=878210
-  - www.ctn25.co.kr: 
-    https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BcF9vamNaSUt6ZjRESl95QjludGRzc0FBX2xCWnREQTJlT19yRDQ2TG44cW5NZkRtUlctelZlUHM3ejVrZTZUdWI4QU5wdUJHZ3k3a1lMYnBseEJ4RGJXOVNmNDlyZnc?oc=5
+  - CTN25문화관광: 크리스마스 시즌을 맞아 온 가족이 함께 즐길 수 있는 발레 명작 ‘호두까기 인형’이 김포아트홀 무대에 오른다. (재)김포문화재단은 오는 12월 24일과 25일 양일간 김포아트홀에서 크리스마스 특별기획공연 발레 ‘호두까기 인형’을 개최한다고 밝혔다.
+    http://www.ctn25.co.kr/news/articleView.html?idxno=14206
 
 ### [stage] 소천권태호음악관 나리윈드오케스트라 19일 정기연주회
 - 매체 2곳 · 뉴스클레임 · 안동뉴스
-  - 뉴스클레임: 
-    https://news.google.com/rss/articles/CBMicEFVX3lxTFBsbFhGckZQLWVIMU9VQkxhajV0ZEJrQXZ5YVVqdTA5eXhGUlV1WDlTaHdLX3BlRl9BdHpYVDVPa01OWm12SjA0d2dTWThMTkdXM2Y0ZWZTb2N0U3plR01fcTVZYURPVmdrTGZmbkZaZVrSAXRBVV95cUxPTGlMcDRmQjVhU1NqTkRQNE01WURYMWhZRjh4eUZpWTdyX0lfWkluSUNWdHZxOU9XN0hPbTVMTjgwM0dPTEQxaUpqRlhyd19mb1lIUDl0LVBDbE4xNWJ2NGNCbFBKcDg1OFR3cUpkR2JjNG1KSg?oc=5
-  - 안동뉴스: 
-    https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQcHIyZDJxQU9KaTRVZ1pNMVN4ZnpmMzM5OW9oWDQ5UmhkR2d1OFJibXlGSmoyMUxfbm9YTVhoS21VSmEyNlQ1eWV2RFItZm9oTkJzS1NRcWR0V201YmlYVWRwMA?oc=5
+  - 뉴스클레임: [뉴스클레임]동요 봄나들이를 만든 소천 권태호 선생의 이름을 딴 음악관에서 올해도 관악 선율이 울려 퍼진다. 안동 소천권태호음악관은 오는 19일 오후 4시 음악관 강당에서 ‘제11회 나리윈드오케스트라 정기연주회’를 연다.
+    https://www.newsclaim.co.kr/news/articleView.html?idxno=3086826
+  - 안동뉴스: 소천권태호음악관(관장 이필근)은 오는 12월 19일 오후 4시 음악관 강당에서 ‘제11회 나리윈드오케스트라 정기연주회’를 개최한다.
+    https://www.adns.kr/news/articleView.html?idxno=27091
+
+### [stage] 인천 계양구 송년음악회 성료…클래식과 전통음악 어우러진 연말 무대
+- 매체 1곳 · 녹색경제신문
+  - 녹색경제신문: [녹색경제신문 = 민영원 기자] 인천 계양구가 연말을 맞아 수준 높은 클래식 공연과 전통예술이 어우러진 송년음악회를 마련하며 구민들과 뜻깊은 한 해의 마무리 시간을 함께했다. 계양구는 11일 계양문화회관에서 '2026 계양구 송년음악회'를 개최하고 구민들과 함께 연말의 정취를 나눴다.
+    https://www.greened.kr/news/articleView.html?idxno=357348
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 35개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 36개 확인, 사진 줄 1개)
 
 ### 🔥 화제(매체 62곳) [startrip] BTS ‘투어 매출’만 1조 원, 브루노 마스도 넘었다···빌보드 이어 폴스타 연말 투어 차트도 1위
 - 매체 2곳 · 경향신문 · 조선일보  ← 여러 곳이 썼다
@@ -518,12 +541,23 @@
   - 조선일보: 방탄소년단이 2026년 폴스타 연말 결산 월드와이드 톱 투어링 아티스트 부문 1위에 올랐습니다. 한국 가수 최초의 기록으로, 62회 공연을 통해 약 1조 237억 원의 매출을 기록하며 브루노 마스 등 세계적인 팝스타들을 제치고 글로벌 공연 시장에서의 독보적인 위상을 입증했습니다.
     https://www.chosun.com/entertainments/music/2026/12/12/GQZTSZTBMY2DANZXMJRDCMLGMI/
 
-### 🔥 화제(매체 17곳) [movie] ‘폭설’ 4주 연속 주말 1위…130만 관객 돌파 [12월 11~13일 주말 영화 박스오피스]
-- 매체 2곳 · ER 이코노믹리뷰 · 맥스무비닷컴  ← 여러 곳이 썼다
+### 🔥 화제(매체 37곳) [movie] ‘폭설’ 4주 연속 주말 1위…130만 관객 돌파 [12월 11~13일 주말 영화 박스오피스]
+- 매체 3곳 · ER 이코노믹리뷰 · 국제신문 · 맥스무비닷컴  ← 여러 곳이 썼다
   - ER 이코노믹리뷰: ‘폭설’이 12월 11일부터 13일까지 사흘간 11만1769명을 동원하며 4주 연속 주말 박스오피스 1위를 지켰다. 누적 관객수는 130만8070명이다.
     https://www.econovill.com/news/articleView.html?idxno=760681
   - 맥스무비닷컴: 쇼박스가 올해 국내 영화 시장에서 3000만 관객을 끌어모으며 흥행 배급사로서 존재감을 과시했다. '만약에 우리'를 시작으로 '왕과 사는 남자', '살목지', '
     https://www.maxmovie.com/news/articleView.html?idxno=503449
+  - 국제신문: 김윤석 구교환 주연의 ‘폭설’이 4주 연속 박스오피스 정상을 지켰다. 14일 영화관입장권 통합전산망에 따르면 ‘폭설’은 지난 주말(11~13일) 11만100..
+    https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261215.22016004308
+
+### 🔥 화제(매체 11곳) [startrip] 개봉 D-4 '어벤져스: 둠스데이', 예매량 102만 장 돌파…루소 형제 "스포일러 방지" 당부
+- 매체 3곳 · 스포츠한국 · 엑스포츠뉴스 · 파이낸셜포스트  ← 여러 곳이 썼다
+  - 엑스포츠뉴스: (엑스포츠뉴스 김유진 기자) 영화 '어벤져스: 둠스데이'(감독 안소니 루소, 조 루소)가 개봉을 4일 앞두고 사전 예매량 100만 장을 돌파한 가운데, 연출을 맡은 루소 형제가 전 세계 팬들에게 스포일러 방지를 당부하는 특별한 편지를 공개했다.
+    https://www.xportsnews.com/article/2228149
+  - 파이낸셜포스트: 영화 '어벤져스: 둠스데이'가 개봉을 이틀 앞두고 사전 예매량 126만 장을 넘어서며 역대 사전 예매 순위 2위에 올라섰다. 14일 영화관입장권 통합전산망에 따르면
+    https://www.financialpost.co.kr/news/articleView.html?idxno=306575
+  - 스포츠한국: [스포츠한국 모신정 기자] 영화 '어벤져스:둠스데이'가 개봉을 이틀 앞둔 14일 사전 예매량 126만 장을 돌파하며 극장가에 흥행 돌풍을 일으켰다. 압도적인 예매 기록 경신과 함께 크리스 에반스, 크리스 헴스워스 등 주연 배우의 파격 내한 홍보 행보가 맞물리며 겨울 극장가를 뜨겁게 달구
+    https://sports.hankooki.com/news/articleView.html?idxno=6945328
 
 ### 🔥 화제(매체 10곳) [movie] ‘극장판 짱구는 못말려’ 1위 탈환…누적 30만명 돌파 [12월 12일 영화 박스오피스]
 - 매체 1곳 · ER 이코노믹리뷰
@@ -545,13 +579,6 @@
   - 씨네21: 이창동 골든글로브 후보 지명… 전도연은 한국 최초 여우주연상 후보로 올라 사진제공 넷플릭스 이창동 감독의 이 골든글로브 시상식에서 쟁쟁한 글로벌 화제작들과 나란히 후보로 지명됐다. 여우주연상을 비롯해 영화·드라마 부문 작품상, 각본상, 외국어 작품상까지 총 4개 부문 후보에 올라 한국 
     https://cine21.com/news/view/?mag_id=111464
 
-### 🔥 화제(매체 4곳) [startrip] 개봉 D-4 '어벤져스: 둠스데이', 예매량 102만 장 돌파…루소 형제 "스포일러 방지" 당부
-- 매체 2곳 · 엑스포츠뉴스 · 파이낸셜포스트  ← 여러 곳이 썼다
-  - 엑스포츠뉴스: (엑스포츠뉴스 김유진 기자) 영화 '어벤져스: 둠스데이'(감독 안소니 루소, 조 루소)가 개봉을 4일 앞두고 사전 예매량 100만 장을 돌파한 가운데, 연출을 맡은 루소 형제가 전 세계 팬들에게 스포일러 방지를 당부하는 특별한 편지를 공개했다.
-    https://www.xportsnews.com/article/2228149
-  - 파이낸셜포스트: 영화 '어벤져스: 둠스데이'가 개봉을 이틀 앞두고 사전 예매량 126만 장을 넘어서며 역대 사전 예매 순위 2위에 올라섰다. 14일 영화관입장권 통합전산망에 따르면
-    https://www.financialpost.co.kr/news/articleView.html?idxno=306575
-
 ### 🔥 화제(매체 4곳) [movie] 전주영화제 투자작 '개인과 군중의, 몸' 선댄스영화 초청
 - 매체 1곳 · 뉴스1
   - 뉴스1: 
@@ -562,15 +589,15 @@
   - YTN: BTS가 일본에서 9차례 공연으로 대미를 장식하는 월드투어의 최종 일정을 공개했습니다. BTS는 내년 3월 삿포로에서 2회, 4월 도쿄에서 7회 공연을 펼칩니다.
     https://www.ytn.co.kr/_ln/0106_202612141548183907
 
-### 🔥 화제(매체 3곳) [startrip] '범죄도시5' 내년 개봉, 새 빌런 김재영
-- 매체 2곳 · SBS연예뉴스 · 톱스타뉴스  ← 여러 곳이 썼다
-  - 톱스타뉴스: 마동석 주연의 영화 '범죄도시5'가 2027년 개봉을 목표로 제작된다. 광수대 팀장으로 승진한 마석도와 새로운 빌런 이강태(김재영)의 대결이 예고된 가운데, 장첸부터 백창기까지 역대 악역과 전작 1~4편의 줄거리를 정리했다.
-    https://www.topstarnews.net/news/articleView.html?idxno=16300333
-  - SBS연예뉴스: 
-    https://news.google.com/rss/articles/CBMibkFVX3lxTE5rUWFpMmIwekFHNVl2NTNWTXhtZkpvbVFQcEVGanRweXUzRmR1VUJueVBZZlpFd3VjOFhtd3dRMDdncmp0dEFBc29XX0Y3eDBoNGpkVjZuYTlRMjJURVJYTDFvempDXzB0OUphNWdR0gFsQVVfeXFMTVM4akl6QnBWeUNFNVJKRldJQjdJNDNmTXZ4dGNFeGxSRlVYNkdkSXh2OGxTb0tsYTdVdXdUSmxIMFBSSGw0cHYzZVR1ZGNuZzVaMmhYRkRCMXVmcGdLS3AzeF83MF94SDN2S2VT?oc=5
+### 🔥 화제(매체 3곳) [startrip] 허훈, 6시즌 만에 프로농구 라운드 MVP…통산 4번째 수상
+- 매체 2곳 · 스타뉴스 · 연합뉴스  ← 여러 곳이 썼다
+  - 연합뉴스: (서울=연합뉴스) 안홍석 기자 = 남자 프로농구 부산 KCC의 허훈이 6시즌 만에 라운드 최우수선수(MVP)로 선정됐다.
+    https://www.yna.co.kr/view/AKR20261214105800007
+  - 스타뉴스: 부산 KCC 이지스 소속 가드 허훈(31)이 무려 6시즌 만에 라운드 최우수선수(MVP) 타이틀을 되찾았다. KBL은 14일 "2026-2027 KCC 프로농구 2라운드 MVP 투표 결과, 부산 KCC 허훈이 선정됐다"고 밝혔다.
+    https://www.starnewskorea.com/sports/2026/12/14/2026121413380519079
 
 ---
-거리 112건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 113건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -584,59 +611,59 @@
 - `@youtube 5j-BFBNcbvo` · https://www.youtube.com/watch?v=5j-BFBNcbvo
 
 ## [12월 15일 예고] 공명×한효주×유재석×유연석, 네 사람의 케미가 돋보이는 미션 정복기⭐
-- 채널 SBS Entertainment · 조회수 265,543회 · 5일 전
+- 채널 SBS Entertainment · 조회수 265,690회 · 5일 전
 - `@youtube M6Zz5WpiD54` · https://www.youtube.com/watch?v=M6Zz5WpiD54
 
 ## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 225,546회 · 1일 전
+- 채널 KBS Drama · 조회수 225,825회 · 1일 전
 - `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
 
+## oftheblue "out of the blue" Trailer : How to Bring Happiness (FULL ver.)
+- 채널 oftheblue 및 JYP Entertainment · 조회수 218,617회 · 2일 전
+- `@youtube jET_a8vA_d0` · https://www.youtube.com/watch?v=jET_a8vA_d0
+
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 203,863회 · 1일 전
+- 채널 KBS Drama · 조회수 207,970회 · 1일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
 
-## MJ (ASTRO) - A Whale in Grey｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 188,985회 · 7일 전
-- `@youtube T1OtZkK-wfg` · https://www.youtube.com/watch?v=T1OtZkK-wfg
-
 ## [9화 예고] 연개소문이 날 부른다 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 186,089회 · 7일 전
+- 채널 KBS Drama · 조회수 186,413회 · 7일 전
 - `@youtube PaxCZHhmF4Q` · https://www.youtube.com/watch?v=PaxCZHhmF4Q
 
 ## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 180,210회 · 3일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 181,403회 · 3일 전
 - `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
 
 ## [10화 예고] 결국 네가 그렇게 탐내던 왕좌에 앉았구나 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 173,460회 · 1일 전
+- 채널 KBS Drama · 조회수 173,710회 · 1일 전
 - `@youtube b4gbcRD2pDA` · https://www.youtube.com/watch?v=b4gbcRD2pDA
 
+## [MV] CHUU(츄) _ Christmas Tree
+- 채널 1theK (원더케이) · 조회수 123,760회 · 6일 전
+- `@youtube piM25o0qx74` · https://www.youtube.com/watch?v=piM25o0qx74
+
 ## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 118,225회 · 2일 전
+- 채널 KBS Drama · 조회수 118,869회 · 2일 전
 - `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
 
-## Yeon Woo-shin, who taught vocals to BTS's Jungkook and Suga in the past 😎 [The Seasons - Sung Si-...
-- 채널 KBS Kpop · 조회수 117,854회 · 2일 전
-- `@youtube G9Ehnh2VMJk` · https://www.youtube.com/watch?v=G9Ehnh2VMJk
-
 ## 신의 구슬 3회 예고편 - 적장의 이름을 아느냐
-- 채널 JTBC Drama · 조회수 109,681회 · 7일 전
+- 채널 JTBC Drama · 조회수 109,752회 · 7일 전
 - `@youtube XKJ13QRVTNI` · https://www.youtube.com/watch?v=XKJ13QRVTNI
 
 ## [가족관계증명서 100회 예고] ＂감옥 가는 거야?＂, MBC 261214 방송
-- 채널 MBCdrama · 조회수 102,235회 · 2일 전
+- 채널 MBCdrama · 조회수 103,086회 · 2일 전
 - `@youtube Nu43mGlvRbI` · https://www.youtube.com/watch?v=Nu43mGlvRbI
 
 ## [77화 예고] 이번엔 정말 믿어도 되는거죠? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 101,197회 · 3일 전
+- 채널 KBS Drama · 조회수 101,246회 · 3일 전
 - `@youtube n3PqvRDKgtA` · https://www.youtube.com/watch?v=n3PqvRDKgtA
 
 ## [4화 예고] 1995년, 살인사건 범인으로 몰린 안재홍과 진실을 쫓기 시작한 김혜수x이제훈💥 #두번째시그널
-- 채널 tvN DRAMA · 조회수 94,467회 · 5일 전
+- 채널 tvN DRAMA · 조회수 94,712회 · 5일 전
 - `@youtube zKdQcdRLiFY` · https://www.youtube.com/watch?v=zKdQcdRLiFY
 
 ## [11화 예고] 당의 창과 신라의 방패가 만난다면... [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 75,401회 · 1일 전
+- 채널 KBS Drama · 조회수 76,387회 · 1일 전
 - `@youtube bKR2ApI4GnU` · https://www.youtube.com/watch?v=bKR2ApI4GnU
 
 
@@ -973,27 +1000,6 @@ Copyright © SBS & SBSi. All rights reserved.
 Copyright © SBS & SBSi. All rights reserved.
 무단 전재, 재배포 및 AI학습 이용 금지
 
-## MBC 아메리카 쇼크 — 12/15 21:00 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37035
-- 보도자료 제목: [아메리카 쇼크] 기회의 美VS추격하는 中, 충격적인 기술 패권 경쟁
-
-첫방 ‘아메리카 쇼크’ 기회의 美VS추격하는 中, 충격적인 기술 패권 경쟁
-역시 믿고 보는 다큐 명가 MBC
-‘아메리카 쇼크’ 전도유망한 중국인 과학자의 의문의 죽음, 숨은 진실은?! ‘충격’
-첫방 ‘아메리카 쇼크’ 압도적 스케일과 고퀄리티, 다큐 명가 MBC가 이 갈았다!
-‘아메리카 쇼크’ 배우 김현주 내레이션, 귀에 콕콕 박혔다! ‘호평’
-MBC 창사특집 다큐멘터리 ‘아메리카 쇼크’ 2부 ‘사라진 지붕’ 12월 15일 火 밤 9시 방송
-‘아메리카 쇼크’가 첫 방송부터 상상 초월 충격을 선사하며 다큐 명가 MBC의 저력을 입증했다.
-12월 8일 MBC 창사특집 다큐멘터리 ‘아메리카 쇼크’(연출 김호성, 김경희, 김도영) 1부 ‘두 개의 태양’이 방송됐다. ‘아메리카 쇼크’는 세계를 움직이는 초격차국가 미국의 진짜 모습을 1년 동안 직접 취재해 담아낸 대형 다큐멘터리로 배우 김현주가 내레이션을 맡아 공개 전부터 관심과 기대를 모았다. 베일 벗은 ‘아메리카 쇼크’는 제목처럼 충격적이었고, 깊은 생각의 물꼬를 터줬다.
-‘아메리카 쇼크’는 1부 ‘두 개의 태양’, 2부 ‘사라진 지붕’, 3부 ‘새로운 왕좌’로 이어진다. 1부 ‘두 개의 태양’에서는 가장 큰 이슈로 떠오른 미국과 중국의 첨예한 기술 패권 경쟁, 이들이 만드는 최첨단 과학 기술의 현주소를 보여줬다. 첫 번째 태양 미국은 빅테크 기업의 본산으로 엄청난 자본이 쏟아지는 기회의 땅이었다. 두 번째 태양 중국은 국가가 주도해 피지컬 AI 산업 성장을 이끄는 추격자였다.
-‘아메리카 쇼크’ 1부는 전도유망한 중국인 과학자의 의문투성이 죽음으로 시작됐다. 중국과학기술대학교에서 미국으로 박사 후 연구를 하러 왔던 31세 젊은 연구자 故 왕단하오는 미국 안보당국 조사 직후 스스로 목숨을 끊었다. 경찰 조사 보고서에는 故 왕단하오가 미국 안보당국에서 조사받은 부분이 가려져 있었다. 학자로서 전성기에 안타깝게 생을 마감한 故 왕단하오. 이런 사례는 생각보다 많았다.
-이어 ‘아메리카 쇼크’는 돈과 기회의 땅인 미국 샌프란시스코 실리콘밸리로 향했다. AI 산업 발전과 함께 제2의 황금기를 맞이했다는 실리콘밸리. 이곳에는 빅테크 기업들의 후원으로 운영되는 ‘더 레지던스’가 있다. ‘더 레지던스’는 10~20대 젊은 천재들에게 투자자들과의 만남을 주선하고 맞춤 컨설팅을 제공하며 창업을 돕는다. 실제로 ‘더 레지던스’ 출신 19세 창업가 자인 자바이드는 1,100만 달러(약 150억 원) 투자를 유치해 개인용 AI 컴퓨터를 출시했다. 미국 벤처 투자금에 2/3가 모인다는 샌프란시스코 실리콘밸리. 기회와 돈을 따라 수많은 젊은 천재들이 몰려들고 있다.
-그리고 자본이 바라보는 다음 산업은 피지컬 AI였다. 여기서 두 번째 태양 중국이 떠오른다. 미국 명문대학교 MIT 출신 미국인 조쉬는 7년 전 중국 선전에 정착했다. 그는 스타트업 기업들과 중국의 공장을 연결해 주는 일을 하고 있다. 조쉬는 “미국에는 제조업 공장이 없다”라며 자신이 중국 선전에 정착한 이유를 설명했다. 선전에서는 반경 50km 안에서 원하는 모든 부품을 구할 수 있다고. 반면 과거 자동차 산업으로 대표되던 미국의 제조업 생태계는 무너져버렸다.
-빠른 속도와 규모를 강점으로 하는 제조업 생태계에 국가적 지원이 더해지며 중국의 피지컬 AI 산업은 무섭게 치고 올라오고 있다. 트럼프 대통령은 미국의 제조업을 살리겠다고 했지만 이는 단시간에 할 수 있는 일이 아니다. 반면 중국 공산당은 장기간 집중 투자가 가능하다. 또 중국은 현재 국적과 나이를 불문하고 각 분야의 우수한 인재들을 끌어 모으고 있다.
-때문일까. 트럼프 대통령은 “중국에게 밥그릇을 빼앗기고 있다”라며 중국 기술, 지적 재산 탈취 집중 수사 정책인 차이나 이니셔티브를 발표했다. 반면 중국 시진핑 주석은 더 자신감을 갖고 대규모 투자를 이어가고 있다. 자본이 모이는 기회의 땅 미국과 국가가 사업을 주도하는 중국. 두 태양의 첨예한 경쟁에서 대한민국은 어떻게 살아남아야 하는지 의미심장한 화두를 던진 시간이었다.
-무엇보다 이 방대하고 중요한 내용을 1년 여 동안 직접 부딪혀 취재하고, 짜임새 있는 구성으로 완성한 제작진의 저력이 돋보였다. 왜 MBC가 다큐 명가인지, 왜 MBC의 창사특집 다큐멘터리는 믿고 볼 수밖에 없는지 알 수 있었다. 또 배우 김현주의 내레이션은 시청자의 몰입도를 끌어올렸다는 호평이다. 이에 ‘아메리카 쇼크’가 2부 ‘사라진 지붕’과 3부 ‘새로운 왕좌’에서 보여줄 미국의 진짜 모습은 얼마나 충격적일지 궁금하다.
-MBC 창사특집 다큐멘터리 ‘아메리카 쇼크’ 2부 ‘사라진 지붕’은 12월 15일 화요일 밤 9시 방송된다.
-
 ## SBS 틈만나면, — 12/15 21:00 방송
 - 출처: SBS 보도자료(예능) · https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9517
 - 보도자료 제목: [SBS 틈만나면,] 공명, 유연석-한효주 재회에 연하남 질투! "오늘은 저랑 로맨스"
@@ -1013,24 +1019,6 @@ SBS 예능 프로그램 '틈만나면,'(연출 최보필/작가 채진아)은 �
 더욱 강력한 생활밀착형 웃음과 감동을 예고하는 힐링 예능 ‘틈만나면,’은 매주 화요일 밤 9시 방송된다.
 Copyright © SBS & SBSi. All rights reserved.
 무단 전재, 재배포 및 AI학습 이용 금지
-
-## MBC PD수첩 — 12/15 22:20 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37043
-- 보도자료 제목: [PD수첩] ‘국악계 성폭력 취재기?침묵을 깬 제자들’
-
-* 방송 : 12월 15일(화) 밤 10시 20분
-2018년 사회 각계에 미투 운동의 광풍이 몰아칠 때도 유독 잠잠했던 곳이 있다. 바로 국악계다. 그로부터 8년이 지난 2026년, 한 사건이 세상에 드러나면서 견고했던 침묵이 깨지기 시작했다. 지난 11월 10일부터 <PD수첩>에 접수된 국악계 성폭력 및 각종 비리 관련 제보는 총 151건. 성폭력 관련 사건만 58건, 이 가운데 미성년 시절의 피해가 포함된 사건은 15건에 이른다. 이들 중에는 방송 출연도 잦은 국악계 명인과 인간문화재도 있었다. 심지어 성폭력으로 형사처벌을 받은 국악인들까지 다시 무대에 오르고 있지만, 정작 피해자들은 국악계를 떠나야 했다.
-- 만 15세부터 4년간 이어진 스승의 성착취 의혹, 일기장에 남겨진 피해의 기록
-A 씨가 당시 중학생 때 만난 스승 B 씨는 국악계에서 손꼽히는 스타 연주자였다. 첫 레슨부터 자신을 닮았다며 칭찬을 아끼지 않았던 스승. A 씨는 그처럼 훌륭한 국악인이 되겠다는 꿈을 키웠다. 그러나 스승의 애정 표현은 점차 원치 않는 신체 접촉으로 이어졌고, 이후 성폭행까지 당했다고 한다.
-A 씨의 변호인이 작성한 의견서에는 4년 간의 강제추행과 간음 등 자세한 피해 내역이 적시돼 있다. A 씨가 피해 시기를 구체적으로 특정할 수 있었던 건 A 씨가 거의 매일 작성해 온 일기장 덕분이었다. <PD수첩>은 A 씨가 남긴 4년간의 기록을 토대로 스승 B 씨의 그루밍 성범죄 의혹을 파헤쳤다.
-- 국악계 명인, 전 서울대 교수 C 씨를 향한 잇따른 성폭력 피해 의혹, PD수첩 단독 취재
-PD수첩에 접수된 다수의 제보 가운데, 상호 접점이 없던 피해자들이 동일한 가해자를 지목하는 충격적인 사례가 확인됐다. 한 제보자는 필요한 자료를 찾아준 C 교수가 상을 줘야 한다며 강제로 입을 맞췄다고 한다. 그런데 제작진은 취재 과정에서 피해 시기와 연령대가 다른 미성년 제자에게도 유사한 일이 벌어졌다는 증언을 확보했다. 또 다른 제보자 역시 개인 레슨 도중 C 교수에게 성폭력을 당했다고 털어놓았다.
-<PD수첩>에 제보된 국악계 성폭력 사건 58건을 분석한 결과 스승으로부터 성폭력을 당했다는 제보는 총 33건으로 전체의 56.9%를 차지했다. 성범죄 전담 재판부 판사 출신의 신중권 변호사는 지금까지 드러난 국악계 성폭력 사건 이면에 수많은 암수 범죄가 존재할 가능성을 지적하기도 했다. 우리 전통을 계승해 온 국악계의 사제 관계는 어쩌다 피해자들의 입을 막는 재갈이 되었을까.
-- 국악계를 떠난 피해자와 무대로 돌아온 가해자
-2018년 미투 운동 당시 제자들의 잇따른 성추행 피해 폭로로 법의 심판을 받은 한 국악과 교수. 당시 피해를 폭로했던 제자는 결국 국악계를 떠났다. 그로부터 8년, 해당 교수는 지난 10월 국가보훈부의 지원을 받은 사업에서 공연을 한 사실이 확인됐다.
-초등학생 제자들을 성폭행해 징역 5년을 선고받은 또 다른 국악인 역시 출소 후 공연과 경연대회 심사위원 활동을 이어갔다. 지난해에는 국회 문화체육관광위원장 표창까지 받았다. 성범죄로 법의 심판을 받고도 여전히 국악계에서 권위를 누리는 이들이 대체 어떻게 다시 무대로 돌아올 수 있었을까.
-?전문가들은 이처럼 가해자가 버젓이 복귀하는 현실이 피해자들에게 치명적인 ‘학습효과’를 낳는다고 지적한다. '고발은 무의미하다. 나만 없어지면 끝'이라는 절망감이 피해자들의 입을 막고, 결국 성범죄에 대한 구조적 묵인으로 이어진다는 것이다.
-국악계 성폭력의 실태와 침묵 속에 대물림되어 온 악습을 추적한 MBC <PD수첩> '국악계 성폭력 취재기?침묵을 깬 제자들' 편은 12월 15일 화요일 밤 10시 20분에 방송된다.
 
 ## EBS 건축탐구 - 집 — 12/15 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005725363
@@ -1083,22 +1071,5 @@ EBS 결선을 향한 세 팀의 선택! 필살 강점으로 채운 본선 무대
 EBSi, 겨울방학 대비 학년별 맞춤 학습 프로그램 ‘윈터스쿨’ 운영
 목록
 
-## MBC ? — 12/15 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37044
-- 보도자료 제목: MBC 창사특집 다큐멘터리 [아메리카 쇼크] 12/15(화) 밤 9시 2회 방송
-
-MBC 창사특집 다큐멘터리 ‘아메리카 쇼크’ 12/15(화) 밤 9시 방송
-생계 위해 혈장을 파는 사람들 연간 300만 명 ‘충격적 현대판 매혈기’
-‘아메리카 쇼크’ 월세 감당 못해 길 위에서 산다! 노마드 인구 100만 명
-‘아메리카 쇼크’ 중산층의 처참한 붕괴, 우리가 알던 미국은 없다!
-‘아메리카 쇼크’ 미국의 현대판 매혈기가 공개된다.
-MBC 창사특집 다큐멘터리 ‘아메리카 쇼크’(연출 김호성, 김경희, 김도영)은 세계를 움직이는 초격차 국가 미국의 진짜 모습을 우리의 시선으로 1년여 동안 직접 취재한 3부작 대형 다큐멘터리이다. 배우 김현주가 내레이션을 맡았으며 12월 8일 1부 ‘두 개의 태양’이 방송됐다. ‘아메리카 쇼크’ 1부 ‘두 개의 태양’은 미국과 중국의 첨예한 기술 패권 현장을 생생하게 담아내 뜨거운 호평을 이끌었다.
-12월 15일 방송되는 ‘아메리카 쇼크’ 2부 ‘사라진 지붕’은 세계 초강대국 미국의 화려한 경제지표 뒤에 가려진 중산층의 구조적 붕괴와 생존의 현주소를 심층 조명한다. 제작진은 치솟는 주거비와 물가, 살인적인 의료비 앞에서 평범한 일상을 지키기 위해 사투를 벌이는 이들의 삶을 밀착 취재했다.
-◆ 지붕을 잃고 길 위에 선 100만 명 ‘21세기 유목민’이 된 이유
-매 겨울이면 미국 남서부 애리조나의 작은 사막 도시 쿼츠사이트(Quartzsite)로 약 100만 명이 모여든다. 추위를 피하고 치솟는 주거비를 감당하지 못해 길 위로 나선 이른바 ‘노마드(집 없이 차에서 생활하는 사람’)들이다. 두 다리 뻗고 누울 공간조차 여의치 않은 고된 생활이지만 월세조차 감당할 수 없는 경제 여건 탓에 미국 내 노마드 생활을 하는 인구는 100만 명으로 매년 증가하는 추세이다.
-2021년 코로나19 이후 멀쩡했던 직장을 잃고 30년 이상 살았던 집의 월세를 감당할 수 없어 노마드 생활을 시작한 ‘테레사’의 사례를 통해 길 위에서 살아가는 미국 중산층의 애환을 들어본다.
-◆ 혈장을 파는 사람들, 충격적인 현대판 매혈기
-딸을 홀로 키우는 아빠 ‘제프’, 맞벌이 부부 ‘브랜든’과 ‘케일라’. 이들은 주말조차 반납한 채 하루 18시간씩 일터로 향한다. 하지만 매달 불어나는 임대료와 공과금, 통신비를 제하고 나면 가계부는 어김없이 적자다. 식탁 위에 올릴 최소한의 식료품비를 마련하기 위해 이들이 선택한 마지막 수단은 ‘혈액 속 혈장 판매’다. 고학력자에 직업도 갖고 있지만 천정부지로 오르는 물가를 감당하기 힘든 상황이다.
-현재 미국 내에서 생계를 위해 혈장을 판매하는 인구는 약 300만 명에 달한다. 2025년 한 해 동안 미국에서 이루어진 유상 혈장 채취는 약 7,500만 건 이상이다. 자신의 몸을 담보로 하루를 버텨내야만 하는 이들의 현실은 어떠할까.
-피를 팔아 식탁을 지키고 정든 집 대신 자동차를 택하는 이야기는 더 이상 미국만의 특수한 비극이 아닐 것이다. 무너진 중산층을 다시 일으킬 해법은 어디에 있을까. 2027년을 맞이하는 대한민국은 무엇을 생각해야 할까. MBC 창사특집 다큐멘터리 ‘아메리카 쇼크’ 2부 ‘사라진 지붕’은 12월 15일(화) 밤 9시 방송된다.//
-
+---
+수집 실패: MBC 목록: timed out

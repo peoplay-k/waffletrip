@@ -583,11 +583,11 @@
     },
     {
       "date": "2026-12-14",
-      "collected": 4034,
-      "published": 738,
+      "collected": 4110,
+      "published": 797,
       "ours": 22,
       "failed_sources": [
-        "guam_pdn",
+        "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
