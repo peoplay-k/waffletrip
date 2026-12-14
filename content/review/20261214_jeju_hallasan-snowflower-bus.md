@@ -7,15 +7,17 @@ kind: 해설
 title: 제주도, 19일부터 '한라눈꽃버스' 운행…내년 1월 8일부터 평일도 달린다
 source_name: ''
 source_url: ''
-summary: 제주도가 19일부터 내년 3월 1일까지 '한라눈꽃버스'를 운행한다. 1100번·1100-1번 두 노선이 1100고지를 오간다. 내년 1월 8일부터는 평일에도 다닌다.
+summary: 제주도가 19일부터 내년 3월 1일까지 '한라눈꽃버스'를 운행한다. 1100번·1100-1번 두 노선이 1100고지를 오간다. 내년
+  1월 8일부터는 평일에도 다닌다.
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=509242
 - https://www.chosun.com/national/regional/2026/12/13/74CJ7SMJ6ZETPMFPBLCLKBNPEI/
 - https://www.jejusori.net/news/articleView.html?idxno=509239
 - http://www.jejunews.com/news/articleView.html?idxno=2229406
-status: approved
+status: published
+published_id: c-e5e8a7629d6fbe1513a827b7d1a16bb9d2673147
+published_on: '2026-12-14'
 ---
-
 한라산 설경을 보러 가는 겨울 버스가 올해도 다닌다. 제주도는 19일부터 2027년 3월 1일까지 '한라눈꽃버스'를 운행한다.
 
 노선은 1100번과 1100-1번 두 개다. 한라산 설경 명소인 1100고지를 오간다.

@@ -583,9 +583,9 @@
     },
     {
       "date": "2026-12-14",
-      "collected": 914,
-      "published": 171,
-      "ours": 12,
+      "collected": 924,
+      "published": 177,
+      "ours": 18,
       "failed_sources": [
         "gn_agencies",
         "gn_airlines",
@@ -723,8 +723,7 @@
         "kr_ktnbm",
         "kr_ppss",
         "kr_travelpress",
-        "thailand_bangkokpost_travel",
-        "thailand_tatnews"
+        "thailand_bangkokpost_travel"
       ]
     }
   ]

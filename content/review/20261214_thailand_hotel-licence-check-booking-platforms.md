@@ -7,13 +7,15 @@ kind: 해설
 title: 태국 소비자위원회, 아고다·부킹닷컴·트립닷컴에 '숙소 면허 확인' 요구
 source_name: ''
 source_url: ''
-summary: 태국 소비자위원회가 숙소 예약 플랫폼 3곳에 호텔 면허 확인을 요구했다. 예약을 받기 전에 면허부터 보라는 것이다. 태국호텔협회는 면허 요건 완화 법안에 반대하고 나섰다.
+summary: 태국 소비자위원회가 숙소 예약 플랫폼 3곳에 호텔 면허 확인을 요구했다. 예약을 받기 전에 면허부터 보라는 것이다. 태국호텔협회는
+  면허 요건 완화 법안에 반대하고 나섰다.
 sources:
 - https://thethaiger.com/news/national/thailand-hotel-booking-platforms-licence-checks
 - https://thethaiger.com/news/national/thai-hotels-oppose-relaxed-licensing-rules
-status: approved
+status: published
+published_id: c-7ed55a5bfc7af7a27a1ce93f1ea41e7eb4c237bf
+published_on: '2026-12-14'
 ---
-
 태국에서 숙소 면허가 쟁점으로 떠올랐다. 예약 플랫폼에는 면허 확인을 요구하는 목소리가, 새 호텔법에는 면허 요건을 지키라는 목소리가 나왔다.
 
 ## 예약 받기 전에 면허부터

@@ -32642,6 +32642,7 @@
     "c-54818a9fe9167aa2b63b9c18844527f45e978641",
     "c-54a29d487cb4c1cf063c2ed2a89da6bf918e9a8e",
     "c-54bc301e03408465d77b74ab97062dfbfea6623f",
+    "c-5558c7404627f2fdaef69921c6efd02a4766404b",
     "c-5561d15df3d3378d5fcf92d1d86246460afcd5bc",
     "c-556840e83a6104a67691c213b0489e62d7e48475",
     "c-5569e34b9e001f3d02ad12497581ffd78f85af01",
@@ -32870,6 +32871,7 @@
     "c-7985f19dda6a74be73737c44c408376b49eda722",
     "c-79afe6702bb24f1272018b4467a2c4faa8ad852f",
     "c-79b6bba5f7e35e939a3763a0ec8cd378f0b75043",
+    "c-79bae9ebb9ad470653668e3f53858774e9915352",
     "c-79c077694eba6acce7b9c97d78bd048dc20ed8a4",
     "c-79dc8c0e7238c72b5f39adc2a7bcfa93135f0143",
     "c-7a06e2a6d1903c57972c14be15f8d15f831b90c6",
@@ -32899,6 +32901,7 @@
     "c-7e34f3389fa98cbfda161cd7c86adda383c4a693",
     "c-7ea8860646a60fda4c0f6c593555479d7875a6dd",
     "c-7ec6c43eb5769a2c3f321c49096b5a6ea82135cc",
+    "c-7ed55a5bfc7af7a27a1ce93f1ea41e7eb4c237bf",
     "c-7edc4d3e200ce3a6811b81690981b0b2ad98760b",
     "c-7f31f6caa6bb647a6f11d0ee5fe2e21a5ab77e2b",
     "c-7f41dac8886e0e131d98036a8bfd91495f092f92",
@@ -32944,6 +32947,7 @@
     "c-85f30afe8d0c90ea76bf998529620f58f39aba2f",
     "c-863aadfa813fafdad21a00645fbd5a31cacb77f7",
     "c-8657286c24bdad0316072d2a5084e6dfcee0aede",
+    "c-8682a20611081552026820a76e290cd6c596c521",
     "c-8697568f94fb065eb77455b76ddbbe270ea5b03e",
     "c-869a9fd591315fd2f82b9d1e10f2152bcca9c881",
     "c-86c85dee143e2f54ecee5eab5f5fe602a7f6a061",
@@ -33498,6 +33502,7 @@
     "c-e4862258b2f191ab5cf0bc8ed809b565c415021d",
     "c-e49a3cd305b10fdbc7c0a4ceac331b448522e470",
     "c-e4ad1b69428a08f193a9a038e390c3c14dafd6fa",
+    "c-e4c50a0d3d2d2b059a4b817e0de0182f5348b089",
     "c-e4d009362f51af2b57dbc4426cdaabbe9d3c72cf",
     "c-e4fa48c1e9279baf339817d7d4003b336d0c1380",
     "c-e50a0821461c52efa7eda269a582c75cc1d12c5f",
@@ -33508,6 +33513,7 @@
     "c-e55c6cf214180ef3cf5b6f8fb78cfe2f164798b8",
     "c-e590e5627613cc14e2bdd25bd158d5ab0449796a",
     "c-e5dfb472a4b4439105f3bf35c509b6685a79dfdc",
+    "c-e5e8a7629d6fbe1513a827b7d1a16bb9d2673147",
     "c-e608e9cd8c2602217b84742cb1a7c6f019218f85",
     "c-e652fd42c02de23ef1c0760fc02219668b970823",
     "c-e67d91d2f9b139c79d751e5df6ef3a240eefe04d",
@@ -204225,6 +204231,34 @@
       "grade": "C"
     },
     {
+      "id": "c-5558c7404627f2fdaef69921c6efd02a4766404b",
+      "title": "인천~가고시마 10월 탑승률 84.8%…3개 항공사 체제로 공급 늘어",
+      "date": "2026-12-14",
+      "region": "japan",
+      "grade": "C"
+    },
+    {
+      "id": "c-e5e8a7629d6fbe1513a827b7d1a16bb9d2673147",
+      "title": "제주도, 19일부터 '한라눈꽃버스' 운행…내년 1월 8일부터 평일도 달린다",
+      "date": "2026-12-14",
+      "region": "jeju",
+      "grade": "C"
+    },
+    {
+      "id": "c-79bae9ebb9ad470653668e3f53858774e9915352",
+      "title": "고흥군, 순천역 출발 관광순환버스 19~20일 시범 운행…내년부터 주말 정기 운행",
+      "date": "2026-12-14",
+      "region": "korea",
+      "grade": "C"
+    },
+    {
+      "id": "c-8682a20611081552026820a76e290cd6c596c521",
+      "title": "횡성 첫 겨울축제 '트윙클 크리스마스가든' 18일 개막…열흘간 야간 정원",
+      "date": "2026-12-14",
+      "region": "korea",
+      "grade": "C"
+    },
+    {
       "id": "c-ea03dea27f1913f2124366f16b6d961a1c33af09",
       "title": "아이브 장원영, '뮤직뱅크 글로벌 페스티벌 인 재팬' MC…5년 연속 KBS 연말 무대",
       "date": "2026-12-14",
@@ -204239,10 +204273,24 @@
       "grade": "C"
     },
     {
+      "id": "c-7ed55a5bfc7af7a27a1ce93f1ea41e7eb4c237bf",
+      "title": "태국 소비자위원회, 아고다·부킹닷컴·트립닷컴에 '숙소 면허 확인' 요구",
+      "date": "2026-12-14",
+      "region": "thailand",
+      "grade": "C"
+    },
+    {
       "id": "c-9bdeadb86810e38dc5223db67d9cf0afeb1e68d5",
       "title": "EBS '지식채널e' 14일 '120년째 추적 중', 알츠하이머 연구 120년…가짜 노동·AI 상담까지",
       "date": "2026-12-14",
       "region": "",
+      "grade": "C"
+    },
+    {
+      "id": "c-e4c50a0d3d2d2b059a4b817e0de0182f5348b089",
+      "title": "하노이~호찌민, 2년 연속 세계 4번째 붐비는 국내선…공급석 1160만 석",
+      "date": "2026-12-14",
+      "region": "vietnam",
       "grade": "C"
     },
     {

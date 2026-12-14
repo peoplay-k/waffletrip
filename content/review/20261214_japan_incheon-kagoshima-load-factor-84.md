@@ -7,13 +7,15 @@ kind: 해설
 title: 인천~가고시마 10월 탑승률 84.8%…3개 항공사 체제로 공급 늘어
 source_name: ''
 source_url: ''
-summary: 인천~가고시마 노선의 10월 평균 탑승률이 84.8%를 기록했다. 9월 79.0%보다 5.8%p 올랐다. 10월부터 운항 항공사가 1곳에서 3곳으로 늘었다.
+summary: 인천~가고시마 노선의 10월 평균 탑승률이 84.8%를 기록했다. 9월 79.0%보다 5.8%p 올랐다. 10월부터 운항 항공사가
+  1곳에서 3곳으로 늘었다.
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500915
 - https://www.starnewskorea.com/business-life/2026/10/08/2026100816443379931
-status: approved
+status: published
+published_id: c-5558c7404627f2fdaef69921c6efd02a4766404b
+published_on: '2026-12-14'
 ---
-
 인천~가고시마 노선의 공급이 크게 늘었는데도 좌석이 더 찼다. 운항 항공사가 셋으로 늘어난 10월, 평균 탑승률은 80%대 중반에 올라섰다.
 
 ## 1개 항공사에서 3개 항공사로

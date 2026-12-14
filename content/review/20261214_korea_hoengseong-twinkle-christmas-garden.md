@@ -7,15 +7,17 @@ kind: 해설
 title: 횡성 첫 겨울축제 '트윙클 크리스마스가든' 18일 개막…열흘간 야간 정원
 source_name: ''
 source_url: ''
-summary: 횡성문화관광재단이 18~27일 '2026 횡성 트윙클 크리스마스가든'을 연다. 횡성에서 처음 여는 겨울 축제다. 대형 트리와 유럽풍 마켓이 들어선다.
+summary: 횡성문화관광재단이 18~27일 '2026 횡성 트윙클 크리스마스가든'을 연다. 횡성에서 처음 여는 겨울 축제다. 대형 트리와 유럽풍
+  마켓이 들어선다.
 sources:
 - https://www.donga.com/news/Society/article/all/20261213/135188525/1
 - https://www.newsis.com/view/NISX20261211_0003904990
 - https://www.yna.co.kr/view/AKR20261211039100062
 - https://www.newsis.com/view/NISX20261211_0003904882
-status: approved
+status: published
+published_id: c-8682a20611081552026820a76e290cd6c596c521
+published_on: '2026-12-14'
 ---
-
 '한우의 고장' 강원 횡성에 처음으로 겨울 축제가 열린다. 횡성문화관광재단은 18일부터 27일까지 열흘 동안 '2026 횡성 트윙클 크리스마스가든'을 연다고 13일 밝혔다.
 
 장소는 횡성문화체육공원과 3·1공원 일원이다. 크리스마스를 사이에 둔 열흘이다.

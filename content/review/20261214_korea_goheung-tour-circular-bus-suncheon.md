@@ -14,9 +14,10 @@ sources:
 - https://www.newscj.com/news/articleView.html?idxno=3457059
 - https://www.tournews21.com/news/articleView.html?idxno=149955
 - https://www.jejusori.net/news/articleView.html?idxno=509134
-status: approved
+status: published
+published_id: c-79bae9ebb9ad470653668e3f53858774e9915352
+published_on: '2026-12-14'
 ---
-
 기차로 순천까지 온 여행자가 버스 한 대로 고흥을 돌 수 있게 된다. 전남 고흥군은 순천역에서 출발해 주요 명소를 잇는 관광순환버스를 운행한다고 11일 밝혔다.
 
 철도 이용객과 개별 여행객의 이동 편의를 높이려는 버스다. 열차에서 내린 여행자를 고흥까지 실어 나른다.
