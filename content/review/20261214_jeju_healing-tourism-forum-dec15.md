@@ -4,14 +4,17 @@ channel: travel
 region: jeju
 section: news
 kind: 보도자료
-title: "제주도·서귀포시·관광공사, 15일 '치유관광 활성화 포럼' 개최"
+title: 제주도·서귀포시·관광공사, 15일 '치유관광 활성화 포럼' 개최
 source_name: ''
 source_url: ''
-summary: 제주도와 서귀포시, 제주관광공사가 15일 '2026년 제주 치유관광 활성화 포럼'을 연다. 장소는 WE호텔 제주 에메랄드홀이다. 산림자원을 관광과 이어 새 수요를 만드는 방안을 논의한다.
+summary: 제주도와 서귀포시, 제주관광공사가 15일 '2026년 제주 치유관광 활성화 포럼'을 연다. 장소는 WE호텔 제주 에메랄드홀이다. 산림자원을
+  관광과 이어 새 수요를 만드는 방안을 논의한다.
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72999
 - https://www.news1.kr/local/jeju/6383646
-status: approved
+status: published
+published_id: c-0a908880e280974d8601c811c941203e39e34de9
+published_on: '2026-12-14'
 ---
 제주특별자치도와 서귀포시, 제주관광공사가 15일 '2026년 제주 치유관광 활성화 포럼'을 연다. 포럼은 오후 2시 WE호텔 제주 에메랄드홀에서 열린다.
 

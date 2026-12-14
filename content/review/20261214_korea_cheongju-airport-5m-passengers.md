@@ -4,14 +4,17 @@ channel: travel
 region: korea
 section: news
 kind: 해설
-title: "청주국제공항, 개항 후 처음 연간 이용객 500만 명 돌파"
+title: 청주국제공항, 개항 후 처음 연간 이용객 500만 명 돌파
 source_name: ''
 source_url: ''
-summary: 청주국제공항의 올해 누적 이용객이 10일 501만 1469명을 기록했다. 개항 이후 연간 이용객 500만 명은 처음이다. 민간 전용 활주로 건설도 국가계획에 반영됐다.
+summary: 청주국제공항의 올해 누적 이용객이 10일 501만 1469명을 기록했다. 개항 이후 연간 이용객 500만 명은 처음이다. 민간 전용
+  활주로 건설도 국가계획에 반영됐다.
 sources:
 - https://www.cctoday.co.kr/news/articleView.html?idxno=2242048
 - https://www.ccdailynews.com/news/articleView.html?idxno=2456289
-status: approved
+status: published
+published_id: c-0fd945e2bbf8a32280b807a4726e2bc53e6525a0
+published_on: '2026-12-14'
 ---
 청주국제공항이 개항 이후 처음으로 연간 이용객 500만 명 고지를 넘었다. 충북도와 청주공항에 따르면 올해 들어 10일까지 누적 이용객은 501만 1469명이다.
 
