@@ -4,16 +4,18 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "강유정 문화체육관광부 장관 임명…대통령, 인사청문경과보고서 채택 뒤 재가"
+title: 강유정 문화체육관광부 장관 임명…대통령, 인사청문경과보고서 채택 뒤 재가
 source_name: ''
 source_url: ''
-summary: 이재명 대통령이 14일 강유정 문화체육관광부 장관 임명안을 재가했다. 국회가 인사청문경과보고서를 채택한 뒤다. 대통령은 G20 정상회의 참석차 미국을 방문 중이다.
+summary: 이재명 대통령이 14일 강유정 문화체육관광부 장관 임명안을 재가했다. 국회가 인사청문경과보고서를 채택한 뒤다. 대통령은 G20 정상회의
+  참석차 미국을 방문 중이다.
 sources:
-  - https://www.tournews21.com/news/articleView.html?idxno=150398
-  - https://www.traveltimes.co.kr/news/articleView.html?idxno=500924
-status: approved
+- https://www.tournews21.com/news/articleView.html?idxno=150398
+- https://www.traveltimes.co.kr/news/articleView.html?idxno=500924
+status: published
+published_id: c-e1a5878a6429347b9107ac93bc6fa8a78c6467a7
+published_on: '2026-12-15'
 ---
-
 강유정 전 청와대 수석대변인이 문화체육관광부 장관에 임명됐다. 관광 정책을 총괄하는 부처의 수장이 정해졌다.
 
 이재명 대통령은 14일 강 장관의 임명안을 재가했다. 국회에서 인사청문경과보고서가 채택된 데 따른 절차다. 대통령은 G20 정상회의에 참석하려고 미국을 방문 중이다.

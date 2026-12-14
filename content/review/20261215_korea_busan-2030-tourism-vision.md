@@ -4,17 +4,19 @@ channel: travel
 region: korea
 section: news
 kind: 해설
-title: "부산시·부산관광공사, '2030 부산 관광 비전' 선포…외국인 400만 돌파 속 원도심·서부산으로 확장"
+title: 부산시·부산관광공사, '2030 부산 관광 비전' 선포…외국인 400만 돌파 속 원도심·서부산으로 확장
 source_name: ''
 source_url: ''
-summary: 부산시와 부산관광공사가 14일 '2030 부산 관광 비전 선포식'을 열었다. 올해 부산 외국인 관광객은 처음 400만 명을 넘었다. 관광권역을 원도심과 서부산으로 넓힌다.
+summary: 부산시와 부산관광공사가 14일 '2030 부산 관광 비전 선포식'을 열었다. 올해 부산 외국인 관광객은 처음 400만 명을 넘었다.
+  관광권역을 원도심과 서부산으로 넓힌다.
 sources:
-  - https://www.busan.com/view/busan/view.php?code=2026121415430085600
-  - https://www.newscj.com/news/articleView.html?idxno=3457235
-  - https://www.mk.co.kr/news/society/12233494
-status: approved
+- https://www.busan.com/view/busan/view.php?code=2026121415430085600
+- https://www.newscj.com/news/articleView.html?idxno=3457235
+- https://www.mk.co.kr/news/society/12233494
+status: published
+published_id: c-d34e9a253480b84759cfbc24dfe4a3e384f180f4
+published_on: '2026-12-15'
 ---
-
 부산시가 올해 처음 외국인 관광객 400만 명을 넘어섰다. 관광객이 더 오래 머물고 다시 찾는 도시를 만들기 위해 관광권역을 원도심과 서부산으로 넓힌다.
 
 부산시(시장 전재수)와 부산관광공사(사장 이정실)는 14일 서구 송도의 윈덤그랜드 부산 그랜드볼룸에서 '2030 부산 관광 비전 선포식'을 열었다. 이날 행사에서 2030년까지의 부산 관광 방향을 밝혔다.

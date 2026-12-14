@@ -4,17 +4,18 @@ channel: travel
 region: saipan
 section: news
 kind: 보도자료
-title: "마리아나관광청, 사이판 영어 연수 프로그램 2종 소개…단체·가족 나눠 모집"
+title: 마리아나관광청, 사이판 영어 연수 프로그램 2종 소개…단체·가족 나눠 모집
 source_name: ''
 source_url: ''
-summary: 마리아나관광청이 사이판 영어 프로그램 두 가지를 소개했다. 단체는 '마리아나 교육관광 프로그램', 가족은 겨울방학 영어캠프다. 사이판은 비행 약 4시간 30분 거리의 미국령이다.
+summary: 마리아나관광청이 사이판 영어 프로그램 두 가지를 소개했다. 단체는 '마리아나 교육관광 프로그램', 가족은 겨울방학 영어캠프다. 사이판은
+  비행 약 4시간 30분 거리의 미국령이다.
 sources:
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=73003
-  - https://www.tournews21.com/news/articleView.html?idxno=150279
-  - https://www.erounews.kr/news/articleView.html?idxno=5866
-status: approved
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=73003
+- https://www.tournews21.com/news/articleView.html?idxno=150279
+- https://www.erounews.kr/news/articleView.html?idxno=5866
+status: duplicate
+duplicate_of: 20261212_saipan_marianas-english-study-programs.md
 ---
-
 마리아나관광청이 겨울방학 시즌에 맞춰 사이판 영어 프로그램 두 가지를 소개했다. 학교·기업 같은 단체용과 개인·가족용으로 나뉜다.
 
 단체용은 북마리아나대학교(NMC)의 '마리아나 교육관광 프로그램'이다. 영어 수업과 현지 문화 체험을 함께 묶은 과정으로, 학교와 기업 단체를 대상으로 한다.
