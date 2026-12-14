@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'건축탐구 집' 도쿄의 협소주택들, 지붕 없는 만화가의 집과 계단 정원집"
+title: '''건축탐구 집'' 도쿄의 협소주택들, 지붕 없는 만화가의 집과 계단 정원집'
 source_name: ''
 source_url: ''
-summary: EBS1 '건축탐구 집'이 15일 밤 9시 55분 일본 해외특집 '도쿄의 협소주택들'을 방송한다. 첫 집은 지붕 대신 하늘을 품은 만화가 가족의 집이다. 두 번째 집은 다섯 단 계단으로 햇빛을 끌어들인 스기나미구의 집이다.
+summary: EBS1 '건축탐구 집'이 15일 밤 9시 55분 일본 해외특집 '도쿄의 협소주택들'을 방송한다. 첫 집은 지붕 대신 하늘을 품은
+  만화가 가족의 집이다. 두 번째 집은 다섯 단 계단으로 햇빛을 끌어들인 스기나미구의 집이다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005725363
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005725363
+status: published
+published_id: c-48c37facbebb2474261b96e6731d55bf986239c0
+published_on: '2026-12-15'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 건축탐구 집 | 편 · 해외특집 일본 '도쿄의 협소주택들'

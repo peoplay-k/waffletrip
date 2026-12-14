@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '다큐프라임 한지' 2부 '숨', 도서전 책부터 사찰 지화·한옥 마감재까지"
+title: EBS '다큐프라임 한지' 2부 '숨', 도서전 책부터 사찰 지화·한옥 마감재까지
 source_name: ''
 source_url: ''
-summary: EBS1이 15일 밤 10시 50분 '다큐프라임 한지' 3부작 가운데 2부 '숨'을 방송한다. 도서전의 기계 한지 인쇄 서적과 사찰의 지화, 현대 건축의 한지 마감재를 살핀다. 문화체육관광부가 주최했고 EBS 홈페이지에서 다시 볼 수 있다.
+summary: EBS1이 15일 밤 10시 50분 '다큐프라임 한지' 3부작 가운데 2부 '숨'을 방송한다. 도서전의 기계 한지 인쇄 서적과 사찰의
+  지화, 현대 건축의 한지 마감재를 살핀다. 문화체육관광부가 주최했고 EBS 홈페이지에서 다시 볼 수 있다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005717940
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005717940
+status: published
+published_id: c-f5ac20fbd787a1720b53a144a3f6c080106008b9
+published_on: '2026-12-15'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 다큐프라임 한지 | 회차 · 2부 '숨'

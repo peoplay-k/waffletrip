@@ -15,7 +15,7 @@
       ],
       "count": 16,
       "photos": [
-        "assets/photos/vietnam/PEO_3322.webp",
+        "assets/photos/vietnam/PEO_3318.webp",
         "assets/photos/jeju/DSC01484.webp"
       ]
     }
@@ -73,6 +73,15 @@
     "kind": "story",
     "n": 1,
     "total": 3,
+    "headline": "세이부 프린스 호텔스, 시가고원 프린스호텔 동관 운영 2027년 5월 5일까지 연장",
+    "summary": "세이부 프린스 호텔스 앤 리조츠가 시가고원 프린스호텔 동관의 2026~2027 시즌 운영을 한 달 늘렸다. 마감일은 2027년 5월 5일이다. 호텔과 바로 이어진 야케비타이야마 스키장도 같은 날까지 문을 연다",
+    "outlet": "",
+    "narration": "세이부 프린스 호텔스 앤 리조츠가 시가고원 프린스호텔 동관의 2026~2027 시즌 운영을 한 달 늘렸다. 마감일은 2027년 5월 5일이다."
+  },
+  {
+    "kind": "story",
+    "n": 2,
+    "total": 3,
     "headline": "인천~가고시마 10월 탑승률 84.8%…3개 항공사 체제로 공급 늘어",
     "summary": "인천~가고시마 노선의 10월 평균 탑승률이 84.8%를 기록했다. 9월 79.0%보다 5.8%p 올랐다. 10월부터 운항 항공사가 1곳에서 3곳으로 늘었다",
     "outlet": "",
@@ -80,7 +89,7 @@
   },
   {
     "kind": "story",
-    "n": 2,
+    "n": 3,
     "total": 3,
     "headline": "아마데우스 시스템 장애로 일본항공 국내선 116편 결항…대한항공·아시아나도 차질",
     "summary": "9일 아마데우스 시스템 장애로 일본항공 국내선 116편이 취소됐다. 같은 시스템을 쓰는 대한항공·아시아나항공도 예약·발권에 차질을 빚었다. 아마데우스는 오류를 고쳤고 사이버 공격은 아니라고 밝혔다",
@@ -88,21 +97,12 @@
     "narration": "아마데우스 시스템 장애로 일본항공 국내선 116편 결항…대한항공·아시아나도 차질."
   },
   {
-    "kind": "story",
-    "n": 3,
-    "total": 3,
-    "headline": "오사카 호텔들, 겨울 한정 미식 잇달아…평일 밤 애프터눈 티·하룻밤 가이세키",
-    "summary": "오사카 호텔들이 겨울 한정 식음 상품을 잇달아 내놨다. 쉐라톤 미야코 호텔 오사카는 평일 저녁 일본식 '애프터눈 티'를 1인 8000엔에 낸다. 호텔 플라자 오사카는 할랄 와규 코스와 무료 기모노 체험을 묶었다",
-    "outlet": "",
-    "narration": "오사카 호텔들이 겨울 한정 식음 상품을 잇달아 내놨다. 쉐라톤 미야코 호텔 오사카는 평일 저녁 일본식 '애프터눈 티'를 1인 8000엔에 낸다."
-  },
-  {
     "kind": "section",
     "name": "베트남",
     "region": "vietnam",
     "count": 3,
     "narration": "베트남 소식입니다.",
-    "photo": "assets/photos/vietnam/PEO_3330.webp"
+    "photo": "assets/photos/vietnam/n_PEO_1949_b28eee.webp"
   },
   {
     "kind": "story",
@@ -112,7 +112,7 @@
     "summary": "OAG가 10일 발표한 순위에서 하노이~호찌민 노선이 세계 국내선 4위에 올랐다. 올해 왕복 공급석은 1160만 석이다. 지난해보다 5% 늘었다",
     "outlet": "",
     "narration": "OAG가 10일 발표한 순위에서 하노이~호찌민 노선이 세계 국내선 4위에 올랐다. 올해 왕복 공급석은 1160만 석이다.",
-    "photo": "assets/photos/vietnam/n_PEO_2572_76cbff.webp"
+    "photo": "assets/photos/vietnam/n_PEO_6570_3563b8.webp"
   },
   {
     "kind": "story",
@@ -122,7 +122,7 @@
     "summary": "베트남 달랏의 리엔쿠옹 공항이 12월에 전월보다 72편을 더 운항한다. 달랏 꽃 축제와 연말 관광 시즌의 수요에 맞춘 증편이다. 축제 기간에는 숙박·관광지 화재 예방 점검도 강화된다",
     "outlet": "",
     "narration": "베트남 달랏의 리엔쿠옹 공항이 12월에 전월보다 72편을 더 운항한다. 달랏 꽃 축제와 연말 관광 시즌의 수요에 맞춘 증편이다.",
-    "photo": "assets/photos/vietnam/n_PEO_0018_260e6c.webp"
+    "photo": "assets/photos/vietnam/n_PEO_0005_0a1de2.webp"
   },
   {
     "kind": "story",
@@ -132,7 +132,7 @@
     "summary": "썬그룹이 푸꾸옥 혼텀섬에 '릭소스 푸꾸옥 베트남' 1단계를 열었다. 객실 약 1,500개의 올인클루시브 리조트다. 2027년 APEC을 앞둔 푸꾸옥의 숙소·항공 확충이 이어진다",
     "outlet": "",
     "narration": "썬그룹이 푸꾸옥 혼텀섬에 '릭소스 푸꾸옥 베트남' 1단계를 열었다. 객실 약 1,500개의 올인클루시브 리조트다.",
-    "photo": "assets/photos/vietnam/n_PEO_2833_171db2.webp"
+    "photo": "assets/photos/vietnam/PEO_3327.webp"
   },
   {
     "kind": "section",
@@ -208,7 +208,7 @@
     "region": "guam",
     "count": 1,
     "narration": "괌 소식입니다.",
-    "photo": "assets/photos/guam/KakaoTalk_20250421_083202906.webp"
+    "photo": "assets/photos/guam/PEO_3156.webp"
   },
   {
     "kind": "story",
@@ -218,7 +218,7 @@
     "summary": "괌정부관광청이 5~6일 '괌 국제 댄스 페스티벌'을 열었다. 괌과 세계 각지 공연자 300명 넘게 무대에 섰다. 사물놀이·브레이킹부터 태평양 섬 전통 춤까지 펼쳐졌다",
     "outlet": "",
     "narration": "괌정부관광청이 5~6일 '괌 국제 댄스 페스티벌'을 열었다. 괌과 세계 각지 공연자 300명 넘게 무대에 섰다.",
-    "photo": "assets/photos/guam/KakaoTalk_20250403_075644959_04.webp"
+    "photo": "assets/photos/guam/PEO_9670.webp"
   },
   {
     "kind": "section",
@@ -226,7 +226,7 @@
     "region": "saipan",
     "count": 3,
     "narration": "사이판 소식입니다.",
-    "photo": "assets/photos/saipan/PEO_2082.webp"
+    "photo": "assets/photos/saipan/n_KakaoTalk_20241206_145744545_5a26b4.webp"
   },
   {
     "kind": "story",
@@ -236,7 +236,7 @@
     "summary": "켄싱턴호텔 사이판이 넉 달 가까운 휴업을 끝내고 24일 재개장한다. 이랜드파크는 PIC 사이판 워터파크를 묶은 겨울 숙박 상품을 내놨다. 필리핀항공은 마닐라~사이판 노선을 10~31일 모두 결항한다",
     "outlet": "",
     "narration": "켄싱턴호텔 사이판이 넉 달 가까운 휴업을 끝내고 24일 재개장한다. 이랜드파크는 PIC 사이판 워터파크를 묶은 겨울 숙박 상품을 내놨다.",
-    "photo": "assets/photos/saipan/n_PEO_2773_2faab0.webp"
+    "photo": "assets/photos/saipan/n_PEO_2758_e8408c.webp"
   },
   {
     "kind": "story",
@@ -246,7 +246,7 @@
     "summary": "마리아나관광청이 사이판 영어 연수 프로그램 2종을 소개했다. 단체는 '마리아나 교육관광 프로그램', 가족은 겨울방학 영어캠프다. 비행 약 4시간 30분 거리의 미국령이라는 점을 앞세웠다",
     "outlet": "",
     "narration": "마리아나관광청이 사이판 영어 연수 프로그램 2종을 소개했다. 단체는 '마리아나 교육관광 프로그램', 가족은 겨울방학 영어캠프다.",
-    "photo": "assets/photos/saipan/PEO_1972.webp"
+    "photo": "assets/photos/saipan/KakaoTalk_20250411_134734529_04.webp"
   },
   {
     "kind": "story",
@@ -256,7 +256,7 @@
     "summary": "이랜드파크의 해외 호텔 법인이 부산~사이판 직항 전세기 취항을 기념해 프로모션을 연다. 켄싱턴호텔 사이판, PIC 사이판, 코럴 오션 리조트 사이판 3곳이 참여한다. 부산에서 곧바로 사이판으로 가는 길이 열린다",
     "outlet": "",
     "narration": "이랜드파크의 해외 호텔 법인이 부산~사이판 직항 전세기 취항을 기념해 프로모션을 연다. 켄싱턴호텔 사이판, PIC 사이판, 코럴 오션 리조트 사이판 3곳이 참여한다.",
-    "photo": "assets/photos/saipan/PEO_1933.webp"
+    "photo": "assets/photos/saipan/PEO_2085.webp"
   },
   {
     "kind": "title",
