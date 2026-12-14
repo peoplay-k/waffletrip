@@ -8,16 +8,18 @@ kind: 해설
 title: 방탄소년단, 월드투어 '아리랑' 피날레는 일본…도쿄 국립경기장 7회 공연
 source_name: ''
 source_url: ''
-summary: 방탄소년단이 14일 월드투어 '아리랑' 일본 추가 공연을 발표했다. 내년 3월 삿포로 2회, 4월 도쿄 7회다. 일본 국립경기장 사상 첫 7회 공연이다.
+summary: 방탄소년단이 14일 월드투어 '아리랑' 일본 추가 공연을 발표했다. 내년 3월 삿포로 2회, 4월 도쿄 7회다. 일본 국립경기장 사상
+  첫 7회 공연이다.
 sources:
 - https://ent.sbs.co.kr/news/article.do?article_id=E10010325904&cooper=GSTAND
 - https://www.ytn.co.kr/_ln/0106_202612141548183907
 - https://www.ppss.kr/news/articleView.html?idxno=326483
 - https://www.hankyung.com/article/2026121493001
 - https://www.chosun.com/entertainments/music/2026/12/12/GQZTSZTBMY2DANZXMJRDCMLGMI/
-status: approved
+status: published
+published_id: c-fc2d0b44b7c07db4f85e0c7baba00fb11d8b6999
+published_on: '2026-12-15'
 ---
-
 방탄소년단(BTS)이 약 1년간 이어 온 월드투어 '아리랑'의 마지막 무대를 일본에서 연다.
 삿포로와 도쿄에서 모두 9회 공연한다.
 

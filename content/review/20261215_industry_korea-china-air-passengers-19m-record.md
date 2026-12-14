@@ -7,7 +7,8 @@ kind: 해설
 title: 한중 노선 항공여객 1~11월 1903만 명…2016년 넘어 역대 최대
 source_name: ''
 source_url: ''
-summary: 올해 1~11월 한중 노선 항공여객이 1903만 명으로 집계됐다. 2016년 기록을 넘어선 역대 최대다. 무비자 입국과 근거리 여행 수요가 끌어올렸다.
+summary: 올해 1~11월 한중 노선 항공여객이 1903만 명으로 집계됐다. 2016년 기록을 넘어선 역대 최대다. 무비자 입국과 근거리 여행
+  수요가 끌어올렸다.
 sources:
 - https://www.segye.com/newsView/20261214515079
 - https://www.mk.co.kr/news/economy/12233364
@@ -18,9 +19,10 @@ sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72967
 - https://biz.heraldcorp.com/article/10963755
 - https://landvalueup.hankyung.com/valueupguide-20261211-0700/
-status: approved
+status: published
+published_id: c-ab99461ff71e1eb8c0886a15479010e43c97d097
+published_on: '2026-12-15'
 ---
-
 한국과 중국을 오간 항공 승객이 역대 가장 많았다.
 올해 11월까지만 1903만 명이 한중 노선을 탔다.
 

@@ -17,6 +17,11 @@
   - 여행신문: 항공 공급 감소로 한국인 관광객 유치에 어려움을 겪고 있는 사이판에 부산발 직항 전세기가 뜬다. 리더스항공과 이랜드파크의 해외 호텔·리조트 법인 마이크로네시아 리
     https://www.traveltimes.co.kr/news/articleView.html?idxno=500923
 
+### “영남권 여행객 좋겠네” 부산에서 바로 사이판 간다
+- 매체 1곳 · 매일경제
+  - 매일경제: 여행업계, 부산~사이판 전세기 운항 개시 내년 1월 15일부터 2월 5일까지 주 2회 이랜드파크, 전세기 이용객 위한 프로모션
+    https://www.mk.co.kr/news/culture/12234287
+
 ### 중화권 예산까지 보태 제주항공 지원…마리아나관광청, 사이판 부활 '승부수'
 - 매체 1곳 · 더구루
   - 더구루: [더구루=김예지 기자] 마리아나관광청(MVA)이 겨울철 관광 성수기를 맞아 한국발 여행객 유치를 확대하기 위해 제주항공의 사이판 노선 증편을 지원한다. 중국 시장 관련 항공편 감소로 발생한 좌석 공급 부족을 한국 노선 확대로 보완하는 동시에, 항공편 부족으로 영업난을 겪어온 이랜드파크 
@@ -156,6 +161,11 @@
 
 ## 태국
 
+### 20년 일하고 얻은 한 달 휴가…'태국 골프 여행' 계획에 아내 "혼자 살아" [어떻게 생각하세요]
+- 매체 1곳 · 파이낸셜뉴스
+  - 파이낸셜뉴스: 20년 근속의 대가로 한 달간의 유급휴가를 받은 남성이 후배와 태국 골프 여행을 계획했다가 아내로부터 이혼 요구를 받았다는 사연이 전해졌다. 대학 입시를 앞둔 고등학생 아들마저 아버지의 여행에 반대하고 나섰다.
+    https://www.fnnews.com/news/202612150742581009
+
 ### [NNA] SAS, 북유럽과 태국 끄라비·푸켓 직항편 취항
 - 매체 1곳 · 아주경제
   - 아주경제: 북유럽 항공사 스칸디나비아항공(SAS)은 9일과 10일, 덴마크 수도 코펜하겐과 태국 남부 끄라비주, 푸켓주를 잇는 직항편을 잇달아 취항했다. 첫 항공편은 태국정.
@@ -237,12 +247,14 @@
   - 강원타임즈: (재)평창관광문화재단, 「2026 평창군 관광발전 특강」 개최 / 강원타임즈
     https://www.kwtimes.co.kr/news/view.php?no=46916
 
-### 목포시의회 연구단체 ‘목포맑음’, 파크골프 스포츠관광 활성화 방안 모색
-- 매체 2곳 · 뉴스21 통신 · 목포타임즈  ← 여러 곳이 썼다
-  - 뉴스21 통신: 제공 : 목포시의회[뉴스21 통신=박민창 ] 목포시의회 의원연구단체 ‘목포맑음’(회장 박효상)이 14일 폰타나비치관광호텔에서 ‘100세 시대, 파크골프 목포시대를 열자! ’를 주제로 ‘목포 파크골프 스포츠관광 활성화 포럼’을 개최했다.
-    https://www.news21tongsin.co.kr/news/312926
-  - 목포타임즈: 파크골프와 관광·소상공인 상권을 연계한 지역경제 활성화 방안 모색 목포시의회 의원연구단체 ‘목포맑음, 회장 박효상’은 14일 폰타나비치관광호텔에서 ‘100세 시대, 파크골프 목포시대를 열자! ’라는 주제로 ‘목포 파크골프 스포츠관광 활성화 포럼’을 개최했다.
-    https://mokpotimes.com/news/articleView.html?idxno=179406
+### 정연욱 의원, 부산 의료관광 정책토론회 개최…체류형 모델 모색
+- 매체 3곳 · ㅍㅍㅅㅅ PPSS · 뉴스1 · 부산경남대표방송 KNN 뉴스  ← 여러 곳이 썼다
+  - ㅍㅍㅅㅅ PPSS: (PPSS 주서진 인턴기자) 국민의힘 정연욱 의원(부산 수영구)이 부산의 해양·휴양 인프라를 활용한 체류형 의료관광 활성화 방안을 모색한다. 정 의원은 오는 12일
+    https://www.ppss.kr/news/articleView.html?idxno=326142
+  - 부산경남대표방송 KNN 뉴스: 부산의 바다와 휴양 인프라를 활용한 체류형 의료관광 활성화 방안을 모색하는 정책토론회가 지난 12일 열렸습니다.
+    https://news.knn.co.kr/news/article/195727
+  - 뉴스1: 
+    https://www.news1.kr/local/busan-gyeongnam/6384765
 
 ## 여행업계
 
@@ -564,6 +576,11 @@
   - 조선일보: 방탄소년단이 2026년 폴스타 연말 결산 월드와이드 톱 투어링 아티스트 부문 1위에 올랐습니다. 한국 가수 최초의 기록으로, 62회 공연을 통해 약 1조 237억 원의 매출을 기록하며 브루노 마스 등 세계적인 팝스타들을 제치고 글로벌 공연 시장에서의 독보적인 위상을 입증했습니다.
     https://www.chosun.com/entertainments/music/2026/12/12/GQZTSZTBMY2DANZXMJRDCMLGMI/
 
+### 🔥 화제(매체 17곳) [startrip] 티켓 매출 1조원 넘긴 BTS…日 관객 77만명 전망
+- 매체 1곳 · 디지털데일리
+  - 디지털데일리: 그룹 방탄소년단. [사진=빅히트뮤직][디지털데일리 채성오기자] 글로벌 공연 시장에서 조 단위 티켓 매출을 올린 그룹 방탄소년단(BTS)이 일본에서 월드투어의 마지막 무대를 꾸민다.
+    https://www.ddaily.co.kr/page/view/2026121417052300117
+
 ### 🔥 화제(매체 12곳) [movie] 정호연 주연 '풀 문', 선댄스 영화제 경쟁 부문 초청…칸 이어 세계 무대 행보
 - 매체 4곳 · JTBC 뉴스 · YTN · 뉴스인사이드 · 한국사회복지저널  ← 여러 곳이 썼다
   - 한국사회복지저널: 배우 정호연이 주연을 맡은 미국 독립영화 '풀 문'(Full Moon)이 내년 1월 열리는 제43회 선댄스 영화제 미국 극영화 경쟁 부문(U.S. Dramatic Competition)에 공식 초청됐다.
@@ -581,6 +598,17 @@
     https://www.news1.kr/local/jeonbuk/6385790
   - 전북의소리: 전주국제영화제(공동 집행위원장 민성욱·정준호)가 제작·투자한 마르타 포피보다(Marta POPIVODA) 감독의 〈개인과 군중의, 몸 Body in Plural〉이 미국 최대 독립영화제인 '2027 선댄스영화제(2027 Sundance Film Festival)'에 공식 초청됐다.
     https://www.jbsori.com/news/articleView.html?idxno=18362
+
+### 🔥 화제(매체 9곳) [startrip] '범죄도시5' 내년 개봉, 새 빌런 김재영
+- 매체 5곳 · SBS연예뉴스 · iMBC 연예 · 스타뉴스 · 톱스타뉴스 · 프레임리스  ← 여러 곳이 썼다
+  - 톱스타뉴스: 마동석 주연의 영화 '범죄도시5'가 2027년 개봉을 목표로 제작된다. 광수대 팀장으로 승진한 마석도와 새로운 빌런 이강태(김재영)의 대결이 예고된 가운데, 장첸부터 백창기까지 역대 악역과 전작 1~4편의 줄거리를 정리했다.
+    https://www.topstarnews.net/news/articleView.html?idxno=16300333
+  - SBS연예뉴스: '범죄도시'의 다섯 번째 이야기 '범죄도시5'가 2027년 개봉을 확정하고 시리즈 후반전의 시작을 알리는 런칭 예고편 2종을 공개했다. '범죄도시5'는 광수대 팀장으로 승진한 괴물형사 '마석도'(마동석)가 8년간 품어온 복수를 시작한 빌런 '이강태'(김재영)로부터 위기에 처한 타깃들을 
+    https://ent.sbs.co.kr/news/article.do?article_id=E10010325893
+  - iMBC 연예: 한국 영화 시리즈 사상 최초로 세 편 연속 천만 관객 기록을 세운 '범죄도시' 시리즈가 3년 만에 다섯 번째 이야기로 돌아온다. 배급사 에이비오엔터테인먼트는 14일 영화 '범죄도시5'(감독 허명행, 제작 빅펀치픽쳐스·홍필름·비에이엔터테인먼트)의 2027년 개봉을 확정하고, 시리즈 후반전
+    https://enews.imbc.com/News/RetrieveNewsInfo/528040
+  - 프레임리스: 영화 '범죄도시5'(감독 허명행)가 오는 2027년 개봉을 확정하고 런칭 예고편을 공개했다. 배급사 에이비오엔터테인먼트는 14일 시리즈의 다섯 번째 작품인 '범죄도
+    https://www.frame-less.co.kr/news/articleView.html?idxno=6521
 
 ### 🔥 화제(매체 9곳) [movie] '어벤져스: 둠스데이', 개봉 이틀 전 사전 예매량 126만 장 돌파…'인피니티 워' 넘어 역대 2위
 - 매체 2곳 · 스포츠한국 · 파이낸셜포스트  ← 여러 곳이 썼다
@@ -603,22 +631,8 @@
   - 조선일보: 1427만 관객을 기록한 영화 국제시장의 속편인 국제시장2가 2027년 설 개봉을 앞두고 있다. 윤제균 감독이 연출을 맡고 이성민, 강하늘 등이 출연하며, 1980년대부터 2000년대를 배경으로 아버지와 아들의 갈등을 그린다.
     https://www.chosun.com/entertainments/movie/2026/12/14/GI2GKODDGQ2GINLFMNSTEMZRMI/
 
-### 🔥 화제(매체 4곳) [startrip] '범죄도시5' 내년 개봉, 새 빌런 김재영
-- 매체 3곳 · SBS연예뉴스 · iMBC 연예 · 톱스타뉴스  ← 여러 곳이 썼다
-  - 톱스타뉴스: 마동석 주연의 영화 '범죄도시5'가 2027년 개봉을 목표로 제작된다. 광수대 팀장으로 승진한 마석도와 새로운 빌런 이강태(김재영)의 대결이 예고된 가운데, 장첸부터 백창기까지 역대 악역과 전작 1~4편의 줄거리를 정리했다.
-    https://www.topstarnews.net/news/articleView.html?idxno=16300333
-  - SBS연예뉴스: '범죄도시'의 다섯 번째 이야기 '범죄도시5'가 2027년 개봉을 확정하고 시리즈 후반전의 시작을 알리는 런칭 예고편 2종을 공개했다. '범죄도시5'는 광수대 팀장으로 승진한 괴물형사 '마석도'(마동석)가 8년간 품어온 복수를 시작한 빌런 '이강태'(김재영)로부터 위기에 처한 타깃들을 
-    https://ent.sbs.co.kr/news/article.do?article_id=E10010325893
-  - iMBC 연예: 한국 영화 시리즈 사상 최초로 세 편 연속 천만 관객 기록을 세운 '범죄도시' 시리즈가 3년 만에 다섯 번째 이야기로 돌아온다. 배급사 에이비오엔터테인먼트는 14일 영화 '범죄도시5'(감독 허명행, 제작 빅펀치픽쳐스·홍필름·비에이엔터테인먼트)의 2027년 개봉을 확정하고, 시리즈 후반전
-    https://enews.imbc.com/News/RetrieveNewsInfo/528040
-
-### 🔥 화제(매체 3곳) [movie] '크로스2' 공식 티저 예고편 공개... 크리스마스 개봉 확정
-- 매체 1곳 · 금강일보
-  - 금강일보: 넷플릭스 오리지널 영화 '크로스2'의 티저 예고편이 공개됐다. 지난 10일 넷플릭스 코리아는 공식 유튜브 채널을 통해 오리지널 영화 '크로스2'의 티저 예고편을 공개했다.
-    http://www.ggilbo.com/news/articleView.html?idxno=1198665
-
 ---
-거리 115건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 117건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -628,79 +642,64 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## [12월 15일 예고] 공명×한효주×유재석×유연석, 네 사람의 케미가 돋보이는 미션 정복기⭐
-- 채널 SBS Entertainment · 조회수 267,482회 · 6일 전
+- 채널 SBS Entertainment · 조회수 267,538회 · 6일 전
 - `@youtube M6Zz5WpiD54` · https://www.youtube.com/watch?v=M6Zz5WpiD54
-  예 능 | 틈만 나면, 70회 본방송 | 12월 15일 화요일 밤 9시 #틈만나면 #공명 #한효주 Copyright ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지
 
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 233,450회 · 1일 전
+- 채널 KBS Drama · 조회수 234,157회 · 1일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
-  현범(양대혁)은 울면서 규림(안희연)에게 그동안 말하지 못했던 솔직한 속마음을 털어놓고, 예상치 못한 그의 진심에 규림은 복잡한 마음에 휩싸인다. 한편, 무진(하석진)을 찾아온 현범은 뜻밖의 부탁을 하고, 마주 앉은 두 사람 사이에는 묘한 신경전이 흐르는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : http
+
+## oftheblue "out of the blue" Trailer : How to Bring Happiness (FULL ver.)
+- 채널 oftheblue 및 JYP Entertainment · 조회수 230,729회 · 3일 전
+- `@youtube jET_a8vA_d0` · https://www.youtube.com/watch?v=jET_a8vA_d0
 
 ## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
 - 채널 KBS Drama · 조회수 227,751회 · 2일 전
 - `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
-  한결(윤하빈)과의 재회에 감격한 것도 잠시, 한결은 규림(안희연)에게 선을 그으며 한 발짝 더 멀어진다. 석연치 않은 한결의 말과 행동이 마음에 걸린 무진(하석진)은 그 이유를 알아보기 위해 한결을 찾아가고... 한편, 흥식(배정남)과 윤진(미람)의 관계가 자꾸만 신경 쓰이는 규영(박유나)은 자신도 알 수 없는 마음에 혼란스러워지는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wav
 
 ## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 204,056회 · 3일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 205,324회 · 3일 전
 - `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
-  티네이저 TNAGR 'Ballin'’｜On the Spot｜온더스팟 #티네이저#TNAGR#Ballin#온더스팟#OntheSpot #New1theKOriginal#1theK#원더케이#원더케이오리지널 K-POP Wonderland, 1theK K-POP의 모든 즐거움이 여기에, 다양한 원더케이 오리지널 컨텐츠를 만나보세요! K-POP Wonderland, 1theK All the joys of K-pop here! 1theK has a wide variety of Original Content ▶1theK YouTube https://www.youtube.com/1theK ▶1theK Originals YouTube https://www.youtube.com/1theKOriginals ▶1theK Live YouTube https://www.youtube.com/@1theKLive ▶1theK Instagram https://www.instagram.com/1thek/ ▶1theK Li
 
 ## MJ (ASTRO) - A Whale in Grey｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 198,542회 · 7일 전
+- 채널 1theK Live - 원더케이 라이브 · 조회수 198,585회 · 7일 전
 - `@youtube T1OtZkK-wfg` · https://www.youtube.com/watch?v=T1OtZkK-wfg
-  MJ (엠제이) - 아스팔트 위의 고래｜야외녹음실｜Beyond the Studio｜LIVE #MJ#엠제이#아스팔트위의고래#AWhaleinGrey#야외녹음실#BeyondtheStudio#New1theKOriginal#1theK#1theK_Live#원더케이#원더케이오리지널#원더케이라이브 K-POP의 모든 즐거움이 여기에, 1theK(원더케이)의 라이브 콘텐츠를 만나보세요! K-POP Wonderland, 1theK All the joys of K-pop here! 1theK has a wide variety of Original Live Content ▶1theK YouTube https://www.youtube.com/1theK ▶1theK Originals YouTube https://www.youtube.com/1theKOriginals ▶1theK Live YouTube https://www.youtube.com/@1theKLive ▶1theK Instagram https://w
 
 ## [10화 예고] 결국 네가 그렇게 탐내던 왕좌에 앉았구나 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 175,580회 · 2일 전
+- 채널 KBS Drama · 조회수 175,617회 · 2일 전
 - `@youtube b4gbcRD2pDA` · https://www.youtube.com/watch?v=b4gbcRD2pDA
-  법민은 계략으로 비담의 반란군을 흔들지만 접전을 막을 순 없다. 둘로 갈라진 신라군이 서로를 향해 칼을 겨누기 직전, 밤하늘 위로 유성이 떠오르는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [문무] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/munmu/ ＃이현욱 ＃장혁 ＃문무 600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마 문무, Sword & Silence 이현욱, 장혁, 김강우, 박성웅, 정웅인 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
 ## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
 - 채널 KBS Drama · 조회수 128,494회 · 3일 전
 - `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
-  [78화 예고] 당연히 받아야 할 벌을 받은 거야 Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [욕망의 덫] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/yokmang/pc/index.html ＃장서희 ＃전혜원 ＃욕망의덫 살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극 욕망의 덫, A Trap Called Desire 장서희, 전혜원, 설정환, 주새벽, 윤해영, 유태웅 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
 ## [가족관계증명서 100회 예고] ＂감옥 가는 거야?＂, MBC 261214 방송
-- 채널 MBCdrama · 조회수 108,895회 · 3일 전
+- 채널 MBCdrama · 조회수 109,027회 · 3일 전
 - `@youtube Nu43mGlvRbI` · https://www.youtube.com/watch?v=Nu43mGlvRbI
-  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
 
 ## [77화 예고] 이번엔 정말 믿어도 되는거죠? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 102,458회 · 4일 전
+- 채널 KBS Drama · 조회수 102,454회 · 4일 전
 - `@youtube n3PqvRDKgtA` · https://www.youtube.com/watch?v=n3PqvRDKgtA
-  미란이 전무에 올라 이사진을 등에 업고 세를 넓히는 사이, 은설은 미란의 뒤를 본격적으로 캐기 시작한다. 한편, 석진이 끝내 마음을 굳히자, 소연은 홀로 영훈을 찾아가는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [욕망의 덫] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/yokmang/pc/index.html ＃장서희 ＃전혜원 ＃욕망의덫 살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극 욕망의 덫, A Trap Called Desire 장서희, 전혜원, 설정환, 주새벽, 윤해영, 유태웅 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.fa
-
-## [4화 예고] 1995년, 살인사건 범인으로 몰린 안재홍과 진실을 쫓기 시작한 김혜수x이제훈💥 #두번째시그널
-- 채널 tvN DRAMA · 조회수 98,481회 · 6일 전
-- `@youtube zKdQcdRLiFY` · https://www.youtube.com/watch?v=zKdQcdRLiFY
-  티빙에서 스트리밍 : https://tving.onelink.me/xHqC/ii9qteps "무전은 다시 시작될 거예요" 시그널, 그 두 번째 이야기 tvN 〈두번째 시그널〉 [월화] 밤 10시 방송 #tvN #두번째시그널 #SignalPart2 #즐거움엔20tvN #스트리밍은TVING #티빙에서스트리밍
 
 ## [11화 예고] 당의 창과 신라의 방패가 만난다면... [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 85,736회 · 1일 전
+- 채널 KBS Drama · 조회수 85,886회 · 1일 전
 - `@youtube bKR2ApI4GnU` · https://www.youtube.com/watch?v=bKR2ApI4GnU
-  [11화 예고] 당의 창과 신라의 방패가 만난다면... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [문무] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/munmu/ ＃이현욱 ＃장혁 ＃문무 600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마 문무, Sword & Silence 이현욱, 장혁, 김강우, 박성웅, 정웅인 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
 ## 신의 구슬 4회 예고편 - 반란을 일으키자는 겁니까?
 - 채널 JTBC Drama · 조회수 74,296회 · 2일 전
 - `@youtube lvH_pgLAaPM` · https://www.youtube.com/watch?v=lvH_pgLAaPM
-  신의 구슬 4회 예고편 - 반란을 일으키자는 겁니까? 추격을 간신히 따돌린 호송대는 원주성에서 왕무(윤균상)를 만나 도움을 청하고자 한다. 그러나 호송대원 중 한 명의 치명적인 실수로 인해 모든 것이 틀어지게 되고, 전력의 이탈과 함께 사기가 크게 꺾이게 된다. 이를 놓고 백결(안보현)과 최구(이성민)는 의견 대립을 하며 거세게 충돌하게 된다. 한편, 조정에서는 항복의 목소리가 커지면서 혼란의 소용돌이에 휩쓸리게 되고, 왕희(수현)는 백차승(정진영)을 찾아가 놀라운 제안을 하는데... JTBC 토일드라마 〈신의 구슬〉 12월 13일(일) 밤 10시 30분 방송 #신의구슬 #JTBC토일드라마 #안보현 #이성민 #수현 #하윤경 #윤균상
 
 ## [가족관계증명서 96회 예고] ＂네가 그랬니?＂, MBC 261208 방송
-- 채널 MBCdrama · 조회수 68,495회 · 7일 전
+- 채널 MBCdrama · 조회수 68,488회 · 7일 전
 - `@youtube 6x5Cnrol6uw` · https://www.youtube.com/watch?v=6x5Cnrol6uw
-  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
 
 ## [가족관계증명서 99회 예고] ＂죽었나 봐...＂, MBC 261211 방송
-- 채널 MBCdrama · 조회수 64,461회 · 4일 전
+- 채널 MBCdrama · 조회수 64,456회 · 4일 전
 - `@youtube 18L0J8lfvOk` · https://www.youtube.com/watch?v=18L0J8lfvOk
-  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
 
-## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
-- 채널 JTBC Drama · 조회수 58,651회 · 1일 전
-- `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
-  신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다 JTBC 토일드라마 〈신의 구슬〉 12월 19일(토) 밤 10시 40분 방송 #신의구슬 #JTBC토일드라마 #안보현 #이성민 #수현 #하윤경 #윤균상
+## [79화 예고] 내 인생에 진짜는 아무것도 없어  [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 61,949회 · 0일 전
+- `@youtube 1RyUX46D1r4` · https://www.youtube.com/watch?v=1RyUX46D1r4
 
 
 
@@ -724,7 +723,6 @@
 ## KBS2 일일드라마 욕망의 덫 · 79회 — 12/15 19:50 방송
 - 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/yokmang
 - 보도자료 제목: [일일드라마 욕망의 덫] 12월 15일 예고편 / 19:50 방송
-- 유튜브 예고(공식 KBS Drama): `@youtube 1RyUX46D1r4` — [79화 예고] 내 인생에 진짜는 아무것도 없어  [욕망의 덫] | KBS 방송
 - 사진(자유 이용, 출연자 설정환): `![설정환 · 사진 NewsInStar · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/%EC%84%A4%EC%A0%95%ED%99%98_%EB%B0%B0%EC%9A%B0.jpg)`
 
 79회 해라는 석진과 소연 앞에서 부쩍 달라진 태도를 보이고, 은설은 미란의 독주를 막기 위해 은밀히 움직인다. 이에 맞서 미란도 숨겨 둔 카드를 꺼내 드는데...
@@ -732,7 +730,6 @@
 ## SBS 틈만나면, — 12/15 21:00 방송
 - 출처: SBS 보도자료(예능) · https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9517
 - 보도자료 제목: [SBS 틈만나면,] 공명, 유연석-한효주 재회에 연하남 질투! "오늘은 저랑 로맨스"
-- 유튜브 예고(공식 SBS Entertainment): `@youtube M6Zz5WpiD54` — [12월 15일 예고] 공명×한효주×유재석×유연석, 네 사람의 케미가 돋보이는 미션 정복기⭐
 
 유재석X유연석 SBS <틈만나면,>
 SBS ‘틈만나면,’ “오늘은 저랑 로맨스”
@@ -799,6 +796,60 @@ EBS <다큐프라임 – 한지> 통해
 [261214]_다큐프라임_한지_스틸컷.zip이전글
 EBS 결선을 향한 세 팀의 선택! 필살 강점으로 채운 본선 무대다음글
 EBSi, 겨울방학 대비 학년별 맞춤 학습 프로그램 ‘윈터스쿨’ 운영
+목록
+
+## EBS 위대한 수업, 그레이트 마인즈 — 12/16 방송
+- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005725766
+- 보도자료 제목: [위대한 수업, 그레이트 마인즈] 케네스 로고프 ‘달러 패권의 미래’ (12월 16일 ~ 12월 22일 평일 밤 11시 45분
+- 사진(자유 이용, 출연자 미래): `![미래 · 사진 NINE STARS · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/5/51/190604_CherryBullet_%EB%AF%B8%EB%9E%98_%281%29.jpg)`
+
+EBS <위대한 수업, 그레이트 마인즈>
+케네스 로고프 ‘달러 패권의 미래’
+- 세계 금융질서를 연구해 온 세계적인 경제학자, 케네스 로고프
+- 그가 전하는 달러 패권의 역사와 현 주소, 그리고 미래
+- 세계 경제를 움직이는 힘, 왜 위기 때마다 달러는 더 강해지는가? 그리고 달러의 시대는 언제까지 갈 것인가?
+*방송일시 : 2026년 12월 16일 ~ 12월 22일 평일 밤 11시 45분, EBS1
+EBS는 <위대한 수업, 그레이트 마인즈> ‘케네스 로고프의 ‘달러 패권의 미래’‘(5강)를 2026년 12월 16일부터 12월 22일까지 평일 밤 11시 45분에 EBS 1TV에서 방송한다.
+“달러는 그 자체의 강점도 있었지만
+운도 따랐던 것 같습니다”
+전쟁이 일어나고 금융위기가 닥치면 세계의 돈은 어디로 향할까. 국제 무역의 대부분이 달러로 거래되고, 각국 중앙은행은 달러를 외환보유고로 쌓아둔다. 세계 경제를 움직이는 이 막강한 통화는 어떻게 기축통화의 자리를 차지하게 되었으며, 앞으로도 그 지위를 유지할 수 있을까. 이러한 질문에 가장 깊이 있는 통찰을 제시해 온 학자가 있다. 세계적인 경제학자 케네스 로고프다.
+케네스 로고프는 하버드대학교 경제학과 교수이자 국제통화기금(IMF) 수석이코노미스트를 지낸 국제금융 분야의 최고 권위자다. 그는 금융위기와 국가부채, 국제통화체제를 연구하며 세계 경제의 흐름을 예측해 왔고, 『이번엔 다르다(This Time Is Different)』와 『달러는 왜 강한가(Our Dollar, Your Problem)』 등을 통해 달러 패권의 구조와 한계를 날카롭게 분석해 왔다.
+EBS <위대한 수업, 그레이트 마인즈>를 찾은 케네스 로고프는 달러 패권의 탄생부터 현재, 그리고 미래까지 세계 통화질서의 흐름을 경제학의 시선으로 풀어낸다. 그는 브레턴우즈 체제 이후 달러가 세계의 중심 통화가 된 배경과, 전쟁과 금융위기 속에서도 달러가 오히려 더 강해지는 이유를 설명한다. 또한 미국의 막대한 국가부채와 재정적자, 달러의 무기화, 중국 위안화와 유로화, 디지털 화폐의 부상 등 달러를 둘러싼 새로운 변수들을 분석하며, 세계 경제가 어떤 방향으로 재편될지를 전망한다.
+EBS <위대한 수업, 그레이트 마인즈> ‘케네스 로고프의 ‘달러 패권의 미래’‘(5강)는 2026년 12월 16일부터 12월 22일까지 평일 밤 11시 45분에 EBS 1TV에서 방송되며, EBS 홈페이지에서 다시 볼 수 있다.
+*관련 사진은 EBS 기관 홈페이지(about.ebs.co.kr)-사이버홍보실-하이라이트, 해당 방송 날짜에 있습니다.
+끝. (붙임. 케네스 로고프의 ‘달러 패권의 미래’ 커리큘럼)
+/kor/images/respond/sub/icon_file.jpg -->
+첨부파일
+[261215]_위대한_수업,_그레이트_마인즈_-_케네스_로고프_‘달러_패권의_미래’_(12월_16일_~_12월_22일_평일_밤_11시_45분,_EBS1).hwp
+[261215]_위대한_수업,_그레이트_마인즈_(케네스_로고프)_(1).png
+[261215]_위대한_수업,_그레이트_마인즈_(케네스_로고프)_(2).png이전글
+이전 게시글이 없습니다.다음글
+[정경의 클래식 클래식] 잘츠부르크의 상징적인 무대에서 바그너의 주역으로! 베이스바리톤 안민수 출연 (12월 16일 오전 10시
+목록
+
+## EBS 정경의 클래식클래식 — 12/16 방송
+- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005725527
+- 보도자료 제목: [정경의 클래식 클래식] 잘츠부르크의 상징적인 무대에서 바그너의 주역으로! 베이스바리톤 안민수 출연 (12월 16일 오전 10시
+
+잘츠부르크의 상징적인 무대에서 바그너의 주역으로
+EBS FM <정경의 클래식 클래식> 수요 초대석, 베이스바리톤 안민수 출연
+-오랜 꿈이었던 바그너 오페라의 주역을 맡기까지, 무대 뒤에 숨은 도전과 노력
+-빈에서 시작된 음악 인생, 프라하와 스웨덴으로 이어지는 유럽 오페라 무대
+-아내이자 음악적 동반자인 피아니스트 신미정과 함께하는 특별한 라이브 무대
+*방송일시 : 2026년 12월 16일 (수) 오전 10시, EBS FM(수도권 기준 104.5MHz)
+잘츠부르크의 상징적인 공연장, 펠젠라이트슐레에서 바그너 오페라의 타이틀 롤을 맡아 성공적인 데뷔를 장식한 베이스바리톤 안민수가 12월 16일(수) 오전 10시에 EBS FM <정경의 클래식 클래식> ‘수요 초대석’을 찾는다. 오스트리아 빈을 중심으로 유럽 오페라 무대에서 활동하며 자신만의 음악 세계를 넓혀온 그는 2025년 10월, 잘츠부르크 란데스테아터가 제작한 바그너 오페라 <방황하는 네덜란드인>에서 주역인 ‘네덜란드인’ 역을 맡아 세계적인 무대에 올랐다. 이어 2026년 1월에는 프라하 국립 오페라 극장에서 레온카발로의 <팔리아치> 중 ‘토니오’ 역과 마스카니의 <카발레리아 루스티카나> 중 ‘알피오’ 역으로 출연하며 베리스모 오페라의 강렬한 인물들을 소화했다.
+안민수는 2009년 빈 시립음대 성악과에 입학해 메조소프라노 가브리엘레 시마를 사사했으며, 학사와 오페라 석사 과정을 모두 최우수 성적으로 졸업했다. 모차르트의 <코지 판 투테>, <피가로의 결혼>, <돈 조반니>를 비롯해 스트라빈스키의 <난봉꾼의 행각> 등 다양한 오페라 작품에 출연했고, 빈 필하모닉 오케스트라 서머 아카데미 오페라 프로젝트의 유일한 한국인 주역으로 선발되기도 했다. 또한 빈 국립음대에서 아시아인 최초로 성악 강사를 역임했으며, 빈 피델리오 콩쿠르 우승, 오사카 국제 음악 콩쿠르 1위 등 국제 성악 콩쿠르에서도 두각을 나타냈다.
+이번 방송에서는 바그너 오페라 <방황하는 네덜란드인>의 주역을 맡기까지의 과정과 작품을 준비하며 마주한 도전들을 이야기한다. 성악을 시작할 때부터 바그너를 꿈꿨다는 그는 바그너 음악에 처음 매료된 순간과 오랜 저주 속에서 진정한 사랑과 구원을 갈망하는 ‘네덜란드인’이라는 인물을 연기하며 느꼈던 점도 들려줄 예정이다. 아울러 2027년 스웨덴 노를란스오페란에서 푸치니의 <라 보엠> 중 ‘콜리네’ 역으로, 체코 필젠의 J. K. 틸 극장에서 헨델의 오라토리오 <사울>의 타이틀 롤로 데뷔를 앞둔 근황과 새로운 도전에 대해서도 이야기한다.
+이번 방송에는 안민수의 아내이자 음악적 동반자인 피아니스트 신미정도 함께한다. 두 사람은 오스트리아 유학 시절부터 음악과 삶을 함께해 온 부부로, 결혼을 결심하게 된 유쾌한 일화부터 함께 유학하며 음악가로 성장해 온 시간까지 진솔한 이야기를 나눈다. 서로의 음악을 가장 가까이에서 이해하는 동반자로서 무대에 함께 서는 일과 오페라, 독일 가곡을 연주할 때 피아니스트와 호흡을 맞추는 방식의 차이도 들어본다.
+이날 스튜디오에서는 슈베르트의 가곡 ‘음악에게’, ‘타르타로스의 무리’와 멕시코 작곡가 콘수엘로 벨라스케스의 ‘베사메 무초’를 라이브로 들려준다. 음악에 대한 깊은 사랑을 노래하는 슈베르트의 서정적인 가곡부터 극적인 긴장감이 돋보이는 작품, 사랑의 열정을 담은 친숙한 노래까지 안민수의 폭넓은 표현력과 신미정의 피아노 연주가 어우러지는 무대를 만날 수 있다.
+바리톤 정경이 DJ를 맡고 있는 EBS FM <정경의 클래식 클래식>은 매일 오전 10시부터 12시까지, EBS FM(수도권 기준 104.5MHz), EBS 인터넷 라디오 ‘반디’, 스마트폰 애플리케이션 ‘반디’를 통해 들을 수 있다.
+끝. (관련 사진 별첨)
+/kor/images/respond/sub/icon_file.jpg -->
+첨부파일
+[261215] 정경의 클래식 클래식 - 베이스바리톤 안민수 출연 (12월 16일 오전 10시, EBS FM).hwp
+[261215] 정경의 클래식 클래식 - 베이스바리톤 안민수 출연.jpg이전글
+[위대한 수업, 그레이트 마인즈] 케네스 로고프 ‘달러 패권의 미래’ (12월 16일 ~ 12월 22일 평일 밤 11시 45분다음글
+[백세부자] 발명가 남편 대신 평생 가장이 된 아내의 은퇴 작전 (12월 17일 저녁 7시 45분 EBS1)
 목록
 
 ## EBS 지식채널e — 12/16 방송

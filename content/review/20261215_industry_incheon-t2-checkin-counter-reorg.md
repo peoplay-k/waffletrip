@@ -7,16 +7,18 @@ kind: 해설
 title: 인천공항, 통합 대한항공 출범 맞춰 17일부터 T2 체크인 카운터 개편
 source_name: ''
 source_url: ''
-summary: 인천국제공항공사가 17일부터 제2여객터미널 체크인 카운터를 바꾼다. 통합 대한항공 출범에 맞춘 개편이다. 미주·중국은 D·F, 일본·유럽은 G~J 카운터다.
+summary: 인천국제공항공사가 17일부터 제2여객터미널 체크인 카운터를 바꾼다. 통합 대한항공 출범에 맞춘 개편이다. 미주·중국은 D·F, 일본·유럽은
+  G~J 카운터다.
 sources:
 - https://www.yna.co.kr/view/AKR20261214039500065
 - https://www.fnnews.com/news/202612140907028694
 - https://news.kbs.co.kr/news/view.do?ncd=8737781
 - https://www.sisajournal.com/news/articleView.html?idxno=397421
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73022
-status: approved
+status: published
+published_id: c-92bdaeb483f27a9e9214cfddd39bcdd930141055
+published_on: '2026-12-15'
 ---
-
 인천국제공항 제2여객터미널(T2)의 대한항공 체크인 카운터가 17일부터 바뀐다.
 대한항공과 아시아나항공이 한 회사로 출범하는 날에 맞춘 개편이다.
 

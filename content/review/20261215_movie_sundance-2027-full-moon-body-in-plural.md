@@ -8,7 +8,8 @@ kind: 해설
 title: 정호연 주연 '풀 문', 2027 선댄스영화제 경쟁 부문 초청…전주영화제 투자작도 진출
 source_name: ''
 source_url: ''
-summary: 정호연 주연의 미국 독립영화 '풀 문'이 선댄스영화제 경쟁 부문에 초청됐다. 내년 1월 열리는 제43회 영화제다. 전주국제영화제 투자작 '개인과 군중의, 몸'도 초청됐다.
+summary: 정호연 주연의 미국 독립영화 '풀 문'이 선댄스영화제 경쟁 부문에 초청됐다. 내년 1월 열리는 제43회 영화제다. 전주국제영화제 투자작
+  '개인과 군중의, 몸'도 초청됐다.
 sources:
 - https://m.ytn.co.kr/news_view.amp.php?param=0117_202612141050169306
 - http://www.ksw-news.com/news/articleView.html?idxno=3076018
@@ -18,9 +19,10 @@ sources:
 - https://www.domin.co.kr/news/articleView.html?idxno=1578752
 - https://www.jbsori.com/news/articleView.html?idxno=18362
 - https://www.marieclairekorea.com/culture/film/2026/12/sundancefilmfestival/
-status: approved
+status: published
+published_id: c-26ef0a3c2be141473e06278ac19f82070064f1af
+published_on: '2026-12-15'
 ---
-
 내년 1월 열리는 2027 선댄스영화제에 한국과 닿은 영화 두 편이 초청됐다.
 배우 정호연의 주연작, 그리고 전주국제영화제가 제작·투자한 작품이다.
 

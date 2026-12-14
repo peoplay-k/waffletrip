@@ -7,7 +7,8 @@ kind: 해설
 title: 유엔관광기구 아태·남아시아 지역위원회 16~17일 강릉 개최…국내 공식 회의 15년 만
 source_name: ''
 source_url: ''
-summary: 유엔관광기구 공식 회의가 16~17일 강릉에서 열린다. 국내 개최는 2011년 경주 총회 이후 15년 만이다. '아태지역 관광정책 포럼'도 함께 열린다.
+summary: 유엔관광기구 공식 회의가 16~17일 강릉에서 열린다. 국내 개최는 2011년 경주 총회 이후 15년 만이다. '아태지역 관광정책
+  포럼'도 함께 열린다.
 sources:
 - https://www.fnnews.com/news/202612140432457959
 - https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793510&pWise=sub&pWiseSub=C1
@@ -19,9 +20,10 @@ sources:
 - https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436671
 - https://www.kmib.co.kr/article/20261213500134
 - https://www.kbmaeil.com/article/20261213500088
-status: approved
+status: published
+published_id: c-5adbf77c7484d90854789d6d725cfdd2ec68555c
+published_on: '2026-12-15'
 ---
-
 아시아·태평양과 남아시아 각국의 관광정책 책임자들이 강원 강릉에 모인다.
 유엔관광기구(UN Tourism) 공식 회의가 국내에서 열리는 것은 15년 만이다.
 

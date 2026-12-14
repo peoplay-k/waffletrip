@@ -8,13 +8,15 @@ kind: 보도자료
 title: SBS '틈만나면,' 70회, 10년 만에 재회한 유연석·한효주…두 번째 출연 공명의 질투
 source_name: ''
 source_url: ''
-summary: SBS '틈만나면,'이 15일 밤 9시 70회를 방송한다. 한효주와 공명이 '틈친구'로 북촌을 찾는다. 유연석과 한효주는 10년 만에 다시 만난다.
+summary: SBS '틈만나면,'이 15일 밤 9시 70회를 방송한다. 한효주와 공명이 '틈친구'로 북촌을 찾는다. 유연석과 한효주는 10년 만에
+  다시 만난다.
 sources:
 - https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9517
 - https://www.youtube.com/watch?v=M6Zz5WpiD54
-status: approved
+status: published
+published_id: c-93401f498dfc5e6806470244f318a9917db1bc92
+published_on: '2026-12-15'
 ---
-
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 틈만나면, | 회차 · 70회
 > 방송 · 2026년 12월 15일(화) 밤 9시
