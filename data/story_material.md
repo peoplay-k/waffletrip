@@ -88,10 +88,10 @@
   - 베트남 교민잡지 ! 씬짜오 베트남: 하노이(Hà Nội)~호찌민(Hồ Chí Minh) 항공 노선이 2026년 세계에서 네 번째로 혼잡한 국내선으로 선정됐다. 영국 항공 데이터 분석 업체 OAG의 연간 순위에 따르면, 해당 노선의 연간 여객 수는 1,160만 명으로 전년 대비 5% 증가했다.
     https://chaovietnam.co.kr/197174/
 
-### 하노이가 문화, 스포츠, 관광 분야에서 지닌 잠재력, 장점 및 선도적 역할을 극대화합니다.
+### 호치민시 지하철 개통으로 집값이 상승: 어느 지역에서 가격이 올랐고, 어느 지역에 추가 상승 여력이 있을까?
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 12월 14일 오후, 하노이 인민위원회와 문화체육관광부는 2026년부터 2030년까지 문화, 스포츠, 관광 발전을 위한 협력 계획에 서명했습니다.
-    https://www.vietnam.vn/ko/phat-huy-tiem-nang-loi-the-va-vai-tro-dan-dat-cua-thu-do-ha-noi-trong-linh-vuc-van-hoa-the-thao-va-du-lich
+  - vietnam.vn: 호치민시 여러 지역에서 지하철 노선 건설이 집값 상승에 영향을 미치고 있습니다. 이미 1호선 개통으로 혜택을 보고 있는 지역뿐만 아니라, 향후 개통될 지하철 노선 주변 지역에서도 가격 상승에 대한 기대감이 커지고 있습니다.
+    https://www.vietnam.vn/ko/metro-keo-gia-nha-tphcm-khu-vuc-nao-da-tang-noi-nao-con-du-dia
 
 ## 제주
 
@@ -180,15 +180,17 @@
 
 ## 대만
 
+### 수원시, 대만·아제르바이잔 기업·여행사 초청…해외 기업회의·마이스 관광 유치 강화
+- 매체 2곳 · 서프라이즈뉴스 · 월드장애인사랑뉴스  ← 여러 곳이 썼다
+  - 월드장애인사랑뉴스: 수원특례시(시장 이재준)가 수원 국제회의복합지구를 중심으로 해외 기업회의와 포상관광(인센티브 관광) 유치에 나섰다. 수원시는 아제르바이잔 의료관광 여행사와 대만 스타트업 관계자를 잇달아 초청해 수원의 국제회의 시설과 관광자원을 소개하고 해외 기업 및 여행사와의 교류를 추진했다.
+    https://www.youcandonews.com/news/articleView.html?idxno=23038
+  - 서프라이즈뉴스: [서프라이즈뉴스] 수원특례시가 아제르바이잔 의료관광 여행사와 대만 스타트업 관계자를 잇달아 초청해 수원 국제회의복합지구를 중심으로 해외 기업회의와 포상관광 유치에 나섰다. 수원시는 11일 수원컨벤션센터에서 경기도경제과학진흥원, 스타트업 아일랜드 타이완과 함께 ‘2026 경기 대만 비즈니
+    http://www.surprisenews.kr/news/articleView.html?idxno=741073
+
 ### [연말특집] 묘한 섬 대만 ‘금문도’- ②
 - 매체 1곳 · 트래블데일리
   - 트래블데일리: ①‘군’이 만들고 ‘여행자’가 즐긴다② “자꾸 서성이게 돼”지키려는 자들의 ‘터전’에는 치열한 낭만이 존재한다. 치열은 생존이다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=72996
-
-### 수원시, 대만·아제르바이잔 기업·여행사 초청…해외 기업회의·마이스 관광 유치 강화
-- 매체 1곳 · 월드장애인사랑뉴스
-  - 월드장애인사랑뉴스: 수원특례시(시장 이재준)가 수원 국제회의복합지구를 중심으로 해외 기업회의와 포상관광(인센티브 관광) 유치에 나섰다. 수원시는 아제르바이잔 의료관광 여행사와 대만 스타트업 관계자를 잇달아 초청해 수원의 국제회의 시설과 관광자원을 소개하고 해외 기업 및 여행사와의 교류를 추진했다.
-    https://www.youcandonews.com/news/articleView.html?idxno=23038
 
 ### 가수 하루, 대만 신곡 녹음 위해 14일 출국...현지 진출 본격화
 - 매체 1곳 · ㅍㅍㅅㅅ PPSS
@@ -644,24 +646,23 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## [12월 15일 예고] 공명×한효주×유재석×유연석, 네 사람의 케미가 돋보이는 미션 정복기⭐
-- 채널 SBS Entertainment · 조회수 267,555회 · 6일 전
+- 채널 SBS Entertainment · 조회수 267,565회 · 6일 전
 - `@youtube M6Zz5WpiD54` · https://www.youtube.com/watch?v=M6Zz5WpiD54
 
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 234,182회 · 1일 전
+- 채널 KBS Drama · 조회수 234,267회 · 1일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
 
 ## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
 - 채널 KBS Drama · 조회수 227,751회 · 2일 전
 - `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
-  한결(윤하빈)과의 재회에 감격한 것도 잠시, 한결은 규림(안희연)에게 선을 그으며 한 발짝 더 멀어진다. 석연치 않은 한결의 말과 행동이 마음에 걸린 무진(하석진)은 그 이유를 알아보기 위해 한결을 찾아가고... 한편, 흥식(배정남)과 윤진(미람)의 관계가 자꾸만 신경 쓰이는 규영(박유나)은 자신도 알 수 없는 마음에 혼란스러워지는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wav
 
 ## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 205,485회 · 3일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 205,791회 · 3일 전
 - `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
 
 ## MJ (ASTRO) - A Whale in Grey｜Beyond the Studio｜LIVE
-- 채널 1theK Live - 원더케이 라이브 · 조회수 198,591회 · 7일 전
+- 채널 1theK Live - 원더케이 라이브 · 조회수 198,594회 · 7일 전
 - `@youtube T1OtZkK-wfg` · https://www.youtube.com/watch?v=T1OtZkK-wfg
 
 ## [10화 예고] 결국 네가 그렇게 탐내던 왕좌에 앉았구나 [문무] | KBS 방송
@@ -672,37 +673,37 @@
 - 채널 KBS Drama · 조회수 128,494회 · 3일 전
 - `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
 
-## Yeon Woo-shin, who taught vocals to BTS's Jungkook and Suga in the past 😎 [The Seasons - Sung Si-...
-- 채널 KBS Kpop · 조회수 120,221회 · 3일 전
-- `@youtube G9Ehnh2VMJk` · https://www.youtube.com/watch?v=G9Ehnh2VMJk
-
 ## [가족관계증명서 100회 예고] ＂감옥 가는 거야?＂, MBC 261214 방송
-- 채널 MBCdrama · 조회수 109,043회 · 3일 전
+- 채널 MBCdrama · 조회수 109,052회 · 3일 전
 - `@youtube Nu43mGlvRbI` · https://www.youtube.com/watch?v=Nu43mGlvRbI
 
+## [2026 MBC 방송연예대상 티저] 재롱 황후 미나미를 찾아 나선 장도연X전현무👑 미나미의 선택은 과연 누가 될 것인가?!, MBC 261229 방송
+- 채널 MBCentertainment · 조회수 103,170회 · 1일 전
+- `@youtube GGCegIXqHGY` · https://www.youtube.com/watch?v=GGCegIXqHGY
+
+## [77화 예고] 이번엔 정말 믿어도 되는거죠? [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 102,454회 · 4일 전
+- `@youtube n3PqvRDKgtA` · https://www.youtube.com/watch?v=n3PqvRDKgtA
+
 ## [11화 예고] 당의 창과 신라의 방패가 만난다면... [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 85,871회 · 1일 전
+- 채널 KBS Drama · 조회수 85,923회 · 1일 전
 - `@youtube bKR2ApI4GnU` · https://www.youtube.com/watch?v=bKR2ApI4GnU
 
 ## 신의 구슬 4회 예고편 - 반란을 일으키자는 겁니까?
-- 채널 JTBC Drama · 조회수 74,358회 · 2일 전
+- 채널 JTBC Drama · 조회수 74,296회 · 2일 전
 - `@youtube lvH_pgLAaPM` · https://www.youtube.com/watch?v=lvH_pgLAaPM
 
 ## [가족관계증명서 96회 예고] ＂네가 그랬니?＂, MBC 261208 방송
-- 채널 MBCdrama · 조회수 68,505회 · 7일 전
+- 채널 MBCdrama · 조회수 68,503회 · 7일 전
 - `@youtube 6x5Cnrol6uw` · https://www.youtube.com/watch?v=6x5Cnrol6uw
 
+## [가족관계증명서 99회 예고] ＂죽었나 봐...＂, MBC 261211 방송
+- 채널 MBCdrama · 조회수 64,456회 · 4일 전
+- `@youtube 18L0J8lfvOk` · https://www.youtube.com/watch?v=18L0J8lfvOk
+
 ## [79화 예고] 내 인생에 진짜는 아무것도 없어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 62,319회 · 0일 전
+- 채널 KBS Drama · 조회수 62,535회 · 0일 전
 - `@youtube 1RyUX46D1r4` · https://www.youtube.com/watch?v=1RyUX46D1r4
-
-## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
-- 채널 JTBC Drama · 조회수 59,010회 · 1일 전
-- `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
-
-## [가족관계증명서 97회 예고] ＂지니도 맛봐야죠＂, MBC 261209 방송
-- 채널 MBCdrama · 조회수 56,603회 · 6일 전
-- `@youtube 5nJxDoCXml4` · https://www.youtube.com/watch?v=5nJxDoCXml4
 
 
 

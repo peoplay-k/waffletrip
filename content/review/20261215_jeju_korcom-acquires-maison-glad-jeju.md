@@ -4,18 +4,20 @@ channel: travel
 region: jeju
 section: news
 kind: 해설
-title: "코람코자산운용, 파라다이스와 제주 '메종글래드 제주' 2200억 원에 인수"
+title: 코람코자산운용, 파라다이스와 제주 '메종글래드 제주' 2200억 원에 인수
 source_name: ''
 source_url: ''
-summary: 코람코자산운용이 제주 '메종글래드 제주'를 약 2200억 원에 인수한다. 파라다이스그룹이 공동 투자에 참여한다. 이번 인수는 코람코의 세 번째 호텔 투자다.
+summary: 코람코자산운용이 제주 '메종글래드 제주'를 약 2200억 원에 인수한다. 파라다이스그룹이 공동 투자에 참여한다. 이번 인수는 코람코의
+  세 번째 호텔 투자다.
 sources:
-  - https://www.newspim.com/news/view/20261214000170
-  - https://www.mk.co.kr/news/realestate/12233435
-  - https://www.mt.co.kr/stock/2026/12/14/2026121410365357920
-  - https://www.fnnews.com/news/202612140802544789
-status: approved
+- https://www.newspim.com/news/view/20261214000170
+- https://www.mk.co.kr/news/realestate/12233435
+- https://www.mt.co.kr/stock/2026/12/14/2026121410365357920
+- https://www.fnnews.com/news/202612140802544789
+status: published
+published_id: c-2dbe8c25c6c7043ae9612a505bb8f1ef1c909ed8
+published_on: '2026-12-15'
 ---
-
 코람코자산운용이 제주 도심형 5성급 호텔 '메종글래드 제주'를 약 2200억 원에 사들인다. 파라다이스그룹이 공동 투자자로 참여해 호텔 부문 운용자산을 넓힌다.
 
 코람코자산운용은 14일 '코람코어반호텔일반사모부동산투자신탁제3호'를 통해 DL그룹 계열사인 글래드호텔앤리조트와 매매계약을 맺었다고 밝혔다. 인수 금액은 약 2200억 원이다.
