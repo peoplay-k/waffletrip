@@ -7,14 +7,16 @@ kind: 해설
 title: 베트남, 내년 외국인 관광객 2900만 명 목표…한국 시장엔 문화·자연 상품 넓힌다
 source_name: ''
 source_url: ''
-summary: 베트남이 2027년 외국인 관광객 2800만~2900만 명 유치를 목표로 내걸었다. 방문객 수보다 1인당 지출과 체류 기간을 늘리는 쪽으로 방향을 잡았다. 베트남국가관광청은 다낭·나트랑에 쏠린 한국 수요를 문화·자연 상품으로 넓힌다.
+summary: 베트남이 2027년 외국인 관광객 2800만~2900만 명 유치를 목표로 내걸었다. 방문객 수보다 1인당 지출과 체류 기간을 늘리는
+  쪽으로 방향을 잡았다. 베트남국가관광청은 다낭·나트랑에 쏠린 한국 수요를 문화·자연 상품으로 넓힌다.
 sources:
 - https://www.insidevina.com/news/articleView.html?idxno=44748
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500893
 - https://en.vietnamplus.vn/vietnam-rok-seek-to-boost-tourism-trade-connections-post356758.vnp
-status: approved
+status: published
+published_id: c-93e11a3be13dd69754164ede2078d0d364bed609
+published_on: '2026-12-15'
 ---
-
 베트남이 내년 외국인 관광객 목표를 2800만~2900만 명으로 잡았다. 숫자만 늘리지 않고 여행객이 더 오래 머물고 더 많이 쓰게 하겠다는 계획이다.
 
 ## 양에서 질로

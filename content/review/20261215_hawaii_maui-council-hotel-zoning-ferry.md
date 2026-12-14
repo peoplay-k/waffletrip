@@ -7,15 +7,17 @@ kind: 해설
 title: 마우이 카운티의회, 아파트 29곳 호텔지구 변경안 1차 통과…카운티 페리도 8대0
 source_name: ''
 source_url: ''
-summary: 마우이 카운티의회가 아파트 29곳, 2784실을 호텔지구로 바꾸는 조례안을 1차 독회에서 승인했다. 지구가 바뀌면 이 숙소들은 휴가용 임대를 이어갈 수 있다. 카운티가 직접 운영하는 페리 조례안도 8대0으로 첫 관문을 넘었다.
+summary: 마우이 카운티의회가 아파트 29곳, 2784실을 호텔지구로 바꾸는 조례안을 1차 독회에서 승인했다. 지구가 바뀌면 이 숙소들은 휴가용
+  임대를 이어갈 수 있다. 카운티가 직접 운영하는 페리 조례안도 8대0으로 첫 관문을 넘었다.
 sources:
 - https://mauinow.com/2026/12/13/maui-county-council-gives-first-ok-to-hotel-zoning-for-29-apartment-properties-with-2784-units/
 - https://shorttermrentalz.com/news/maui-hotel-zoning-2784-vacation-rentals/
 - https://www.hawaiinewsnow.com/2026/12/11/tensions-simmer-among-maui-lawmakers-over-vacation-rental-zoning-bills/
 - https://mauinow.com/2026/12/14/maui-county-council-backs-county-run-ferry-system-on-first-reading-8-0/
-status: approved
+status: published
+published_id: c-a36b581bab7ad8d65fe14412c9159ca97f5507f7
+published_on: '2026-12-15'
 ---
-
 마우이의 휴가용 임대 숙소 2784실이 영업을 이어갈 길이 열리고 있다. 카운티의회가 이 객실이 든 아파트 29곳을 호텔지구로 바꾸는 조례안을 1차 독회에서 승인했다.
 
 ## 아파트 29곳, 호텔지구로

@@ -7,7 +7,8 @@ kind: 해설
 title: 서울관광재단, '서울빛초롱축제'·'광화문 마켓' 개막…빛축제 역대 최장 52일
 source_name: ''
 source_url: ''
-summary: 서울관광재단이 '2026 서울빛초롱축제'와 '2026 광화문 마켓'을 열었다. 청계천 빛초롱축제는 내년 1월 31일까지 52일간 열려 역대 가장 길다. 서울시는 두 축제와 골목상권을 잇는 야간관광 코스도 검토한다.
+summary: 서울관광재단이 '2026 서울빛초롱축제'와 '2026 광화문 마켓'을 열었다. 청계천 빛초롱축제는 내년 1월 31일까지 52일간 열려
+  역대 가장 길다. 서울시는 두 축제와 골목상권을 잇는 야간관광 코스도 검토한다.
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73013
 - https://traveli.net/traveli/article-1797214092010-e04eee18
@@ -15,9 +16,10 @@ sources:
 - https://www.tournews21.com/news/articleView.html?idxno=150353
 - https://www.yna.co.kr/view/AKR20261214170800004
 - https://www.etoday.co.kr/news/view/2660736
-status: approved
+status: published
+published_id: c-5ae63d05d4300068d08e8a2fa556f75f2b548757
+published_on: '2026-12-15'
 ---
-
 서울 도심의 겨울 축제 두 곳이 문을 열었다. 청계천에는 빛 조형물이, 광화문광장에는 대형 트리와 산타마을이 들어섰다.
 
 ## 청계천 빛축제, 역대 최장

@@ -581,17 +581,17 @@
     },
     {
       "date": "2026-12-15",
-      "collected": 4155,
-      "published": 324,
-      "ours": 13,
+      "collected": 4128,
+      "published": 338,
+      "ours": 19,
       "failed_sources": [
+        "guam_pdn",
         "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
         "saipan_tribune",
-        "thailand_bangkokpost_travel",
-        "thailand_tatnews"
+        "thailand_bangkokpost_travel"
       ]
     }
   ]

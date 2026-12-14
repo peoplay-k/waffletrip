@@ -7,15 +7,17 @@ kind: 해설
 title: 여기어때, 일본 돗토리현과 공동 프로모션…항공·숙소 함께 할인
 source_name: ''
 source_url: ''
-summary: 여기어때가 일본 돗토리현과 손잡고 공동 프로모션을 선보인다. 돗토리현행 항공권과 현지 숙소를 함께 할인한다. 에어서울은 이달 26일부터 요나고 직항을 매일 띄울 예정이다.
+summary: 여기어때가 일본 돗토리현과 손잡고 공동 프로모션을 선보인다. 돗토리현행 항공권과 현지 숙소를 함께 할인한다. 에어서울은 이달 26일부터
+  요나고 직항을 매일 띄울 예정이다.
 sources:
 - https://www.startuptoday.co.kr/news/articleView.html?idxno=821806
 - https://www.lawissue.co.kr/view.php?ud=20261214085123626204ead0791_12
 - https://thetravelnews.co.kr/2026/11/yellowballoon-sanin-yonago-tottori-matsue-tour-2026/
 - https://www.dailian.co.kr/news/view/1717649/%EB%85%B8%EB%9E%91%ED%92%8D%EC%84%A0-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EC%9D%BC%EB%B3%B8-%EC%86%8C%EB%8F%84%EC%8B%9C-%EC%97%AC%ED%96%89-2026
-status: approved
+status: published
+published_id: c-cddf6dc88e4f33030a45cba7e4b2f7b11f999038
+published_on: '2026-12-15'
 ---
-
 일본 소도시 여행지 돗토리현을 겨냥한 할인 상품이 나왔다. 여행·여가 플랫폼 여기어때가 돗토리현과 손잡고 항공과 숙박을 묶은 공동 프로모션을 연다.
 
 ## 항공·숙소 함께 할인
