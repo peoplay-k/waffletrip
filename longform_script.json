@@ -3,7 +3,7 @@
     "kind": "title",
     "narration": "안녕하세요, 피플로드입니다. 이번 주 여행 뉴스를 정리해 드립니다.",
     "headline": "이번 주 여행 뉴스",
-    "sub": "2026년 12월 15일 · 피플로드",
+    "sub": "2026년 12월 16일 · 피플로드",
     "cover": {
       "regions": [
         "일본",
@@ -15,7 +15,7 @@
       ],
       "count": 16,
       "photos": [
-        "assets/photos/vietnam/PEO_3322.webp",
+        "assets/photos/vietnam/PEO_3318.webp",
         "assets/photos/jeju/DSC01484.webp"
       ]
     }
@@ -25,7 +25,7 @@
     "rows": [
       [
         "일본",
-        "100 JPY = 약 822원"
+        "100 JPY = 약 819원"
       ],
       [
         "베트남",
@@ -33,11 +33,11 @@
       ],
       [
         "태국",
-        "1 THB = 약 39.1원"
+        "1 THB = 약 38.9원"
       ],
       [
         "대만",
-        "1 TWD = 약 40.1원"
+        "1 TWD = 약 40.0원"
       ],
       [
         "괌",
@@ -53,14 +53,14 @@
       ],
       [
         "코타키나발루",
-        "1 MYR = 약 318원"
+        "1 MYR = 약 317원"
       ],
       [
         "라오스",
         "100 LAK = 약 5.9원"
       ]
     ],
-    "narration": "먼저 오늘의 환율입니다. 일본은 100 JPY = 약 822원, 베트남은 100 VND = 약 5.1원, 태국은 1 THB = 약 39.1원. 환율과 날씨는 저희가 매일 직접 만드는 값입니다."
+    "narration": "먼저 오늘의 환율입니다. 일본은 100 JPY = 약 819원, 베트남은 100 VND = 약 5.1원, 태국은 1 THB = 약 38.9원. 환율과 날씨는 저희가 매일 직접 만드는 값입니다."
   },
   {
     "kind": "section",
@@ -102,7 +102,7 @@
     "region": "vietnam",
     "count": 3,
     "narration": "베트남 소식입니다.",
-    "photo": "assets/photos/vietnam/PEO_3317.webp"
+    "photo": "assets/photos/vietnam/n_PEO_1949_b28eee.webp"
   },
   {
     "kind": "story",
@@ -112,7 +112,7 @@
     "summary": "베트남이 2027년 외국인 관광객 2800만~2900만 명 유치를 목표로 내걸었다. 방문객 수보다 1인당 지출과 체류 기간을 늘리는 쪽으로 방향을 잡았다. 베트남국가관광청은 다낭·나트랑에 쏠린 한국 수요를 문화·자연 상품으로 넓힌다",
     "outlet": "",
     "narration": "베트남이 2027년 외국인 관광객 2800만~2900만 명 유치를 목표로 내걸었다. 방문객 수보다 1인당 지출과 체류 기간을 늘리는 쪽으로 방향을 잡았다.",
-    "photo": "assets/photos/vietnam/PEO_3330.webp"
+    "photo": "assets/photos/vietnam/PEO_3319.webp"
   },
   {
     "kind": "story",
@@ -122,7 +122,7 @@
     "summary": "OAG가 10일 발표한 순위에서 하노이~호찌민 노선이 세계 국내선 4위에 올랐다. 올해 왕복 공급석은 1160만 석이다. 지난해보다 5% 늘었다",
     "outlet": "",
     "narration": "OAG가 10일 발표한 순위에서 하노이~호찌민 노선이 세계 국내선 4위에 올랐다. 올해 왕복 공급석은 1160만 석이다.",
-    "photo": "assets/photos/vietnam/n_PEO_2572_76cbff.webp"
+    "photo": "assets/photos/vietnam/n_PEO_7109_f136ec.webp"
   },
   {
     "kind": "story",
@@ -132,7 +132,7 @@
     "summary": "베트남 달랏의 리엔쿠옹 공항이 12월에 전월보다 72편을 더 운항한다. 달랏 꽃 축제와 연말 관광 시즌의 수요에 맞춘 증편이다. 축제 기간에는 숙박·관광지 화재 예방 점검도 강화된다",
     "outlet": "",
     "narration": "베트남 달랏의 리엔쿠옹 공항이 12월에 전월보다 72편을 더 운항한다. 달랏 꽃 축제와 연말 관광 시즌의 수요에 맞춘 증편이다.",
-    "photo": "assets/photos/vietnam/n_PEO_0018_260e6c.webp"
+    "photo": "assets/photos/vietnam/n_PEO_0005_0a1de2.webp"
   },
   {
     "kind": "section",
@@ -208,7 +208,7 @@
     "region": "guam",
     "count": 1,
     "narration": "괌 소식입니다.",
-    "photo": "assets/photos/guam/KakaoTalk_20250403_075644959_03.webp"
+    "photo": "assets/photos/guam/n_PEO_8238_be82f3.webp"
   },
   {
     "kind": "story",
@@ -218,7 +218,7 @@
     "summary": "괌정부관광청이 5~6일 '괌 국제 댄스 페스티벌'을 열었다. 괌과 세계 각지 공연자 300명 넘게 무대에 섰다. 사물놀이·브레이킹부터 태평양 섬 전통 춤까지 펼쳐졌다",
     "outlet": "",
     "narration": "괌정부관광청이 5~6일 '괌 국제 댄스 페스티벌'을 열었다. 괌과 세계 각지 공연자 300명 넘게 무대에 섰다.",
-    "photo": "assets/photos/guam/guam_beach_letters.webp"
+    "photo": "assets/photos/guam/n_PEO_8271_96e107.webp"
   },
   {
     "kind": "section",
@@ -226,37 +226,37 @@
     "region": "saipan",
     "count": 3,
     "narration": "사이판 소식입니다.",
-    "photo": "assets/photos/saipan/PEO_2103.webp"
+    "photo": "assets/photos/saipan/PEO_2077.webp"
   },
   {
     "kind": "story",
     "n": 1,
     "total": 3,
-    "headline": "켄싱턴호텔 사이판 24일 다시 문 연다…필리핀항공 마닐라~사이판은 연말까지 결항",
-    "summary": "켄싱턴호텔 사이판이 넉 달 가까운 휴업을 끝내고 24일 재개장한다. 이랜드파크는 PIC 사이판 워터파크를 묶은 겨울 숙박 상품을 내놨다. 필리핀항공은 마닐라~사이판 노선을 10~31일 모두 결항한다",
+    "headline": "사이판, 내년 1월 부산발 전세기 띄운다…제주항공 증편도 지원",
+    "summary": "이랜드파크가 내년 1월 15일부터 2월 5일까지 부산~사이판 전세기를 주 2회 운항한다. 항공 공급이 줄어든 사이판은 영남권 수요를 직접 공략한다. 마리아나관광청은 제주항공 증편에 6억6000만 원 안팎을 지원하는 것으로 알려졌다",
     "outlet": "",
-    "narration": "켄싱턴호텔 사이판이 넉 달 가까운 휴업을 끝내고 24일 재개장한다. 이랜드파크는 PIC 사이판 워터파크를 묶은 겨울 숙박 상품을 내놨다.",
-    "photo": "assets/photos/saipan/n_PEO_2773_2faab0.webp"
+    "narration": "이랜드파크가 내년 1월 15일부터 2월 5일까지 부산~사이판 전세기를 주 2회 운항한다. 항공 공급이 줄어든 사이판은 영남권 수요를 직접 공략한다.",
+    "photo": "assets/photos/saipan/PEO_1946.webp"
   },
   {
     "kind": "story",
     "n": 2,
     "total": 3,
-    "headline": "마리아나관광청, 사이판 영어 연수 프로그램 2종 소개…학교·기업 단체와 가족 겨냥",
-    "summary": "마리아나관광청이 사이판 영어 연수 프로그램 2종을 소개했다. 단체는 '마리아나 교육관광 프로그램', 가족은 겨울방학 영어캠프다. 비행 약 4시간 30분 거리의 미국령이라는 점을 앞세웠다",
+    "headline": "켄싱턴호텔 사이판 24일 다시 문 연다…필리핀항공 마닐라~사이판은 연말까지 결항",
+    "summary": "켄싱턴호텔 사이판이 넉 달 가까운 휴업을 끝내고 24일 재개장한다. 이랜드파크는 PIC 사이판 워터파크를 묶은 겨울 숙박 상품을 내놨다. 필리핀항공은 마닐라~사이판 노선을 10~31일 모두 결항한다",
     "outlet": "",
-    "narration": "마리아나관광청이 사이판 영어 연수 프로그램 2종을 소개했다. 단체는 '마리아나 교육관광 프로그램', 가족은 겨울방학 영어캠프다.",
-    "photo": "assets/photos/saipan/PEO_2129.webp"
+    "narration": "켄싱턴호텔 사이판이 넉 달 가까운 휴업을 끝내고 24일 재개장한다. 이랜드파크는 PIC 사이판 워터파크를 묶은 겨울 숙박 상품을 내놨다.",
+    "photo": "assets/photos/saipan/n_PEO_2758_e8408c.webp"
   },
   {
     "kind": "story",
     "n": 3,
     "total": 3,
-    "headline": "이랜드파크, 부산~사이판 전세기 취항 기념 사이판 호텔 3곳 프로모션",
-    "summary": "이랜드파크의 해외 호텔 법인이 부산~사이판 직항 전세기 취항을 기념해 프로모션을 연다. 켄싱턴호텔 사이판, PIC 사이판, 코럴 오션 리조트 사이판 3곳이 참여한다. 부산에서 곧바로 사이판으로 가는 길이 열린다",
+    "headline": "마리아나관광청, 사이판 영어 연수 프로그램 2종 소개…학교·기업 단체와 가족 겨냥",
+    "summary": "마리아나관광청이 사이판 영어 연수 프로그램 2종을 소개했다. 단체는 '마리아나 교육관광 프로그램', 가족은 겨울방학 영어캠프다. 비행 약 4시간 30분 거리의 미국령이라는 점을 앞세웠다",
     "outlet": "",
-    "narration": "이랜드파크의 해외 호텔 법인이 부산~사이판 직항 전세기 취항을 기념해 프로모션을 연다. 켄싱턴호텔 사이판, PIC 사이판, 코럴 오션 리조트 사이판 3곳이 참여한다.",
-    "photo": "assets/photos/saipan/KakaoTalk_20250404_165634993_01.webp"
+    "narration": "마리아나관광청이 사이판 영어 연수 프로그램 2종을 소개했다. 단체는 '마리아나 교육관광 프로그램', 가족은 겨울방학 영어캠프다.",
+    "photo": "assets/photos/saipan/n_PEO_3758_dbbd02.webp"
   },
   {
     "kind": "title",

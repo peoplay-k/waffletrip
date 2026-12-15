@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '서장훈의 이웃집 백만장자', 연 매출 300억 부산 빵집 대표의 사과밭"
+title: EBS '서장훈의 이웃집 백만장자', 연 매출 300억 부산 빵집 대표의 사과밭
 source_name: ''
 source_url: ''
-summary: EBS '서장훈의 이웃집 백만장자'가 16일 밤 9시 55분 부산 빵지순례 명소 대표 김상용 씨를 만난다. 그는 전국 14개 직영점을 운영하면서 2만 5천 평 사과밭도 일군다. 서장훈과 장예원이 사과 따기 대결을 펼친다.
+summary: EBS '서장훈의 이웃집 백만장자'가 16일 밤 9시 55분 부산 빵지순례 명소 대표 김상용 씨를 만난다. 그는 전국 14개 직영점을
+  운영하면서 2만 5천 평 사과밭도 일군다. 서장훈과 장예원이 사과 따기 대결을 펼친다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005728762
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005728762
+status: published
+published_id: c-dd81861fc32670ed2680ca0fb7699eb453935284
+published_on: '2026-12-16'
 ---
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 서장훈의 이웃집 백만장자

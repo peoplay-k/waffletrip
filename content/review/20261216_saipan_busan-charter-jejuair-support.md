@@ -4,17 +4,19 @@ channel: travel
 region: saipan
 section: flight
 kind: 해설
-title: "사이판, 내년 1월 부산발 전세기 띄운다…제주항공 증편도 지원"
+title: 사이판, 내년 1월 부산발 전세기 띄운다…제주항공 증편도 지원
 source_name: ''
 source_url: ''
-summary: 이랜드파크가 내년 1월 15일부터 2월 5일까지 부산~사이판 전세기를 주 2회 운항한다. 항공 공급이 줄어든 사이판은 영남권 수요를 직접 공략한다. 마리아나관광청은 제주항공 증편에 6억6000만 원 안팎을 지원하는 것으로 알려졌다.
+summary: 이랜드파크가 내년 1월 15일부터 2월 5일까지 부산~사이판 전세기를 주 2회 운항한다. 항공 공급이 줄어든 사이판은 영남권 수요를
+  직접 공략한다. 마리아나관광청은 제주항공 증편에 6억6000만 원 안팎을 지원하는 것으로 알려졌다.
 sources:
-  - https://www.traveltimes.co.kr/news/articleView.html?idxno=500923
-  - https://www.mk.co.kr/news/culture/12234287
-  - https://www.theguru.co.kr/news/article.html?no=111003
-status: approved
+- https://www.traveltimes.co.kr/news/articleView.html?idxno=500923
+- https://www.mk.co.kr/news/culture/12234287
+- https://www.theguru.co.kr/news/article.html?no=111003
+status: published
+published_id: c-3fe3d3cc0208a8dbba3d1952d8b5c2b73d2416ca
+published_on: '2026-12-16'
 ---
-
 올겨울 사이판 하늘길에 부산발 직항 전세기가 더해진다.
 항공 공급이 줄어든 상황에서 영남권 수요를 직접 끌어오겠다는 시도다.
 

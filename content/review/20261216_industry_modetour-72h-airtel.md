@@ -4,18 +4,20 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "모두투어, '72시간 자유여행 에어텔' 기획전 출시…17개 여행지 구성"
+title: 모두투어, '72시간 자유여행 에어텔' 기획전 출시…17개 여행지 구성
 source_name: ''
 source_url: ''
-summary: 모두투어가 주말과 짧은 연차로 다녀오는 '72시간 자유여행 에어텔' 기획전을 열었다. 내년 1~3월 출발 에어텔 예약은 전년 동기보다 28.4% 늘었다. 항공과 숙박만 묶어 현지 일정은 여행자가 정하는 방식이다.
+summary: 모두투어가 주말과 짧은 연차로 다녀오는 '72시간 자유여행 에어텔' 기획전을 열었다. 내년 1~3월 출발 에어텔 예약은 전년 동기보다
+  28.4% 늘었다. 항공과 숙박만 묶어 현지 일정은 여행자가 정하는 방식이다.
 sources:
-  - http://www.smedaily.co.kr/news/articleView.html?idxno=367476
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=73015
-  - https://weekly.hankooki.com/news/articleView.html?idxno=7198763
-  - http://www.ttlnews.com/news/articleView.html?idxno=3172049
-status: approved
+- http://www.smedaily.co.kr/news/articleView.html?idxno=367476
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=73015
+- https://weekly.hankooki.com/news/articleView.html?idxno=7198763
+- http://www.ttlnews.com/news/articleView.html?idxno=3172049
+status: published
+published_id: c-e3f01fd08ccad73b7261e098301dc34ad58c5855
+published_on: '2026-12-16'
 ---
-
 모두투어가 짧은 휴가로 다녀오는 해외 자유여행 수요를 잡기 위해 '72시간 자유여행 에어텔' 기획전을 열었다.
 항공과 숙박만 묶고 현지 일정은 여행자가 자유롭게 짠다.
 
