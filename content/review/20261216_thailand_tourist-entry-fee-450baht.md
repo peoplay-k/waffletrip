@@ -4,17 +4,19 @@ channel: travel
 region: thailand
 section: news
 kind: 해설
-title: "태국 내각, 외국인 관광객 1인당 450바트 관광세 부과안 승인"
+title: 태국 내각, 외국인 관광객 1인당 450바트 관광세 부과안 승인
 source_name: ''
 source_url: ''
-summary: 태국 내각이 15일 외국인 방문객에게 1인당 450바트를 걷는 안을 승인했다. 걷은 돈은 관광 개발 자금과 여행자 보험 재원으로 쓴다. 내년부터 징수한다고 알려졌다.
+summary: 태국 내각이 15일 외국인 방문객에게 1인당 450바트를 걷는 안을 승인했다. 걷은 돈은 관광 개발 자금과 여행자 보험 재원으로 쓴다.
+  내년부터 징수한다고 알려졌다.
 sources:
-  - https://mobile.newsis.com/view_amp.html?ar_id=NISX20261215_0003910385
-  - https://www.ajunews.com/view/20261215171124188
-  - https://newsk.net/sg/?idx=177034028&bmode=view
-status: approved
+- https://mobile.newsis.com/view_amp.html?ar_id=NISX20261215_0003910385
+- https://www.ajunews.com/view/20261215171124188
+- https://newsk.net/sg/?idx=177034028&bmode=view
+status: published
+published_id: c-9f1ed8b70307065e929862e4e9d298c151dd68e7
+published_on: '2026-12-16'
 ---
-
 태국 정부가 외국인 방문객에게 1인당 450바트의 관광세를 걷기로 했다. 걷은 돈은 관광 인프라 개선과 여행자 보험에 쓴다.
 
 태국 내각은 15일 각료회의에서 외국인 관광객에게 450바트를 부과하는 계획을 승인했다. 관광 개발 자금을 마련하고 방문객에게 여행자 보험을 제공하기 위한 조치다.

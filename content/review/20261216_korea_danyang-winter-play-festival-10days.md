@@ -4,18 +4,20 @@ channel: travel
 region: korea
 section: news
 kind: 보도자료
-title: "단양군, '제2회 겨울놀이 축제' 3일에서 10일로 확대…내년 1월 22~31일"
+title: 단양군, '제2회 겨울놀이 축제' 3일에서 10일로 확대…내년 1월 22~31일
 source_name: ''
 source_url: ''
-summary: 충북 단양군이 '제2회 단양군 겨울놀이 축제'를 내년 1월 22일부터 31일까지 연다. 올해 1월 첫 행사는 사흘이었지만 이번에는 열흘로 늘렸다. 장소는 대강면 죽령천 인근 대강오토캠핑장이다.
+summary: 충북 단양군이 '제2회 단양군 겨울놀이 축제'를 내년 1월 22일부터 31일까지 연다. 올해 1월 첫 행사는 사흘이었지만 이번에는
+  열흘로 늘렸다. 장소는 대강면 죽령천 인근 대강오토캠핑장이다.
 sources:
-  - https://www.newspim.com/news/view/20261215000463
-  - https://www.newsis.com/view/NISX20261215_0003909202
-  - https://www.daejonilbo.com/news/articleView.html?idxno=2320821
-  - https://traveli.net/traveli/article-1797308055320-799006b7
-status: approved
+- https://www.newspim.com/news/view/20261215000463
+- https://www.newsis.com/view/NISX20261215_0003909202
+- https://www.daejonilbo.com/news/articleView.html?idxno=2320821
+- https://traveli.net/traveli/article-1797308055320-799006b7
+status: published
+published_id: c-6ee9ec20f66302e6cb77cd686922c0f824efd146
+published_on: '2026-12-16'
 ---
-
 충북 단양군이 겨울놀이 축제 기간을 사흘에서 열흘로 늘린다. '제2회 단양군 겨울놀이 축제'는 내년 1월 22일부터 31일까지 대강면 죽령천 인근 대강오토캠핑장 일원에서 열린다.
 
 단양군은 15일 이 같은 계획을 밝혔다. 올해 1월 열린 첫 행사의 운영 경험을 바탕으로 기간을 3배 가까이 늘리고 프로그램도 넓힌다는 설명이다.

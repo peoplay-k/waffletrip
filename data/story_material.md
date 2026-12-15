@@ -51,12 +51,12 @@
   - 이로운뉴스: [이로운뉴스 : 허승규 국장] 하와이 여행에서 돌아온 여행자의 SNS에는 에메랄드빛 바다와 야자수, 붉게 물든 해변과 리조트의 풍경이 담겨 있다. 그러나 시간이
     https://www.erounews.kr/news/articleView.html?idxno=5882
 
-### Hawaiian Airlines helps Hawaiʻi students explore aviation careers
-- 매체 2곳 · Hawaii News Now · KHON2  ← 여러 곳이 썼다
-  - KHON2: Hawaiian Airlines provided complimentary flights and hands-on career exposure to approximately 60 neighbor island high school students annually through its Avia
-    https://www.khon2.com/local-news/hawaiian-airlines-aviation-ike-program/
-  - Hawaii News Now: From flight simulators to aircraft maintenance, neighbor island students are getting a firsthand look at aviation careers through a Hawaiian Airlines program.
-    https://www.hawaiinewsnow.com/2026/12/15/neighbor-island-students-explore-aviation-careers-with-hawaiian-airlines/
+### DOH reports another travel-related dengue virus case on Oahu
+- 매체 2곳 · Hawaii News Now · Maui Now  ← 여러 곳이 썼다
+  - Hawaii News Now: This brings the total number of dengue cases in the state to 13 this year.
+    https://www.hawaiinewsnow.com/2026/12/15/doh-reports-another-travel-related-dengue-virus-case-oahu/
+  - Maui Now: Of the 13 dengue cases reported in Hawaiʻi in 2026, 11 have involved travel to Pacific Island countries and territories, and two have involved travel to dengue-
+    https://mauinow.com/2026/12/15/new-travel-related-dengue-case-reported-on-o%ca%bbahu/
 
 ## 베트남
 
@@ -78,8 +78,8 @@
 - 매체 2곳 · Thông tấn xã Việt Nam (TTXVN) · vietnam.vn  ← 여러 곳이 썼다
   - vietnam.vn: 2026년에 1,160만 석의 좌석이 제공되는 하노이-호치민 노선은 세계에서 가장 붐비는 국내선 노선 상위 4위 안에 들며, 설 연휴 기간에도 항공편 운항이 매우 빡빡합니다.
     https://www.vietnam.vn/ko/duong-bay-ha-noi-tp-hcm-ban-ron-top-dau-the-gioi
-  - Thông tấn xã Việt Nam (TTXVN): 
-    https://news.google.com/rss/articles/CBMigAZBVV95cUxOVXRCMUNLYkFmLXRKNktSejZNUlJtcmx5M2V4VThVY3ZILVRRR1lKNW52U3NLMXhKMDdldGVpZk53bWY0a0FQeW45Wm51WFhTRXdXQnM3WGdyUXpJYVdOM0w3NWlxVWFHY1l0OF9qVk1qUTNTRElvQnNYU2RSdnl0cEo1NWpWZUpLWTc2RV9tM09Lb1JZc2t3VUVYRlpMd1ZqREhkaFhTYkQ0MXRWdFg2eDBjelRXYVUwTXAyOGlKMDZDSmhVMjlpSng0Q1lTSXZnSlk2M1VUN012UV95Y0VPb3BPWExoYU5LYjU5R193c0xLRW5WUVJvaUNHQVR2bGhDdVNzQ1RCNXNLcHk1QnJvZEFMN1VBUGZ5bnQxWE9oeDRQWmRKbmFZQnVhbkFXRE5uWFpleFhjOHRGc3VqTUFBdGI5N01CUjBLT0FmUHVPekFMSHAtcDEzM0dxV0x5ZnQyTk5qaWRacFpGMGc1ckRUb1Vydzh3a0d6SXRVRU1uS2NNUURiSTVYMmxsQjVwM2lfcHVqeUVKdUp2TmpHZGVHeU1MMklnYlFfb0w0eHhQdHV0Ym9ZNlZTU2thbVAzdkhjSUN3UWFoOVdNS2ZYeDgwQ2lXNnNVLU91WmpENGFoeEhKTE11LS1QQjdsLTFNZEhDOFVZUVRzck5uSVcxWkI2MjdvZWRjd2FLN2JXU0loLU1XNmRpYW5SaDlhc2FQOHdDZW4tWG0zNmVwQ3N2UlIzc1FyMkNVaDFtbUZoVHZCOGNyZmoyY0xia3R3RzNId25iZjdMZGhSMnRwUkh2anlHSmw2aEtyamZPUFVZbTNLS0Z1UjFZWVBrTlVFaEFodVNKMVFsZ2w4TXlvMTBnbldOcmNkSm5yN20yWjVoQmw0ZkJGcTFKTmZ0M25TOGNHbV9MOTRqOFlLOTd4MkJkdmZob1ZlTlUtNUQ4MHhXRHpBczlIMU8tc1VOLUg5enBKdWJucmIxVWtsMHNNY3FETkVuVng2U3dCdExFRXF3aVV3VHA?oc=5
+  - Thông tấn xã Việt Nam (TTXVN): 항공 데이터·분석 전문업체 OAG에 따르면, 하노이~호찌민시 노선은 2026년 세계에서 가장 붐비는 국내선 노선 10개 가운데 4위에 올랐다. 연간 여객 수는 1,160만 명으로 전년 대비 5% 증가했으며, 하루 평균 약 2만 5,000석이 공급되는 것으로 집계됐다.
+    https://vietnam.vnanet.vn/korean/tin-van/%E1%84%92%E1%85%A1%E1%84%82%E1%85%A9%E1%84%8B%E1%85%B5%E1%84%92%E1%85%A9%E1%84%8D%E1%85%B5%E1%84%86%E1%85%B5%E1%86%AB%E1%84%89%E1%85%B5-%E1%84%82%E1%85%A9%E1%84%89%E1%85%A5%E1%86%AB-%E1%84%89%E1%85%A6%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A6%E1%84%89%E1%85%A5-%E1%84%82%E1%85%A6-%E1%84%87%E1%85%A5%E1%86%AB%E1%84%8D%E1%85%A2%E1%84%85%E1%85%A9-%E1%84%87%E1%85%AE%E1%86%B7%E1%84%87%E1%85%B5%E1%84%82%E1%85%B3%E1%86%AB-%E1%84%82%E1%85%A9%E1%84%89%E1%85%A5%E1%86%AB-%E1%84%80%E1%85%B5%E1%84%85%E1%85%A9%E1%86%A8-482221.html
 
 ### 하노이는 문화, 스포츠, 관광 개발 분야에서 자원을 활용하고 획기적인 발전을 이루어냅니다.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
@@ -88,10 +88,10 @@
   - vietnam.vn: DNO - 12월 14일 오후, 응우옌 만 흥 시 당위원회 부서기 겸 시 인민위원회 주석은 문화체육관광국과 함께 2026년 문화체육관광 활동 성과 및 2027년 방향과 주요 과제에 대한 실무회의를 주재했습니다. 응우옌 티 안 티 시 인민위원회 부주석과 각 부처 및 기관 대표들도 참석했습
     https://www.vietnam.vn/ko/da-nang-tao-dot-pha-phat-trien-van-hoa-the-thao-du-lich
 
-### 호이안 해변에 메리어트 첫 리조트…281개 객실에 도자기 공방까지
-- 매체 1곳 · 뉴스탭
-  - 뉴스탭: 베트남 호이안 꾸아다이 해변에 281개 객실과 스위트를 갖춘 ‘호이안 메리어트 리조트 & 스파’가 문을 열었다. 메리어트 인터내셔널은 메리어트 호텔 브랜드의 호이
-    https://www.newstap.co.kr/news/articleView.html?idxno=340140
+### [가고 싶은 세계도시] 100만원으로 떠나는 3박 4일 해외여행…하노이·다낭·마닐라
+- 매체 1곳 · 강릉뉴스
+  - 강릉뉴스: 한겨울 추위를 피해 따뜻한 동남아시아로 떠나는 여행. 항공권과 숙박비, 식비와 관광비까지 모두 합쳐 100만원으로 해외여행을 다녀올 수 있을까?
+    https://www.gangneungnews.kr/news/articleView.html?idxno=71053
 
 ## 제주
 
@@ -159,6 +159,13 @@
 
 ## 태국
 
+### 가족 두고 후배와 한 달간 태국 골프 여행한다는 남편, 이혼하겠다는 아내
+- 매체 2곳 · 뉴스1 · 뉴시스  ← 여러 곳이 썼다
+  - 뉴스1: 
+    https://www.news1.kr/society/general-society/6386210
+  - 뉴시스: [서울=뉴시스]김드보라 인턴 기자 = 20년 근속으로 받은 안식월에 남자 후배와 한 달간 태국 골프 여행을 떠나려는 남편이 아내의 반대에 부딪혔다. 13일 이혼 전문 양나래 변호사의 유튜브 채널에 따르면 결혼 19년 차인 남성 A씨는 고등학교 2학년 아들을 두고 있다.
+    https://www.newsis.com/view/NISX20261215_0003908954
+
 ### 泰, 외국 관광객들에 17만8000원의 관광세 부과 계획 승인
 - 매체 1곳 · 뉴시스
   - 뉴시스: [방콕(태국)=신화/뉴시스] 유세진 기자 = 태국 내각은 15일, 관광개발 자금 조달과 여행자 보험 제공을 위해 외국인 방문객에게 450바트(약 17만8000원)의 관광세를 부과하는 계획을 승인했다
@@ -179,11 +186,6 @@
   - 디스커버리뉴스(DISCOVERYNEWS): [디스커버리뉴스=정기환 기자] 태국관광청(TAT)이 영화 및 창조 산업과 관광을 결합한 영화 관광 이니셔티브를 통해 태국 내 주요 촬영지와 지방 여행지 알리기에 나섰다.
     https://www.discoverynews.kr/news/articleView.html?idxno=1109866
 
-### 아시아뉴스 태국, 외국인 입국세 ‘450바트’ 도입 전격 승인… 관광객 감소 속 ‘수익 다변화’ 승부수
-- 매체 1곳 · 뉴스케이
-  - 뉴스케이: (C) asiaone태국 정부가 외국인 관광객을 대상으로 1인당 450바트(약 1만 8,000원·17싱가포르달러)의 입국세를 부과하기로 최종 결정했다. 동남아시아 국가 간 관광 유치 경쟁이 격화되고 방태국 외국인 수요가 위축되는 가운데 나온 조치로, 양적 팽창 위주의 관광 산업 구조를 
-    https://newsk.net/sg/?idx=177034028&bmode=view
-
 ## 대만
 
 ### 수원시, 대만·아제르바이잔 기업·여행사 초청…해외 기업회의·마이스 관광 유치 강화
@@ -194,6 +196,11 @@
     http://www.surprisenews.kr/news/articleView.html?idxno=741073
   - 아시아뉴스통신: 수원특례시 관계자가 대만 기업 관계자들에게 수원컨벤션센터의 주요 시설과 기업회의 지원제도를 소개하고 있다. /사진제공=수원특례시 [아시아뉴스통신=장희연 기자] 수원특례시(시장 이재준)가 아제르바이잔 의료관광 여행사와 대만 새싹 기업 관계자를 잇달아 초청해 수원 국제회의복합지구를 ..
     https://m.anewsa.com/article_sub3.php?number=3228435&type=&mobile=
+
+### 대구시 남구, ‘대만 관광객 유치’ 시동…앞산·미식 관광 집중 홍보
+- 매체 1곳 · 뉴데일리
+  - 뉴데일리: 앞산의 화려한 겨울 야경과 안지랑곱창골목의 먹거리를 앞세운 대구 남구가 대만 관광시장 공략에 나섰다. 대구 남구는 지난 10일 대만 현지 주요 여행사 임직원으로 구성된 방문단을 초청해 지역 관광자원을 소개하고 관광객 유치를 위한 교류 방안을 논의했다.
+    https://tk.newdaily.co.kr/site/data/html/2026/12/15/2026121550404.html
 
 ### 타이베이에서 고속철도로 1시간…등불 축제로 만나는 대만 먀오리
 - 매체 1곳 · 열린뉴스통신
@@ -209,11 +216,6 @@
 - 매체 1곳 · 비건뉴스
   - 비건뉴스: 레이차(擂茶)는 대만 하카족의 전통 차 음료다. 대만 관광서에 따르면 차와 함께 곡물, 콩류, 말린 과일을 갈아 가루로 만들고 뜨거운 물을 부어 마신다.
     https://www.vegannews.co.kr/news/article.html?no=422682
-
-### 대구 남구, 대만 관광시장 공략…‘앞산 야경·안지랑 곱창’으로 외국인 잡는다
-- 매체 1곳 · 아이뉴스24
-  - 아이뉴스24: 대만 주요 여행사 관계자 초청&hellip;맞춤형 관광상품 개발 논의 앞산겨울정원부터 야간 미식관광까지&hellip;체류형 국제 관광도시 도약 모색 대구 남구가 앞산의 아름다운 야경과 안지랑곱창골목의 먹거리를 앞세워 대만 관광시장 공략에 나섰다.
-    http://www.inews24.com/view/2037433
 
 ## 국내
 
@@ -263,7 +265,7 @@
 ## 여행업계
 
 ### 이스타항공 신규 유니폼 착용한 걸그룹 엔믹스
-- 매체 4곳 · 뉴스1 · 뉴시스 · 서울경제 · 아시아경제  ← 여러 곳이 썼다
+- 매체 5곳 · 뉴스1 · 뉴시스 · 서울경제 · 세계일보 · 아시아경제  ← 여러 곳이 썼다
   - 뉴시스: [서울=뉴시스] 공항사진기자단 = 걸그룹 엔믹스가 15일 서울 강서구 메이필드호텔에서 열린 이스타항공 'CI-객실 승무원 유니폼 공개 행사'에서 새 유니폼을 입고 기념촬영을 하고 있다. 2026.12.15.
     https://www.newsis.com/view/NISI20261215_0021568841
   - 뉴시스: 15일 서울 강서구 메이필드호텔에서 조중석 이스타항공 대표이사가 신규 유니폼 디자인을 공개하고 있다
@@ -306,6 +308,17 @@
   - 국민일보: K팝을 듣고 한국 드라마를 보는 데서 출발한 한류가 관광과 소비, 학습 등으로 확장되고 있다는 분석이 나왔다. 문화체육관광부는 15일 2022년 1월 1일부터 올해 10월 10일까지 26개국 135개 매체에 실린 한국 문화 관련 기사 20만1288건을 분석한 결과를 발
     https://www.kmib.co.kr/article/20261215500247
 
+### 종근당, 소비자중심경영 명예의 전당 선정…7회 연속 사업자 지정
+- 매체 4곳 · TTL뉴스 · 문화일보 · 서울경제 · 이데일리  ← 여러 곳이 썼다
+  - TTL뉴스: 종근당이 소비자 의견을 의약품 개발과 품질 개선에 반영해 소비자중심경영(CCM) 사업자 7회 연속 지정과 명예의 전당 선정을 이뤘다. 고객의 소리를 통합 관리하는 시스템과 의료현장 중심 소통을 통해 소비자중심경영 체계를 이어온 결과다.
+    http://www.ttlnews.com/news/articleView.html?idxno=3172166
+  - 서울경제: 롯데글로벌로지스는 ‘2026년 소비자중심경영(CCM·Consumer Centered Management) 사업자 지정확인서 및 우수기업 포상 수여식’에서 CCM 사업자로 재지정되었다고 14일 밝혔다. 공정거래위원회가 주관하며 한국소비자원이 기업을 평가하는 CCM 사업자
+    https://www.sedaily.com/article/20126243
+  - 문화일보: 배드민턴대표팀의 후원사 동승통상(요넥스코리아)이 6회 연속 소비자중심경영(CCM) 사업자로 지정됐다. 동승통상은 11일 공정거래위원회로부터 소비자중심경영 사업자로 지정됐다.
+    https://www.munhwa.com/article/11638261
+  - 이데일리: 고객의 목소리(VOC)를 기반으로 제품과 서비스 개선 체계를 구축하고, AI 기반 상담 시스템을 고도화하는 등 소비자중심경영 실천한 중소기업이 공로를 인정받았다. 지난 11일 서울 송파구 롯데호텔에서 열린 '2026년 CCM 사업자 지정 포상 수여식' 수상자들이 기.
+    https://www.edaily.co.kr/News/Read?newsId=01453046645678520&mediaCodeNo=257
+
 ### 하나투어, 2030세대 중심 ‘밍글링 투어’ 65세까지 확대…또래여행, 나이도 취향도 비슷해 더 재밌다
 - 매체 3곳 · 중소기업신문 · 투어코리아 · 트래블데일리  ← 여러 곳이 썼다
   - 투어코리아: [투어코리아=조성란 기자] 하나투어(대표 조좌진)가 기존 2030세대 중심으로 운영해 온 또래 여행 상품 ‘밍글링 투어’를 20~65세 대상의 4개 라인업으로 확대 개편하고, 이를 기념해 ‘Be a Mingler’ 리브랜딩 프로모션을 진행한다.
@@ -342,23 +355,14 @@
   - 중앙일보: 15일 서울 강서구 서울김포비즈니스항공센터 격납고에서 걸그룹 엔믹스가 이스타항공의 새 객실승무원 유니폼을 입고 기념촬영을 하고 있다. 내년 창립 20주년을 맞는 이스타항공은 이날 새로운 기업 이미지(CI)와 안전·활동성을 강화한 유니폼을 공개했다.
     https://www.joongang.co.kr/article/25487856
 
-### 4억명 여정 함께한 색동날개…아시아나 38년 비행 마치다
-- 매체 3곳 · 뉴스웍스 · 디지털데일리 · 머니투데이  ← 여러 곳이 썼다
-  - 디지털데일리: 1988년부터 2006년까지 사용된 아시아나항공의 초기 항공기 도장(리버리).[사진=아시아나항공][디지털데일리 윤서연기자] 1988년 항공기 2대로 시작해 38년간 약 4억4458...
-    https://www.ddaily.co.kr/page/view/2026121515531783681
-  - 머니투데이: 15일 아시아나항공에 따르면 창립 이후 올해 3분기까지 누적 수송객은 4억4458만명으로 집계됐다. 같은 기간 누적 매출액은 132조7548억원, 도입한 항공기는 여객기 175대와 화물기 12대 등 총 187대에 달한다.
-    https://www.mt.co.kr/industry/2026/12/15/2026121515002052475
-  - 뉴스웍스: [뉴스웍스=김현일 기자] '색동날개'의 비행이 종료를 앞뒀다. 1988년 항공기 2대와 매출 2억원으로 날아오른 아시아나항공이 오는 17일 통합 대한항공 출범과
-    https://www.newsworks.co.kr/news/articleView.html?idxno=906837
-
-### 이스타항공 유니폼 공개 행사, 발표하는 조중석 대표이사
-- 매체 3곳 · 뉴시스 · 아시아경제 · 연합뉴스  ← 여러 곳이 썼다
-  - 연합뉴스: (서울=연합뉴스) 조중석 이스타항공 대표이사가 15일 서울 강서구 메이필드호텔에서 열린 이스타항공 'CI-객실 승무원 유니폼 공개 행사'에서 사. ..
-    https://www.yna.co.kr/view/PYH20261215100700013
-  - 뉴시스: [서울=뉴시스] 공항사진기자단 = 조중석 이스타항공 대표가 15일 서울 강서구 메이필드호텔에서 열린 이스타항공 'CI-객실 승무원 유니폼 공개 행사'에 참석해 사업 계획 발표하고 있다. 2026.12.15.
-    https://www.newsis.com/view/NISI20261215_0021568849
-  - 아시아경제: 15일 서울 강서구 메이필드호텔에서 열린 이스타항공 신규 CI·BI·유니폼 공개 행사에서 걸그룹 엔믹스가 신규 유.
-    https://www.asiae.co.kr/article/2026121514340249454
+### 아시아나 38년 만에 '색동 날개' 접는다… "OZ 마법사 이제 안녕"
+- 매체 3곳 · 전남일보|진일보 · 조선일보 · 한국일보  ← 여러 곳이 썼다
+  - 한국일보: ① 대한항공 통합 출범으로 아시아나항공은 38년 운항을 마치고 역사 속으로 사라지게 됐습니다. ② 아시아나항공의 마지막 운항은 16일 도쿄 나리타발 인천행 OZ1073편으로 알려졌으며 좌석이 거의 만석입니다.
+    https://www.hankookilbo.com/news/article/A2026121317100005092
+  - 조선일보: 1988년 첫 운항을 시작한 아시아나항공이 38년간의 운항을 마치고 역사의 뒤안길로 사라진다. 대한항공과의 선의의 경쟁을 통해 항공 서비스의 질적 성장을 견인했으나, 경영 악화와 코로나19 위기를 거치며 대한항공과의 통합이 결정되었다.
+    https://www.chosun.com/opinion/manmulsang/2026/12/15/7FXCBMMIHBBQTFT6BMOZXQIZ4I/
+  - 전남일보|진일보: 아시아나항공이 1988년 항공기 2대로 시작해 약 4억4458만명의 승객을 실어 나르며 38년간 한국 항공산업의 한 축을 담당해왔으나, 오는 17일 대한항공과의
+    https://www.jnilbo.com/news/articleView.html?idxno=90000093835
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 34건)
 
@@ -568,6 +572,13 @@
   - 퍼블릭타임스: 
     https://www.public25.com/news/articleView.html?idxno=60240
 
+### [stage] 최재림·전동석·박강현의 '오페라의 유령', 마지막 티켓 잡으려면?
+- 매체 2곳 · 서울자치신문 · 파이낸셜뉴스
+  - 파이낸셜뉴스: 뮤지컬 '오페라의 유령' 40주년 스페셜 시즌의 마지막 티켓 예매가 크리스마스이브인 오는 24일 오후 2시 시작된다. 공식 예매처는 NOL티켓, 예스24, 메타클럽 앱, 클립서비스다.
+    https://www.fnnews.com/news/202612150831523742
+  - 서울자치신문: 12월 22일 개막을 앞둔 뮤지컬 40주년 스페셜 시즌(주최: 클립서비스, 제작: 에스앤코, 프로듀서: 설도권, 김병석, 신동원)의 마지막 티켓 오픈이 크리스마스이브인 12월 24일(목) 오후 2시로 확정됐다. 주요 좌석이 빠르게 매진되며 변함없는 명작의 힘을 보여주는 의 이번 티켓 오
+    https://www.onseoul.net/news/articleView.html?idxno=47754
+
 ### [stage] 조수미, 빈 요한 슈트라우스 오케스트라와 새해 무대
 - 매체 1곳 · 동아일보
   - 동아일보: 소프라노 조수미(64)가 왈츠 선율에 맞춰 새해를 여는 ‘신년음악회’ 무대에 오른다. 롯데문화재단은 “내년 1월 18일 서울 송파구 롯데콘서트홀에서 조수미와 오스트리아 ‘빈 요한 슈트라우스 오케스트라’가 함께하는 신년음악회를 개최한다”고 15일 밝혔다.
@@ -585,15 +596,8 @@
   - 미디어투데이: 
     http://www.mediatoday.asia/1917254
 
-### [stage] '무릎 부상' 윤현민→'첫 연극' 윤가이 총출동..16년 만 돌아온 '리턴 투 햄릿'[종합]
-- 매체 2곳 · iMBC 연예 · 스타뉴스
-  - 스타뉴스: 장진 감독을 필두로, 부상 투혼을 벌이는 윤현민부터 첫 상업극에 도전하는 윤가이까지 내로라하는 배우들이 '리턴 투 햄릿' 무대에 오른다.
-    https://www.starnewskorea.com/star/2026/12/15/2026121511583981980
-  - iMBC 연예: 출연배우들이 15일 오후 서울 종로구 예스24스테이지에서 열린 연극 ‘리턴 투 햄릿’ 기자간담회에 참석해 포즈를 취하고 있다. ‘리턴 투 햄릿’은 장진 감독이 1998년 연출한 연극 '매직타임'을 2011년 지금의 제목으로 바꿔 공연한 작품으로, 연극 '햄릿'을 공연하는 배우들의 무대 
-    https://enews.imbc.com/News/RetrieveNewsInfo/528218
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 36개 확인, 사진 줄 0개)
+(자유 이용 사진: 이름 후보 36개 확인, 사진 줄 1개)
 
 ### 🔥 화제(매체 58곳) [music] "공연 한 번에 166억 수익"…BTS, 폴스타 연말 투어 차트 1위
 - 매체 2곳 · 연합뉴스 · 연합뉴스TV  ← 여러 곳이 썼다
@@ -601,6 +605,13 @@
     https://www.yna.co.kr/view/AKR20261212038400005
   - 연합뉴스TV: 그룹 방탄소년단(BTS)이 새 월드투어 ’아리랑’으로 미국 빌보드에 이어 공연 전문지 폴스타의 연말 투어 차트에서도 정상에 올랐습니다. 현지 시간 11일 발표된 폴스타의 2026년 연말 결산에 따르면, 방탄소년단은 ’월드와이드 톱 투어링 아티스트’ 부문에서 브루노 마스
     https://www.yonhapnewstv.co.kr/news/AKR20261212172713pl8
+
+### 🔥 화제(매체 12곳) [movie] 전주국제영화제 제작·투자작 '개인과 군중의, 몸'...미국 '2027 선댄스영화제' 공식 초청
+- 매체 2곳 · 매일일보 · 전북의소리  ← 여러 곳이 썼다
+  - 전북의소리: 전주국제영화제(공동 집행위원장 민성욱·정준호)가 제작·투자한 마르타 포피보다(Marta POPIVODA) 감독의 〈개인과 군중의, 몸 Body in Plural〉이 미국 최대 독립영화제인 '2027 선댄스영화제(2027 Sundance Film Festival)'에 공식 초청됐다.
+    https://www.jbsori.com/news/articleView.html?idxno=18362
+  - 매일일보: 매일일보 = 김종혁 기자 | 전주국제영화제가 제작·투자한 마르타 포피보다(Marta POPIVODA) 감독의 '개인과 군중의, 몸 Body in Plural'이
+    https://www.m-i.kr/news/articleView.html?idxno=2030690
 
 ### 🔥 화제(매체 10곳) [startrip] 마동석 '범죄도시5', 2027년 개봉 확정…5세대 빌런 김재영과 격돌하는 론칭 예고편 공개
 - 매체 5곳 · iMBC 연예 · 금강일보 · 맥스무비닷컴 · 스타뉴스 · 프레임리스  ← 여러 곳이 썼다
@@ -612,11 +623,6 @@
     https://www.frame-less.co.kr/news/articleView.html?idxno=6521
   - 스타뉴스: 범죄 액션 시리즈 '범죄도시5'가 2027년 개봉을 확정했다. 14일 배급사 ABO엔터테인먼트는 '범죄도시5' 2027년 개봉을 확정하고 런칭 예고편 2종을 공개했다.
     https://www.starnewskorea.com/movie/2026/12/14/2026121409474364709
-
-### 🔥 화제(매체 7곳) [movie] 전주국제영화제 제작·투자작 '개인과 군중의, 몸'...미국 '2027 선댄스영화제' 공식 초청
-- 매체 1곳 · 전북의소리
-  - 전북의소리: 전주국제영화제(공동 집행위원장 민성욱·정준호)가 제작·투자한 마르타 포피보다(Marta POPIVODA) 감독의 〈개인과 군중의, 몸 Body in Plural〉이 미국 최대 독립영화제인 '2027 선댄스영화제(2027 Sundance Film Festival)'에 공식 초청됐다.
-    https://www.jbsori.com/news/articleView.html?idxno=18362
 
 ### 🔥 화제(매체 6곳) [movie] god, 완전체 콘서트, 영화로 만난다
 - 매체 2곳 · 조이뉴스24 · 파이낸셜포스트  ← 여러 곳이 썼다
@@ -639,6 +645,21 @@
   - 스페셜타임스: 쇼박스가 올해 선보인 한국 영화 5편의 누적 관객 수가 3000만 명을 돌파했다. 영화 '폭설'이 지난 13일 130만 관객을 넘어서며 최종 기록을 완성했다.
     https://www.specialtimes.co.kr/news/articleView.html?idxno=498131
 
+### 🔥 화제(매체 3곳) [startrip] '너의 그라운드' 한효주·공명·성준·김신록, 캐릭터 포스터 공개
+- 매체 2곳 · iMBC 연예 · 재경일보  ← 여러 곳이 썼다
+- 사진(자유 이용, 성준): `![성준 · 사진 acrofan.com · CC BY-SA 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/8/89/Sung_Joon_from_acrofan.jpg)`
+  - iMBC 연예: MBC 새 금토드라마 '너의 그라운드'가 한효주, 공명, 성준, 김신록의 캐릭터 포스터를 공개하며 네 인물이 펼쳐갈 각자의 승부를 예고했다. 오는 12월 25일(금) 밤 9시 50분 첫 방송되는 MBC '너의 그라운드'(기획 권성창, 남궁성우 / 연출 이상엽, 강채원 / 극본 황해연 /
+    https://enews.imbc.com/News/RetrieveNewsInfo/528149
+  - 재경일보: 
+    https://news.jkn.co.kr/post/1168509
+
+### 🔥 화제(매체 3곳) [startrip] 아이유, 내년 1월 4일 정규 6집 발매…새 월드투어 나선다
+- 매체 2곳 · YTN · 뉴스핌  ← 여러 곳이 썼다
+  - 뉴스핌: [서울=뉴스핌] 이지은 기자 = 가수 아이유가 내년 1월 4일 정규 6집을 발매하고 새 월드투어를 개최한다. 소속사 EDAM엔터테인먼트는 지난 14일, 15일에 아이유의 2027년 월드투어 포스터 2종과 정규 6집 스케줄러를 차례로 공개했다.
+    https://www.newspim.com/news/view/20261215000079
+  - YTN: 가수 아이유가 다음 달 6년 만의 정규 앨범으로 돌아옵니다. 소속사 이담엔터테인먼트는 아이유가 다음 달 4일, 정규 5집 '라일락'의 후속작을 낸다고 밝혔습니다.
+    https://www.ytn.co.kr/_ln/0106_202612151139199039
+
 ### 🔥 화제(매체 3곳) [drama] 이준혁 새 드라마 '각성' 첫 스틸 공개⋯내년 1월 첫선
 - 매체 1곳 · 이투데이
   - 이투데이: ▲SBS 새 금토드라마 '각성' 스틸. (사진제공=SBS)배우 이준혁이 데뷔 후 처음으로 구마 사제에 도전한다.
@@ -651,18 +672,6 @@
   - 뉴스인사이드: 배우 정호연이 올해 칸 국제영화제 경쟁 부문 진출에 이어 내년 선댄스 영화제 경쟁 부문까지 연달아 이름을 올리며 글로벌 스크린에서의 입지를 확고히 다지고 있다. 정
     https://www.newsinside.kr/news/articleView.html?idxno=5071314
 
-### 🔥 화제(매체 3곳) [movie] 정호연, 칸 이어 선댄스 간다…美영화 ‘풀문’ 초청
-- 매체 1곳 · JTBC 뉴스
-  - JTBC 뉴스: 정호연이 배우로서 글로벌 행보를 이어간다. 정호연은 미국 독립영화 ‘Full Moon’(풀 문)이 2027 선댄스영화제 미국 극영화 경쟁 부문.
-    https://news.jtbc.co.kr/article/NB12332815
-
-### [startrip] 신민아, 美 할리우드서 여우주연상…매기 강 감독이 직접 시상
-- 매체 2곳 · iMBC 연예 · 스포츠월드  ← 여러 곳이 썼다
-  - 스포츠월드: 배우 신민아가 미국 할리우드에서 여우주연상을 받았다. 신민아는 지난 13일(현지시간) 미국 로스앤젤레스 소피텔 로스앤젤레스 앳 베벌리힐스에서 열린 제2회 ‘KALH Honors’에서 여우주연상(Distinguished Actress Award)을 수상했다.
-    https://www.sportsworldi.com/newsView/20261215505392
-  - iMBC 연예: '재혼황후' 배우 신민아가 미국 할리우드에서 여우주연상을 수상했다. 신민아는 지난 13일(현지시간) 미국 로스앤젤레스 소피텔 로스앤젤레스 앳 베벌리힐스에서 열린 제2회 'KALH Honors'에서 여우주연상 트로피를 거머쥐었다.
-    https://enews.imbc.com/News/RetrieveNewsInfo/528153
-
 ---
 거리 119건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
@@ -674,64 +683,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 275,031회 · 0일 전
+- 채널 JYP Entertainment · 조회수 397,179회 · 1일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
 
 ## [12월 15일 예고] 공명×한효주×유재석×유연석, 네 사람의 케미가 돋보이는 미션 정복기⭐
-- 채널 SBS Entertainment · 조회수 270,164회 · 7일 전
+- 채널 SBS Entertainment · 조회수 270,647회 · 7일 전
 - `@youtube M6Zz5WpiD54` · https://www.youtube.com/watch?v=M6Zz5WpiD54
 
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 261,283회 · 2일 전
+- 채널 KBS Drama · 조회수 265,343회 · 2일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
 
 ## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 247,870회 · 4일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 255,346회 · 4일 전
 - `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
 
 ## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 234,408회 · 3일 전
+- 채널 KBS Drama · 조회수 236,048회 · 3일 전
 - `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
 
 ## [10화 예고] 결국 네가 그렇게 탐내던 왕좌에 앉았구나 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 177,519회 · 3일 전
+- 채널 KBS Drama · 조회수 177,797회 · 3일 전
 - `@youtube b4gbcRD2pDA` · https://www.youtube.com/watch?v=b4gbcRD2pDA
 
 ## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 132,200회 · 4일 전
+- 채널 KBS Drama · 조회수 132,387회 · 4일 전
 - `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
 
 ## [가족관계증명서 100회 예고] ＂감옥 가는 거야?＂, MBC 261214 방송
-- 채널 MBCdrama · 조회수 110,772회 · 4일 전
+- 채널 MBCdrama · 조회수 110,983회 · 4일 전
 - `@youtube Nu43mGlvRbI` · https://www.youtube.com/watch?v=Nu43mGlvRbI
 
 ## [79화 예고] 내 인생에 진짜는 아무것도 없어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 107,252회 · 1일 전
+- 채널 KBS Drama · 조회수 109,170회 · 1일 전
 - `@youtube 1RyUX46D1r4` · https://www.youtube.com/watch?v=1RyUX46D1r4
 
 ## [77화 예고] 이번엔 정말 믿어도 되는거죠? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 103,308회 · 5일 전
+- 채널 KBS Drama · 조회수 103,457회 · 5일 전
 - `@youtube n3PqvRDKgtA` · https://www.youtube.com/watch?v=n3PqvRDKgtA
 
 ## [11화 예고] 당의 창과 신라의 방패가 만난다면... [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 94,177회 · 2일 전
+- 채널 KBS Drama · 조회수 95,689회 · 2일 전
 - `@youtube bKR2ApI4GnU` · https://www.youtube.com/watch?v=bKR2ApI4GnU
 
 ## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
-- 채널 JTBC Drama · 조회수 73,102회 · 2일 전
+- 채널 JTBC Drama · 조회수 75,065회 · 2일 전
 - `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
 
 ## [가족관계증명서 99회 예고] ＂죽었나 봐...＂, MBC 261211 방송
-- 채널 MBCdrama · 조회수 65,193회 · 5일 전
+- 채널 MBCdrama · 조회수 65,287회 · 5일 전
 - `@youtube 18L0J8lfvOk` · https://www.youtube.com/watch?v=18L0J8lfvOk
 
 ## [56화 예고] 선배가 저 대신 책임지고 그만두신 거예요 [엄마가 미쳤어요] | KBS 방송
-- 채널 KBS Drama · 조회수 62,913회 · 1일 전
+- 채널 KBS Drama · 조회수 65,038회 · 1일 전
 - `@youtube FQvBCClryrQ` · https://www.youtube.com/watch?v=FQvBCClryrQ
 
-## [가족관계증명서 97회 예고] ＂지니도 맛봐야죠＂, MBC 261209 방송
-- 채널 MBCdrama · 조회수 56,980회 · 7일 전
-- `@youtube 5nJxDoCXml4` · https://www.youtube.com/watch?v=5nJxDoCXml4
+## [가족관계증명서 101회 예고] ＂100억까지 가능할까요?＂, MBC 261215 방송
+- 채널 MBCdrama · 조회수 57,371회 · 1일 전
+- `@youtube opLXf0gf180` · https://www.youtube.com/watch?v=opLXf0gf180
 
 
 
@@ -878,34 +887,6 @@ EBS FM <정경의 클래식 클래식> 수요 초대석, 베이스바리톤 안�
 [위대한 수업, 그레이트 마인즈] 케네스 로고프 ‘달러 패권의 미래’ (12월 16일 ~ 12월 22일 평일 밤 11시 45분다음글
 [백세부자] 발명가 남편 대신 평생 가장이 된 아내의 은퇴 작전 (12월 17일 저녁 7시 45분 EBS1)
 목록
-
-## EBS 지식채널e — 12/16 방송
-- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005717647
-- 보도자료 제목: [지식채널e] 12월 14일 ~ 12월 16일 주요 방송 (월~수 밤 12시 40분, EBS1)
-
-지식채널e
-12월 14일~12월 16일 주요 방송
-"우리가 알던 상식이 뒤집힌다!" EBS <지식채널e> 과학·사회 담론을 넘나드는 흥미로운 지적 탐험
-[과학] 가족보다 수십 년 늦게 나타난 알츠하이머병 증상, 한 여성의 뇌에서 찾은 치료의 실마리
-[사회] 몸은 바쁘지만 왠지 모르게 허무한 이유, 일터를 잠식한 '가짜 노동'
-[사회] 버튼을 눌러도 해결되지 않는 답답함, AI 상담 서비스 뒤에 남겨진 것들
-*방송일시: 2026년 12월 14일(월) ~ 12월 16일(수) 밤 12시 40분, EBS1
-우리가 굳게 믿어왔던 과거의 상식과 현대의 통념을 뒤집는 흥미로운 지적 탐험이 시작된다. EBS <지식채널e>는 오는 12월 14일(월)부터 12월 16일(수)까지 한 여성의 뇌에서 발견한 알츠하이머 치료의 실마리에 대해 알아보고, 양질의 노동이 아닌 시간 죽이기로 채워진 가짜노동과, AI상담서비스를 돌아보며 진정한 소통의 의미를 되짚어 보는 등 3편의 다채로운 기획 시리즈를 연속 방송한다.
-“120년째 추적 중” : 12월 14일 (월)
-- 가족보다 수십 년 늦게 나타난 알츠하이머병 증상,
-한 여성의 뇌에서 찾은 치료의 실마리
-1995년 독일의 한 병원에서 90여 년 전 진료기록이 발견됐다. “남편의 이름은요?” 아우구스테 데터는 자신의 이름을 댔다. “아우구스테인 것 같아요.” 1906년 아우구스테가 세상을 떠난 뒤, 그녀를 진료했던 의사는 뇌에서 발견한 두 가지 낯선 흔적을 생전의 증상과 함께 학회에 보고했다. 훗날 이 병은 의사 알로이스 알츠하이머의 이름을 따 ‘알츠하이머병’으로 불리게 됐다.
-과학자들이 먼저 주목한 것은 신경세포 사이에 쌓인 단백질 ‘베타아밀로이드’였다. 2023년 미국에서 이를 줄이는 약이 정식 승인됐지만, 병의 진행을 늦출 뿐 멈추지는 못했다. 그런데 콜롬비아의 한 여성은 40대에 증상이 나타난 가족들과 같은 유전적 변이를 물려받고도 70대가 돼서야 기억력이 떨어지기 시작했다. 뇌에 베타아밀로이드가 오히려 가족들보다 더 많이 쌓여 있었는데, 왜 이 여성의 기억은 더 오래 남았을까?
-실마리는 120년 전 아우구스테의 뇌에서 발견된 두 번째 흔적에 있었다. 이 여성의 뇌에는 실처럼 엉킨 ‘타우’ 단백질이 적었다. 2026년 한 연구에서는 타우 가닥이 더 자라는 것을 막아 새로운 치료의 단서를 찾았다는데. <지식채널e>에서는 사랑하는 사람의 이름을 조금 더 오래 기억할 방법을 찾아온 알츠하이머병 연구의 120년을 되짚는다.
-"배꼽이 배를 초과한 사안에 대한 검토 요청의 건" : 12월 15일(화)
-- 몸은 바쁘지만 왠지 모르게 허무한 이유, 일터를 잠식한 '가짜 노동'
-보고를 위한 보고서, 회의를 위한 회의. 하루 종일 쉴 틈 없이 바빴는데, 퇴근길에 돌아보면 정작 무엇을 했는지 떠오르지 않는 날이 있다. 덴마크의 인류학자 데니스 뇌르마르크와 철학자 아네르스 포그 옌센은 이처럼 바쁘기만 할 뿐 아무런 쓸모를 남기지 않는 일에 '가짜 노동'이라는 이름을 붙였다. 업종도 직급도 가리지 않고, 세계 어느 일터에나 스며 있는 일. 바쁨이 곧 성실함의 증거가 된 일터에서, ‘바쁜 척’ 하는 우리의 시간은 어디로 흘러가고 있을까?
-가짜 노동은 개인의 문제가 아니다. 쓸모보다 바빠 보이는 것에 집중하고, '왜'를 묻기보다 관행을 따르는 편이 안전한 조직의 설계와 문화가 만들어 낸 결과다. 한국의 일터도 예외는 아니다. 직장인들은 일주일 근무시간의 4분의 1가량을 가짜 노동에 쓴다고 답했고, 오래 일하는 나라라는 이름에 비해 생산성은 여전히 하위권에 머문다. 그리고 지금, 서류 작성부터 회의록 정리까지 단숨에 해내는 AI가 일터의 풍경을 바꾸고 있다. 일을 덜어 줄 도구가 생겨난 요즘, 우리는 이제 가짜 노동에서 탈출 할 수 있는 걸까? 아니면 또 다른 ‘가짜 노동’ 탄생의 시작일까?
-이젠 얼마나 오래, 얼마나 많이 일했는가가 아니라 이 노동이 우리의 삶에 무엇을 남기고 있는 지를 질문할 때. <지식채널e>는 ‘바쁜 척’ 뒤에 가려진 가짜 노동의 실체를 짚으며, 우리가 매일 붙들고 있는 일의 본질을 들여다본다.
-"누군가의 소중한 가족이 통화합니다" : 12월 16일(수)
-- 버튼을 눌러도 해결되지 않는 답답함, AI 상담 서비스 뒤에 남겨진 것들
-급한 마음에 건 고객센터 전화에서 기계적인 답변만 반복하는 AI 상담원과 마주할 때, 우리는 편리함 이면의 낯선 단절을 경험한다. 상세한 안내를 기대했지만, 복잡한 문제를 일일이 설명해야 하는 상황 속에서, 우리는 문득 전화 저편에 내 이야기를 들어줄 진짜 사람이 간절해지곤 한다. 기술의 발전은 우리에게 ‘빠른 연결’을 선물했지만, 정작 '진심 어린 소통'은 멀어지게 했다.
-현장의 상담원들이 마주한 현실도 가볍지 않다. AI가 반복적인 업무를 대신하게 됐지만, 정작 상담원에게 남겨진 것은 더 복잡한 문제와 쉽게 가라앉지 않는 고객의 감정이다. 기술이 발전할수록 사람의 일
 
 ## MBC 구해줘! 홈즈 — 12/17 22:00 방송
 - 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37046
