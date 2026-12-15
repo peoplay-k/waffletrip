@@ -7,14 +7,16 @@ kind: 해설
 title: 진에어 인천~기타큐슈 취항 10주년…5625편 운항, 누적 탑승객 82만 명
 source_name: ''
 source_url: ''
-summary: 진에어 인천~기타큐슈 노선이 취항 10주년을 맞았다. 11월 말까지 편도 5625편에 약 82만 명이 탔다. 2023년 운항 재개 뒤 평균 탑승률은 90% 초반이다.
+summary: 진에어 인천~기타큐슈 노선이 취항 10주년을 맞았다. 11월 말까지 편도 5625편에 약 82만 명이 탔다. 2023년 운항 재개
+  뒤 평균 탑승률은 90% 초반이다.
 sources:
 - https://www.newspim.com/news/view/20261215000234
 - https://www.mk.co.kr/news/business/12234648
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73029
-status: approved
+status: published
+published_id: c-6fb159f39ab729384d46d530b2ba5efcfaf22700
+published_on: '2026-12-16'
 ---
-
 진에어의 인천~기타큐슈 노선이 취항 10주년을 맞았다.
 첫 운항은 2016년 12월 13일이었다.
 진에어는 15일 이 노선의 10년 실적을 공개했다.

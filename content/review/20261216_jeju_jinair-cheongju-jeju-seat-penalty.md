@@ -7,14 +7,16 @@ kind: 해설
 title: 공정위, 진에어에 이행강제금 107억 원…청주~제주 좌석 유지 의무 위반
 source_name: ''
 source_url: ''
-summary: 공정거래위원회가 진에어에 이행강제금 106억6000만원을 부과했다. 청주~제주 노선 좌석 공급을 유지하라는 조건을 어겼다. 대한항공·아시아나 기업결합 때 붙은 조건이다.
+summary: 공정거래위원회가 진에어에 이행강제금 106억6000만원을 부과했다. 청주~제주 노선 좌석 공급을 유지하라는 조건을 어겼다. 대한항공·아시아나
+  기업결합 때 붙은 조건이다.
 sources:
 - https://www.newsis.com/view/NISX20261215_0003910199
 - https://www.yna.co.kr/view/AKR20261215174600003
 - https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261214.99099004335
-status: approved
+status: published
+published_id: c-5220560592f7186a1ea9d4b924a3ffa52eb5c23e
+published_on: '2026-12-16'
 ---
-
 공정거래위원회가 진에어에 이행강제금 106억6000만원을 물렸다.
 청주~제주 노선의 좌석 공급을 유지하라는 의무를 어겼다는 이유다.
 공정위는 지난 10일 전원회의에서 부과를 의결했다.

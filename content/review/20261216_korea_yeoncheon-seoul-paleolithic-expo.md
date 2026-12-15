@@ -7,14 +7,16 @@ kind: 해설
 title: 연천군·서울관광재단 업무협약…'2029 세계 구석기 엑스포' 해외 홍보 손잡는다
 source_name: ''
 source_url: ''
-summary: 경기 연천군과 서울관광재단이 14일 관광 협력 업무협약을 맺었다. 앞으로 3년간 서울의 해외 관광 네트워크와 연천 유적 자원을 잇는다. '2029 세계 구석기 엑스포' 국제 홍보가 핵심이다.
+summary: 경기 연천군과 서울관광재단이 14일 관광 협력 업무협약을 맺었다. 앞으로 3년간 서울의 해외 관광 네트워크와 연천 유적 자원을 잇는다.
+  '2029 세계 구석기 엑스포' 국제 홍보가 핵심이다.
 sources:
 - https://www.yna.co.kr/view/AKR20261215076600060
 - https://www.dailian.co.kr/news/view/1727622/%EC%84%9C%EC%9A%B8-%EC%B0%BE%EC%9D%80-%EA%B4%80%EA%B4%91%EA%B0%9D-%EC%97%B0%EC%B2%9C%EC%9C%BC%EB%A1%9C%EC%84%9C%EC%9A%B8%EA%B4%80%EA%B4%91%EC%9E%AC%EB%8B%A8-2026
 - https://www.tournews21.com/news/articleView.html?idxno=150503
-status: approved
+status: published
+published_id: c-72656d2ff94b4a7b746dac8a70d5a31a382f4e4e
+published_on: '2026-12-16'
 ---
-
 경기 연천군과 서울관광재단이 관광 분야 업무협약을 맺었다.
 협약식은 14일 서울관광플라자에서 열렸다.
 김병민 서울관광재단 대표이사와 김덕현 연천군수가 협약을 맺었다.

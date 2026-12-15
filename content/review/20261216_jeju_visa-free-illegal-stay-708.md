@@ -7,15 +7,17 @@ kind: 해설
 title: 법무부, 제주 무사증 불법체류 두 달간 708명·고용주 142명 적발
 source_name: ''
 source_url: ''
-summary: 법무부가 두 달간 제주 무사증 불법체류를 단속해 외국인 708명을 적발했다. 불법 고용주도 142명 걸렸다. 법무부는 후속 단속과 제도 보완에 나선다.
+summary: 법무부가 두 달간 제주 무사증 불법체류를 단속해 외국인 708명을 적발했다. 불법 고용주도 142명 걸렸다. 법무부는 후속 단속과
+  제도 보완에 나선다.
 sources:
 - https://www.ytn.co.kr/_ln/0103_202612151500216487
 - https://www.sedaily.com/article/20126843
 - https://news.sbs.co.kr/news/endPage.do?news_id=N1008823388
 - http://www.jejunews.com/news/articleView.html?idxno=2228831
-status: approved
+status: published
+published_id: c-7d6fab4596c1d84a49fbc39ddcf9932bed887dea
+published_on: '2026-12-16'
 ---
-
 제주 무사증(무비자) 입국 제도를 악용한 불법체류가 대거 적발됐다.
 법무부는 두 달 동안 집중단속을 벌였다.
 불법체류·취업 외국인 708명과 불법 고용주 142명을 잡아냈다.
