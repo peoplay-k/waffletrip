@@ -580,8 +580,8 @@
     },
     {
       "date": "2026-12-16",
-      "collected": 4217,
-      "published": 202,
+      "collected": 4215,
+      "published": 222,
       "ours": 3,
       "failed_sources": [
         "guam_pdn",

@@ -74,6 +74,13 @@
   - 호텔앤레스토랑: 글로벌 호스피탈리티 브랜드 릭소스(Rixos)가 지난 10일 베트남 푸꾸옥 혼톰(Hon Thom) 섬에 ‘릭소스 푸꾸옥 베트남(Rixos Phu Quoc Vietnam)’을 개관했다.
     https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22666
 
+### 하노이-호치민 노선은 세계에서 가장 붐비는 노선 중 하나입니다.
+- 매체 2곳 · Thông tấn xã Việt Nam (TTXVN) · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 2026년에 1,160만 석의 좌석이 제공되는 하노이-호치민 노선은 세계에서 가장 붐비는 국내선 노선 상위 4위 안에 들며, 설 연휴 기간에도 항공편 운항이 매우 빡빡합니다.
+    https://www.vietnam.vn/ko/duong-bay-ha-noi-tp-hcm-ban-ron-top-dau-the-gioi
+  - Thông tấn xã Việt Nam (TTXVN): 
+    https://news.google.com/rss/articles/CBMigAZBVV95cUxOVXRCMUNLYkFmLXRKNktSejZNUlJtcmx5M2V4VThVY3ZILVRRR1lKNW52U3NLMXhKMDdldGVpZk53bWY0a0FQeW45Wm51WFhTRXdXQnM3WGdyUXpJYVdOM0w3NWlxVWFHY1l0OF9qVk1qUTNTRElvQnNYU2RSdnl0cEo1NWpWZUpLWTc2RV9tM09Lb1JZc2t3VUVYRlpMd1ZqREhkaFhTYkQ0MXRWdFg2eDBjelRXYVUwTXAyOGlKMDZDSmhVMjlpSng0Q1lTSXZnSlk2M1VUN012UV95Y0VPb3BPWExoYU5LYjU5R193c0xLRW5WUVJvaUNHQVR2bGhDdVNzQ1RCNXNLcHk1QnJvZEFMN1VBUGZ5bnQxWE9oeDRQWmRKbmFZQnVhbkFXRE5uWFpleFhjOHRGc3VqTUFBdGI5N01CUjBLT0FmUHVPekFMSHAtcDEzM0dxV0x5ZnQyTk5qaWRacFpGMGc1ckRUb1Vydzh3a0d6SXRVRU1uS2NNUURiSTVYMmxsQjVwM2lfcHVqeUVKdUp2TmpHZGVHeU1MMklnYlFfb0w0eHhQdHV0Ym9ZNlZTU2thbVAzdkhjSUN3UWFoOVdNS2ZYeDgwQ2lXNnNVLU91WmpENGFoeEhKTE11LS1QQjdsLTFNZEhDOFVZUVRzck5uSVcxWkI2MjdvZWRjd2FLN2JXU0loLU1XNmRpYW5SaDlhc2FQOHdDZW4tWG0zNmVwQ3N2UlIzc1FyMkNVaDFtbUZoVHZCOGNyZmoyY0xia3R3RzNId25iZjdMZGhSMnRwUkh2anlHSmw2aEtyamZPUFVZbTNLS0Z1UjFZWVBrTlVFaEFodVNKMVFsZ2w4TXlvMTBnbldOcmNkSm5yN20yWjVoQmw0ZkJGcTFKTmZ0M25TOGNHbV9MOTRqOFlLOTd4MkJkdmZob1ZlTlUtNUQ4MHhXRHpBczlIMU8tc1VOLUg5enBKdWJucmIxVWtsMHNNY3FETkVuVng2U3dCdExFRXF3aVV3VHA?oc=5
+
 ### 하노이는 문화, 스포츠, 관광 개발 분야에서 자원을 활용하고 획기적인 발전을 이루어냅니다.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
   - vietnam.vn: 하노이시와 문화체육관광부는 2026년부터 2030년까지 문화산업, 관광, 스포츠 및 야간 경제를 진흥하는 주요 과제 이행을 조율하기 위한 계획에 서명했습니다.
@@ -86,12 +93,14 @@
   - 뉴스탭: 베트남 호이안 꾸아다이 해변에 281개 객실과 스위트를 갖춘 ‘호이안 메리어트 리조트 & 스파’가 문을 열었다. 메리어트 인터내셔널은 메리어트 호텔 브랜드의 호이
     https://www.newstap.co.kr/news/articleView.html?idxno=340140
 
-### 다낭시는 푸닌 흑석산 관광지 개발 사업의 114,525.7m² 부지 사용 승인 기한을 연장했습니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 다낭시 인민위원회는 최근 2026년 12월 11일자 결정 제5755/QD-UBND호를 통해 흥꾸엉 ​​관광투자합작회사가 추진하는 푸닌 흑석산 관광 서비스 지역 사업 부지 중 114,525.7m² 규모의 토지 사용 기한을 연장했습니다.
-    https://www.vietnam.vn/ko/da-nang-gia-han-tien-do-su-dung-114-525-7-m2-dat-tai-du-an-khu-du-lich-doi-da-den-phu-ninh
-
 ## 제주
+
+### 제주 무비자 불법체류 외국인, 두 달간 708명·고용주 142명 적발
+- 매체 2곳 · SBS 뉴스 · YTN  ← 여러 곳이 썼다
+  - SBS 뉴스: 
+    https://news.sbs.co.kr/news/endPage.do?news_id=N1008893555
+  - YTN: 법무부는 지난 두 달 동안 제주 무사증 입국 불법체류 집중단속을 통해 불법체류·취업 외국인 708명과 불법 고용주 142명을 적발했습니다. 법무부에 따르면, 적발된 708명 가운데 455명은 불법취업 중이었고 나머지는 체류 기간이 지난 상태였습니다.
+    https://www.ytn.co.kr/_ln/0103_202612151500216487
 
 ### 제주…프랑스서 남미까지 매력 조명
 - 매체 1곳 · 트래블데일리
@@ -112,11 +121,6 @@
 - 매체 1곳 · 제주일보
   - 제주일보: 지난 10월 하순 이후 잦은 비날씨로 제주지역 농작물 피해가 눈덩이처럼 확산되면서 농민들의 속이 시커멓게 타들어가고 있다. 지난 13일부터 시작된 비날씨도 17일까지 이어진 후 18일 잠시 그쳤다가 19~20일 계속될 것으로 예보됐다.
     http://www.jejunews.com/news/articleView.html?idxno=2229454
-
-### 제8회 자청비 제주농촌문화상 개최
-- 매체 1곳 · 제주일보
-  - 제주일보: 15일 제주시 오션스위츠호텔 연회장에서 농협중앙회 제주지역본부, 제주농협운영협의회, 제주일보가 공동 주최한 ‘제8회 자청비 제주농촌문화상’ 시상식에서 수상자와 참가자들이 기념촬영을 하고 있다. 고봉수 기자 15일 제주시 오션스위츠호텔 연회장에서 열린 제8회 자청비제주농촌문화상 시상식에서
-    http://www.jejunews.com/news/articleView.html?idxno=2229448
 
 ## 일본
 
@@ -160,6 +164,11 @@
   - 뉴시스: [방콕(태국)=신화/뉴시스] 유세진 기자 = 태국 내각은 15일, 관광개발 자금 조달과 여행자 보험 제공을 위해 외국인 방문객에게 450바트(약 17만8000원)의 관광세를 부과하는 계획을 승인했다
     https://mobile.newsis.com/view_amp.html?ar_id=NISX20261215_0003910385
 
+### [D-BIZ 글로벌 뉴스] 호텔 레스토랑에서 해변 목적지로…푸켓 카수아리나 비치 클럽, 변신 1주년
+- 매체 1곳 · 데일리비즈온
+  - 데일리비즈온: [태국,방콕=데일리비즈온] 전통적인 호텔 내 레스토랑에서 감각적인 해변 다이닝 공간으로 새롭게 거듭난 지 1년, 두싯 타니 라구나 푸켓의 카수아리나 비치 클럽은
+    https://www.dailybizon.com/news/articleView.html?idxno=72854
+
 ### 내년 태국 가려면 입국세 1만7700원 내야
 - 매체 1곳 · 아주경제
   - 아주경제: 태국 정부가 외국인 관광객 감소에도 불구하고 내년부터 외국인 관광객에게 입국세를 징수하기로 했다. 장기적으로 관광산업의 경쟁력을 높이기 위해 관광 인프라 개선 등.
@@ -174,11 +183,6 @@
 - 매체 1곳 · 뉴스케이
   - 뉴스케이: (C) asiaone태국 정부가 외국인 관광객을 대상으로 1인당 450바트(약 1만 8,000원·17싱가포르달러)의 입국세를 부과하기로 최종 결정했다. 동남아시아 국가 간 관광 유치 경쟁이 격화되고 방태국 외국인 수요가 위축되는 가운데 나온 조치로, 양적 팽창 위주의 관광 산업 구조를 
     https://newsk.net/sg/?idx=177034028&bmode=view
-
-### 태국 피피섬 램통 비치 ‘아웃리거 피피 아일랜드 리조트’, 개관 첫 동계 시즌 운영
-- 매체 1곳 · 디스커버리뉴스(DISCOVERYNEWS)
-  - 디스커버리뉴스(DISCOVERYNEWS): [디스커버리뉴스=정기환 기자] 태국 남부 안다만해의 주요 휴양지인 피피섬 북부 해안에서 자연환경 보존과 지역 토착 문화를 결합한 체류형 리조트가 첫 겨울철 운영 시즌을 맞았다.
-    https://www.discoverynews.kr/news/articleView.html?idxno=1109822
 
 ## 대만
 
@@ -249,12 +253,12 @@
   - 투어코리아: [투어코리아=김종철 기자]연천군이 서울관광재단과 협력해 2029년 세계 구석기 엑스포의 국제 홍보와 외국인 관광객 유치에 나선다. 서울의 글로벌 관광 네트워크를 연천의 역사·생태 관광자원과 연결해 엑스포의 국제적 인지도를 높이고, 행사 이후에도 이어질 관광 수요와 지역경제 활성화 기반을
     https://www.tournews21.com/news/articleView.html?idxno=150503
 
-### 부여군·日 에히메현, 관광 교류 팸투어 추진
-- 매체 2곳 · 뉴시스 · 충남일보  ← 여러 곳이 썼다
-  - 충남일보: [충남일보 신성욱 기자]충남 부여군은 일본 에히메현과 지역 관광자원을 홍보하고 지속적인 관광 교류를 활성화하기 위한 팸투어를 추진했다고 15일 전했다. 이번 팸투어에는 에히메현 현청 관계자와 언론사, 여행사, 한큐교통사, 이요철도 등 일본 현지 관광 분야 기업 관계자들이 참가했다.
-    https://www.chungnamilbo.co.kr/news/articleView.html?idxno=926977
-  - 뉴시스: [부여=뉴시스] 조명휘 기자 = 부여군은 일본 에히메현과 양 지역의 관광자원을 홍보하고 지속적인 관광 교류를 활성화하기 위한 관광 교류 팸투어를 실시다고 15일 밝혔다. 에히메현 현청과 언론사, 여행사, 한큐교통사, 이요철도 등 다양한 관광 분야 기업이 참여해 부여군의 주요 관광지를 직
-    https://www.newsis.com/view/NISX20261215_0003909228
+### 홍삼을 K관광 기념품으로…정관장, 명동에 ‘헤리티지 하우스’ 연다
+- 매체 2곳 · 조선비즈 · 파이낸셜뉴스  ← 여러 곳이 썼다
+  - 조선비즈: 홍삼을 K관광 기념품으로정관장, 명동에 헤리티지 하우스 연다 플래그십 스토어
+    https://biz.chosun.com/distribution/food/2026/12/15/5YX2TLN3CBC7VA5J3GR5XMBNKY/
+  - 파이낸셜뉴스: 정관장이 외국인 관광객의 성지인 서울 중구 명동에 첫 플래그십 스토어를 열고, 글로벌 웰니스 시장 공략에 나선다. 15일 업계에 따르면 정관장은 내년 1월15일 서울 중구 명동에 첫 플래그십 스토어인 '정관장 헤리티지 하우스 1899 명동'을 오픈한다.
+    https://www.fnnews.com/news/202612151850295923
 
 ## 여행업계
 
@@ -317,8 +321,8 @@
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73022
   - 재경일보: 
     https://news.jkn.co.kr/post/1166115
-  - 국제뉴스: 
-    https://news.google.com/rss/articles/CBMibkFVX3lxTE81WGM2djVSbWNyby1SUElvR1lKTUpGdG4wNno1bXloOHA0bFNwal9kUG8wUnNLU0tFWnhzZ2lZNWp3djE2SEpLblNaSlB2UkRiTGxOOVVZSjNJTlljM2ZrZFhmVlpid1JIYUtVNU1R?oc=5
+  - 국제뉴스: (서울=국제뉴스) 박강수 기자 = 아시아나항공이 오는 17일 대한항공과의 통합으로 38년간의 독립 운항을 마친다. 15일 업계에 따르면 대한항공은 이날 아시아나항공과 통합을 마무리하고 단일 항공사로 출범한다.
+    https://www.gukjenews.com/news/articleView.html?idxno=3783122
 
 ### 모두투어, 자유여행 상품 강화
 - 매체 3곳 · 뉴스1 · 주간한국 · 트래블데일리  ← 여러 곳이 썼다
@@ -344,8 +348,8 @@
     https://www.ddaily.co.kr/page/view/2026121515531783681
   - 머니투데이: 15일 아시아나항공에 따르면 창립 이후 올해 3분기까지 누적 수송객은 4억4458만명으로 집계됐다. 같은 기간 누적 매출액은 132조7548억원, 도입한 항공기는 여객기 175대와 화물기 12대 등 총 187대에 달한다.
     https://www.mt.co.kr/industry/2026/12/15/2026121515002052475
-  - 뉴스웍스: 
-    https://news.google.com/rss/articles/CBMib0FVX3lxTE9sRnJySWV2YmJJMGl2MGJVTlJ4MlM4VUtmYll0VFhXYWEta1UwLW55UEt3anprMHZ3T3RfRUFTa1VIR19vZjV5M1hWQVlBS1hLX0Q5eXdWdVFldlJCSnBIanBPZlVpTnE0ZUZoR3g5RdIBc0FVX3lxTE9WazRrVHV1TmNSaXYzY3NNeU5uNkNKRmY4TnF2LXhyYXJGd2VOc1FjejVUSVpLUXFkMWd0d1diVlVSdjNMT05CRE45dTFwSE5QU1dicm1ILWlUemQ2X2pTQW80MURrX092bEFsNE9wWnpFZnc?oc=5
+  - 뉴스웍스: [뉴스웍스=김현일 기자] '색동날개'의 비행이 종료를 앞뒀다. 1988년 항공기 2대와 매출 2억원으로 날아오른 아시아나항공이 오는 17일 통합 대한항공 출범과
+    https://www.newsworks.co.kr/news/articleView.html?idxno=906837
 
 ### 이스타항공 유니폼 공개 행사, 발표하는 조중석 대표이사
 - 매체 3곳 · 뉴시스 · 아시아경제 · 연합뉴스  ← 여러 곳이 썼다
@@ -361,8 +365,9 @@
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
 
-- [2026-12-15·여행업계] “굿바이 아시아나!” 38년 양강 체제 막 내린다
-  https://news.google.com/rss/articles/CBMickFVX3lxTFBYZ25BX3J0NFprWEFOeXBUdnlGaER0bFR3aDBLNGlscDFSd3VtTGE4eVZhcmFIdXlEXzVreVdKWjJldG5Mank0WVlLYXYtT0dKQjBnWDBrUlpvMHYtOXh4RzNHTXFNZGg1c0VUM3VzMF9hQQ?oc=5
+- [2026-12-16·여행업계] “굿바이 아시아나!” 38년 양강 체제 막 내린다
+  12월 16일 아시아나항공이 도쿄(하네다)-김포 OZ1035편을 마지막으로 38년 역사를 마감한다. 1988년 2월 항공기 2대와 국내선 2개 노선으로 출발한 아
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500941
 - ✅ [2026-12-15·베트남] 다낭·나트랑 너머 문화·자연 알리는 베트남
   베트남국가관광청이 휴양지에 쏠린 한국 시장을 문화·자연 등의 상품으로 넓히는 데 나섰다. 마스터카드·베트남항공과 손잡고 현지 결제와 항공 편의도 함께 끌어올린다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500893
@@ -668,40 +673,40 @@
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
 (검색어 34개 · 고른 영상 15개)
 
-## [12월 15일 예고] 공명×한효주×유재석×유연석, 네 사람의 케미가 돋보이는 미션 정복기⭐
-- 채널 SBS Entertainment · 조회수 270,023회 · 7일 전
-- `@youtube M6Zz5WpiD54` · https://www.youtube.com/watch?v=M6Zz5WpiD54
-
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 263,930회 · 0일 전
+- 채널 JYP Entertainment · 조회수 275,031회 · 0일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
 
+## [12월 15일 예고] 공명×한효주×유재석×유연석, 네 사람의 케미가 돋보이는 미션 정복기⭐
+- 채널 SBS Entertainment · 조회수 270,164회 · 7일 전
+- `@youtube M6Zz5WpiD54` · https://www.youtube.com/watch?v=M6Zz5WpiD54
+
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 260,484회 · 2일 전
+- 채널 KBS Drama · 조회수 261,283회 · 2일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
 
 ## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 247,434회 · 4일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 247,870회 · 4일 전
 - `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
 
 ## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 234,165회 · 3일 전
+- 채널 KBS Drama · 조회수 234,408회 · 3일 전
 - `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
 
 ## [10화 예고] 결국 네가 그렇게 탐내던 왕좌에 앉았구나 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 177,451회 · 3일 전
+- 채널 KBS Drama · 조회수 177,519회 · 3일 전
 - `@youtube b4gbcRD2pDA` · https://www.youtube.com/watch?v=b4gbcRD2pDA
 
 ## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 132,149회 · 4일 전
+- 채널 KBS Drama · 조회수 132,200회 · 4일 전
 - `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
 
 ## [가족관계증명서 100회 예고] ＂감옥 가는 거야?＂, MBC 261214 방송
-- 채널 MBCdrama · 조회수 110,719회 · 4일 전
+- 채널 MBCdrama · 조회수 110,772회 · 4일 전
 - `@youtube Nu43mGlvRbI` · https://www.youtube.com/watch?v=Nu43mGlvRbI
 
 ## [79화 예고] 내 인생에 진짜는 아무것도 없어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 106,709회 · 1일 전
+- 채널 KBS Drama · 조회수 107,252회 · 1일 전
 - `@youtube 1RyUX46D1r4` · https://www.youtube.com/watch?v=1RyUX46D1r4
 
 ## [77화 예고] 이번엔 정말 믿어도 되는거죠? [욕망의 덫] | KBS 방송
@@ -709,23 +714,23 @@
 - `@youtube n3PqvRDKgtA` · https://www.youtube.com/watch?v=n3PqvRDKgtA
 
 ## [11화 예고] 당의 창과 신라의 방패가 만난다면... [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 93,819회 · 2일 전
+- 채널 KBS Drama · 조회수 94,177회 · 2일 전
 - `@youtube bKR2ApI4GnU` · https://www.youtube.com/watch?v=bKR2ApI4GnU
 
 ## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
-- 채널 JTBC Drama · 조회수 72,758회 · 2일 전
+- 채널 JTBC Drama · 조회수 73,102회 · 2일 전
 - `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
 
 ## [가족관계증명서 99회 예고] ＂죽었나 봐...＂, MBC 261211 방송
-- 채널 MBCdrama · 조회수 65,189회 · 5일 전
+- 채널 MBCdrama · 조회수 65,193회 · 5일 전
 - `@youtube 18L0J8lfvOk` · https://www.youtube.com/watch?v=18L0J8lfvOk
 
 ## [56화 예고] 선배가 저 대신 책임지고 그만두신 거예요 [엄마가 미쳤어요] | KBS 방송
-- 채널 KBS Drama · 조회수 62,525회 · 1일 전
+- 채널 KBS Drama · 조회수 62,913회 · 1일 전
 - `@youtube FQvBCClryrQ` · https://www.youtube.com/watch?v=FQvBCClryrQ
 
 ## [가족관계증명서 97회 예고] ＂지니도 맛봐야죠＂, MBC 261209 방송
-- 채널 MBCdrama · 조회수 56,925회 · 7일 전
+- 채널 MBCdrama · 조회수 56,980회 · 7일 전
 - `@youtube 5nJxDoCXml4` · https://www.youtube.com/watch?v=5nJxDoCXml4
 
 
@@ -990,5 +995,3 @@ EBS(사장 김유열)는 교육부와 함께 오는 12월 17일부터 18일까�
 2부. 산골 풍류와 별미 - 12월 15일(화)
 푸젠성(福建省)의 천년 고진, 우푸구전(오부고진. 五夫古鎮). 예부터 백련 재배로 이름난 이곳에서 연밭의 연자(蓮子) 수확 풍경을 만난다. 이어 활기 넘치는 장터를 찾아 처음 맛보는 지역 별미, 우푸탕미펀(오부탕미분. 五夫湯米粉)을 맛본다. 마을의 옛 정취가 남아 있는 싱셴구제(흥현고가. 興賢古街)를 거닐며 천년 고진의 풍경도 살펴본다. 이곳은 성리학을 집대성한 주희(朱熹)가 학문을 익히고 제자를 가르쳤던 곳으로, 지금도 그의 발자취가 마을 곳곳에 남아 있다. 주희가 학문을 닦고 후학을 양성했던 흥현서원(興賢書院)과 그가 오갔던 옛 골목길 주자항(朱子巷)을 찾아 유학자의 삶을 들여다본다. 이어 주희의 시호 '문공(文公)'에서 이름이 유래한 탑 모양의 찜 요리 문공채(文公菜)를 맛본다. 다음으로 향한 곳은 중국 차 무역의 역사가 깃든 샤메이춘(하매촌. 下梅村). 과거 산시성 상인들이 개척한 만리차로(萬里茶路)의 출발점으로 차를 전국 각지로 유통하며 번성했던 마을이다. 마을 입구의 조사교(祖師橋)를 지나 전통 차 공방 진상배다방(晉商焙茶坊)을 찾아무이암차의 깊은 풍미를 완성하는 탄배(炭焙)를 만난다. 숯불 위에서 찻잎을 천천히 건조시키는 장인의 손길을 지켜보며 오랜 세월 이어져 온 우이산의 차 문화에 대해 알아본다. 이제 우이산 북동부의 산촌 마을 허우위안춘(후원촌. 後源村)
 
----
-수집 실패: SBS 드라마: Expecting value: line 1 column 1 (char 0) / SBS 예능: Expecting value: line 1 column 1 (char 0) / SBS 교양: Expecting value: line 1 column 1 (char 0)
