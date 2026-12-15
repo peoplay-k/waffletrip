@@ -5,14 +5,17 @@ category: stage
 region: ''
 section: news
 kind: 해설
-title: "이적, 데뷔 30여 년 만에 첫 시드니 단독 공연…내년 3월 27일"
+title: 이적, 데뷔 30여 년 만에 첫 시드니 단독 공연…내년 3월 27일
 source_name: ''
 source_url: ''
-summary: 가수 이적이 2027년 3월 27일 호주 시드니에서 첫 단독 콘서트를 연다. 공연장은 도심의 시티 리사이틀홀이다. 데뷔 30여 년 만에 처음 서는 호주 단독 무대다.
+summary: 가수 이적이 2027년 3월 27일 호주 시드니에서 첫 단독 콘서트를 연다. 공연장은 도심의 시티 리사이틀홀이다. 데뷔 30여 년
+  만에 처음 서는 호주 단독 무대다.
 sources:
-  - https://www.etnews.com/20261214000416
-  - https://www.edaily.co.kr/News/Read?newsId=01430086645678520&mediaCodeNo=257
-status: approved
+- https://www.etnews.com/20261214000416
+- https://www.edaily.co.kr/News/Read?newsId=01430086645678520&mediaCodeNo=257
+status: published
+published_id: c-8791b1e0fefb79af772fdc8307b36c5f1de85ac0
+published_on: '2026-12-15'
 ---
 가수 이적이 호주 시드니에서 처음으로 단독 콘서트를 연다.
 데뷔 30여 년 만이다.

@@ -5,15 +5,18 @@ category: movie
 region: ''
 section: news
 kind: 해설
-title: "'어벤져스: 둠스데이', 개봉 이틀 전 사전 예매 126만 장…역대 2위"
+title: '''어벤져스: 둠스데이'', 개봉 이틀 전 사전 예매 126만 장…역대 2위'
 source_name: ''
 source_url: ''
-summary: "'어벤져스: 둠스데이'가 개봉 이틀 전인 14일 사전 예매량 126만 장을 넘겼다. '인피니티 워'를 제치고 역대 사전 예매 2위에 올랐다. 영화는 16일 국내 개봉한다."
+summary: '''어벤져스: 둠스데이''가 개봉 이틀 전인 14일 사전 예매량 126만 장을 넘겼다. ''인피니티 워''를 제치고 역대 사전 예매
+  2위에 올랐다. 영화는 16일 국내 개봉한다.'
 sources:
-  - https://www.financialpost.co.kr/news/articleView.html?idxno=306575
-  - https://sports.hankooki.com/news/articleView.html?idxno=6945328
-  - https://www.xportsnews.com/article/2228149
-status: approved
+- https://www.financialpost.co.kr/news/articleView.html?idxno=306575
+- https://sports.hankooki.com/news/articleView.html?idxno=6945328
+- https://www.xportsnews.com/article/2228149
+status: published
+published_id: c-3bd817725d5b0acfa593ecf9523d367a0719baf4
+published_on: '2026-12-15'
 ---
 '어벤져스: 둠스데이'가 개봉을 이틀 앞두고 사전 예매량 126만 장을 넘어섰다.
 역대 사전 예매 순위로는 2위다.

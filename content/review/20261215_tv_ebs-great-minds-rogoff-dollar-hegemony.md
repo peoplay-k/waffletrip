@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '위대한 수업, 그레이트 마인즈' 케네스 로고프 '달러 패권의 미래' 5강"
+title: EBS '위대한 수업, 그레이트 마인즈' 케네스 로고프 '달러 패권의 미래' 5강
 source_name: ''
 source_url: ''
-summary: EBS1이 16일부터 22일까지 평일 밤 11시 45분 '위대한 수업, 그레이트 마인즈' 케네스 로고프 편을 방송한다. 주제는 '달러 패권의 미래'로 모두 5강이다. EBS 홈페이지에서 다시 볼 수 있다.
+summary: EBS1이 16일부터 22일까지 평일 밤 11시 45분 '위대한 수업, 그레이트 마인즈' 케네스 로고프 편을 방송한다. 주제는 '달러
+  패권의 미래'로 모두 5강이다. EBS 홈페이지에서 다시 볼 수 있다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005725766
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005725766
+status: published
+published_id: c-abc3c9faa85abbcff2b4b830ec2fa7bb2edf7671
+published_on: '2026-12-15'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 위대한 수업, 그레이트 마인즈 | 구성 · 5강
