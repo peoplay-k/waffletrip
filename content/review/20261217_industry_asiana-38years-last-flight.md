@@ -4,19 +4,21 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "아시아나항공, 38년 비행 마침표…누적 수송객 4억 4458만 명"
+title: 아시아나항공, 38년 비행 마침표…누적 수송객 4억 4458만 명
 source_name: ''
 source_url: ''
-summary: 아시아나항공이 16일 하네다발 김포행 OZ1035편을 끝으로 38년 독립 운항을 마쳤다. 창립 뒤 올해 3분기까지 누적 수송객은 4억 4458만 명이다. 17일부터는 통합 대한항공으로 출범한다.
+summary: 아시아나항공이 16일 하네다발 김포행 OZ1035편을 끝으로 38년 독립 운항을 마쳤다. 창립 뒤 올해 3분기까지 누적 수송객은 4억
+  4458만 명이다. 17일부터는 통합 대한항공으로 출범한다.
 sources:
-  - https://www.traveltimes.co.kr/news/articleView.html?idxno=500941
-  - https://www.mt.co.kr/industry/2026/12/15/2026121515002052475
-  - https://www.newsworks.co.kr/news/articleView.html?idxno=906837
-  - https://www.sedaily.com/article/20127186
-  - https://www.ddaily.co.kr/page/view/2026121515531783681
-status: approved
+- https://www.traveltimes.co.kr/news/articleView.html?idxno=500941
+- https://www.mt.co.kr/industry/2026/12/15/2026121515002052475
+- https://www.newsworks.co.kr/news/articleView.html?idxno=906837
+- https://www.sedaily.com/article/20127186
+- https://www.ddaily.co.kr/page/view/2026121515531783681
+status: published
+published_id: c-2e3aa77915b993efd825d9f8a7af09492b790f7f
+published_on: '2026-12-17'
 ---
-
 아시아나항공이 38년간의 독립 운항을 마무리했다. 16일 도쿄(하네다)발 김포행 OZ1035편이 마지막 비행이다. 17일부터는 대한항공과 통합한 단일 항공사로 출범한다.
 
 아시아나항공은 1988년 2월 항공기 2대와 국내선 2개 노선으로 하늘길에 올랐다. 첫해 매출은 2억 원이었다.
