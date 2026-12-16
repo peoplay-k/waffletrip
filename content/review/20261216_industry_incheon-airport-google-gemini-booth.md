@@ -7,16 +7,18 @@ kind: 해설
 title: 인천공항, 구글과 AI 공동마케팅 협약…27일까지 '제미나이 체험부스'
 source_name: ''
 source_url: ''
-summary: 인천국제공항공사가 구글코리아와 AI 공동마케팅 협약을 맺었다. 27일까지 제1·2여객터미널에서 '제미나이 체험부스'를 운영한다. 여객은 AI와 대화하며 여행 코스를 추천받는다.
+summary: 인천국제공항공사가 구글코리아와 AI 공동마케팅 협약을 맺었다. 27일까지 제1·2여객터미널에서 '제미나이 체험부스'를 운영한다. 여객은
+  AI와 대화하며 여행 코스를 추천받는다.
 sources:
 - https://www.yna.co.kr/view/AKR20261215071200065
 - https://www.newsis.com/view/NISX20261215_0003909264
 - https://www.fnnews.com/news/202612151323154996
 - https://it.chosun.com/news/articleView.html?idxno=3000000003412
 - https://www.addnewsin.com/news/articleView.html?idxno=64713
-status: approved
+status: published
+published_id: c-a5ee8d875522a19286a375a16e16274840e96063
+published_on: '2026-12-16'
 ---
-
 인천국제공항에서 구글의 생성형 인공지능(AI) '제미나이'로 여행 코스를 짤 수 있게 됐다.
 공항을 오가는 여객이 AI와 대화하며 여행지 정보를 얻는 체험 공간이다.
 

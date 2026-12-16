@@ -8,12 +8,14 @@ kind: 보도자료
 title: EBS '백세부자', 두더지 포획기 발명가 남편과 N잡러 아내의 은퇴 작전
 source_name: ''
 source_url: ''
-summary: EBS '백세부자'가 17일 저녁 7시 45분 충남 예산의 발명가 부부를 만난다. 20년째 팔리지 않은 2,300평 땅이 노후 자금을 묶고 있다. 전문가 세 명이 매각 전략과 일자리 해법을 내놓는다.
+summary: EBS '백세부자'가 17일 저녁 7시 45분 충남 예산의 발명가 부부를 만난다. 20년째 팔리지 않은 2,300평 땅이 노후 자금을
+  묶고 있다. 전문가 세 명이 매각 전략과 일자리 해법을 내놓는다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005725522
-status: approved
+status: published
+published_id: c-c5a4d2513212e428a036c569093ce1f475874f94
+published_on: '2026-12-16'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 백세부자
 > 방송 · 2026년 12월 17일(목) 저녁 7시 45분

@@ -8,12 +8,14 @@ kind: 보도자료
 title: EBS FM '정경의 클래식 클래식', 바그너 주역 맡은 베이스바리톤 안민수
 source_name: ''
 source_url: ''
-summary: EBS FM '정경의 클래식 클래식'이 16일 오전 10시 베이스바리톤 안민수를 초대한다. 그는 잘츠부르크에서 바그너 오페라 주역으로 무대에 섰다. 아내인 피아니스트 신미정과 라이브 무대도 꾸민다.
+summary: EBS FM '정경의 클래식 클래식'이 16일 오전 10시 베이스바리톤 안민수를 초대한다. 그는 잘츠부르크에서 바그너 오페라 주역으로
+  무대에 섰다. 아내인 피아니스트 신미정과 라이브 무대도 꾸민다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005725527
-status: approved
+status: published
+published_id: c-4b0a0d4d5803f82026bc6a29e4198670a82217a2
+published_on: '2026-12-16'
 ---
-
 > **방송 정보**
 > 채널 · EBS FM | 프로그램 · 정경의 클래식 클래식 | 코너 · 수요 초대석
 > 방송 · 2026년 12월 16일(수) 오전 10시

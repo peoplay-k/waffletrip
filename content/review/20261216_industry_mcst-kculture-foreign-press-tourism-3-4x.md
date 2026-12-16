@@ -7,16 +7,18 @@ kind: 해설
 title: 문체부, 해외 뉴스 속 K컬처 분석…방한 관광 다룬 기사 5년 새 3.4배
 source_name: ''
 source_url: ''
-summary: 문화체육관광부가 해외 기사 20만1288건을 분석한 결과를 15일 내놨다. 방한 관광을 다룬 기사가 5년 새 3.4배로 늘었다. 관심 분야는 뷰티·관광·애니메이션으로 넓어졌다.
+summary: 문화체육관광부가 해외 기사 20만1288건을 분석한 결과를 15일 내놨다. 방한 관광을 다룬 기사가 5년 새 3.4배로 늘었다. 관심
+  분야는 뷰티·관광·애니메이션으로 넓어졌다.
 sources:
 - https://www.newspim.com/news/view/20261215000040
 - https://www.donga.com/news/Culture/article/all/20261215/135202704/1
 - https://www.kmib.co.kr/article/20261215500247
 - https://www.joongang.co.kr/article/25487622
 - https://www.korean-culture.org/koreanet/view.do?seq=1056371&page=1&pageSize=10&photoPageSize=6&totalCount=0&searchType=null&searchText=&searchCondition=1&cateCode=
-status: approved
+status: published
+published_id: c-074df1782f79724c3dd9d43603f5f6e9be8a36e1
+published_on: '2026-12-16'
 ---
-
 해외 뉴스가 한국 문화를 다루는 방식이 달라졌다.
 K팝과 드라마를 넘어 한국 여행과 소비로 시선이 옮겨가고 있다.
 한국 대중문화에 대한 관심이 방한 관광으로 이어졌다는 내용의 해외 기사가 5년 새 3.4배로 늘었다.

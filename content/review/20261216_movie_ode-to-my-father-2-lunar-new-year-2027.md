@@ -8,15 +8,17 @@ kind: 해설
 title: '''국제시장2'' 2027년 설 연휴 개봉…이성민·강하늘, 윤제균 감독 연출'
 source_name: ''
 source_url: ''
-summary: CJ ENM이 '국제시장2'를 2027년 설 연휴에 개봉한다고 14일 밝혔다. 전작은 1427만 관객을 모은 천만 영화다. 이성민·강하늘이 출연하고 윤제균 감독이 연출한다.
+summary: CJ ENM이 '국제시장2'를 2027년 설 연휴에 개봉한다고 14일 밝혔다. 전작은 1427만 관객을 모은 천만 영화다. 이성민·강하늘이
+  출연하고 윤제균 감독이 연출한다.
 sources:
 - https://www.joynews24.com/view/2037069
 - https://enews.imbc.com/News/RetrieveNewsInfo/528032
 - https://www.chosun.com/entertainments/movie/2026/12/14/GI2GKODDGQ2GINLFMNSTEMZRMI/
 - https://www.maxmovie.com/news/articleView.html?idxno=503443
-status: approved
+status: published
+published_id: c-f1ce487cee03c413817f2d5f0a8d80c2c615c36d
+published_on: '2026-12-16'
 ---
-
 1427만 관객을 모은 '국제시장'의 속편이 온다.
 '국제시장2'가 2027년 설 연휴 극장가에 걸린다.
 전작 이후 13년 만의 후속작이다.

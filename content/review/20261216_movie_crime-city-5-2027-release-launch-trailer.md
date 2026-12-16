@@ -8,15 +8,17 @@ kind: 해설
 title: 마동석 '범죄도시5' 2027년 개봉 확정…새 빌런 김재영, 런칭 예고편 2종
 source_name: ''
 source_url: ''
-summary: '''범죄도시5''가 2027년 개봉을 확정했다. 배급사가 14일 런칭 예고편 2종을 공개했다. 새 빌런 ''이강태''는 김재영이 맡는다.'
+summary: '''범죄도시5''가 2027년 개봉을 확정했다. 배급사가 14일 런칭 예고편 2종을 공개했다. 새 빌런 ''이강태''는 김재영이
+  맡는다.'
 sources:
 - https://ent.sbs.co.kr/news/article.do?article_id=E10010325893
 - https://enews.imbc.com/News/RetrieveNewsInfo/528040
 - https://www.starnewskorea.com/movie/2026/12/14/2026121409474364709
 - https://www.maxmovie.com/news/articleView.html?idxno=503445
-status: approved
+status: published
+published_id: c-967372bc76896fa13d248d302a9760dba1cccecf
+published_on: '2026-12-16'
 ---
-
 마동석의 '범죄도시' 시리즈가 다섯 번째 이야기로 돌아온다.
 '범죄도시5'가 2027년 개봉을 확정하고 첫 예고편을 내놨다.
 3년 만의 새 편이다.

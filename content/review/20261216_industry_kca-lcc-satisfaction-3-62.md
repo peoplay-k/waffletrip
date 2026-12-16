@@ -7,15 +7,17 @@ kind: 해설
 title: 저비용항공사 종합만족도 3.62점…불만·피해 64%는 '운항 지연'
 source_name: ''
 source_url: ''
-summary: 한국소비자원이 국내 저비용항공사 5곳의 만족도를 조사했다. 종합만족도는 5점 만점에 평균 3.62점이었다. 불만·피해 가운데 64%가 '운항 지연'이었다.
+summary: 한국소비자원이 국내 저비용항공사 5곳의 만족도를 조사했다. 종합만족도는 5점 만점에 평균 3.62점이었다. 불만·피해 가운데 64%가
+  '운항 지연'이었다.
 sources:
 - https://www.yna.co.kr/view/AKR20261211134800030
 - https://www.cfnews.kr/mobile/article.html?no=114255
 - https://www.tournews21.com/news/articleView.html?idxno=150361
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73039
-status: approved
+status: published
+published_id: c-44d4776d6cc9e3be0832216e08fde3bd298a4663
+published_on: '2026-12-16'
 ---
-
 저비용항공사(LCC) 이용객은 싼 항공권과 간편한 예약에 점수를 줬다.
 반면 운항 지연에는 가장 큰 불만을 드러냈다.
 한국소비자원이 국내 LCC 5곳을 비교한 결과다.
