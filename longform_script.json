@@ -15,7 +15,7 @@
       ],
       "count": 16,
       "photos": [
-        "assets/photos/vietnam/PEO_3322.webp",
+        "assets/photos/vietnam/PEO_3317.webp",
         "assets/photos/jeju/DSC01484.webp"
       ]
     }
@@ -102,7 +102,7 @@
     "region": "vietnam",
     "count": 3,
     "narration": "베트남 소식입니다.",
-    "photo": "assets/photos/vietnam/PEO_3327.webp"
+    "photo": "assets/photos/vietnam/PEO_3330.webp"
   },
   {
     "kind": "story",
@@ -112,7 +112,7 @@
     "summary": "메리어트 인터내셔널이 베트남 호이안 꾸아다이 해변에 281개 객실 규모 '호이안 메리어트 리조트 & 스파'를 열었다. 메리어트 호텔 브랜드의 호이안 첫 진출이다. 도자기 공방 등 지역 체험 시설을 갖췄다",
     "outlet": "",
     "narration": "메리어트 인터내셔널이 베트남 호이안 꾸아다이 해변에 281개 객실 규모 '호이안 메리어트 리조트 & 스파'를 열었다. 메리어트 호텔 브랜드의 호이안 첫 진출이다.",
-    "photo": "assets/photos/vietnam/n_PEO_3425_ce9bf2.webp"
+    "photo": "assets/photos/vietnam/n__MG_9693_7a8129.webp"
   },
   {
     "kind": "story",
@@ -122,7 +122,7 @@
     "summary": "베트남이 2027년 외국인 관광객 2800만~2900만 명 유치를 목표로 내걸었다. 방문객 수보다 1인당 지출과 체류 기간을 늘리는 쪽으로 방향을 잡았다. 베트남국가관광청은 다낭·나트랑에 쏠린 한국 수요를 문화·자연 상품으로 넓힌다",
     "outlet": "",
     "narration": "베트남이 2027년 외국인 관광객 2800만~2900만 명 유치를 목표로 내걸었다. 방문객 수보다 1인당 지출과 체류 기간을 늘리는 쪽으로 방향을 잡았다.",
-    "photo": "assets/photos/vietnam/n_PEO_2572_76cbff.webp"
+    "photo": "assets/photos/vietnam/n_PEO_7109_f136ec.webp"
   },
   {
     "kind": "story",
@@ -132,7 +132,7 @@
     "summary": "OAG가 10일 발표한 순위에서 하노이~호찌민 노선이 세계 국내선 4위에 올랐다. 올해 왕복 공급석은 1160만 석이다. 지난해보다 5% 늘었다",
     "outlet": "",
     "narration": "OAG가 10일 발표한 순위에서 하노이~호찌민 노선이 세계 국내선 4위에 올랐다. 올해 왕복 공급석은 1160만 석이다.",
-    "photo": "assets/photos/vietnam/n_PEO_2833_171db2.webp"
+    "photo": "assets/photos/vietnam/PEO_3318.webp"
   },
   {
     "kind": "section",
@@ -179,6 +179,15 @@
     "kind": "story",
     "n": 1,
     "total": 3,
+    "headline": "제주관광공사·제주ICC, 2027년 대형 국제행사 유치 전략 협의",
+    "summary": "제주관광공사와 제주국제컨벤션센터가 15일 실무 협의를 열었다. 겨울 비수기를 넘기 위해 2027년 대형 국제행사 유치 전략을 논의했다. 기업회의 등 마이스 수요로 관광객 공백을 메우겠다는 계획이다",
+    "outlet": "",
+    "narration": "제주관광공사와 제주국제컨벤션센터가 15일 실무 협의를 열었다. 겨울 비수기를 넘기 위해 2027년 대형 국제행사 유치 전략을 논의했다."
+  },
+  {
+    "kind": "story",
+    "n": 2,
+    "total": 3,
     "headline": "공정위, 진에어에 이행강제금 107억 원…청주~제주 좌석 유지 의무 위반",
     "summary": "공정거래위원회가 진에어에 이행강제금 106억6000만원을 부과했다. 청주~제주 노선 좌석 공급을 유지하라는 조건을 어겼다. 대한항공·아시아나 기업결합 때 붙은 조건이다",
     "outlet": "",
@@ -186,7 +195,7 @@
   },
   {
     "kind": "story",
-    "n": 2,
+    "n": 3,
     "total": 3,
     "headline": "법무부, 제주 무사증 불법체류 두 달간 708명·고용주 142명 적발",
     "summary": "법무부가 두 달간 제주 무사증 불법체류를 단속해 외국인 708명을 적발했다. 불법 고용주도 142명 걸렸다. 법무부는 후속 단속과 제도 보완에 나선다",
@@ -194,21 +203,12 @@
     "narration": "법무부가 두 달간 제주 무사증 불법체류를 단속해 외국인 708명을 적발했다. 불법 고용주도 142명 걸렸다."
   },
   {
-    "kind": "story",
-    "n": 3,
-    "total": 3,
-    "headline": "코람코자산운용, 파라다이스와 제주 '메종글래드 제주' 2200억 원에 인수",
-    "summary": "코람코자산운용이 제주 '메종글래드 제주'를 약 2200억 원에 인수한다. 파라다이스그룹이 공동 투자에 참여한다. 이번 인수는 코람코의 세 번째 호텔 투자다",
-    "outlet": "",
-    "narration": "코람코자산운용이 제주 '메종글래드 제주'를 약 2200억 원에 인수한다. 파라다이스그룹이 공동 투자에 참여한다."
-  },
-  {
     "kind": "section",
     "name": "괌",
     "region": "guam",
     "count": 1,
     "narration": "괌 소식입니다.",
-    "photo": "assets/photos/guam/PEO_3343.webp"
+    "photo": "assets/photos/guam/KakaoTalk_20250404_072316086_11.webp"
   },
   {
     "kind": "story",
@@ -218,7 +218,7 @@
     "summary": "노랑풍선이 괌정부관광청과 함께 골프·휴양 결합 상품 '괌 골프 패키지'를 16일 선보였다. 소노펠리체 CC 괌 망길라오와 괌 컨트리클럽 오브 더 퍼시픽 골프장을 이용한다. 동계시즌 골프 여행 수요를 겨냥했다",
     "outlet": "",
     "narration": "노랑풍선이 괌정부관광청과 함께 골프·휴양 결합 상품 '괌 골프 패키지'를 16일 선보였다. 소노펠리체 CC 괌 망길라오와 괌 컨트리클럽 오브 더 퍼시픽 골프장을 이용한다.",
-    "photo": "assets/photos/guam/n_PEO_6120_7d80c3.webp"
+    "photo": "assets/photos/guam/n_PEO_15622_e85769.webp"
   },
   {
     "kind": "section",
@@ -226,7 +226,7 @@
     "region": "saipan",
     "count": 3,
     "narration": "사이판 소식입니다.",
-    "photo": "assets/photos/saipan/n_KakaoTalk_20241206_145744545_25d0f7.webp"
+    "photo": "assets/photos/saipan/PEO_1972.webp"
   },
   {
     "kind": "story",
@@ -236,7 +236,7 @@
     "summary": "이랜드파크가 내년 1월 15일부터 2월 5일까지 부산~사이판 전세기를 주 2회 운항한다. 항공 공급이 줄어든 사이판은 영남권 수요를 직접 공략한다. 마리아나관광청은 제주항공 증편에 6억6000만 원 안팎을 지원하는 것으로 알려졌다",
     "outlet": "",
     "narration": "이랜드파크가 내년 1월 15일부터 2월 5일까지 부산~사이판 전세기를 주 2회 운항한다. 항공 공급이 줄어든 사이판은 영남권 수요를 직접 공략한다.",
-    "photo": "assets/photos/saipan/KakaoTalk_20250411_134734529_01.webp"
+    "photo": "assets/photos/saipan/PEO_1933.webp"
   },
   {
     "kind": "story",
@@ -246,7 +246,7 @@
     "summary": "켄싱턴호텔 사이판이 넉 달 가까운 휴업을 끝내고 24일 재개장한다. 이랜드파크는 PIC 사이판 워터파크를 묶은 겨울 숙박 상품을 내놨다. 필리핀항공은 마닐라~사이판 노선을 10~31일 모두 결항한다",
     "outlet": "",
     "narration": "켄싱턴호텔 사이판이 넉 달 가까운 휴업을 끝내고 24일 재개장한다. 이랜드파크는 PIC 사이판 워터파크를 묶은 겨울 숙박 상품을 내놨다.",
-    "photo": "assets/photos/saipan/n_PEO_2496_7c1670.webp"
+    "photo": "assets/photos/saipan/n_PEO_2597_8f34a8.webp"
   },
   {
     "kind": "story",
@@ -256,7 +256,7 @@
     "summary": "마리아나관광청이 사이판 영어 연수 프로그램 2종을 소개했다. 단체는 '마리아나 교육관광 프로그램', 가족은 겨울방학 영어캠프다. 비행 약 4시간 30분 거리의 미국령이라는 점을 앞세웠다",
     "outlet": "",
     "narration": "마리아나관광청이 사이판 영어 연수 프로그램 2종을 소개했다. 단체는 '마리아나 교육관광 프로그램', 가족은 겨울방학 영어캠프다.",
-    "photo": "assets/photos/saipan/PEO_2082.webp"
+    "photo": "assets/photos/saipan/n_KakaoTalk_20241206_145744545_5a26b4.webp"
   },
   {
     "kind": "title",

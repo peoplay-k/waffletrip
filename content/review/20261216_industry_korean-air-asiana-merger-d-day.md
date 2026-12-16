@@ -4,19 +4,20 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "통합 대한항공 17일 출범…인천공항 체크인카운터 개편, 아시아나 38년 마감"
+title: 통합 대한항공 17일 출범…인천공항 체크인카운터 개편, 아시아나 38년 마감
 source_name: ''
 source_url: ''
-summary: 대한항공과 아시아나항공이 17일 통합 항공사로 출범한다. 국토교통부는 통합 항공사의 운항증명을 최종 승인했다. 인천공항 제2터미널 체크인카운터는 17일부터 운영 방식이 달라진다.
+summary: 대한항공과 아시아나항공이 17일 통합 항공사로 출범한다. 국토교통부는 통합 항공사의 운항증명을 최종 승인했다. 인천공항 제2터미널
+  체크인카운터는 17일부터 운영 방식이 달라진다.
 sources:
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=73022
-  - http://www.kdfnews.com/news/articleView.html?idxno=192353
-  - https://www.traveltimes.co.kr/news/articleView.html?idxno=500933
-  - https://www.mt.co.kr/industry/2026/12/15/2026121515002052475
-  - https://www.newspim.com/news/view/20261215001027
-status: approved
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=73022
+- http://www.kdfnews.com/news/articleView.html?idxno=192353
+- https://www.traveltimes.co.kr/news/articleView.html?idxno=500933
+- https://www.mt.co.kr/industry/2026/12/15/2026121515002052475
+- https://www.newspim.com/news/view/20261215001027
+status: duplicate
+duplicate_of: 20261215_industry_incheon-t2-checkin-counter-reorg.md
 ---
-
 대한항공과 아시아나항공이 17일 하나의 항공사로 출범한다. 아시아나항공은 1988년 첫 비행 이후 38년 만에 독립 운항을 마친다.
 
 대한항공은 16일 국토교통부로부터 통합 항공사의 항공운송사업운항증명(AOC)을 최종 승인받았다고 밝혔다. 항공안전운항체계 변경 검사를 마친 결과다. 출범을 하루 앞두고 운항에 필요한 절차가 모두 끝났다.

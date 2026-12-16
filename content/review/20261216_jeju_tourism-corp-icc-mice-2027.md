@@ -4,16 +4,18 @@ channel: travel
 region: jeju
 section: news
 kind: 보도자료
-title: "제주관광공사·제주ICC, 2027년 대형 국제행사 유치 전략 협의"
+title: 제주관광공사·제주ICC, 2027년 대형 국제행사 유치 전략 협의
 source_name: ''
 source_url: ''
-summary: 제주관광공사와 제주국제컨벤션센터가 15일 실무 협의를 열었다. 겨울 비수기를 넘기 위해 2027년 대형 국제행사 유치 전략을 논의했다. 기업회의 등 마이스 수요로 관광객 공백을 메우겠다는 계획이다.
+summary: 제주관광공사와 제주국제컨벤션센터가 15일 실무 협의를 열었다. 겨울 비수기를 넘기 위해 2027년 대형 국제행사 유치 전략을 논의했다.
+  기업회의 등 마이스 수요로 관광객 공백을 메우겠다는 계획이다.
 sources:
-  - https://www.newsis.com/view/NISX20261216_0003910974
-  - https://www.news1.kr/local/jeju/6389211
-status: approved
+- https://www.newsis.com/view/NISX20261216_0003910974
+- https://www.news1.kr/local/jeju/6389211
+status: published
+published_id: c-b99f77f26426fdff23310f8a3dc8c409358a435b
+published_on: '2026-12-16'
 ---
-
 제주 관광 유관기관이 겨울 비수기를 넘기기 위해 국제행사 유치에 손을 맞잡았다. 기업회의와 국제행사 같은 마이스 수요로 관광객이 줄어드는 철을 채우겠다는 전략이다.
 
 제주관광공사와 제주국제컨벤션센터(ICC)는 15일 제주웰컴센터에서 실무 협의를 열었다고 16일 밝혔다. 이 자리에서 2027년 대형 국제행사 유치 전략을 논의했다.

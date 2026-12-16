@@ -5,15 +5,17 @@ category: movie
 region: ''
 section: news
 kind: 보도자료
-title: "영화 '제로 A.D.: 새로운 시대' 2027년 1월 20일 개봉 확정…1차 예고편 공개"
+title: '영화 ''제로 A.D.: 새로운 시대'' 2027년 1월 20일 개봉 확정…1차 예고편 공개'
 source_name: ''
 source_url: ''
-summary: "바이블 에픽 영화 '제로 A.D.: 새로운 시대'가 2027년 1월 20일 국내 개봉을 확정했다. 1차 예고편도 함께 공개됐다. 예수의 탄생 이면을 그린 작품이다."
+summary: '바이블 에픽 영화 ''제로 A.D.: 새로운 시대''가 2027년 1월 20일 국내 개봉을 확정했다. 1차 예고편도 함께 공개됐다.
+  예수의 탄생 이면을 그린 작품이다.'
 sources:
-  - https://www.topstarnews.net/news/articleView.html?idxno=16300268
-status: approved
+- https://www.topstarnews.net/news/articleView.html?idxno=16300268
+status: published
+published_id: c-c61414840893c077d92cf403d8c83f8ac2d1677d
+published_on: '2026-12-16'
 ---
-
 예수의 탄생 이면을 그린 바이블 에픽 영화 '제로 A.D.: 새로운 시대'가 2027년 1월 20일 국내 관객을 만난다. 개봉일과 함께 1차 예고편이 공개됐다.
 
 작품은 헤로데 왕이 영아 학살을 명령하는 장면에서 출발한다. 마리아와 요셉이 아기를 지키려 도피하는 여정이 이야기를 잇는다. 예고편에는 이 두 갈래의 흐름이 담겼다.
