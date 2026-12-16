@@ -7,15 +7,17 @@ kind: 해설
 title: 기후에너지환경부, '우수 생태관광 프로그램' 5개 첫 인증…울산 철새여행버스 등
 source_name: ''
 source_url: ''
-summary: 기후에너지환경부가 '우수 생태관광 프로그램' 5개를 처음 인증했다. 전국 40곳 생태관광지역의 프로그램을 평가해 골랐다. 울산 철새여행버스와 고창·무등산·제주 프로그램이 들어갔다.
+summary: 기후에너지환경부가 '우수 생태관광 프로그램' 5개를 처음 인증했다. 전국 40곳 생태관광지역의 프로그램을 평가해 골랐다. 울산 철새여행버스와
+  고창·무등산·제주 프로그램이 들어갔다.
 sources:
 - https://www.tournews21.com/news/articleView.html?idxno=150552
 - https://www.yna.co.kr/amp/view/AKR20261216097300530
 - https://mobile.newsis.com/view_amp.html?ar_id=NISX20261216_0003910827
 - https://biz.heraldcorp.com/article/10971388
-status: approved
+status: published
+published_id: c-e06a06a0ca13a2a4b7f22d7b6b2c76f8a6c03465
+published_on: '2026-12-17'
 ---
-
 기후에너지환경부가 '우수 생태관광 프로그램' 5개를 처음 인증했다.
 16일 발표다.
 정부가 생태관광 프로그램에 공식 인증을 준 것은 이번이 처음이다.

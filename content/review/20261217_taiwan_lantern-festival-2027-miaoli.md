@@ -7,14 +7,16 @@ kind: 해설
 title: 2027 대만 등불 축제, 2월 20일 먀오리현서 개막…3월 7일까지
 source_name: ''
 source_url: ''
-summary: '''2027 대만 등불 축제''가 2월 20일부터 3월 7일까지 열린다. 개최지는 대만 북서부 먀오리현이다. 타이베이에서 고속철도로 약 1시간 거리다.'
+summary: '''2027 대만 등불 축제''가 2월 20일부터 3월 7일까지 열린다. 개최지는 대만 북서부 먀오리현이다. 타이베이에서 고속철도로
+  약 1시간 거리다.'
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73051
 - http://www.onews.tv/news/articleView.html?idxno=294063
 - https://www.vegannews.co.kr/news/article.html?no=422682
-status: approved
+status: published
+published_id: c-3c525268a929f1c46cae25a12d30d4da3f51b7bf
+published_on: '2026-12-17'
 ---
-
 대만 등불 축제(台灣燈會)가 2027년에는 먀오리현(苗栗縣)에서 열린다.
 기간은 2월 20일부터 3월 7일까지다.
 정월 대보름에 막을 올린다.

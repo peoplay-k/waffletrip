@@ -7,15 +7,17 @@ kind: 해설
 title: 하와이 올해 13번째 뎅기열 환자 오아후서 확인…마우이·빅아일랜드 강풍 주의보
 source_name: ''
 source_url: ''
-summary: 하와이 주 보건부가 오아후에서 올해 13번째 뎅기열 환자를 확인했다. 13명 중 11명은 태평양 섬나라·지역 여행과 관련됐다. 마우이·빅아일랜드엔 강풍 주의보, 해안엔 위험한 큰 파도가 이어진다.
+summary: 하와이 주 보건부가 오아후에서 올해 13번째 뎅기열 환자를 확인했다. 13명 중 11명은 태평양 섬나라·지역 여행과 관련됐다. 마우이·빅아일랜드엔
+  강풍 주의보, 해안엔 위험한 큰 파도가 이어진다.
 sources:
 - https://www.khon2.com/local-news/hawaii-doh-reports-travel-dengue/
 - https://mauinow.com/2026/12/15/new-travel-related-dengue-case-reported-on-o%ca%bbahu/
 - https://www.hawaiinewsnow.com/2026/12/15/first-alert-forecast-wind-advisory-red-flag-warning/
 - https://www.hawaiinewsnow.com/2026/12/16/first-alert-forecast-huge-surf-windy-conditions-next-few-days/
-status: approved
+status: published
+published_id: c-65a5b00f5a68cbe816bd7ed134db0eaf5e360c79
+published_on: '2026-12-17'
 ---
-
 하와이 주 보건부가 오아후에서 뎅기열 환자를 또 확인했다.
 여행 중 감염된 사례로, 올해 하와이 13번째다.
 이번 주 하와이에는 강풍과 큰 파도도 겹쳤다.

@@ -7,13 +7,15 @@ kind: 해설
 title: 제주 찾는 일본인 10만 명 육박…관광협회는 2027년 과제로 '내국인 회복'
 source_name: ''
 source_url: ''
-summary: 올해 제주를 찾는 일본인 관광객이 10만 명에 가까워졌다. 제주관광공사는 반려견 동반·워케이션·웨딩 상품을 내놨다. 제주도관광협회는 2027년 과제로 내국인 수요 회복을 꼽았다.
+summary: 올해 제주를 찾는 일본인 관광객이 10만 명에 가까워졌다. 제주관광공사는 반려견 동반·워케이션·웨딩 상품을 내놨다. 제주도관광협회는
+  2027년 과제로 내국인 수요 회복을 꼽았다.
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=509344
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500912
-status: approved
+status: published
+published_id: c-41c1426f830714ad8dd70c76801446e8454501b0
+published_on: '2026-12-17'
 ---
-
 제주 관광에서 외국인과 내국인의 흐름이 엇갈린다.
 일본인 관광객은 늘어 10만 명을 바라본다.
 반면 내국인 수요는 위축돼 회복이 내년 과제로 올랐다.

@@ -7,14 +7,16 @@ kind: 해설
 title: 태국관광청·아이콘시암, 방콕서 '어메이징 타일랜드 카운트다운 2027'…27~31일
 source_name: ''
 source_url: ''
-summary: 태국관광청과 아이콘시암이 27~31일 방콕에서 새해맞이 축제를 연다. 장소는 아이콘시암 리버 파크다. 차오프라야강 1400m 구간에서 불꽃쇼가 펼쳐진다.
+summary: 태국관광청과 아이콘시암이 27~31일 방콕에서 새해맞이 축제를 연다. 장소는 아이콘시암 리버 파크다. 차오프라야강 1400m 구간에서
+  불꽃쇼가 펼쳐진다.
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73049
 - https://www.tournews21.com/news/articleView.html?idxno=150545
 - https://www.tatnews.org/2026/12/vijit-chao-phraya-2026-delivers-5-44-billion-baht-boost-to-the-thai-economy/
-status: approved
+status: published
+published_id: c-5de7404fa78b3a45dcd9c9c8fad79ec60d984e72
+published_on: '2026-12-17'
 ---
-
 태국관광청과 아이콘시암(ICONSIAM)이 방콕에서 새해맞이 축제를 연다.
 이름은 '어메이징 타일랜드 카운트다운 2027'이다.
 12월 27일부터 31일까지 아이콘시암 리버 파크에서 열린다.

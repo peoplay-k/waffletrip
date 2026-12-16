@@ -33932,6 +33932,7 @@
     "be0ccb2088047bb111d46c148b1986cbf38aed76",
     "be0e22ac060c4f4986f15bb7e101fc162b0fc5d4",
     "be0ef06b144a3a6027704c7e9c1f6dd7a5b0dc74",
+    "be10a55ee4c0009f5ae187c25661300e90e226b3",
     "be11dcbada3c7633bac8af37579570e97496ac04",
     "be13191ac1797069d4ecde269eb2b7330dc4bac5",
     "be1334b9d3127a767070123b786795f281b35a8a",
@@ -34631,6 +34632,7 @@
     "c-3b6263570201da978a5e10f32edc785f67248ade",
     "c-3bd817725d5b0acfa593ecf9523d367a0719baf4",
     "c-3c2597356727e1a0f2c26b1923bbe8c8c8fc64d0",
+    "c-3c525268a929f1c46cae25a12d30d4da3f51b7bf",
     "c-3c52bc54bcfe3a4efeca9481649f03799241c824",
     "c-3c6017f5658089fd2090b98ca2f479e6a9f96ee9",
     "c-3c7112c4c34d00325d6e7021cf00c4194debd00c",
@@ -34666,6 +34668,7 @@
     "c-419a4876112a6d12463b0e8ad6a12b517b66bd30",
     "c-41a376a7e8ecaae8ef2f7b2c5201149a8861c065",
     "c-41bd960d25d1cb8f2e3345d1b45c38ad1dd73f1f",
+    "c-41c1426f830714ad8dd70c76801446e8454501b0",
     "c-41d1b561048fb8080aca1e657d27e802af5fc391",
     "c-41e9655048b1f4f53f19e2a24b32cc0739aafb0b",
     "c-4207a238b49e815401e7a7c59118e2886e695a87",
@@ -34836,6 +34839,7 @@
     "c-5d15def3e2883822b5da083010f2c09990f5011d",
     "c-5d9dadb5350de1ea20e574803678e893563062ac",
     "c-5db44efa757df90dee1229b9b804b6ddb5fb8da4",
+    "c-5de7404fa78b3a45dcd9c9c8fad79ec60d984e72",
     "c-5e012c9999667abe804342c6a638b0552aa72b1d",
     "c-5e374a89e4cf5050867adeeea523a91792454a61",
     "c-5ecd7e26ef5e3c6e2138d67d72d1346b89231b90",
@@ -34890,6 +34894,7 @@
     "c-652e171ef016a055ebc5ca1ade369f0b61463f3d",
     "c-6595f895a359d7f1794a85a71cd309e3a5e9f316",
     "c-65a3deb45e4d69853d88b3c1233d0c290180c749",
+    "c-65a5b00f5a68cbe816bd7ed134db0eaf5e360c79",
     "c-65d35e69097513f90a1309a27902a6900f845627",
     "c-65d9d4fef2a18337aab502eb1085cd01f0b33a11",
     "c-668293b090f40126f9da9e18c860c9daa9a38faa",
@@ -35271,6 +35276,7 @@
     "c-a1b39597c8b26e6d1e89e356412ead7466f874a6",
     "c-a1f06dcaf9ec15b3abdcc79bf1e2e064d3fcb63f",
     "c-a20c775a0c366d8291ce22ca9e7af89aa261e958",
+    "c-a251ace0a8cb49d0b3c176d3a9817e96acb3d3be",
     "c-a277f597acd53c71e76f0be2560d8e434ae3f5b2",
     "c-a283f0947b1ef23d159c5f4337276396173f554b",
     "c-a29f4a591cc0e65a7d4a5515fb1f96ba584c7cee",
@@ -35658,6 +35664,7 @@
     "c-e0416b7c78b4e350748432fddb2282cc3b534c3e",
     "c-e05715667d8415ab6b13cd63668a56330bc267f7",
     "c-e065e176633345dc897e9b7b67546b71adc9a3be",
+    "c-e06a06a0ca13a2a4b7f22d7b6b2c76f8a6c03465",
     "c-e08d03085a582812ac3b51d8e05a509172dbc74a",
     "c-e08fbd6cd8323d51692586fb6b54ce4fcd818377",
     "c-e0d4b0972fc8ecf908a4a5e82e0fa82c9b63a35e",
@@ -39706,6 +39713,7 @@
     "d56ba04b007bb80d7a9d0036024a03c77229fcaf",
     "d5730ad19cad280d3f66182d37442d810cc77cfb",
     "d5737c06880d67e72ba8ebbd732ca72faf4aebee",
+    "d576fe01696611578c9c6b0c2f3a24760f63adcd",
     "d577cc5b7e83792ac2def7e38f977496ff67ec59",
     "d578d55723af6f6593d0c456bfc8c7f98bef53e1",
     "d578e229e028e5fe85a7cc4c7539fa0c799bfd73",
@@ -45755,6 +45763,7 @@
     "f71acc493693846b1e7f55a5b577b64b7bf254b7",
     "f71b30895726ee70fa9522a75bfd3b452fb6c98f",
     "f71b9d670ac6255f8c6d377839d82a57831c4dea",
+    "f71be0cd0ad79db371c6910c30251460f5813e17",
     "f71bfe32c499eb738e8b577965c1b0cab2ba2c26",
     "f71d18e769e582c569e98496dd7f63e90c4842e6",
     "f71db9e3a1caa941e1587d6e967ae7430696435a",
@@ -214289,6 +214298,69 @@
       "title": "[🔴이슈] 관광비자로 '가짜 난민' 신청.. 외국인 범죄자 놀이터 된 한국 / SBS 실시간 라이브",
       "date": "2026-12-17",
       "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "c-65a5b00f5a68cbe816bd7ed134db0eaf5e360c79",
+      "title": "하와이 올해 13번째 뎅기열 환자 오아후서 확인…마우이·빅아일랜드 강풍 주의보",
+      "date": "2026-12-17",
+      "region": "hawaii",
+      "grade": "C"
+    },
+    {
+      "id": "c-a251ace0a8cb49d0b3c176d3a9817e96acb3d3be",
+      "title": "방일 한국인 연간 1000만 명 첫 돌파…1~11월 1026만6200명",
+      "date": "2026-12-17",
+      "region": "japan",
+      "grade": "C"
+    },
+    {
+      "id": "c-41c1426f830714ad8dd70c76801446e8454501b0",
+      "title": "제주 찾는 일본인 10만 명 육박…관광협회는 2027년 과제로 '내국인 회복'",
+      "date": "2026-12-17",
+      "region": "jeju",
+      "grade": "C"
+    },
+    {
+      "id": "c-e06a06a0ca13a2a4b7f22d7b6b2c76f8a6c03465",
+      "title": "기후에너지환경부, '우수 생태관광 프로그램' 5개 첫 인증…울산 철새여행버스 등",
+      "date": "2026-12-17",
+      "region": "korea",
+      "grade": "C"
+    },
+    {
+      "id": "c-3c525268a929f1c46cae25a12d30d4da3f51b7bf",
+      "title": "2027 대만 등불 축제, 2월 20일 먀오리현서 개막…3월 7일까지",
+      "date": "2026-12-17",
+      "region": "taiwan",
+      "grade": "C"
+    },
+    {
+      "id": "c-5de7404fa78b3a45dcd9c9c8fad79ec60d984e72",
+      "title": "태국관광청·아이콘시암, 방콕서 '어메이징 타일랜드 카운트다운 2027'…27~31일",
+      "date": "2026-12-17",
+      "region": "thailand",
+      "grade": "C"
+    },
+    {
+      "id": "f71be0cd0ad79db371c6910c30251460f5813e17",
+      "title": "Trump's G20 show went off-script on Ukraine",
+      "date": "2026-12-17",
+      "region": "kota",
+      "grade": "B"
+    },
+    {
+      "id": "d576fe01696611578c9c6b0c2f3a24760f63adcd",
+      "title": "Find unique Hawaiian delights for holiday parties, gifts at these local chocolatiers",
+      "date": "2026-12-17",
+      "region": "hawaii",
+      "grade": "B"
+    },
+    {
+      "id": "be10a55ee4c0009f5ae187c25661300e90e226b3",
+      "title": "Trump is in the midst of a lengthy holiday stay in Florida; White House says it's no vacation",
+      "date": "2026-12-17",
+      "region": "japan",
       "grade": "B"
     }
   ]

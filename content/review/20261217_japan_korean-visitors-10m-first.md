@@ -7,7 +7,8 @@ kind: 해설
 title: 방일 한국인 연간 1000만 명 첫 돌파…1~11월 1026만6200명
 source_name: ''
 source_url: ''
-summary: 일본정부관광국 집계로 올해 1~11월 일본을 찾은 한국인은 1026만6200명이다. 한 나라·지역이 1000만 명을 넘긴 것은 처음이다. 11월에만 96만7700명이 찾아 17.4% 늘었다.
+summary: 일본정부관광국 집계로 올해 1~11월 일본을 찾은 한국인은 1026만6200명이다. 한 나라·지역이 1000만 명을 넘긴 것은 처음이다.
+  11월에만 96만7700명이 찾아 17.4% 늘었다.
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500951
 - https://m.news.sbs.co.kr/news/endPage.do?newsId=N1008896426
@@ -16,9 +17,10 @@ sources:
 - https://www.sedaily.com/article/20127556
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500747
 - https://www.sedaily.com/article/20117196
-status: approved
+status: published
+published_id: c-a251ace0a8cb49d0b3c176d3a9817e96acb3d3be
+published_on: '2026-12-17'
 ---
-
 일본을 찾은 한국인이 처음으로 한 해 1000만 명을 넘었다.
 일본정부관광국이 16일 내놓은 집계다.
 올해 1~11월 방일 한국인은 1026만6200명이다.
