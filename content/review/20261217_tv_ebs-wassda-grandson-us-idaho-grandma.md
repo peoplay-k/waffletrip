@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '왔다! 내 손주', 미국 아이다호로 날아간 K-할매의 육아 분투기"
+title: EBS '왔다! 내 손주', 미국 아이다호로 날아간 K-할매의 육아 분투기
 source_name: ''
 source_url: ''
-summary: EBS '왔다! 내 손주'가 17일 밤 9시 55분 미국 아이다호의 한국인 가족을 찾아간다. 55세 할머니가 두 손주를 돌보며 며느리의 또 다른 직업과 400만 달러 저택을 만난다. 한국어 학습지 수업과 밤 산책 소동도 이어진다.
+summary: EBS '왔다! 내 손주'가 17일 밤 9시 55분 미국 아이다호의 한국인 가족을 찾아간다. 55세 할머니가 두 손주를 돌보며 며느리의
+  또 다른 직업과 400만 달러 저택을 만난다. 한국어 학습지 수업과 밤 산책 소동도 이어진다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005729443
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005729443
+status: published
+published_id: c-2538b6c0c72d060fa0c98dda08da5e27302ed7c9
+published_on: '2026-12-17'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 왔다! 내 손주

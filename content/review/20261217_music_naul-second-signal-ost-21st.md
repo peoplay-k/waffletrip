@@ -5,14 +5,17 @@ category: music
 region: ''
 section: news
 kind: 보도자료
-title: "나얼, '두번째 시그널' OST 참여…'그때의 나' 21일 발매"
+title: 나얼, '두번째 시그널' OST 참여…'그때의 나' 21일 발매
 source_name: ''
 source_url: ''
-summary: 가수 나얼이 tvN 월화드라마 '두번째 시그널'의 OST를 부른다. 곡명은 Part.4 '그때의 나'다. 21일 주요 음원사이트에서 공개된다.
+summary: 가수 나얼이 tvN 월화드라마 '두번째 시그널'의 OST를 부른다. 곡명은 Part.4 '그때의 나'다. 21일 주요 음원사이트에서
+  공개된다.
 sources:
-  - https://enews.imbc.com/News/RetrieveNewsInfo/528279
-  - https://www.starnewskorea.com/music/2026/12/16/2026121607402979507
-status: approved
+- https://enews.imbc.com/News/RetrieveNewsInfo/528279
+- https://www.starnewskorea.com/music/2026/12/16/2026121607402979507
+status: published
+published_id: c-94d8cfdc2331ffca2c9dc80d472efc7e46741125
+published_on: '2026-12-17'
 ---
 가수 나얼이 tvN 월화드라마 '두번째 시그널'의 OST 가창자로 나선다.
 

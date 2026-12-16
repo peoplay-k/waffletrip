@@ -580,9 +580,9 @@
     },
     {
       "date": "2026-12-17",
-      "collected": 4435,
-      "published": 188,
-      "ours": 1,
+      "collected": 4345,
+      "published": 306,
+      "ours": 6,
       "failed_sources": [
         "guam_post",
         "kr_hotelavia",

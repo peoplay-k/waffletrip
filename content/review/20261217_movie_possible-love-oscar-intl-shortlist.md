@@ -5,15 +5,18 @@ category: movie
 region: ''
 section: news
 kind: 해설
-title: "이창동 감독 '가능한 사랑', 아카데미 국제장편영화상 예비후보 15편에 포함"
+title: 이창동 감독 '가능한 사랑', 아카데미 국제장편영화상 예비후보 15편에 포함
 source_name: ''
 source_url: ''
-summary: 이창동 감독의 '가능한 사랑'이 아카데미 국제장편영화상 예비후보에 올랐다. 영화예술과학아카데미가 현지시간 15일 제99회 시상식 예비후보 15편을 발표했다. 후보 지명은 이 명단에서 가려진다.
+summary: 이창동 감독의 '가능한 사랑'이 아카데미 국제장편영화상 예비후보에 올랐다. 영화예술과학아카데미가 현지시간 15일 제99회 시상식 예비후보
+  15편을 발표했다. 후보 지명은 이 명단에서 가려진다.
 sources:
-  - https://news.kbs.co.kr/news/view.do?ncd=8739857
-  - https://www.yonhapnewstv.co.kr/news/AKR202612160625361Hi
-  - https://www.khan.co.kr/article/202612161047011
-status: approved
+- https://news.kbs.co.kr/news/view.do?ncd=8739857
+- https://www.yonhapnewstv.co.kr/news/AKR202612160625361Hi
+- https://www.khan.co.kr/article/202612161047011
+status: published
+published_id: c-74107c05a50f89db30bf76b10ad872a4fd52555c
+published_on: '2026-12-17'
 ---
 이창동 감독의 영화 '가능한 사랑'이 아카데미 시상식 국제장편영화상 예비후보 명단에 이름을 올렸다.
 

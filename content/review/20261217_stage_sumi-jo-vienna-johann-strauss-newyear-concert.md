@@ -5,13 +5,16 @@ category: stage
 region: ''
 section: news
 kind: 보도자료
-title: "조수미, 빈 요한 슈트라우스 오케스트라와 신년음악회…1월 18일 롯데콘서트홀"
+title: 조수미, 빈 요한 슈트라우스 오케스트라와 신년음악회…1월 18일 롯데콘서트홀
 source_name: ''
 source_url: ''
-summary: 롯데문화재단이 2027년 1월 18일 롯데콘서트홀에서 조수미 신년음악회를 연다. 빈 요한 슈트라우스 오케스트라와 지휘자 요하네스 빌트너가 함께한다. 왈츠와 폴카 중심의 빈 음악이 무대에 오른다.
+summary: 롯데문화재단이 2027년 1월 18일 롯데콘서트홀에서 조수미 신년음악회를 연다. 빈 요한 슈트라우스 오케스트라와 지휘자 요하네스 빌트너가
+  함께한다. 왈츠와 폴카 중심의 빈 음악이 무대에 오른다.
 sources:
-  - https://www.d-art.co.kr/news/articleView.html?idxno=6835
-status: approved
+- https://www.d-art.co.kr/news/articleView.html?idxno=6835
+status: published
+published_id: c-2a01eef8e0afe477d776e3030ea8f9197c718578
+published_on: '2026-12-17'
 ---
 소프라노 조수미가 빈 요한 슈트라우스 오케스트라와 새해 첫 무대를 연다.
 

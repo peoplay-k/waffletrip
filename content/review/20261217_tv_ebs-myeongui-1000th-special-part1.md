@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '명의' 1000회 특집 1부, '명의라는 이름의 무게' 18일 방송"
+title: EBS '명의' 1000회 특집 1부, '명의라는 이름의 무게' 18일 방송
 source_name: ''
 source_url: ''
-summary: EBS '명의'가 18일 밤 9시 55분 1000회 특집 1부를 내보낸다. 2007년 3월 첫 방송 이후 19년, 980여 명의 명의를 소개했다. 1부는 박상윤·신영철 교수와 고 이원상 교수의 제자들을 다룬다.
+summary: EBS '명의'가 18일 밤 9시 55분 1000회 특집 1부를 내보낸다. 2007년 3월 첫 방송 이후 19년, 980여 명의 명의를
+  소개했다. 1부는 박상윤·신영철 교수와 고 이원상 교수의 제자들을 다룬다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005729439
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005729439
+status: published
+published_id: c-57d977c5d9d684fe26f67cd800acf408f980e8da
+published_on: '2026-12-17'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 명의 | 회차 · 1000회 특집 1부
