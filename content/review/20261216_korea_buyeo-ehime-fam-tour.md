@@ -7,7 +7,7 @@ kind: 해설
 title: 부여군, 일본 에히메현과 관광 교류 팸투어…2027년 청주~에히메 직항 앞두고
 source_name: ''
 source_url: ''
-summary: 충남 부여군이 일본 에히메현 관광 관계자를 초청해 팸투어를 열었다. 현청과 언론사, 여행사, 철도·교통 기업이 함께 왔다. 2027년 청주공항~에히메현 직항 개설을 앞둔 행보다.
+summary: 충남 부여군이 일본 에히메현 관광 관계자를 초청해 팸투어를 열었다. 현청과 여행사, 철도·교통 기업 관계자 등이 함께 왔다. 2027년 청주공항~에히메현 직항 개설을 앞둔 행보다.
 sources:
 - https://www.newsis.com/view/NISX20261215_0003909228
 - https://www.dynews.co.kr/news/articleView.html?idxno=878508
