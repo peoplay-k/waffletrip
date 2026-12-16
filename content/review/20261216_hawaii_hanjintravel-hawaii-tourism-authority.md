@@ -7,12 +7,13 @@ kind: 보도자료
 title: 한진트래블, 하와이관광청과 전일 관광·허니문·DIY 상품 출시
 source_name: ''
 source_url: ''
-summary: 한진트래블이 하와이관광청과 함께 전일 관광·허니문·에어텔·DIY 등 하와이 여행 상품을 새로 선보였다.
-  화산섬으로 이뤄진 하와이의 휴양·액티비티·미식·쇼핑 수요를 겨냥했다.
-  여행객 취향별로 일정을 고를 수 있게 짰다.
+summary: 한진트래블이 하와이관광청과 함께 전일 관광·허니문·에어텔·DIY 등 하와이 여행 상품을 새로 선보였다. 화산섬으로 이뤄진 하와이의
+  휴양·액티비티·미식·쇼핑 수요를 겨냥했다. 여행객 취향별로 일정을 고를 수 있게 짰다.
 sources:
-  - https://www.mhns.co.kr/news/articleView.html?idxno=772660
-status: approved
+- https://www.mhns.co.kr/news/articleView.html?idxno=772660
+status: published
+published_id: c-a523934bd6d19dc850278a49ab5e32128ad59be1
+published_on: '2026-12-16'
 ---
 한진트래블이 하와이관광청과 함께 여행객 취향별 하와이 상품을 새로 내놨다.
 

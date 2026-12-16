@@ -7,13 +7,14 @@ kind: 해설
 title: 아고다 2026년 결산…한국인 해외여행 최다 예약지는 '일본'
 source_name: ''
 source_url: ''
-summary: 아고다가 발표한 2026년 결산에서 한국인 여행객의 해외여행 최다 예약지는 일본으로 나타났다.
-  인천국제공항공사에 따르면 올해 1~11월 해외로 나간 한국인은 3500만 명을 넘어 지난해보다 약 7% 늘었다.
-  해외여행 수요 증가세가 일본 쏠림과 함께 이어진 셈이다.
+summary: 아고다가 발표한 2026년 결산에서 한국인 여행객의 해외여행 최다 예약지는 일본으로 나타났다. 인천국제공항공사에 따르면 올해 1~11월
+  해외로 나간 한국인은 3500만 명을 넘어 지난해보다 약 7% 늘었다. 해외여행 수요 증가세가 일본 쏠림과 함께 이어진 셈이다.
 sources:
-  - https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22664
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=73034
-status: approved
+- https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22664
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=73034
+status: published
+published_id: c-1d3fcd5078321bb6d81f713803b48a3916d7225b
+published_on: '2026-12-16'
 ---
 숙박 예약 플랫폼 아고다가 발표한 2026년 결산에서 한국인 여행객이 가장 많이 예약한 해외여행지는 일본으로 집계됐다.
 

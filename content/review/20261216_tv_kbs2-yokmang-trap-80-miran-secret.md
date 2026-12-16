@@ -5,15 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'욕망의 덫' 80회, 미란이 청마 손에 넣자 은설은 석진에게 실체 폭로"
+title: '''욕망의 덫'' 80회, 미란이 청마 손에 넣자 은설은 석진에게 실체 폭로'
 source_name: ''
 source_url: ''
-summary: KBS2 일일드라마 '욕망의 덫' 80회가 16일 저녁 7시 50분 방송된다.
-  미란이 영훈의 빈자리를 차지하고 청마를 손아귀에 넣자 은설이 석진에게 미란의 실체를 털어놓는다.
-  준환은 미란의 짐 속에서 뜻밖의 물건을 발견한다.
+summary: KBS2 일일드라마 '욕망의 덫' 80회가 16일 저녁 7시 50분 방송된다. 미란이 영훈의 빈자리를 차지하고 청마를 손아귀에 넣자
+  은설이 석진에게 미란의 실체를 털어놓는다. 준환은 미란의 짐 속에서 뜻밖의 물건을 발견한다.
 sources:
-  - https://program.kbs.co.kr/2tv/drama/yokmang
-status: approved
+- https://program.kbs.co.kr/2tv/drama/yokmang
+status: published
+published_id: c-d90bf6703fb71b0afe277440dad58d3723480fe2
+published_on: '2026-12-16'
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 욕망의 덫 | 회차 · 80회

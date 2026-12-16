@@ -7,12 +7,13 @@ kind: 보도자료
 title: 노랑풍선, 괌정부관광청과 겨울 '괌 골프 패키지' 출시
 source_name: ''
 source_url: ''
-summary: 노랑풍선이 괌정부관광청과 함께 골프·휴양 결합 상품 '괌 골프 패키지'를 16일 선보였다.
-  소노펠리체 CC 괌 망길라오와 괌 컨트리클럽 오브 더 퍼시픽 골프장을 이용한다.
-  동계시즌 골프 여행 수요를 겨냥했다.
+summary: 노랑풍선이 괌정부관광청과 함께 골프·휴양 결합 상품 '괌 골프 패키지'를 16일 선보였다. 소노펠리체 CC 괌 망길라오와 괌 컨트리클럽
+  오브 더 퍼시픽 골프장을 이용한다. 동계시즌 골프 여행 수요를 겨냥했다.
 sources:
-  - https://www.newspim.com/news/view/20261216000122
-status: approved
+- https://www.newspim.com/news/view/20261216000122
+status: published
+published_id: c-c5b4b35c08a6adf3849df6ee921cbde266feb3ae
+published_on: '2026-12-16'
 ---
 노랑풍선이 괌정부관광청과 손잡고 겨울 골프 여행 상품을 내놨다.
 

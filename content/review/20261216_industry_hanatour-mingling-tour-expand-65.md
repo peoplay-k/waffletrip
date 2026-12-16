@@ -7,14 +7,15 @@ kind: 해설
 title: 하나투어, '밍글링 투어' 65세까지 확대…4개 라인업으로 개편
 source_name: ''
 source_url: ''
-summary: 하나투어가 2030세대 중심이던 또래 여행 상품 '밍글링 투어'를 20~65세 대상 4개 라인업으로 넓혔다.
-  이를 기념해 'Be a Mingler' 리브랜딩 프로모션도 진행한다.
-  여행지·일정보다 동행자와의 경험에 무게를 둔 구성이다.
+summary: 하나투어가 2030세대 중심이던 또래 여행 상품 '밍글링 투어'를 20~65세 대상 4개 라인업으로 넓혔다. 이를 기념해 'Be a
+  Mingler' 리브랜딩 프로모션도 진행한다. 여행지·일정보다 동행자와의 경험에 무게를 둔 구성이다.
 sources:
-  - https://www.tournews21.com/news/articleView.html?idxno=150449
-  - http://www.smedaily.co.kr/news/articleView.html?idxno=367537
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=73033
-status: approved
+- https://www.tournews21.com/news/articleView.html?idxno=150449
+- http://www.smedaily.co.kr/news/articleView.html?idxno=367537
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=73033
+status: published
+published_id: c-1382d6047c9cc460751766e0403959e436fc5bc4
+published_on: '2026-12-16'
 ---
 하나투어가 또래 여행 상품 '밍글링 투어'의 대상 연령을 전 세대로 넓혔다.
 

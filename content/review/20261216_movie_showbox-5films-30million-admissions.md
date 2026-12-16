@@ -8,13 +8,14 @@ kind: 해설
 title: 쇼박스, 올해 한국영화 5편으로 누적 관객 3000만 명 돌파
 source_name: ''
 source_url: ''
-summary: 배급사 쇼박스가 올해 내놓은 한국영화 5편의 누적 관객이 3000만 명을 넘었다.
-  '폭설'이 지난 13일 130만 관객을 넘으며 최종 기록을 완성했다.
-  팬데믹 이후 쇼박스의 최고 기록이다.
+summary: 배급사 쇼박스가 올해 내놓은 한국영화 5편의 누적 관객이 3000만 명을 넘었다. '폭설'이 지난 13일 130만 관객을 넘으며 최종
+  기록을 완성했다. 팬데믹 이후 쇼박스의 최고 기록이다.
 sources:
-  - https://www.specialtimes.co.kr/news/articleView.html?idxno=498131
-  - https://www.cineplay.co.kr/ko-kr/articles/31303
-status: approved
+- https://www.specialtimes.co.kr/news/articleView.html?idxno=498131
+- https://www.cineplay.co.kr/ko-kr/articles/31303
+status: published
+published_id: c-cf6a5025ef57e68534f4305a1a2013b04b0a1f4a
+published_on: '2026-12-16'
 ---
 배급사 쇼박스가 올해 내놓은 한국영화 다섯 편으로 누적 관객 3000만 명을 넘어섰다.
 

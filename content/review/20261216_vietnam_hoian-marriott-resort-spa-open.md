@@ -7,13 +7,15 @@ kind: 해설
 title: 메리어트, 베트남 호이안 꾸아다이 해변에 '호이안 메리어트 리조트 & 스파' 개관
 source_name: ''
 source_url: ''
-summary: 메리어트 인터내셔널이 베트남 호이안 꾸아다이 해변에 281개 객실 규모 '호이안 메리어트 리조트 & 스파'를 열었다.
-  메리어트 호텔 브랜드의 호이안 첫 진출이다. 도자기 공방 등 지역 체험 시설을 갖췄다.
+summary: 메리어트 인터내셔널이 베트남 호이안 꾸아다이 해변에 281개 객실 규모 '호이안 메리어트 리조트 & 스파'를 열었다. 메리어트 호텔
+  브랜드의 호이안 첫 진출이다. 도자기 공방 등 지역 체험 시설을 갖췄다.
 sources:
-  - https://www.newstap.co.kr/news/articleView.html?idxno=340140
-  - https://digitalchosun.dizzo.com/site/data/html_dir/2026/12/15/2026121580113.html
-  - https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22669
-status: approved
+- https://www.newstap.co.kr/news/articleView.html?idxno=340140
+- https://digitalchosun.dizzo.com/site/data/html_dir/2026/12/15/2026121580113.html
+- https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22669
+status: published
+published_id: c-713b9e126a542a870c60b0bf05249242e3299e99
+published_on: '2026-12-16'
 ---
 메리어트 인터내셔널이 베트남 호이안에 첫 메리어트 호텔 브랜드 리조트를 열었다.
 

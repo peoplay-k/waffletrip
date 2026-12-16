@@ -8,15 +8,16 @@ kind: 해설
 title: 부산오페라하우스 준공 또 연기…내년 3월로
 source_name: ''
 source_url: ''
-summary: 부산시가 연말 예정이던 부산오페라하우스 준공을 내년 3월 말로 3개월 늦췄다.
-  비정형 외벽 정밀 시공과 건축 음향 검증, 무대 시스템 통합 시운전을 반영한 결정이다.
-  부산시는 완성도를 높이기 위한 조정이라고 설명했다.
+summary: 부산시가 연말 예정이던 부산오페라하우스 준공을 내년 3월 말로 3개월 늦췄다. 비정형 외벽 정밀 시공과 건축 음향 검증, 무대 시스템
+  통합 시운전을 반영한 결정이다. 부산시는 완성도를 높이기 위한 조정이라고 설명했다.
 sources:
-  - https://www.mhns.co.kr/news/articleView.html?idxno=772758
-  - https://www.kukinews.com/article/view/kuk202612150174
-  - https://www.busan.com/view/busan/view.php?code=2026121518184638347
-  - https://www.bplusnews.com/news/articleView.html?idxno=14232
-status: approved
+- https://www.mhns.co.kr/news/articleView.html?idxno=772758
+- https://www.kukinews.com/article/view/kuk202612150174
+- https://www.busan.com/view/busan/view.php?code=2026121518184638347
+- https://www.bplusnews.com/news/articleView.html?idxno=14232
+status: published
+published_id: c-4ec9870e22a3a1aaf02b1e50f034512357258a80
+published_on: '2026-12-16'
 ---
 부산오페라하우스 준공이 또 미뤄졌다.
 

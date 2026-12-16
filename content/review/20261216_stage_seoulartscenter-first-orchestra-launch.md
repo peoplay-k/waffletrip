@@ -8,15 +8,16 @@ kind: 해설
 title: 예술의전당, 내년 첫 전속 오케스트라 창단…단원 60명 선발
 source_name: ''
 source_url: ''
-summary: 예술의전당이 2027년 첫 전속 오케스트라 '예술의전당 오케스트라'를 창단한다.
-  15일 브랜드 아이덴티티를 공개했고 17일 단원 모집 공고를 낸다.
-  청년 음악가에게 연주 무대를 주는 시즌 단위 고용 체계로 운영한다.
+summary: 예술의전당이 2027년 첫 전속 오케스트라 '예술의전당 오케스트라'를 창단한다. 15일 브랜드 아이덴티티를 공개했고 17일 단원 모집
+  공고를 낸다. 청년 음악가에게 연주 무대를 주는 시즌 단위 고용 체계로 운영한다.
 sources:
-  - https://www.newsis.com/view/NISX20261215_0003909616
-  - https://www.edaily.co.kr/News/Read?newsId=02591206645678848&mediaCodeNo=257
-  - https://www.nc.press/news/articleView.html?idxno=633348
-  - https://weekly.hankooki.com/news/articleView.html?idxno=7198962
-status: approved
+- https://www.newsis.com/view/NISX20261215_0003909616
+- https://www.edaily.co.kr/News/Read?newsId=02591206645678848&mediaCodeNo=257
+- https://www.nc.press/news/articleView.html?idxno=633348
+- https://weekly.hankooki.com/news/articleView.html?idxno=7198962
+status: published
+published_id: c-b9b3a5966b6daa66f4f4aa247c8da59cebea0590
+published_on: '2026-12-16'
 ---
 예술의전당이 기관 최초로 전속 오케스트라를 창단한다.
 
