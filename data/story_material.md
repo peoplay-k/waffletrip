@@ -22,6 +22,11 @@
   - 한국경제: 
     https://www.hankyung.com/article/2026121627641
 
+### 노랑풍선, 괌 골프여행 공략…라운딩·휴양 결합 상품 선봬
+- 매체 1곳 · 메가경제
+  - 메가경제: 
+    https://m.megaeconomy.co.kr/news/amp.html?ncode=1065577485024897
+
 ## 사이판
 
 ### 항공편 부족한 사이판…올겨울 부산발 전세기로 수요 발굴
@@ -273,14 +278,14 @@
   - 재경일보: 
     https://news.jkn.co.kr/post/1170606
 
-### 군산문화관광재단, 한국문화예술교육진흥원장상 수상
-- 매체 3곳 · 더펜뉴스 · 전북제일신문 · 투데이 군산  ← 여러 곳이 썼다
-  - 전북제일신문: [전북제일신문] 군산문화관광재단이 생활밀착형 문화예술교육 지원사업 ‘가가호호’를 내실 있게 운영하고 지역 내 가족 문화예술교육 기반 조성과 가치 확산에 기여한 공
-    https://www.jbjnews.com/news/articleView.html?idxno=334290
-  - 투데이 군산: 군산문화관광재단(이하 재단)이 한국문화예술교육진흥원장상을 수상했다. 재단은 "생활밀착형 문화예술교육지원사업인 '가가호호'를 내실 있게 운영하고, 지역 내 가족 문화예술교육 기반조성과 가치 확산에 기여한 공로로 이 같은 상을 받았다고 밝혔다.
-    http://www.todaygunsan.co.kr/news/articleView.html?idxno=24657
-  - 더펜뉴스: 문화예술을 단순한 체험이나 기술 습득의 영역에서 벗어나 개인의 성장과 가족 간 소통, 건강한 관계 형성을 돕는 매개로 활용한 지역 맞춤형 교육사업이 성과를 인정받았다. (재)군산문화관광재단은 생활밀착형 문화예술교육 지원사업 '가가호호'를 운영하며 지역 내 가족 문화예술교육 기반 조성과 
-    https://www.thepennews.net/news/article.html?no=49094
+### 부산 광안리해수욕장·드론쇼, '2026년 한국관광의 별' 첫 국무총리상 수상
+- 매체 3곳 · 뉴스1 · 부산일보 · 이투데이  ← 여러 곳이 썼다
+  - 뉴스1: 
+    https://www.news1.kr/life-culture/general-cultural/6389129
+  - 이투데이: 관광지·서비스·마케팅 10개 분야 시상지역관광 아이디어 13건에 61억 지원▲강원 영월군 청령포 (연합뉴스)부산 광안리해수욕장과 광안리 엠(M)드론라
+    https://www.etoday.co.kr/news/view/2661410
+  - 부산일보: 
+    https://www.busan.com/view/busan/view.php?code=2026121618212415315
 
 ### 강원관광재단, 크루즈발전협의회 개최…속초항 모항 유치 방안 논의
 - 매체 3곳 · 뉴스21 통신 · 뉴스티앤티 · 신아일보  ← 여러 곳이 썼다
@@ -288,13 +293,13 @@
     https://www.shinailbo.co.kr/news/articleView.html?idxno=5095445
   - 뉴스21 통신: 제11회 강원 크루즈발전협의회 개최 / 출처 강원특별자치도청강원특별자치도와 속초시, 강원관광재단이 크루즈 관광산업의 지속 가능한 발전과 속초항의 관광 경쟁력 강화를 위한 협력 방안 마련에 나섰다. 강원관광재단(대표이사 염동열)은 지난 10일 강원특별자치도 및 속초시와 함께 ‘제11회 강
     https://www.news21tongsin.co.kr/news/313028
-  - 뉴스티앤티: 
-    https://news.google.com/rss/articles/CBMiakFVX3lxTFB6aUc4Q2xrM3pvS2U5VGJoTjdSanZ6N0RoSzRyTEdsaVJSZkluVGpaOE9rTGN1UWgwWmpqSjRSMVg0czBXTUZQb29jOElJM2YzWDZMakxjbXlZOUR3dzZuTk1EUmFUY29EVnc?oc=5
+  - 뉴스티앤티: [뉴스티앤티 강원본부] 강원관광재단이 강원특별자치도, 속초시와 함께 속초항을 출발·도착 거점으로 하는 모항 크루즈 유치와 기항지 관광상품 개발을 추진한다. 재단은
+    https://www.newstnt.com/news/articleView.html?idxno=734330
 
 ## 여행업계
 
 ### 인천공항, 통합 대한항공 출범 운영체계 개편
-- 매체 8곳 · 국제뉴스 · 뉴스웰 · 뉴시스 · 연합뉴스 · 자본시장뉴스 · 재경일보 · 트래블데일리 · 한국면세뉴스  ← 여러 곳이 썼다
+- 매체 9곳 · 국제뉴스 · 뉴스웰 · 뉴시스 · 연합뉴스 · 자본시장뉴스 · 재경일보 · 트래블데일리 · 파이낸셜뉴스 · 한국면세뉴스  ← 여러 곳이 썼다
   - 트래블데일리: 인천국제공항공사는 오는 12월 17일 통합 항공사(대한항공, 아시아나항공) 출범을 앞두고 체크인카운터 운영체계를 개편하고 안내시설을 재정비하는 등 여객편의를 제고한다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73022
   - 재경일보: 
@@ -711,7 +716,7 @@
     https://www.mk.co.kr/news/movies/12235398
 
 ---
-거리 120건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 121건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -721,64 +726,79 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 522,209회 · 1일 전
+- 채널 JYP Entertainment · 조회수 528,782회 · 1일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
+  #JYP #CSR #JYP_EDM #StrayKids #SKZOO #EveryDreamMatters 2026년 SKZOO와 함께 찾아온, 연말 따뜻한 꿈과 같은 소중한 이야기🩵 EDM 치료비지원 아동을 찾아간 SKZOO 삼총사! 🐺🐰🦊 두근두근 첫 만남부터 비밀 고민 상담소, 그리고 일일 라디오 DJ 도전까지! 은영이와 SKZOO가 함께 만든 웃음과 감동 가득한 하루를 지금 바로 만나보세요. 출연 : SKZOO(울프찬🐺, 리빗🐰, 폭시니🦊), Stray Kids(방찬, 리노, 아이엔), 스페셜 출연자🦍(영상 속에서 찾아보세요!) Every Dream Matters! 세상의 모든 꿈은 소중합니다.
 
 ## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 281,554회 · 4일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 283,383회 · 5일 전
 - `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
+  티네이저 TNAGR 'Ballin'’｜On the Spot｜온더스팟 #티네이저#TNAGR#Ballin#온더스팟#OntheSpot #New1theKOriginal#1theK#원더케이#원더케이오리지널 K-POP Wonderland, 1theK K-POP의 모든 즐거움이 여기에, 다양한 원더케이 오리지널 컨텐츠를 만나보세요! K-POP Wonderland, 1theK All the joys of K-pop here! 1theK has a wide variety of Original Content ▶1theK YouTube https://www.youtube.com/1theK ▶1theK Originals YouTube https://www.youtube.com/1theKOriginals ▶1theK Live YouTube https://www.youtube.com/@1theKLive ▶1theK Instagram https://www.instagram.com/1thek/ ▶1theK Li
 
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 274,946회 · 2일 전
+- 채널 KBS Drama · 조회수 276,523회 · 2일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
+  현범(양대혁)은 울면서 규림(안희연)에게 그동안 말하지 못했던 솔직한 속마음을 털어놓고, 예상치 못한 그의 진심에 규림은 복잡한 마음에 휩싸인다. 한편, 무진(하석진)을 찾아온 현범은 뜻밖의 부탁을 하고, 마주 앉은 두 사람 사이에는 묘한 신경전이 흐르는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : http
 
 ## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 243,138회 · 3일 전
+- 채널 KBS Drama · 조회수 244,201회 · 3일 전
 - `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
+  한결(윤하빈)과의 재회에 감격한 것도 잠시, 한결은 규림(안희연)에게 선을 그으며 한 발짝 더 멀어진다. 석연치 않은 한결의 말과 행동이 마음에 걸린 무진(하석진)은 그 이유를 알아보기 위해 한결을 찾아가고... 한편, 흥식(배정남)과 윤진(미람)의 관계가 자꾸만 신경 쓰이는 규영(박유나)은 자신도 알 수 없는 마음에 혼란스러워지는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wav
 
 ## [10화 예고] 결국 네가 그렇게 탐내던 왕좌에 앉았구나 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 178,394회 · 3일 전
+- 채널 KBS Drama · 조회수 178,413회 · 3일 전
 - `@youtube b4gbcRD2pDA` · https://www.youtube.com/watch?v=b4gbcRD2pDA
+  법민은 계략으로 비담의 반란군을 흔들지만 접전을 막을 순 없다. 둘로 갈라진 신라군이 서로를 향해 칼을 겨누기 직전, 밤하늘 위로 유성이 떠오르는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [문무] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/munmu/ ＃이현욱 ＃장혁 ＃문무 600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마 문무, Sword & Silence 이현욱, 장혁, 김강우, 박성웅, 정웅인 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
 ## [12월 22일 예고] ‘GOOD 파트너’ 장나라×김혜윤, 크리스마스 앞두고 틈 친구들에게 닥친 위기🔥
-- 채널 SBS Entertainment · 조회수 151,992회 · 1일 전
+- 채널 SBS Entertainment · 조회수 157,523회 · 1일 전
 - `@youtube bRUKWJVzlUs` · https://www.youtube.com/watch?v=bRUKWJVzlUs
+  예 능 | 틈만 나면, 71회 본방송 | 12월 22일 화요일 밤 9시 #틈만나면 #장나라 #김혜윤 Copyright ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지
 
 ## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 133,020회 · 4일 전
+- 채널 KBS Drama · 조회수 133,015회 · 4일 전
 - `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
+  [78화 예고] 당연히 받아야 할 벌을 받은 거야 Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [욕망의 덫] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/yokmang/pc/index.html ＃장서희 ＃전혜원 ＃욕망의덫 살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극 욕망의 덫, A Trap Called Desire 장서희, 전혜원, 설정환, 주새벽, 윤해영, 유태웅 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
 ## [가족관계증명서 100회 예고] ＂감옥 가는 거야?＂, MBC 261214 방송
-- 채널 MBCdrama · 조회수 111,288회 · 4일 전
+- 채널 MBCdrama · 조회수 111,289회 · 4일 전
 - `@youtube Nu43mGlvRbI` · https://www.youtube.com/watch?v=Nu43mGlvRbI
-
-## [77화 예고] 이번엔 정말 믿어도 되는거죠? [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 103,627회 · 5일 전
-- `@youtube n3PqvRDKgtA` · https://www.youtube.com/watch?v=n3PqvRDKgtA
+  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
 
 ## [11화 예고] 당의 창과 신라의 방패가 만난다면... [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 99,199회 · 2일 전
+- 채널 KBS Drama · 조회수 99,690회 · 2일 전
 - `@youtube bKR2ApI4GnU` · https://www.youtube.com/watch?v=bKR2ApI4GnU
+  [11화 예고] 당의 창과 신라의 방패가 만난다면... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [문무] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/munmu/ ＃이현욱 ＃장혁 ＃문무 600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마 문무, Sword & Silence 이현욱, 장혁, 김강우, 박성웅, 정웅인 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
 ## [80화 예고] 사람 정리는 이렇게 하는 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 86,298회 · 1일 전
+- 채널 KBS Drama · 조회수 88,926회 · 1일 전
 - `@youtube kzitzS161hM` · https://www.youtube.com/watch?v=kzitzS161hM
+  [80화 예고] 사람 정리는 이렇게 하는 거야 Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [욕망의 덫] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/yokmang/pc/index.html ＃장서희 ＃전혜원 ＃욕망의덫 살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극 욕망의 덫, A Trap Called Desire 장서희, 전혜원, 설정환, 주새벽, 윤해영, 유태웅 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
 ## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
-- 채널 JTBC Drama · 조회수 80,172회 · 2일 전
+- 채널 JTBC Drama · 조회수 81,355회 · 2일 전
 - `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
+  신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다 JTBC 토일드라마 〈신의 구슬〉 12월 19일(토) 밤 10시 40분 방송 #신의구슬 #JTBC토일드라마 #안보현 #이성민 #수현 #하윤경 #윤균상
 
 ## [56화 예고] 선배가 저 대신 책임지고 그만두신 거예요 [엄마가 미쳤어요] | KBS 방송
-- 채널 KBS Drama · 조회수 68,373회 · 1일 전
+- 채널 KBS Drama · 조회수 68,891회 · 1일 전
 - `@youtube FQvBCClryrQ` · https://www.youtube.com/watch?v=FQvBCClryrQ
+  [56화 예고] 선배가 저 대신 책임지고 그만두신 거예요 Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [엄마가 미쳤어요] 공식 홈페이지 : https://program.kbs.co.kr/1tv/drama/mompossible/ ＃정민아 ＃동하 ＃엄마가미쳤어요 평생 가족만을 위해 살아온 엄마와 자신만을 위해 살아온 엄마, 그리고 두 엄마의 자식들이 얽히며 벌어지는 파란만장한 가족 성장기를 그린 드라마 엄마가 미쳤어요, Mission: Mompossible 정민아, 동하, 김희정, 강경헌, 김영옥, 양희경 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
 ## [가족관계증명서 99회 예고] ＂죽었나 봐...＂, MBC 261211 방송
-- 채널 MBCdrama · 조회수 65,469회 · 5일 전
+- 채널 MBCdrama · 조회수 65,474회 · 5일 전
 - `@youtube 18L0J8lfvOk` · https://www.youtube.com/watch?v=18L0J8lfvOk
+  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
 
 ## [가족관계증명서 101회 예고] ＂100억까지 가능할까요?＂, MBC 261215 방송
-- 채널 MBCdrama · 조회수 58,334회 · 1일 전
+- 채널 MBCdrama · 조회수 58,501회 · 1일 전
 - `@youtube opLXf0gf180` · https://www.youtube.com/watch?v=opLXf0gf180
+  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
+
+## [가족관계증명서 97회 예고] ＂지니도 맛봐야죠＂, MBC 261209 방송
+- 채널 MBCdrama · 조회수 57,073회 · 7일 전
+- `@youtube 5nJxDoCXml4` · https://www.youtube.com/watch?v=5nJxDoCXml4
+  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
 
 
 
@@ -969,21 +989,6 @@ EBS FM <정경의 클래식 클래식> 수요 초대석, 베이스바리톤 안�
 
 달려라 김선근방송일 : 2026년 12월 14일(월) ~ 12월 18일(금) / 오전 7:50~8:25방송매체 : KBS1-TV보도자료 문의 : 송채환, 김은솔 취재작가 (02-782-8222)예능과 교양, 뉴스와 리포터까지, 방송계를 누볐던 김선근(42) 씨.2014년, KBS에 공채 아나운서로 입사했고,넘치는 끼와 탄탄한 진행 솜씨를 뽐내며 승승장구했다.그런데 입사 8년 차였던 2022년, 투자에 실패해서 큰 빚을 졌고 아파트 청약에 당첨되면서 은행 대출까지 받아야했다.월급으로는 감당할 수 없는 부채-때마침 예능 판을 흔들어보자며 기획사에서 제안이 들어왔고주위의 반대를 무릅쓰고 KBS를 퇴사했는데 계획과 달리, 꿈꾸던 미래가 다 어그러지는 위기를 맞고 말았다.멍하니 집에 앉아, 허송세월하길 두 달-식구들 볼 면목이 없어서, 안 좋은 생각도 했었다는데무너진 선근 씨를 일으켜 세운 건, 아내 이윤미(42) 씨다.‘이제껏 당신이 우리 가족 행복하게 해줬으니 이젠 내가 당신을 지켜줄게’ 평일엔 사회복지센터에서 근무하고주말 저녁엔 마라탕집으로 출근해서 새벽까지 일한다.아내의 헌신에 정신이 번쩍 났다는 선근씨, 체면 내려놓고, 닥치는 대로 일하기 시작했다. 작은 행사라도 어디든 쫓아가서 마이크를 잡고, 낮에는 아나운서 학원에서 열강, 밤에는 배달음식 싣고 길을 달린다. 처음 카메라 앞에 섰을 땐, 최고의 방송인이 꿈이었지만바닥을 치고, 다시 마이크를 잡은 오늘내 가족이 소소한 행복을 누리는 것이, 삶의 목표가 되었다. 나를 최고의 스타라 불러주는 영원한 팬, 아내와 두 딸이 있으니까우리의 인생을 위해, 다시 한번 스탠바이! 달려라 김선근!# 집 나오면 개고생! 곤두박질 내 인생낮에는 아나운서 학원에서 열강하는 원장님행사장과 라디오, 강의까지 쉴 틈 없이 하루를 보내고도밤에는 세탁물 수거에 음식 배달까지-24시간이 모자라는 이 남자 어디선가 본 얼굴이다 싶었는데...바로 2014년, KBS에 입사한 김선근(42) 아나운서다.부족함 없이 자랐고 명문대를 나와 4년의 노력 끝에 꿈꾸던 KBS에 입사, 뉴스와 예능을 넘나들며, 실력도 인정을 받았으니 그야말로 탄탄대로, 순탄한 인생을 살아왔다.그런데 2022년, 빚까지 끌어와서 투자를 했다가 쓴맛을 봤고 불행인지 다행인지 그토록 바라던 아파트에 당첨이 되면서 또 은행 빚을 지게 됐다. 눈덩이처럼 불어나는 빚을 어찌할까, 고민하던 차한 소속사의 제안을 받아, 미련 없이 사표를 던졌는데 믿었던 소속사가 하루아침에 공중 분해됐다.약속된 방송도 모두 사라지고, 불어난 건 카드빚뿐.태어나 처음 겪는 곤두박질에 선근 씨는 그저 넋을 놓고 말았다.그런 선근 씨를 일으켜 세운 건 다름 아닌 아내, 윤미 씨였다.# 낮엔 사무실, 밤엔 마라탕집~ 우리 집 원더우먼!김선근씨와 아내, 이윤미씨는 42살 동갑내기- 같은 대학 동아리에서 만난 동기 사이였는데 졸업 후, 모임에서 다시 만난 아내를 보고, 사랑에 빠진 선근씨 크리스마스날 용기 내 고백을 했고, 친구는 연인이 되었다. 아내에게 선근씨는 세상에서 제일 재밌고 착하고 똑똑한 사람- 어떤 결정을 내려도 무조건 믿고 지지를 보냈다. 선근씨가 KBS를 퇴사한다고 했을 때 온 세상이 말렸지만 윤미씨만은 잘 될 거라고, 응원을 해줬는데 작년 여름, 그렇게 믿던 남편이 털어놓은 충격적인 고백- 빚이 무려 7억이 되었다는 것처음 그 소식을 듣고 가슴이 철렁했지만‘예전의 내 못난 모습도 있는 그대로 받아줬으니까이제는 내 차례구나’ 마음을 고쳐먹었다. 결혼 전, 따둔 사회복지사 자격증을 들고 절박한 마음으로 복지센터의 문을 두드렸고 다행히도 일자리를 얻었다. 그런데 빚을 갚기엔 역부족, 결국 주말엔 밤부터 새벽까지배달 전문 음식점에서 아르바이트까지 한다. 눈물을 머금고 청약으로 당첨된 아파트를 팔고둘이 열심히 달린 덕에 빚은 조금씩 줄어들고 평범한 날들이 돌아올 것이라는, 희망이 싹트고 있다. # 당신과 함께라면, 다시 한번 스탠바이엄마 아빠가 빚 갚느라 동분서주하는 사이 열한 살 율이와 여덟 살 솔이는단둘이 시간을 보내는 날이 많아졌다. 아이들 볼 때마다 속이 쓰린 선근씨와 윤미씨 같이 오래 있어주진 못하지만 짧은 시간이라도 몇 곱절 찐한 사랑으로 눈 맞추고 놀아주려고 애를 쓴다. 아빠가 라디오를 진행했을 때가 제일 좋았다는 큰딸, 율이 당장 KBS 입사 동기를 찾아가서게스트라도, 대타라도 좋으니 언제든 찾아달라고두 손 잡고 읍소를 했다. 일 때문에 부산에 가게 된 선근씨, 큰딸 율이의 생길 겸 부산으로 가족여행을 떠나고 틈틈이 일해서 모은 돈으로, 율이가 먹고 싶다고 노래를 부르던 스테이크도 사준다. 그리고 아이들과 함께 카메라를 켠 선근씨 우리 집에서 가장 고생하는 한 사람, 아내 윤미씨를 향해 영상 편지를 띄운다. 우정으로 사랑으로 동지애로 지금껏 나의 곁을 지켜준 한사람당신과 함께라면 웃으면서 달릴 수 있을 것 같아 그러니 우리의 인생을 위해! 다시 한번
 
-## MBC 구해줘! 홈즈 — 12/17 22:00 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37046
-- 보도자료 제목: [구해줘! 홈즈]  겉과 속이 다른 ‘반전 매력’ 소유자들! 장동민X윤태진X박지민, ‘겉과 속이 다른 집’ 임장 출격!
-
-MBC [구해줘! 홈즈] 겉과 속이 다른 ‘반전 매력’ 소유자들! 장동민X윤태진X박지민, ‘겉과 속이 다른 집’ 임장 출격!
-MBC [구해줘! 홈즈] ‘데블스 플랜’ 뺨치는 두뇌 대결! ‘지니어스’ 장동민 VS 윤태진X박지민, 불꽃 튀는 승부의 승자는?!
-MBC [구해줘! 홈즈] 보호수에 사찰, 교회까지?! 범상치 않은 기운 품은 마포 숲속 자취방! 과연 반전 내부는?
-MBC [구해줘! 홈즈] 직접 리폼한 가구부터 아기자기한 반려묘의 집까지! 취향을 택한 빈티지 하우스!
-17일(목) 방송되는 MBC ‘구해줘! 홈즈’(연출: 장효종, 김유진/이하 ‘홈즈’)에서는 겉과 속이 다른 집으로 임장을 떠난다.
-이날 방송에서는 겉으로 봐서는 알 수 없는 반전을 품은 집들을 찾아 나선다. 이번 임장에는 밖에서는 ‘지니어스’로 불리지만, ‘홈즈’에서만은 바보 형(?)인 장동민과 겉은 참하지만 속은 터프한 매력의 아나운서 조합, 윤태진과 박지민이 함께한다. 집만큼이나 각자의 반전 매력을 지닌 세 사람이 어떤 임장을 펼칠지 기대를 모은다.
-본격적인 임장에 앞서 세 사람은 인프라 임장에 나선다. 주민 누구나 다양한 운동을 즐길 수 있는 마포구의 국가 지정 스포츠클럽을 찾은 세 사람은 디지털 스포츠실에서 간식 내기를 건 카드 매칭 게임을 펼친다. ‘데블스 플랜’ 못지않은 두뇌 대결에 윤태진과 박지민이 한 팀을 이루고, 장동민이 홀로 맞선다. 게임이 시작되자 장동민은 빠르게 정답을 맞히며 남다른 기억력을 뽐내는데. 과연 ‘홈즈’에서도 ‘지니어스’의 면모를 발휘하며 승리를 거둘 수 있을지 궁금증을 자아낸다.
-이어 세 사람은 첫 번째로 마포구의 겉과 속이 다른 집으로 향한다. 집 앞에는 180년 된 보호수가 있고, 인근에는 사찰과 교회까지 자리해 범상치 않은 분위기를 풍긴다. 집으로 들어가는 길마저 산장을 연상케 하는 모습에 세 사람은 당황한다. 그러나 문을 열자 따뜻한 감성의 빈티지 인테리어가 펼쳐져 또 한 번 놀라움을 안긴다.
-집 안 곳곳에는 집주인의 센스가 돋보이는 소품과 가구들이 자리해 아늑한 감성을 완성한다. 특히 가구 대부분은 집주인이 직접 리폼한 것이라고 해 놀라움을 더한다. 여기에 반려묘를 위한 아기자기한 보금자리까지 마련돼 있어 눈길을 끈다. 일반적인 오피스텔보다 자신의 개성을 담을 수 있는 공간을 원해 이곳을 선택했다는 집주인의 이야기에 세 사람은 깊은 공감을 표한다. 숲속 자취방에는 어떤 특별한 매력이 숨어 있을지 관심이 집중된다.
-MBC ‘구해줘! 홈즈’ 겉과 속이 다른 집 편은 오는 17일 목요일 밤 10시에 방송된다.
-
 ## EBS 왔다! 내 손주 — 12/17 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005729443
 - 보도자료 제목: [왔다! 내 손주] 거침없이 하이텐션! K-할매의 미국살이 (12월 17일 밤 9시 55분, EBS1)
@@ -1012,3 +1017,5 @@ MBC ‘구해줘! 홈즈’ 겉과 속이 다른 집 편은 오는 17일 목요�
 EBS <왔다! 내 손주> ‘거침없이 하이텐션! K-할매의 미국살이’ 편은 오는 12월 17일 (목) 밤 9시 55분 EBS 1TV에서 방송되며, EBS 홈페이지에서 다시 볼 수 있다.
 *관련 사진은 EBS 기
 
+---
+수집 실패: MBC 목록: timed out
