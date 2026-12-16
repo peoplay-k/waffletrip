@@ -7,16 +7,18 @@ kind: 해설
 title: 오스트리아항공, 내년 5월 3일 빈~인천 취항…관광청은 '사계절 알프스' 알린다
 source_name: ''
 source_url: ''
-summary: 오스트리아항공이 2027년 5월 3일 빈~인천 노선에 취항한다. 모회사 루프트한자그룹이 15일(현지 시각) 발표했다. 오스트리아관광청은 내년 알프스를 사계절 여행지로 알린다.
+summary: 오스트리아항공이 2027년 5월 3일 빈~인천 노선에 취항한다. 모회사 루프트한자그룹이 15일(현지 시각) 발표했다. 오스트리아관광청은
+  내년 알프스를 사계절 여행지로 알린다.
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500950
 - https://www.creditnews.kr/news/articleView.html?idxno=33819
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500940
 - https://www.edaily.co.kr/News/Read?newsId=02056566645678848&mediaCodeNo=257
 - https://www.tournews21.com/news/articleView.html?idxno=150485
-status: approved
+status: published
+published_id: c-53ad050f75fcbf49593d38f7bce288189a0435c1
+published_on: '2026-12-17'
 ---
-
 오스트리아항공이 내년 5월 한국 하늘길에 들어온다. 빈과 인천을 잇는 직항이다. 같은 시기 오스트리아관광청은 알프스를 사계절 여행지로 알리는 데 나선다.
 
 ## 2027년 5월 3일 첫 취항

@@ -7,7 +7,8 @@ kind: 해설
 title: 광안리 드론쇼, '한국관광의 별' 첫 국무총리상…서울식물원·운곡습지도 선정
 source_name: ''
 source_url: ''
-summary: 문체부와 한국관광공사가 '2026년 한국관광의 별' 10곳을 뽑았다. 부산 광안리해수욕장과 드론쇼가 새로 생긴 국무총리상을 받았다. '한국관광의 샛별' 13건에는 특별교부세 61억 원이 지원된다.
+summary: 문체부와 한국관광공사가 '2026년 한국관광의 별' 10곳을 뽑았다. 부산 광안리해수욕장과 드론쇼가 새로 생긴 국무총리상을 받았다.
+  '한국관광의 샛별' 13건에는 특별교부세 61억 원이 지원된다.
 sources:
 - https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794061&pWise=sub&pWiseSub=C2
 - https://www.seoul.co.kr/news/life/travel-news/2026/12/17/20261217023009
@@ -19,9 +20,10 @@ sources:
 - https://www.fnnews.com/news/202612161604375065
 - https://www.ccdailynews.com/news/articleView.html?idxno=2457097
 - https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794057&repCode=A00031&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98&pWise=main&pWiseMain=T1_1&pWiseMinistry=ministryNews
-status: approved
+status: published
+published_id: c-fe14d5b1bf0326ded142a005d8dab64309a518e9
+published_on: '2026-12-17'
 ---
-
 문화체육관광부와 한국관광공사가 16일 '2026년 한국관광의 별'을 선정했다.
 시상식은 서울 포시즌스호텔에서 열렸다.
 관광지·콘텐츠, 관광정책·서비스, 관광마케팅 3개 부문에서 10곳을 뽑았다.

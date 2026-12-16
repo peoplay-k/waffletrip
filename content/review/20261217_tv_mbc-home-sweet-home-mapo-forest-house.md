@@ -8,12 +8,14 @@ kind: 보도자료
 title: '''구해줘! 홈즈'' 겉과 속이 다른 집 편, 180년 보호수 앞 마포 숲속 자취방'
 source_name: ''
 source_url: ''
-summary: MBC '구해줘! 홈즈'가 17일 밤 10시 겉과 속이 다른 집을 찾는다. 장동민과 아나운서 윤태진·박지민이 임장에 나선다. 180년 된 보호수 앞 마포 숲속 자취방이 첫 매물이다.
+summary: MBC '구해줘! 홈즈'가 17일 밤 10시 겉과 속이 다른 집을 찾는다. 장동민과 아나운서 윤태진·박지민이 임장에 나선다. 180년
+  된 보호수 앞 마포 숲속 자취방이 첫 매물이다.
 sources:
 - https://with.mbc.co.kr/pr/press/view.html?idx=37046
-status: approved
+status: published
+published_id: c-b4918c3be14f1056435c53804888f1c29cb226d8
+published_on: '2026-12-17'
 ---
-
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 구해줘! 홈즈 | 회차 · 겉과 속이 다른 집 편
 > 방송 · 2026년 12월 17일(목) 밤 10시

@@ -8,7 +8,8 @@ kind: 해설
 title: 윤경호·김혜윤 '고딩형사' 내년 1월 개봉…강한나·신류진 합류, 제작기 영상 공개
 source_name: ''
 source_url: ''
-summary: 영화 '고딩형사'가 2027년 1월 극장에 걸린다. 윤경호와 김혜윤이 주연하는 코믹 액션 수사극이다. 강한나·김병옥·성유빈·신류진이 합류했다.
+summary: 영화 '고딩형사'가 2027년 1월 극장에 걸린다. 윤경호와 김혜윤이 주연하는 코믹 액션 수사극이다. 강한나·김병옥·성유빈·신류진이
+  합류했다.
 sources:
 - https://www.specialtimes.co.kr/news/articleView.html?idxno=497041
 - https://enews.imbc.com/News/RetrieveNewsInfo/528152
@@ -16,9 +17,10 @@ sources:
 - https://enews.imbc.com/News/RetrieveNewsInfo/528286
 - https://www.starnewskorea.com/movie/2026/12/15/2026121511240656413
 - https://www.topstarnews.net/news/articleView.html?idxno=16300721
-status: approved
+status: published
+published_id: c-298f31ca8429170979044484f1e00bec1fdf9864
+published_on: '2026-12-17'
 ---
-
 영화 '고딩형사'가 새해 첫 달 극장가에 오른다. 윤경호와 김혜윤이 주연을 맡은 코믹 액션 수사극이다. 개봉은 2027년 1월이다.
 
 ## 동안 형사와 어른스러운 고등학생

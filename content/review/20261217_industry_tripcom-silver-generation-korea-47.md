@@ -7,7 +7,8 @@ kind: 해설
 title: 트립닷컴, 55세 이상 예약 분석…아시아 실버 세대 한국행 항공 47% 증가
 source_name: ''
 source_url: ''
-summary: 트립닷컴 그룹이 55세 이상 '실버 세대'의 1년 치 예약을 분석했다. 아시아 실버 세대의 한국행 항공 예약은 47% 늘었다. 일본 시니어의 부산 여행 예약은 92.6% 증가했다.
+summary: 트립닷컴 그룹이 55세 이상 '실버 세대'의 1년 치 예약을 분석했다. 아시아 실버 세대의 한국행 항공 예약은 47% 늘었다. 일본
+  시니어의 부산 여행 예약은 92.6% 증가했다.
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73053
 - https://www.gukjenews.com/news/articleView.html?idxno=3783819
@@ -16,9 +17,10 @@ sources:
 - https://www.etoday.co.kr/news/view/2661508
 - https://www.beyondpost.co.kr/view.php?ud=20261216094541321646a9e4dd7f_30
 - https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22673
-status: approved
+status: published
+published_id: c-78b1a94557c148a785899eadd614a28379413756
+published_on: '2026-12-17'
 ---
-
 55세 이상 여행객이 한국 관광의 새 수요층으로 떠올랐다. 해외 시니어는 한국으로, 국내 시니어는 지방 도시로 향한다.
 
 트립닷컴 그룹은 16일 실버 세대 여행 트렌드를 발표했다. 2025년 9월부터 2026년 8월까지 자사 55세 이상 고객의 예약 데이터를 분석한 결과다.
