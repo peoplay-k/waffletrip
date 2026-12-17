@@ -7,14 +7,16 @@ kind: 해설
 title: 내년부터 '동해안 광역 순환버스'…강릉역 내려 속초·동해·양양 관광지로
 source_name: ''
 source_url: ''
-summary: 내년부터 동해안 시·군을 넘나드는 광역 순환 관광버스가 다닌다. 강릉역에 내린 관광객을 속초·동해·양양의 관광지와 리조트로 실어 나른다. 올가을 외지인 660만 명이 찾은 속초도 노선 안에 든다.
+summary: 내년부터 동해안 시·군을 넘나드는 광역 순환 관광버스가 다닌다. 강릉역에 내린 관광객을 속초·동해·양양의 관광지와 리조트로 실어 나른다.
+  올가을 외지인 660만 명이 찾은 속초도 노선 안에 든다.
 sources:
 - https://www.kwnews.co.kr/article/20261217501445
 - https://www.kwnews.co.kr/article/20261217500725
 - http://www.weeklytoday.com/news/articleView.html?idxno=805871
-status: approved
+status: published
+published_id: c-16cce539918cd9e924848a429b80bb44cd217bd9
+published_on: '2026-12-18'
 ---
-
 내년부터 동해안에 '광역 순환 관광버스'가 다닌다.
 시·군 경계를 넘나들며 관광객을 태운다.
 한 해 60만 명을 실어 나른다는 계획이다.

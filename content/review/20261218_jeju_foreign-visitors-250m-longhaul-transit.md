@@ -7,14 +7,16 @@ kind: 해설
 title: 제주 외국인 관광객 250만 명, 15.2%↑…미주는 '환승관광', 중국은 포상관광단 공략
 source_name: ''
 source_url: ''
-summary: 올해 들어 제주를 찾은 외국인 관광객은 250만 명으로 지난해 같은 기간보다 15.2% 늘었다. 제주관광공사는 중화권에 쏠린 시장을 유럽·미주·인도로 넓히겠다고 밝혔다. 미주는 환승관광을, 중국은 기업 포상관광단을 겨냥한다.
+summary: 올해 들어 제주를 찾은 외국인 관광객은 250만 명으로 지난해 같은 기간보다 15.2% 늘었다. 제주관광공사는 중화권에 쏠린 시장을
+  유럽·미주·인도로 넓히겠다고 밝혔다. 미주는 환승관광을, 중국은 기업 포상관광단을 겨냥한다.
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=509383
 - https://news.google.com/rss/articles/CBMiYEFVX3lxTFBna1NEVXJVNnpKR1hhdUd4eVlaRDVCd0tiZlVicU9BelJMa0pwUHVuZ2hROS1Qb0ZEVVk2Vm1xVkFtSWlvN3ViZkZJdDFRTW0zRkl2NUYwdmZidVdnNFR1ZNIBeEFVX3lxTE4wbzFBUXNiZDdnTUFGR3A4cUNjM0JIaHZLUi1WV2t3eG9ZTEpqcVVfZnFoYnJnVTBUcS1GZl9VYUNsM3pGNVJ2Tkc2WHYySTZwcTJhUS1QdjRhS204c19vLVdicDFmRElnVXdtbWxYYlBtZGNpOVYybQ?oc=5
 - https://news.google.com/rss/articles/CBMib0FVX3lxTE1UeS1qZkg1Z3pLWmJvQjdxNHZwclhyZjZJeFhTc0dDU0ZFU0RPUzktU3BqNWxqbUNQWkJoZHA5c0lxUlAwOTFDX0tmVEZTZWRvUXp1YmN3M29FYnd0WW8yRVhyc1EybHZjcnNmbDBNWQ?oc=5
-status: approved
+status: published
+published_id: c-5f60e26251987cd626127d8cec1f5971ab5cdda5
+published_on: '2026-12-18'
 ---
-
 올해 들어 제주를 찾은 외국인 관광객은 250만 명이다.
 지난해 같은 기간보다 15.2% 늘었다.
 제주관광공사가 17일 밝힌 수치다.

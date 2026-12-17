@@ -7,14 +7,16 @@ kind: 해설
 title: 무등산 옛길 '무돌길' 51.8㎞, 조례로 묶었다…광주·담양·화순 잇는 광역 관광길로
 source_name: ''
 source_url: ''
-summary: 전남광주통합특별시가 17일 '무돌길 관리 및 운영 조례'를 공포했다. 무돌길은 무등산 자락 마을을 잇는 15개 구간, 51.8㎞의 옛길이다. 네 개 구·군에 걸친 길을 한 조례로 관리하며 생태·문화관광 자원으로 키운다.
+summary: 전남광주통합특별시가 17일 '무돌길 관리 및 운영 조례'를 공포했다. 무돌길은 무등산 자락 마을을 잇는 15개 구간, 51.8㎞의
+  옛길이다. 네 개 구·군에 걸친 길을 한 조례로 관리하며 생태·문화관광 자원으로 키운다.
 sources:
 - http://www.ttlnews.com/news/articleView.html?idxno=3173390
 - https://www.yna.co.kr/view/AKR20261217180000054
 - https://www.newsis.com/view/NISX20261217_0003913266
-status: approved
+status: published
+published_id: c-3d2878777e499c77a0296371ed4d0877801adda4
+published_on: '2026-12-18'
 ---
-
 전남광주통합특별시가 17일 조례 하나를 공포했다.
 '무돌길 관리 및 운영 조례'다.
 무등산 옛길 무돌길을 생태·문화관광 자원으로 키우겠다는 것이다.
