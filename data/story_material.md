@@ -178,10 +178,10 @@
   - 트래블데일리: 오키나와 렌터카 예약 플랫폼 ‘오키렌(OKIREN)’이 27일까지 연말연시 20% 할인 캠페인을 진행한다. 대여 기간은 12월 25일부터 2027년 1월 11일까지다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73060
 
-### [IB토마토]에어로케이, 일본 지자체 지원 업고 수익성 승부…노선 경쟁이 복병
-- 매체 1곳 · NewsTomato
-  - NewsTomato: 일본 지자체 재정 지원…청주-마쓰야마 정식 취항
-    https://www.newstomato.com/ReadNews.aspx?no=1324338
+### 국내 골프업계 비상…'일본에 골퍼까지 빼앗길 판'
+- 매체 1곳 · 아시아경제
+  - 아시아경제: 국내 골프산업에 경고등이 켜졌다.
+    https://www.asiae.co.kr/article/2026121710264934462
 
 ## 태국
 
@@ -393,14 +393,14 @@
   - 한경매거진: 
     https://magazine.hankyung.com/business/article/202612150467b
 
-## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 32건)
+## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 31건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
 
 - [2026-12-17·여행업계] 에어텔 예약 28.4% 급증했다는 여행사, 어떤 상품 내놨나? [주간 여행산업 동향]
   https://news.google.com/rss/articles/CBMickFVX3lxTE83TlpaQXJqSFZLdGs4UjcxQVdUV2dTUFBGTVlwMkc2dmF2SlRJVFY0Xzh6SG1haGRLUndlUjNfQjBKcUFycU1kNlV0TmtkNng5N1BNdkJvZlh4WGlfeTd5ZWdZOWJxSlZIQVdydXFFZThNdw?oc=5
-- [2026-12-17·여행업계] 6년 만에 통합 대한항공 출범…항공시장 재편 본격화
+- ✅ [2026-12-17·여행업계] 6년 만에 통합 대한항공 출범…항공시장 재편 본격화
   대한항공이 아시아나항공과의 통합 절차를 마무리하고 12월 17일 단일 항공사로 출범했다. 2020년 11월 아시아나항공 인수를 결의한 지 6년 1개월 만이다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500952
 - [2026-12-17·여행업계] 2030 눈치 보지 말아요…4060도 또래끼리 패키지여행!
@@ -625,19 +625,19 @@
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 29개 확인, 사진 줄 1개)
 
+### 🔥 화제(매체 26곳) [movie] [박스오피스] ‘어벤져스: 둠스데이’ 100만 돌파
+- 매체 2곳 · 맥스무비닷컴 · 여론조사에 강한 신문- 천지일보  ← 여러 곳이 썼다
+  - 맥스무비닷컴: 영화 ‘어벤져스: 둠스데이‘가 100만 관객을 동원했다. 상영 이틀 만이다.
+    https://www.maxmovie.com/news/articleView.html?idxno=503530
+  - 여론조사에 강한 신문- 천지일보: [천지일보=임혜지 기자] 7년 만에 돌아온 마블 영화 ‘어벤져스: 둠스데이’가 개봉 이틀 만에 100만 관객을 넘어섰다. 17일 영화관입장권 통합전산망에 따르면 영화 ‘어벤져스: 둠스데이’는 이날 오후 4시 20분 기준 누적 관객 수 100만 712명을 기록했다.
+    https://www.newscj.com/news/articleView.html?idxno=3458517
+
 ### 🔥 화제(매체 24곳) [movie] 《듄》과 《어벤져스》 극장 개봉: 12월 16일 신작 кино
 - 매체 2곳 · ER 이코노믹리뷰 · Sortir à Paris  ← 여러 곳이 썼다
   - Sortir à Paris: 《듄: 파트 3》와 《어벤져스: 둠스데이》가 2026년 12월 16일부터 상영됩니다. 《카르멘, 반항하는 새》, 《레오, 바다의 노래》를 비롯해 이번 추천작에 오른 드라마와 다큐멘터리, 그리고 《산타클로스는 쓰레기야》의 재개봉작도 만나보세요.
     https://www.sortiraparis.com/ko/palieseo-hal-il/yeonghwa-silijeu-chugje/guides/67450-dyun-eobenjyeoseu-kaleumen-ibeon-ju-suyoil-gaebongjag
   - ER 이코노믹리뷰: ‘어벤져스: 둠스데이’가 개봉 2일 만에 100만 관객을 돌파했다. 올해 개봉작 가운데 21번째 100만 영화다.
     https://www.econovill.com/news/articleView.html?idxno=761368
-
-### 🔥 화제(매체 21곳) [movie] [박스오피스] ‘어벤져스: 둠스데이’ 100만 돌파
-- 매체 2곳 · 맥스무비닷컴 · 여론조사에 강한 신문- 천지일보  ← 여러 곳이 썼다
-  - 맥스무비닷컴: 영화 ‘어벤져스: 둠스데이‘가 100만 관객을 동원했다. 상영 이틀 만이다.
-    https://www.maxmovie.com/news/articleView.html?idxno=503530
-  - 여론조사에 강한 신문- 천지일보: [천지일보=임혜지 기자] 7년 만에 돌아온 마블 영화 ‘어벤져스: 둠스데이’가 개봉 이틀 만에 100만 관객을 넘어섰다. 17일 영화관입장권 통합전산망에 따르면 영화 ‘어벤져스: 둠스데이’는 이날 오후 4시 20분 기준 누적 관객 수 100만 712명을 기록했다.
-    https://www.newscj.com/news/articleView.html?idxno=3458517
 
 ### 🔥 화제(매체 15곳) [movie] ‘어벤져스: 둠스데이’ 첫날 67만명·‘듄: 파트 3’ 10만명…극장 관객 8배 증가
 - 매체 1곳 · ER 이코노믹리뷰  ← 여러 곳이 썼다
@@ -707,64 +707,64 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 728,560회 · 2일 전
+- 채널 JYP Entertainment · 조회수 729,843회 · 2일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
 
 ## 하루빨리 빚을 갚기 위해 밤낮으로 일하는 선근 씨. 아내 윤미씨도 낮엔 복지사로 일하고, 주말엔 아르바이트도 하며 덩달아 고생중이다. [인간극장] KBS 261215 방송
-- 채널 KBS 교양 · 조회수 452,823회 · 2일 전
+- 채널 KBS 교양 · 조회수 453,333회 · 2일 전
 - `@youtube sES96tldfdg` · https://www.youtube.com/watch?v=sES96tldfdg
 
-## [39화 선공개] 입 맞춰달라 그랬잖아요! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 390,875회 · 5일 전
-- `@youtube 7uFvHM4bgjQ` · https://www.youtube.com/watch?v=7uFvHM4bgjQ
+## TNAGR 'Ballin'’｜On the Spot
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 358,930회 · 6일 전
+- `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
 
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 327,058회 · 4일 전
+- 채널 KBS Drama · 조회수 327,336회 · 4일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
-
-## 8년 넘게 몸담았던 친정 KBS를 찾은 선근 씨. 무슨 좋은 소식이라도 있는 걸까? [인간극장] KBS 261217 방송
-- 채널 KBS 교양 · 조회수 296,613회 · 1일 전
-- `@youtube fhL2JX_HgAA` · https://www.youtube.com/watch?v=fhL2JX_HgAA
 
 ## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
 - 채널 KBS Drama · 조회수 251,655회 · 5일 전
 - `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
 
-## [12월 22일 예고] ‘GOOD 파트너’ 장나라×김혜윤, 크리스마스 앞두고 틈 친구들에게 닥친 위기🔥
-- 채널 SBS Entertainment · 조회수 238,721회 · 2일 전
-- `@youtube bRUKWJVzlUs` · https://www.youtube.com/watch?v=bRUKWJVzlUs
-
 ## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 134,921회 · 6일 전
+- 채널 KBS Drama · 조회수 134,910회 · 6일 전
 - `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
 
 ## [79화 예고] 내 인생에 진짜는 아무것도 없어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 120,133회 · 3일 전
+- 채널 KBS Drama · 조회수 120,162회 · 3일 전
 - `@youtube 1RyUX46D1r4` · https://www.youtube.com/watch?v=1RyUX46D1r4
 
 ## [11화 예고] 당의 창과 신라의 방패가 만난다면... [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 113,606회 · 4일 전
+- 채널 KBS Drama · 조회수 113,731회 · 4일 전
 - `@youtube bKR2ApI4GnU` · https://www.youtube.com/watch?v=bKR2ApI4GnU
 
 ## [가족관계증명서 100회 예고] ＂감옥 가는 거야?＂, MBC 261214 방송
-- 채널 MBCdrama · 조회수 112,789회 · 6일 전
+- 채널 MBCdrama · 조회수 112,817회 · 6일 전
 - `@youtube Nu43mGlvRbI` · https://www.youtube.com/watch?v=Nu43mGlvRbI
 
 ## [80화 예고] 사람 정리는 이렇게 하는 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 107,784회 · 2일 전
+- 채널 KBS Drama · 조회수 107,813회 · 2일 전
 - `@youtube kzitzS161hM` · https://www.youtube.com/watch?v=kzitzS161hM
 
 ## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
-- 채널 JTBC Drama · 조회수 106,278회 · 4일 전
+- 채널 JTBC Drama · 조회수 106,511회 · 4일 전
 - `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
 
+## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 81,460회 · 0일 전
+- `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
+
 ## [가족관계증명서 103회 예고] ＂이용당한 거라고요＂, MBC 261217 방송
-- 채널 MBCdrama · 조회수 78,721회 · 1일 전
+- 채널 MBCdrama · 조회수 78,765회 · 1일 전
 - `@youtube GpGHwaJojnQ` · https://www.youtube.com/watch?v=GpGHwaJojnQ
 
-## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 78,687회 · 0일 전
-- `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
+## 신의 구슬 4회 예고편 - 반란을 일으키자는 겁니까?
+- 채널 JTBC Drama · 조회수 77,724회 · 5일 전
+- `@youtube lvH_pgLAaPM` · https://www.youtube.com/watch?v=lvH_pgLAaPM
+
+## [56화 예고] 선배가 저 대신 책임지고 그만두신 거예요 [엄마가 미쳤어요] | KBS 방송
+- 채널 KBS Drama · 조회수 72,258회 · 3일 전
+- `@youtube FQvBCClryrQ` · https://www.youtube.com/watch?v=FQvBCClryrQ
 
 
 

@@ -7,16 +7,18 @@ kind: 해설
 title: 문체부 '2026 관광벤처의 날'…무장애 여행·AI 예약 등 우수 관광벤처 37곳 시상
 source_name: ''
 source_url: ''
-summary: 문화체육관광부가 '2026 관광벤처의 날'을 열었다. 우수 관광벤처 37곳이 상을 받았다. 무장애 관광과 AI 예약, K팝 팬덤 관광 기업이 이름을 올렸다.
+summary: 문화체육관광부가 '2026 관광벤처의 날'을 열었다. 우수 관광벤처 37곳이 상을 받았다. 무장애 관광과 AI 예약, K팝 팬덤 관광
+  기업이 이름을 올렸다.
 sources:
 - https://www.newsis.com/view/NISX20261217_0003913404
 - https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nYklQVHJsd2dyc2I3NF9yRjZ2RU50VEJqdHlWWXA1ZGw4M25mWVJrX0hqRk52TVNud2hkcUR1SVZrbi1TUnVBUzU5Z1lJYVg0SXhnYlBCLXk2TG_SAWBBVV95cUxQOG5BV3VxMDRrSU9yTVFmTUtIeWJ1UjJGWEhubHpueF9FajNWa1Y4c3I4M2lWanRQUllEM1JCbHltMVFwSURQRlFxVUtxWkYyOHhZXzE3cTdEejJRVFBUNW0?oc=5
 - https://news.google.com/rss/articles/CBMiYEFVX3lxTE9abG5aMWpGMHNTV3h2VXhhV2IzZ0VmY1BZVEtSMTJmUy1QR1Z4ZFFmYzIySmlhbHEzY1JjZ0FVMU5IN0J0Ni1FYktHZUJqdXVlQ211aU9rNFpETkJwZk5aMw?oc=5
 - https://www.newsis.com/view/NISX20261217_0003913084
 - https://www.nc.press/news/articleView.html?idxno=633451
-status: approved
+status: published
+published_id: c-45612aa7c067ee1918f1b3a672b8172b5c56025f
+published_on: '2026-12-18'
 ---
-
 여행의 새 수요를 만든 벤처기업 37곳이 올해의 우수 관광벤처로 뽑혔다. 무장애 여행 서비스부터 AI 예약, K팝 팬덤 관광까지 분야가 넓다.
 
 문화체육관광부는 '2026 관광벤처의 날'을 열고 우수 관광벤처 37곳을 시상했다. 관광벤처의 한 해 혁신 성과를 한자리에 모은 행사다.

@@ -8,7 +8,8 @@ kind: 해설
 title: '''왕과 사는 남자'' 서울국제영화대상 작품상·감독상…유해진은 ''올해의 영화배우'' 1위'
 source_name: ''
 source_url: ''
-summary: '''왕과 사는 남자''가 17일 서울국제영화대상에서 최우수작품상을 받았다. 장항준 감독은 최우수감독상을 받았다. 주연 유해진은 한국갤럽 ''올해를 빛낸 영화배우'' 1위에 올랐다.'
+summary: '''왕과 사는 남자''가 17일 서울국제영화대상에서 최우수작품상을 받았다. 장항준 감독은 최우수감독상을 받았다. 주연 유해진은 한국갤럽
+  ''올해를 빛낸 영화배우'' 1위에 올랐다.'
 sources:
 - https://www.yonhapnewstv.co.kr/news/AKR20261217175924AJy
 - https://enews.imbc.com/News/RetrieveNewsInfo/528469
@@ -17,9 +18,10 @@ sources:
 - https://enews.imbc.com/News/RetrieveNewsInfo/528488
 - https://www.mediainnews.com/news/articleView.html?idxno=49605
 - https://www.topstarnews.net/news/articleView.html?idxno=16303144
-status: approved
+status: published
+published_id: c-9a700e139f57bd5772d3e69779e6a31e20b45fe7
+published_on: '2026-12-18'
 ---
-
 영화 '왕과 사는 남자'가 연말 시상식과 조사에서 나란히 웃었다. 서울국제영화대상에서 두 개의 상을 받았다. 주연 유해진은 올해를 빛낸 영화배우 1위에 올랐다.
 
 ## 서울국제영화대상 2관왕

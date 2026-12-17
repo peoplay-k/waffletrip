@@ -8,12 +8,14 @@ kind: 보도자료
 title: EBS '클래스 업! 교실을 깨워라' 시즌4, 질문으로 수업하는 서울 신명초등학교
 source_name: ''
 source_url: ''
-summary: EBS1이 19일 오후 2시 10분 '클래스 업! 교실을 깨워라' 시즌4 네 번째 이야기를 방송한다. 질문으로 수업하는 서울 신명초등학교를 찾는다. 삼각형 찾기 수학 수업과 기상 과학 박람회가 나온다.
+summary: EBS1이 19일 오후 2시 10분 '클래스 업! 교실을 깨워라' 시즌4 네 번째 이야기를 방송한다. 질문으로 수업하는 서울 신명초등학교를
+  찾는다. 삼각형 찾기 수학 수업과 기상 과학 박람회가 나온다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005729440
-status: approved
+status: published
+published_id: c-e3954590f5c1926a315a45b54b096fc6943b4ebc
+published_on: '2026-12-18'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 교육대기획 클래스 업! 교실을 깨워라 | 회차 · 시즌4 네 번째 이야기
 > 방송 · 2026년 12월 19일(토) 오후 2시 10분

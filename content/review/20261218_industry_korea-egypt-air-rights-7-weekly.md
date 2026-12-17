@@ -7,7 +7,8 @@ kind: 해설
 title: 한-이집트 항공 운수권 주 2회→7회…지방 공항서도 카이로·알렉산드리아 운항 길 열려
 source_name: ''
 source_url: ''
-summary: 한국과 이집트 사이 항공 운수권이 주 7회로 늘었다. 그동안은 서울~카이로 주 2회뿐이었다. 국내 모든 공항에서 카이로·알렉산드리아로 띄울 수 있다.
+summary: 한국과 이집트 사이 항공 운수권이 주 7회로 늘었다. 그동안은 서울~카이로 주 2회뿐이었다. 국내 모든 공항에서 카이로·알렉산드리아로
+  띄울 수 있다.
 sources:
 - https://www.yna.co.kr/view/AKR20261216070700003
 - https://biz.heraldcorp.com/article/10970971
@@ -15,9 +16,10 @@ sources:
 - https://marketin.edaily.co.kr/News/ReadE?newsId=02312406645679176
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73062
 - http://www.ttlnews.com/news/articleView.html?idxno=3173130
-status: approved
+status: published
+published_id: c-e0c40a2fbfc7c6dadff75d6dc180b25b56b3d55a
+published_on: '2026-12-18'
 ---
-
 한국과 이집트를 잇는 하늘길의 문이 넓어졌다. 항공 운수권이 주 2회에서 주 7회로 늘었다. 지방 공항에서도 이집트로 띄울 수 있게 됐다.
 
 국토교통부는 국제민간항공기구(ICAO) 항공운송협상회의(ICAN 2026)에서 이 같은 결과를 얻었다고 밝혔다. 회의는 적도기니에서 열렸다. 국토교통부는 이 자리에서 6개국과 양자 항공회담을 했다.

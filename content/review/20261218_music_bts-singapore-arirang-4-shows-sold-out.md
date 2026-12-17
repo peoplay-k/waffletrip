@@ -8,7 +8,8 @@ kind: 해설
 title: 방탄소년단, 8년 만에 싱가포르 공연 4회 전석 매진…도시 곳곳 축제도
 source_name: ''
 source_url: ''
-summary: 방탄소년단이 17일부터 싱가포르에서 월드투어 '아리랑' 공연을 연다. 22일까지 네 차례 공연이 모두 매진됐다. 싱가포르관광청과 함께하는 축제도 도시 곳곳에서 열린다.
+summary: 방탄소년단이 17일부터 싱가포르에서 월드투어 '아리랑' 공연을 연다. 22일까지 네 차례 공연이 모두 매진됐다. 싱가포르관광청과 함께하는
+  축제도 도시 곳곳에서 열린다.
 sources:
 - https://www.ytn.co.kr/_ln/0106_202612171646142751
 - https://www.yonhapnewstv.co.kr/news/AKR20261217180248gsZ
@@ -17,9 +18,10 @@ sources:
 - https://www.starnewskorea.com/music/2026/12/17/2026121714142794442
 - https://www.ppss.kr/news/articleView.html?idxno=327136
 - https://www.chosun.com/entertainments/music/2026/12/17/MVTDMMJWHBRDKOBTG5QTMNBZGU/
-status: approved
+status: published
+published_id: c-d8453fe26f56311b0e674e6f084c76bc3c22c0de
+published_on: '2026-12-18'
 ---
-
 방탄소년단이 8년 만에 싱가포르 무대에 선다. 네 차례 공연이 모두 매진됐다. 공연 기간 싱가포르 도시 곳곳에서는 축제도 열린다.
 
 ## 내셔널 스타디움 4회

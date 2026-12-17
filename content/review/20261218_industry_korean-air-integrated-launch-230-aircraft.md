@@ -7,7 +7,8 @@ kind: 해설
 title: 통합 대한항공 공식 출범…항공기 230대로 126개 도시, 델타는 '파트너십 강화'
 source_name: ''
 source_url: ''
-summary: 대한항공이 17일 아시아나항공과 합친 통합 항공사로 출범했다. 항공기 230대로 세계 126개 도시를 잇는다. 하루 전 국토교통부가 통합 운항증명을 승인했다.
+summary: 대한항공이 17일 아시아나항공과 합친 통합 항공사로 출범했다. 항공기 230대로 세계 126개 도시를 잇는다. 하루 전 국토교통부가
+  통합 운항증명을 승인했다.
 sources:
 - https://www.newsis.com/view/NISX20261216_0003911461
 - https://www.newsis.com/view/NISX20261217_0003913135
@@ -21,9 +22,10 @@ sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73054
 - https://it.chosun.com/news/articleView.html?idxno=3000000003571
 - https://www.asiatoday.co.kr/kn/view.php?key=20261216010006809
-status: approved
+status: published
+published_id: c-73430da2a1fcd00ff7d8a597e39ea075990ddb49
+published_on: '2026-12-18'
 ---
-
 대한항공과 아시아나항공이 하나의 항공사가 됐다. 통합 대한항공은 항공기 230대로 세계 126개 도시를 잇는다.
 
 대한항공은 17일 통합 대한항공으로 출범했다. 2020년 11월 아시아나항공 인수를 결의한 지 6년 1개월 만이다. 같은 날 출범 기념식도 열었다. 기념식에는 산업은행과 델타항공 관계자들이 자리했다.

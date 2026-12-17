@@ -8,12 +8,14 @@ kind: 보도자료
 title: EBS 특집 다큐 '경력 설계', 퇴직 전에 시작하는 다음 경력…싱가포르 스킬스퓨처까지
 source_name: ''
 source_url: ''
-summary: EBS1이 19일 오후 3시 특집 다큐 '경력 설계, 21세기 고용 선진국의 조건'을 방송한다. 재직 중에 다음 경력을 준비하는 중장년을 만난다. 싱가포르의 평생교육 제도도 찾아간다.
+summary: EBS1이 19일 오후 3시 특집 다큐 '경력 설계, 21세기 고용 선진국의 조건'을 방송한다. 재직 중에 다음 경력을 준비하는 중장년을
+  만난다. 싱가포르의 평생교육 제도도 찾아간다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005729444
-status: approved
+status: published
+published_id: c-eb1bf10baca0bf95600ae45be63b93b7b11528c8
+published_on: '2026-12-18'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 특집 다큐 - 경력 설계, 21세기 고용 선진국의 조건
 > 방송 · 2026년 12월 19일(토) 오후 3시
