@@ -69,15 +69,15 @@
   - Vietnam.vn: 
     https://news.google.com/rss/articles/CBMipAFBVV95cUxPUUdudXJKa1hGREdwQlZ4UmFkQzR6emtkeXoxNnB1NVFpSFVnZHEyaHphN2xQc3RCSXlTUG5SUHdlTjhEanduYlJrU1J1aHdJTW5VVDlzTEJfcUZLV3hZRjZfTnFaZ08wTWU1NXdNRl9VNlUtaWlVYVNwX0dYMWdsemthNlhLQmVqWDM3cWt0U2h4TEI2dUYxenRkcm9KNDBkWnlaVg?oc=5
 
-### 호치민시, 마닐라 제치고 역대 최초 ‘세계 최고 도시여행지’ 등극…월드트래블어워즈
-- 매체 1곳 · 인사이드비나
-  - 인사이드비나: 베트남 호치민시가 월드트래블어워즈(World Travel Awards, WTA)가 꼽은 ‘세계 최고의 도시 여행지(World's Leading City Desti
-    https://www.insidevina.com/news/articleView.html?idxno=44780
-
 ### 모두투어, ‘유류할증료 인하’ 맞물려 다낭 재방문 공략…관광에서 휴양·웰니스로
 - 매체 1곳 · 열린뉴스통신
   - 열린뉴스통신: (서울=열린뉴스통신) 박소연 기자 = 모두투어가 베트남 다낭 재방문객을 겨냥한 여행 기획전 ‘다시 찾은 다낭’을 17일 내놨다. 기존 명소 관람 위주 일정에서 벗어나 휴양과 웰니스, 미식 등 체류형 콘텐츠 비중을 늘린 것이 특징이다.
     https://www.onews.tv/news/articleView.html?idxno=294204
+
+### 다낭, 미안 해변에서 2026년 오픈 서핑 챔피언십 개최 예정
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: VHO - 2026 다낭 오픈 서핑 선수권 대회는 12월 말 미안 해변에서 개최될 예정이며, 남녀 선수들을 위한 서핑 및 SUP 경기가 진행될 예정입니다.
+    https://www.vietnam.vn/ko/da-nang-to-chuc-giai-luot-song-mo-rong-2026-tai-bai-bien-my-an
 
 ## 코타키나발루
 
@@ -88,26 +88,12 @@
 
 ## 라오스
 
-### 중국, 라오스, 태국이 메콩강을 가로지르는 철도교 건설 계획을 확정하여 싱가포르로 이어지는 아시아 횡단 노선을 개통하기로 했다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 중국, 라오스, 태국은 메콩강을 가로지르는 철도 교량 건설 계획을 가속화하기로 합의했으며, 이는 3,900km에 달하는 동남아시아 횡단 철도 노선의 장애물 중 하나를 제거하는 효과를 가져올 것이다.
-    https://www.vietnam.vn/ko/trung-quoc-lao-thai-lan-chot-xay-cau-duong-sat-qua-song-mekong-mo-duong-noi-xuyen-a-den-singapore
-
 ### 양주시 찾은 라오스 노동사회복지부 대표단…계절근로자 805명 중 566명이 라오스 출신
 - 매체 1곳 · 투어코리아
   - 투어코리아: [투어코리아=김용선 기자] 라오스 노동사회복지부 대표단이 지난 16일 양주시를 방문해 외국인 계절근로자 사업 운영 성과를 공유했다. 이날 방문에는 캄싸이 씨아잉양(Khamxay XIAYINGYANG) 차관을 비롯해 고용국 부국장, 해외고용과장 등이 함께했다.
     https://www.tournews21.com/news/articleView.html?idxno=150642
 
 ## 제주
-
-### 제주마을여행 카름스테이, 한국관광의 별 문체부장관상
-- 매체 3곳 · 뉴시스 · 파이낸셜뉴스 · 헤드라인제주  ← 여러 곳이 썼다
-  - 뉴시스: 
-    https://news.google.com/rss/articles/CBMiYEFVX3lxTE05YlRkSFFleExRaFVhcU5FRmc1SE96VTl1cV9id3BKTnJQM0Z0UWNCQ2FtemFKSW96bzN5VXZXa0FxSkhIVEVtbFU2bllRMWxOZnRucEx5dzhlNnVQYWw3aNIBeEFVX3lxTE1UZzRLU3NseW9oNFdDWkdXRFc4V3ROMlpyM3JsUHFyb0c1MEdnMGpRUVNwRHJJMEdHUXA4ejBCcWU2YVQ4T1ZxQzRPRmlmbXNOQVVCcWZaZVpyd0NZOTZQZG9CQ1N4ZFNBT1hhUVV5NlBGa0dPS3U4VA?oc=5
-  - 헤드라인제주: 
-    https://news.google.com/rss/articles/CBMic0FVX3lxTFBYQ1RGOGtJMVNDNUJvVkdES2thaEJCckVDZVJDQzZ6a293QW96eDZDeDdRdUItSm14bVpMRUF4WHBEQ25zQzdMYVBoR0NDMGtQOXl4STFOOW15S2Y5dGxhdGRJOXlJaExMblhvV203MXdsbTQ?oc=5
-  - 파이낸셜뉴스: 제주 해녀가 마을 해설사로 나서고 주민들이 직접 짠 동백기름으로 요리를 가르치는 마을여행 브랜드 '카름스테이'가 올해 '한국관광의 별'로 뽑혔다.
-    https://www.fnnews.com/news/202612171541215075
 
 ### 대한항공·아시아나 통합 완료…‘통합 대한항공’ 공식 출범
 - 매체 3곳 · 뉴스1 · 제주의소리 · 제주일보  ← 여러 곳이 썼다
@@ -135,12 +121,17 @@
   - 트래블데일리: ◆에어프레미아, 이웃에 연탄 1500장 전달에어프레미아 객실승무원 봉사동아리 ‘엔젤프레미아’가 겨울철 난방 취약계층을 위한 연탄 나눔 봉사활동을 진행했다. 엔젤프레미아 회원 30여 명은 지난 15일 경기도 광명시 옥길동에서 연탄 배달 봉사활동을 펼쳤다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73058
 
+### 해안에서 기념 촬영
+- 매체 1곳 · 제주일보
+  - 제주일보: 17일 제주시 애월읍 신엄리 소재 한 해안가에서 관광객들이 사진을 촬영하며 즐거운 시간을 보내고 있다. 고봉수 기자
+    http://www.jejunews.com/news/articleView.html?idxno=2229500
+
 ## 일본
 
 ### '인천에 허브 뺏길라'‥대한항공-아시아나 통합에 日항공업계 위기감 고조
 - 매체 2곳 · MBC 뉴스 · 뉴시스  ← 여러 곳이 썼다
-  - MBC 뉴스: 아시아나항공 흡수합병으로 세계 126개 도시에 취항하는 거대 항공사가 된 대한항공에 대해 일본에서 경계감이 커지고 있습니다. 니혼게이자이신문(닛케이)은 이번 통합이 단순히 한국 국.
-    https://imnews.imbc.com/news/2026/world/article/10001304_36925.html
+  - MBC 뉴스: 
+    https://news.google.com/rss/articles/CBMidkFVX3lxTE9PcWttWldSZnY0Wnd4bkl2aWxNVGxhNUUzUlh0dU12MEhwSDRrTEFENjVvS1FXWXJZVGUzZVpGM1BuenJoeHlpWWpSNmZ3eXl2QTg5QmRGblRYWGRqNDhUZUZ3Q0IxNGU4ZXVCRVVRaS1jTG5QNEHSAXZBVV95cUxOWTJ3WWM2LTVSdEg1bUNoSnhhQjJmN0E5SVRzVUhkS1hYTXQ0LTBaT0FmRkpqWHZWc2Y3MmVRUVM4a2NlcFh2ZElBZk85c20ya09XZ1kwNXE5QUxWOWxpeU04U1lSZ1RQczFKYk5vTmoxMFNSOWFB?oc=5
   - 뉴시스: [서울=뉴시스]정지연 인턴 기자 = 대한항공과 아시아나항공의 통합으로 인천국제공항의 북미·아시아 환승 경쟁력이 강화되면서 일본 항공업계가 여객 수요 이탈을 우려하고 있다는 분석이 나왔다
     https://mobile.newsis.com/view_amp.html?ar_id=NISX20261217_0003914040
 
@@ -163,10 +154,10 @@
   - 트래블데일리: 오키나와 렌터카 예약 플랫폼 ‘오키렌(OKIREN)’이 27일까지 연말연시 20% 할인 캠페인을 진행한다. 대여 기간은 12월 25일부터 2027년 1월 11일까지다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73060
 
-### 엔저에 日만 찾는 줄 알았는데…검색량 180% 뛴 해외여행지
-- 매체 1곳 · 한국경제
-  - 한국경제: 엔저에 日만 찾는 줄 알았는데…검색량 180% 뛴 해외여행지, 신용현 기자, 생활/문화
-    https://www.hankyung.com/article/202612177397g
+### 스카이스캐너, 2026년 한국인 인기 검색 여행지 1위 후쿠오카
+- 매체 1곳 · TTL뉴스
+  - TTL뉴스: 스카이스캐너가 검색 데이터를 바탕으로 2026년 한국인 여행객의 인기 검색 여행지와 검색량 증가 여행지를 공개했다. 인기 검색 여행지에서는 일본 후쿠오카가 1위를 차지했고, 검색량 증가 순위에서는 중국 옌타이가 가장 높은 증가율을 기록했다.
+    http://www.ttlnews.com/news/articleView.html?idxno=3173263
 
 ## 태국
 
@@ -187,15 +178,15 @@
   - 문화일보: 20년 근속으로 받은 안식월에 남자 후배와 한 달간 태국 골프 여행을 떠나려다 아내에게 이혼 요구까지 받았다는 남성 사연이 전해졌다. 특히 아내는 “남자 둘이서 태국?
     https://www.munhwa.com/article/11639524
 
-### 태국 입국세 결국 확정…여행객 1만8000원 더 낸다
-- 매체 1곳 · 한국경제
-  - 한국경제: 태국 입국세 결국 확정…여행객 1만8000원 더 낸다, 입국세 부과안 승인 관보 게재 180일 후 시행
-    https://www.hankyung.com/article/2026121764767
-
 ### 태국, 12월 12일까지 외국인 관광객 29.49 million명 기록
 - 매체 1곳 · idnfinancials.com
   - idnfinancials.com: 중국은 태국에 가장 많은 관광객을 보내는 국가였으며, 말레이시아와 인도가 그 뒤를 이었다.
     https://www.idnfinancials.com/kr/news/73353/%ED%83%9C%EA%B5%AD-12%EC%9B%94-12%EC%9D%BC%EA%B9%8C%EC%A7%80-%EC%99%B8%EA%B5%AD%EC%9D%B8-%EA%B4%80%EA%B4%91%EA%B0%9D-29-49-million%EB%AA%85-%EA%B8%B0%EB%A1%9D
+
+### “외국인은 1만8000원 내세요”…관광객 줄어도 입국세 걷는 태국
+- 매체 1곳 · 매일경제
+  - 매일경제: 
+    https://m.mk.co.kr/amp/12236548
 
 ## 대만
 
@@ -210,11 +201,11 @@
     http://www.cargonews.co.kr/news/articleView.html?idxno=61543
 
 ### Consensus reached on Xiamen airport: CAA
-- 매체 2곳 · Taipei Times · Yahoo News  ← 여러 곳이 썼다
+- 매체 2곳 · Taipei Times · Yahoo  ← 여러 곳이 썼다
   - Taipei Times: 
     https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869606
-  - Yahoo News: TAIPEI, Dec 17 (Reuters) - Taiwan said on Thursday it had reached an agreement with China to ensure flight safety around a new airport abutting a Taiwanese one,
-    https://www.yahoo.com/news/world/articles/taiwan-says-reached-agreement-china-083559917.html
+  - Yahoo: 
+    https://news.google.com/rss/articles/CBMilwFBVV95cUxPdjE3Q3VDcG5RSUpYZm1FRXJBOE1SY3UtZTBWYUU5OGVqVHVnaW5CQ3UxQ1gtblg4YVlVQks5RnNZVUJERU9lZ1plRjg5cXBFQmdDTUtTVGZLbWJQTWNqRXpiR3VQeXJrdmJka1YxR2NtUlA4RFJubi1zejY3ZC1OaHgxbFVYWW0tMWVHTHl6NDRzLTczOGFV?oc=5
 
 ## 국내
 
@@ -258,14 +249,14 @@
   - 이로운넷: 이로운넷 = 황지혜 기자 포항원동초등학교(교장 김경호)는 ‘2026 초등 사제동행 해커톤 축제’에 참가한 6학년 학생들이 아이디어상과 공감상을 수상했다고 17일 밝혔다. 포항원동초는 전동규·김은혜 교사의 지도 아래 6학년 학생 6명을 두 팀으로 구성해 이번 대회에 참가했다.
     https://www.eroun.net/news/articleView.html?idxno=99430
 
-### 사랑과 불빛의 겨울바다... 보령시, 대천겨울바다사랑축제 24일 개막
-- 매체 3곳 · 서울일보 · 중부매일 - 충청권 대표 뉴스 플랫폼 · 충남일보  ← 여러 곳이 썼다
-  - 충남일보: 
-    https://news.google.com/rss/articles/CBMic0FVX3lxTE5pb1ZuOFhLX2NyQjNLdkFrWFE0TzFQRkRRSEJCN3JCQ2hKMGFoT09OM21rN3kwcGVab1paZTY0OURTWEl2LW5pYnRicUstck02eW80bl9EMmpaQzE2b1ZIMk05bHMxaGE4MmlDekdpTjh4cm8?oc=5
-  - 중부매일 - 충청권 대표 뉴스 플랫폼: ［중부매일 서성원 기자］ 차가운 바닷바람과 잔잔한 파도 소리, 붉게 물드는 서해의 낙조가 어우러진 대천해수욕장이 사랑과 불빛으로 가득한 겨울 낭만의 공간으로 변신한다. 보령시는 (재)보령축제관광재단 주관으로 24일부터 27일까지 나흘간 보령머드테마파크와 머드광장 일원에서 ‘사랑·불빛 그
-    https://www.jbnews.com/news/articleView.html?idxno=1518509
-  - 서울일보: (서울일보/진효남 기자) 보령시는 오는 24일부터 27일까지 4일간 보령머드테마파크와 머드광장 일원에서 ‘2026 대천겨울바다사랑축제’를 개최한다고 밝혔다. 보령축제관광재단이 주관하는 이번 축제는 ‘사랑·불빛 그리고 바다’를 주제로 불꽃쇼, 공연, 체험, 먹거리 등 21개 프로그램으로 
-    http://www.seoulilbo.com/news/articleView.html?idxno=872508
+### 단양관광공사, 만천하스카이워크 안전관리 강화… 실전 구조훈련 실시
+- 매체 3곳 · 국제뉴스 · 중도일보 · 충청타임즈  ← 여러 곳이 썼다
+  - 중도일보: 충북 단양관광공사가 체험형 관광시설의 안전사고 예방과 비상 상황 대응 능력을 높이기 위해 현장 중심의 안전관리 강화에 나섰다. 공사는 지난 14일부터 15일까지 만천하스카이워크 짚.
+    https://m.joongdo.co.kr/view.php?key=20261217010005968
+  - 국제뉴스: (단양=국제뉴스) 김상민 기자 = 충북 단양관광공사(사장 이관표)는 만천하스카이워크 짚와이어 현장에서 지난 14~15일까지 이틀간 근무 직원 대상 '현장 구조 전문훈련'을 실시했다고 밝혔다. 짚와이어 운행 중 일어날 수 있는 여러 비상 상황에 안전하고 신속하게 대응하기 위한 훈련으로, 
+    https://www.gukjenews.com/news/articleView.html?idxno=3784410
+  - 충청타임즈: 
+    https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vMEhuZzZsd2FxcEtFbnhOdU92X0J6Mkg1LTJrb2xWYXVkSUdWMl8wMUFqVmRYYWdQR3M1OVNzd0gyNmZ0bE5qWmszUmdXVnVTWHRlOGNVUVpKb3cyNTFKc1ppUVExNnpQ?oc=5
 
 ## 여행업계
 
@@ -291,6 +282,17 @@
   - 뉴시스: 
     https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqV1FoVmxyUXlMb1FoWXJvQzNYN25hc2xIV012SDNialkwcGlvVXFvUlY3eUhmbEgya3cxRl8zbFk2cGtUQ05PaEZGNk53ams5aUt0Q1c3WVRMWEdEcGgxLQ?oc=5
 
+### 오늘 새 항공史 쓴다... ‘통합 대한항공’ 이륙
+- 매체 5곳 · IT조선 · YTN · 디지털포스트 · 부산파이낸셜뉴스 · 연합뉴스  ← 여러 곳이 썼다
+  - 부산파이낸셜뉴스: "단순히 두 항공사가 하나 됨을 선언하는 것을 넘어 대한민국 항공산업의 새로운 시대를 여는 첫걸음을 내디뎠다. "(조원태 한진그룹 회장) 항공기 230대로 세계 126개 도시를 잇는 초대형 항공사(메가캐.
+    https://busan.fnnews.com/news/202612161831176346
+  - 연합뉴스: (서울=연합뉴스) 장하나 기자 = 대한항공이 17일 아시아나항공과의 통합 절차를 마무리하고 '통합 대한항공'으로 새롭게 날아오른다.
+    https://www.yna.co.kr/view/AKR20261216154000003
+  - IT조선: 대한항공이 17일 ‘통합 대한항공’ 출범 기념식을 열고 세계를 연결하는 글로벌 네트워크 캐리어(Carrier·항공사)로 자리매김하겠다고 다짐했다. 이날 특별 도장
+    https://it.chosun.com/news/articleView.html?idxno=3000000003665
+  - YTN: 
+    https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BWGJQdGxlTkhPM3RuQld6RUtiNjIwQXB1Yzg2R3RBRFVpeHdTOUpZVDFOQnJxLWhnTFlHN3IySTZHZG9uZzRlQzMtZGJjUnMzRFhsdFZmV3h5QTVQQ0E?oc=5
+
 ### 서울신라호텔, 숙박 넘어 관광 경험 확대…‘서울관광대상’ 수상
 - 매체 5곳 · 머니투데이 · 아시아경제 · 중앙일보 · 파이낸셜뉴스 · 한국면세뉴스  ← 여러 곳이 썼다
   - 한국면세뉴스: 서울신라호텔은 16일 서울 서초구 세빛섬 플로팅아일랜드에서 열린 ‘제8회 서울관광인의 날’ 행사에서 ‘3·3·7·7 서울관광대상’을 수상했다고 17일 밝혔다. 서울관광인의 날은 서울시와 서울관광재단, 서울관광협회가 공동으로 개최하는 행사로 관광산업 발전에 기여한 개인과 단체를 선정해 표
@@ -299,19 +301,19 @@
     https://news.google.com/rss/articles/CBMia0FVX3lxTE5rdzV0SWpiWjBCNWZrYXFJb3VBLXNPaUZ1QjhxZS1GVWQwUHhOUXBid1lPRmtzbURlRWJaY1QyMV9kbXktUHNFZFhCWHEyZm1HNGVOdXJwWGtHLWtjSzBqWmR1Tkp3WGtfejZj0gFwQVVfeXFMT1A3ZzY5RXl6anhMa1FOdWhZbnZGQjRPX3ZHWVZRU2Q1MGh2N2RmbFAtUTg2bXF5UGF2ZFEzMXN3UmpzNk5pSWx6Zkc0aFRMUnkzRGxXbDZTZ0RTZjBqekxGeFJhSWhDTnVXcUdnRGV0TQ?oc=5
   - 아시아경제: 
     https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MU1lfSXNnRlhmZnR2T3RMVFQxcXlFMUpQN2VUTnJGa09YdkhCR3VUdFg2NkZ2LU14VERYTklBVFM5V3RLTGpsbDJyU3dYWm5vc29WOWpOb1RWaFYzU1Z6aQ?oc=5
-  - 중앙일보: 호텔신라는 서울신라호텔이 서울시가 추죄한 ‘제8회 서울관광인의 날’ 행사에서 최고상인 ‘3·3·7·7 서울관광대상’을 수상했다고 17일 밝혔다. 고객 맞춤형 서비스를 제공하고, 한식·K팝 등 한국 문화 체험 프로그램 운영 공로를 인정받았다.
+  - 중앙일보: 
     https://www.joongang.co.kr/article/25488637
 
-### 오늘 새 항공史 쓴다... ‘통합 대한항공’ 이륙
-- 매체 5곳 · IT조선 · YTN · 디지털포스트(PC사랑 AI 에디션) · 부산파이낸셜뉴스 · 연합뉴스  ← 여러 곳이 썼다
-  - 부산파이낸셜뉴스: "단순히 두 항공사가 하나 됨을 선언하는 것을 넘어 대한민국 항공산업의 새로운 시대를 여는 첫걸음을 내디뎠다. "(조원태 한진그룹 회장) 항공기 230대로 세계 126개 도시를 잇는 초대형 항공사(메가캐.
-    https://busan.fnnews.com/news/202612161831176346
-  - 연합뉴스: (서울=연합뉴스) 장하나 기자 = 대한항공이 17일 아시아나항공과의 통합 절차를 마무리하고 '통합 대한항공'으로 새롭게 날아오른다.
-    https://www.yna.co.kr/view/AKR20261216154000003
-  - IT조선: 대한항공이 17일 ‘통합 대한항공’ 출범 기념식을 열고 세계를 연결하는 글로벌 네트워크 캐리어(Carrier·항공사)로 자리매김하겠다고 다짐했다. 이날 특별 도장
-    https://it.chosun.com/news/articleView.html?idxno=3000000003665
-  - YTN: 이와 관련한 소식 고란 경제평론가와 자세히 이야기 나눠보겠습니다. 어서 오십시오.
-    https://www.ytn.co.kr/_ln/0103_202612171705296315
+### 아시아나항공 마지막 여정 끝
+- 매체 3곳 · 노컷뉴스 · 뉴시스 · 뷰어스  ← 여러 곳이 썼다
+  - 뉴시스: [서울=뉴시스] 홍효식 기자 = 아시아나항공의 마지막 운항일인 16일 서울 강서구 김포국제공항 국제선 입국장에서 김포공항에 마지막으로 착륙한 아시아나항공 여객기의 기장과 승무원 등이 마지막 인사를 건내고 있다. 2026.12.16.
+    https://www.newsis.com/view/NISI20261216_0021570903
+  - 뉴시스: [서울=뉴시스] 홍효식 기자 = 아시아나항공의 마지막 운항일인 16일 서울 강서구 김포국제공항 국제선 입국장에서 김포공항에 마지막으로 착륙한 아시아나항공 여객기의 기장과 승무원 등이 마지막 인사를 건낸 뒤 박수치고 있다. 2026.12.16.
+    https://www.newsis.com/view/NISI20261216_0021570894
+  - 뷰어스: 아시아나항공의 마지막 운항일인 16일 오후 서울 강서구 김포국제공항 국제선 청사에서 아시아나항공 직원들이 승객들의 탑승을 돕고 있다. 이날 일부 직원들은 탑승 수속 과정에서 눈물을 보이기도 했다.
+    https://theviewers.co.kr/View.aspx?No=4361954
+  - 뉴시스: [서울=뉴시스] 홍효식 기자 = 아시아나항공의 마지막 운항일인 16일 서울 강서구 김포국제공항 국제선 입국장에서 김포공항에 마지막으로 착륙한 아시아나항공 여객기의 기장과 승무원들이 나오고 있다. 2026.12.16.
+    https://www.newsis.com/view/NISI20261216_0021570888
 
 ### 서울식물원, '2026 한국관광의 별' 무장애 관광지 분야 수상
 - 매체 4곳 · 뉴스피크 · 뉴시스 · 연합뉴스 · 트래블데일리  ← 여러 곳이 썼다
@@ -319,8 +321,8 @@
     https://www.yna.co.kr/view/AKR20261216162800004
   - 뉴시스: 
     https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lMzA1MWhla2VxbF80UkJCQ3NhQ19DNkpiNE11R0dxZF9kN0c4ZVZhbDJPTndUSnM0OTRwX3ZJNWxjdl9fcG01VE5hUjV1dmYwSkYxbkpnMUJZUnJpaWNtZNIBeEFVX3lxTFBPcXlXOElfdHdZbmpPT3lEcXVLeGpOaEViR3dwTlkyVDlmeTFDelVIdlVueWVHY01MY3F4ZVNMbDlVZS1ISWJmZEppYXltU0Z4U09mYmh4bUY2Y09OSmsxU3lHSU5MSWJ1eXFZcThDTDY2bWpMLVgzcg?oc=5
-  - 뉴스피크: [뉴스피크] 강화군(군수 박용철)은 행정안전부와 문화체육관광부가 공동 추진한 지역관광 혁신 아이디어 경진대회 ‘한국관광의 샛별’에서 금풍양조장을 핵심 거점으로 한 관광소득마을 조성사업으로 수상의 영예를 안고, 특별교부세 3억 원을 확보했다고 밝혔다. 시상식은 지난 16일 서울 광화문 포
-    http://www.newspeak.kr/news/articleView.html?idxno=943289
+  - 뉴스피크: 
+    https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxTG5aRHkxdFFScl9QNmdhY3VuQVBmYUFiSVZQMkxBcUlqX09xYW4tU2haeDNfNmtoV1k5NmRSM1huR0dZYnBvSlRMUDRGTWZRTnItSldxWlUyNDZWVVd2VlBiRFlXS2NH?oc=5
   - 트래블데일리: 문화체육관광부와 한국관광공사는 16일 포시즌스호텔에서 ‘2026년 한국관광의 별 시상식’을 개최했다. 올해의 관광지를 비롯한 3개 부문 10개 분야를 시상했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73063
 
@@ -335,17 +337,6 @@
   - 더팩트: 자정을 기해 아시아나항공의 운항이 종료되는 16일 오후 서울 강서구 김포국제공항 국제선 청사에서 마지막 운항을 마친 승무원들이 인사하고 있다. 38년 동안 국내 여객들을 태우…
     https://news.tf.co.kr/read/photomovie/2402076.htm
 
-### 아시아나항공 마지막 여정 끝
-- 매체 2곳 · 뉴시스 · 뷰어스  ← 여러 곳이 썼다
-  - 뉴시스: [서울=뉴시스] 홍효식 기자 = 아시아나항공의 마지막 운항일인 16일 서울 강서구 김포국제공항 국제선 입국장에서 김포공항에 마지막으로 착륙한 아시아나항공 여객기의 기장과 승무원 등이 마지막 인사를 건내고 있다. 2026.12.16.
-    https://www.newsis.com/view/NISI20261216_0021570903
-  - 뉴시스: [서울=뉴시스] 홍효식 기자 = 아시아나항공의 마지막 운항일인 16일 서울 강서구 김포국제공항 국제선 입국장에서 김포공항에 마지막으로 착륙한 아시아나항공 여객기의 기장과 승무원 등이 마지막 인사를 건낸 뒤 박수치고 있다. 2026.12.16.
-    https://www.newsis.com/view/NISI20261216_0021570894
-  - 뷰어스: 아시아나항공의 마지막 운항일인 16일 오후 서울 강서구 김포국제공항 국제선 청사에서 아시아나항공 직원들이 승객들의 탑승을 돕고 있다. 이날 일부 직원들은 탑승 수속 과정에서 눈물을 보이기도 했다.
-    https://theviewers.co.kr/View.aspx?No=4361954
-  - 뉴시스: [서울=뉴시스] 홍효식 기자 = 아시아나항공의 마지막 운항일인 16일 서울 강서구 김포국제공항 국제선 입국장에서 김포공항에 마지막으로 착륙한 아시아나항공 여객기의 기장과 승무원들이 나오고 있다. 2026.12.16.
-    https://www.newsis.com/view/NISI20261216_0021570888
-
 ### 모두투어, 국내 웰니스 테마여행 강화
 - 매체 3곳 · 디지털데일리 · 로이슈 · 트래블데일리  ← 여러 곳이 썼다
   - 트래블데일리: 모두투어는 건강과 자기 관리에 대한 관심이 신체적·정신적 회복으로 확장되는 이른바 ‘리커버리노믹스(Recoverynomics)’ 트렌드에 주목해 한방 체험과 산림 휴양 등 지역별 특화 콘텐츠를 활용한 국내 웰니스 테마여행 상품을 강화한다고 16일 밝혔다.
@@ -359,8 +350,8 @@
 - 매체 3곳 · 뉴시스 · 대경일보 · 예천 e희망뉴스  ← 여러 곳이 썼다
   - 뉴시스: [안동=뉴시스] 류상현 기자 = 경북의 관광지가 '한국관광의 별'에 4년 연속 선정됐다
     https://mobile.newsis.com/view_amp.html?ar_id=NISX20261217_0003913505
-  - 대경일보: 하회선유줄불놀이, 장관상 수상 한·일 정상회담으로 주목 받아 보부상 패스, 샛별 분야 우수상 체류형·소비촉진 관광 모델 인정 경북도가 문화체육관광부와 한국관광공사가 주관하는 '한국관광의 별'에 4년 연속 이름을 올렸다. 올해는 안동 하회선유줄불놀이가 지역 특화 콘텐츠 분야 장관상을 받았
-    https://www.dkilbo.com/news/articleView.html?idxno=564914
+  - 대경일보: 
+    https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yYThtS1hkMHZXX0FrcDEyTDB6SV9Ydk51d1V2NVVtOFhhSlptU2REd3N3SXZvclhITllmQjdVTndpRFIwekF4cHJ5TC1mODdRM0pETXJGeEhkR0lLQjRwQTNodE5RVzBC?oc=5
   - 예천 e희망뉴스: 
     https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3cDNlNVp1TUVMX1VSNEc1QkRtVUpwVFUteklEeUpfRm16OGNGMGc2WWtrMmFEQTNvQVV3T3ZONDlEMU9XRDZkRUF5akZwSGV0UThUakJoN0FxNVVYTXplUHln?oc=5
 
@@ -370,7 +361,7 @@
     https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KOUJfR05LbUsweXRoLWR5VDZMNkpfY19kaE1OLWNnd0lEcjZma3hzNWdrUmtuWERNZ3NJeWwxV2VzRzJDM1ZLdHBQYUw2QWdLZ0x3dlRtd3lmMmZfZ3lERG1oczFPUQ?oc=5
   - 뉴시스: [서울=뉴시스] 류인선 기자 = 대한항공이 '통합 대한항공' 출범 기념식을 열고 본격적인 운항을 시작했다. 대한항공이 6년 1개월에 걸친 아시아나항공 인수를 마무리하고 통합 항공사로 출범했다.
     https://www.newsis.com/view/NISX20261217_0003913135
-  - 한경매거진: '준비된 사람' 조원태, '통합 대한항공' 앞세워 경영권 자신, 김보형 기자, 대한항공
+  - 한경매거진: 
     https://magazine.hankyung.com/business/article/202612150467b
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 32건)
@@ -603,14 +594,14 @@
     https://www.ggilbo.com/news/articleView.html?idxno=1200317
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 30개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 29개 확인, 사진 줄 0개)
 
-### 🔥 화제(매체 29곳) [movie] [박스오피스] ‘어벤져스: 둠스데이’ 100만 돌파
-- 매체 2곳 · 맥스무비닷컴 · 여론조사에 강한 신문- 천지일보  ← 여러 곳이 썼다
-  - 맥스무비닷컴: 영화 ‘어벤져스: 둠스데이‘가 100만 관객을 동원했다. 상영 이틀 만이다.
-    https://www.maxmovie.com/news/articleView.html?idxno=503530
-  - 여론조사에 강한 신문- 천지일보: [천지일보=임혜지 기자] 7년 만에 돌아온 마블 영화 ‘어벤져스: 둠스데이’가 개봉 이틀 만에 100만 관객을 넘어섰다. 17일 영화관입장권 통합전산망에 따르면 영화 ‘어벤져스: 둠스데이’는 이날 오후 4시 20분 기준 누적 관객 수 100만 712명을 기록했다.
-    https://www.newscj.com/news/articleView.html?idxno=3458517
+### 🔥 화제(매체 24곳) [movie] 《듄》과 《어벤져스》 극장 개봉: 12월 16일 신작 кино
+- 매체 2곳 · ER 이코노믹리뷰 · Sortir à Paris  ← 여러 곳이 썼다
+  - Sortir à Paris: 《듄: 파트 3》와 《어벤져스: 둠스데이》가 2026년 12월 16일부터 상영됩니다. 《카르멘, 반항하는 새》, 《레오, 바다의 노래》를 비롯해 이번 추천작에 오른 드라마와 다큐멘터리, 그리고 《산타클로스는 쓰레기야》의 재개봉작도 만나보세요.
+    https://www.sortiraparis.com/ko/palieseo-hal-il/yeonghwa-silijeu-chugje/guides/67450-dyun-eobenjyeoseu-kaleumen-ibeon-ju-suyoil-gaebongjag
+  - ER 이코노믹리뷰: ‘어벤져스: 둠스데이’가 개봉 2일 만에 100만 관객을 돌파했다. 올해 개봉작 가운데 21번째 100만 영화다.
+    https://www.econovill.com/news/articleView.html?idxno=761368
 
 ### 🔥 화제(매체 15곳) [movie] ‘어벤져스: 둠스데이’ 첫날 67만명·‘듄: 파트 3’ 10만명…극장 관객 8배 증가
 - 매체 1곳 · ER 이코노믹리뷰  ← 여러 곳이 썼다
@@ -619,6 +610,11 @@
   - ER 이코노믹리뷰: 
     https://news.google.com/rss/articles/CBMibEFVX3lxTE1uY2ZxaVZSdHFKR3ZYRGg3X21CcVNDRUNDa2VBNjBuM1VVOTcwQUZhczBVT1pMWmRnY1RkTUdwZGNkLVBER2pvcWhkVDlsSkpkSFlvVWdhVVUzU0Z0Rk9RWlEzbXVpeGZ3alo3TQ?oc=5
 
+### 🔥 화제(매체 8곳) [movie] [박스오피스] ‘어벤져스: 둠스데이’ 100만 돌파
+- 매체 1곳 · 맥스무비닷컴
+  - 맥스무비닷컴: 영화 ‘어벤져스: 둠스데이‘가 100만 관객을 동원했다. 상영 이틀 만이다.
+    https://www.maxmovie.com/news/articleView.html?idxno=503530
+
 ### 🔥 화제(매체 7곳) [movie] 구교환 판타지 영화 '왕을 찾아서'…내년 2월 설 개봉
 - 매체 2곳 · 씨네플레이 · 재경일보  ← 여러 곳이 썼다
   - 재경일보: 
@@ -626,7 +622,12 @@
   - 씨네플레이: 1980년 비무장지대 분지 마을에 불시착한 미지의 존재, 충무로 SF 판타지의 새 지평 독창적인 연기 스펙트럼을 구축해 온 배우 '구교환'과 선 굵은 연출력의 '원신연' 감독이 의기투합한 SF 판타지 영화 '왕을 찾아서'가 내년 2월 설 연휴 극장가에 등판한다.
     https://www.cineplay.co.kr/ko-kr/articles/31356
 
-### 🔥 화제(매체 4곳) [startrip] [포토] 장다아, 신인여우상 수상
+### 🔥 화제(매체 4곳) [movie] [NC박스오피스] '어벤져스5' 개봉 첫 날 67만, 압도적 1위...'듄3' 10만 '2위'
+- 매체 1곳 · 뉴스컬처
+  - 뉴스컬처: 
+    https://news.google.com/rss/articles/CBMiZkFVX3lxTE04M2JxTk5vNmRrcHJZNTRvRHBjSU0tbzJIT0lTRnNhVkl1Q1ZBQXk5ZldTMjcyS2F4LTF4UTFKRmZuaGhWNEktdnA2NzdzNFJDNW5WVVNjbF9jeDhqYWN6SDZRcHRWdw?oc=5
+
+### 🔥 화제(매체 3곳) [startrip] [포토] 장다아, 신인여우상 수상
 - 매체 1곳 · iMBC 연예  ← 여러 곳이 썼다
   - iMBC 연예: 배우 장다아가 17일 오후 서울 광진구 워커힐호텔에서 열린 2026 제14회 서울국제영화대상 시상식에 참석해 레드카펫을 밟고 있다. ...
     https://enews.imbc.com/News/RetrieveNewsInfo/528469
@@ -634,13 +635,6 @@
     https://enews.imbc.com/News/RetrieveNewsInfo/528470
   - iMBC 연예: 배우 음문석이 17일 오후 서울 광진구 워커힐호텔에서 열린 2026 제14회 서울국제영화대상 시상식에 참석해 레드카펫을 밟고 있다. ...
     https://enews.imbc.com/News/RetrieveNewsInfo/528464
-  - iMBC 연예: 배우 박하선이 17일 오후 서울 광진구 워커힐호텔에서 열린 2026 제14회 서울국제영화대상 시상식에 참석해 레드카펫을 밟고 있다. ...
-    https://enews.imbc.com/News/RetrieveNewsInfo/528479
-
-### 🔥 화제(매체 4곳) [movie] [NC박스오피스] '어벤져스5' 개봉 첫 날 67만, 압도적 1위...'듄3' 10만 '2위'
-- 매체 1곳 · 뉴스컬처
-  - 뉴스컬처: 
-    https://news.google.com/rss/articles/CBMiZkFVX3lxTE04M2JxTk5vNmRrcHJZNTRvRHBjSU0tbzJIT0lTRnNhVkl1Q1ZBQXk5ZldTMjcyS2F4LTF4UTFKRmZuaGhWNEktdnA2NzdzNFJDNW5WVVNjbF9jeDhqYWN6SDZRcHRWdw?oc=5
 
 ### 🔥 화제(매체 3곳) [startrip] BTS, 8년만에 싱가포르 콘서트…관광객으로 '들썩'
 - 매체 2곳 · YTN · 연합뉴스  ← 여러 곳이 썼다
@@ -658,7 +652,6 @@
 
 ### 🔥 화제(매체 3곳) [drama] '금지된 여자' 오윤아-신용석-박정철-문희경 혜성가 사람들 첫 스틸 공개!
 - 매체 1곳 · RNX뉴스
-- 사진(자유 이용, 오윤아): `![오윤아 · 사진 TV10 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/2/25/Oh_Yoon-ah_in_April_2026.png)`
   - RNX뉴스: 
     https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rdFVOaDFqNEVVUjBXd183S3ZvM1E4NzJHMmtaRnZCYmhSSXBMRnpITGtIWUR4cExwRWpyNlpJRzlKREtUUFZtS1Q4SlZfbnlMLVczckEzVlF3X3NOR09sSldJWQ?oc=5
 
@@ -669,47 +662,46 @@
   - 톱스타뉴스: 영화 '왕과 사는 남자'의 주역 유해진과 박지훈이 한국갤럽 선정 2026년 올해를 빛낸 영화배우 1, 2위에 올랐다. 유해진은 데뷔 30년 만에 1위를 차지했으며 박지훈은 10위권에 처음 진입했다.
     https://www.topstarnews.net/news/articleView.html?idxno=16303144
 
-### [startrip] 스키즈, 오늘 새 디지털 앨범…자작곡 등 총 21곡 수록
-- 매체 1곳 · KBS 뉴스
-  - KBS 뉴스: 
-    https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xeWNaeHlENmk5YkRyd2dxX0JSSkJjSnVxVjFnZm9pMVBuYXl0d0MxWTJ3bGJlNjhBWHM1SUFleHRFNUhDTGFacHdLWHFmcFNOTEJVQnlSZDU3YUFrRzJ4MGxucFZFQQ?oc=5
-
 ---
-거리 118건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 117건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
 
 관광청·방송사·소속사·배급사 공식 유튜브만 모았다. 영상 제목·설명의 사실로 기사를 쓰고,
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
-(검색어 34개 · 고른 영상 15개)
+(검색어 33개 · 고른 영상 15개)
 
 ## KBS를 퇴사한 김선근 아나운서. 막상 나와보니 불러주는 곳은 없었다. 이젠 작은 행사라도 마이크를 잡고, 밤에는 배달음식 싣고 길을 달린다. [인간극장] KBS 261214 방송
-- 채널 KBS 교양 · 조회수 873,739회 · 3일 전
+- 채널 KBS 교양 · 조회수 874,263회 · 3일 전
 - `@youtube f-8gB_k76mQ` · https://www.youtube.com/watch?v=f-8gB_k76mQ
 
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 704,134회 · 2일 전
+- 채널 JYP Entertainment · 조회수 705,415회 · 2일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
 
 ## 오랜만에 예능 프로그램에서 섭외를 받고 녹화를 하러 왔는데... 쟁쟁한 출연자들 사이에서 긴장한 선근 씨. 표정관리가 안 된다. [인간극장] KBS 261216 방송
-- 채널 KBS 교양 · 조회수 355,025회 · 1일 전
+- 채널 KBS 교양 · 조회수 356,724회 · 1일 전
 - `@youtube CzHtJ68c4ds` · https://www.youtube.com/watch?v=CzHtJ68c4ds
 
+## TNAGR 'Ballin'’｜On the Spot
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 348,566회 · 6일 전
+- `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
+
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 319,803회 · 4일 전
+- 채널 KBS Drama · 조회수 320,751회 · 4일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
 
 ## 8년 넘게 몸담았던 친정 KBS를 찾은 선근 씨. 무슨 좋은 소식이라도 있는 걸까? [인간극장] KBS 261217 방송
-- 채널 KBS 교양 · 조회수 266,475회 · 1일 전
+- 채널 KBS 교양 · 조회수 267,431회 · 1일 전
 - `@youtube fhL2JX_HgAA` · https://www.youtube.com/watch?v=fhL2JX_HgAA
 
 ## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 250,939회 · 5일 전
+- 채널 KBS Drama · 조회수 251,008회 · 5일 전
 - `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
 
 ## [12월 22일 예고] ‘GOOD 파트너’ 장나라×김혜윤, 크리스마스 앞두고 틈 친구들에게 닥친 위기🔥
-- 채널 SBS Entertainment · 조회수 234,139회 · 2일 전
+- 채널 SBS Entertainment · 조회수 234,165회 · 2일 전
 - `@youtube bRUKWJVzlUs` · https://www.youtube.com/watch?v=bRUKWJVzlUs
 
 ## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
@@ -717,32 +709,28 @@
 - `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
 
 ## [79화 예고] 내 인생에 진짜는 아무것도 없어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 119,247회 · 3일 전
+- 채널 KBS Drama · 조회수 119,382회 · 3일 전
 - `@youtube 1RyUX46D1r4` · https://www.youtube.com/watch?v=1RyUX46D1r4
 
 ## [가족관계증명서 100회 예고] ＂감옥 가는 거야?＂, MBC 261214 방송
-- 채널 MBCdrama · 조회수 112,114회 · 6일 전
+- 채널 MBCdrama · 조회수 112,707회 · 6일 전
 - `@youtube Nu43mGlvRbI` · https://www.youtube.com/watch?v=Nu43mGlvRbI
 
 ## [11화 예고] 당의 창과 신라의 방패가 만난다면... [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 111,784회 · 4일 전
+- 채널 KBS Drama · 조회수 111,895회 · 4일 전
 - `@youtube bKR2ApI4GnU` · https://www.youtube.com/watch?v=bKR2ApI4GnU
 
 ## [80화 예고] 사람 정리는 이렇게 하는 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 107,116회 · 2일 전
+- 채널 KBS Drama · 조회수 107,185회 · 2일 전
 - `@youtube kzitzS161hM` · https://www.youtube.com/watch?v=kzitzS161hM
 
 ## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
-- 채널 JTBC Drama · 조회수 101,551회 · 4일 전
+- 채널 JTBC Drama · 조회수 101,799회 · 4일 전
 - `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
 
 ## [81화 예고] 내가 고작 할 수 있는 게 이런 거 밖에는 없어 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 96,224회 · 1일 전
+- 채널 KBS Drama · 조회수 96,618회 · 1일 전
 - `@youtube 48DPfVUOpJE` · https://www.youtube.com/watch?v=48DPfVUOpJE
-
-## [2026 MBC 방송연예대상 티저] ＂여러분의 본방사수 승인을 요구합니다!＂ 마침내 결정된 미나미의 선택, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 94,845회 · 0일 전
-- `@youtube G-QXRG_Nv3Q` · https://www.youtube.com/watch?v=G-QXRG_Nv3Q
 
 
 
@@ -858,21 +846,6 @@ EBS는 대한민국 대표 의학 다큐멘터리 <명의> 1000회를 맞아 ‘
 EBS <명의> '특집 1000회의 기록 - 1부 명의라는 이름의 무게'를 통해 진정한 의사의 길이 무엇인지 고민하고 그 길을 걷고자 노력하는 세 명의 의사와 제자들의 모습이 공개된다. <명의> '특집 1000회의 기록 - 1부 명의라는 이름의 무게'는 12월 18일(금) 밤 9시 55분에 EBS 1TV에서 방송되며, EBS 홈페이지에서 다시 볼 수 있다.
 * 관련 사진은 EBS 기관
 
-## MBC ? — 12/18 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37049
-- 보도자료 제목: MBC라디오 세계이주노동자의 날 특집 다큐 ‘나의 이름은’ 12월 18일(금) 방송, “그들에게도 이름이 있었다”
-
-MBC라디오 세계이주노동자의 날 특집 다큐 ‘나의 이름은’ 12월 18일(금) 방송, “그들에게도 이름이 있었다”
-MBC라디오 ‘나의 이름은’, 이름 대신 국적으로 기억되는 이주노동자들의 죽음… 배우 지진희 내레이션 참여
-MBC라디오가 세계이주노동자의 날을 맞아 오는 12월 18일(금) 특집 라디오 다큐멘터리 ‘나의 이름은’을 방송한다.
-우리 사회에서 이주노동자는 더 이상 낯선 존재가 아니다. 하지만 일터에서 목숨을 잃은 이들의 이름은 제대로 기록되고 기억되지 않고 있다. ‘태국’, ‘라오스’라는 국적으로만 불릴 뿐, 한 사람의 삶과 이름은 사라진 셈이다. 죽음 이후 이름조차 기록되지 않는 현실에서, 이들에 대한 온전한 후속 조치는 기대할 수도 없다.
-이번 다큐멘터리 ‘나의 이름은’은 한국의 각종 노동 현장에서 일하다 목숨을 잃은 이주노동자들의 실제 이야기를 통해, 우리가 이들을 어떤 존재로 대하고 인식하고 있는지 돌아본다.
-방송은 최근 발생한 전국 각지의 이주노동자 사망 현장에서 고인을 이름이 아닌 국적으로 부르는 현실을 조명한다. 이주노동자들의 죽음이 한 개인의 이름과 삶으로 기억되지 못하는 현실을 고스란히 전한다. 유족이 한국으로 들어와 고인과 마지막 인사를 나누는 일조차 쉽지 않았던 사연은 이주노동자가 한국 사회에서 마주하는 또 다른 장벽을 보여준다.
-또 10월 김포의 한 자동차 부품공장에서 숨진 필리핀 노동자 헤롤드 라자가의 장례는 약 한 달 후에 치러졌는데, 그곳에서 만난 유족 친형과 동료들의 이야기는 이주노동자 또한 누군가의 아들이고 동생이며, 친구라는 것을 절실히 느끼게 해준다.
-이번 방송은 이주노동자를 단순한 노동력이나 통계 속 숫자가 아닌, 이름을 가진 한 사람으로 존중해야 한다는 메시지를 전한다. 존중은 누군가의 이름을 제대로 알고 불러주는 일에서부터 시작되지 않겠냐는 질문을 던진다.
-내레이션은 배우 지진희가 맡아 국내 거주 이주노동자들의 현실을 묵직하고도 울림있게 전달한다. 여기에 국내에서 이주노동자 인권 문제에 헌신적인 분들의 증언이 더해져 현실 고증의 깊이를 더했다.
-한편, MBC라디오 특집 다큐멘터리 ‘나의 이름은’은 12월 18일(금) 오전 10시 30분부터 MBC라디오 표준FM(수도권 95.9MHz)을 통해 방송된다. 이 특집 프로그램은 (재)공공상생연대기금의 제작지원으로 제작됐다.
-
 ## EBS 세상에 나쁜 개는 없다 — 12/19 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005731751
 - 보도자료 제목: [세상에 나쁜 개는 없다] 무인도에 남겨진 개 (12월 19일 밤 10시, EBS1)
@@ -956,3 +929,5 @@ EBS '올림포스' x '홍은영의 그리스 로마 신화' 한정판 리커버 
 [명의] ‘특집 1000회의 기록’ 1부 명의라는 이름의 무게 (12월 18일 밤 9시 55분, EBS1)
 목록
 
+---
+수집 실패: MBC 목록: timed out

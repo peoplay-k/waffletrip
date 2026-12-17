@@ -580,8 +580,8 @@
     },
     {
       "date": "2026-12-18",
-      "collected": 4561,
-      "published": 193,
+      "collected": 4538,
+      "published": 181,
       "ours": 2,
       "failed_sources": [
         "guam_pdn",
@@ -590,7 +590,9 @@
         "kr_ktnbm",
         "kr_travelpress",
         "saipan_tribune",
-        "thailand_bangkokpost_travel"
+        "thailand_bangkokpost_travel",
+        "thailand_tatnews",
+        "weather"
       ]
     }
   ]
