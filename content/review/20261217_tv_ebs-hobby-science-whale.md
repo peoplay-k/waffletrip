@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '취미는 과학', 고래 박사와 혹등고래의 노래를 파헤친다"
+title: EBS '취미는 과학', 고래 박사와 혹등고래의 노래를 파헤친다
 source_name: ''
 source_url: ''
-summary: EBS1 '취미는 과학'이 18일 밤 10시 50분 고래 편을 방송한다. 국립해양생물자원관 안용락 박사가 고래의 진화와 생태를 설명한다. 혹등고래의 노래는 태평양을 두 시간 만에 건넌다.
+summary: EBS1 '취미는 과학'이 18일 밤 10시 50분 고래 편을 방송한다. 국립해양생물자원관 안용락 박사가 고래의 진화와 생태를 설명한다.
+  혹등고래의 노래는 태평양을 두 시간 만에 건넌다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005732394
-status: approved
+status: published
+published_id: c-6371f9c8c573fd1808258f19c9a28c6b53792e8b
+published_on: '2026-12-17'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학 | 회차 · '고래, 그 큰 몸으로 어떻게 살아갈까?'

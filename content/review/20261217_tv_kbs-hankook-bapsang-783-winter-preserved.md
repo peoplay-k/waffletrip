@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'한국인의 밥상' 783회, 법주사 김장 울력에서 안동 종가 소두장까지"
+title: '''한국인의 밥상'' 783회, 법주사 김장 울력에서 안동 종가 소두장까지'
 source_name: ''
 source_url: ''
-summary: KBS1 '한국인의 밥상'이 17일 저녁 7시 40분 783회를 내보낸다. 주제는 '절이고, 삭히고, 말리고' 겨울을 채우는 맛이다. 법주사 김장, 예천 시래기 밥상, 안동 종가 소두장을 찾아간다.
+summary: KBS1 '한국인의 밥상'이 17일 저녁 7시 40분 783회를 내보낸다. 주제는 '절이고, 삭히고, 말리고' 겨울을 채우는 맛이다.
+  법주사 김장, 예천 시래기 밥상, 안동 종가 소두장을 찾아간다.
 sources:
 - https://program.kbs.co.kr/1tv/culture/table
-status: approved
+status: published
+published_id: c-bd2f3a8469bb738dcb72040e3e2b5e80264cba48
+published_on: '2026-12-17'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 한국인의 밥상 | 회차 · 783회
