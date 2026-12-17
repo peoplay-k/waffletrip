@@ -4,21 +4,22 @@ channel: travel
 region: korea
 section: news
 kind: 보도자료
-title: "보령시, 24일 '대천겨울바다사랑축제' 개막…보령댐 전망타워도 준공"
+title: 보령시, 24일 '대천겨울바다사랑축제' 개막…보령댐 전망타워도 준공
 source_name: ''
 source_url: ''
-summary: 보령시가 '2026 대천겨울바다사랑축제'를 24일부터 27일까지 연다. 머드 온수 족욕과 불꽃쇼가 열린다. 총사업비 53억 원의 '보령댐 전망타워'도 최근 준공했다.
+summary: 보령시가 '2026 대천겨울바다사랑축제'를 24일부터 27일까지 연다. 머드 온수 족욕과 불꽃쇼가 열린다. 총사업비 53억 원의 '보령댐
+  전망타워'도 최근 준공했다.
 sources:
-  - https://www.m-i.kr/news/articleView.html?idxno=2032393
-  - https://www.jbnews.com/news/articleView.html?idxno=1518509
-  - https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDVS12QzlIdEtKV1RPakEwWnlVckdGcHNhRmQ1NXJPNDFZYnlNVTdMQzFqZlg2UVl1X2hlTzc5VHRrQ3hXYkN6aGU0WkZyWXZq?oc=5
-  - http://www.krnews21.co.kr/news/364119
-  - https://www.munhwa.com/article/11639018
-  - https://www.atnnews.co.kr/news/articleView.html?idxno=112428
-  - https://www.pressian.com/pages/articles/2026121614134640800
-status: approved
+- https://www.m-i.kr/news/articleView.html?idxno=2032393
+- https://www.jbnews.com/news/articleView.html?idxno=1518509
+- https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDVS12QzlIdEtKV1RPakEwWnlVckdGcHNhRmQ1NXJPNDFZYnlNVTdMQzFqZlg2UVl1X2hlTzc5VHRrQ3hXYkN6aGU0WkZyWXZq?oc=5
+- http://www.krnews21.co.kr/news/364119
+- https://www.munhwa.com/article/11639018
+- https://www.atnnews.co.kr/news/articleView.html?idxno=112428
+- https://www.pressian.com/pages/articles/2026121614134640800
+status: duplicate
+duplicate_of: 20261216_korea_boryeong-dam-observation-tower-complete.md
 ---
-
 충남 보령시가 성탄절을 앞두고 대천해수욕장에서 겨울 축제를 연다.
 '2026 대천겨울바다사랑축제'는 24일부터 27일까지 나흘간 이어진다.
 

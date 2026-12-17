@@ -4,18 +4,20 @@ channel: travel
 region: vietnam
 section: flight
 kind: 보도자료
-title: "베트남항공그룹, 24일부터 호치민~까마우 노선 재개…주 10회 운항"
+title: 베트남항공그룹, 24일부터 호치민~까마우 노선 재개…주 10회 운항
 source_name: ''
 source_url: ''
-summary: 베트남항공그룹이 12월 24일부터 호치민~까마우 노선 운항을 다시 시작한다. 처음에는 주 10회, 2027년 초부터는 주 14회로 늘린다. 비행시간은 약 55분이다.
+summary: 베트남항공그룹이 12월 24일부터 호치민~까마우 노선 운항을 다시 시작한다. 처음에는 주 10회, 2027년 초부터는 주 14회로
+  늘린다. 비행시간은 약 55분이다.
 sources:
-  - https://www.vietnam.vn/ko/vietnam-airlines-group-mo-lai-duong-bay-tp-hcm-ca-mau-tu-ngay-24-12-2026
-  - https://www.vietnam.vn/ko/vietnam-airlines-noi-lai-duong-bay-thanh-pho-ho-chi-minh-ca-mau-tu-24-12
-  - https://www.vietnam.vn/ko/tu-tp-hcm-di-ca-mau-chi-con-55-phut
-  - https://www.goodmorningvietnam.co.kr/news/article.html?no=85172
-status: approved
+- https://www.vietnam.vn/ko/vietnam-airlines-group-mo-lai-duong-bay-tp-hcm-ca-mau-tu-ngay-24-12-2026
+- https://www.vietnam.vn/ko/vietnam-airlines-noi-lai-duong-bay-thanh-pho-ho-chi-minh-ca-mau-tu-24-12
+- https://www.vietnam.vn/ko/tu-tp-hcm-di-ca-mau-chi-con-55-phut
+- https://www.goodmorningvietnam.co.kr/news/article.html?no=85172
+status: published
+published_id: c-ee55aefd5719e0bd64322bc0d881911f951137cb
+published_on: '2026-12-18'
 ---
-
 베트남항공그룹이 12월 24일부터 호치민과 베트남 최남단 까마우를 잇는 직항 노선을 다시 연다.
 연말 성수기에 맞춰 운항을 재개하며, 비행시간은 약 55분이다.
 

@@ -4,19 +4,21 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "서울신라호텔, '서울관광대상' 최고상…제8회 서울관광인의 날"
+title: 서울신라호텔, '서울관광대상' 최고상…제8회 서울관광인의 날
 source_name: ''
 source_url: ''
-summary: 서울시가 16일 '제8회 서울관광인의 날' 행사를 열었다. 서울신라호텔이 '3·3·7·7 서울관광대상' 최고상을 받았다. 개인 8명과 단체 4곳이 서울관광대상을 받았다.
+summary: 서울시가 16일 '제8회 서울관광인의 날' 행사를 열었다. 서울신라호텔이 '3·3·7·7 서울관광대상' 최고상을 받았다. 개인 8명과
+  단체 4곳이 서울관광대상을 받았다.
 sources:
-  - https://www.kdfnews.com/news/articleView.html?idxno=192377
-  - https://www.yna.co.kr/view/AKR20261216050500004
-  - https://www.newspim.com/news/view/20261216000395
-  - https://www.mt.co.kr/policy/2026/12/16/2026121608321251828
-  - https://www.fnnews.com/news/202612161115267934
-status: approved
+- https://www.kdfnews.com/news/articleView.html?idxno=192377
+- https://www.yna.co.kr/view/AKR20261216050500004
+- https://www.newspim.com/news/view/20261216000395
+- https://www.mt.co.kr/policy/2026/12/16/2026121608321251828
+- https://www.fnnews.com/news/202612161115267934
+status: published
+published_id: c-8d1eec3580770165f3feff3c5b27d9cbe793fae8
+published_on: '2026-12-18'
 ---
-
 서울신라호텔이 '2026 서울관광대상' 최고상을 받았다.
 서울시는 16일 서초구 세빛섬 플로팅아일랜드에서 '제8회 서울관광인의 날' 행사를 열고 서울 관광 발전에 이바지한 개인과 단체를 표창했다.
 
