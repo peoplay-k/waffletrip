@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '세상에 나쁜 개는 없다', 무인도에 홀로 남은 개 '만수' 구조 현장"
+title: EBS '세상에 나쁜 개는 없다', 무인도에 홀로 남은 개 '만수' 구조 현장
 source_name: ''
 source_url: ''
-summary: "EBS '세상에 나쁜 개는 없다'가 19일 밤 10시 무인도에 남겨진 개 편을 방송한다. 제보를 받은 제작진이 섬을 찾는다. 구조 직전 주인이 나타나 소유권 갈등이 벌어진다."
+summary: EBS '세상에 나쁜 개는 없다'가 19일 밤 10시 무인도에 남겨진 개 편을 방송한다. 제보를 받은 제작진이 섬을 찾는다. 구조
+  직전 주인이 나타나 소유권 갈등이 벌어진다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005731751
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005731751
+status: published
+published_id: c-268b4b90e717bf153cd887e33b705240ab63f5b2
+published_on: '2026-12-18'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세상에 나쁜 개는 없다 | 편 · 무인도에 남겨진 개
 > 방송 · 2026년 12월 19일(토) 밤 10시

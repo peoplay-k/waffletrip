@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'비서진' 이서진·김광규, 예술의전당 입성…장한나 사장 수발에 사표부터 고민"
+title: '''비서진'' 이서진·김광규, 예술의전당 입성…장한나 사장 수발에 사표부터 고민'
 source_name: ''
 source_url: ''
-summary: "SBS '비서진'이 18일 밤 11시 10분 예술의전당 편을 방송한다. 첼리스트 출신 장한나 사장이 'my 스타'로 나온다. 이서진과 김광규는 첫 출근부터 사표를 고민한다."
+summary: SBS '비서진'이 18일 밤 11시 10분 예술의전당 편을 방송한다. 첼리스트 출신 장한나 사장이 'my 스타'로 나온다. 이서진과
+  김광규는 첫 출근부터 사표를 고민한다.
 sources:
-  - https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9537
-status: approved
+- https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9537
+status: published
+published_id: c-bc8baff494fd9c8ab5b65b9ac31dd81f9fa58b78
+published_on: '2026-12-18'
 ---
-
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 무엇이든 해줄지니 - 비서진
 > 방송 · 2026년 12월 18일(금) 밤 11시 10분

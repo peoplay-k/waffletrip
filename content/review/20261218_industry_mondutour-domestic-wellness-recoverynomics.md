@@ -4,17 +4,19 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "모두투어, 한방 체험·산림 휴양 담은 국내 웰니스 테마여행 강화"
+title: 모두투어, 한방 체험·산림 휴양 담은 국내 웰니스 테마여행 강화
 source_name: ''
 source_url: ''
-summary: "모두투어가 16일 국내 웰니스 테마여행 상품을 강화한다고 밝혔다. 한방 체험과 산림 휴양 같은 지역 특화 콘텐츠를 쓴다. '리커버리노믹스' 흐름에 맞춘 것이다."
+summary: 모두투어가 16일 국내 웰니스 테마여행 상품을 강화한다고 밝혔다. 한방 체험과 산림 휴양 같은 지역 특화 콘텐츠를 쓴다. '리커버리노믹스'
+  흐름에 맞춘 것이다.
 sources:
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=73047
-  - https://www.lawissue.co.kr/view.php?ud=202612161344541777204ead0791_12
-  - https://www.ddaily.co.kr/page/view/2026121615564224592
-status: approved
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=73047
+- https://www.lawissue.co.kr/view.php?ud=202612161344541777204ead0791_12
+- https://www.ddaily.co.kr/page/view/2026121615564224592
+status: published
+published_id: c-924e6ff14e5f9adc20bb762815ec91a30e23061e
+published_on: '2026-12-18'
 ---
-
 모두투어가 휴식과 재충전을 앞세운 국내 웰니스 테마여행 상품을 강화한다. 한방 체험과 산림 휴양 같은 지역별 특화 콘텐츠를 상품에 넣는다.
 
 모두투어는 16일 이같은 계획을 밝혔다. 건강과 자기 관리에 대한 관심이 몸과 마음의 회복으로 번지는 흐름, 이른바 '리커버리노믹스'에 주목했다는 설명이다.

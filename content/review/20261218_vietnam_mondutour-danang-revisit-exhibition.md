@@ -4,16 +4,18 @@ channel: travel
 region: vietnam
 section: news
 kind: 보도자료
-title: "모두투어, 다낭 재방문객 겨냥 '다시 찾은 다낭' 기획전 출시"
+title: 모두투어, 다낭 재방문객 겨냥 '다시 찾은 다낭' 기획전 출시
 source_name: ''
 source_url: ''
-summary: "모두투어가 17일 다낭 재방문객을 겨냥한 '다시 찾은 다낭' 기획전을 내놨다. 명소 관람 대신 휴양·웰니스·미식 일정을 늘렸다. 내년 1월 유류할증료 단계가 25단계에서 17단계로 내려간다."
+summary: 모두투어가 17일 다낭 재방문객을 겨냥한 '다시 찾은 다낭' 기획전을 내놨다. 명소 관람 대신 휴양·웰니스·미식 일정을 늘렸다. 내년
+  1월 유류할증료 단계가 25단계에서 17단계로 내려간다.
 sources:
-  - https://www.onews.tv/news/articleView.html?idxno=294204
-  - https://giview.co.kr/news/article.html?no=193977
-status: approved
+- https://www.onews.tv/news/articleView.html?idxno=294204
+- https://giview.co.kr/news/article.html?no=193977
+status: published
+published_id: c-5d8e17e81c8081aa51ff2963e92dabb5cc92e58b
+published_on: '2026-12-18'
 ---
-
 모두투어가 베트남 다낭을 다시 찾는 여행객을 위한 기획전 '다시 찾은 다낭'을 내놨다. 명소를 도는 일정 대신 휴양과 웰니스, 미식 비중을 키웠다.
 
 모두투어는 17일 이 기획전을 출시했다고 밝혔다. 다낭을 한 번 다녀온 고객이 대상이다. 같은 도시를 다시 가도 다른 여행이 되도록 체류형 콘텐츠를 늘렸다.

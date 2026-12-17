@@ -580,19 +580,17 @@
     },
     {
       "date": "2026-12-18",
-      "collected": 4538,
-      "published": 181,
-      "ours": 2,
+      "collected": 4469,
+      "published": 270,
+      "ours": 6,
       "failed_sources": [
         "guam_pdn",
         "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
-        "saipan_tribune",
         "thailand_bangkokpost_travel",
-        "thailand_tatnews",
-        "weather"
+        "thailand_tatnews"
       ]
     }
   ]
