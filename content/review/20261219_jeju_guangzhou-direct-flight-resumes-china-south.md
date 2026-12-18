@@ -4,15 +4,18 @@ channel: travel
 region: jeju
 section: news
 kind: 해설
-title: "제주~광저우 직항 10년 만에 재개, 중국 화남권 관광객 공략"
+title: 제주~광저우 직항 10년 만에 재개, 중국 화남권 관광객 공략
 source_name: ''
 source_url: ''
-summary: 중국남방항공이 17일 제주~광저우 노선을 다시 띄웠다. 주 3회, 화·목·토요일에 운항한다. 제주관광공사는 한국관광공사와 화남권 유치에 나선다.
+summary: 중국남방항공이 17일 제주~광저우 노선을 다시 띄웠다. 주 3회, 화·목·토요일에 운항한다. 제주관광공사는 한국관광공사와 화남권 유치에
+  나선다.
 sources:
-  - https://www.newsis.com/view/NISX20261218_0003914658
-  - https://www.jejusori.net/news/articleView.html?idxno=509450
-  - https://www.jigeumjeju.com/news/articleView.html?idxno=119654
-status: approved
+- https://www.newsis.com/view/NISX20261218_0003914658
+- https://www.jejusori.net/news/articleView.html?idxno=509450
+- https://www.jigeumjeju.com/news/articleView.html?idxno=119654
+status: published
+published_id: c-3526de9b83962bcc8d65564e6ef45645e237c188
+published_on: '2026-12-19'
 ---
 제주와 중국 광저우를 잇는 직항 노선이 약 10년 만에 다시 열렸다. 제주 관광업계는 중국 남부 관광객을 새 수요처로 삼겠다는 구상이다.
 

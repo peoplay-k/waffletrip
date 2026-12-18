@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'불후의 명곡' 조수미 40주년 편, 12월 19일·26일 2주 방송"
+title: '''불후의 명곡'' 조수미 40주년 편, 12월 19일·26일 2주 방송'
 source_name: ''
 source_url: ''
-summary: KBS2 '불후의 명곡'이 19일과 26일 소프라노 조수미 데뷔 40주년 특집을 방송한다. 포레스텔라, 라포엠, 소향 등이 무대에 오른다. 조수미는 오프닝 무대를 꾸민다.
+summary: KBS2 '불후의 명곡'이 19일과 26일 소프라노 조수미 데뷔 40주년 특집을 방송한다. 포레스텔라, 라포엠, 소향 등이 무대에
+  오른다. 조수미는 오프닝 무대를 꾸민다.
 sources:
-  - https://program.kbs.co.kr/2tv/enter/satfreedom
-status: approved
+- https://program.kbs.co.kr/2tv/enter/satfreedom
+status: published
+published_id: c-d3f12b0091a6c9edf9be27b7e7d4371d4bf9fe29
+published_on: '2026-12-19'
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 불후의 명곡

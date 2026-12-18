@@ -15,7 +15,7 @@
       ],
       "count": 15,
       "photos": [
-        "assets/photos/vietnam/PEO_3322.webp",
+        "assets/photos/vietnam/PEO_3330.webp",
         "assets/photos/jeju/DSC01484.webp"
       ]
     }
@@ -102,7 +102,7 @@
     "region": "vietnam",
     "count": 3,
     "narration": "베트남 소식입니다.",
-    "photo": "assets/photos/vietnam/PEO_3327.webp"
+    "photo": "assets/photos/vietnam/n_PEO_7109_f136ec.webp"
   },
   {
     "kind": "story",
@@ -112,7 +112,7 @@
     "summary": "모두투어가 17일 다낭 재방문객을 겨냥한 '다시 찾은 다낭' 기획전을 내놨다. 명소 관람 대신 휴양·웰니스·미식 일정을 늘렸다. 내년 1월 유류할증료 단계가 25단계에서 17단계로 내려간다",
     "outlet": "",
     "narration": "모두투어가 17일 다낭 재방문객을 겨냥한 '다시 찾은 다낭' 기획전을 내놨다. 명소 관람 대신 휴양·웰니스·미식 일정을 늘렸다.",
-    "photo": "assets/photos/vietnam/n_PEO_1949_b28eee.webp"
+    "photo": "assets/photos/vietnam/n_PEO_6585_ff8ec7.webp"
   },
   {
     "kind": "story",
@@ -122,7 +122,7 @@
     "summary": "베트남항공그룹이 12월 24일부터 호치민~까마우 노선 운항을 다시 시작한다. 처음에는 주 10회, 2027년 초부터는 주 14회로 늘린다. 비행시간은 약 55분이다",
     "outlet": "",
     "narration": "베트남항공그룹이 12월 24일부터 호치민~까마우 노선 운항을 다시 시작한다. 처음에는 주 10회, 2027년 초부터는 주 14회로 늘린다.",
-    "photo": "assets/photos/vietnam/n_PEO_0018_260e6c.webp"
+    "photo": "assets/photos/vietnam/n_PEO_0010_fcfbb9.webp"
   },
   {
     "kind": "story",
@@ -132,7 +132,7 @@
     "summary": "메리어트 인터내셔널이 베트남 호이안 꾸아다이 해변에 281개 객실 규모 '호이안 메리어트 리조트 & 스파'를 열었다. 메리어트 호텔 브랜드의 호이안 첫 진출이다. 도자기 공방 등 지역 체험 시설을 갖췄다",
     "outlet": "",
     "narration": "메리어트 인터내셔널이 베트남 호이안 꾸아다이 해변에 281개 객실 규모 '호이안 메리어트 리조트 & 스파'를 열었다. 메리어트 호텔 브랜드의 호이안 첫 진출이다.",
-    "photo": "assets/photos/vietnam/n__MG_9693_7a8129.webp"
+    "photo": "assets/photos/vietnam/n__MG_9671_8a9ab5.webp"
   },
   {
     "kind": "section",
@@ -195,6 +195,15 @@
     "kind": "story",
     "n": 1,
     "total": 3,
+    "headline": "제주~광저우 직항 10년 만에 재개, 중국 화남권 관광객 공략",
+    "summary": "중국남방항공이 17일 제주~광저우 노선을 다시 띄웠다. 주 3회, 화·목·토요일에 운항한다. 제주관광공사는 한국관광공사와 화남권 유치에 나선다",
+    "outlet": "",
+    "narration": "중국남방항공이 17일 제주~광저우 노선을 다시 띄웠다. 주 3회, 화·목·토요일에 운항한다."
+  },
+  {
+    "kind": "story",
+    "n": 2,
+    "total": 3,
     "headline": "제주 외국인 관광객 250만 명, 15.2%↑…미주는 '환승관광', 중국은 포상관광단 공략",
     "summary": "올해 들어 제주를 찾은 외국인 관광객은 250만 명으로 지난해 같은 기간보다 15.2% 늘었다. 제주관광공사는 중화권에 쏠린 시장을 유럽·미주·인도로 넓히겠다고 밝혔다. 미주는 환승관광을, 중국은 기업 포상관광단을 겨냥한다",
     "outlet": "",
@@ -202,7 +211,7 @@
   },
   {
     "kind": "story",
-    "n": 2,
+    "n": 3,
     "total": 3,
     "headline": "제주 찾는 일본인 10만 명 육박…관광협회는 2027년 과제로 '내국인 회복'",
     "summary": "올해 제주를 찾는 일본인 관광객이 10만 명에 가까워졌다. 제주관광공사는 반려견 동반·워케이션·웨딩 상품을 내놨다. 제주도관광협회는 2027년 과제로 내국인 수요 회복을 꼽았다",
@@ -210,21 +219,12 @@
     "narration": "올해 제주를 찾는 일본인 관광객이 10만 명에 가까워졌다. 제주관광공사는 반려견 동반·워케이션·웨딩 상품을 내놨다."
   },
   {
-    "kind": "story",
-    "n": 3,
-    "total": 3,
-    "headline": "제주관광공사·제주ICC, 2027년 대형 국제행사 유치 전략 협의",
-    "summary": "제주관광공사와 제주국제컨벤션센터가 15일 실무 협의를 열었다. 겨울 비수기를 넘기 위해 2027년 대형 국제행사 유치 전략을 논의했다. 기업회의 등 마이스 수요로 관광객 공백을 메우겠다는 계획이다",
-    "outlet": "",
-    "narration": "제주관광공사와 제주국제컨벤션센터가 15일 실무 협의를 열었다. 겨울 비수기를 넘기 위해 2027년 대형 국제행사 유치 전략을 논의했다."
-  },
-  {
     "kind": "section",
     "name": "괌",
     "region": "guam",
     "count": 2,
     "narration": "괌 소식입니다.",
-    "photo": "assets/photos/guam/n_PEO_3437_8da181.webp"
+    "photo": "assets/photos/guam/PEO_3913.webp"
   },
   {
     "kind": "story",
@@ -234,7 +234,7 @@
     "summary": "노랑풍선이 괌정부관광청과 동계 '괌 골프 패키지'를 내놓았다. PIC 괌은 부력보조복 브랜드 썸쓰와 공동 마케팅에 들어갔다. 일부 리조트는 20대 손님이 늘며 객실과 시설을 바꿨다",
     "outlet": "",
     "narration": "노랑풍선이 괌정부관광청과 동계 '괌 골프 패키지'를 내놓았다. PIC 괌은 부력보조복 브랜드 썸쓰와 공동 마케팅에 들어갔다.",
-    "photo": "assets/photos/guam/n_PEO_7281_018a4b.webp"
+    "photo": "assets/photos/guam/n_IMG_3016_5fcbc9.webp"
   },
   {
     "kind": "story",
@@ -244,7 +244,7 @@
     "summary": "노랑풍선이 괌정부관광청과 함께 골프·휴양 결합 상품 '괌 골프 패키지'를 16일 선보였다. 소노펠리체 CC 괌 망길라오와 괌 컨트리클럽 오브 더 퍼시픽 골프장을 이용한다. 동계시즌 골프 여행 수요를 겨냥했다",
     "outlet": "",
     "narration": "노랑풍선이 괌정부관광청과 함께 골프·휴양 결합 상품 '괌 골프 패키지'를 16일 선보였다. 소노펠리체 CC 괌 망길라오와 괌 컨트리클럽 오브 더 퍼시픽 골프장을 이용한다.",
-    "photo": "assets/photos/guam/n_PEO_7284_591d52.webp"
+    "photo": "assets/photos/guam/n_PEO_6120_7d80c3.webp"
   },
   {
     "kind": "title",

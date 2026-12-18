@@ -19,11 +19,6 @@
 
 ## 사이판
 
-### 부산~사이판 직항 전세기 내년 1월 15일 취항…이랜드파크, 4박 예약 시 1박 무료
-- 매체 1곳 · 와우투데이
-  - 와우투데이: 부산과 경남 지역 여행객들이 인천공항을 거치지 않고 사이판으로 떠날 수 있는 겨울철 직항 전세기가 운항된다. 이랜드파크는 전세기 취항에 맞춰 사이판에서 운영하는 호텔과 리조트 3곳의 숙박 혜택을 확대하고 겨울방학 가족여행과 골프, 휴양 수요 공략에 나섰다.
-    https://wowtoday.co.kr/View.aspx?No=4354730
-
 ### 곽범의 사이판 마라톤 여행, 연차 없이 스테이크 가격으로 떠나는 조건
 - 매체 1곳 · 팸타임스 FAM Times
   - 팸타임스 FAM Times: 
@@ -45,6 +40,13 @@
   - Hawaii News Now: Trade winds will ease a bit over the next couple of days as high pressure north of the islands weakens and shifts farther away.
     https://www.hawaiinewsnow.com/2026/12/18/first-alert-forecast-tracking-trade-winds-big-waves/
 
+### 4 U.S. Cities Gain New Nonstop Flights to Hawaii, America’s Top Passport-Free Tropical Escape
+- 매체 2곳 · Dukagjini · KBOI  ← 여러 곳이 썼다
+  - Dukagjini: Alaska Airlines, American Airlines and Delta Air Lines are starting or restoring nonstop service from Boise, Chicago, Spokane and Boston between December 17…
+    https://www.dukagjini.com/en/2026/12/4-cities-gain-nonstop-flights-hawaii-americas-passport-tropical-escape-53a740/
+  - KBOI: KBOI-TV CBS 2 covers news, sports, traffic, and weather in the Treasure Valley and Boise, Idaho and nearby communities, including Meridian, Nampa, Garden City, 
+    https://idahonews.com/news/local/boise-airport-welcomes-new-nonstop-flights-to-hawaii
+
 ### Lāna‘i Air to add Kahului routes from Lāna‘i, Moloka‘i and O‘ahu
 - 매체 2곳 · Hawaii News Now · Maui Now  ← 여러 곳이 썼다
   - Maui Now: Lāna‘i Air, operated by Western Aircraft, Inc., today announced three new routes connecting Kahului Airport (OGG) with Lāna‘i Airport (LNY), Moloka‘i Airport (M
@@ -61,25 +63,25 @@
   - 와우투데이: 베트남의 대표 휴양지 다낭을 다시 찾는 여행객들을 위해 관광명소 방문 위주의 기존 패키지여행에서 벗어나 고급 호텔과 웰니스 스파, 미식 체험, 자유일정을 결합한 프리미엄 여행 상품이 출시됐다.
     https://wowtoday.co.kr/View.aspx?No=4364095
 
-### 다낭의 관광 부문은 놀라운 성장세를 보이며 2027년까지 2,150만 명의 관광객 유치를 목표로 하고 있습니다.
+### 다낭은 풀뿌리 차원에서 관광 관리를 강화하고 관광지의 질을 향상시키고 있습니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: DNO - 12월 18일 오후, 다낭시 문화체육관광국은 2016년 다낭시 관광 분야의 국가 관리 업무를 정리하는 회의를 개최했습니다.
-    https://www.vietnam.vn/ko/du-lich-da-nang-tang-truong-an-tuong-dat-muc-tieu-21-5-trieu-luot-khach-nam-2027
+  - vietnam.vn: VHO - 2026년에는 부서, 지방자치단체 및 신속대응팀 간의 협력이 관광 관리 효율성 향상에 기여했습니다. 2027년에는 시에서 풀뿌리 차원의 관리 책임 강화, 발생하는 문제에 대한 신속한 대응, 그리고 관광객의 권리 보호에 중점을 둘 것입니다.
+    https://www.vietnam.vn/ko/da-nang-tang-cuong-quan-ly-du-lich-tu-co-so-nang-cao-chat-luong-diem-den
 
-### 베트남항공은 설 연휴를 맞아 항공기 2대를 추가로 임대하여 9만 석을 증설합니다.
+### 람동성에서 제11회 달랏 꽃 축제 개막식 리허설이 열렸습니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 베트남항공에 따르면, 베트남항공그룹은 설 연휴 기간 동안 국내선 좌석 수를 10% 늘릴 계획이며, 특히 관광 노선에 집중할 예정입니다.
-    https://www.vietnam.vn/ko/vietnam-airlines-thue-them-hai-may-bay-bo-sung-90-000-ghe-dip-tet
+  - vietnam.vn: 12월 18일 저녁, 람비엔 광장(달랏 쑤언흐엉 동)에서 호반무이 당 중앙위원 겸 람동성 당위원회 부서기 겸 인민위원회 주석을 비롯하여 딘반뚜안 동지, 보응옥히엡 동지 등 람동성 당위원회 위원 겸 인민위원회 부주석들이 2026년 제11회 달랏 꽃 축제 개막식 리허설에 참석했습니다.
+    https://www.vietnam.vn/ko/lam-dong-tong-duyet-chuong-trinh-khai-mac-festival-hoa-da-lat-lan-thu-xi
 
-### 베트남항공이 9만 석을 추가했지만, 설 연휴 성수기 항공권 가격은 여전히 ​​비싼 편입니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 2026년 설 연휴 저렴한 항공권을 찾으려면 베트남항공 정보를 확인하세요. 9만 개의 새로운 항공권 정보가 제공되어 더욱 쉽게 항공편을 선택할 수 있습니다.
-    https://www.vietnam.vn/ko/vietnam-airlines-them-90-000-ghe-ve-tet-van-dat-o-khung-gio-dep
+### 베트남 하노이-호치민, ‘세계서 가장 붐비는 하늘길’ 국내선 4위…英OAG
+- 매체 1곳 · 인사이드비나
+  - 인사이드비나: 베트남 수도 하노이와 남부 최대 도시 호치민시를 잇는 하늘길이 올해도 세계에서 가장 붐비는 국내선 4위 자리를 지켰다. 3위인 일본 후쿠오카-도쿄 하네다 노선과의
+    https://www.insidevina.com/news/articleView.html?idxno=44787
 
-### 수천 점의 꽃 예술 작품들이 2026년 달랏 꽃 축제에서 그 아름다움을 뽐낼 것입니다.
+### 호찌민시: 민간 외교를 통해 문화 및 관광 진흥을 강화합니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 제11회 달랏 꽃 축제는 7만 개가 넘는 화분으로 장식된 거리 꽃 전시와 수천 점의 작품을 전시하는 국제 전시회를 통해 꽃 재배 산업을 기리고 람동성 관광을 홍보합니다.
-    https://www.vietnam.vn/ko/hang-nghin-tac-pham-hoa-khoe-sac-tai-festival-hoa-da-lat-2026
+  - vietnam.vn: VHO - 12월 18일, 사이공투어리스트 그룹과 호치민시 우호단체연합(HUFO)은 2026년부터 2031년까지 인적 외교를 지원하고 도시의 외국 정보 홍보를 촉진하기 위한 협력 프로그램을 공식 체결했습니다.
+    https://www.vietnam.vn/ko/tp-hcm-tang-cuong-quang-ba-van-hoa-du-lich-qua-hoat-dong-doi-ngoai-nhan-dan
 
 ## 라오스
 
@@ -143,15 +145,15 @@
   - 트래비: 새해 해외여행을 계획하고 있는 이들에게 반가운 소식이 찾아왔다. 한때 저비용항공사(LCC)의 일본 왕복 항공권 가격에 육박했던 유류할증료가 모처럼 크게 떨어진다.
     https://www.travie.com/news/articleView.html?idxno=56339
 
-### [경제뭔데]엔저도 고마운데 세금까지 깎아줘? 내년 일본 여행 더 싸질까
-- 매체 1곳 · 경향신문
-  - 경향신문: 일본을 가는 관광객은 요즘 고려할 게 많아졌습니다. 지난달부터 일본에 새로운 면세제도가 도입됐고, 지난 월요일엔 내년 4월부터 일본 식료품 소비세를 8%→1%로 감세하는 방안도 확정됐습니다.
-    https://www.khan.co.kr/article/202612181813001
+### 美에선 PB 상품 팔고 日엔 대관람차… 휴게소, 관광 코스 됐다
+- 매체 1곳 · 동아일보
+  - 동아일보: 해외에서도 고속도로 휴게소를 잠시 들르는 경유지를 넘어 사람들이 찾아오는 이색 공간으로 조성하고 있다. 기존에는 주유를 하거나 간편식을 사는 장소에 그쳤다면 최근에는 특색 있는 자체브랜드(PB) 상품을 판매하거나 조형물과 놀이시설을 설치해 휴게소를 관광 코스 중 하나…
+    https://www.donga.com/news/Economy/article/all/20261218/135227875/2
 
-### [항공 라운지] 트리니티∙제주항공∙에어서울…나고야∙고베∙마닐라 하늘길 열고 기내에서 시작된 연말 나눔
-- 매체 1곳 · 한국면세뉴스
-  - 한국면세뉴스: 항공사들이 일본과 동남아시아 신규 노선을 개설하며 겨울철 해외여행 수요 확보에 나섰다. 기내 모금과 기내식 판매를 통해 마련한 기부금을 활용하는 등 고객과 임직원이 함께 참여하는 연말 사회공헌 활동도 이어지고 있다.
-    http://www.kdfnews.com/news/articleView.html?idxno=192497
+### 스키장에 눈이 없다…연말 성수기 앞둔 日 관광업계 울상
+- 매체 1곳 · 뉴시스
+  - 뉴시스: [서울=뉴시스]김혜경 기자 = 연말연시 성수기를 앞두고 일본의 대표적인 겨울 관광지인 나가노현에서 눈 부족으로 스키장 개장이 연기되거나 영업이 중단되는 사례가 잇따르고 있다. 17일 일본 요미우리신문에 따르면 나가노현에서는 이달 들어 높은 기온이 이어지면서 충분한 양의 눈이 내리지 않아
+    https://www.newsis.com/view/NISX20261218_0003915181
 
 ## 태국
 
@@ -210,13 +212,15 @@
 ## 국내
 
 ### 태안군, ‘한국관광의 샛별’ 최우수상
-- 매체 3곳 · K-Life TV · 로컬투데이 · 충청뉴스  ← 여러 곳이 썼다
+- 매체 4곳 · K-Life TV · 뉴데일리 · 로컬투데이 · 충청뉴스  ← 여러 곳이 썼다
   - 로컬투데이: [로컬투데이=태안 최종암 기자] 충남 태안군이 관광과 환경, 치유, 지역경제를 하나로 연결하는 새로운 관광모델을 제시하며 대한민국 관광혁신 선도도시로 발돋움하고
     https://www.localtoday.co.kr/news/articleView.html?idxno=418892
   - 충청뉴스: [충청뉴스 박영환 기자] 태안군은 '바다 환전소 프로젝트'가 문화체육관광부와 행정안전부가 공동 주관한 ‘2026년 한국관광의 샛별’ 관광상품 혁신 분야 기초지자체 부문 최우수상에 선정돼 특별교부세 5억원을 지원받는다고 18일 밝혔다.
     http://www.ccnnews.co.kr/news/articleView.html?idxno=419739
   - K-Life TV: [K-Life TV=김은강 기자] 충북 제천시가 ‘2026 한국관광의 별’ 시상식에서 ‘제천 시티패스’로 ‘2026 지역관광 혁신 아이디어 경진대회(한국관광의 샛
     https://www.k-lifetv.co.kr/news/articleView.html?idxno=41473
+  - 뉴데일리: 제천시가 ‘제천 시티패스’로 관광정책 우수성과 혁신성을 인정받았다. 16일 제천시는 서울 광화문 포시즌스 호텔에서 열린 ‘2026 한국관광의 별’ 시상식에서 ‘2026 지역관광 혁신 아이디어 경진대회(한국관광의 샛별)’ 기초 지방정부 부문 대상을 수상하고, 특별교부세 10억 원을 확보했
+    https://cc.newdaily.co.kr/site/data/html/2026/12/16/2026121650404.html
 
 ### 창녕군, 우포늪 권역 무장애 관광 조성 추진…한국관광공사와 MOU
 - 매체 3곳 · 경남뉴스투데이 · 뉴스핌 · 뉴시스  ← 여러 곳이 썼다
@@ -250,6 +254,17 @@
 
 ## 여행업계
 
+### 아시아나항공, 통합 대한항공으로 새 출발
+- 매체 4곳 · 노컷뉴스 · 뉴스핌 · 연합뉴스 · 패트론타임스  ← 여러 곳이 썼다
+  - 노컷뉴스: 
+    https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mRmlnUHc5NmRMdHgtRGRNNlRmcnE3ai1NU3UyOWV5c1F4UzlGWXFNRXlLVFczcTBJVmZkZndTdzFMb2owS1BpMWZ1Vm5wSWFtM1E?oc=5
+  - 뉴스핌: [서울=뉴스핌] 장동규 기자 = 아시아나항공의 마지막 비행일인 16일 오후 서울 강서구 김포공항 국내선 계류장에서 아시아나항공 여객기들이 이동하고 있다. 1988년 항공기 2대로 출발해 양대 국적항공사로 성장한 아시아나항공은 이날 38년간의 독자 운항을 마무리하고 17
+    https://www.newspim.com/news/view/20261216000907
+  - 뉴스핌: 
+    https://www.newspim.com/news/view/20261216000897
+  - 패트론타임스: 
+    https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzRXNrOW1BZ2lsSjcwOTA4S3Y0WVJSQ0NXWEFSWnZuTXE2aDU2eGJUaDdKdzBkYXFDcXNscUdoR1RKcTBXZFZhOFNHdFFGQ3Z2T280?oc=5
+
 ### 제주항공, 부산∼마닐라 취항…주 5회 운항
 - 매체 4곳 · 글로벌이코노믹 · 연합뉴스 · 이데일리 · 헤럴드경제  ← 여러 곳이 썼다
   - 연합뉴스: (서울=연합뉴스) 임성호 기자 = 제주항공은 지난 17일 부산∼마닐라 노선에 주 5회(월·화·목·금·토요일) 일정으로 신규 취항했다고 18일 밝. ..
@@ -260,17 +275,6 @@
     https://www.edaily.co.kr/News/Read?newsId=03119286645679832&mediaCodeNo=257
   - 글로벌이코노믹: 제주항공이 영남권 여행객들의 해외여행 수요에 발맞춰 부산발 국제선 노선망을 확대하고 있다. 제주항공은 지난 17일 김해국제공항에서 취항식을 열고 부산-마닐라 노선의 정기편 운항을 시작했다고 18일 밝혔다.
     https://www.g-enews.com/article/Economy/2026/12/202612181041021235ea14faf6f5_1
-
-### 아시아나항공, 통합 대한항공으로 새 출발
-- 매체 3곳 · 노컷뉴스 · 뉴스핌 · 패트론타임스  ← 여러 곳이 썼다
-  - 노컷뉴스: 
-    https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mRmlnUHc5NmRMdHgtRGRNNlRmcnE3ai1NU3UyOWV5c1F4UzlGWXFNRXlLVFczcTBJVmZkZndTdzFMb2owS1BpMWZ1Vm5wSWFtM1E?oc=5
-  - 뉴스핌: [서울=뉴스핌] 장동규 기자 = 아시아나항공의 마지막 비행일인 16일 오후 서울 강서구 김포공항 국내선 계류장에서 아시아나항공 여객기들이 이동하고 있다. 1988년 항공기 2대로 출발해 양대 국적항공사로 성장한 아시아나항공은 이날 38년간의 독자 운항을 마무리하고 17
-    https://www.newspim.com/news/view/20261216000907
-  - 뉴스핌: 
-    https://www.newspim.com/news/view/20261216000897
-  - 패트론타임스: 
-    https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzRXNrOW1BZ2lsSjcwOTA4S3Y0WVJSQ0NXWEFSWnZuTXE2aDU2eGJUaDdKdzBkYXFDcXNscUdoR1RKcTBXZFZhOFNHdFFGQ3Z2T280?oc=5
 
 ### ‘통합 대한항공’ 출범···41개국 126개 도시 연결
 - 매체 3곳 · 뉴스1 · 뉴스핌 · 트래블데일리  ← 여러 곳이 썼다
@@ -287,8 +291,8 @@
     https://www.goodmorningcc.com/news/articleView.html?idxno=457974
   - 충청뉴스: [충청뉴스 박영환 기자] 내년 1월 4일부터 충남 청양에서 버스를 갈아타지 않고 인천국제공항까지 갈 수 있게 된다. 청양군은 청양시외버스터미널을 출발해 예산종합터미널을 거쳐 인천공항 제1·2여객터미널을 오가는 직행 시외버스를 하루 3차례 왕복 운행한다고 18일 밝혔다.
     http://www.ccnnews.co.kr/news/articleView.html?idxno=419744
-  - 뉴스21 통신: 
-    https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GRmUxZWRSdFZFQW4wRWNTMklFUFkwSmlwd29OZ083TVo0UWZqMFZqN012UGZNVHNweExBc2g2SHhVaG11QkdaVWR4SFJJaVRIbENYS0Jn?oc=5
+  - 뉴스21 통신: ▲인천공항-청양 직행버스 노선 신설 안내 포스터. [뉴스21 통신=이준상 ] 충남 청양에서 인천국제공항까지 버스를 갈아타지 않고 한 번에 갈 수 있게 된다.
+    https://www.news21tongsin.co.kr/news/313482
 
 ### 청양군, 내년 1월 4일부터 인천공항 직행버스 운행…하루 왕복 3회
 - 매체 3곳 · 디트NEWS24 · 아시아경제 · 아시아뉴스통신  ← 여러 곳이 썼다
@@ -530,6 +534,11 @@
   - 강원일보: 【홍천】 홍천군이 18일부터 내년 3월까지 홍천미술관에서 기획 전시인 ‘삶의 자리’를 개최한다. 이번 전시는 농토와 도시 등 살아가는 장소에 담긴 노동과 시간, 기억을 조명하는 의미를 담고 있다.
     https://www.kwnews.co.kr/article/20261217500769
 
+### [stage] [전시] 서촌 갤러리 TYA, 2인 공모 선정 작가 전시 '세 가지 구성' 개최
+- 매체 1곳 · ㅍㅍㅅㅅ PPSS
+  - ㅍㅍㅅㅅ PPSS: (PPSS 백현석 기자) 서울 서촌의 갤러리 TYA에서 12월 27일까지 《세 가지 구성》이 열린다. 두 작가가 한 팀으로 지원하는 공모에서 선정된 김해인·정혜연
+    https://www.ppss.kr/news/articleView.html?idxno=327532
+
 ### [stage] 서로 다른 음색, 하나의 하모니 ‘늘벗 오케스트라’ 초대 공연
 - 매체 1곳 · 디트NEWS24
   - 디트NEWS24: 저마다의 속도로 성장해 온 학생들이 음악을 통해 소통하며 하나의 화음을 만들어 가는 무대가 마련된다. 18일 세종시교육청에 따르면, 세종늘벗학교(교장 박옥남)가 22일 오후 6시 30분 세종문화예술회관에서 제2회 ‘늘벗 오케스트라’ 초대 공연을 선보인다.
@@ -552,11 +561,6 @@
   - 서울문화투데이: [서울문화투데이 진보연 기자] 유니버설발레단이 발레리노 다닐 심킨을 초청해 4년 만에 희극발레 〈돈키호테〉를 선보인다. 존 크랑코의 대표적인 드라마 발레 〈오네긴〉도 5년 만에 돌아온다.
     https://www.sctoday.co.kr/news/articleView.html?idxno=49252
 
-### [stage] 커튼콜의 손짓은 오케스트라를 향한 감사 인사
-- 매체 1곳 · 비건뉴스
-  - 비건뉴스: 뮤지컬 커튼콜에서 배우가 객석 대신 오케스트라 쪽으로 손짓하는 것은 무대 아래 연주자와 지휘자에게 관객의 박수를 돌리는 인사다. 배우뿐 아니라 공연을 함께 만든 연주자도 마지막 인사의 대상임을 알린다.
-    https://www.vegannews.co.kr/news/article.html?no=425146
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 38개 확인, 사진 줄 1개)
 
@@ -578,6 +582,15 @@
 - 매체 1곳 · 한스경제
   - 한스경제: | 서울=한스경제 김종효 기자 | 쿠팡플레이가 시리즈 ‘가족계획’ 시즌2를 18일 오후 8시에 공개한다. 이 작품은 컨슈머 인사이트 12월 3주 차 론칭 예정 콘텐츠 영화·드라마 부문에서 인지도와 시청의향률 1위를 차지했다.
     http://www.hansbiz.co.kr/news/articleView.html?idxno=896151
+
+### 🔥 화제(매체 3곳) [drama] 배두나·조민수, 두 엄마의 강렬한 대결…'가족계획 시즌2' 18일 공개
+- 매체 3곳 · 씨네21 · 키즈맘 · 톱스타뉴스  ← 여러 곳이 썼다
+  - 키즈맘: 배우 조민수가 쿠팡플레이 시리즈 '가족계획' 시즌2에 깜짝 등장하며 배두나와 강렬한 연기 대결을 펼친다. '가족계획' 시즌2는 새로운 도시에서 과거를 감춘 채 살아
+    https://www.kizmom.com/news/articleView.html?idxno=114710
+  - 씨네21: 쿠팡플레이 | 8부작 | 연출·각본 김정민 | 출연 배두나, 백윤식, 박병은, 로몬, 이수현 | 공개 12월18일 별점 ★★★ | 20자평 - 익숙한 응징극 너머로 낯선 과거가 궁금해진다 금수시의 악당들을 응징한 영수(배두나)와 가족이 2년 만에 돌아왔다. 새로운 도시로 거처를 옮긴 영
+    https://cine21.com/news/view/?mag_id=111510
+  - 톱스타뉴스: 쿠팡플레이 오리지널 시리즈 ‘가족계획’ 시즌2가 12월 18일 공개된다. 총 8부작으로 배두나·백윤식·로몬·이수현이 돌아오고 박병은·조민수·이기광 등이 새롭게 합류한다.
+    https://www.topstarnews.net/news/articleView.html?idxno=16302791
 
 ### 🔥 화제(매체 3곳) [drama] 웨이브 연말결산 공개, 올해 1위는 나 혼자 산다
 - 매체 2곳 · ER 이코노믹리뷰 · 로이슈  ← 여러 곳이 썼다
@@ -616,11 +629,6 @@
   - bnt뉴스: 
     https://www.bntnews.co.kr/article/view/bnt202612180156
 
-### 🔥 화제(매체 3곳) [movie] [새영화] 구교환의 '왕을 찾아서'…1980년 양구 펀치볼의 비밀, 2월 설 극장 개봉
-- 매체 1곳 · 씨네플레이
-  - 씨네플레이: 1980년 비무장지대 분지 마을에 불시착한 미지의 존재, 충무로 SF 판타지의 새 지평 독창적인 연기 스펙트럼을 구축해 온 배우 '구교환'과 선 굵은 연출력의 '원신연' 감독이 의기투합한 SF 판타지 영화 '왕을 찾아서'가 내년 2월 설 연휴 극장가에 등판한다.
-    https://www.cineplay.co.kr/ko-kr/articles/31356
-
 ---
 거리 119건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
@@ -632,64 +640,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## 첫 출근부터 심상치 않은 페이닥터의 등장 [스마일 클리닉] 2화 하이라이트
-- 채널 쿠팡플레이 Coupang Play · 조회수 1,371,465회 · 7일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 1,377,675회 · 7일 전
 - `@youtube yGPcxkmcAqU` · https://www.youtube.com/watch?v=yGPcxkmcAqU
 
 ## 물러설 수 없는 퀸들의 전쟁 👑 [스마일 클리닉] 3화 예고편
-- 채널 쿠팡플레이 Coupang Play · 조회수 808,633회 · 3일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 812,110회 · 3일 전
 - `@youtube -rSPxefz9IA` · https://www.youtube.com/watch?v=-rSPxefz9IA
 
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 757,402회 · 3일 전
+- 채널 JYP Entertainment · 조회수 770,935회 · 3일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
 
 ## 몽골군의 약점을 찾은 이성민, 대나무 숲에서 전면전을 펼치다 🔥 [신의 구슬] 5화 선공개
-- 채널 쿠팡플레이 Coupang Play · 조회수 722,736회 · 2일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 755,590회 · 2일 전
 - `@youtube kj8f5uh7qHI` · https://www.youtube.com/watch?v=kj8f5uh7qHI
 
 ## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 399,302회 · 7일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 402,585회 · 7일 전
 - `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
 
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 360,025회 · 5일 전
+- 채널 KBS Drama · 조회수 374,510회 · 5일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
 
-## [2026 MBC 방송연예대상 티저] ＂여러분의 본방사수 승인을 요구합니다!＂ 마침내 결정된 미나미의 선택, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 304,408회 · 1일 전
-- `@youtube G-QXRG_Nv3Q` · https://www.youtube.com/watch?v=G-QXRG_Nv3Q
-
-## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 269,439회 · 6일 전
-- `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
-
 ## 새로운 가족이 등장했다 [가족계획 시즌2]
-- 채널 쿠팡플레이 Coupang Play · 조회수 260,744회 · 1일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 276,942회 · 1일 전
 - `@youtube -8i2VApcMyI` · https://www.youtube.com/watch?v=-8i2VApcMyI
 
-## 전율을 일으킨 한국의 멋, 불꽃 튀는 대립 끝에 피어난 걸작 [저스트 메이크업] 시즌2 7화 하이라이트
-- 채널 쿠팡플레이 Coupang Play · 조회수 221,095회 · 5일 전
-- `@youtube ErtRfcVDwDU` · https://www.youtube.com/watch?v=ErtRfcVDwDU
-
-## 광인 가족이 된 거 환영해요 [가족계획 시즌2] 1-2화 예고편
-- 채널 쿠팡플레이 Coupang Play · 조회수 188,195회 · 3일 전
-- `@youtube RdfkqThuaLE` · https://www.youtube.com/watch?v=RdfkqThuaLE
+## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 272,617회 · 6일 전
+- `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
 
 ## 모두가 아는데 혼자만 모르는 규카츠ㅋㅋ [스마일 클리닉] 3화 하이라이트
-- 채널 쿠팡플레이 Coupang Play · 조회수 186,829회 · 0일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 260,401회 · 0일 전
 - `@youtube 7gnUzSRM8JY` · https://www.youtube.com/watch?v=7gnUzSRM8JY
 
-## [연애남매2] 도플갱어도 만나고~ 썸녀 안심도 시키고~ 남매 하우스 바쁘다 바빠  | 5화 미공개 영상 | 웨이브 오리지널
-- 채널 wavve 웨이브 · 조회수 174,256회 · 2일 전
-- `@youtube f8pjWVOfTgQ` · https://www.youtube.com/watch?v=f8pjWVOfTgQ
+## 전율을 일으킨 한국의 멋, 불꽃 튀는 대립 끝에 피어난 걸작 [저스트 메이크업] 시즌2 7화 하이라이트
+- 채널 쿠팡플레이 Coupang Play · 조회수 221,460회 · 5일 전
+- `@youtube ErtRfcVDwDU` · https://www.youtube.com/watch?v=ErtRfcVDwDU
 
 ## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 173,459회 · 1일 전
+- 채널 KBS Drama · 조회수 198,640회 · 1일 전
 - `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
 
-## [연애남매2] "동수님 뭐 하고 있어요?" 동생 유라를 위해 출동한 오빠 유호 (ft. 건강박수👏) | 6화 선공개 | 웨이브 오리지널
-- 채널 wavve 웨이브 · 조회수 140,422회 · 1일 전
-- `@youtube BA8zYDAQJug` · https://www.youtube.com/watch?v=BA8zYDAQJug
+## 광인 가족이 된 거 환영해요 [가족계획 시즌2] 1-2화 예고편
+- 채널 쿠팡플레이 Coupang Play · 조회수 190,410회 · 3일 전
+- `@youtube RdfkqThuaLE` · https://www.youtube.com/watch?v=RdfkqThuaLE
+
+## [#유퀴즈온더블럭] 연이은 흥행 실패에 배두나가 들은 이야기💦 연기를 향한 배두나의 묵묵한 진심💗
+- 채널 tvN D ENT · 조회수 183,139회 · 1일 전
+- `@youtube NlbyKWTPInU` · https://www.youtube.com/watch?v=NlbyKWTPInU
+
+## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 136,415회 · 7일 전
+- `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
+
+## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
+- 채널 JTBC Drama · 조회수 129,849회 · 5일 전
+- `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
 
 
 
@@ -936,5 +944,3 @@ EBS <AI 드라마 - 부활수업> '이상‘ 편,
 역사 속 인물이 건네는 '부활수업'
 <AI 드라마 - 부활수업>은 차세대 제작 프로
 
----
-수집 실패: MBC 목록: timed out

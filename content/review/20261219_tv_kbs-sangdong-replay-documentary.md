@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS 다큐 '상동, 리플레이', 30여 년 만에 다시 켜진 광산과 야구부"
+title: KBS 다큐 '상동, 리플레이', 30여 년 만에 다시 켜진 광산과 야구부
 source_name: ''
 source_url: ''
-summary: KBS1 특집 다큐 '상동, 리플레이'가 19일과 20일 밤 8시 10분 방송된다. 강원 영월 상동읍의 텅스텐 광산 재가동과 고교 야구부를 따라간다. 인구 3만에서 1천 명으로 줄어든 마을 이야기다.
+summary: KBS1 특집 다큐 '상동, 리플레이'가 19일과 20일 밤 8시 10분 방송된다. 강원 영월 상동읍의 텅스텐 광산 재가동과 고교
+  야구부를 따라간다. 인구 3만에서 1천 명으로 줄어든 마을 이야기다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/sangdong
-status: approved
+- https://program.kbs.co.kr/1tv/culture/sangdong
+status: published
+published_id: c-e8914219b0fd5e035d001e66ff538bc444a0f8fa
+published_on: '2026-12-19'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 상동, 리플레이(2부작)

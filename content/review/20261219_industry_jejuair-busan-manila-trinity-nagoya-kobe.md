@@ -4,17 +4,20 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "제주항공 부산~마닐라, 트리니티항공 나고야·고베 신규 취항"
+title: 제주항공 부산~마닐라, 트리니티항공 나고야·고베 신규 취항
 source_name: ''
 source_url: ''
-summary: 제주항공이 17일 부산~마닐라 노선에 주 5회 취항했다. 트리니티항공은 18일 인천~나고야, 인천~고베 노선을 열었다. 겨울 해외여행 수요를 잡으려는 노선 확대가 이어진다.
+summary: 제주항공이 17일 부산~마닐라 노선에 주 5회 취항했다. 트리니티항공은 18일 인천~나고야, 인천~고베 노선을 열었다. 겨울 해외여행
+  수요를 잡으려는 노선 확대가 이어진다.
 sources:
-  - https://www.yna.co.kr/view/AKR20261218046000003
-  - https://biz.heraldcorp.com/article/10973717
-  - https://www.g-enews.com/article/Economy/2026/12/202612181041021235ea14faf6f5_1
-  - https://www.newspim.com/news/view/20261218000960
-  - http://www.kdfnews.com/news/articleView.html?idxno=192497
-status: approved
+- https://www.yna.co.kr/view/AKR20261218046000003
+- https://biz.heraldcorp.com/article/10973717
+- https://www.g-enews.com/article/Economy/2026/12/202612181041021235ea14faf6f5_1
+- https://www.newspim.com/news/view/20261218000960
+- http://www.kdfnews.com/news/articleView.html?idxno=192497
+status: published
+published_id: c-5b72358b51dad472e736bdf9df8c03419e0b21f1
+published_on: '2026-12-19'
 ---
 항공사들이 겨울 성수기를 앞두고 동남아와 일본 노선을 잇달아 늘리고 있다. 제주항공은 부산발 마닐라 노선을, 트리니티항공은 인천발 일본 중부·간사이 노선을 새로 열었다.
 
