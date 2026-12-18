@@ -46,19 +46,19 @@
   - 비욘드포스트: 미주 자유여행 전문 여행사 앳홈트립이 여행객 스스로 관광지와 현지 투어를 선택하는 맞춤형 관광지 통합 할인 패스 ‘앳홈트립 픽패스(PICKPASS)’의 운영 지역을 확대했다. 하와이 자유여행 상품 50종을 출시하고 하와이와 미서부 전용 픽패스를 새롭게 선보였다고 밝혔다.
     https://www.beyondpost.co.kr/view.php?ud=202612151504022469aeda69934_30
 
+### Lāna‘i Air to add Kahului routes from Lāna‘i, Moloka‘i and O‘ahu
+- 매체 2곳 · Hawaii News Now · Maui Now  ← 여러 곳이 썼다
+  - Maui Now: Lāna‘i Air, operated by Western Aircraft, Inc., today announced three new routes connecting Kahului Airport (OGG) with Lāna‘i Airport (LNY), Moloka‘i Airport (M
+    https://mauinow.com/2026/12/17/lanai-air-to-add-kahului-routes-from-lanai-molokai-and-oahu/
+  - Hawaii News Now: Starting Feb. 3, 2027, the airline will offer daily nonstop flights between Kahului and Honolulu, as well as daily flights to Moloka‘i and Lāna‘i.
+    https://www.hawaiinewsnow.com/2026/12/18/lanai-air-adds-3-kahului-routes/
+
 ### First Alert Forecast: Back-to-back swells; trade winds mellow for now
 - 매체 1곳 · Hawaii News Now  ← 여러 곳이 썼다
   - Hawaii News Now: A High Surf Warning remains in effect through tonight, with surf gradually declining by Thursday.
     https://www.hawaiinewsnow.com/2026/12/17/first-alert-forecast-back-to-back-swells-trade-winds-mellow-now/
   - Hawaii News Now: The trade winds will trend lighter through Saturday, but crank back up to breezy by Sunday. It’s unclear if the winds will continue to be strong going into the 
     https://www.hawaiinewsnow.com/2026/12/17/first-alert-forecast-lighter-winds-wetter-weather/
-
-### A Local Food Writer’s Favorite Places to Eat on Oʻahu in 2026
-- 매체 1곳 · Hawaii Magazine  ← 여러 곳이 썼다
-  - Hawaii Magazine: Oʻahu welcomed more than 90 new restaurants in 2026. The majority are fast-casual spots, which makes sense as Hawai‘i deals with the highest food costs in the U
-    https://www.hawaiimagazine.com/favorite-new-oahu-restaurants/
-  - Hawaii Magazine: As a food writer and restaurant server, I’m deeply immersed in Maui’s culinary world.
-    https://www.hawaiimagazine.com/favorite-new-maui-restaurants/
 
 ## 베트남
 
@@ -83,15 +83,15 @@
   - Vietnam.vn: 
     https://news.google.com/rss/articles/CBMipAFBVV95cUxPUUdudXJKa1hGREdwQlZ4UmFkQzR6emtkeXoxNnB1NVFpSFVnZHEyaHphN2xQc3RCSXlTUG5SUHdlTjhEanduYlJrU1J1aHdJTW5VVDlzTEJfcUZLV3hZRjZfTnFaZ08wTWU1NXdNRl9VNlUtaWlVYVNwX0dYMWdsemthNlhLQmVqWDM3cWt0U2h4TEI2dUYxenRkcm9KNDBkWnlaVg?oc=5
 
-### 람동성은 달랏 꽃 축제를 안전하고, 인상적이며, 경제적으로 개최하기로 결심했습니다.
+### 호치민시에서 단기 임대 아파트를 운영하는 사람들은 2027년 설 연휴 기간 동안 세입자 부족을 우려하고 있습니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 람동성 인민위원회 위원장 호반무이는 모든 부서, 기관 및 지방 정부가 제11회 달랏 꽃 축제가 안전하고, 인상적이며, 경제적으로 개최될 수 있도록 총력을 기울여 종합적인 계획을 수립하고 시행할 것을 당부했습니다.
-    https://www.vietnam.vn/ko/lam-dong-quyet-tam-to-chuc-festival-hoa-da-lat-an-toan-an-tuong-va-tiet-kiem
+  - vietnam.vn: (단찌신문) - 호치민시를 찾는 외국인 관광객 수는 지난 11개월 동안 33% 이상 증가했지만, 시내 중심가 인근 단기 임대 아파트 소유주들은 음력 설(양의 해) 연휴 예약이 저조하다고 밝혔다.
+    https://www.vietnam.vn/ko/chu-can-ho-cho-thue-ngan-han-o-tphcm-lo-vang-khach-dip-tet-2027
 
-### 다낭, 미안 해변에서 2026년 오픈 서핑 챔피언십 개최 예정
+### 다낭시 토지기금개발센터의 2026년 12월 9일자 공고 제686/TB-TTPTQĐ호에 따라 해양 스포츠 및 엔터테인먼트 구역 내 8개 지역의 단기 토지 임대를 조정 및 일시적으로 중단합니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: VHO - 2026 다낭 오픈 서핑 선수권 대회는 12월 말 미안 해변에서 개최될 예정이며, 남녀 선수들을 위한 서핑 및 SUP 경기가 진행될 예정입니다.
-    https://www.vietnam.vn/ko/da-nang-to-chuc-giai-luot-song-mo-rong-2026-tai-bai-bien-my-an
+  - vietnam.vn: 손트라 반도 및 다낭 관광 해변 관리 위원회에서 2026년 12월 16일자로 발행한 해양 스포츠 및 엔터테인먼트 서비스 관련 토지 임대 일시 중단에 관한 공식 서한 제1091/BQL-KHĐT호에 의거합니다. 다낭 시 토지개발센터는 2026년 12월 9일자 공고 제686/TB-TTPTQĐ
+    https://www.vietnam.vn/ko/dieu-chinh-tam-dung-cho-thue-dat-ngan-han-doi-voi-08-vi-tri-khu-the-thao-giai-tri-bien-theo-thong-bao-so-686-tb-ttptqd-ngay-09-12-2026-cua-trung-tam-phat-trien-quy-dat-thanh-pho-da-nang
 
 ## 코타키나발루
 
@@ -128,6 +128,13 @@
   - 뉴스1: 
     https://www.news1.kr/photos/8268075
 
+### 호텔신라, '맛있는 제주만들기' 29호점 재개장…메뉴 개발·공간 개선 지원
+- 매체 2곳 · 뉴시스 · 호텔앤레스토랑  ← 여러 곳이 썼다
+  - 뉴시스: 
+    https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNLVdzbUw2aEpscTRzbVNtYUh0TmZEemc1dnV4MGVzcGpWWTZYRFFmT1pILTNZeDJvU3NadVg1UmRUWnFYM29uWTBuVjBET1FqZ204NXNuakZkNkM5MUgxeNIBeEFVX3lxTFBNZm5FN0NNWm5rTGp3dHVsdVl6QTFTc2NrYkh6VThpVzZsVUhXOHItYzRCUmVFSUJPY2lhZGNSV2dUV1RvR0hGWjNWSEJiYVppV0d1Mjh2MEdFbzFBSEUwOHNQRExnaC0wUUpXOFE1Q0FzWXNveGp2VQ?oc=5
+  - 호텔앤레스토랑: 호텔신라가 대표 사회공헌 프로그램인 '맛있는 제주만들기(이하 '맛제주')'의 29번째 식당을 재개장했다고 17일 밝혔다.
+    https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22680
+
 ### JDC ‘제주항 2면세점’ 새단장 마치고 재개장
 - 매체 2곳 · 제주의소리 · 제주일보  ← 여러 곳이 썼다
   - 제주의소리: 제주국제자유도시개발센터(이사장 송석언, 이하 JDC)가 운영하는 제주항 2면세점이 리뉴얼을 마치고 새롭게 문을 열었다. JDC는 제주항 국제여객터미널 이용객들의 쇼핑 편의를 높이기 위해 그동안 추진해 온 매장 정비 작업을 마무리하고 본격적인 운영에 들어갔다고 17일 밝혔다.
@@ -144,11 +151,6 @@
 - 매체 1곳 · 트래블데일리
   - 트래블데일리: ◆에어프레미아, 이웃에 연탄 1500장 전달에어프레미아 객실승무원 봉사동아리 ‘엔젤프레미아’가 겨울철 난방 취약계층을 위한 연탄 나눔 봉사활동을 진행했다. 엔젤프레미아 회원 30여 명은 지난 15일 경기도 광명시 옥길동에서 연탄 배달 봉사활동을 펼쳤다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73058
-
-### 해안에서 기념 촬영
-- 매체 1곳 · 제주일보
-  - 제주일보: 17일 제주시 애월읍 신엄리 소재 한 해안가에서 관광객들이 사진을 촬영하며 즐거운 시간을 보내고 있다. 고봉수 기자
-    http://www.jejunews.com/news/articleView.html?idxno=2229500
 
 ## 일본
 
@@ -173,15 +175,15 @@
   - 레저신문: 
     https://news.google.com/rss/articles/CBMib0FVX3lxTE9QUmcwcWtOWElud1JQNUNtVEduOENMXzl1VFpCX0tQMGp2RDFUX3djc2pjRlJPTTVkdkRjZGN1ZHlrclZWX2xxT3BtYll3NWtQckhMUWNPaDM0UWJINzhabGlWY1U5MzUyakNTX18ycw?oc=5
 
+### 이게 얼마 만이야! 일본 왕복 유류할증료 10만 원 아래로 뚝
+- 매체 1곳 · 트래비
+  - 트래비: 새해 해외여행을 계획하고 있는 이들에게 반가운 소식이 찾아왔다. 한때 저비용항공사(LCC)의 일본 왕복 항공권 가격에 육박했던 유류할증료가 모처럼 크게 떨어진다.
+    https://www.travie.com/news/articleView.html?idxno=56339
+
 ### 오키나와 방문 한국인 렌터카 이용률 72.7%
 - 매체 1곳 · 트래블데일리
   - 트래블데일리: 오키나와 렌터카 예약 플랫폼 ‘오키렌(OKIREN)’이 27일까지 연말연시 20% 할인 캠페인을 진행한다. 대여 기간은 12월 25일부터 2027년 1월 11일까지다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73060
-
-### 국내 골프업계 비상…'일본에 골퍼까지 빼앗길 판'
-- 매체 1곳 · 아시아경제
-  - 아시아경제: 국내 골프산업에 경고등이 켜졌다.
-    https://www.asiae.co.kr/article/2026121710264934462
 
 ## 태국
 
@@ -214,6 +216,11 @@
 
 ## 대만
 
+### 대만·중국, 샹안공항 항공 안전 협력 체계 서명
+- 매체 1곳 · 글로벌이코노믹
+  - 글로벌이코노믹: 대만과 중국이 중국 샤먼 신공항 개장을 앞두고 지난 11월 항공 안전 협력 체계에 서명했다. 로이터통신은 12월 17일(현지시각) 대만 민용항공국 발표를 인용해 양측이 고도 분리와 고정 비행 경로 적용에 합의했다고 보도했다.
+    https://www.g-enews.com/article/World/2026/12/2026121809583044778c1ed9d56c_1
+
 ### 태풍이 기울인 타이베이 우체통 두 개의 사연
 - 매체 1곳 · 비건뉴스
   - 비건뉴스: 대만 타이베이 중산구 룽장로에는 빨간 우체통과 초록 우체통이 나란히 한쪽으로 기울어 서 있다. 2015년 태풍 수델로르가 대만을 덮쳤을 때 강풍에 떨어진 간판이 두 우체통을 덮치면서 생긴 모습이다.
@@ -229,12 +236,10 @@
   - 카고뉴스(CargoNews): 홍콩 캐세이카고가 최근 대만에서 홍콩(HKG)을 경유해 인천공항(ICN)까지 흰코뿔소를 항공운송했다. 이번에 운송한 흰코뿔소는 대만 레오푸 사파리파크에서 사육하던 15세 수컷 ‘아리랑’이다.
     http://www.cargonews.co.kr/news/articleView.html?idxno=61543
 
-### Consensus reached on Xiamen airport: CAA
-- 매체 2곳 · Taipei Times · Yahoo  ← 여러 곳이 썼다
-  - Taipei Times: 
-    https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869606
-  - Yahoo: 
-    https://news.google.com/rss/articles/CBMilwFBVV95cUxPdjE3Q3VDcG5RSUpYZm1FRXJBOE1SY3UtZTBWYUU5OGVqVHVnaW5CQ3UxQ1gtblg4YVlVQks5RnNZVUJERU9lZ1plRjg5cXBFQmdDTUtTVGZLbWJQTWNqRXpiR3VQeXJrdmJka1YxR2NtUlA4RFJubi1zejY3ZC1OaHgxbFVYWW0tMWVHTHl6NDRzLTczOGFV?oc=5
+### 홈앤쇼핑, 주말 여행 특집…대만 앵콜부터 스위스 완전일주까지
+- 매체 1곳 · 뉴스1
+  - 뉴스1: 
+    https://www.news1.kr/industry/general-industry/6391121
 
 ## 국내
 
@@ -289,6 +294,17 @@
 
 ## 여행업계
 
+### 대한항공, 통합 항공사 AOC 승인 받아
+- 매체 8곳 · TTL뉴스 · 뉴스1 · 뉴스핌 · 뉴시스 · 연합뉴스 · 트래블데일리 · 한국해운신문 · 헤럴드경제  ← 여러 곳이 썼다
+  - 트래블데일리: 대한항공이 17일 출범하는 통합 대한항공의 항공안전운항체계 변경 검사를 완료하고 16일 국토교통부로부터 통합 항공사 항공운송사업운항증명(AOC·Air Operator Certificate, ‘통합사 AOC’)을 최종 승인받았다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=73056
+  - TTL뉴스: 대한항공이 통합 항공사의 안전 운항 체계를 검증받고 국토교통부로부터 항공운송사업운항증명(AOC)을 최종 승인받으면서 12월 17일 통합 출범 첫날부터 정상 운항할 수 있는 법적·제도적 기반을 확보했다. 대한항공은 항공안전운항체계 변경 검사를 완료하고 12월 16일 국토교통부로부터 통합 
+    http://www.ttlnews.com/news/articleView.html?idxno=3173001
+  - 연합뉴스: 
+    https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sUUVBNFZ1dkJnZG5USDRoZkR2OWV1clY5X21NeUxHaUo2REhpUmZtU2s0QVVESU5lWnNGUnlxeFlLQXI2NXNFam41U1VZTTZHYTU5dWpDMTdyTFXSAWBBVV95cUxORFBKZGxGOGpOQzNWU0xtQTdOWWgtOGNrM29JYzkza3dweTVidy1ud0tCZUM3NFRBZVlmWldFcDVxZ2pmTUJ5dE4yMVd1YnhNTEJCcjVQWkx0MDhrMmxVTDQ?oc=5
+  - 뉴시스: 
+    https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqV1FoVmxyUXlMb1FoWXJvQzNYN25hc2xIV012SDNialkwcGlvVXFvUlY3eUhmbEgya3cxRl8zbFk2cGtUQ05PaEZGNk53ams5aUt0Q1c3WVRMWEdEcGgxLQ?oc=5
+
 ### 델타항공, 통합 대한항공 출범 "축하"
 - 매체 7곳 · TTL뉴스 · https://www.ppss.kr/ · 경향신문 · 뉴스1 · 뉴시스 · 연합뉴스 · 트래블데일리  ← 여러 곳이 썼다
   - 트래블데일리: 델타항공은 대한항공과 아시아나항공의 합병 절차 마무리와 12월 17일 통합항공사 출범을 축하한다고 밝혔다. 2018년 조인트벤처(JV) 협약을 체결한 이래 델타항공과 대한항공은 업계 최고 수준의 방대한 태평양 횡단 노선망을 운영하고 있다.
@@ -299,17 +315,6 @@
     https://www.news1.kr/industry/general-industry/6389319
   - 뉴시스: 
     https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lUmRDVkZfVHN4czY4WnI3WE5DdzBjMmc5bHZlMS1aSjU5Wms3YXJVaERzdFlnR05WWFZKRm0yMDFtUEtKMVVIMV9xSFJnZ2dHcFF2aXdpRWZ1ZTh5dnVOTNIBeEFVX3lxTE9tVjcwQTBHTzh4WXNjcEdDaHluWWE3M0VuRFlsRkNBT3F6NWFKRW5DdU5xR1JFYlB1eVItMTZYbGpTS2pTeGRTbDF5cmlKZUU5NFp5anZhSi15Vy0wX28tRDAxSy1TTVhoYUdENHhnNFRMM2FJQkY5dA?oc=5
-
-### 대한항공, 통합 항공사 AOC 승인 받아
-- 매체 7곳 · TTL뉴스 · 뉴스1 · 뉴시스 · 연합뉴스 · 트래블데일리 · 한국해운신문 · 헤럴드경제  ← 여러 곳이 썼다
-  - 트래블데일리: 대한항공이 17일 출범하는 통합 대한항공의 항공안전운항체계 변경 검사를 완료하고 16일 국토교통부로부터 통합 항공사 항공운송사업운항증명(AOC·Air Operator Certificate, ‘통합사 AOC’)을 최종 승인받았다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=73056
-  - TTL뉴스: 대한항공이 통합 항공사의 안전 운항 체계를 검증받고 국토교통부로부터 항공운송사업운항증명(AOC)을 최종 승인받으면서 12월 17일 통합 출범 첫날부터 정상 운항할 수 있는 법적·제도적 기반을 확보했다. 대한항공은 항공안전운항체계 변경 검사를 완료하고 12월 16일 국토교통부로부터 통합 
-    http://www.ttlnews.com/news/articleView.html?idxno=3173001
-  - 연합뉴스: 
-    https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sUUVBNFZ1dkJnZG5USDRoZkR2OWV1clY5X21NeUxHaUo2REhpUmZtU2s0QVVESU5lWnNGUnlxeFlLQXI2NXNFam41U1VZTTZHYTU5dWpDMTdyTFXSAWBBVV95cUxORFBKZGxGOGpOQzNWU0xtQTdOWWgtOGNrM29JYzkza3dweTVidy1ud0tCZUM3NFRBZVlmWldFcDVxZ2pmTUJ5dE4yMVd1YnhNTEJCcjVQWkx0MDhrMmxVTDQ?oc=5
-  - 뉴시스: 
-    https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqV1FoVmxyUXlMb1FoWXJvQzNYN25hc2xIV012SDNialkwcGlvVXFvUlY3eUhmbEgya3cxRl8zbFk2cGtUQ05PaEZGNk53ams5aUt0Q1c3WVRMWEdEcGgxLQ?oc=5
 
 ### 서울신라호텔, 숙박 넘어 관광 경험 확대…‘서울관광대상’ 수상
 - 매체 5곳 · 머니투데이 · 아시아경제 · 중앙일보 · 파이낸셜뉴스 · 한국면세뉴스  ← 여러 곳이 썼다
@@ -355,6 +360,17 @@
   - 트래블데일리: 문화체육관광부와 한국관광공사는 16일 포시즌스호텔에서 ‘2026년 한국관광의 별 시상식’을 개최했다. 올해의 관광지를 비롯한 3개 부문 10개 분야를 시상했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73063
 
+### 굿바이! 아시아나 38년 운항 마침표 [‘메가’ 대한항공 승객은 없다]
+- 매체 3곳 · YTN · 뉴스핌 · 서울신문  ← 여러 곳이 썼다
+  - 서울신문: 아시아나항공이 16일 마지막 비행을 끝으로 38년의 여정을 마쳤다. 대한항공과의 외형상 통합은 끝났지만, 브랜드 변경과 시스템 일원화에 최대 1조원이 들 것으로 추산된다.
+    https://www.seoul.co.kr/news/plan/no-passengers-KoreanAir/2026/12/17/20261217001006
+  - YTN: 아시아나항공이 어젯(16일)밤 마지막 비행을 마치고 38년을 이어온 여정에 마침표를 찍었습니다. 대한항공과의 통합을 앞두고 운항 종료를 알리는 승무원의 기내방송이 화제가 되기도 했습니다.
+    https://www.ytn.co.kr/_ln/0102_202612170227200582
+  - 서울신문: 맛있는 정보! 신선한 뉴스 - 경제, 사회, 지역, 만평, 시사, 문화, 국제, 스포츠, 공무원, 인사, 라이프, 건강
+    https://img.seoul.co.kr/newsList/plan/no-passengers-KoreanAir/
+  - 뉴스핌: 
+    https://www.newspim.com/news/view/20261216000903
+
 ### 아시아나항공의 마지막 운항
 - 매체 3곳 · 뉴시스 · 더팩트 · 쿠키뉴스  ← 여러 곳이 썼다
   - 뉴시스: 아시아나항공의 마지막 운항일인 16일 서울 강서구 김포국제공항 국제선 입국장에서 아시아나항공 노조 관계자들이 김포공항에 마지막으로 착륙한 아시아나항공 여객기의 기장과 승무원에게 꽃다발을 전달하고 있다
@@ -375,29 +391,32 @@
   - 로이슈: 모두투어가 휴식과 심신 회복을 목적으로 하는 여행 수요에 맞춰 국내 웰니스 테마여행 상품을 확대한다. 최근 여행업계에서는 여행지보다 여행을 통해 얻으려는 경험과 목적을 중시하는 흐름이 나타나고 있다.
     https://www.lawissue.co.kr/view.php?ud=202612161344541777204ead0791_12
 
-### 경북도, '한국관광의 별' 4년 연속 선정…20곳으로 늘어
-- 매체 3곳 · 뉴시스 · 대경일보 · 예천 e희망뉴스  ← 여러 곳이 썼다
-  - 뉴시스: [안동=뉴시스] 류상현 기자 = 경북의 관광지가 '한국관광의 별'에 4년 연속 선정됐다
-    https://mobile.newsis.com/view_amp.html?ar_id=NISX20261217_0003913505
-  - 대경일보: 
-    https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yYThtS1hkMHZXX0FrcDEyTDB6SV9Ydk51d1V2NVVtOFhhSlptU2REd3N3SXZvclhITllmQjdVTndpRFIwekF4cHJ5TC1mODdRM0pETXJGeEhkR0lLQjRwQTNodE5RVzBC?oc=5
-  - 예천 e희망뉴스: 
-    https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3cDNlNVp1TUVMX1VSNEc1QkRtVUpwVFUteklEeUpfRm16OGNGMGc2WWtrMmFEQTNvQVV3T3ZONDlEMU9XRDZkRUF5akZwSGV0UThUakJoN0FxNVVYTXplUHln?oc=5
+### 함안군, 2026 한국관광의 샛별 선정 쾌거
+- 매체 3곳 · 경남도민신문 · 불교방송 · 투어코리아  ← 여러 곳이 썼다
+  - 경남도민신문: 
+    https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1REZSM0tfVmxJc2lKckJuaUt1RHFudlZUNjdVOVRCNkl1LVMzN1RLT3NYbEZQVVBCTFVyeGxwY2FYN1VQLWI5ZkJCMl9uM1FNclB5WkprNnd6RkRicVNzN0VvMHEzeVFH?oc=5
+  - 불교방송: 올 한해 우리 관광산업 발전에 기여한 관광 자원과 단체를 뽑는 ‘2026년 한국관광의 별’ 시상식이 오늘 열렸습니다. 문화체육관광부와 행정안전부는 한국관광공사와 함께 오늘(16일) 서울 포시즌스호텔에서 ‘2026년 한국관광의 별 시상식’을 개최했습니다.
+    https://news.bbsi.co.kr/news/articleView.html?idxno=4125268
+  - 투어코리아: [투어코리아=이창호 기자] 김포시가 경기도에서 실시한 ‘2026년 교통분야 우수 시·군 평가’에서 최우수기관으로 선정되며 시민 체감형 교통행정 역량을 입증했다.
+    https://www.tournews21.com/news/articleView.html?idxno=150725
 
-### 통합 대한항공 출범식 참석하는 조원태 회장
-- 매체 2곳 · 뉴시스 · 한경매거진  ← 여러 곳이 썼다
-  - 뉴시스: 
-    https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KOUJfR05LbUsweXRoLWR5VDZMNkpfY19kaE1OLWNnd0lEcjZma3hzNWdrUmtuWERNZ3NJeWwxV2VzRzJDM1ZLdHBQYUw2QWdLZ0x3dlRtd3lmMmZfZ3lERG1oczFPUQ?oc=5
-  - 뉴시스: [서울=뉴시스] 류인선 기자 = 대한항공이 '통합 대한항공' 출범 기념식을 열고 본격적인 운항을 시작했다. 대한항공이 6년 1개월에 걸친 아시아나항공 인수를 마무리하고 통합 항공사로 출범했다.
-    https://www.newsis.com/view/NISX20261217_0003913135
-  - 한경매거진: 
-    https://magazine.hankyung.com/business/article/202612150467b
-
-## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 31건)
+## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 33건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
 
+- [2026-12-18·여행업계] 두바이, 웰니스·미식으로 한국인 재방문 유도
+  두바이관광청이 내년 한국인 재방문객 유치에 주력한다. 웰니스와 미식을 앞세워 한국인 여행객의 두바이 체류 기간도 늘릴 계획이다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500958
+- [2026-12-18·국내] 여행사부터 명동 상인까지, 서울관광 숨은 공신들
+  호텔리어와 셰프, 유튜버까지 서울관광 발전에 기여한 개인 15명과 단체 7곳이 서울관광대상 등을 받았다. 서울시와 서울관광재단, 서울시관광협회(STA)는 12월 16일 세빛섬 플로팅아일랜드에서 열린 ‘제8회 서울관광인의 날’에서 서울관광대상 시상식을 진행했다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500955
+- [2026-12-18·여행업계] 지방공항 노선 늘려도 슬롯·적자에 유지는 ‘불안’
+  지방공항으로 입국하는 외래객이 빠르게 늘고 있지만 지원과 제도는 따라오지 못하고 있다. 12월 14일 국회에서 열린 ‘지방공항 연계 지역관광 활성화 협력 토론회’에서 나온 현황과 노선, 이동 과제를 짚었다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500946
+- [2026-12-18·여행업계] K-콘텐츠 관광, 선구자의 외로움과 행정의 책임을 생각하며
+  새로운 길을 내는 일은 늘 외롭고 험난하다. 특히 기존에 없던 완전히 새로운 차원의 사업을 민간의 힘으로 구상하고 현실로 옮기는 과정은, 이론으로 접하던 그 어떤 난관보다 무겁게 다가온다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500934
 - [2026-12-17·여행업계] 에어텔 예약 28.4% 급증했다는 여행사, 어떤 상품 내놨나? [주간 여행산업 동향]
   https://news.google.com/rss/articles/CBMickFVX3lxTE83TlpaQXJqSFZLdGs4UjcxQVdUV2dTUFBGTVlwMkc2dmF2SlRJVFY0Xzh6SG1haGRLUndlUjNfQjBKcUFycU1kNlV0TmtkNng5N1BNdkJvZlh4WGlfeTd5ZWdZOWJxSlZIQVdydXFFZThNdw?oc=5
 - ✅ [2026-12-17·여행업계] 6년 만에 통합 대한항공 출범…항공시장 재편 본격화
@@ -535,18 +554,6 @@
 - [2026-12-08·여행업계] 미국 항공운임 담합 의혹 소송 확산 ‘일파만파’
   미국 항공사들의 운임 데이터 공유를 둘러싼 집단소송이 확산하고 있다. 미국 루스 투어리즘 뉴스(RusTourismNews)는 항공운임 정보업체 ATPCO와 주요 항공사 등을 상대로 한 반독점 집단소송이 4일 펜실베이니아 동부 연방법원에 추가로 접수됐다고 6일 보도했다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500880
-- [2026-12-08·여행업계] 오픈AI 닷츠 강화에 여행상품 유통 채널도 넓어진다
-  여행업계가 AI 에이전트로 여행상품 유통 채널을 확장하고 있다. 기존 여행사 홈페이지나 OTA에서 직접 상품을 검색하는 방식에서 나아가 AI와의 대화를 통해 여행상품을 탐색하고 비교·선택할 수 있는 환경이 마련되고 있다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500878
-- ✅ [2026-12-07·여행업계] 통합 대한항공 출범 임박…국제선 경쟁 구도에도 변화
-  오는 12월 17일 통합 대한항공 출범을 앞두고 국제선 항공시장의 경쟁 구도에도 변화가 일고 있다. 대한항공과 아시아나항공이 중복 운항하던 일부 노선은 대한항공 단독 운항 체제로 전환되는 데다 양사의 기업결합에 따른 경쟁제한성 완화를 위해 투입된 대체 항공사들도 운휴하거나 공급을 줄이는 사례가 나타나고 있다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500871
-- [2026-12-07·일본] 지방공항 LCC 여객 증가분 87%가 일본…이대로 괜찮을까
-  지방공항의 국제선 하늘길이 넓어지고 있지만 국내 저비용항공사(LCC)의 성장 동력은 일본에 집중되고 있다. 한국교통연구원의 2026년 10월 항공 통계를 분석한 결과, 김해·청주·대구·제주 지방공항 4곳에서 국내 LCC가 수송한 국제선 여객의 전년동월대비 증가분 중 86.8%가 일본 노선에서 발생했다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500825
-- ✅ [2026-12-07·여행업계] 하나투어, 30년 공평동 시대 마감
-  하나투어가 약 30년간 이어온 하나빌딩 시대를 마감한다. 외환위기 직전 입주해 해외여행 시장의 성장과 코로나19 위기를 함께한 현 본사를 떠나지만, 종로와의 인연
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500866
 
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
@@ -610,6 +617,11 @@
   - 모닝투데이: 
     http://www.morningtoday.co.kr/137357
 
+### [stage] 횡성서 400명 참여 클래식 대축제…19일 대규모 합동공연
+- 매체 1곳 · 연합뉴스
+  - 연합뉴스: (횡성=연합뉴스) 임보연 기자 = 강원 횡성에서 학생과 주민 등 400여 명이 함께하는 대규모 클래식 음악 축제가 열린다.
+    https://www.yna.co.kr/view/AKR20261218051900062
+
 ### [stage] 무안 오승우미술관, 영산강 주제 기획전 개최
 - 매체 2곳 · LG헬로비전 · 열린뉴스통신
   - LG헬로비전: 
@@ -617,13 +629,8 @@
   - 열린뉴스통신: (무안=열린뉴스통신) 강성선 기자 = 전남광주통합특별시 무안군오승우미술관이 오는 18일부터 2027년 2월 28일까지 영산강 유역의 역사와 남도 사람들의 삶을 조명하는 기획전 ‘강의 숨결, 땅의 기억’을 개최한다. 이번 전시에는 지역을 기반으로 활동하는 김남술, 김두석, 박선제, 윤정연
     https://www.onews.tv/news/articleView.html?idxno=294249
 
-### [stage] 티켓베이, ‘진격의 거인’ 오케스트라 콘서트 입장권 할인 판매… 할인가는?
-- 매체 1곳 · 금강일보
-  - 금강일보: ‘진격의 거인 오피셜 오케스트라 콘서트 – Symphony from Paradis’의 입장권을 티켓베이에서 구매할 수 있게 됐다. 17일 공연·스포츠 티켓 거래 플랫폼 티켓베이를 운영하는 ㈜팀플러스는 해당 공연의 티켓 판매대행을 맡아 자사 플랫폼에서 입장권을 판매한다고 밝혔다.
-    https://www.ggilbo.com/news/articleView.html?idxno=1200317
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 29개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 30개 확인, 사진 줄 0개)
 
 ### 🔥 화제(매체 26곳) [movie] [박스오피스] ‘어벤져스: 둠스데이’ 100만 돌파
 - 매체 2곳 · 맥스무비닷컴 · 여론조사에 강한 신문- 천지일보  ← 여러 곳이 썼다
@@ -664,17 +671,24 @@
   - iMBC 연예: 배우 최수영(소녀시대)이 17일 오후 서울 광진구 워커힐호텔에서 열린 2026 제14회 서울국제영화대상 시상식에 참석해 레드카펫을 밟고 있다. ...
     https://enews.imbc.com/News/RetrieveNewsInfo/528488
 
+### 🔥 화제(매체 4곳) [startrip] BTS, 8년만에 싱가포르 콘서트…관광객으로 '들썩'
+- 매체 3곳 · YTN · 마켓인 · 연합뉴스  ← 여러 곳이 썼다
+  - 연합뉴스: (서울=연합뉴스) 김선우 기자 = 그룹 방탄소년단(BTS)이 17일과 19∼20일, 22일 싱가포르 내셔널 스타디움에서 월드투어 '아리랑'(AR...
+    https://www.yna.co.kr/view/AKR20261217125600005
+  - YTN: 그룹 방탄소년단(BTS)이 싱가포르에서 지난 2019년 이후 8년 만에 완전체로 콘서트를 엽니다. 소속사 빅히트 뮤직은 BTS가 싱가포르 내셔널 스타디움에서 오늘(17일)과 19, 20일, 22일 4회의 콘서트를 펼친다고 밝혔습니다.
+    https://www.ytn.co.kr/_ln/0106_202612171646142751
+  - 마켓인: 방탄소년단(BTS)이 한국을 넘어 해외에서도 막강한 경제적 파급력을 보여주고 있다. 월드투어가 진행되는 가운데 싱가포르에서는 BTS 공연을 보기 위해 세계 각국의 팬들이 몰려들면서 관광과 소비가 활기를 띠고 있다.
+    https://marketin.edaily.co.kr/News/ReadE?newsId=02325526645679832
+
 ### 🔥 화제(매체 4곳) [movie] [NC박스오피스] '어벤져스5' 개봉 첫 날 67만, 압도적 1위...'듄3' 10만 '2위'
 - 매체 1곳 · 뉴스컬처
   - 뉴스컬처: 
     https://news.google.com/rss/articles/CBMiZkFVX3lxTE04M2JxTk5vNmRrcHJZNTRvRHBjSU0tbzJIT0lTRnNhVkl1Q1ZBQXk5ZldTMjcyS2F4LTF4UTFKRmZuaGhWNEktdnA2NzdzNFJDNW5WVVNjbF9jeDhqYWN6SDZRcHRWdw?oc=5
 
-### 🔥 화제(매체 3곳) [startrip] BTS, 8년만에 싱가포르 콘서트…관광객으로 '들썩'
-- 매체 2곳 · YTN · 연합뉴스  ← 여러 곳이 썼다
-  - 연합뉴스: (서울=연합뉴스) 김선우 기자 = 그룹 방탄소년단(BTS)이 17일과 19∼20일, 22일 싱가포르 내셔널 스타디움에서 월드투어 '아리랑'(AR...
-    https://www.yna.co.kr/view/AKR20261217125600005
-  - YTN: 그룹 방탄소년단(BTS)이 싱가포르에서 지난 2019년 이후 8년 만에 완전체로 콘서트를 엽니다. 소속사 빅히트 뮤직은 BTS가 싱가포르 내셔널 스타디움에서 오늘(17일)과 19, 20일, 22일 4회의 콘서트를 펼친다고 밝혔습니다.
-    https://www.ytn.co.kr/_ln/0106_202612171646142751
+### 🔥 화제(매체 3곳) [drama] 이준혁의 구마 액션 '각성', 1차 티저 공개
+- 매체 1곳 · bnt뉴스
+  - bnt뉴스: 
+    https://www.bntnews.co.kr/article/view/bnt202612180156
 
 ### 🔥 화제(매체 3곳) [movie] 트와이스 공연 실황 영화 '디스 이즈 포 유', 2027년 2월 10일 개봉 확정
 - 매체 2곳 · 스타데일리뉴스 · 이투데이  ← 여러 곳이 썼다
@@ -685,19 +699,11 @@
 
 ### 🔥 화제(매체 3곳) [drama] '금지된 여자' 오윤아-신용석-박정철-문희경 혜성가 사람들 첫 스틸 공개!
 - 매체 1곳 · RNX뉴스
-- 사진(자유 이용, 오윤아): `![오윤아 · 사진 TV10 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/2/25/Oh_Yoon-ah_in_April_2026.png)`
   - RNX뉴스: 
     https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rdFVOaDFqNEVVUjBXd183S3ZvM1E4NzJHMmtaRnZCYmhSSXBMRnpITGtIWUR4cExwRWpyNlpJRzlKREtUUFZtS1Q4SlZfbnlMLVczckEzVlF3X3NOR09sSldJWQ?oc=5
 
-### [movie] 유해진, 데뷔 30년 만에 '올해의 영화배우' 첫 1위
-- 매체 2곳 · 미디어인뉴스 · 톱스타뉴스  ← 여러 곳이 썼다
-  - 미디어인뉴스: (미디어인뉴스=박미라 기자) 배우 유해진이 데뷔 30년 만에 한국갤럽이 선정한 '올해를 빛낸 영화배우' 1위에 올랐다. 영화 '왕과 사는 남자'에서 함께 호흡을 맞춘 박지훈도 2위를 차지하며 흥행 성과를 입증했다.
-    https://www.mediainnews.com/news/articleView.html?idxno=49605
-  - 톱스타뉴스: 영화 '왕과 사는 남자'의 주역 유해진과 박지훈이 한국갤럽 선정 2026년 올해를 빛낸 영화배우 1, 2위에 올랐다. 유해진은 데뷔 30년 만에 1위를 차지했으며 박지훈은 10위권에 처음 진입했다.
-    https://www.topstarnews.net/news/articleView.html?idxno=16303144
-
 ---
-거리 122건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 123건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -707,64 +713,64 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 729,843회 · 2일 전
+- 채널 JYP Entertainment · 조회수 735,073회 · 2일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
 
 ## 하루빨리 빚을 갚기 위해 밤낮으로 일하는 선근 씨. 아내 윤미씨도 낮엔 복지사로 일하고, 주말엔 아르바이트도 하며 덩달아 고생중이다. [인간극장] KBS 261215 방송
-- 채널 KBS 교양 · 조회수 453,333회 · 2일 전
+- 채널 KBS 교양 · 조회수 458,318회 · 2일 전
 - `@youtube sES96tldfdg` · https://www.youtube.com/watch?v=sES96tldfdg
 
-## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 358,930회 · 6일 전
-- `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
-
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 327,336회 · 4일 전
+- 채널 KBS Drama · 조회수 328,678회 · 4일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
 
+## oftheblue "out of the blue" Trailer : How to Bring Happiness (FULL ver.)
+- 채널 oftheblue 및 JYP Entertainment · 조회수 274,432회 · 6일 전
+- `@youtube jET_a8vA_d0` · https://www.youtube.com/watch?v=jET_a8vA_d0
+
 ## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 251,655회 · 5일 전
+- 채널 KBS Drama · 조회수 252,669회 · 5일 전
 - `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
 
+## [12월 22일 예고] ‘GOOD 파트너’ 장나라×김혜윤, 크리스마스 앞두고 틈 친구들에게 닥친 위기🔥
+- 채널 SBS Entertainment · 조회수 240,235회 · 2일 전
+- `@youtube bRUKWJVzlUs` · https://www.youtube.com/watch?v=bRUKWJVzlUs
+
+## [2026 MBC 방송연예대상 티저] ＂여러분의 본방사수 승인을 요구합니다!＂ 마침내 결정된 미나미의 선택, MBC 261229 방송
+- 채널 MBCentertainment · 조회수 203,271회 · 1일 전
+- `@youtube G-QXRG_Nv3Q` · https://www.youtube.com/watch?v=G-QXRG_Nv3Q
+
 ## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 134,910회 · 6일 전
+- 채널 KBS Drama · 조회수 134,938회 · 6일 전
 - `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
 
 ## [79화 예고] 내 인생에 진짜는 아무것도 없어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 120,162회 · 3일 전
+- 채널 KBS Drama · 조회수 120,311회 · 3일 전
 - `@youtube 1RyUX46D1r4` · https://www.youtube.com/watch?v=1RyUX46D1r4
 
 ## [11화 예고] 당의 창과 신라의 방패가 만난다면... [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 113,731회 · 4일 전
+- 채널 KBS Drama · 조회수 114,230회 · 4일 전
 - `@youtube bKR2ApI4GnU` · https://www.youtube.com/watch?v=bKR2ApI4GnU
 
 ## [가족관계증명서 100회 예고] ＂감옥 가는 거야?＂, MBC 261214 방송
-- 채널 MBCdrama · 조회수 112,817회 · 6일 전
+- 채널 MBCdrama · 조회수 112,885회 · 6일 전
 - `@youtube Nu43mGlvRbI` · https://www.youtube.com/watch?v=Nu43mGlvRbI
 
-## [80화 예고] 사람 정리는 이렇게 하는 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 107,813회 · 2일 전
-- `@youtube kzitzS161hM` · https://www.youtube.com/watch?v=kzitzS161hM
-
 ## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
-- 채널 JTBC Drama · 조회수 106,511회 · 4일 전
+- 채널 JTBC Drama · 조회수 108,049회 · 4일 전
 - `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
 
+## [80화 예고] 사람 정리는 이렇게 하는 거야 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 107,969회 · 2일 전
+- `@youtube kzitzS161hM` · https://www.youtube.com/watch?v=kzitzS161hM
+
+## [13회 예고] 바이크를 즐기는 예비 신부가 온다!!! I #계약결혼
+- 채널 MBC every1 · 조회수 106,257회 · 3일 전
+- `@youtube EsOPC83qhAk` · https://www.youtube.com/watch?v=EsOPC83qhAk
+
 ## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 81,460회 · 0일 전
+- 채널 KBS Drama · 조회수 95,042회 · 1일 전
 - `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
-
-## [가족관계증명서 103회 예고] ＂이용당한 거라고요＂, MBC 261217 방송
-- 채널 MBCdrama · 조회수 78,765회 · 1일 전
-- `@youtube GpGHwaJojnQ` · https://www.youtube.com/watch?v=GpGHwaJojnQ
-
-## 신의 구슬 4회 예고편 - 반란을 일으키자는 겁니까?
-- 채널 JTBC Drama · 조회수 77,724회 · 5일 전
-- `@youtube lvH_pgLAaPM` · https://www.youtube.com/watch?v=lvH_pgLAaPM
-
-## [56화 예고] 선배가 저 대신 책임지고 그만두신 거예요 [엄마가 미쳤어요] | KBS 방송
-- 채널 KBS Drama · 조회수 72,258회 · 3일 전
-- `@youtube FQvBCClryrQ` · https://www.youtube.com/watch?v=FQvBCClryrQ
 
 
 
@@ -867,6 +873,32 @@ MBC라디오가 세계이주노동자의 날을 맞아 오는 12월 18일(금) �
 이번 방송은 이주노동자를 단순한 노동력이나 통계 속 숫자가 아닌, 이름을 가진 한 사람으로 존중해야 한다는 메시지를 전한다. 존중은 누군가의 이름을 제대로 알고 불러주는 일에서부터 시작되지 않겠냐는 질문을 던진다.
 내레이션은 배우 지진희가 맡아 국내 거주 이주노동자들의 현실을 묵직하고도 울림있게 전달한다. 여기에 국내에서 이주노동자 인권 문제에 헌신적인 분들의 증언이 더해져 현실 고증의 깊이를 더했다.
 한편, MBC라디오 특집 다큐멘터리 ‘나의 이름은’은 12월 18일(금) 오전 10시 30분부터 MBC라디오 표준FM(수도권 95.9MHz)을 통해 방송된다. 이 특집 프로그램은 (재)공공상생연대기금의 제작지원으로 제작됐다.
+
+## SBS 그것이 알고 싶다 — 12/19 23:10 방송
+- 출처: SBS 보도자료(교양) · https://programs.sbs.co.kr/special/sbspr/board/65176?cmd=view&board_no=31352
+- 보도자료 제목: [SBS 그것이 알고 싶다] 비상한 천재의 추락 - 리트 만점자 AI 부정행위 의혹
+
+비상한 천재의 추락
+- 리트 만점자 AI 부정행위 의혹
+19일 방송되는 ‘그것이 알고 싶다’에서는, 사망한 리트 만점자의 AI 부정행위 의혹에 대한 진실을 추적한다.
+# 천재라 불린 만점자의 비극
+서울대 치의대 수석 입학과 이례적인 법학적성시험(LEET) 만점으로 화제가 된 서른셋 이진우 씨. 인생역전 스토리로 이목이 집중됐던 그가 지난 11월 19일, 강동구의 모텔에서 돌연 돌이킬 수 없는 선택을 했다. 숨진 채 발견된 것이다.
+“수능 이력 하나만 가지고는 한계가 있어서,
+한 번도 만점자가 없는 리트에 도전하게 됐어요.”
+- 故 이진우
+9년 전 수능 국어 영역에서 7등급을 받았던 일화를 밝히며, 놀라운 성적 향상으로 수험생들에게 선망의 대상이 되었던 이 씨. 고난도의 독해 능력이 요구되는 법학적성시험에서 만점을 받자 AI 부정행위 의혹이 제기됐고, 이를 공개 검증하겠다던 날 사망한 것이다.
+# 결백의 호소? vs 의도된 연출?
+‘세무냥이’라 불린 올해 세무사 수석 한 씨가 AI로 부정행위를 했음을 고백한 것이 신호탄이었다. 수정테이프 속에 숨긴 초소형카메라로 문제를 촬영해 AI가 푼 답을 전송받았다는 한 씨. 그는 구체적인 수법이나 조력자의 존재 여부에 대해서는 침묵했다.
+리트 만점자 이 씨도 AI로 부정행위를 한 걸까. 만약 그렇다면 어떤 방식을 사용했으며, 조력자는 존재했던 걸까. 의혹에 대한 입장을 끝내 밝히지 않은 채 세상을 떠난 이 씨. 현장에 찢진 2018학년도 수능 수험표를 남겨둔 건 어떤 의미였을까.
+# AI 부정행위 설계자는 누구인가?
+금속 탐지기에도 감지되지 않는 초소형 이어폰과 자동 초점 조절 고해상도 카메라. 제작진은 은밀하게 거래되는 장비들을 구매해 시연하는 한편, AI 전문가 및 테크 유튜버 ‘잇섭’과 AI 부정행위 수법을 재현해봤다. 과연 혼자 모든 걸 설계해 실행하는 것이 가능한 걸까.
+“개인이 하는 거와 조직적으로 하는 게 다르잖아요.
+전문적으로 하는 배후 없이는 불가능해요.”
+- 제보자
+이 씨의 알려지지 않은 과거에 대한 제보뿐 아니라 부정행위 경험을 스스로 털어놓은 이들의 고백도 이어졌다. 조직적으로 이뤄진 유사 범죄를 고발하는 제보도 잇따랐다. 시험만은 공정할 거라 여겼던 상식과 신뢰를 송두리째 깨뜨려 큰 충격을 안긴 AI 부정행위자들. AI 부정행위는 현재 어느 수준에 도달했으며, 이를 막아낼 방법은 있는 걸까.
+이번 주 SBS ‘그것이 알고 싶다’는 12월 19일 토요일 밤 11시 10분에 방송된다.
+Copyright © SBS & SBSi. All rights reserved.
+무단 전재, 재배포 및 AI학습 이용 금지
 
 ## EBS 나눔 0700 — 12/19 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005734803
