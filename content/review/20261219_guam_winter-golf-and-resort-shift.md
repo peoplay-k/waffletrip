@@ -4,19 +4,21 @@ channel: travel
 region: guam
 section: news
 kind: 해설
-title: "괌, 겨울 골프 패키지에 부력보조복 협업까지…리조트도 성인 취향으로"
+title: 괌, 겨울 골프 패키지에 부력보조복 협업까지…리조트도 성인 취향으로
 source_name: ''
 source_url: ''
-summary: 노랑풍선이 괌정부관광청과 동계 '괌 골프 패키지'를 내놓았다. PIC 괌은 부력보조복 브랜드 썸쓰와 공동 마케팅에 들어갔다. 일부 리조트는 20대 손님이 늘며 객실과 시설을 바꿨다.
+summary: 노랑풍선이 괌정부관광청과 동계 '괌 골프 패키지'를 내놓았다. PIC 괌은 부력보조복 브랜드 썸쓰와 공동 마케팅에 들어갔다. 일부
+  리조트는 20대 손님이 늘며 객실과 시설을 바꿨다.
 sources:
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=73057
-  - https://www.geconomy.co.kr/news/article.html?no=327015
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=73046
-  - https://www.daehanilbo.co.kr/news/articleView.html?idxno=67703
-  - https://www.hankyung.com/article/2026121770521
-status: approved
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=73057
+- https://www.geconomy.co.kr/news/article.html?no=327015
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=73046
+- https://www.daehanilbo.co.kr/news/articleView.html?idxno=67703
+- https://www.hankyung.com/article/2026121770521
+status: published
+published_id: c-094d47796c1d53ebd6f135fa7bac08f676a2c1b1
+published_on: '2026-12-19'
 ---
-
 겨울 성수기를 앞두고 괌 여행 상품이 골프와 물놀이, 성인 취향 리조트로 갈래를 넓히고 있다.
 
 노랑풍선은 괌정부관광청과 공동 기획한 동계 시즌 '괌 골프 패키지'를 선보였다. 괌은 연중 온화한 기후와 태평양 해안 경관을 갖춰 사계절 골프가 가능하다. 오션뷰 골프장과 특급 리조트를 결합했다.
