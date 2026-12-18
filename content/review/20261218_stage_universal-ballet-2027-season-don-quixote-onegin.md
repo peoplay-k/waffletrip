@@ -5,16 +5,18 @@ category: stage
 region: ''
 section: news
 kind: 보도자료
-title: "유니버설발레단 2027 시즌 공개…'돈키호테'로 개막, '오네긴' 5년 만에 무대로"
+title: 유니버설발레단 2027 시즌 공개…'돈키호테'로 개막, '오네긴' 5년 만에 무대로
 source_name: ''
 source_url: ''
-summary: 유니버설발레단이 16일 2027년 정기 공연 작품을 공개했다. '돈키호테'와 '백조의 호수', '오네긴'이 무대에 오른다. 발레리노 다닐 심킨이 4년 만에 '돈키호테'로 합류한다.
+summary: 유니버설발레단이 16일 2027년 정기 공연 작품을 공개했다. '돈키호테'와 '백조의 호수', '오네긴'이 무대에 오른다. 발레리노
+  다닐 심킨이 4년 만에 '돈키호테'로 합류한다.
 sources:
-  - https://www.yna.co.kr/view/AKR20261216069800005
-  - https://www.sctoday.co.kr/news/articleView.html?idxno=49252
-status: approved
+- https://www.yna.co.kr/view/AKR20261216069800005
+- https://www.sctoday.co.kr/news/articleView.html?idxno=49252
+status: published
+published_id: c-cd68059a02fd762eca09e4db4f0fac2a1afd4b56
+published_on: '2026-12-18'
 ---
-
 유니버설발레단이 내년 시즌 라인업을 내놨다. 희극 발레 '돈키호테'로 문을 열고, 드라마 발레 '오네긴'이 5년 만에 돌아온다.
 
 유니버설발레단은 16일 2027년 정기 공연 작품으로 '돈키호테'와 '백조의 호수', '오네긴'을 공개했다.
