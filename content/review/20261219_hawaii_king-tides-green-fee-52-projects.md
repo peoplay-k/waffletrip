@@ -7,15 +7,17 @@ kind: 해설
 title: 하와이, 겨울 '킹 타이드' 몇 주간 이어진다…그린 피 52개 사업에 1억3천만 달러 추천
 source_name: ''
 source_url: ''
-summary: 하와이에 앞으로 몇 주간 '킹 타이드'가 찾아온다. 큰 파도와 침식에 라니아케아 해변 감시탑은 철거됐다. 환경 재원 '그린 피' 자문위는 52개 사업에 '1억3천만 달러' 넘게 쓰자고 권고했다.
+summary: 하와이에 앞으로 몇 주간 '킹 타이드'가 찾아온다. 큰 파도와 침식에 라니아케아 해변 감시탑은 철거됐다. 환경 재원 '그린 피' 자문위는
+  52개 사업에 '1억3천만 달러' 넘게 쓰자고 권고했다.
 sources:
 - https://www.khon2.com/local-news/hawaii-king-tides-winter-flooding/
 - https://www.hawaiinewsnow.com/2026/12/17/laniakea-lifeguard-tower-removed-large-surf-erodes-shoreline/
 - https://www.khon2.com/local-news/hawaii-green-fee-funding/
 - https://www.civilbeat.org/2026/12/not-enough-green-fee-funds-halved-due-to-storm-tourism-woes/
-status: approved
+status: published
+published_id: c-0c82caf6064e2b0c4db5aa046954f434470cad12
+published_on: '2026-12-19'
 ---
-
 하와이 해안에 겨울 물이 차오른다.
 해와 달이 나란히 서며 생기는 '킹 타이드'가 앞으로 몇 주간 이어진다.
 같은 시기 섬의 환경 재원을 어디에 쓸지도 정해지고 있다.

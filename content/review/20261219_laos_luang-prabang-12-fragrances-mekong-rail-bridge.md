@@ -7,14 +7,16 @@ kind: 해설
 title: 라오스, 루앙프라방 '시그니처 향' 12종 기념품 개발…메콩 철도교도 속도
 source_name: ''
 source_url: ''
-summary: 루앙프라방이 라오스 문화에서 따온 '시그니처 향' 12종을 기념품으로 내놓는다. 비엔티안에서는 생물다양성 관광 지역 세미나가 열렸다. 중국·라오스·태국은 메콩강 철도교 건설을 서두르기로 했다.
+summary: 루앙프라방이 라오스 문화에서 따온 '시그니처 향' 12종을 기념품으로 내놓는다. 비엔티안에서는 생물다양성 관광 지역 세미나가 열렸다.
+  중국·라오스·태국은 메콩강 철도교 건설을 서두르기로 했다.
 sources:
 - https://kpl.gov.la/EN/detail.aspx?id=112429
 - https://kpl.gov.la/En/detail.aspx?id=112414
 - https://www.vietnam.vn/ko/trung-quoc-lao-thai-lan-chot-xay-cau-duong-sat-qua-song-mekong-mo-duong-noi-xuyen-a-den-singapore
-status: approved
+status: published
+published_id: c-5fb99765afb52170a9a743a720f1a53c73590ea6
+published_on: '2026-12-19'
 ---
-
 라오스가 관광 상품과 길을 함께 다듬고 있다.
 루앙프라방은 향으로 된 기념품을 만든다.
 메콩강을 건너는 철도교 계획도 한 걸음 나아갔다.

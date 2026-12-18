@@ -7,14 +7,16 @@ kind: 해설
 title: 푸꾸옥, 미쉐린 '2027 미식 여행지' 14곳에…공항 여객 760만 명 최고치
 source_name: ''
 source_url: ''
-summary: 푸꾸옥이 미쉐린 가이드의 '2027 미식 여행지' 14곳에 들었다. 푸꾸옥 국제공항은 여객 '760만 명'을 넘겨 최고 기록을 세웠다. 2027년 APEC을 앞두고 공항 확장도 속도를 낸다.
+summary: 푸꾸옥이 미쉐린 가이드의 '2027 미식 여행지' 14곳에 들었다. 푸꾸옥 국제공항은 여객 '760만 명'을 넘겨 최고 기록을 세웠다.
+  2027년 APEC을 앞두고 공항 확장도 속도를 낸다.
 sources:
 - https://www.vietnam.vn/ko/michelin-guide-goi-ten-phu-quoc-tren-ban-do-am-thuc-the-gioi-nam-2027
 - https://www.vietnam.vn/ko/san-bay-phu-quoc-don-hon-7-6-trieu-luot-khach-cao-nhat-tu-truoc-den-nay
 - https://www.vietnam.vn/ko/san-bay-phu-quoc-lap-ky-luc-voi-hon-7-6-trieu-luot-khach
-status: approved
+status: published
+published_id: c-8022f1dc18add359a7877dc71b3a3ee5c796fb27
+published_on: '2026-12-19'
 ---
-
 베트남 남부 섬 푸꾸옥이 미식 여행지로 이름을 올렸다.
 미쉐린 가이드가 꼽은 2027년 미식 여행지 14곳 가운데 하나다.
 같은 시기 섬 관문인 공항은 여객 최고 기록을 새로 썼다.

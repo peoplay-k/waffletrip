@@ -7,14 +7,16 @@ kind: 해설
 title: 베트남항공, 설 연휴 9만 석 늘린다…호치민발 국내선 매진 잇따라
 source_name: ''
 source_url: ''
-summary: 베트남항공이 음력 설 연휴에 항공기 2대를 더 빌려 '9만 석'을 늘린다. 설 연휴 국내선 좌석은 '10%' 늘리고 관광 노선에 집중한다. 호치민에서 중부·북부로 가는 편은 벌써 매진이 잇따른다.
+summary: 베트남항공이 음력 설 연휴에 항공기 2대를 더 빌려 '9만 석'을 늘린다. 설 연휴 국내선 좌석은 '10%' 늘리고 관광 노선에 집중한다.
+  호치민에서 중부·북부로 가는 편은 벌써 매진이 잇따른다.
 sources:
 - https://www.vietnam.vn/ko/vietnam-airlines-thue-them-hai-may-bay-bo-sung-90-000-ghe-dip-tet
 - https://www.vietnam.vn/ko/vietnam-airlines-them-90-000-ghe-ve-tet-van-dat-o-khung-gio-dep
 - https://www.vietnam.vn/ko/nhieu-duong-bay-tet-tu-tp-hcm-het-ve-gia-khu-hoi-len-13-trieu-dong
-status: approved
+status: published
+published_id: c-89e8f9fc93b4df91f01965430564ac0abf409541
+published_on: '2026-12-19'
 ---
-
 베트남항공이 음력 설 연휴를 앞두고 좌석을 늘린다.
 항공기 2대를 추가로 빌려 9만 석을 더 푼다.
 그래도 호치민발 국내선은 이미 매진이 이어지고 있다.

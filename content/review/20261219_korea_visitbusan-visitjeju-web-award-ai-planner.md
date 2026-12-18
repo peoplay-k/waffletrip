@@ -7,14 +7,16 @@ kind: 해설
 title: 비짓부산·비짓제주, '웹어워드코리아 2026' 관광 분야 대상…AI 여행 추천 앞세워
 source_name: ''
 source_url: ''
-summary: 부산과 제주의 공식 관광포털이 '웹어워드코리아 2026' 관광 분야 대상을 받았다. '비짓부산'은 2년 연속 대상이고 올해 방문자는 약 '564만 명'이다. '비짓제주'는 'AI 제주 여행 플래너'로 통합대상을 받았다.
+summary: 부산과 제주의 공식 관광포털이 '웹어워드코리아 2026' 관광 분야 대상을 받았다. '비짓부산'은 2년 연속 대상이고 올해 방문자는
+  약 '564만 명'이다. '비짓제주'는 'AI 제주 여행 플래너'로 통합대상을 받았다.
 sources:
 - https://www.yna.co.kr/view/AKR20261217114000056
 - https://www.inews24.com/view/2039122
 - https://www.newstown.co.kr/news/articleView.html?idxno=726152
-status: approved
+status: published
+published_id: c-06a2694f527183aa77eda6abc8a3c7912927ddd0
+published_on: '2026-12-19'
 ---
-
 부산과 제주의 공식 관광포털이 나란히 상을 받았다.
 '웹어워드코리아 2026' 관광 분야에서다.
 두 곳 모두 인공지능 여행 추천을 내세웠다.

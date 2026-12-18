@@ -7,15 +7,17 @@ kind: 해설
 title: 다낭, 2027년 관광객 2,150만 명 목표…현장 관리·관광객 권리 보호 강화
 source_name: ''
 source_url: ''
-summary: 다낭시가 2027년 관광객 '2,150만 명' 유치를 목표로 내걸었다. 내년엔 동네 단위 관리 책임을 키우고 관광객 권리 보호에 힘쓴다. 다낭의 최대 국제 시장은 한국이고, 중국이 그 뒤를 잇는다.
+summary: 다낭시가 2027년 관광객 '2,150만 명' 유치를 목표로 내걸었다. 내년엔 동네 단위 관리 책임을 키우고 관광객 권리 보호에 힘쓴다.
+  다낭의 최대 국제 시장은 한국이고, 중국이 그 뒤를 잇는다.
 sources:
 - https://www.vietnam.vn/ko/du-lich-da-nang-tang-truong-an-tuong-dat-muc-tieu-21-5-trieu-luot-khach-nam-2027
 - https://www.vietnam.vn/ko/da-nang-tang-cuong-quan-ly-du-lich-tu-co-so-nang-cao-chat-luong-diem-den
 - https://www.vietnam.vn/ko/khach-trung-quoc-nuom-nuop-den-da-nang
 - https://www.vietnam.vn/ko/da-nang-to-chuc-giai-luot-song-mo-rong-2026-tai-bai-bien-my-an
-status: approved
+status: published
+published_id: c-c39dc6bab9f99afca96dcb964024fea1ced6dbeb
+published_on: '2026-12-19'
 ---
-
 다낭시가 2027년 관광객 2,150만 명 유치를 목표로 잡았다.
 목표와 함께 관광지 관리 방식도 손본다.
 관광객이 겪는 불편을 현장에서 바로 처리하겠다는 방향이다.
