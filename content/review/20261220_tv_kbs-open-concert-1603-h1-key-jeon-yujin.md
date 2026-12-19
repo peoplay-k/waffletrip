@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'열린음악회' 1603회, 하이키·전유진·김소현 '스위니토드' 무대"
+title: '''열린음악회'' 1603회, 하이키·전유진·김소현 ''스위니토드'' 무대'
 source_name: ''
 source_url: ''
-summary: KBS1 '열린음악회' 1603회가 20일 오후 6시에 방송된다. 하이키와 전유진, 공원, 박재정, 김소현·김주택, 노브레인이 무대에 오른다. 11월 19일 KBS홀에서 녹화했다.
+summary: KBS1 '열린음악회' 1603회가 20일 오후 6시에 방송된다. 하이키와 전유진, 공원, 박재정, 김소현·김주택, 노브레인이 무대에
+  오른다. 11월 19일 KBS홀에서 녹화했다.
 sources:
-  - https://program.kbs.co.kr/1tv/enter/openconcert
-status: approved
+- https://program.kbs.co.kr/1tv/enter/openconcert
+status: published
+published_id: c-76dbf9837670d908726ad513ddf234ad5b5cf8f4
+published_on: '2026-12-20'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 열린음악회 | 회차 · 1603회
