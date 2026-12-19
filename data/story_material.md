@@ -40,6 +40,13 @@
   - Hawaii News Now: Trade winds will ease a bit over the next couple of days as high pressure north of the islands weakens and shifts farther away.
     https://www.hawaiinewsnow.com/2026/12/18/first-alert-forecast-tracking-trade-winds-big-waves/
 
+### First Alert Forecast: Big Waves & Upper level low may enhance showers this weekend
+- 매체 1곳 · Hawaii News Now  ← 여러 곳이 썼다
+  - Hawaii News Now: rade winds will gradually ease today into tomorrow before strengthening again early next week. Showers will mostly favor windward and mountain areas, especially
+    https://www.hawaiinewsnow.com/2026/12/18/first-alert-forecast-big-waves-upper-level-low-may-enhance-showers-this-weekend/
+  - Hawaii News Now: Hawaii can expect lighter winds and more widespread showers Sunday through Tuesday, with potentially dangerous surf returning by midweek.
+    https://www.hawaiinewsnow.com/2026/12/19/first-alert-forecast/
+
 ### 4 U.S. Cities Gain New Nonstop Flights to Hawaii, America’s Top Passport-Free Tropical Escape
 - 매체 2곳 · Dukagjini · KBOI  ← 여러 곳이 썼다
   - Dukagjini: Alaska Airlines, American Airlines and Delta Air Lines are starting or restoring nonstop service from Boise, Chicago, Spokane and Boston between December 17…
@@ -63,6 +70,11 @@
   - 와우투데이: 베트남의 대표 휴양지 다낭을 다시 찾는 여행객들을 위해 관광명소 방문 위주의 기존 패키지여행에서 벗어나 고급 호텔과 웰니스 스파, 미식 체험, 자유일정을 결합한 프리미엄 여행 상품이 출시됐다.
     https://wowtoday.co.kr/View.aspx?No=4364095
 
+### 제11회 달랏 꽃 축제 - 2026: 그 시작부터 더 높은 곳을 향한 열망까지.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 달랏 꽃 축제는 달랏만의 독특한 브랜드를 구축한 문화 관광 행사일 뿐만 아니라, 람동성의 발전 열망을 담은 여정이기도 합니다. 제11회 달랏 꽃 축제(2026)를 맞아 람동 신문과 라디오·텔레비전 기자들은 응우옌 티 비치 응옥 문화체육관광부 차장과 달랏 꽃 축제 브랜드의 형성, 발전, 
+    https://www.vietnam.vn/ko/festival-hoa-da-lat-lan-thu-xi-nam-2026tu-dau-an-khoi-nguon-den-khat-vong-vuon-tam
+
 ### 다낭은 풀뿌리 차원에서 관광 관리를 강화하고 관광지의 질을 향상시키고 있습니다.
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: VHO - 2026년에는 부서, 지방자치단체 및 신속대응팀 간의 협력이 관광 관리 효율성 향상에 기여했습니다. 2027년에는 시에서 풀뿌리 차원의 관리 책임 강화, 발생하는 문제에 대한 신속한 대응, 그리고 관광객의 권리 보호에 중점을 둘 것입니다.
@@ -77,11 +89,6 @@
 - 매체 1곳 · 인사이드비나
   - 인사이드비나: 베트남 수도 하노이와 남부 최대 도시 호치민시를 잇는 하늘길이 올해도 세계에서 가장 붐비는 국내선 4위 자리를 지켰다. 3위인 일본 후쿠오카-도쿄 하네다 노선과의
     https://www.insidevina.com/news/articleView.html?idxno=44787
-
-### 호찌민시: 민간 외교를 통해 문화 및 관광 진흥을 강화합니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: VHO - 12월 18일, 사이공투어리스트 그룹과 호치민시 우호단체연합(HUFO)은 2026년부터 2031년까지 인적 외교를 지원하고 도시의 외국 정보 홍보를 촉진하기 위한 협력 프로그램을 공식 체결했습니다.
-    https://www.vietnam.vn/ko/tp-hcm-tang-cuong-quang-ba-van-hoa-du-lich-qua-hoat-dong-doi-ngoai-nhan-dan
 
 ## 코타키나발루
 
@@ -161,10 +168,10 @@
   - 트래비: 새해 해외여행을 계획하고 있는 이들에게 반가운 소식이 찾아왔다. 한때 저비용항공사(LCC)의 일본 왕복 항공권 가격에 육박했던 유류할증료가 모처럼 크게 떨어진다.
     https://www.travie.com/news/articleView.html?idxno=56339
 
-### [길따라] 잘 가세요 'OZ의 법사' …나리타 공항 관제사의 아시아나항공 고별사
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: (서울=연합뉴스) 성연재 기자 = "그동안 신세 많이 졌습니다. "
-    https://www.yna.co.kr/view/AKR20261218074600805
+### 도쿄까지 전용기 7000만원…기업들이 비싼 항공료에도 전용기 타는 이유
+- 매체 1곳 · 동아일보
+  - 동아일보: 일반 항공편으로 2주 걸릴 해외 출장을 전용기로 사흘 만에 마친 기업이 있다. 서울~도쿄 전용기 이용 비용은 10명 기준 약 6000만~7000만 원이다.
+    https://www.donga.com/news/Economy/article/all/20261218/135195762/2
 
 ## 태국
 
@@ -215,10 +222,10 @@
   - idnfinancials.com: 양측은 진먼 인근 항공 안전을 유지하기 위한 초기 합의에 도달했다.
     https://www.idnfinancials.com/kr/news/73389/%EB%8C%80%EB%A7%8C%EA%B3%BC-%EC%A4%91%EA%B5%AD-%EC%83%A4%EB%A8%BC-%EC%8B%A0%EA%B3%B5%ED%95%AD-%ED%95%AD%EA%B3%B5-%EC%95%88%EC%A0%84%EC%97%90-%ED%95%A9%EC%9D%98
 
-### 홈앤쇼핑, 주말 여행 특집…대만 앵콜부터 스위스 완전일주까지
-- 매체 1곳 · 뉴스1
-  - 뉴스1: 
-    https://www.news1.kr/industry/general-industry/6391121
+### 韓~대만 항공노선 13년만에 전면 재개｜퍼가기
+- 매체 1곳 · 동아일보
+  - 동아일보: 
+    https://www.donga.com/news/shareiframe?idx=article/all/20050228/8164257/9
 
 ## 국내
 
@@ -232,6 +239,15 @@
     https://www.k-lifetv.co.kr/news/articleView.html?idxno=41473
   - 뉴데일리: 제천시가 ‘제천 시티패스’로 관광정책 우수성과 혁신성을 인정받았다. 16일 제천시는 서울 광화문 포시즌스 호텔에서 열린 ‘2026 한국관광의 별’ 시상식에서 ‘2026 지역관광 혁신 아이디어 경진대회(한국관광의 샛별)’ 기초 지방정부 부문 대상을 수상하고, 특별교부세 10억 원을 확보했
     https://cc.newdaily.co.kr/site/data/html/2026/12/16/2026121650404.html
+
+### 부산관광포털 ‘비짓부산’, 웹어워드코리아 여행·관광 분야 2년 연속 대상
+- 매체 3곳 · 뉴스타운 · 복지TV부울경방송 · 부산일보  ← 여러 곳이 썼다
+  - 부산일보: 웹어워드코리아 2026 여행·관광 분야 대상 수상(오른쪽 전상훈 관광마케팅 실장). 부산관광공사 제공 부산관광공사(사장 이정실, 이.
+    https://mobile.busan.com/view/election/view.php?code=2026121815003254834
+  - 뉴스타운: 부산관광공사가 운영하는 공식 관광포털 ‘비짓부산’이 ‘웹어워드코리아 2026’ 여행·관광 분야에서 2년 연속 대상을 받았다. 올해 1월부터 11월까지 누적 방문자 수가 약 564만 명에 달하는 가운데 다국어 관광 콘텐츠와 인공지능 기반 여행 추천 서비스를 통해 이용자 편의성을 높여 왔다
+    https://www.newstown.co.kr/news/articleView.html?idxno=726152
+  - 복지TV부울경방송: 부산의 관광 정보를 국내외 여행객에게 제공하는 공식 관광포털 ‘비짓부산(VISIT BUSAN)’이 국내 웹사이트 평가에서 2년 연속 대상을 수상하며 부산 관광의 디지털 경쟁력을 인정받았다. 부산관광공사(사장 이정실)는 공사가 운영하는 부산 공식 관광포털 비짓부산이 ‘웹어워드코리아 202
+    https://www.wbcb.co.kr/news/articleView.html?idxno=108676
 
 ### 부산시의회 행문위, 해상관광택시 시험운항 점검…안전·운영 책임 따져
 - 매체 3곳 · (주) 서울경제티브이 · 국토일보 · 에너지경제신문  ← 여러 곳이 썼다
@@ -251,19 +267,12 @@
   - 뉴시스: [창녕=뉴시스] 안지율 기자 = 경남 창녕군이 우포늪의 생태적 가치를 누구나 불편 없이 누릴 수 있도록 관광환경을 개선하고 체류형 생태관광 기반 확충에 나섰다. 창녕군은 서울 웨스틴 조선호텔에서 열린 무장애 관광 거버넌스 총회에서 한국관광공사와 열린관광지 조성 및 무장애 관광 활성화를 
     https://www.newsis.com/view/NISX20261218_0003914953
 
-### 부산관광포털 ‘비짓부산’, 웹어워드코리아 여행·관광 분야 2년 연속 대상
-- 매체 2곳 · 뉴스타운 · 부산일보  ← 여러 곳이 썼다
-  - 부산일보: 웹어워드코리아 2026 여행·관광 분야 대상 수상(오른쪽 전상훈 관광마케팅 실장). 부산관광공사 제공 부산관광공사(사장 이정실, 이.
-    https://mobile.busan.com/view/election/view.php?code=2026121815003254834
-  - 뉴스타운: 부산관광공사가 운영하는 공식 관광포털 ‘비짓부산’이 ‘웹어워드코리아 2026’ 여행·관광 분야에서 2년 연속 대상을 받았다. 올해 1월부터 11월까지 누적 방문자 수가 약 564만 명에 달하는 가운데 다국어 관광 콘텐츠와 인공지능 기반 여행 추천 서비스를 통해 이용자 편의성을 높여 왔다
-    https://www.newstown.co.kr/news/articleView.html?idxno=726152
-
-### 평창 호텔 객실서 불…투숙객 1명 구조·30여분 만에 진화
-- 매체 2곳 · 뉴시스 · 연합뉴스  ← 여러 곳이 썼다
-  - 연합뉴스: (평창=연합뉴스) 박영서 기자 = 18일 오후 1시 36분께 강원 평창군 대관령면 한 호텔 5층 객실에서 불이 나 30여분 만에 꺼졌다.
-    https://www.yna.co.kr/view/AKR20261218117000062
-  - 뉴시스: [평창=뉴시스] 이순철 기자 = 18일 오후 1시 36분께 강원 평창군 대관령면 차항리 한 호텔 본관동 5층에서 불이 났다. 불이 나자 소방당국은 인원 35명, 장비 14대를 현장에 투입해 진화작업에 나섰다.
-    https://www.newsis.com/view/NISX20261218_0003915248
+### 거제해양관광개발공사, 부패방지 인증 5년·인권경영 2년 유지
+- 매체 2곳 · 거제타임즈 · 새거제신문  ← 여러 곳이 썼다
+  - 새거제신문: 거제해양관광개발공사가 부패방지경영시스템 인증을 5년 연속 유지하고 인권경영시스템 인증도 2년 연속 이어갔다. 개정 국제표준인 ISO 37001:2025 전환 심사
+    https://www.saegeoje.com/news/articleView.html?idxno=312052
+  - 거제타임즈: 거제해양관광개발공사가 부패방지경영시스템 사후 심사와 개정 국제표준 전환 심사를 통과해 관련 인증을 5년 연속 유지했다. 지난해 처음 받은 인권경영시스템 인증도 올
+    https://www.geojetimes.co.kr/news/articleView.html?idxno=206633
 
 ## 여행업계
 
@@ -297,6 +306,24 @@
     https://www.newspim.com/news/view/20261216000901
   - 뉴스1: 
     https://www.news1.kr/photos/8267947
+
+### '2026 한국관광의 별' 10개 분야 선정
+- 매체 3곳 · 문화일보 · 불교방송 · 트래블데일리  ← 여러 곳이 썼다
+  - 트래블데일리: 문화체육관광부와 한국관광공사는 16일 포시즌스호텔에서 ‘2026년 한국관광의 별 시상식’을 개최했다. 올해의 관광지를 비롯한 3개 부문 10개 분야를 시상했다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=73063
+  - 불교방송: 올 한해 우리 관광산업 발전에 기여한 관광 자원과 단체를 뽑는 ‘2026년 한국관광의 별’ 시상식이 오늘 열렸습니다. 문화체육관광부와 행정안전부는 한국관광공사와 함께 오늘(16일) 서울 포시즌스호텔에서 ‘2026년 한국관광의 별 시상식’을 개최했습니다.
+    https://news.bbsi.co.kr/news/articleView.html?idxno=4125268
+  - 문화일보: 
+    https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vWDRESFFFVFdlNHB2bzd3eDJtZ0pwQnhwRk5WVzM4dUQxYXdEMTkyb3UzZ2d4VHp4UThoVTVjMzBleEp3d1VJMXNScS00UmJO?oc=5
+
+### 제물포구, 월미관광특구 활성화 종합계획 수립 추진
+- 매체 3곳 · 뉴스핌 · 연합뉴스 · 헤럴드경제  ← 여러 곳이 썼다
+  - 연합뉴스: (인천=연합뉴스) 김상연 기자 = 인천시 제물포구는 월미관광특구 활성화를 위해 2027∼2031년 종합계획을 수립한다고 18일 밝혔다.
+    https://www.yna.co.kr/view/AKR20261218075300065
+  - 헤럴드경제: [헤럴드경제(인천)=이홍석 기자]인천 제물포구가 지역 내 유일의 관광특구인 월미관광특구의 향후 5년(2027~2031년) 발전 방향을 정립하고 지역 경제와 연계된 체류형 관광
+    https://mbiz.heraldcorp.com/article/10974348
+  - 뉴스핌: [인천=뉴스핌] 홍재경 기자 = 인천 제물포구가 인천 유일의 관광특구인 월미관광특구를 활성화하기 위한 중장기 발전계획 수립에 나섰다. 구는 관광객 체류와 소비를 늘려 지역 상권과 일자리 활성화로 연결하겠다는 구상이다.
+    https://www.newspim.com/news/view/20261218001040
 
 ### 청양서 인천공항까지 2시간 30분…직행버스 신설
 - 매체 3곳 · 굿모닝충청 · 뉴스21 통신 · 충청뉴스  ← 여러 곳이 썼다
@@ -340,20 +367,6 @@
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73069
   - 투어코리아: [투어코리아=박태성 기자] 연간 방문객 400만 명을 돌파한 국립현대미술관이 2027년 세계 현대미술의 흐름과 한국 미술의 정체성을 함께 조망하는 주요 전시 7개를 공개했다.
     https://www.tournews21.com/news/articleView.html?idxno=150788
-
-### '2026 한국관광의 별' 10개 분야 선정
-- 매체 2곳 · 불교방송 · 트래블데일리  ← 여러 곳이 썼다
-  - 트래블데일리: 문화체육관광부와 한국관광공사는 16일 포시즌스호텔에서 ‘2026년 한국관광의 별 시상식’을 개최했다. 올해의 관광지를 비롯한 3개 부문 10개 분야를 시상했다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=73063
-  - 불교방송: 올 한해 우리 관광산업 발전에 기여한 관광 자원과 단체를 뽑는 ‘2026년 한국관광의 별’ 시상식이 오늘 열렸습니다. 문화체육관광부와 행정안전부는 한국관광공사와 함께 오늘(16일) 서울 포시즌스호텔에서 ‘2026년 한국관광의 별 시상식’을 개최했습니다.
-    https://news.bbsi.co.kr/news/articleView.html?idxno=4125268
-
-### 가덕도신공항 내년 본공사 착공 준비, 관계기관 협력체계 강화한다
-- 매체 2곳 · 대한민국 정책브리핑 · 세계일보  ← 여러 곳이 썼다
-  - 대한민국 정책브리핑: 가덕도신공항 내년 본공사 착공 준비, 관계기관 협력체계 강화한다 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.
-    https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794374&pWise=sub&pWiseSub=C4
-  - 세계일보: 정부가 내년 가덕도신공항 본공사 착공을 앞두고 관계기관 간 협력체계 개편에 나선다. 기존 5개 분과를 3개로 재편하고 협력과제를 31개에서 11개로 줄여 핵심 사업의 실행력을 높이는 방안을 추진한다.
-    https://www.segye.com/newsView/20261218506358
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 32건)
 
@@ -521,6 +534,11 @@
   - 뉴스파고: 
     http://www.newspago.com/125626
 
+### [stage] 유니버설발레단, 내년 '돈키호테'로 연다…다닐 심킨 출격
+- 매체 1곳 · 뉴시스
+  - 뉴시스: [서울=뉴시스] 최희정 기자 = 3연속 540도 회전으로 '하늘을 나는 무용수'로 불리는 발레계 슈퍼스타 다닐 심킨이 내년 '돈키호테' 무대에 선다. 20세기 최고 드라마 발레 중 하나로 꼽히는 존 크랑코 안무의 '오네긴'은 5년 만에 관객을 찾는다.
+    https://www.newsis.com/view/NISX20261218_0003914928
+
 ### [stage] 세종늘벗학교, 22일 오케스트라 음악회
 - 매체 3곳 · 세종시민일보 · 세종의소리 · 중부매일 - 충청권 대표 뉴스 플랫폼
   - 세종시민일보: 세종늘벗학교(교장 박옥남)는 2026년 12월 22일 오후 6시 30분 세종문화예술회관에서 제2회 ‘늘벗 오케스트라’ 초대 공연을 개최한다. 이번 공연은 한 해 동
@@ -557,22 +575,17 @@
   - 디트NEWS24: 저마다의 속도로 성장해 온 학생들이 음악을 통해 소통하며 하나의 화음을 만들어 가는 무대가 마련된다. 18일 세종시교육청에 따르면, 세종늘벗학교(교장 박옥남)가 22일 오후 6시 30분 세종문화예술회관에서 제2회 ‘늘벗 오케스트라’ 초대 공연을 선보인다.
     https://www.dtnews24.com/news/articleView.html?idxno=818742
 
+### [stage] 우솔 갤러리, CHIKI(치키) 작가 개인전 개최
+- 매체 2곳 · artworldnews · 씨원뉴스(c1news)
+  - 씨원뉴스(c1news): 【씨원뉴스】 작가이자 예술가, 아트디렉터로 활동하는 CHIKI(치키) 작가가 자신만의 시선으로 바라본 세상과 순간들을 소개한다. 이번 개인전의 중심에는 ‘내가 좋
+    https://www.c1news.kr/news/articleView.html?idxno=206076
+  - artworldnews: 배재호 작가의 개인전이 12월 1일부터 31일까지 서울 인사동 갤러리 레스토랑 DAM에서 열리고 있다. 이번 전시는 텍스타일 디자이너로 활동했던 작가의 풍부한 경험
+    https://www.artworldnews.co.kr/news/articleView.html?idxno=6412
+
 ### [stage] 횡성서 400명 참여 클래식 대축제…19일 대규모 합동공연
 - 매체 1곳 · 연합뉴스
   - 연합뉴스: (횡성=연합뉴스) 임보연 기자 = 강원 횡성에서 학생과 주민 등 400여 명이 함께하는 대규모 클래식 음악 축제가 열린다.
     https://www.yna.co.kr/view/AKR20261218051900062
-
-### [stage] 신동빈 회장, 롯데뮤지엄 방문…전시회 관람
-- 매체 1곳 · 연합뉴스TV
-  - 연합뉴스TV: 신동빈 롯데그룹 회장이 롯데뮤지엄을 방문해 ’미셸 들라크루아’ 전시회를 관람했습니다. 오늘(17일) 롯데뮤지엄 공식 인스타그램 계정에 따르면, 신 회장은 최근 송파구 롯데월드타워 7층 롯데뮤지엄을 찾았습니다.
-    https://www.yonhapnewstv.co.kr/news/AKR202612171706584q5
-
-### [stage] 돈키호테·백조의호수·오네긴…유니버설발레단 내년 라인업
-- 매체 2곳 · 서울문화투데이 · 연합뉴스
-  - 연합뉴스: (서울=연합뉴스) 권지현 기자 = 유니버설발레단이 '돈키호테'와 '백조의 호수', '오네긴' 등 내년도 정기 공연 작품을 16일 공개했다.
-    https://www.yna.co.kr/view/AKR20261216069800005
-  - 서울문화투데이: [서울문화투데이 진보연 기자] 유니버설발레단이 발레리노 다닐 심킨을 초청해 4년 만에 희극발레 〈돈키호테〉를 선보인다. 존 크랑코의 대표적인 드라마 발레 〈오네긴〉도 5년 만에 돌아온다.
-    https://www.sctoday.co.kr/news/articleView.html?idxno=49252
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 38개 확인, 사진 줄 1개)
@@ -647,7 +660,7 @@
     https://news.kbs.co.kr/news/view.do?ncd=8741635
 
 ---
-거리 120건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 121건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -657,64 +670,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## 첫 출근부터 심상치 않은 페이닥터의 등장 [스마일 클리닉] 2화 하이라이트
-- 채널 쿠팡플레이 Coupang Play · 조회수 1,378,380회 · 7일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 1,380,454회 · 7일 전
 - `@youtube yGPcxkmcAqU` · https://www.youtube.com/watch?v=yGPcxkmcAqU
 
 ## 물러설 수 없는 퀸들의 전쟁 👑 [스마일 클리닉] 3화 예고편
-- 채널 쿠팡플레이 Coupang Play · 조회수 812,400회 · 3일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 812,773회 · 3일 전
 - `@youtube -rSPxefz9IA` · https://www.youtube.com/watch?v=-rSPxefz9IA
 
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 774,438회 · 3일 전
+- 채널 JYP Entertainment · 조회수 777,320회 · 3일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
 
 ## 몽골군의 약점을 찾은 이성민, 대나무 숲에서 전면전을 펼치다 🔥 [신의 구슬] 5화 선공개
-- 채널 쿠팡플레이 Coupang Play · 조회수 761,437회 · 2일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 770,886회 · 2일 전
 - `@youtube kj8f5uh7qHI` · https://www.youtube.com/watch?v=kj8f5uh7qHI
 
 ## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 402,778회 · 7일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 402,953회 · 7일 전
 - `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
 
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 376,253회 · 5일 전
+- 채널 KBS Drama · 조회수 380,099회 · 5일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
 
+## 모두가 아는데 혼자만 모르는 규카츠ㅋㅋ [스마일 클리닉] 3화 하이라이트
+- 채널 쿠팡플레이 Coupang Play · 조회수 287,831회 · 1일 전
+- `@youtube 7gnUzSRM8JY` · https://www.youtube.com/watch?v=7gnUzSRM8JY
+
 ## 새로운 가족이 등장했다 [가족계획 시즌2]
-- 채널 쿠팡플레이 Coupang Play · 조회수 279,788회 · 1일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 285,908회 · 1일 전
 - `@youtube -8i2VApcMyI` · https://www.youtube.com/watch?v=-8i2VApcMyI
 
 ## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 272,963회 · 6일 전
+- 채널 KBS Drama · 조회수 273,708회 · 6일 전
 - `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
-
-## 모두가 아는데 혼자만 모르는 규카츠ㅋㅋ [스마일 클리닉] 3화 하이라이트
-- 채널 쿠팡플레이 Coupang Play · 조회수 269,639회 · 1일 전
-- `@youtube 7gnUzSRM8JY` · https://www.youtube.com/watch?v=7gnUzSRM8JY
-
-## [12월 22일 예고] ‘GOOD 파트너’ 장나라×김혜윤, 크리스마스 앞두고 틈 친구들에게 닥친 위기🔥
-- 채널 SBS Entertainment · 조회수 250,453회 · 3일 전
-- `@youtube bRUKWJVzlUs` · https://www.youtube.com/watch?v=bRUKWJVzlUs
 
 ## 전율을 일으킨 한국의 멋, 불꽃 튀는 대립 끝에 피어난 걸작 [저스트 메이크업] 시즌2 7화 하이라이트
 - 채널 쿠팡플레이 Coupang Play · 조회수 221,529회 · 5일 전
 - `@youtube ErtRfcVDwDU` · https://www.youtube.com/watch?v=ErtRfcVDwDU
 
 ## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 202,249회 · 1일 전
+- 채널 KBS Drama · 조회수 207,226회 · 1일 전
 - `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
 
 ## 광인 가족이 된 거 환영해요 [가족계획 시즌2] 1-2화 예고편
-- 채널 쿠팡플레이 Coupang Play · 조회수 190,895회 · 4일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 191,545회 · 4일 전
 - `@youtube RdfkqThuaLE` · https://www.youtube.com/watch?v=RdfkqThuaLE
 
 ## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 136,415회 · 7일 전
+- 채널 KBS Drama · 조회수 136,459회 · 7일 전
 - `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
 
 ## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
-- 채널 JTBC Drama · 조회수 130,824회 · 5일 전
+- 채널 JTBC Drama · 조회수 132,572회 · 5일 전
 - `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
+
+## [79화 예고] 내 인생에 진짜는 아무것도 없어  [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 130,099회 · 4일 전
+- `@youtube 1RyUX46D1r4` · https://www.youtube.com/watch?v=1RyUX46D1r4
 
 
 
@@ -934,5 +947,3 @@ EBS <AI 드라마 - 부활수업> '이상‘ 편,
 역사 속 인물이 건네는 '부활수업'
 <AI 드라마 - 부활수업>은 차세대 제작 프로
 
----
-수집 실패: MBC 목록: timed out
