@@ -5,18 +5,21 @@ category: movie
 region: ''
 section: news
 kind: 해설
-title: "'어벤져스: 둠스데이' 개봉 이틀 만에 100만 돌파…'폭설' 30일째 한국영화 1위"
+title: '''어벤져스: 둠스데이'' 개봉 이틀 만에 100만 돌파…''폭설'' 30일째 한국영화 1위'
 source_name: ''
 source_url: ''
-summary: "'어벤져스: 둠스데이'가 개봉 이틀 만에 100만 관객을 넘어섰다. 올해 개봉작 가운데 21번째 100만 영화다. '폭설'은 30일 연속 한국영화 1위를 지켰다."
+summary: '''어벤져스: 둠스데이''가 개봉 이틀 만에 100만 관객을 넘어섰다. 올해 개봉작 가운데 21번째 100만 영화다. ''폭설''은
+  30일 연속 한국영화 1위를 지켰다.'
 sources:
-  - https://www.econovill.com/news/articleView.html?idxno=761368
-  - https://www.newscj.com/news/articleView.html?idxno=3458517
-  - https://www.maxmovie.com/news/articleView.html?idxno=503530
-  - https://www.yna.co.kr/view/AKR20261218041200005
-  - https://www.topstarnews.net/news/articleView.html?idxno=16301901
-  - https://www.joongangenews.com/news/articleView.html?idxno=571861
-status: approved
+- https://www.econovill.com/news/articleView.html?idxno=761368
+- https://www.newscj.com/news/articleView.html?idxno=3458517
+- https://www.maxmovie.com/news/articleView.html?idxno=503530
+- https://www.yna.co.kr/view/AKR20261218041200005
+- https://www.topstarnews.net/news/articleView.html?idxno=16301901
+- https://www.joongangenews.com/news/articleView.html?idxno=571861
+status: published
+published_id: c-0e48d85fc11e7e2a0244ebb098757d2286f8125b
+published_on: '2026-12-19'
 ---
 '어벤져스: 둠스데이'가 개봉 이틀 만에 누적 관객 100만 명을 넘어섰다. 올해 개봉한 영화 가운데 21번째 100만 관객 영화다.
 
