@@ -8,16 +8,18 @@ kind: 해설
 title: 이준혁 SBS '각성' 1차 티저 공개…내년 1월 15일 첫 방송
 source_name: ''
 source_url: ''
-summary: SBS 새 금토드라마 '각성'이 1차 티저를 공개했다. 이준혁이 데뷔 후 처음으로 구마 사제를 맡는다. 첫 방송은 2027년 1월 15일 오후 9시 50분이다.
+summary: SBS 새 금토드라마 '각성'이 1차 티저를 공개했다. 이준혁이 데뷔 후 처음으로 구마 사제를 맡는다. 첫 방송은 2027년 1월
+  15일 오후 9시 50분이다.
 sources:
 - https://www.youtube.com/watch?v=tfzCibhB5Zo
 - https://www.etoday.co.kr/news/view/2660891
 - http://www.specialtimes.co.kr/news/articleView.html?idxno=500081
 - https://ent.sbs.co.kr/news/article.do?article_id=E10010325945
 - https://www.bntnews.co.kr/article/view/bnt202612180156
-status: approved
+status: published
+published_id: c-ed0f24145e3605c4affea9cc53fae2dd58c48d73
+published_on: '2026-12-20'
 ---
-
 SBS 새 금토드라마 '각성'의 1차 티저가 공개됐다.
 SBS 드라마 공식 유튜브 채널에 올라온 영상의 조회수는 213,457회를 기록했다.
 

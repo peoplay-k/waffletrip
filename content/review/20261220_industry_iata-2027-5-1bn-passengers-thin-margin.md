@@ -7,14 +7,16 @@ kind: 해설
 title: IATA, 내년 항공 승객 51억 명 전망…고유가에 이익은 줄어
 source_name: ''
 source_url: ''
-summary: 국제항공운송협회(IATA)는 내년 항공 승객을 약 51억 명으로 내다봤다. 승객 1명당 남는 이익은 2.7달러 수준으로 전망된다. 중동 영공 우회로 올해 3~10월 7330만㎞를 더 날았다.
+summary: 국제항공운송협회(IATA)는 내년 항공 승객을 약 51억 명으로 내다봤다. 승객 1명당 남는 이익은 2.7달러 수준으로 전망된다.
+  중동 영공 우회로 올해 3~10월 7330만㎞를 더 날았다.
 sources:
 - https://japantoday.com/category/business/airline-profits-set-to-plunge-despite-traffic-recovery-iata
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500897
 - https://marketin.edaily.co.kr/News/ReadE?newsId=03660486645676880
-status: approved
+status: published
+published_id: c-a7799241be61b1365f64c3e3fa9cfc7a9de2cbf8
+published_on: '2026-12-20'
 ---
-
 내년 세계 항공업계는 승객이 늘어도 수익성은 나빠질 전망이다.
 국제항공운송협회(IATA)는 2027년 항공 승객이 약 51억 명으로 늘 것으로 내다봤다.
 하지만 높은 연료비가 이어지면서 이익은 크게 줄 것으로 봤다.

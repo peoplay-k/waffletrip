@@ -7,15 +7,17 @@ kind: 해설
 title: 여행업 종사자 2,301명 직무교육 수료, MICE 인력양성은 4,000명 넘어
 source_name: ''
 source_url: ''
-summary: 여행업 종사자 2,301명이 올해 직무역량 강화 교육을 마쳤다. AI 업무 자동화와 상품 기획 과정에 수요가 몰렸다. 한국MICE협회 인력양성 사업 참가자는 4,000명을 넘었다.
+summary: 여행업 종사자 2,301명이 올해 직무역량 강화 교육을 마쳤다. AI 업무 자동화와 상품 기획 과정에 수요가 몰렸다. 한국MICE협회
+  인력양성 사업 참가자는 4,000명을 넘었다.
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500884
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72966
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73007
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500949
-status: approved
+status: published
+published_id: c-9ee272ed07fc3d3e0703b847bdf75b0c55dcef19
+published_on: '2026-12-20'
 ---
-
 여행·MICE 업계의 올해 교육 실적이 나왔다.
 여행업 종사자 2,301명이 직무역량 강화 교육을 마쳤다.
 한국MICE협회 인력양성 사업에는 4,000명 넘게 참여했다.

@@ -7,7 +7,8 @@ kind: 해설
 title: 관광특구, '지역거점'·'글로벌' 두 갈래로…해운대·월미 등 지자체 채비
 source_name: ''
 source_url: ''
-summary: 관광특구를 '지역거점'과 '글로벌' 두 종류로 나누는 개편이 추진된다. 해운대구는 전국 1호 '글로벌 관광특구'로 체류 여건을 손본다. 인천 월미관광특구는 2027~2031년 종합계획을 세운다.
+summary: 관광특구를 '지역거점'과 '글로벌' 두 종류로 나누는 개편이 추진된다. 해운대구는 전국 1호 '글로벌 관광특구'로 체류 여건을 손본다.
+  인천 월미관광특구는 2027~2031년 종합계획을 세운다.
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500900
 - https://www.kmib.co.kr/article/20261217501541
@@ -16,9 +17,10 @@ sources:
 - https://www.newspim.com/news/view/20261218001040
 - https://traveli.net/traveli/article-1797603011707-8cd655f7
 - https://www.ggilbo.com/news/articleView.html?idxno=1199113
-status: approved
+status: published
+published_id: c-87171524ba68fa794c7be8c500bc9a73c10c5c9b
+published_on: '2026-12-20'
 ---
-
 관광특구 제도가 두 갈래로 바뀐다.
 '지역거점 관광특구'와 '글로벌 관광특구'로 나누는 방안이 추진된다.
 지자체들은 벌써 체류형 관광 계획을 내놓고 있다.
