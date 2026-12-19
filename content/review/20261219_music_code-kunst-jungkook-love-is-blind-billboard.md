@@ -8,16 +8,18 @@ kind: 해설
 title: 코드 쿤스트·정국 'Love is Blind', 빌보드 디지털 송 세일즈 1위
 source_name: ''
 source_url: ''
-summary: 코드 쿤스트 정규 6집 타이틀곡 'Love is Blind'가 빌보드 디지털 송 세일즈 1위에 올랐다. 방탄소년단 정국이 피처링했다. '버블링 언더 핫 100'에선 3위다.
+summary: 코드 쿤스트 정규 6집 타이틀곡 'Love is Blind'가 빌보드 디지털 송 세일즈 1위에 올랐다. 방탄소년단 정국이 피처링했다.
+  '버블링 언더 핫 100'에선 3위다.
 sources:
 - https://www.starnewskorea.com/music/2026/12/16/2026121611374690326
 - https://www.starnewskorea.com/music/2026/12/16/2026121607200090306
 - https://www.yonhapnewstv.co.kr/news/AKR20261216220230DNL
 - https://www.viva100.com/article/20261217500357
 - https://www.cineplay.co.kr/ko-kr/articles/31354
-status: approved
+status: published
+published_id: c-794cd732235bf17f45a25dc91f8985ce1cd29381
+published_on: '2026-12-19'
 ---
-
 프로듀서 코드 쿤스트의 신곡이 미국 빌보드 차트 정상에 올랐다.
 방탄소년단 정국이 피처링한 'Love is Blind'(러브 이즈 블라인드)다.
 

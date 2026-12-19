@@ -8,12 +8,14 @@ kind: 보도자료
 title: EBS '극한직업' 중국 황산을 지키는 사람들과 진화 훠투이 장인들
 source_name: ''
 source_url: ''
-summary: EBS1 '극한직업'이 19일 밤 9시 5분 중국 편을 방송한다. 연간 500만 명 넘게 찾는 황산의 숨은 일꾼들을 만난다. 저장성 진화시에서 전통 햄 훠투이를 만드는 장인들도 찾아간다.
+summary: EBS1 '극한직업'이 19일 밤 9시 5분 중국 편을 방송한다. 연간 500만 명 넘게 찾는 황산의 숨은 일꾼들을 만난다. 저장성
+  진화시에서 전통 햄 훠투이를 만드는 장인들도 찾아간다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005734799
-status: approved
+status: published
+published_id: c-26217db541ac65100be05f8accc0614bbf5d2d81
+published_on: '2026-12-19'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 극한직업 | 편 · 중국 황산을 지키는 사람들과 훠투이 장인들
 > 방송 · 2026년 12월 19일(토) 밤 9시 5분

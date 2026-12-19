@@ -113,11 +113,6 @@
   - 제주의소리: 제주와 중국 경제 중심지 광저우를 잇는 직항 하늘길이 다시 열린다. 18일 제주관광공사에 따르면 중국 남방항공이 어제(17일)부터 제주~광저우 노선 운항을 재개했다.
     https://www.jejusori.net/news/articleView.html?idxno=509450
 
-### 제주, 2027년 MICE 공동 유치 본격화
-- 매체 1곳 · 트래블데일리
-  - 트래블데일리: 제주가 관광 비수기 극복과 지역경제 활성화를 위해 고부가가치 MICE 유치를 추진한다. 제주관광공사는 지난 15일 제주웰컴센터에서 제주국제컨벤션센터와 제주 MICE 산업 경쟁력 강화 및 대형 국제행사 유치 확대를 위한 업무 협업 회의를 개최했다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=73067
-
 ### [여행단신] 에어프레미아·비짓제주·오카다 마닐라
 - 매체 1곳 · 트래블데일리
   - 트래블데일리: ◆에어프레미아, 이웃에 연탄 1500장 전달에어프레미아 객실승무원 봉사동아리 ‘엔젤프레미아’가 겨울철 난방 취약계층을 위한 연탄 나눔 봉사활동을 진행했다. 엔젤프레미아 회원 30여 명은 지난 15일 경기도 광명시 옥길동에서 연탄 배달 봉사활동을 펼쳤다.
@@ -132,6 +127,11 @@
 - 매체 1곳 · 아시아경제
   - 아시아경제: 제주지역 골프장 내장객이 전국 평균의 세 배 속도로 줄며 숙박·외식업계까지 연쇄 침체 우려가 커지는 가운데, .
     https://www.asiae.co.kr/article/2026121813320566819
+
+### 크루즈 기항지 제주서 만난 김만덕과 칠머리당
+- 매체 1곳 · 오마이뉴스
+  - 오마이뉴스: 일본 크루즈 여행을 하게 된 사연크루즈 여행은 노년의 로망으로 불린다. 그것은 가장 편안하고 여유 있게 여행을 즐길 수 있기 때문이다.
+    https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295351
 
 ## 일본
 
@@ -161,10 +161,10 @@
   - 트래비: 새해 해외여행을 계획하고 있는 이들에게 반가운 소식이 찾아왔다. 한때 저비용항공사(LCC)의 일본 왕복 항공권 가격에 육박했던 유류할증료가 모처럼 크게 떨어진다.
     https://www.travie.com/news/articleView.html?idxno=56339
 
-### 美에선 PB 상품 팔고 日엔 대관람차… 휴게소, 관광 코스 됐다
-- 매체 1곳 · 동아일보
-  - 동아일보: 해외에서도 고속도로 휴게소를 잠시 들르는 경유지를 넘어 사람들이 찾아오는 이색 공간으로 조성하고 있다. 기존에는 주유를 하거나 간편식을 사는 장소에 그쳤다면 최근에는 특색 있는 자체브랜드(PB) 상품을 판매하거나 조형물과 놀이시설을 설치해 휴게소를 관광 코스 중 하나…
-    https://www.donga.com/news/Economy/article/all/20261218/135227875/2
+### [길따라] 잘 가세요 'OZ의 법사' …나리타 공항 관제사의 아시아나항공 고별사
+- 매체 1곳 · 연합뉴스
+  - 연합뉴스: (서울=연합뉴스) 성연재 기자 = "그동안 신세 많이 졌습니다. "
+    https://www.yna.co.kr/view/AKR20261218074600805
 
 ## 태국
 
@@ -355,12 +355,12 @@
   - 세계일보: 정부가 내년 가덕도신공항 본공사 착공을 앞두고 관계기관 간 협력체계 개편에 나선다. 기존 5개 분과를 3개로 재편하고 협력과제를 31개에서 11개로 줄여 핵심 사업의 실행력을 높이는 방안을 추진한다.
     https://www.segye.com/newsView/20261218506358
 
-## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 33건)
+## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 32건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
 
-- [2026-12-18·여행업계] 두바이, 웰니스·미식으로 한국인 재방문 유도
+- ✅ [2026-12-18·여행업계] 두바이, 웰니스·미식으로 한국인 재방문 유도
   두바이관광청이 내년 한국인 재방문객 유치에 주력한다. 웰니스와 미식을 앞세워 한국인 여행객의 두바이 체류 기간도 늘릴 계획이다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500958
 - [2026-12-18·국내] 여행사부터 명동 상인까지, 서울관광 숨은 공신들
@@ -593,10 +593,22 @@
   - 데일리굿뉴스: [데일리굿뉴스]박애리 기자= 예수 그리스도의 탄생을 둘러싼 긴박한 역사적 사건을 그린 영화 '제로 A.D.: 그리스도의 탄생'이 개봉 첫 주말 북미 박스오피스 1위를 차지했다. 미국 크리스천포스트(CP)에 따르면 지난 11일(현지시간) 개봉한 이 영화는 첫 주말 약 1,400만 달러(약
     https://www.goodnews1.com/news/articleView.html?idxno=467654
 
+### 🔥 화제(매체 5곳) [startrip] 아이브, 美 컴플렉스 선정 '올해 최고의 K팝 앨범' 20선 영예
+- 매체 1곳 · 스타뉴스  ← 여러 곳이 썼다
+  - 스타뉴스: 그룹 아이브(IVE, 안유진·가을·레이·장원영·리즈·이서)의 정규 2집 'REVIVE+'(리바이브 플러스)가 해외 유수 매체의 연말 결산에 연이어 이름을 올리며 글로벌 저력을 과시했다.
+    https://www.starnewskorea.com/music/2026/12/18/2026121813272369388
+  - 스타뉴스: 그룹 방탄소년단(BTS, RM, 진, 슈가, 제이홉, 지민, 뷔, 정국)의 정규 5집 '아리랑'이 영국 유명 음악 매체 NME가 선정한 '2026년 최고의 앨범'에 선정됐다.
+    https://www.starnewskorea.com/music/2026/12/19/2026121907314946707
+
 ### 🔥 화제(매체 5곳) [drama] 쿠팡플레이, ‘가족계획’ 시즌2 공개…관전 포인트 TOP3
 - 매체 1곳 · 한스경제
   - 한스경제: | 서울=한스경제 김종효 기자 | 쿠팡플레이가 시리즈 ‘가족계획’ 시즌2를 18일 오후 8시에 공개한다. 이 작품은 컨슈머 인사이트 12월 3주 차 론칭 예정 콘텐츠 영화·드라마 부문에서 인지도와 시청의향률 1위를 차지했다.
     http://www.hansbiz.co.kr/news/articleView.html?idxno=896151
+
+### 🔥 화제(매체 4곳) [movie] 신작 틈새 파고드는 옛 영화들…재개봉·거장 특별전 잇따라
+- 매체 1곳 · 연합뉴스
+  - 연합뉴스: (서울=연합뉴스) 정래원 기자 = 할리우드 블록버스터 '어벤져스: 둠스데이'와 '듄: 파트 3'가 나란히 개봉한 지난 16일 미국 독립영화 감독. ..
+    https://www.yna.co.kr/view/AKR20261218128700005
 
 ### 🔥 화제(매체 3곳) [drama] 배두나·조민수, 두 엄마의 강렬한 대결…'가족계획 시즌2' 18일 공개
 - 매체 3곳 · 씨네21 · 키즈맘 · 톱스타뉴스  ← 여러 곳이 썼다
@@ -619,11 +631,6 @@
   - 스페셜타임스: SBS 새 금토드라마 2027년 1월 15일 첫 방송입시지옥에 뻗은 구원의 손길! ‘강렬’첫 티저 포스터 전격 공개!
     http://www.specialtimes.co.kr/news/articleView.html?idxno=500081
 
-### 🔥 화제(매체 3곳) [startrip] 아이브, 美 컴플렉스 선정 '올해 최고의 K팝 앨범' 20선 영예
-- 매체 1곳 · 스타뉴스
-  - 스타뉴스: 그룹 아이브(IVE, 안유진·가을·레이·장원영·리즈·이서)의 정규 2집 'REVIVE+'(리바이브 플러스)가 해외 유수 매체의 연말 결산에 연이어 이름을 올리며 글로벌 저력을 과시했다.
-    https://www.starnewskorea.com/music/2026/12/18/2026121813272369388
-
 ### 🔥 화제(매체 3곳) [drama] 오윤아 주연 ‘금지된 여자’…재벌가 인물 공개
 - 매체 1곳 · 재경일보
 - 사진(자유 이용, 오윤아): `![오윤아 · 사진 TV10 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/2/25/Oh_Yoon-ah_in_April_2026.png)`
@@ -639,11 +646,6 @@
   - KBS 뉴스: 
     https://news.kbs.co.kr/news/view.do?ncd=8741635
 
-### 🔥 화제(매체 3곳) [drama] 이준혁의 구마 액션 '각성', 1차 티저 공개
-- 매체 1곳 · bnt뉴스
-  - bnt뉴스: 
-    https://www.bntnews.co.kr/article/view/bnt202612180156
-
 ---
 거리 120건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
@@ -655,64 +657,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## 첫 출근부터 심상치 않은 페이닥터의 등장 [스마일 클리닉] 2화 하이라이트
-- 채널 쿠팡플레이 Coupang Play · 조회수 1,378,157회 · 7일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 1,378,380회 · 7일 전
 - `@youtube yGPcxkmcAqU` · https://www.youtube.com/watch?v=yGPcxkmcAqU
 
 ## 물러설 수 없는 퀸들의 전쟁 👑 [스마일 클리닉] 3화 예고편
-- 채널 쿠팡플레이 Coupang Play · 조회수 812,325회 · 3일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 812,400회 · 3일 전
 - `@youtube -rSPxefz9IA` · https://www.youtube.com/watch?v=-rSPxefz9IA
 
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 773,706회 · 3일 전
+- 채널 JYP Entertainment · 조회수 774,438회 · 3일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
 
 ## 몽골군의 약점을 찾은 이성민, 대나무 숲에서 전면전을 펼치다 🔥 [신의 구슬] 5화 선공개
-- 채널 쿠팡플레이 Coupang Play · 조회수 759,764회 · 2일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 761,437회 · 2일 전
 - `@youtube kj8f5uh7qHI` · https://www.youtube.com/watch?v=kj8f5uh7qHI
 
 ## TNAGR 'Ballin'’｜On the Spot
-- 채널 1theK Originals - 원더케이 오리지널 · 조회수 402,727회 · 7일 전
+- 채널 1theK Originals - 원더케이 오리지널 · 조회수 402,778회 · 7일 전
 - `@youtube 0LFji_Bn0eE` · https://www.youtube.com/watch?v=0LFji_Bn0eE
 
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 375,699회 · 5일 전
+- 채널 KBS Drama · 조회수 376,253회 · 5일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
 
 ## 새로운 가족이 등장했다 [가족계획 시즌2]
-- 채널 쿠팡플레이 Coupang Play · 조회수 278,854회 · 1일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 279,788회 · 1일 전
 - `@youtube -8i2VApcMyI` · https://www.youtube.com/watch?v=-8i2VApcMyI
 
 ## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 272,836회 · 6일 전
+- 채널 KBS Drama · 조회수 272,963회 · 6일 전
 - `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
 
 ## 모두가 아는데 혼자만 모르는 규카츠ㅋㅋ [스마일 클리닉] 3화 하이라이트
-- 채널 쿠팡플레이 Coupang Play · 조회수 266,633회 · 1일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 269,639회 · 1일 전
 - `@youtube 7gnUzSRM8JY` · https://www.youtube.com/watch?v=7gnUzSRM8JY
 
 ## [12월 22일 예고] ‘GOOD 파트너’ 장나라×김혜윤, 크리스마스 앞두고 틈 친구들에게 닥친 위기🔥
-- 채널 SBS Entertainment · 조회수 250,347회 · 3일 전
+- 채널 SBS Entertainment · 조회수 250,453회 · 3일 전
 - `@youtube bRUKWJVzlUs` · https://www.youtube.com/watch?v=bRUKWJVzlUs
 
 ## 전율을 일으킨 한국의 멋, 불꽃 튀는 대립 끝에 피어난 걸작 [저스트 메이크업] 시즌2 7화 하이라이트
-- 채널 쿠팡플레이 Coupang Play · 조회수 221,528회 · 5일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 221,529회 · 5일 전
 - `@youtube ErtRfcVDwDU` · https://www.youtube.com/watch?v=ErtRfcVDwDU
 
 ## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 201,229회 · 1일 전
+- 채널 KBS Drama · 조회수 202,249회 · 1일 전
 - `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
 
 ## 광인 가족이 된 거 환영해요 [가족계획 시즌2] 1-2화 예고편
-- 채널 쿠팡플레이 Coupang Play · 조회수 190,757회 · 4일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 190,895회 · 4일 전
 - `@youtube RdfkqThuaLE` · https://www.youtube.com/watch?v=RdfkqThuaLE
-
-## [#유퀴즈온더블럭] 연이은 흥행 실패에 배두나가 들은 이야기💦 연기를 향한 배두나의 묵묵한 진심💗
-- 채널 tvN D ENT · 조회수 183,901회 · 1일 전
-- `@youtube NlbyKWTPInU` · https://www.youtube.com/watch?v=NlbyKWTPInU
 
 ## [78화 예고] 당연히 받아야 할 벌을 받은 거야 [욕망의 덫] | KBS 방송
 - 채널 KBS Drama · 조회수 136,415회 · 7일 전
 - `@youtube 6cBpK5IUmlY` · https://www.youtube.com/watch?v=6cBpK5IUmlY
+
+## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
+- 채널 JTBC Drama · 조회수 130,824회 · 5일 전
+- `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
 
 
 
@@ -932,3 +934,5 @@ EBS <AI 드라마 - 부활수업> '이상‘ 편,
 역사 속 인물이 건네는 '부활수업'
 <AI 드라마 - 부활수업>은 차세대 제작 프로
 
+---
+수집 실패: MBC 목록: timed out

@@ -7,7 +7,8 @@ kind: 해설
 title: 1월 국제선 유류할증료 8단계 인하…대한항공 최대 39.7% 내려
 source_name: ''
 source_url: ''
-summary: 1월 발권 국제선 항공권의 유류할증료가 12월보다 8단계 내려간다. 대한항공은 평균 33%, 최대 39.7%를 낮춘다. 뉴욕 왕복 기준 75만 원에서 51만 원으로 줄어든다.
+summary: 1월 발권 국제선 항공권의 유류할증료가 12월보다 8단계 내려간다. 대한항공은 평균 33%, 최대 39.7%를 낮춘다. 뉴욕 왕복
+  기준 75만 원에서 51만 원으로 줄어든다.
 sources:
 - https://www.newsis.com/view/NISX20261216_0003911460
 - https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650264.html
@@ -17,9 +18,10 @@ sources:
 - https://www.travie.com/news/articleView.html?idxno=56339
 - https://www.ftimes.kr/news/articleView.html?idxno=41736
 - https://www.famtimes.co.kr/news/articleView.html?idxno=707044
-status: approved
+status: published
+published_id: c-9eca21537f65387fd75295cf7c65245d62fda584
+published_on: '2026-12-19'
 ---
-
 내년 1월에 발권하는 국제선 항공권의 유류할증료가 크게 내려간다.
 국제유가가 떨어지면서 12월보다 8단계 낮아진다.
 

@@ -7,7 +7,8 @@ kind: 해설
 title: 두바이관광청, 웰니스·미식 앞세워 내년 한국인 재방문 유치
 source_name: ''
 source_url: ''
-summary: 두바이관광청이 17일 서울에서 '2026 두바이관광청 미디어 데이'를 열었다. 올해 1~10월 두바이 방문객은 968만 명이다. 내년엔 웰니스와 미식으로 한국인 재방문과 장기 체류를 늘린다.
+summary: 두바이관광청이 17일 서울에서 '2026 두바이관광청 미디어 데이'를 열었다. 올해 1~10월 두바이 방문객은 968만 명이다. 내년엔
+  웰니스와 미식으로 한국인 재방문과 장기 체류를 늘린다.
 sources:
 - https://www.yna.co.kr/view/AKR20261217146100805
 - https://www.tournews21.com/news/articleView.html?idxno=150688
@@ -15,9 +16,10 @@ sources:
 - http://www.ttlnews.com/news/articleView.html?idxno=3173575
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500958
 - https://www.edaily.co.kr/News/Read?newsId=03916326645679832&mediaCodeNo=257
-status: approved
+status: published
+published_id: c-fb593bc2c53a377ac1611aa265c0fe316b6a0588
+published_on: '2026-12-19'
 ---
-
 두바이관광청이 내년 한국 시장에서 재방문객 유치에 힘을 싣는다.
 웰니스와 미식을 앞세워 한국인 여행객의 체류 기간도 늘릴 계획이다.
 
