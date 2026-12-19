@@ -7,7 +7,8 @@ kind: 해설
 title: 홋카이도 동쪽 해상 강진에 '후발 지진 주의' 발표…간토엔 폭설 예보
 source_name: ''
 source_url: ''
-summary: 홋카이도 동쪽 해상에서 18일 밤 강진이 났다. 일본 기상청은 쓰나미 위험은 없다고 밝혔다. 다만 후발 대형 지진 주의와 간토 폭설 예보가 함께 나왔다.
+summary: 홋카이도 동쪽 해상에서 18일 밤 강진이 났다. 일본 기상청은 쓰나미 위험은 없다고 밝혔다. 다만 후발 대형 지진 주의와 간토 폭설
+  예보가 함께 나왔다.
 sources:
 - https://www.joongang.co.kr/article/25488909
 - https://japantoday.com/category/national/a-quake-recording-magnitude-7.2-shakes-eastern-hokkaido-but-there-is-no-danger-of-a-tsunami-japan%E2%80%99s-weather-agency
@@ -16,9 +17,10 @@ sources:
 - https://www.mk.co.kr/news/society/12238312
 - https://english.kyodonews.net/articles/-/95021
 - https://english.kyodonews.net/articles/-/95076
-status: approved
+status: published
+published_id: c-29daecd4ed87d3b7d7421a8a001079b1faf0c882
+published_on: '2026-12-20'
 ---
-
 연말 일본 여행에 지진과 눈이라는 두 변수가 겹쳤다.
 홋카이도 앞바다에서 강진이 났다.
 도쿄가 있는 간토 지방에는 폭설 예보가 나왔다.

@@ -7,7 +7,8 @@ kind: 해설
 title: 부산 영도 중리산 옛 예비군훈련장, 51만㎡ 체류형 관광단지로 개발 확정
 source_name: ''
 source_url: ''
-summary: 부산 영도 중리산 옛 예비군훈련장이 관광단지로 바뀐다. 정부가 약 '51만㎡' 부지 개발을 최종 승인했다. 부산도시공사가 국유지 위탁개발을 맡는 첫 사례다.
+summary: 부산 영도 중리산 옛 예비군훈련장이 관광단지로 바뀐다. 정부가 약 '51만㎡' 부지 개발을 최종 승인했다. 부산도시공사가 국유지 위탁개발을
+  맡는 첫 사례다.
 sources:
 - https://www.newspim.com/news/view/20261216000079
 - https://www.asiae.co.kr/article/2026121610563300982
@@ -15,9 +16,10 @@ sources:
 - https://www.hankyung.com/article/2026121644891
 - https://www.fnnews.com/news/202612161839267150
 - https://www.bplusnews.com/news/articleView.html?idxno=14250
-status: approved
+status: published
+published_id: c-7d21931486a8e2857506aca450fa6904ac862a36
+published_on: '2026-12-20'
 ---
-
 부산 영도에 머무는 관광지가 생긴다.
 중리산 옛 예비군훈련장이 대규모 관광단지로 개발된다.
 

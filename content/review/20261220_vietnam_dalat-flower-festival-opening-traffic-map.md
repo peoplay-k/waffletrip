@@ -7,7 +7,8 @@ kind: 해설
 title: 달랏 꽃 축제 20일 개막…람비엔 광장 일대 차량 통제·디지털 지도 시범 운영
 source_name: ''
 source_url: ''
-summary: 제11회 '달랏 꽃 축제'가 20일 람비엔 광장에서 막을 올린다. 개막일 오후부터 광장 주변은 차량 통행이 막힌다. 람동성은 '디지털 관광 지도'를 시범 운영한다.
+summary: 제11회 '달랏 꽃 축제'가 20일 람비엔 광장에서 막을 올린다. 개막일 오후부터 광장 주변은 차량 통행이 막힌다. 람동성은 '디지털
+  관광 지도'를 시범 운영한다.
 sources:
 - https://www.vietnam.vn/ko/lam-dong-tong-duyet-chuong-trinh-khai-mac-festival-hoa-da-lat-lan-thu-xi
 - https://www.vietnam.vn/ko/nguoi-dan-du-khach-du-le-khai-mac-festival-hoa-da-lat-lan-thu-xi-nen-den-quang-truong-lam-vien-truoc-19-gio
@@ -18,9 +19,10 @@ sources:
 - https://www.vietnam.vn/ko/sac-hoa-quoc-te-hoi-tu-giua-di-san-da-lat
 - https://www.vietnam.vn/ko/khai-mac-giai-golf-chao-mung-festival-hoa-da-lat
 - https://www.vietnam.vn/ko/cong-an-phuong-lam-vien-da-lat-tang-cuong-kiem-tra-hoat-dong-cu-tru-cua-nguoi-nuoc-ngoai-tren-dia-ban
-status: approved
+status: published
+published_id: c-8909774c3dbca510491b96fc8fdfeafbcdd1a74f
+published_on: '2026-12-20'
 ---
-
 베트남 고원 도시 달랏의 꽃 축제가 20일 문을 연다.
 올해로 11회째다.
 개막을 앞두고 교통 통제와 안내가 촘촘해졌다.

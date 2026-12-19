@@ -7,14 +7,16 @@ kind: 해설
 title: 미 본토 4개 도시서 하와이 직항 추가…아메리칸항공, 20년 만에 시카고~마우이 복귀
 source_name: ''
 source_url: ''
-summary: 미국 본토 4개 도시에서 하와이행 직항이 새로 뜨거나 돌아온다. 알래스카항공은 보이시~호놀룰루 직항을 열었다. 아메리칸항공은 시카고~마우이 노선을 '20년' 만에 되살렸다.
+summary: 미국 본토 4개 도시에서 하와이행 직항이 새로 뜨거나 돌아온다. 알래스카항공은 보이시~호놀룰루 직항을 열었다. 아메리칸항공은 시카고~마우이
+  노선을 '20년' 만에 되살렸다.
 sources:
 - https://www.dukagjini.com/en/2026/12/4-cities-gain-nonstop-flights-hawaii-americas-passport-tropical-escape-53a740/
 - https://www.idahopress.com/news/local/first-direct-honolulu-flight-links-idaho-and-hawaii/article_94b38eb3-65bf-4d86-be04-d6a93e8f6a68.html
 - https://www.thetravel.com/american-airlines-brings-back-flights-to-beloved-us-island-after-20-year-suspension-via-chicago-ohare/
-status: approved
+status: published
+published_id: c-8ca4d20e2420770a2f27c21346643b9746f83353
+published_on: '2026-12-20'
 ---
-
 연말을 앞두고 하와이로 가는 미국 본토 직항이 늘었다.
 알래스카항공·아메리칸항공·델타항공 세 곳이 나섰다.
 
