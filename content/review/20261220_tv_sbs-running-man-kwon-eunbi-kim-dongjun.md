@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'런닝맨' 권은비·김동준 출격, 크리스마스 '메리 앤드 무리' 레이스"
+title: '''런닝맨'' 권은비·김동준 출격, 크리스마스 ''메리 앤드 무리'' 레이스'
 source_name: ''
 source_url: ''
-summary: SBS '런닝맨'이 20일 권은비와 김동준을 게스트로 맞는다. 양세찬 생일과 김종국 신곡 발매가 겹친다. 크리스마스 선물을 두고 벌이는 레이스가 펼쳐진다.
+summary: SBS '런닝맨'이 20일 권은비와 김동준을 게스트로 맞는다. 양세찬 생일과 김종국 신곡 발매가 겹친다. 크리스마스 선물을 두고 벌이는
+  레이스가 펼쳐진다.
 sources:
-  - https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9547
-status: approved
+- https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9547
+status: published
+published_id: c-f72a00221fa3099102fc2a13c4ec4998d5ef2165
+published_on: '2026-12-20'
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 런닝맨

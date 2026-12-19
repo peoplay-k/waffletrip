@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS 'AI 드라마 부활수업' 이상 편, 20일 밤 11시 방송"
+title: EBS 'AI 드라마 부활수업' 이상 편, 20일 밤 11시 방송
 source_name: ''
 source_url: ''
-summary: EBS1이 20일 밤 11시 'AI 드라마 - 부활수업' 이상 편을 내보낸다. 1936년 9월 경성의 셋방에서 시인 이상이 카메라를 켜는 설정이다. 대사는 작품과 전기를 바탕으로 재구성했다.
+summary: EBS1이 20일 밤 11시 'AI 드라마 - 부활수업' 이상 편을 내보낸다. 1936년 9월 경성의 셋방에서 시인 이상이 카메라를
+  켜는 설정이다. 대사는 작품과 전기를 바탕으로 재구성했다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005734787
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005734787
+status: published
+published_id: c-849de962ae174518cd2ae74a454bf3ef6618a989
+published_on: '2026-12-20'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · AI 드라마 - 부활수업 | 편 · 이상

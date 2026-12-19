@@ -4,14 +4,16 @@ channel: travel
 region: japan
 section: data
 kind: 해설
-title: "스카이스캐너, 2026 한국인 인기 검색 여행지 1위 후쿠오카"
+title: 스카이스캐너, 2026 한국인 인기 검색 여행지 1위 후쿠오카
 source_name: ''
 source_url: ''
 summary: 스카이스캐너가 2026년 한국인 인기 검색 여행지 순위를 공개했다. 1위는 일본 후쿠오카다. 검색량 증가율은 중국 옌타이가 가장 높았다.
 sources:
-  - http://www.ttlnews.com/news/articleView.html?idxno=3173263
-  - https://www.news1.kr/industry/hotel-tourism/6391149
-status: approved
+- http://www.ttlnews.com/news/articleView.html?idxno=3173263
+- https://www.news1.kr/industry/hotel-tourism/6391149
+status: published
+published_id: c-3f485ee835d7286ce9248576b079b6f6e5219346
+published_on: '2026-12-20'
 ---
 올해 한국인 여행객이 가장 많이 찾아본 여행지는 일본 후쿠오카였다. 검색량이 가장 가파르게 늘어난 곳은 중국 옌타이였다.
 

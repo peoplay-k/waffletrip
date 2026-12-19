@@ -4,15 +4,18 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "이노션·트립닷컴, 걸그룹 키키와 겨울 캠페인 '사운드 오브 트립' 공개"
+title: 이노션·트립닷컴, 걸그룹 키키와 겨울 캠페인 '사운드 오브 트립' 공개
 source_name: ''
 source_url: ''
-summary: 이노션이 트립닷컴과 함께 걸그룹 키키가 나오는 겨울 캠페인을 18일 공개했다. 음악과 여행을 잇는 '사운드 오브 트립' 시리즈의 두 번째 편이다. 앞서 큐더블유이알편이 나왔다.
+summary: 이노션이 트립닷컴과 함께 걸그룹 키키가 나오는 겨울 캠페인을 18일 공개했다. 음악과 여행을 잇는 '사운드 오브 트립' 시리즈의 두
+  번째 편이다. 앞서 큐더블유이알편이 나왔다.
 sources:
-  - https://www.newspim.com/news/view/20261218000193
-  - https://biz.heraldcorp.com/article/10973423
-  - https://www.fnnews.com/news/202612180930012678
-status: approved
+- https://www.newspim.com/news/view/20261218000193
+- https://biz.heraldcorp.com/article/10973423
+- https://www.fnnews.com/news/202612180930012678
+status: published
+published_id: c-b69f0df272f75c6cde5766faf98eaad6f0d2a535
+published_on: '2026-12-20'
 ---
 광고회사 이노션이 글로벌 온라인 여행 플랫폼 트립닷컴과 손잡고 걸그룹 키키가 함께한 겨울 캠페인을 선보였다. '사운드 오브 트립 키키편'이다.
 
