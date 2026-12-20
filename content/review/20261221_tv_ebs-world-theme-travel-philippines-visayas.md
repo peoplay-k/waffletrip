@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '세계테마기행' 필리핀 비사야 4부작, 21일 시작"
+title: EBS '세계테마기행' 필리핀 비사야 4부작, 21일 시작
 source_name: ''
 source_url: ''
-summary: EBS1 '세계테마기행'이 21일부터 24일까지 월~목 저녁 8시 40분 '섬마다 다른 얼굴, 필리핀 비사야'를 방송한다. 여행 작가 배장환이 시키호르, 아포섬, 일로일로 등을 걷는다. 1부는 시키호르와 파나이섬 티비아오가 무대다.
+summary: EBS1 '세계테마기행'이 21일부터 24일까지 월~목 저녁 8시 40분 '섬마다 다른 얼굴, 필리핀 비사야'를 방송한다. 여행 작가
+  배장환이 시키호르, 아포섬, 일로일로 등을 걷는다. 1부는 시키호르와 파나이섬 티비아오가 무대다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005738135
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005738135
+status: published
+published_id: c-5e7751cb8d155df72c17e59335424850d2e30bde
+published_on: '2026-12-21'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 기획 · 섬마다 다른 얼굴, 필리핀 비사야

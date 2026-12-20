@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '한국기행' 요즘, 강원도…자작나무 숲에서 정동진 해녀까지 5부작"
+title: EBS '한국기행' 요즘, 강원도…자작나무 숲에서 정동진 해녀까지 5부작
 source_name: ''
 source_url: ''
-summary: EBS1 '한국기행'이 21일부터 25일까지 평일 밤 9시 35분 '요즘, 강원도' 5부작을 방송한다. 첫 회는 인제 자작나무 숲을 찾아간다. 정동진 해녀, 속초 청초항 생선, 강원도 정착민 이야기가 이어진다.
+summary: EBS1 '한국기행'이 21일부터 25일까지 평일 밤 9시 35분 '요즘, 강원도' 5부작을 방송한다. 첫 회는 인제 자작나무 숲을
+  찾아간다. 정동진 해녀, 속초 청초항 생선, 강원도 정착민 이야기가 이어진다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005738136
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005738136
+status: published
+published_id: c-824ccde1273dbc59acda901ce74f8d3ae3a38214
+published_on: '2026-12-21'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 기획 · 요즘, 강원도 5부작
