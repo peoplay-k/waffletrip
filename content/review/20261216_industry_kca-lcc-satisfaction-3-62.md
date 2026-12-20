@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-44d4776d6cc9e3be0832216e08fde3bd298a4663
 published_on: '2026-12-16'
+photo: /img/ai/20261216_industry_kca-lcc-satisfaction-3-62.webp
 ---
 저비용항공사(LCC) 이용객은 싼 항공권과 간편한 예약에 점수를 줬다.
 반면 운항 지연에는 가장 큰 불만을 드러냈다.

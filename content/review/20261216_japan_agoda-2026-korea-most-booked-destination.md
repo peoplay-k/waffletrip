@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1d3fcd5078321bb6d81f713803b48a3916d7225b
 published_on: '2026-12-16'
+photo: /img/ai/20261216_japan_agoda-2026-korea-most-booked-destination.webp
 ---
 숙박 예약 플랫폼 아고다가 발표한 2026년 결산에서 한국인 여행객이 가장 많이 예약한 해외여행지는 일본으로 집계됐다.
 

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-7f31f6caa6bb647a6f11d0ee5fe2e21a5ab77e2b
 published_on: '2026-12-11'
+photo: /img/ai/20261211_hawaii_honolulu-marathon-drone-restriction.webp
 ---
 미국 연방수사국(FBI) 호놀룰루 지부가 호놀룰루 마라톤이 열리는 13일 오아후섬 일대에서 드론 비행 제한을 단속한다고 밝혔다.
 

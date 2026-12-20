@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-acdb23bb198455b5617f80237a7a46d324c5d3b3
 published_on: '2026-12-09'
+photo: /img/ai/20261209_thailand_chud-thai-unesco-textile-routes.webp
 ---
 태국 전통 의상 '춧타이(Chud Thai)'가 유네스코 인류무형문화유산 대표목록에 올랐다.
 태국 관광 당국은 이를 관광 상품으로 잇는다.

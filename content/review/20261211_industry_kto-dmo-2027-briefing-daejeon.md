@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-a4a38894d6228372106fcc43b71734945fa17b8b
 published_on: '2026-12-11'
+photo: /img/ai/20261211_industry_kto-dmo-2027-briefing-daejeon.webp
 ---
 한국관광공사가 지역관광추진조직(DMO)의 한 해 성과를 공유한다.
 내년 사업에 참여할 조직도 새로 모집한다.

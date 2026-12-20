@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d3f12b0091a6c9edf9be27b7e7d4371d4bf9fe29
 published_on: '2026-12-19'
+photo: /img/ai/20261219_tv_kbs-immortal-songs-sumi-jo-40th.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 불후의 명곡

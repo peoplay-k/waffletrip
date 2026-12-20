@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b45625aea41fe47d01599a17201fdb2320da8d8d
 published_on: '2026-12-11'
+photo: /img/ai/20261211_startrip_btob-peniel-guam-vlog.webp
 ---
 그룹 비투비의 프니엘이 괌 여행기를 공개한다.
 무대는 개인 유튜브 채널이다.

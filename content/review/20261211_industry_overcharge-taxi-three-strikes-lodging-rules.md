@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-19b8f35ff3853ebca206dfa6afb98619586db20f
 published_on: '2026-12-11'
+photo: /img/ai/20261211_industry_overcharge-taxi-three-strikes-lodging-rules.webp
 ---
 외국인 관광객을 노린 바가지요금을 막으려는 움직임이 택시와 숙박에서 동시에 나오고 있다. 택시는 면허 취소, 숙박은 요금 공개가 핵심이다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-abc3c9faa85abbcff2b4b830ec2fa7bb2edf7671
 published_on: '2026-12-15'
+photo: /img/ai/20261215_tv_ebs-great-minds-rogoff-dollar-hegemony.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 위대한 수업, 그레이트 마인즈 | 구성 · 5강

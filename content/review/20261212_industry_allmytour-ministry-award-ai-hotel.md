@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-b66b481e8e09d28b5b150145190c642813f6bd24
 published_on: '2026-12-12'
+photo: /img/ai/20261212_industry_allmytour-ministry-award-ai-hotel.webp
 ---
 숙박 유통 플랫폼 올마이투어가 과학기술정보통신부 장관 표창을 받았다.
 국내 중소 호텔의 해외 판로를 넓히고, 인공지능(AI)으로 숙박업계 인력난을 덜어 준 공로를 인정받았다.

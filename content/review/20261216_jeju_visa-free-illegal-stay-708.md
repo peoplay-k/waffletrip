@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-7d6fab4596c1d84a49fbc39ddcf9932bed887dea
 published_on: '2026-12-16'
+photo: /img/ai/20261216_jeju_visa-free-illegal-stay-708.webp
 ---
 제주 무사증(무비자) 입국 제도를 악용한 불법체류가 대거 적발됐다.
 법무부는 두 달 동안 집중단속을 벌였다.

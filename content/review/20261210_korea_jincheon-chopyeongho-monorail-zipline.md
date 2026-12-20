@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-8de2c21a808cef15b9c9ed9e0c5b8120fc2de22d
 published_on: '2026-12-10'
+photo: /img/ai/20261210_korea_jincheon-chopyeongho-monorail-zipline.webp
 ---
 충북 진천 초평호가 스쳐 가는 곳에서 머무는 곳으로 바뀐다. 모노레일과 짚라인, 전망타워를 갖춘 대규모 체험시설이 들어선다.
 

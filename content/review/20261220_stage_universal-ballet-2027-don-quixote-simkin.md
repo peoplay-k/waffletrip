@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-c520c36cedf4e27d9b2a0aee8e434c329ba84fbc
 published_on: '2026-12-20'
+photo: /img/ai/20261220_stage_universal-ballet-2027-don-quixote-simkin.webp
 ---
 유니버설발레단이 2027년 시즌 라인업을 내놨다. 첫 정기공연은 '돈키호테'다.
 

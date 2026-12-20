@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-af93cfe622e6250799a245e06ab80fcbb4925b93
 published_on: '2026-12-12'
+photo: /img/ai/20261212_jeju_trinity-japan-consulate-award.webp
 ---
 트리니티항공 제주지점이 일본 정부 기관에서 상을 받았다.
 주제주일본국총영사관이 주는 총영사 표창이다.

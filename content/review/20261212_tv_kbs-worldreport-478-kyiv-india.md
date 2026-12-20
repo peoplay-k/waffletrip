@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-88fe1f8f4f6ae678f9df93686f3aa1c4bb309ebe
 published_on: '2026-12-12'
+photo: /img/ai/20261212_tv_kbs-worldreport-478-kyiv-india.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 특파원 보고 세계는 지금 | 회차 · 478회

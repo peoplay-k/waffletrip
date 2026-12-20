@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-3d2878777e499c77a0296371ed4d0877801adda4
 published_on: '2026-12-18'
+photo: /img/ai/20261218_korea_mudeungsan-mudolgil-ordinance.webp
 ---
 전남광주통합특별시가 17일 조례 하나를 공포했다.
 '무돌길 관리 및 운영 조례'다.

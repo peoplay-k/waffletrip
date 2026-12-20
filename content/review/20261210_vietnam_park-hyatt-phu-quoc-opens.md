@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-5299bf0349587c124eecd8168279c82f40e21c7c
 published_on: '2026-12-10'
+photo: /img/ai/20261210_vietnam_park-hyatt-phu-quoc-opens.webp
 ---
 '파크 하얏트 푸꾸옥'이 문을 열었다. 파크 하얏트 브랜드가 베트남에 낸 첫 리조트다. 개장식에는 딘 반 노이 성 당위원회 부서기가 참석했다.
 

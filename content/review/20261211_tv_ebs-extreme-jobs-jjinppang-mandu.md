@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b0f442fe02e3a99f3ef93e77c74af008ed8d7a1f
 published_on: '2026-12-11'
+photo: /img/ai/20261211_tv_ebs-extreme-jobs-jjinppang-mandu.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 극한직업

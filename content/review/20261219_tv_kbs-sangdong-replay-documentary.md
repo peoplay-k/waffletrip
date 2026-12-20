@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e8914219b0fd5e035d001e66ff538bc444a0f8fa
 published_on: '2026-12-19'
+photo: /img/ai/20261219_tv_kbs-sangdong-replay-documentary.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 상동, 리플레이(2부작)

@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-f4312b7d4e41131b4d2faedef51ec6eeef74cdec
 published_on: '2026-12-16'
+photo: /img/ai/20261216_korea_boryeong-dam-observation-tower-complete.webp
 ---
 충남 보령시가 보령호를 한눈에 내려다보는 '보령댐 전망타워'를 완공했다. 해변 중심이던 보령 관광에 사계절 즐길 수 있는 내륙 거점이 하나 더 생겼다.
 

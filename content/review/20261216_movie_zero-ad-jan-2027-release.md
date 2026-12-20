@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c61414840893c077d92cf403d8c83f8ac2d1677d
 published_on: '2026-12-16'
+photo: /img/ai/20261216_movie_zero-ad-jan-2027-release.webp
 ---
 예수의 탄생 이면을 그린 바이블 에픽 영화 '제로 A.D.: 새로운 시대'가 2027년 1월 20일 국내 관객을 만난다. 개봉일과 함께 1차 예고편이 공개됐다.
 

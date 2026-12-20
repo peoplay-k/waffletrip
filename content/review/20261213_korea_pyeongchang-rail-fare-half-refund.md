@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-3e603b495358f36b99e592ffd10f14e47273912a
 published_on: '2026-12-13'
+photo: /img/ai/20261213_korea_pyeongchang-rail-fare-half-refund.webp
 ---
 강원 평창군은 한국철도공사(코레일)와 함께 '평창군 지역사랑 철도여행' 상품을 본격 운영한다고 11일 밝혔다. KTX 등 열차를 타고 평창을 여행하면 운임의 50%를 돌려주는 상품이다.
 

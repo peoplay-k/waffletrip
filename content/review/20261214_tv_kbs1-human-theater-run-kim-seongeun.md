@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-f59d324759d192bd560dd76b4bac976a00527051
 published_on: '2026-12-14'
+photo: /img/ai/20261214_tv_kbs1-human-theater-run-kim-seongeun.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 편 · 달려라 김선근

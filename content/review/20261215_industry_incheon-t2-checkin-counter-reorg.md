@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-92bdaeb483f27a9e9214cfddd39bcdd930141055
 published_on: '2026-12-15'
+photo: /img/ai/20261215_industry_incheon-t2-checkin-counter-reorg.webp
 ---
 인천국제공항 제2여객터미널(T2)의 대한항공 체크인 카운터가 17일부터 바뀐다.
 대한항공과 아시아나항공이 한 회사로 출범하는 날에 맞춘 개편이다.

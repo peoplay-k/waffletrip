@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-6ad17cf537ecc3f328758b8329f157a6f84ce1f3
 published_on: '2026-12-10'
+photo: /img/ai/20261210_industry_malaysia-airlines-busan-kuala-lumpur.webp
 ---
 부산과 쿠알라룸푸르를 잇는 직항이 다시 열렸다.
 말레이시아 국적 항공사 말레이시아항공의 노선이다.

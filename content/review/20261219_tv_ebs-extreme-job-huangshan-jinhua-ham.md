@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-26217db541ac65100be05f8accc0614bbf5d2d81
 published_on: '2026-12-19'
+photo: /img/ai/20261219_tv_ebs-extreme-job-huangshan-jinhua-ham.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 극한직업 | 편 · 중국 황산을 지키는 사람들과 훠투이 장인들

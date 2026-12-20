@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-794cd732235bf17f45a25dc91f8985ce1cd29381
 published_on: '2026-12-19'
+photo: /img/ai/20261219_music_code-kunst-jungkook-love-is-blind-billboard.webp
 ---
 프로듀서 코드 쿤스트의 신곡이 미국 빌보드 차트 정상에 올랐다.
 방탄소년단 정국이 피처링한 'Love is Blind'(러브 이즈 블라인드)다.

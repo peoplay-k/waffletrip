@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-c02d2cd738ad3988fb5c042e0c1814da15b1b991
 published_on: '2026-12-11'
+photo: /img/ai/20261211_jeju_uam-consortium-sky-tourist-taxi-2029.webp
 ---
 제주도가 관광형 도심항공교통(UAM) 사업의 판을 다시 짠다. 민간과 함께할 연합체를 새로 꾸리고 시범운용 계획도 공고했다.
 

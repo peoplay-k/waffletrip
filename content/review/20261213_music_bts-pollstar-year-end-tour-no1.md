@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-111023c3bb568e5b7d85efce276a76c7d7814656
 published_on: '2026-12-13'
+photo: /img/ai/20261213_music_bts-pollstar-year-end-tour-no1.webp
 ---
 방탄소년단의 월드투어 '아리랑(ARIRANG)'이 또 하나의 연말 투어 차트 정상에 섰다. 미국 빌보드에 이어 공연·라이브 엔터테인먼트 분야 폴스타의 연말 투어 차트에서도 1위를 기록했다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-ca29d5ce2565dcc2b23e8f30400beaf8d6c60419
 published_on: '2026-12-09'
+photo: /img/ai/20261209_tv_ebs-hello-human-ep3-coexist.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 안녕, 휴먼 | 편 · 3부 '우리 공존할 수 있을까요?'

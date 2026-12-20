@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-8682a20611081552026820a76e290cd6c596c521
 published_on: '2026-12-14'
+photo: /img/ai/20261214_korea_hoengseong-twinkle-christmas-garden.webp
 ---
 '한우의 고장' 강원 횡성에 처음으로 겨울 축제가 열린다. 횡성문화관광재단은 18일부터 27일까지 열흘 동안 '2026 횡성 트윙클 크리스마스가든'을 연다고 13일 밝혔다.
 

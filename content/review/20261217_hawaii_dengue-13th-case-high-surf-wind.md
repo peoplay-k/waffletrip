@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-65a5b00f5a68cbe816bd7ed134db0eaf5e360c79
 published_on: '2026-12-17'
+photo: /img/ai/20261217_hawaii_dengue-13th-case-high-surf-wind.webp
 ---
 하와이 주 보건부가 오아후에서 뎅기열 환자를 또 확인했다.
 여행 중 감염된 사례로, 올해 하와이 13번째다.

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-dc46428be0e72a18bbf1787ddf8cda75afd48b60
 published_on: '2026-12-12'
+photo: /img/ai/20261212_industry_kata-2027-fund-6-5bn.webp
 ---
 한국여행업협회(KATA)가 2027년도 문화체육관광부 기금보조사업 예산 65억 원을 확보했다.
 올해보다 두 배 늘어난 규모다.

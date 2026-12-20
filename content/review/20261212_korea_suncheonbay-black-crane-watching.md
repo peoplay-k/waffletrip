@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-d323e3c6e7545f3c058649176f9d64042592d778
 published_on: '2026-12-12'
+photo: /img/ai/20261212_korea_suncheonbay-black-crane-watching.webp
 ---
 겨울 순천만에서 흑두루미를 가까이 볼 수 있는 탐조 프로그램이 열린다.
 순천시는 10일 모집 계획을 밝히며, 18일부터 20일까지 사흘간 '2026 순천만 흑두루미 탐조' 생태체험관광 프로그램을 운영한다고 알렸다.

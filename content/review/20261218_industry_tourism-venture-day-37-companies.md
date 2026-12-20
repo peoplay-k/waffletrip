@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-45612aa7c067ee1918f1b3a672b8172b5c56025f
 published_on: '2026-12-18'
+photo: /img/ai/20261218_industry_tourism-venture-day-37-companies.webp
 ---
 여행의 새 수요를 만든 벤처기업 37곳이 올해의 우수 관광벤처로 뽑혔다. 무장애 여행 서비스부터 AI 예약, K팝 팬덤 관광까지 분야가 넓다.
 

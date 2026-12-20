@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-ee55aefd5719e0bd64322bc0d881911f951137cb
 published_on: '2026-12-18'
+photo: /img/ai/20261218_vietnam_vna-hcmc-camau-resume-dec24.webp
 ---
 베트남항공그룹이 12월 24일부터 호치민과 베트남 최남단 까마우를 잇는 직항 노선을 다시 연다.
 연말 성수기에 맞춰 운항을 재개하며, 비행시간은 약 55분이다.

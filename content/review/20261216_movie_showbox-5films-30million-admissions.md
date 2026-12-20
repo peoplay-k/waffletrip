@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-cf6a5025ef57e68534f4305a1a2013b04b0a1f4a
 published_on: '2026-12-16'
+photo: /img/ai/20261216_movie_showbox-5films-30million-admissions.webp
 ---
 배급사 쇼박스가 올해 내놓은 한국영화 다섯 편으로 누적 관객 3000만 명을 넘어섰다.
 

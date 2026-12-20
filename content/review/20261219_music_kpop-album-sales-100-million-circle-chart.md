@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-af5ee61ad417e187ab549af77c6ce53aec7fc534
 published_on: '2026-12-19'
+photo: /img/ai/20261219_music_kpop-album-sales-100-million-circle-chart.webp
 ---
 K팝 음반 판매량이 3년 만에 다시 1억 장을 넘어섰다.
 한 해가 끝나기 전, 11월까지의 누적만으로 넘긴 기록이다.

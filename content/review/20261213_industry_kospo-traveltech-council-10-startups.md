@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-daa15def8c58b187db0a5bc5ab59a905e5234731
 published_on: '2026-12-13'
+photo: /img/ai/20261213_industry_kospo-traveltech-council-10-startups.webp
 ---
 외국인 관광객을 상대하는 여행 스타트업 10곳이 정책 창구를 따로 만들었다. 숙박과 여행 예약, 액티비티, 이동 서비스 기업들이 한데 모였다.
 

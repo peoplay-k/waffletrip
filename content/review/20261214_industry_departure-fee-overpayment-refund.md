@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-7985f19dda6a74be73737c44c408376b49eda722
 published_on: '2026-12-14'
+photo: /img/ai/20261214_industry_departure-fee-overpayment-refund.webp
 ---
 해외여행을 다녀온 여행객은 항공권 값에 들어 있던 출국납부금 일부를 돌려받을 수 있다.
 출국납부금이 내리고 국제질병퇴치기금이 없어지면서 생긴 과납분이다.

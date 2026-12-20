@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-f3e6160b58fbabe20978e9305809bf309ebd3a38
 published_on: '2026-12-11'
+photo: /img/ai/20261211_industry_modetour-china-no-shopping.webp
 ---
 모두투어가 중국 패키지여행의 쇼핑센터 의무 방문을 없앤다.
 중국 지역 전체 패키지 상품에 '노쇼핑' 정책을 전면 시행한다.

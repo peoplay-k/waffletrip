@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-12acf55feaa560bff2886dc756c5ed4ef3fcb17b
 published_on: '2026-12-16'
+photo: /img/ai/20261216_thailand_tat-film-tourism-creators.webp
 ---
 태국관광청(TAT)이 영화와 관광을 묶은 홍보에 나섰다.
 영화 및 창조 산업과 관광을 결합한 '영화 관광' 이니셔티브다.

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-245ecd0c79f8a8bc618b00114a82952d8c8aa0f7
 published_on: '2026-12-13'
+photo: /img/ai/20261213_stage_st-thomas-choir-gewandhaus-march13.webp
 ---
 독일 라이프치히의 성 토마스 합창단과 게반트하우스 오케스트라가 11년 만에 함께 한국을 찾는다. 두 단체는 내년 3월 13일 서울 예술의전당에서 바흐의 '마태수난곡'을 연주한다.
 

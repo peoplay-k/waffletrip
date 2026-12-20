@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-38485bdc9a7fd1a394c3dc5dbe772daf49af2665
 published_on: '2026-12-13'
+photo: /img/ai/20261213_industry_hanatour-ccm-8th-year.webp
 ---
 하나투어가 '2026 소비자중심경영(CCM)' 지정사업자로 선정됐다. 8회 연속 선정으로, 디지털 기술을 활용한 고객 경험 개선이 평가 배경에 놓였다.
 

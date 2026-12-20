@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a87531dbfdac030f37ab95863cfbcf99a353e48b
 published_on: '2026-12-14'
+photo: /img/ai/20261214_vietnam_lienkhuong-72-flights-dalat-flower-festival.webp
 ---
 베트남 달랏의 관문인 리엔쿠옹 공항이 12월 항공편을 늘린다. 전월보다 72편이 더 뜨며, 달랏 꽃 축제와 연말 관광 수요에 대비한 조치다.
 

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-454354e575d62b5aa8c9aac6f9ee3f9da9b7d4c7
 published_on: '2026-12-09'
+photo: /img/ai/20261209_music_newjeans-haerin-hyein-duo-comeback.webp
 ---
 뉴진스가 3년 만에 새 앨범으로 돌아온다. 다만 다섯 멤버가 함께 서는 무대는 아니다.
 

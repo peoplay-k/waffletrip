@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-92e25d7dc006ce2cc6a4a48249fad61d0f0ca48d
 published_on: '2026-12-09'
+photo: /img/ai/20261209_korea_national-heritage-spot-regeneration-three-cities.webp
 ---
 국가유산을 관광 명소로 키우는 정부 사업의 첫 대상지가 정해졌다. 경북 고령, 전북 군산, 경남 밀양이다.
 

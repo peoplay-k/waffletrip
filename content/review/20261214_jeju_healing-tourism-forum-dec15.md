@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-0a908880e280974d8601c811c941203e39e34de9
 published_on: '2026-12-14'
+photo: /img/ai/20261214_jeju_healing-tourism-forum-dec15.webp
 ---
 제주특별자치도와 서귀포시, 제주관광공사가 15일 '2026년 제주 치유관광 활성화 포럼'을 연다. 포럼은 오후 2시 WE호텔 제주 에메랄드홀에서 열린다.
 

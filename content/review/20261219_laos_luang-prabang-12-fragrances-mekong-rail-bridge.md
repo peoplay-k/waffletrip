@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-5fb99765afb52170a9a743a720f1a53c73590ea6
 published_on: '2026-12-19'
+photo: /img/ai/20261219_laos_luang-prabang-12-fragrances-mekong-rail-bridge.webp
 ---
 라오스가 관광 상품과 길을 함께 다듬고 있다.
 루앙프라방은 향으로 된 기념품을 만든다.

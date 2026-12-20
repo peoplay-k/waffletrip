@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-a36b581bab7ad8d65fe14412c9159ca97f5507f7
 published_on: '2026-12-15'
+photo: /img/ai/20261215_hawaii_maui-council-hotel-zoning-ferry.webp
 ---
 마우이의 휴가용 임대 숙소 2784실이 영업을 이어갈 길이 열리고 있다. 카운티의회가 이 객실이 든 아파트 29곳을 호텔지구로 바꾸는 조례안을 1차 독회에서 승인했다.
 

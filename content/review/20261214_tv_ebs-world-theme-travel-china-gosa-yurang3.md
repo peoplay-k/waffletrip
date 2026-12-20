@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-cd3ef250c9f01df96884707d14f218985d4a2009
 published_on: '2026-12-14'
+photo: /img/ai/20261214_tv_ebs-world-theme-travel-china-gosa-yurang3.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 편 · 중국고사유랑3

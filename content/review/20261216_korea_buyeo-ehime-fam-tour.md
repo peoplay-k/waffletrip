@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-14b2cf43783a4f2c5e8f846d82ede5cf4b9f4b5d
 published_on: '2026-12-16'
+photo: /img/ai/20261216_korea_buyeo-ehime-fam-tour.webp
 ---
 백제의 옛 도읍 충남 부여군이 일본 에히메현과 관광 교류 팸투어를 진행했다.
 두 지역의 관광자원을 알리고 교류를 이어가기 위해서다.

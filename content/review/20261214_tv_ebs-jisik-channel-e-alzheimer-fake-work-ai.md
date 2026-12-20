@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-9bdeadb86810e38dc5223db67d9cf0afeb1e68d5
 published_on: '2026-12-14'
+photo: /img/ai/20261214_tv_ebs-jisik-channel-e-alzheimer-fake-work-ai.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 지식채널e | 주제 · 알츠하이머·가짜 노동·AI 상담

@@ -21,6 +21,7 @@ sources:
 status: published
 published_id: c-d8453fe26f56311b0e674e6f084c76bc3c22c0de
 published_on: '2026-12-18'
+photo: /img/ai/20261218_music_bts-singapore-arirang-4-shows-sold-out.webp
 ---
 방탄소년단이 8년 만에 싱가포르 무대에 선다. 네 차례 공연이 모두 매진됐다. 공연 기간 싱가포르 도시 곳곳에서는 축제도 열린다.
 

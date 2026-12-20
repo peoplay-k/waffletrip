@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-5628336a6cbc076ffe036406a45c0ffbcd9a39a5
 published_on: '2026-12-12'
+photo: /img/ai/20261212_hawaii_oahu-dengue-case-wind-advisory.webp
 ---
 오아후에서 뎅기열 환자가 나왔다.
 여행 중 감염된 것으로 분류된 사례다.

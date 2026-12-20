@@ -25,6 +25,7 @@ sources:
 status: published
 published_id: c-73430da2a1fcd00ff7d8a597e39ea075990ddb49
 published_on: '2026-12-18'
+photo: /img/ai/20261218_industry_korean-air-integrated-launch-230-aircraft.webp
 ---
 대한항공과 아시아나항공이 하나의 항공사가 됐다. 통합 대한항공은 항공기 230대로 세계 126개 도시를 잇는다.
 

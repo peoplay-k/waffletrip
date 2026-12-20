@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d95a86b4c433bf9b1fe4f80aac23db44df982cf2
 published_on: '2026-12-09'
+photo: /img/ai/20261209_tv_ebs-watda-sonju-idaho-grandma-airport.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 왔다! 내 손주 | 회차 · 은밀하게 요란하게! K-할매 마중 대작전

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7f5e4e89ee81295c6edd06e302fb350dd4063613
 published_on: '2026-12-13'
+photo: /img/ai/20261213_thailand_tomorrowland-pattaya-hotel-90.webp
 ---
 세계적인 전자음악 페스티벌 '투모로우랜드'가 태국 파타야에서 열리고 있다.
 아시아에서 처음 열리는 정규 규모 행사다.

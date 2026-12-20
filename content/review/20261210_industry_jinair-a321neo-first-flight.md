@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-43ca8a0138eab301972a0ff73ac6612de5a80ed3
 published_on: '2026-12-10'
+photo: /img/ai/20261210_industry_jinair-a321neo-first-flight.webp
 ---
 진에어가 에어버스의 차세대 항공기 'A321neo'를 처음 띄웠다. 김포~제주 노선에 1호기를 투입하며 기단 교체에 속도를 낸다.
 

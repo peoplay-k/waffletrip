@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-8d1eec3580770165f3feff3c5b27d9cbe793fae8
 published_on: '2026-12-18'
+photo: /img/ai/20261218_industry_seoul-tourism-awards-shilla-8th.webp
 ---
 서울신라호텔이 '2026 서울관광대상' 최고상을 받았다.
 서울시는 16일 서초구 세빛섬 플로팅아일랜드에서 '제8회 서울관광인의 날' 행사를 열고 서울 관광 발전에 이바지한 개인과 단체를 표창했다.

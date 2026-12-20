@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-ab486ae2d4d2bcc824c89a3aac18067302581512
 published_on: '2026-12-15'
+photo: /img/ai/20261215_movie_snowfall-4th-week-box-office-1308k.webp
 ---
 김윤석·구교환 주연의 '폭설'이 4주 연속 주말 박스오피스 정상을 지켰다.
 누적 관객은 130만 명을 넘었다.

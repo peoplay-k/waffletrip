@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-2dbe8c25c6c7043ae9612a505bb8f1ef1c909ed8
 published_on: '2026-12-15'
+photo: /img/ai/20261215_jeju_korcom-acquires-maison-glad-jeju.webp
 ---
 코람코자산운용이 제주 도심형 5성급 호텔 '메종글래드 제주'를 약 2200억 원에 사들인다. 파라다이스그룹이 공동 투자자로 참여해 호텔 부문 운용자산을 넓힌다.
 

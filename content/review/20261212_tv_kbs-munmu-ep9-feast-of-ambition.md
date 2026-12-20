@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a63dc97aa0a49ce5178814c8be1dc9da0e284140
 published_on: '2026-12-12'
+photo: /img/ai/20261212_tv_kbs-munmu-ep9-feast-of-ambition.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 문무 | 회차 · 9회

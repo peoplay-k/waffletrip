@@ -21,6 +21,7 @@ sources:
 status: published
 published_id: c-9eca21537f65387fd75295cf7c65245d62fda584
 published_on: '2026-12-19'
+photo: /img/ai/20261219_industry_january-fuel-surcharge-8-steps-down.webp
 ---
 내년 1월에 발권하는 국제선 항공권의 유류할증료가 크게 내려간다.
 국제유가가 떨어지면서 12월보다 8단계 낮아진다.

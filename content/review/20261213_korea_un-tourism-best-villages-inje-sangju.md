@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-95416088e594b43ce30f5d2a667e3d0a46f697c6
 published_on: '2026-12-13'
+photo: /img/ai/20261213_korea_un-tourism-best-villages-inje-sangju.webp
 ---
 문화체육관광부는 강원 인제 하추리산촌마을과 경북 상주 함창명주마을이 유엔관광기구(UN Tourism)의 '2026년 최우수 관광 마을'로 선정됐다고 밝혔다. 상주시도 11일 같은 소식을 알렸다.
 

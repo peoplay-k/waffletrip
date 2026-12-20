@@ -23,6 +23,7 @@ sources:
 status: published
 published_id: c-5adbf77c7484d90854789d6d725cfdd2ec68555c
 published_on: '2026-12-15'
+photo: /img/ai/20261215_industry_un-tourism-cap-csa-gangneung.webp
 ---
 아시아·태평양과 남아시아 각국의 관광정책 책임자들이 강원 강릉에 모인다.
 유엔관광기구(UN Tourism) 공식 회의가 국내에서 열리는 것은 15년 만이다.

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-5220560592f7186a1ea9d4b924a3ffa52eb5c23e
 published_on: '2026-12-16'
+photo: /img/ai/20261216_jeju_jinair-cheongju-jeju-seat-penalty.webp
 ---
 공정거래위원회가 진에어에 이행강제금 106억6000만원을 물렸다.
 청주~제주 노선의 좌석 공급을 유지하라는 의무를 어겼다는 이유다.

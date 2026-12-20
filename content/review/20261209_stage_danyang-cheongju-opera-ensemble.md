@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-b824a8af6c545458ea5d8a647d36d5fd48f2ca5c
 published_on: '2026-12-09'
+photo: /img/ai/20261209_stage_danyang-cheongju-opera-ensemble.webp
 ---
 단양에서 첼로 선율에 맞춘 성악 공연을 만날 수 있게 됐다. 가곡부터 오페라 아리아까지 귀에 익은 곡으로 꾸려졌다.
 

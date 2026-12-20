@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-298f31ca8429170979044484f1e00bec1fdf9864
 published_on: '2026-12-17'
+photo: /img/ai/20261217_movie_high-school-detective-jan-2027.webp
 ---
 영화 '고딩형사'가 새해 첫 달 극장가에 오른다. 윤경호와 김혜윤이 주연을 맡은 코믹 액션 수사극이다. 개봉은 2027년 1월이다.
 

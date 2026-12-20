@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-73c7cac5859f0b43ce08257df61e7e71be36b38d
 published_on: '2026-12-19'
+photo: /img/ai/20261219_korea_cheongyang-incheon-airport-direct-bus-jan4.webp
 ---
 충남 청양에서 인천국제공항까지 버스를 갈아타지 않고 갈 수 있게 된다. 청양군은 2027년 1월 4일부터 직행 시외버스 노선을 운행한다고 18일 밝혔다.
 

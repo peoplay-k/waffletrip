@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-7ec6c43eb5769a2c3f321c49096b5a6ea82135cc
 published_on: '2026-12-13'
+photo: /img/ai/20261213_tv_tving-great-escape-urban-legend-no1.webp
 ---
 티빙 오리지널 예능 '대탈출: 도시괴담'이 공개 첫 주 만에 주간 콘텐츠 종합 1위에 올랐다.
 원년 멤버들과 돌아온 시리즈가 출발부터 차트 정상을 차지한 것이다.

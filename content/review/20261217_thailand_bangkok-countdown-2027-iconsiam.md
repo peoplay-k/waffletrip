@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-5de7404fa78b3a45dcd9c9c8fad79ec60d984e72
 published_on: '2026-12-17'
+photo: /img/ai/20261217_thailand_bangkok-countdown-2027-iconsiam.webp
 ---
 태국관광청과 아이콘시암(ICONSIAM)이 방콕에서 새해맞이 축제를 연다.
 이름은 '어메이징 타일랜드 카운트다운 2027'이다.

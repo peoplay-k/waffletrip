@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-c19fb37551aca116383910847adcae0e1d93a9e3
 published_on: '2026-12-10'
+photo: /img/ai/20261210_industry_integrated-koreanair-dec17-launch.webp
 ---
 대한항공과 아시아나항공이 오는 17일 '통합 대한항공'으로 출범한다. 국제선 항공시장의 경쟁 구도도 함께 달라진다.
 

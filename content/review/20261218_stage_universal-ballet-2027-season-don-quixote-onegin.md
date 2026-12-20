@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-cd68059a02fd762eca09e4db4f0fac2a1afd4b56
 published_on: '2026-12-18'
+photo: /img/ai/20261218_stage_universal-ballet-2027-season-don-quixote-onegin.webp
 ---
 유니버설발레단이 내년 시즌 라인업을 내놨다. 희극 발레 '돈키호테'로 문을 열고, 드라마 발레 '오네긴'이 5년 만에 돌아온다.
 

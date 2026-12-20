@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-0e48d85fc11e7e2a0244ebb098757d2286f8125b
 published_on: '2026-12-19'
+photo: /img/ai/20261219_movie_avengers-doomsday-1m-snow-30days.webp
 ---
 '어벤져스: 둠스데이'가 개봉 이틀 만에 누적 관객 100만 명을 넘어섰다. 올해 개봉한 영화 가운데 21번째 100만 관객 영화다.
 

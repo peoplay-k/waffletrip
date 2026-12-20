@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-4b0a0d4d5803f82026bc6a29e4198670a82217a2
 published_on: '2026-12-16'
+photo: /img/ai/20261216_tv_ebsfm-classic-classic-bass-baritone-ahn-minsu.webp
 ---
 > **방송 정보**
 > 채널 · EBS FM | 프로그램 · 정경의 클래식 클래식 | 코너 · 수요 초대석

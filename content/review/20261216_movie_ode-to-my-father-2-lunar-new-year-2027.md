@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-f1ce487cee03c413817f2d5f0a8d80c2c615c36d
 published_on: '2026-12-16'
+photo: /img/ai/20261216_movie_ode-to-my-father-2-lunar-new-year-2027.webp
 ---
 1427만 관객을 모은 '국제시장'의 속편이 온다.
 '국제시장2'가 2027년 설 연휴 극장가에 걸린다.

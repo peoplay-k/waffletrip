@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-0c82caf6064e2b0c4db5aa046954f434470cad12
 published_on: '2026-12-19'
+photo: /img/ai/20261219_hawaii_king-tides-green-fee-52-projects.webp
 ---
 하와이 해안에 겨울 물이 차오른다.
 해와 달이 나란히 서며 생기는 '킹 타이드'가 앞으로 몇 주간 이어진다.

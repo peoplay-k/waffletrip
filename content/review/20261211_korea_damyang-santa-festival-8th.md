@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-72e43b2413a19ecce131670b7c376dd225b489a2
 published_on: '2026-12-11'
+photo: /img/ai/20261211_korea_damyang-santa-festival-8th.webp
 ---
 전남광주통합특별시 담양군이 크리스마스 연휴에 맞춰 겨울 축제를 연다.
 제8회 '담양 산타축제'가 24일과 25일 이틀간 메타세쿼이아랜드 일원에서 열린다.

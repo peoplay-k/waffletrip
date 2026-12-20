@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-4396ece65972cfa085661b9f335a6119eb4ee0cd
 published_on: '2026-12-12'
+photo: /img/ai/20261212_japan_aerok-hanwha-eagles-okinawa-camp.webp
 ---
 프로야구 한화이글스가 청주에서 오키나와로 전지훈련을 떠난다.
 에어로케이항공은 2027시즌을 준비하는 한화이글스 선수단의 오키나와 전지훈련 이동을 지원한다고 밝혔다.

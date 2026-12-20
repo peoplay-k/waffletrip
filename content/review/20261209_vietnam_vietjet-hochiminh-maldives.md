@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-b3d3d4d142ddf288d5bf0df8631cd4f61f1bcf76
 published_on: '2026-12-09'
+photo: /img/ai/20261209_vietnam_vietjet-hochiminh-maldives.webp
 ---
 비엣젯항공이 호찌민과 몰디브를 잇는 정기노선을 열었다. 몰디브에 정기편을 띄우는 것은 비엣젯 항공 역사상 처음이다.
 

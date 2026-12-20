@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-95958750cb31e7d5b89583a763e82ddbe33c1a32
 published_on: '2026-12-12'
+photo: /img/ai/20261212_movie_avengers-doomsday-presale-940k.webp
 ---
 영화 '어벤져스: 둠스데이'가 개봉 전 예매에서 올해 최고 기록을 세웠다.
 16일 개봉을 닷새 앞두고 국내 사전 예매가 94만 장을 넘었다.

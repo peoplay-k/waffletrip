@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e3954590f5c1926a315a45b54b096fc6943b4ebc
 published_on: '2026-12-18'
+photo: /img/ai/20261218_tv_ebs-class-up-season4-question-classroom.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 교육대기획 클래스 업! 교실을 깨워라 | 회차 · 시즌4 네 번째 이야기

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-fd89cdf30d8c88ccc7176eda02171d3e4fc2cdd2
 published_on: '2026-12-10'
+photo: /img/ai/20261210_korea_chungnam-stay-tourism-support-call.webp
 ---
 충남도가 인구감소지역의 관광을 머무는 방식으로 바꾸는 사업에 나선다. 도내 9개 시군이 공모 대상이다.
 

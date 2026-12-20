@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-41c1426f830714ad8dd70c76801446e8454501b0
 published_on: '2026-12-17'
+photo: /img/ai/20261217_jeju_japanese-visitors-100k-domestic-recovery.webp
 ---
 제주 관광에서 외국인과 내국인의 흐름이 엇갈린다.
 일본인 관광객은 늘어 10만 명을 바라본다.

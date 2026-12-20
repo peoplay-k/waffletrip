@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-427012a91e0780ba7005cf433b3f67af9cbfe1c3
 published_on: '2026-12-14'
+photo: /img/ai/20261214_industry_trinity-air-2027-earlybird.webp
 ---
 트리니티항공이 내년 해외여행 수요를 겨냥해 국제선 얼리버드 프로모션을 연다. 20일까지 공식 홈페이지와 모바일 앱에서 진행한다.
 

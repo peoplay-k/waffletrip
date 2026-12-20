@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-93401f498dfc5e6806470244f318a9917db1bc92
 published_on: '2026-12-15'
+photo: /img/ai/20261215_tv_sbs-teumman-70-hanhyoju-gongmyung-bukchon.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 틈만나면, | 회차 · 70회

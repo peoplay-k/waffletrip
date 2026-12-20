@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-c39dc6bab9f99afca96dcb964024fea1ced6dbeb
 published_on: '2026-12-19'
+photo: /img/ai/20261219_vietnam_danang-2027-target-21-5m-grassroots-management.webp
 ---
 다낭시가 2027년 관광객 2,150만 명 유치를 목표로 잡았다.
 목표와 함께 관광지 관리 방식도 손본다.

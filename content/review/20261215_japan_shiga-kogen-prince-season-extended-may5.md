@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-5d15def3e2883822b5da083010f2c09990f5011d
 published_on: '2026-12-15'
+photo: /img/ai/20261215_japan_shiga-kogen-prince-season-extended-may5.webp
 ---
 세이부 프린스 호텔스 앤 리조츠가 일본 나가노현 시가고원 프린스호텔 동관의 올겨울 운영 기간을 한 달 늘렸다. 스키 시즌 막바지 수요를 놓치지 않겠다는 계산이다. 봄철 스키 여행 수요를 잡겠다는 취지다.
 

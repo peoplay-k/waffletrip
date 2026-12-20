@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-2fafef04f553fa1ef2dea84cc27d0d6bc67d15b5
 published_on: '2026-12-12'
+photo: /img/ai/20261212_industry_chungnam-daesan-port-cruise-hub.webp
 ---
 충남도가 서산 대산항을 국제크루즈 관광 거점으로 키운다.
 내년에는 국제크루즈가 연 4항차 대산항에 들어올 예정이다.

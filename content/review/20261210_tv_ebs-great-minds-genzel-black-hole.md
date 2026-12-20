@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-44549d636fe26585d29d4ffb478ef4e9914b23d1
 published_on: '2026-12-10'
+photo: /img/ai/20261210_tv_ebs-great-minds-genzel-black-hole.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 위대한 수업, 그레이트 마인즈 | 편 · 라인하르트 겐첼 '나는 어떻게 블랙홀을 증명했나'(3강)

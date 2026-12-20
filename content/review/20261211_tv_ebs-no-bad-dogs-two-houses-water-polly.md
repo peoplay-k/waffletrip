@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7babf8bf766c251e691b87e4d51d7ed891c437c5
 published_on: '2026-12-11'
+photo: /img/ai/20261211_tv_ebs-no-bad-dogs-two-houses-water-polly.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세상에 나쁜 개는 없다 | 편 · 두 집 살림 엄마의 개집살이

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-8022f1dc18add359a7877dc71b3a3ee5c796fb27
 published_on: '2026-12-19'
+photo: /img/ai/20261219_vietnam_phuquoc-michelin-2027-airport-record.webp
 ---
 베트남 남부 섬 푸꾸옥이 미식 여행지로 이름을 올렸다.
 미쉐린 가이드가 꼽은 2027년 미식 여행지 14곳 가운데 하나다.

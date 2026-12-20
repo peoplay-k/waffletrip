@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-3c525268a929f1c46cae25a12d30d4da3f51b7bf
 published_on: '2026-12-17'
+photo: /img/ai/20261217_taiwan_lantern-festival-2027-miaoli.webp
 ---
 대만 등불 축제(台灣燈會)가 2027년에는 먀오리현(苗栗縣)에서 열린다.
 기간은 2월 20일부터 3월 7일까지다.

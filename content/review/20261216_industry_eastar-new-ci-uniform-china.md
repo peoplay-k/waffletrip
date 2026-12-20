@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-136d533460655fb4d1046a8ad2f5f0bacf3d1bc4
 published_on: '2026-12-16'
+photo: /img/ai/20261216_industry_eastar-new-ci-uniform-china.webp
 ---
 이스타항공이 창립 20주년을 앞두고 기업 이미지(CI)와 객실승무원 유니폼을 새로 단장했다. 내년 중국 시장 공략과 매출 1조 원대 진입을 핵심 목표로 내걸었다.
 

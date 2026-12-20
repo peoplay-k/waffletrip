@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-78b1a94557c148a785899eadd614a28379413756
 published_on: '2026-12-17'
+photo: /img/ai/20261217_industry_tripcom-silver-generation-korea-47.webp
 ---
 55세 이상 여행객이 한국 관광의 새 수요층으로 떠올랐다. 해외 시니어는 한국으로, 국내 시니어는 지방 도시로 향한다.
 

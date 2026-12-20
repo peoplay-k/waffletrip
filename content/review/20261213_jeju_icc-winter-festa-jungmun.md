@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-2ed47099e5f8531614ffcb31bc4138377b28481f
 published_on: '2026-12-13'
+photo: /img/ai/20261213_jeju_icc-winter-festa-jungmun.webp
 ---
 제주국제컨벤션센터(ICC JEJU)가 12일부터 13일까지 'ICC JEJU 윈터페스타'를 연다. 장소는 중문관광단지 안 ICC JEJU 2센터다.
 

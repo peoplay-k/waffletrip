@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-cd4319b5aea5505334324fa3e48b9b65eba36526
 published_on: '2026-12-10'
+photo: /img/ai/20261210_industry_koreanair-kpsp-pilot-peer-support.webp
 ---
 대한항공이 조종사의 마음 건강을 챙기는 제도를 만들었다.
 비행을 아는 동료와 외부 전문가가 함께 고충을 듣는 방식이다.

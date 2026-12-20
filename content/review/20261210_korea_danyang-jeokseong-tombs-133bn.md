@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-9ef5c4e531890900f01666875a5548ef0ad96dfb
 published_on: '2026-12-10'
+photo: /img/ai/20261210_korea_danyang-jeokseong-tombs-133bn.webp
 ---
 충북 단양군이 적성고분군 일원을 관광거점으로 키운다. 군은 국가유산청이 주관한 '2027년 역사문화권 정비사업' 공모에 선정됐다고 9일 밝혔다.
 

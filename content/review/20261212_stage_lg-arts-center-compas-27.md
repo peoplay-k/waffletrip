@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-7653ddd067897454573592c6770581f318036261
 published_on: '2026-12-12'
+photo: /img/ai/20261212_stage_lg-arts-center-compas-27.webp
 ---
 LG아트센터 서울이 2027년 기획공연 시즌 'CoMPAS 27'의 라인업을 10일 공개했다. 시즌은 내년 3월 18일 문을 열어 11월 28일까지 이어진다.
 

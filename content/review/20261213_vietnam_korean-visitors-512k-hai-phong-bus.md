@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-e05715667d8415ab6b13cd63668a56330bc267f7
 published_on: '2026-12-13'
+photo: /img/ai/20261213_vietnam_korean-visitors-512k-hai-phong-bus.webp
 ---
 베트남을 찾는 한국인 관광객이 올해도 늘고 있다.
 2026년 10월 말까지 베트남을 방문한 한국인은 51만 2천 명이 넘는다.

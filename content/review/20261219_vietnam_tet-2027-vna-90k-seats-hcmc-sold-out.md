@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-89e8f9fc93b4df91f01965430564ac0abf409541
 published_on: '2026-12-19'
+photo: /img/ai/20261219_vietnam_tet-2027-vna-90k-seats-hcmc-sold-out.webp
 ---
 베트남항공이 음력 설 연휴를 앞두고 좌석을 늘린다.
 항공기 2대를 추가로 빌려 9만 석을 더 푼다.

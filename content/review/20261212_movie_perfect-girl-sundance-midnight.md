@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-db9442445a14b4aacb77dd6a1ad975213731238e
 published_on: '2026-12-12'
+photo: /img/ai/20261212_movie_perfect-girl-sundance-midnight.webp
 ---
 영화 '퍼펙트 걸(Perfect Girl)'이 2027 선댄스영화제 공식 초청작에 이름을 올렸다.
 선댄스영화제는 9일(현지시간) 초청작 명단을 발표했다.

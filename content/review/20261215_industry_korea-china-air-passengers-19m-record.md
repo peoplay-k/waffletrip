@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-ab99461ff71e1eb8c0886a15479010e43c97d097
 published_on: '2026-12-15'
+photo: /img/ai/20261215_industry_korea-china-air-passengers-19m-record.webp
 ---
 한국과 중국을 오간 항공 승객이 역대 가장 많았다.
 올해 11월까지만 1903만 명이 한중 노선을 탔다.

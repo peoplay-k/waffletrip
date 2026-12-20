@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-5d8e17e81c8081aa51ff2963e92dabb5cc92e58b
 published_on: '2026-12-18'
+photo: /img/ai/20261218_vietnam_mondutour-danang-revisit-exhibition.webp
 ---
 모두투어가 베트남 다낭을 다시 찾는 여행객을 위한 기획전 '다시 찾은 다낭'을 내놨다. 명소를 도는 일정 대신 휴양과 웰니스, 미식 비중을 키웠다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e1a5878a6429347b9107ac93bc6fa8a78c6467a7
 published_on: '2026-12-15'
+photo: /img/ai/20261215_industry_kang-yujung-minister-appointed.webp
 ---
 강유정 전 청와대 수석대변인이 문화체육관광부 장관에 임명됐다. 관광 정책을 총괄하는 부처의 수장이 정해졌다.
 

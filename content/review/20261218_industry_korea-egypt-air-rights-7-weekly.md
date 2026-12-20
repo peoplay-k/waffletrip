@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-e0c40a2fbfc7c6dadff75d6dc180b25b56b3d55a
 published_on: '2026-12-18'
+photo: /img/ai/20261218_industry_korea-egypt-air-rights-7-weekly.webp
 ---
 한국과 이집트를 잇는 하늘길의 문이 넓어졌다. 항공 운수권이 주 2회에서 주 7회로 늘었다. 지방 공항에서도 이집트로 띄울 수 있게 됐다.
 

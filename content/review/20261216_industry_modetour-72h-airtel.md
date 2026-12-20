@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-e3f01fd08ccad73b7261e098301dc34ad58c5855
 published_on: '2026-12-16'
+photo: /img/ai/20261216_industry_modetour-72h-airtel.webp
 ---
 모두투어가 짧은 휴가로 다녀오는 해외 자유여행 수요를 잡기 위해 '72시간 자유여행 에어텔' 기획전을 열었다.
 항공과 숙박만 묶고 현지 일정은 여행자가 자유롭게 짠다.

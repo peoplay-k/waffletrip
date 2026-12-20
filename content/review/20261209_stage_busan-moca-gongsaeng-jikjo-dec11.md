@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-8db3d6fa8f130ab05ac54b090cf313d810fe729d
 published_on: '2026-12-09'
+photo: /img/ai/20261209_stage_busan-moca-gongsaeng-jikjo-dec11.webp
 ---
 부산현대미술관이 인간과 자연, 기술의 공생을 주제로 뉴미디어아트 전시를 연다. 제목은 '공생 직조'다.
 

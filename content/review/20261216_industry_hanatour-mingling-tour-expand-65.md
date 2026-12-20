@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-1382d6047c9cc460751766e0403959e436fc5bc4
 published_on: '2026-12-16'
+photo: /img/ai/20261216_industry_hanatour-mingling-tour-expand-65.webp
 ---
 하나투어가 또래 여행 상품 '밍글링 투어'의 대상 연령을 전 세대로 넓혔다.
 

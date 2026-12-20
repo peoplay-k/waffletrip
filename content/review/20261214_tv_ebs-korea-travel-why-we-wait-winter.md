@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e5400e991c59e198a4576f63c4a65fee8ed947a3
 published_on: '2026-12-14'
+photo: /img/ai/20261214_tv_ebs-korea-travel-why-we-wait-winter.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 편 · 겨울이 기다려지는 이유

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-401f91f0a2a8294ecdd81d626fc8601c0f903c76
 published_on: '2026-12-12'
+photo: /img/ai/20261212_japan_osaka-hotels-winter-dining.webp
 ---
 오사카 호텔들이 겨울 미식 상품을 꺼냈다.
 디저트와 가이세키, 사케, 와규까지 갈래가 다양하다.

@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-5b72358b51dad472e736bdf9df8c03419e0b21f1
 published_on: '2026-12-19'
+photo: /img/ai/20261219_industry_jejuair-busan-manila-trinity-nagoya-kobe.webp
 ---
 항공사들이 겨울 성수기를 앞두고 동남아와 일본 노선을 잇달아 늘리고 있다. 제주항공은 부산발 마닐라 노선을, 트리니티항공은 인천발 일본 중부·간사이 노선을 새로 열었다.
 

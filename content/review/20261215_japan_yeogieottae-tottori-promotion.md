@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-cddf6dc88e4f33030a45cba7e4b2f7b11f999038
 published_on: '2026-12-15'
+photo: /img/ai/20261215_japan_yeogieottae-tottori-promotion.webp
 ---
 일본 소도시 여행지 돗토리현을 겨냥한 할인 상품이 나왔다. 여행·여가 플랫폼 여기어때가 돗토리현과 손잡고 항공과 숙박을 묶은 공동 프로모션을 연다.
 

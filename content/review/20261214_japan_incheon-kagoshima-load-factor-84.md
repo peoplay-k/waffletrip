@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-5558c7404627f2fdaef69921c6efd02a4766404b
 published_on: '2026-12-14'
+photo: /img/ai/20261214_japan_incheon-kagoshima-load-factor-84.webp
 ---
 인천~가고시마 노선의 공급이 크게 늘었는데도 좌석이 더 찼다. 운항 항공사가 셋으로 늘어난 10월, 평균 탑승률은 80%대 중반에 올라섰다.
 

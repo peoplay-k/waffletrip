@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-46a27ce33bb694d283b4b8c4b095d2754f3e8ff0
 published_on: '2026-12-10'
+photo: /img/ai/20261210_korea_jeonju-library-travel-2617.webp
 ---
 전북 전주시가 올해 '전주도서관여행'을 마무리했다. 시는 9일 올해 프로그램을 모두 164회 운영했다고 밝혔다. 참여자는 2617명이다.
 

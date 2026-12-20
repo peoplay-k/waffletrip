@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-8791b1e0fefb79af772fdc8307b36c5f1de85ac0
 published_on: '2026-12-15'
+photo: /img/ai/20261215_stage_lee-juck-sydney-solo-concert-0327.webp
 ---
 가수 이적이 호주 시드니에서 처음으로 단독 콘서트를 연다.
 데뷔 30여 년 만이다.

@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-7e8d07a52570b0c67401d03ea2cd4e538b3c8554
 published_on: '2026-12-15'
+photo: /img/ai/20261215_thailand_sas-copenhagen-krabi-phuket-tat-winter-blast.webp
 ---
 태국 안다만해의 두 휴양지에 북유럽 직항이 생겼다. 스칸디나비아항공(SAS)이 덴마크 코펜하겐에서 끄라비와 푸껫으로 가는 직항편을 잇달아 띄웠다.
 

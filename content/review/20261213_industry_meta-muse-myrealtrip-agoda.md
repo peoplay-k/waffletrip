@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-e4fa48c1e9279baf339817d7d4003b336d0c1380
 published_on: '2026-12-13'
+photo: /img/ai/20261213_industry_meta-muse-myrealtrip-agoda.webp
 ---
 메타의 개인 AI 비서 '뮤즈(Muse)'가 국내에 출시되면서 여행 플랫폼들이 잇따라 연동에 나섰다. 대화만으로 항공권과 숙소, 현지 투어를 한꺼번에 찾아볼 수 있게 됐다.
 

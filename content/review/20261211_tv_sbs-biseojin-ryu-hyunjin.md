@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6f6844d91385f68f4be50fa094afaf64e1d29fb7
 published_on: '2026-12-11'
+photo: /img/ai/20261211_tv_sbs-biseojin-ryu-hyunjin.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 무엇이든 해줄지니 - 비서진

@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-bb570ee910007284441f059226c62c8de60b6d2e
 published_on: '2026-12-11'
+photo: /img/ai/20261211_japan_miyazaki-coupon-lotte-card-airbusan-charter.webp
 ---
 연말 일본 여행을 겨냥한 할인이 잇따라 나왔다. 미야자키 숙박 쿠폰과 현지 쇼핑 쿠폰북이다. 봄 골프 시즌을 노린 미야자키 전세기도 나왔다.
 

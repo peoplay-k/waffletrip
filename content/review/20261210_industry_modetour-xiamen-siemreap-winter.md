@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-8ba7e2406a2ee625c7842b5d3cd7bfb95994ddb1
 published_on: '2026-12-10'
+photo: /img/ai/20261210_industry_modetour-xiamen-siemreap-winter.webp
 ---
 모두투어가 중장년층을 겨냥한 겨울 해외여행 기획전을 연다.
 무대는 중국 샤먼과 캄보디아 씨엠립이다.

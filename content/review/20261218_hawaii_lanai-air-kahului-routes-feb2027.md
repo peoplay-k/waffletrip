@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c230d3c7bd28610866e6c361289097d1f7a2c158
 published_on: '2026-12-18'
+photo: /img/ai/20261218_hawaii_lanai-air-kahului-routes-feb2027.webp
 ---
 하와이 섬 사이 항공 노선이 늘어난다. 라나이 에어가 마우이 카훌루이공항과 오아후·몰로카이·라나이를 잇는 직항 3개 노선을 내년 2월부터 띄운다.
 

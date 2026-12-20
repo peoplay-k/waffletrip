@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-73759cee77ea577e010819a8d62701731bbe0acf
 published_on: '2026-12-09'
+photo: /img/ai/20261209_stage_parasite-museum-detective-exhibit.webp
 ---
 관람객이 직접 탐정이 되어 몸속 기생충 사건을 추리하는 전시가 열린다. 체험으로 감염 경로를 알아보는 방식이다.
 

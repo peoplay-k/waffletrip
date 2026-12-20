@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-5aa19fb878a46f9dcfd004725cc04a15535843a6
 published_on: '2026-12-15'
+photo: /img/ai/20261215_industry_kto-kazakhstan-kazenergy-medical-wellness-mou.webp
 ---
 한국관광공사가 카자흐스탄 에너지 업계 임직원과 가족을 겨냥한 방한 의료·웰니스관광 사업에 나선다. 개별 환자 유치에 머물던 의료관광 마케팅을 현지 산업 단체와 손잡은 기업 단위 모델로 넓힌다.
 

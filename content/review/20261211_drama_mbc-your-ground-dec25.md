@@ -21,6 +21,7 @@ sources:
 status: published
 published_id: c-0d049ddbd94dddcafb52311fd2a8d905f693e7d2
 published_on: '2026-12-11'
+photo: /img/ai/20261211_drama_mbc-your-ground-dec25.webp
 ---
 한효주와 공명이 야구장에서 다시 만난다.
 MBC 새 금토드라마 '너의 그라운드'가 크리스마스인 25일 첫 방송한다.

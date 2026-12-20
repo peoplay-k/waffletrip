@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-a523934bd6d19dc850278a49ab5e32128ad59be1
 published_on: '2026-12-16'
+photo: /img/ai/20261216_hawaii_hanjintravel-hawaii-tourism-authority.webp
 ---
 한진트래블이 하와이관광청과 함께 여행객 취향별 하와이 상품을 새로 내놨다.
 

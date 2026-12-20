@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-6f737b315ebc70f646e80bc689293bf39a85cfc0
 published_on: '2026-12-14'
+photo: /img/ai/20261214_industry_asiana-last-flight-oz1035-farewell.webp
 ---
 아시아나항공이 16일 마지막 비행으로 38년 독자 운항을 마친다.
 17일부터는 대한항공과 한 회사로 하늘을 난다.

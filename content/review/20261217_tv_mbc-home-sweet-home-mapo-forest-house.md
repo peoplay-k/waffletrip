@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b4918c3be14f1056435c53804888f1c29cb226d8
 published_on: '2026-12-17'
+photo: /img/ai/20261217_tv_mbc-home-sweet-home-mapo-forest-house.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 구해줘! 홈즈 | 회차 · 겉과 속이 다른 집 편

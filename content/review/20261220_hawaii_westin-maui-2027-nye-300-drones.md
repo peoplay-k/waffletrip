@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e79abd33664135525256a8b4519ab9f480d01c93
 published_on: '2026-12-20'
+photo: /img/ai/20261220_hawaii_westin-maui-2027-nye-300-drones.webp
 ---
 마우이 카아나팔리의 웨스틴 마우이 리조트 앤 스파가 2027년 새해맞이 행사로 드론 300대 쇼를 준비했다. 지난해보다 규모를 두 배로 키웠다.
 

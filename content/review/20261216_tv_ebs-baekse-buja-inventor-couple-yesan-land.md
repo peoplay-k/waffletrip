@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c5a4d2513212e428a036c569093ce1f475874f94
 published_on: '2026-12-16'
+photo: /img/ai/20261216_tv_ebs-baekse-buja-inventor-couple-yesan-land.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 백세부자

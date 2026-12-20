@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-081f64f1d4fbc7913f7e4a211eaa9457ec700399
 published_on: '2026-12-14'
+photo: /img/ai/20261214_industry_koreanair-flightpulse.webp
 ---
 대한항공이 통합 항공사 출범을 앞두고 안전 운항 체계를 보강한다. 대한항공은 8일 GE에어로스페이스의 '플라이트펄스(FlightPulse)'를 새로 도입한다고 밝혔다.
 

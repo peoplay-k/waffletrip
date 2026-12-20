@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-2a01eef8e0afe477d776e3030ea8f9197c718578
 published_on: '2026-12-17'
+photo: /img/ai/20261217_stage_sumi-jo-vienna-johann-strauss-newyear-concert.webp
 ---
 소프라노 조수미가 빈 요한 슈트라우스 오케스트라와 새해 첫 무대를 연다.
 

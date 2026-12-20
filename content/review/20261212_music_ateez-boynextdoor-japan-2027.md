@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-a658f19f3258da1a05046928afe5380742189cfd
 published_on: '2026-12-12'
+photo: /img/ai/20261212_music_ateez-boynextdoor-japan-2027.webp
 ---
 K팝 보이그룹 두 팀이 내년 상반기 일본 활동 계획을 내놓았다.
 에이티즈는 일본 싱글과 투어를, 보이넥스트도어는 월드투어 앙코르 공연을 예고했다.

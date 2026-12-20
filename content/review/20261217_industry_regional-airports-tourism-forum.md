@@ -21,6 +21,7 @@ sources:
 status: published
 published_id: c-cc3d60d9d14078febe542abdb4d3c6f24f8fbc1d
 published_on: '2026-12-17'
+photo: /img/ai/20261217_industry_regional-airports-tourism-forum.webp
 ---
 지방공항을 외국인 관광객의 지역관광 관문으로 키우는 논의가 국회에서 열렸다. 수도권에 쏠린 방한 관광을 지역으로 넓히자는 취지다.
 

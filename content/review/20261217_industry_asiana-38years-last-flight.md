@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-2e3aa77915b993efd825d9f8a7af09492b790f7f
 published_on: '2026-12-17'
+photo: /img/ai/20261217_industry_asiana-38years-last-flight.webp
 ---
 아시아나항공이 38년간의 독립 운항을 마무리했다. 16일 도쿄(하네다)발 김포행 OZ1035편이 마지막 비행이다. 17일부터는 대한항공과 통합한 단일 항공사로 출범한다.
 

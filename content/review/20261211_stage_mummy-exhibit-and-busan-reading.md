@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-69d78f70c0be77d2ffbb20111105c12b695e4b57
 published_on: '2026-12-11'
+photo: /img/ai/20261211_stage_mummy-exhibit-and-busan-reading.webp
 ---
 11일 서울과 부산에서 큰 전시가 문을 연다.
 서울에서는 고대 이집트 미라를, 부산에서는 글과 이미지를 다룬 국제 기획전을 볼 수 있다.

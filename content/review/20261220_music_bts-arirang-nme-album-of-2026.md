@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-aaf569c912964273778c12e91cb20b6460fb262f
 published_on: '2026-12-20'
+photo: /img/ai/20261220_music_bts-arirang-nme-album-of-2026.webp
 ---
 방탄소년단 정규 5집 '아리랑'이 영국 NME가 꼽은 '2026년 최고의 앨범'에 올랐다. 연말 결산 평가에서 나온 결과다.
 

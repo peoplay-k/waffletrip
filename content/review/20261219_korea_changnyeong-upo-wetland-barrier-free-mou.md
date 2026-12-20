@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-5dc20124b56a814e9e01aff62c769408f891bf51
 published_on: '2026-12-19'
+photo: /img/ai/20261219_korea_changnyeong-upo-wetland-barrier-free-mou.webp
 ---
 경남 창녕군이 우포늪 일대를 누구나 불편 없이 찾는 관광지로 바꾼다. 군은 한국관광공사와 업무협약을 맺고 무장애 관광 환경 조성에 들어갔다.
 

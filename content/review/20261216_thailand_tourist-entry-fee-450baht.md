@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-9f1ed8b70307065e929862e4e9d298c151dd68e7
 published_on: '2026-12-16'
+photo: /img/ai/20261216_thailand_tourist-entry-fee-450baht.webp
 ---
 태국 정부가 외국인 방문객에게 1인당 450바트의 관광세를 걷기로 했다. 걷은 돈은 관광 인프라 개선과 여행자 보험에 쓴다.
 

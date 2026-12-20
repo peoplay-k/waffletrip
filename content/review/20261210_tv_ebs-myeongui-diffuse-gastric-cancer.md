@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c39f90b8c26ed5f0f5263c8ebf6278b380db11db
 published_on: '2026-12-10'
+photo: /img/ai/20261210_tv_ebs-myeongui-diffuse-gastric-cancer.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 명의

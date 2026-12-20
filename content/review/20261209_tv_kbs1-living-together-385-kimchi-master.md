@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d24f90cb985816b888174de6b0fc418e1ea67b4b
 published_on: '2026-12-09'
+photo: /img/ai/20261209_tv_kbs1-living-together-385-kimchi-master.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 황신혜의 같이 삽시다 | 회차 · 385회

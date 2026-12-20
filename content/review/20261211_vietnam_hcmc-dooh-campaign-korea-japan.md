@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-79afe6702bb24f1272018b4467a2c4faa8ad852f
 published_on: '2026-12-11'
+photo: /img/ai/20261211_vietnam_hcmc-dooh-campaign-korea-japan.webp
 ---
 베트남 호찌민시가 한국과 일본 여행객을 겨냥한 관광 홍보에 나섰다. 서울·부산·도쿄·오사카 4개 도시의 도심이 무대다.
 

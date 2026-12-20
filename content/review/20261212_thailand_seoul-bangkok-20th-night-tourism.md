@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-bf04b076f4e0d0d6fb8ecb676713a682f6b1635c
 published_on: '2026-12-12'
+photo: /img/ai/20261212_thailand_seoul-bangkok-20th-night-tourism.webp
 ---
 서울과 방콕이 밤 관광으로 손을 잡는다.
 두 도시가 친선결연을 맺은 지 올해로 20년이다.

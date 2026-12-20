@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-25cfe58c62ec7cf66e155736536a4f0a583a4d56
 published_on: '2026-12-09'
+photo: /img/ai/20261209_tv_mbc-hyonyeo-gubogi-script-reading.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 효녀 구복이 (새 일일드라마)

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-e5e8a7629d6fbe1513a827b7d1a16bb9d2673147
 published_on: '2026-12-14'
+photo: /img/ai/20261214_jeju_hallasan-snowflower-bus.webp
 ---
 한라산 설경을 보러 가는 겨울 버스가 올해도 다닌다. 제주도는 19일부터 2027년 3월 1일까지 '한라눈꽃버스'를 운행한다.
 

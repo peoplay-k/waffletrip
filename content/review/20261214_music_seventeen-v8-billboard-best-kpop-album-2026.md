@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-19a736cf4b7598fb165d60006ca320cfddc85b67
 published_on: '2026-12-14'
+photo: /img/ai/20261214_music_seventeen-v8-billboard-best-kpop-album-2026.webp
 ---
 그룹 세븐틴의 유닛 V8이 올해 최고의 K팝 앨범을 낸 팀으로 꼽혔다.
 V8은 디에잇과 버논 두 멤버로 꾸린 유닛이다.

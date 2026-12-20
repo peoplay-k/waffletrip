@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-d39a27f11955b29fdf8edd591a92bbe19afe79c1
 published_on: '2026-12-13'
+photo: /img/ai/20261213_vietnam_rixos-phu-quoc-hon-thom-1500.webp
 ---
 베트남 썬그룹이 푸꾸옥 혼텀섬에 '릭소스 푸꾸옥 베트남' 1단계를 개장했다. 객실은 약 1,500개다.
 

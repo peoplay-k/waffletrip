@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-881181731dbdff76148f52c6e396cc24a019e6b7
 published_on: '2026-12-11'
+photo: /img/ai/20261211_industry_china-visa-free-yellowballoon-yeogi-beijing.webp
 ---
 중국 무비자 입국 연장에 맞춘 여행 상품이 나오고 있다.
 노랑풍선은 내년 상반기 출발 상품을 미리 판다.

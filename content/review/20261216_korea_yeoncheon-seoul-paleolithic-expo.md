@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-72656d2ff94b4a7b746dac8a70d5a31a382f4e4e
 published_on: '2026-12-16'
+photo: /img/ai/20261216_korea_yeoncheon-seoul-paleolithic-expo.webp
 ---
 경기 연천군과 서울관광재단이 관광 분야 업무협약을 맺었다.
 협약식은 14일 서울관광플라자에서 열렸다.

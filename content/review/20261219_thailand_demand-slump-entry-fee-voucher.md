@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-d008ae306b33f50a781aecab010d2eec22e36f09
 published_on: '2026-12-19'
+photo: /img/ai/20261219_thailand_demand-slump-entry-fee-voucher.webp
 ---
 태국이 관광 수요를 되살리기 위해 두 갈래 대책을 내놓았다. 외국인에게는 입국세를 물리는 안을 올리고, 내국인에게는 값싼 관광 바우처를 판다.
 

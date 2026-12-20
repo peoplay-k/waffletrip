@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-16ddfa4b11830c0109af920508cabe77c5348cf5
 published_on: '2026-12-09'
+photo: /img/ai/20261209_music_aaa-2026-idid-parkjihoon-joohoney-andteam.webp
 ---
 '아시아 아티스트 어워즈 2026(AAA 2026)'에서 여러 아티스트가 상을 받았다. 시상식은 5일 대만 가오슝 내셔널 스타디움에서 열렸다.
 

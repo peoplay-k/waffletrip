@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-dd81861fc32670ed2680ca0fb7699eb453935284
 published_on: '2026-12-16'
+photo: /img/ai/20261216_tv_ebs-seojanghun-neighbor-millionaire-busan-bakery.webp
 ---
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 서장훈의 이웃집 백만장자

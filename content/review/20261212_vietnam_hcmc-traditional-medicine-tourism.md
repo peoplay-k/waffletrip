@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-3c6017f5658089fd2090b98ca2f479e6a9f96ee9
 published_on: '2026-12-12'
+photo: /img/ai/20261212_vietnam_hcmc-traditional-medicine-tourism.webp
 ---
 호치민시가 전통의학을 관광상품으로 만든다.
 맥을 짚고, 지압을 받고, 약초 물에 몸을 담그는 체험이다.

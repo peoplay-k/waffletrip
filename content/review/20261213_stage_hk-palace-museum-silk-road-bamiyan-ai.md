@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-5a05702eb43f2fb255b28ef020b67a70e315ea88
 published_on: '2026-12-13'
+photo: /img/ai/20261213_stage_hk-palace-museum-silk-road-bamiyan-ai.webp
 ---
 홍콩고궁박물관이 11일 특별전 '실크로드의 문화교류와 불교미술'을 열었다. 전시장에는 2001년 탈레반에 의해 파괴된 아프가니스탄 바미안 석불이 한국의 인공지능 기술로 되살아나 관람객을 맞는다.
 

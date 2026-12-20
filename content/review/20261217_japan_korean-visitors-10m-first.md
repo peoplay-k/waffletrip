@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-a251ace0a8cb49d0b3c176d3a9817e96acb3d3be
 published_on: '2026-12-17'
+photo: /img/ai/20261217_japan_korean-visitors-10m-first.webp
 ---
 일본을 찾은 한국인이 처음으로 한 해 1000만 명을 넘었다.
 일본정부관광국이 16일 내놓은 집계다.

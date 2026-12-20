@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-7adbf23b991973d0d9ca335fb792551293f2fe2d
 published_on: '2026-12-13'
+photo: /img/ai/20261213_korea_buyeo-hongsan-bobusang-regional-award.webp
 ---
 충남 부여군의 '천년 봇짐장수 홍산 보부상 시간여행길 조성사업'이 지역개발 우수사례로 선정됐다.
 

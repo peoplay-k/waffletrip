@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-26ef0a3c2be141473e06278ac19f82070064f1af
 published_on: '2026-12-15'
+photo: /img/ai/20261215_movie_sundance-2027-full-moon-body-in-plural.webp
 ---
 내년 1월 열리는 2027 선댄스영화제에 한국과 닿은 영화 두 편이 초청됐다.
 배우 정호연의 주연작, 그리고 전주국제영화제가 제작·투자한 작품이다.

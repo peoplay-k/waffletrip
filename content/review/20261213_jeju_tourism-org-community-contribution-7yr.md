@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-ec68029368d9e84f89952e9bedb0740619f01e36
 published_on: '2026-12-13'
+photo: /img/ai/20261213_jeju_tourism-org-community-contribution-7yr.webp
 ---
 제주관광공사가 도내 공기업 가운데 처음으로 7년 연속 '지역 사회공헌 인정기업'에 이름을 올렸다.
 

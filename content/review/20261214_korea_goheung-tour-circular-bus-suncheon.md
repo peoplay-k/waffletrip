@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-79bae9ebb9ad470653668e3f53858774e9915352
 published_on: '2026-12-14'
+photo: /img/ai/20261214_korea_goheung-tour-circular-bus-suncheon.webp
 ---
 기차로 순천까지 온 여행자가 버스 한 대로 고흥을 돌 수 있게 된다. 전남 고흥군은 순천역에서 출발해 주요 명소를 잇는 관광순환버스를 운행한다고 11일 밝혔다.
 

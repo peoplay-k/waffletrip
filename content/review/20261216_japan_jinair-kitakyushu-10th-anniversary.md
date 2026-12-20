@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-6fb159f39ab729384d46d530b2ba5efcfaf22700
 published_on: '2026-12-16'
+photo: /img/ai/20261216_japan_jinair-kitakyushu-10th-anniversary.webp
 ---
 진에어의 인천~기타큐슈 노선이 취항 10주년을 맞았다.
 첫 운항은 2016년 12월 13일이었다.

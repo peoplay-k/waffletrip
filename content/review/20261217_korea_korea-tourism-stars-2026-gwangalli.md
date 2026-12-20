@@ -23,6 +23,7 @@ sources:
 status: published
 published_id: c-fe14d5b1bf0326ded142a005d8dab64309a518e9
 published_on: '2026-12-17'
+photo: /img/ai/20261217_korea_korea-tourism-stars-2026-gwangalli.webp
 ---
 문화체육관광부와 한국관광공사가 16일 '2026년 한국관광의 별'을 선정했다.
 시상식은 서울 포시즌스호텔에서 열렸다.

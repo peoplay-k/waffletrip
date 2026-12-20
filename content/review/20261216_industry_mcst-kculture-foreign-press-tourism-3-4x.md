@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-074df1782f79724c3dd9d43603f5f6e9be8a36e1
 published_on: '2026-12-16'
+photo: /img/ai/20261216_industry_mcst-kculture-foreign-press-tourism-3-4x.webp
 ---
 해외 뉴스가 한국 문화를 다루는 방식이 달라졌다.
 K팝과 드라마를 넘어 한국 여행과 소비로 시선이 옮겨가고 있다.

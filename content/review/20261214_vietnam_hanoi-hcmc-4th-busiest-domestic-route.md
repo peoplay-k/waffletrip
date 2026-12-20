@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-e4c50a0d3d2d2b059a4b817e0de0182f5348b089
 published_on: '2026-12-14'
+photo: /img/ai/20261214_vietnam_hanoi-hcmc-4th-busiest-domestic-route.webp
 ---
 베트남 남북을 잇는 하노이~호찌민 노선이 올해도 세계에서 네 번째로 붐비는 국내선에 올랐다. 2년 연속 4위다.
 

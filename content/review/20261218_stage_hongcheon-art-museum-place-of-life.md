@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-547411d34a40d61a57b3330bf8e8359e826ed791
 published_on: '2026-12-18'
+photo: /img/ai/20261218_stage_hongcheon-art-museum-place-of-life.webp
 ---
 강원 홍천미술관이 연말 기획전을 열었다. 사람이 살아가는 자리에 쌓인 시간을 들여다보는 전시다.
 

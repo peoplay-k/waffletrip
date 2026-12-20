@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d737137cf13dcc55eaf3e0f2290744c06864f4ff
 published_on: '2026-12-13'
+photo: /img/ai/20261213_tv_ebs-resurrection-class-oscar-wilde.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · AI 드라마 - 부활수업 | 편 · 오스카 와일드

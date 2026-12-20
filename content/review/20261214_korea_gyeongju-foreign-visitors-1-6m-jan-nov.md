@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c9701800f02d84af88210573ec3fe164df49e5bc
 published_on: '2026-12-14'
+photo: /img/ai/20261214_korea_gyeongju-foreign-visitors-1-6m-jan-nov.webp
 ---
 경북 경주시를 찾은 올해 외국인 관광객이 11월까지 160만 명을 넘어섰다. 지난해 같은 기간보다 31만 명가량 늘었고, 경주시는 연간 180만 명 달성도 가능하다고 본다.
 

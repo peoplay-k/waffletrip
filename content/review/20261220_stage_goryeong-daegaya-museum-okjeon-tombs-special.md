@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-8e7d2334826f48551a38a1fee7e56860f2b06f77
 published_on: '2026-12-20'
+photo: /img/ai/20261220_stage_goryeong-daegaya-museum-okjeon-tombs-special.webp
 ---
 고령군 대가야박물관이 18일 제32회 기획특별전 '세계유산 합천 옥전고분군'을 열었다. 기획전시실에 옛 다라국의 유물 200여 점이 모였다.
 

@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-fc2d0b44b7c07db4f85e0c7baba00fb11d8b6999
 published_on: '2026-12-15'
+photo: /img/ai/20261215_music_bts-arirang-japan-finale-national-stadium-7.webp
 ---
 방탄소년단(BTS)이 약 1년간 이어 온 월드투어 '아리랑'의 마지막 무대를 일본에서 연다.
 삿포로와 도쿄에서 모두 9회 공연한다.

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-d34e9a253480b84759cfbc24dfe4a3e384f180f4
 published_on: '2026-12-15'
+photo: /img/ai/20261215_korea_busan-2030-tourism-vision.webp
 ---
 부산시가 올해 처음 외국인 관광객 400만 명을 넘어섰다. 관광객이 더 오래 머물고 다시 찾는 도시를 만들기 위해 관광권역을 원도심과 서부산으로 넓힌다.
 

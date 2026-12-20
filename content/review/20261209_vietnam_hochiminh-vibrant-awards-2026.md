@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-469bcf57d78a74a0e35a8b18343e09756a43e256
 published_on: '2026-12-09'
+photo: /img/ai/20261209_vietnam_hochiminh-vibrant-awards-2026.webp
 ---
 호치민시가 관광산업 전체를 대상으로 한 첫 통합 시상식을 만들었다. 전문가 평가와 시민 투표를 결합해 도시 브랜드 가치를 높이는 기업과 서비스를 가린다.
 

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-06a2694f527183aa77eda6abc8a3c7912927ddd0
 published_on: '2026-12-19'
+photo: /img/ai/20261219_korea_visitbusan-visitjeju-web-award-ai-planner.webp
 ---
 부산과 제주의 공식 관광포털이 나란히 상을 받았다.
 '웹어워드코리아 2026' 관광 분야에서다.

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-3bd817725d5b0acfa593ecf9523d367a0719baf4
 published_on: '2026-12-15'
+photo: /img/ai/20261215_movie_avengers-doomsday-presale-1260k.webp
 ---
 '어벤져스: 둠스데이'가 개봉을 이틀 앞두고 사전 예매량 126만 장을 넘어섰다.
 역대 사전 예매 순위로는 2위다.

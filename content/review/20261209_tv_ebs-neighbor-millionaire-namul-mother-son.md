@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-cf80059c5d7271fd75abd1d6f28e744f74501f1f
 published_on: '2026-12-09'
+photo: /img/ai/20261209_tv_ebs-neighbor-millionaire-namul-mother-son.webp
 ---
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 서장훈의 이웃집 백만장자

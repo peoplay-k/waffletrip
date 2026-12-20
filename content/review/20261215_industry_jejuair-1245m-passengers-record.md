@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1eef6cf7ba0fede5eb825bf352e7b07b2f7d6b6b
 published_on: '2026-12-15'
+photo: /img/ai/20261215_industry_jejuair-1245m-passengers-record.webp
 ---
 제주항공의 올해 11월까지 누적 탑승객이 지난해 한 해 전체 실적을 넘어섰다. 1월부터 11월까지 제주항공을 이용한 승객은 1245만2295명으로 집계됐다.
 

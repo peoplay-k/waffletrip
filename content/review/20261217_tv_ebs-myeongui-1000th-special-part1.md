@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-57d977c5d9d684fe26f67cd800acf408f980e8da
 published_on: '2026-12-17'
+photo: /img/ai/20261217_tv_ebs-myeongui-1000th-special-part1.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 명의 | 회차 · 1000회 특집 1부

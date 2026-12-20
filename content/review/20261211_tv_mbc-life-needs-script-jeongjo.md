@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a910363e235b8ee66c8d46bc5aed686b239df515
 published_on: '2026-12-11'
+photo: /img/ai/20261211_tv_mbc-life-needs-script-jeongjo.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 인생도 각본이 필요해

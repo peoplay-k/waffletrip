@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c583d93c0e2e28882e4e22eb1b0d61331e2ee4d2
 published_on: '2026-12-12'
+photo: /img/ai/20261212_tv_kbs1-neighborhood-seongdong.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 동네 한 바퀴 | 회차 · 398회

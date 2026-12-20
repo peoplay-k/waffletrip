@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-16cce539918cd9e924848a429b80bb44cd217bd9
 published_on: '2026-12-18'
+photo: /img/ai/20261218_korea_east-coast-circular-tour-bus-2027.webp
 ---
 내년부터 동해안에 '광역 순환 관광버스'가 다닌다.
 시·군 경계를 넘나들며 관광객을 태운다.

@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-c06381eb8851e46b91e39549972f94764f6330c8
 published_on: '2026-12-11'
+photo: /img/ai/20261211_thailand_yellowballoon-tat-yellowpick.webp
 ---
 노랑풍선이 태국관광청(TAT)과 함께 태국 기획전을 열었다. 상품을 가는 지역과 함께 가는 사람에 따라 나눠 소개한다.
 

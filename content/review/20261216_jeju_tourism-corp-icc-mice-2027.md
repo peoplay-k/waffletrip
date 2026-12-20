@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b99f77f26426fdff23310f8a3dc8c409358a435b
 published_on: '2026-12-16'
+photo: /img/ai/20261216_jeju_tourism-corp-icc-mice-2027.webp
 ---
 제주 관광 유관기관이 겨울 비수기를 넘기기 위해 국제행사 유치에 손을 맞잡았다. 기업회의와 국제행사 같은 마이스 수요로 관광객이 줄어드는 철을 채우겠다는 전략이다.
 

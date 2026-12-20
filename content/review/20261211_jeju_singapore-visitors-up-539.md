@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-fdb1bc386e03f4c22d7f23f2331d63875b23c27a
 published_on: '2026-12-11'
+photo: /img/ai/20261211_jeju_singapore-visitors-up-539.webp
 ---
 제주를 찾는 싱가포르 관광객이 가파르게 늘고 있다.
 올해 11월까지 방문객은 5만8874명으로 1년 전보다 53.9% 많다.

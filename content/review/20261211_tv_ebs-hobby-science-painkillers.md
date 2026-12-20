@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-30d423a16e375cf549c20072cd7a332b427f20bd
 published_on: '2026-12-11'
+photo: /img/ai/20261211_tv_ebs-hobby-science-painkillers.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학

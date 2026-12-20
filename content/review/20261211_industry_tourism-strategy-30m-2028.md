@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-456efdd36bc3005a70b64f689df5474e40013b92
 published_on: '2026-12-11'
+photo: /img/ai/20261211_industry_tourism-strategy-30m-2028.webp
 ---
 정부가 방한 외래 관광객 3,000만 명 달성 시기를 2030년에서 2028년으로 2년 앞당겼다. 청주·무안·양양·대구·김해 등 5개 지방공항을 새 관문으로 키워 서울에 몰린 발길을 지역으로 돌린다.
 

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-5f60e26251987cd626127d8cec1f5971ab5cdda5
 published_on: '2026-12-18'
+photo: /img/ai/20261218_jeju_foreign-visitors-250m-longhaul-transit.webp
 ---
 올해 들어 제주를 찾은 외국인 관광객은 250만 명이다.
 지난해 같은 기간보다 15.2% 늘었다.

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-e4cb9d4bb4daeacb643f9e2649c391847c01a06f
 published_on: '2026-12-17'
+photo: /img/ai/20261217_movie_avengers-doomsday-opening-day-670k.webp
 ---
 '어벤져스: 둠스데이'가 개봉 첫날 관객 67만 명을 모으며 박스오피스 1위에 올랐다. 같은 날 개봉한 '듄: 파트 3'는 10만 명으로 2위를 차지했다.
 

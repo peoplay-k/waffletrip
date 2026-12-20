@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-a5ee8d875522a19286a375a16e16274840e96063
 published_on: '2026-12-16'
+photo: /img/ai/20261216_industry_incheon-airport-google-gemini-booth.webp
 ---
 인천국제공항에서 구글의 생성형 인공지능(AI) '제미나이'로 여행 코스를 짤 수 있게 됐다.
 공항을 오가는 여객이 AI와 대화하며 여행지 정보를 얻는 체험 공간이다.

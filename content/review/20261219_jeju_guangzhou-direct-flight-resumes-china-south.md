@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-3526de9b83962bcc8d65564e6ef45645e237c188
 published_on: '2026-12-19'
+photo: /img/ai/20261219_jeju_guangzhou-direct-flight-resumes-china-south.webp
 ---
 제주와 중국 광저우를 잇는 직항 노선이 약 10년 만에 다시 열렸다. 제주 관광업계는 중국 남부 관광객을 새 수요처로 삼겠다는 구상이다.
 

@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-b9b3a5966b6daa66f4f4aa247c8da59cebea0590
 published_on: '2026-12-16'
+photo: /img/ai/20261216_stage_seoulartscenter-first-orchestra-launch.webp
 ---
 예술의전당이 기관 최초로 전속 오케스트라를 창단한다.
 

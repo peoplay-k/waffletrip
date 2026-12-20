@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-2a62b1e33bac18b7d721a1e5de38d3bb28391164
 published_on: '2026-12-13'
+photo: /img/ai/20261213_stage_six-the-musical-korea-dec15.webp
 ---
 토니상 2관왕에 오른 팝 뮤지컬 '식스 더 뮤지컬'이 15일 홍익대 대학로 아트센터 대극장에서 막을 올린다. 한국 관객과는 3년 만의 만남이다.
 

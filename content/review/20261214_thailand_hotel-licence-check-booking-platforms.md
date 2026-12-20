@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7ed55a5bfc7af7a27a1ce93f1ea41e7eb4c237bf
 published_on: '2026-12-14'
+photo: /img/ai/20261214_thailand_hotel-licence-check-booking-platforms.webp
 ---
 태국에서 숙소 면허가 쟁점으로 떠올랐다. 예약 플랫폼에는 면허 확인을 요구하는 목소리가, 새 호텔법에는 면허 요건을 지키라는 목소리가 나왔다.
 

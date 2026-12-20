@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-ea03dea27f1913f2124366f16b6d961a1c33af09
 published_on: '2026-12-14'
+photo: /img/ai/20261214_music_jang-wonyoung-music-bank-global-festival-japan-mc.webp
 ---
 그룹 아이브의 장원영이 KBS 연말 음악 축제 진행을 5년 연속 맡았다.
 올해 무대는 일본 도쿄였다.

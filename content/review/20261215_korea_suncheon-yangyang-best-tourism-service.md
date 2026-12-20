@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-172ea255b2d24e79dd33f2c930463592d1ecf5ac
 published_on: '2026-12-15'
+photo: /img/ai/20261215_korea_suncheon-yangyang-best-tourism-service.webp
 ---
 순천시와 강원 양양군이 올해 관광서비스가 가장 좋은 지역으로 꼽혔다. 문화체육관광부와 한국관광공사가 운영하는 '관광서비스 누리살핌단' 평가 결과다.
 

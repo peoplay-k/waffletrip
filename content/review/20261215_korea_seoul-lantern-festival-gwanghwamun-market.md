@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-5ae63d05d4300068d08e8a2fa556f75f2b548757
 published_on: '2026-12-15'
+photo: /img/ai/20261215_korea_seoul-lantern-festival-gwanghwamun-market.webp
 ---
 서울 도심의 겨울 축제 두 곳이 문을 열었다. 청계천에는 빛 조형물이, 광화문광장에는 대형 트리와 산타마을이 들어섰다.
 

@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-4ec9870e22a3a1aaf02b1e50f034512357258a80
 published_on: '2026-12-16'
+photo: /img/ai/20261216_stage_busan-opera-house-delay-march.webp
 ---
 부산오페라하우스 준공이 또 미뤄졌다.
 

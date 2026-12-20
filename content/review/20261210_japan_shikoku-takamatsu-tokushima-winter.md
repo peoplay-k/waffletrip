@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-6305b33f7c286b12ce7f79aee6bfab36e3ca8070
 published_on: '2026-12-10'
+photo: /img/ai/20261210_japan_shikoku-takamatsu-tokushima-winter.webp
 ---
 일본 시코쿠로 가는 겨울 선택지가 늘었다. 정기편이 뜨는 다카마쓰에는 특가가 나왔다. 정기편이 없는 도쿠시마에는 전세기가 들어간다.
 

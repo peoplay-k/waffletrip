@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-eccdb3491d8e57674cec243d61f5aa525e05a5b8
 published_on: '2026-12-13'
+photo: /img/ai/20261213_tv_sbs-running-man-winter-prep.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 런닝맨

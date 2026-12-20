@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-48c37facbebb2474261b96e6731d55bf986239c0
 published_on: '2026-12-15'
+photo: /img/ai/20261215_tv_ebs-architecture-tokyo-narrow-houses.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 건축탐구 집 | 편 · 해외특집 일본 '도쿄의 협소주택들'

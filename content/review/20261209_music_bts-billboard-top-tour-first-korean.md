@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-546a0756a3e11a9328fc01b15ffb5433afc1cabe
 published_on: '2026-12-09'
+photo: /img/ai/20261209_music_bts-billboard-top-tour-first-korean.webp
 ---
 그룹 방탄소년단이 미국 빌보드 연말 결산 '톱 투어' 차트에서 1위에 올랐다. 한국 가수가 이 차트 정상에 선 것은 처음이다.
 

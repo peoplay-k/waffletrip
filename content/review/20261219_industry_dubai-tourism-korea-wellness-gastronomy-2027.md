@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-fb593bc2c53a377ac1611aa265c0fe316b6a0588
 published_on: '2026-12-19'
+photo: /img/ai/20261219_industry_dubai-tourism-korea-wellness-gastronomy-2027.webp
 ---
 두바이관광청이 내년 한국 시장에서 재방문객 유치에 힘을 싣는다.
 웰니스와 미식을 앞세워 한국인 여행객의 체류 기간도 늘릴 계획이다.

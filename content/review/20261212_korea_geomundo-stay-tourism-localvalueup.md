@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-fd9f30ed1de808cbc683cd901a0f4b151f853342
 published_on: '2026-12-12'
+photo: /img/ai/20261212_korea_geomundo-stay-tourism-localvalueup.webp
 ---
 여수 거문도가 머물며 즐기는 섬 여행지로 거듭나고 있다.
 여수시는 'K-관광 섬 육성사업'의 하나로 '2026년 거문도 로컬밸류업 프로그램'을 추진해 체류형 관광 콘텐츠를 선보였다고 밝혔다.

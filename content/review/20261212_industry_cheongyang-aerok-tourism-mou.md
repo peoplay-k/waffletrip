@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-a57e978f4a1d0e0abdb073abb1d3e6e3e295b495
 published_on: '2026-12-12'
+photo: /img/ai/20261212_industry_cheongyang-aerok-tourism-mou.webp
 ---
 충남 청양군이 항공사와 손잡고 해외 관광객 유치에 나선다.
 청양군은 에어로케이항공과 해외 관광객 유치 확대 및 지역관광 활성화를 위한 업무협약을 체결했다고 11일 밝혔다.

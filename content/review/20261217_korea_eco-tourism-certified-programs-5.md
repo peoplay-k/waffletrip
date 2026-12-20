@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-e06a06a0ca13a2a4b7f22d7b6b2c76f8a6c03465
 published_on: '2026-12-17'
+photo: /img/ai/20261217_korea_eco-tourism-certified-programs-5.webp
 ---
 기후에너지환경부가 '우수 생태관광 프로그램' 5개를 처음 인증했다.
 16일 발표다.

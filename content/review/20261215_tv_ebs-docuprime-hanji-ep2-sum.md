@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-f5ac20fbd787a1720b53a144a3f6c080106008b9
 published_on: '2026-12-15'
+photo: /img/ai/20261215_tv_ebs-docuprime-hanji-ep2-sum.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 다큐프라임 한지 | 회차 · 2부 '숨'

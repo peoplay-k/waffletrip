@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-53ad050f75fcbf49593d38f7bce288189a0435c1
 published_on: '2026-12-17'
+photo: /img/ai/20261217_industry_austrian-airlines-vienna-incheon-2027.webp
 ---
 오스트리아항공이 내년 5월 한국 하늘길에 들어온다. 빈과 인천을 잇는 직항이다. 같은 시기 오스트리아관광청은 알프스를 사계절 여행지로 알리는 데 나선다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-eb1bf10baca0bf95600ae45be63b93b7b11528c8
 published_on: '2026-12-18'
+photo: /img/ai/20261218_tv_ebs-special-docu-career-design.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 특집 다큐 - 경력 설계, 21세기 고용 선진국의 조건

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-c96f8b50fc43f09860c54a6a57763720de08f5c5
 published_on: '2026-12-10'
+photo: /img/ai/20261210_music_illit-billboard200-longest-girlgroup.webp
 ---
 그룹 아일릿의 미니 5집 'BREAK EVEN'이 미국 빌보드 메인 앨범 차트에서 다시 올랐다.
 올해 K팝 걸그룹 앨범 가운데 가장 오래 차트에 머문 기록도 이어 쓴다.

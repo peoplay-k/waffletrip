@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-c9b77fbb999484147677d93644f95fd6408e4b7d
 published_on: '2026-12-10'
+photo: /img/ai/20261210_music_super-junior-de-comeback-jan4.webp
 ---
 동해와 은혁의 유닛 슈퍼주니어-D&E가 새해 첫 주에 컴백한다.
 두 번째 정규앨범 'THE 15/15 Part 1'이다.

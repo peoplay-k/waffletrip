@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-6ee9ec20f66302e6cb77cd686922c0f824efd146
 published_on: '2026-12-16'
+photo: /img/ai/20261216_korea_danyang-winter-play-festival-10days.webp
 ---
 충북 단양군이 겨울놀이 축제 기간을 사흘에서 열흘로 늘린다. '제2회 단양군 겨울놀이 축제'는 내년 1월 22일부터 31일까지 대강면 죽령천 인근 대강오토캠핑장 일원에서 열린다.
 

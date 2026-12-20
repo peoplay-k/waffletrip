@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-967372bc76896fa13d248d302a9760dba1cccecf
 published_on: '2026-12-16'
+photo: /img/ai/20261216_movie_crime-city-5-2027-release-launch-trailer.webp
 ---
 마동석의 '범죄도시' 시리즈가 다섯 번째 이야기로 돌아온다.
 '범죄도시5'가 2027년 개봉을 확정하고 첫 예고편을 내놨다.

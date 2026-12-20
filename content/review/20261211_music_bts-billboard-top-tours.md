@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-23801b5fab164bedc324e0bb29f15a1dd34929a8
 published_on: '2026-12-11'
+photo: /img/ai/20261211_music_bts-billboard-top-tours.webp
 ---
 방탄소년단(BTS)이 한국 가수 최초로 빌보드 연말 결산 '톱 투어' 차트 1위에 올랐다.
 월드투어 '아리랑'이 올해 가장 많은 티켓 매출을 낸 투어로 집계됐다.

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-268b4b90e717bf153cd887e33b705240ab63f5b2
 published_on: '2026-12-18'
+photo: /img/ai/20261218_tv_ebs-no-bad-dogs-island-dog.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세상에 나쁜 개는 없다 | 편 · 무인도에 남겨진 개

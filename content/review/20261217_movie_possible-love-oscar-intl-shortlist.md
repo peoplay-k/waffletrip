@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-74107c05a50f89db30bf76b10ad872a4fd52555c
 published_on: '2026-12-17'
+photo: /img/ai/20261217_movie_possible-love-oscar-intl-shortlist.webp
 ---
 이창동 감독의 영화 '가능한 사랑'이 아카데미 시상식 국제장편영화상 예비후보 명단에 이름을 올렸다.
 

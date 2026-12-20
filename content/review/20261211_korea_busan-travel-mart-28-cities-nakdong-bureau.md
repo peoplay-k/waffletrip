@@ -21,6 +21,7 @@ sources:
 status: published
 published_id: c-4af43a8d5ccba245a41ce021f8d772283037eb43
 published_on: '2026-12-11'
+photo: /img/ai/20261211_korea_busan-travel-mart-28-cities-nakdong-bureau.webp
 ---
 부산이 해외 관광업계와의 협력망을 넓히고 서부산 관광 키우기에 나섰다. 국제 트래블마트 성과를 발표했고, 낙동강 전담 조직도 만든다.
 

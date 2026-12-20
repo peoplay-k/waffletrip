@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-f5ff697e7f70b6e80703b33a191f355db21b53bb
 published_on: '2026-12-14'
+photo: /img/ai/20261214_industry_incheon-airport-global-traveler-asia-best-10yr.webp
 ---
 인천국제공항이 미국 글로벌트래블러 독자 설문에서 '아시아 최고 공항' 1위에 올랐다.
 10년 연속이다.

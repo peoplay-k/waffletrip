@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6371f9c8c573fd1808258f19c9a28c6b53792e8b
 published_on: '2026-12-17'
+photo: /img/ai/20261217_tv_ebs-hobby-science-whale.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학 | 회차 · '고래, 그 큰 몸으로 어떻게 살아갈까?'

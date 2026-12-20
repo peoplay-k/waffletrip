@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-924e6ff14e5f9adc20bb762815ec91a30e23061e
 published_on: '2026-12-18'
+photo: /img/ai/20261218_industry_mondutour-domestic-wellness-recoverynomics.webp
 ---
 모두투어가 휴식과 재충전을 앞세운 국내 웰니스 테마여행 상품을 강화한다. 한방 체험과 산림 휴양 같은 지역별 특화 콘텐츠를 상품에 넣는다.
 

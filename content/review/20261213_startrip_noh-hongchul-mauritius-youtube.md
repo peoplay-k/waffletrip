@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-dacd5f6f125c1b05e1f1504bab2da68418a0a9ae
 published_on: '2026-12-13'
+photo: /img/ai/20261213_startrip_noh-hongchul-mauritius-youtube.webp
 ---
 방송인 노홍철이 인도양으로 연말 여행을 떠났다.
 여행지는 섬나라 모리셔스다.

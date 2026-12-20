@@ -21,6 +21,7 @@ sources:
 status: published
 published_id: c-9a700e139f57bd5772d3e69779e6a31e20b45fe7
 published_on: '2026-12-18'
+photo: /img/ai/20261218_movie_king-lives-with-seoul-intl-film-awards-gallup.webp
 ---
 영화 '왕과 사는 남자'가 연말 시상식과 조사에서 나란히 웃었다. 서울국제영화대상에서 두 개의 상을 받았다. 주연 유해진은 올해를 빛낸 영화배우 1위에 올랐다.
 

@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-389c8b7541bb1ba284194cfc1e35dbc95aaa9680
 published_on: '2026-12-10'
+photo: /img/ai/20261210_drama_coupangplay-family-plan-2-dec18.webp
 ---
 '가족계획'이 2년 만에 돌아온다.
 쿠팡플레이의 첫 시즌제 시리즈다.

@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-7694f620de719500314720dd582acec75667e150
 published_on: '2026-12-11'
+photo: /img/ai/20261211_korea_donghae-city-tour-bus-half-price.webp
 ---
 강원 동해시의 시티투어버스가 연말 반값 행사를 연다. 겨울철 관광객을 붙잡으려는 행사다. 시의회는 한섬 관광지 지정 등 내년 관광 예산을 들여다봤다.
 

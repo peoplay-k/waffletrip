@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-0fd945e2bbf8a32280b807a4726e2bc53e6525a0
 published_on: '2026-12-14'
+photo: /img/ai/20261214_korea_cheongju-airport-5m-passengers.webp
 ---
 청주국제공항이 개항 이후 처음으로 연간 이용객 500만 명 고지를 넘었다. 충북도와 청주공항에 따르면 올해 들어 10일까지 누적 이용객은 501만 1469명이다.
 

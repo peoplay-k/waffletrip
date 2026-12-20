@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e8ecb45aa0867d6075a083ffbb13201205623398
 published_on: '2026-12-09'
+photo: /img/ai/20261209_laos_asean-ai-tourism-marketing.webp
 ---
 라오스 관광을 디지털 기술로 알리는 방안이 논의된다. 데이터와 인공지능, 스토리텔링을 결합해 한국인 관광객 유치 전략을 구체화하는 자리다.
 
