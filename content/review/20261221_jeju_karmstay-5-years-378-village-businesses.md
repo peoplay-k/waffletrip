@@ -7,16 +7,18 @@ kind: 해설
 title: 제주 마을여행 '카름스테이' 출범 5년…주민사업체 378곳으로 늘어
 source_name: ''
 source_url: ''
-summary: 제주 마을여행 브랜드 '카름스테이'가 출범 5년을 맞았다. 참여 주민사업체는 378곳으로 늘었다. 올해 '한국관광의 별' 장관상에 이어 우수 사업체 4곳도 선정됐다.
+summary: 제주 마을여행 브랜드 '카름스테이'가 출범 5년을 맞았다. 참여 주민사업체는 378곳으로 늘었다. 올해 '한국관광의 별' 장관상에
+  이어 우수 사업체 4곳도 선정됐다.
 sources:
 - https://www.yna.co.kr/view/AKR20261220015700056
 - https://www.news1.kr/local/jeju/6392655
 - https://www.jejusori.net/news/articleView.html?idxno=509419
 - https://www.seoul.co.kr/news/life/2026/12/17/20261217500204
-status: approved
+status: published
 photo: /img/ai/20261221_jeju_karmstay-5-years-378-village-businesses.webp
+published_id: c-922d9474de7cb4b78f48dc3066ad352572ed6c3e
+published_on: '2026-12-21'
 ---
-
 제주 마을에 머무는 여행 브랜드 '카름스테이'가 다섯 살이 됐다. 참여하는 주민사업체는 378곳으로 늘었다.
 
 ## 마을의 일상이 상품으로

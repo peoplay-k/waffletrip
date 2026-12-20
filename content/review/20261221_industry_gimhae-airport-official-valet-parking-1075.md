@@ -7,17 +7,19 @@ kind: 해설
 title: 김해공항, 21일부터 공식 주차대행 도입…여객 주차면 1075면 확보 효과
 source_name: ''
 source_url: ''
-summary: 김해국제공항에 21일부터 '공식 주차대행' 서비스가 운영된다. 공항 밖 주차공간을 써서 여객 주차면 1075면을 늘리는 효과를 낸다. 트리니티항공은 18일 부산~하네다 노선을 매일 왕복 1회로 열었다.
+summary: 김해국제공항에 21일부터 '공식 주차대행' 서비스가 운영된다. 공항 밖 주차공간을 써서 여객 주차면 1075면을 늘리는 효과를 낸다.
+  트리니티항공은 18일 부산~하네다 노선을 매일 왕복 1회로 열었다.
 sources:
 - https://www.newsis.com/view/NISX20261218_0003914665
 - https://stock.mk.co.kr/news/view/1220626
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500967
 - https://news.bbsi.co.kr/news/articleView.html?idxno=4125900
 - https://www.discoverynews.kr/news/articleView.html?idxno=1110291
-status: approved
+status: published
 photo: /img/ai/20261221_industry_gimhae-airport-official-valet-parking-1075.webp
+published_id: c-a3beb04c15ed309d9dec9350bf0775f2c060b56b
+published_on: '2026-12-21'
 ---
-
 김해국제공항에 21일부터 공식 주차대행 서비스가 도입된다.
 공항 밖 주차공간을 활용하는 방식이다.
 여객 주차면 1075면을 새로 확보하는 효과가 기대된다.

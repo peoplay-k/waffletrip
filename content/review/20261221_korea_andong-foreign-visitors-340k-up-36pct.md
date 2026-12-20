@@ -7,16 +7,18 @@ kind: 해설
 title: 안동 찾은 외국인 34만 명, 36% 늘어…한일정상회담·체류형 관광 효과
 source_name: ''
 source_url: ''
-summary: 올해 안동을 찾은 외국인이 34만 명으로 36% 늘었다. 안동시는 한일정상회담을 계기로 인지도가 올랐다고 밝혔다. 사계절 축제와 야간관광, '안동반값여행'도 넓혔다.
+summary: 올해 안동을 찾은 외국인이 34만 명으로 36% 늘었다. 안동시는 한일정상회담을 계기로 인지도가 올랐다고 밝혔다. 사계절 축제와 야간관광,
+  '안동반값여행'도 넓혔다.
 sources:
 - https://news.tf.co.kr/read/national/2403241.htm
 - https://www.asiatoday.co.kr/kn/view.php?key=20261220010007955
 - https://www.tournews21.com/news/articleView.html?idxno=150855
 - https://www.omate.kr/news/articleView.html?idxno=60357
-status: approved
+status: published
 photo: /img/ai/20261221_korea_andong-foreign-visitors-340k-up-36pct.webp
+published_id: c-57f245d2c1e5bdb7f2be842d682d77f4ce8bf0ce
+published_on: '2026-12-21'
 ---
-
 경북 안동을 찾는 외국인이 크게 늘었다. 올해 외국인 방문객은 34만 명으로 36% 증가했다.
 
 ## 한일정상회담이 알린 안동

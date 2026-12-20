@@ -7,16 +7,18 @@ kind: 해설
 title: 하와이 주립공원 '패스포트' 출시…크리스마스 연휴엔 강풍·큰 파도 예보
 source_name: ''
 source_url: ''
-summary: 하와이 주립공원국이 'Hawaiʻi State Parks Passport'를 내놨다. 크리스마스 연휴 주말엔 일부 지역에 강풍주의보 수준 바람이 예보됐다. 마우이 하나 하이웨이는 21~23일 전신주 공사가 있다.
+summary: 하와이 주립공원국이 'Hawaiʻi State Parks Passport'를 내놨다. 크리스마스 연휴 주말엔 일부 지역에 강풍주의보
+  수준 바람이 예보됐다. 마우이 하나 하이웨이는 21~23일 전신주 공사가 있다.
 sources:
 - https://mauinow.com/2026/12/18/discover-the-islands-with-the-new-hawai%ca%bbi-state-parks-passport/
 - https://www.hawaiinewsnow.com/2026/12/20/first-alert-forecast-more-showers-start-week-with-strong-winds-possible-christmas-day/
 - https://www.hawaiinewsnow.com/2026/12/20/first-alert-forecast-stronger-winds-enhanced-showers-huge-surf-horizon/
 - https://mauinow.com/2026/12/19/utility-work-in-hana-will-impact-traffic-along-hana-highway-dec-21-23/
-status: approved
+status: published
 photo: /img/ai/20261221_hawaii_state-parks-passport-christmas-wind-hana.webp
+published_id: c-01572ae7ddfd89a64a1a86022620ce913c0a777b
+published_on: '2026-12-21'
 ---
-
 하와이 주립공원을 도는 여행에 '여권'이 생겼다. 다만 크리스마스 연휴 날씨는 바람과 파도가 변수다.
 
 ## 주립공원 패스포트 출시

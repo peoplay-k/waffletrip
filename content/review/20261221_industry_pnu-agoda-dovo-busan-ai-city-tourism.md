@@ -7,15 +7,17 @@ kind: 해설
 title: 부산대·아고다·도보 트래블, AI로 외래객 동선 부산 골목까지 넓힌다
 source_name: ''
 source_url: ''
-summary: 부산대가 아고다, AI 여행 플랫폼 도보 트래블과 부산 관광 활성화에 나선다. 14일 지역 커피 프랜차이즈 컵넛까지 모여 협력 방안을 논의했다. 외래객 동선을 주요 관광지에서 골목상권까지 넓히는 구상이다.
+summary: 부산대가 아고다, AI 여행 플랫폼 도보 트래블과 부산 관광 활성화에 나선다. 14일 지역 커피 프랜차이즈 컵넛까지 모여 협력 방안을
+  논의했다. 외래객 동선을 주요 관광지에서 골목상권까지 넓히는 구상이다.
 sources:
 - https://mobile.busan.com/view/busan/view.php?code=2026121415144172658
 - https://www.mhns.co.kr/news/articleView.html?idxno=772685
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500935
-status: approved
+status: published
 photo: /img/ai/20261221_industry_pnu-agoda-dovo-busan-ai-city-tourism.webp
+published_id: c-bfe9aa1a561c5aedd17d5ad0350b589923c28ab5
+published_on: '2026-12-21'
 ---
-
 부산대학교가 글로벌 여행 플랫폼 아고다, AI 여행 플랫폼 도보 트래블(DOVO Travel)과 손잡고 부산 관광 활성화에 나선다.
 인공지능으로 외래객의 관광 동선을 넓히는 것이 목표다.
 

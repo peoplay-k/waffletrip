@@ -8,16 +8,18 @@ kind: 해설
 title: 로이킴, '놀면 뭐하니?' '95 서울가요제 대상…투어스 도훈 은상
 source_name: ''
 source_url: ''
-summary: MBC '놀면 뭐하니?'의 ''95 서울가요제' 대상은 로이킴이 받았다. 투어스(TWS) 도훈은 은상을 받았다. 로이킴은 "초심 다질 것"이라고 소감을 밝혔다.
+summary: MBC '놀면 뭐하니?'의 ''95 서울가요제' 대상은 로이킴이 받았다. 투어스(TWS) 도훈은 은상을 받았다. 로이킴은 "초심 다질
+  것"이라고 소감을 밝혔다.
 sources:
 - https://m.imbc.com/enews/view/528724
 - https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Wjg0MXl0aWU3TEhXMnM1RHV3d2NyS2VtcC02Q3lWUl9obEpsRnlDYk9HRmpWLTJzeVY4MnlXRGJFVXRKVDVCNlc4X2daVE5OUGtPbTNNbzNYczV1eHlmVWtkblQ?oc=5
 - https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrdE1KTDRzdzdvdlhGY3BTc3BuVUNReWxIc2RCd0ViMnhtcVI5QWpSTmN0eE9pc1FZaXJmREw3b0h5cXJxbEMwM1I3WXh2ZVhTLXdibENuZDlmNU9IQm5FRw?oc=5
 - https://enews.imbc.com/News/RetrieveNewsInfo/527893
 - https://enews.imbc.com/News/ViewAmp/528025
-status: approved
+status: published
+published_id: c-d621247edbef5bce15250a9b7bb68cdcd6b4dd6c
+published_on: '2026-12-21'
 ---
-
 가수 로이킴이 MBC 예능 '놀면 뭐하니?'의 ''95 서울가요제'에서 대상을 받았다.
 그룹 투어스(TWS)의 도훈은 은상을 차지했다.
 

@@ -8,13 +8,15 @@ kind: 보도자료
 title: '''우리말 겨루기'' 연말 특집 20대 실력자 편, 첫 도전 우승자 4명 재대결'
 source_name: ''
 source_url: ''
-summary: KBS1 '우리말 겨루기'가 21일 오후 7시 40분 연말 특집을 방송한다. 첫 도전에 우승한 20대 실력자 4명이 다시 맞붙는다. 역대 달인들의 영상 응원도 이어진다.
+summary: KBS1 '우리말 겨루기'가 21일 오후 7시 40분 연말 특집을 방송한다. 첫 도전에 우승한 20대 실력자 4명이 다시 맞붙는다.
+  역대 달인들의 영상 응원도 이어진다.
 sources:
 - https://program.kbs.co.kr/1tv/culture/woorimal
-status: approved
+status: published
 photo: /img/ai/20261221_tv_kbs1-woorimal-year-end-20s-champions.webp
+published_id: c-daccd6e6709e0679a9e4e597dc49b3a0f3f3ff04
+published_on: '2026-12-21'
 ---
-
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 우리말 겨루기 | 회차 · 연말 특집 20대 실력자 편
 > 방송 · 2026년 12월 21일(월) 오후 7시 40분

@@ -577,12 +577,14 @@
     },
     {
       "date": "2026-12-21",
-      "collected": 4283,
-      "published": 176,
-      "ours": 8,
+      "collected": 4097,
+      "published": 238,
+      "ours": 18,
       "failed_sources": [
-        "gn_osaka",
+        "gn_fnnews",
+        "gn_mcst",
         "guam_pdn",
+        "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",

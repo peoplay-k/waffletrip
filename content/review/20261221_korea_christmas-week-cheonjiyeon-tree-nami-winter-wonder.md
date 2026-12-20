@@ -7,15 +7,17 @@ kind: 해설
 title: 성탄 앞두고 천지연폭포 3m 트리·남이섬 '윈터원더'·울산항만공사 크리스마스 라운지
 source_name: ''
 source_url: ''
-summary: 제주 천지연폭포에 3m 크리스마스 트리 포토존이 생겼다. 남이섬 겨울축제 '윈터원더'는 24일 개막해 내년 2월 28일까지 이어진다. 울산항만공사는 21~23일 1층 라운지를 시민에게 연다.
+summary: 제주 천지연폭포에 3m 크리스마스 트리 포토존이 생겼다. 남이섬 겨울축제 '윈터원더'는 24일 개막해 내년 2월 28일까지 이어진다.
+  울산항만공사는 21~23일 1층 라운지를 시민에게 연다.
 sources:
 - http://www.jejunews.com/news/articleView.html?idxno=2229551
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73075
 - https://www.tournews21.com/news/articleView.html?idxno=150811
-status: approved
+status: published
 photo: /img/ai/20261221_korea_christmas-week-cheonjiyeon-tree-nami-winter-wonder.webp
+published_id: c-808a9e20174b6c1d8352eea682fbf8b05b80ff2d
+published_on: '2026-12-21'
 ---
-
 성탄절을 앞두고 국내 곳곳에 무료로 들를 수 있는 겨울 볼거리가 생겼다. 제주 천지연폭포에는 3m 트리 포토존이 섰다. 남이섬은 24일 겨울축제를 연다. 울산항만공사는 사흘간 라운지를 시민에게 연다.
 
 ## 제주 천지연폭포, 3m 트리 포토존

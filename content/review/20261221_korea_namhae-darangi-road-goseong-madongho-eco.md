@@ -7,16 +7,18 @@ kind: 해설
 title: 남해 다랭이바닷길 '관광도로 2호'·고성 마동호 '생태관광지역' 지정
 source_name: ''
 source_url: ''
-summary: 남해 '다랭이바닷길'이 대한민국 관광도로 2호가 됐다. 다랭이논에서 은모래비치까지 37㎞ 구간이다. 고성 마동호는 생태관광지역으로 새로 지정됐다.
+summary: 남해 '다랭이바닷길'이 대한민국 관광도로 2호가 됐다. 다랭이논에서 은모래비치까지 37㎞ 구간이다. 고성 마동호는 생태관광지역으로
+  새로 지정됐다.
 sources:
 - https://m.knnews.co.kr/mView.php?idxno=1557726
 - https://www.mediagn.co.kr/news/articleView.html?idxno=31836
 - https://www.yna.co.kr/view/AKR20261219030300530?section=local/all&input=feed_linkareer
 - https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743627
-status: approved
+status: published
 photo: /img/ai/20261221_korea_namhae-darangi-road-goseong-madongho-eco.webp
+published_id: c-497abe97cc54e9ba83436614a1d37e9bcc4479bb
+published_on: '2026-12-21'
 ---
-
 경남 남해안 두 곳이 같은 주에 정부 지정을 받았다. 남해는 바닷길로, 고성은 습지로다.
 
 ## 남해 해안 37㎞, 관광도로로

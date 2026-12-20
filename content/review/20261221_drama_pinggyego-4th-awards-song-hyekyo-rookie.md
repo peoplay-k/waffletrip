@@ -8,7 +8,8 @@ kind: 해설
 title: '''제4회 핑계고 시상식'' 공개…송혜교 신인상·지드래곤 우수상·유재석 감사상'
 source_name: ''
 source_url: ''
-summary: 유튜브 채널 '뜬뜬'이 20일 '제4회 핑계고 시상식'을 공개했다. 데뷔 30주년 송혜교가 신인상을 받았다. 지드래곤은 우수상, 유재석은 감사상을 받았다.
+summary: 유튜브 채널 '뜬뜬'이 20일 '제4회 핑계고 시상식'을 공개했다. 데뷔 30주년 송혜교가 신인상을 받았다. 지드래곤은 우수상, 유재석은
+  감사상을 받았다.
 sources:
 - https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuVTROTUpjYmlEZXd3VnVFazY2TFpRbnRXZ0VRYm5UdGE2NG5fVy1iSzdDZ3lNMDFWNGxmb190NU1VTUdwTWs4ZXRfNVIzOEFCWS04dA?oc=5
 - https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHZm44cldSOElHVzQ3bENaNFg5ZjFnb2ZJNUpQNG8yWERtcnYwekZmZlE1YTZYYmY0VnVKMjk5OVNmYzVVcjFCTTMxeDBCLUdvRDlvRUhOVm5tOXVfLVF4TA?oc=5
@@ -18,10 +19,11 @@ sources:
 - https://www.starnewskorea.com/star/2026/12/20/2026122023395315160
 - https://www.news1.kr/entertain/broadcast-tv/6392438
 - https://www.etoday.co.kr/news/view/2662458
-status: approved
+status: published
 photo: /img/ai/20261221_drama_pinggyego-4th-awards-song-hyekyo-rookie.webp
+published_id: c-4169b57efd62bb705d9f5f3b667467163d92cebf
+published_on: '2026-12-21'
 ---
-
 유튜브 채널 '뜬뜬'이 20일 '제4회 핑계고 시상식' 영상을 공개했다.
 데뷔 30주년을 맞은 배우 송혜교가 신인상을 받았다.
 가수 지드래곤은 우수상, 유재석은 감사상을 받았다.
