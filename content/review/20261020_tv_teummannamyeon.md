@@ -13,6 +13,7 @@ summary: SBS 예능 '틈만나면,'이 10월 20일 밤 9시 방송됩니다. 유
 status: published
 published_id: c-aa340d1e5fba3eee318434697436b347942bd490
 published_on: '2026-10-20'
+photo: /img/ai/20261020_tv_teummannamyeon.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 틈만나면,

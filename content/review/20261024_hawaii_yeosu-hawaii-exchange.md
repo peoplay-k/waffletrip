@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-46d0c91bb8bd50ff77245e66c094dd8d061f1b59
 published_on: '2026-10-24'
+photo: /img/ai/20261024_hawaii_yeosu-hawaii-exchange.webp
 ---
 여수와 하와이가 섬이라는 공통점을 고리로 교류에 나섰다. 여수시는 하와이 카운티 대표단과 친환경농업과 바이오연료, 관광 분야의 협력 방안을 논의했다.
 

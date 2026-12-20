@@ -12,6 +12,7 @@ published_on: '2026-09-19'
 sources:
 - https://www.nst.com.my/news/nation/2026/09/1535065/kota-kinabalu-airport-runway-reopens-after-repair-safety-checks
 - https://theedgemalaysia.com/node/818454
+photo: /img/ai/20260919_kota_airport_runway.webp
 ---
 코타키나발루 국제공항(KKIA) 활주로가 보수 작업과 안전 점검을 마치고 다시 열렸다. 활주로는 현지시간 목요일 밤 11시 30분부터 정상 운영되고 있다.
 

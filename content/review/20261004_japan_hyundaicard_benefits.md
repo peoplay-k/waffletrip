@@ -14,6 +14,7 @@ published_on: '2026-10-06'
 sources:
 - http://www.koreaittimes.com/news/articleView.html?idxno=157774
 - https://www.ezyeconomy.com/news/articleView.html?idxno=240356
+photo: /img/ai/20261004_japan_hyundaicard_benefits.webp
 ---
 현대카드가 10월 연휴를 앞두고 항공 마일리지와 호텔 포인트, 해외 결제 할인에 일본 현지 제휴 혜택까지 묶은 카드 상품과 서비스를 내놨다. 해외여행 준비 단계부터 현지 결제까지 쓸 수 있는 혜택을 늘린 것이다.
 

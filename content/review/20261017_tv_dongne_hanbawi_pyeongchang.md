@@ -13,6 +13,7 @@ summary: KBS1 '동네 한 바퀴' 390화 '인생, 소설이 되다'가 17일 오
 status: published
 published_id: c-b6629d61ef0c34f3b256fd3d5e8da749e9bd715e
 published_on: '2026-10-17'
+photo: /img/ai/20261017_tv_dongne_hanbawi_pyeongchang.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 동네 한 바퀴 | 회차 · 제390화 인생, 소설이 되다 – 강원특별자치도 평창군

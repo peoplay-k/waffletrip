@@ -9,6 +9,7 @@ summary: "다낭이 아고다의 2026년 상반기 예약 데이터 기준 아�
 status: published
 published_id: c-cc9a7df4d96910cc13f3d717fee13e0239fad72a
 published_on: '2026-09-12'
+photo: /img/ai/20260912_danang_repeat_visitors.webp
 ---
 다낭이 아고다의 2026년 상반기 예약 데이터 기준 아시아 도시 재방문율 순위에서 지난해보다 두 계단 오른 6위를 기록했다. 베트남은 국가 단위로 일본·태국에 이어 3위에 올랐다.
 

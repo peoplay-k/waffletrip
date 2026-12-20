@@ -13,6 +13,7 @@ sources:
 - https://www.sisa-news.com/news/article.html?no=276212
 - https://news.bbsi.co.kr/news/articleView.html?idxno=4107217
 - https://www.gukjenews.com/news/articleView.html?idxno=3698803
+photo: /img/ai/20260918_taiwan_daegu_charter.webp
 ---
 대구시가 대만 타이중과 타이베이를 찾아 관광객 유치 마케팅을 벌였다. 대만은 대구공항 입국객 가운데 가장 큰 비중을 차지하는 시장으로, 대구시는 이번 방문에서 전세기 유치와 관광객 확대를 목표로 내걸었다.
 

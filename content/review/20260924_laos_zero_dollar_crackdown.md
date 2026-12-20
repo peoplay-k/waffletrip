@@ -12,6 +12,7 @@ published_on: '2026-09-24'
 sources:
 - https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/21/zero-dollar-tours-and-wildlife-trade-face-tighter-scrutiny-in-laos
 - https://travelmole.com/news/laos-cracks-down-zero-dollar-tours
+photo: /img/ai/20260924_laos_zero_dollar_crackdown.webp
 ---
 라오스 당국이 '제로달러 투어'와 여기에 연계된 불법 야생동물 거래에 대한 단속을 사흘 새 두 차례 공식화했다. 관광업체가 규정을 어기면 면허 정지와 벌금 등의 조치를 받을 수 있다고 경고했다.
 

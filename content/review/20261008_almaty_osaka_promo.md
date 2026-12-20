@@ -15,6 +15,7 @@ sources:
 - https://www.discoverynews.kr/news/articleView.html?idxno=1103427
 - https://www.ttlnews.com/news/articleView.html?idxno=3149846
 - https://www.haveagood-holiday.com/ko/articles/hotel-new-otani-osaka-autumn-consecutive-stay-credit-plan-2026
+photo: /img/ai/20261008_almaty_osaka_promo.webp
 ---
 카자흐스탄 국적 항공사 에어아스타나가 11월 30일부터 알마티-도쿄 나리타 직항을 새로 띄운다. 호텔 뉴 오타니 오사카는 11월 30일까지 1박당 5,000엔 크레딧과 무료 주차를 주는 가을 연박 플랜을 운영한다.
 

@@ -14,6 +14,7 @@ sources:
 - https://news.sbs.co.kr/news/endPage.do?news_id=N1008770532
 - https://www.gukjenews.com/news/articleView.html?idxno=3705772
 - https://www.slist.kr/news/articleView.html?idxno=767741
+photo: /img/ai/20260926_japan_surcharge_and_capacity.webp
 ---
 유류할증료 상승이 동남아 노선을 직격한 것과 달리 일본·중국 노선 여객은 20%대 늘었다. 엔저·무비자 효과와 인천공항 경유 환승 수요 증가가 배경으로 꼽히며, 같은 시기 일본 관광 업계는 국제 협약을 맺고 에어프레미아는 삿포로 신규 취항 프로모션을 내놨다.
 

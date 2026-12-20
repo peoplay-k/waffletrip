@@ -15,6 +15,7 @@ sources:
 - https://www.vietnam.vn/ko/du-lich-da-nang-dat-13-giai-thuong-tai-world-travel-awards-2026
 - https://www.vietnam.vn/ko/du-lich-da-nang-thang-lon-voi-13-giai-thuong-tai-world-travel-awards-2026
 - https://www.vietnam.vn/ko/an-hai-festival-2026-tao-dau-an-moi-cho-du-lich-bien-da-nang
+photo: /img/ai/20261006_danang_awards.webp
 ---
 베트남 다낭이 2026년 월드트래블어워드(WTA)에서 아시아 부문 7개, 베트남 부문 6개 등 총 13개 부문 상을 받았다. 비슷한 시기 17일 동안 이어진 '2026 안하이 축제'도 막을 내렸다.
 

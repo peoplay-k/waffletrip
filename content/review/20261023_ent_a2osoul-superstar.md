@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-aad6c714c87d8f79c592fee0636076ff92f9af5d
 published_on: '2026-10-23'
+photo: /img/ai/20261023_ent_a2osoul-superstar.webp
 ---
 이수만 키 프로듀서가 제작한 신인 보이그룹 A2O 소울이 11월 9일 첫 앨범 'SUPERSTAR(슈퍼스타)'를 발매한다. 데뷔 약 한 달 만에 나오는 앨범이다.
 

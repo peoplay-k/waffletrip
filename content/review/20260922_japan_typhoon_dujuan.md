@@ -13,6 +13,7 @@ sources:
 - https://www.gukjenews.com/news/articleView.html?idxno=3702454
 - https://news.bbsi.co.kr/news/articleView.html?idxno=4107796
 - https://www.mediafine.co.kr/news/articleView.html?idxno=90439
+photo: /img/ai/20260922_japan_typhoon_dujuan.webp
 ---
 대형 태풍 '두쥐안'이 21일 일본 도쿄 수도권에 접근하면서 항공편 275편 이상이 취소되고 철도 운행도 잇따라 멈췄다. 강풍으로 도쿄 게임쇼가 조기 폐쇄됐고 수천 가구에 정전이 발생했다.
 

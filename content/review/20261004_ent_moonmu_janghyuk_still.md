@@ -15,6 +15,7 @@ published_on: '2026-10-06'
 sources:
 - https://www.newscj.com/news/articleView.html?idxno=3436551
 - https://www.newsbuzz.co.kr/news/articleView.html?idxno=25572
+photo: /img/ai/20261004_ent_moonmu_janghyuk_still.webp
 ---
 배우 장혁이 고구려의 전쟁 영웅이자 독재자 연개소문으로 변신했다. KBS 2TV 새 대하드라마 '문무'가 첫 스틸을 공개하며 11월 첫 방송을 예고했다.
 

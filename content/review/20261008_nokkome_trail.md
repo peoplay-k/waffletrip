@@ -13,6 +13,7 @@ published_id: c-d7dd54187eab0633173cfc23047a352ef995e1d4
 published_on: '2026-10-08'
 sources:
 - http://www.jejunews.com/news/articleView.html?idxno=2228080
+photo: /img/ai/20261008_nokkome_trail.webp
 ---
 제주시가 애월읍 노꼬메오름 일대에 국가생태탐방로 조성사업을 마쳤다. 족은노꼬메오름과 큰노꼬메오름, 궷물오름을 잇는 9.43㎞ 구간에 18억원이 투입됐다.
 

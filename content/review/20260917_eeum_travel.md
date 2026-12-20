@@ -12,6 +12,7 @@ published_on: '2026-09-17'
 sources:
 - http://www.ttlnews.com/news/articleView.html?idxno=3143881
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72103
+photo: /img/ai/20260917_eeum_travel.webp
 ---
 서울시관광협회가 서울시 보호대상아동을 대상으로 한 제주 치유여행 '2026 이음여행'을 마무리했다. 여행은 8월 24일부터 9월 4일까지 제주에서 회차별 2박 3일 일정으로 진행됐다.
 

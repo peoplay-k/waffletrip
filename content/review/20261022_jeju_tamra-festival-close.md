@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-6b67c169f8e21387754dd5156108a479a7f183ce
 published_on: '2026-10-23'
+photo: /img/ai/20261022_jeju_tamra-festival-close.webp
 ---
 제65회 탐라문화제가 21일 제주시민복지타운광장에서 막을 내렸다. 17일부터 닷새 동안 4개 마당, 16개 프로그램이 이어졌다.
 

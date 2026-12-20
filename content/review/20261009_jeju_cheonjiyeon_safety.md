@@ -13,6 +13,7 @@ published_id: c-31772227cd33339688cae47fdf93c474b635c483
 published_on: '2026-10-09'
 sources:
 - http://www.jejunews.com/news/articleView.html?idxno=2228099
+photo: /img/ai/20261009_jeju_cheonjiyeon_safety.webp
 ---
 제주특별자치도의회 행정사무감사에서 민간 관광시설에 엄격한 안전기준을 요구하기 전에 도·시가 운영하는 공영관광지부터 안전관리를 점검해야 한다는 지적이 나왔다. 계기는 천지연폭포에서 발생한 사망사고다.
 

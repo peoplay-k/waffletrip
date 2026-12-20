@@ -13,6 +13,7 @@ published_id: c-ae0f614643536d8516a26f78188cb2176169425b
 published_on: '2026-10-10'
 sources:
 - http://www.onews.tv/news/articleView.html?idxno=288764
+photo: /img/ai/20261010_japan_okinawa_modetour.webp
 ---
 모두투어가 오키나와에서 깊이 있게 쉬는 프리미엄 체류 상품 기획전을 열었다. 엔화 약세와 짧은 이동 거리에 힘입어 올해 3분기 모두투어의 일본 여행 송객 인원은 전년 동기 대비 31.7% 늘었다.
 

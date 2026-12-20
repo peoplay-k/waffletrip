@@ -9,6 +9,7 @@ summary: 카테고리 4 허리케인 로웰이 카우아이·니이하우에 다
 status: published
 published_id: c-18c53dca481aeb2afe9958911681e2b7987964bb
 published_on: '2026-09-09'
+photo: /img/ai/20260909_hawaii_lowell.webp
 ---
 카테고리 4 허리케인 로웰이 카우아이·니이하우에 다가오면서 허리케인 경보가 내려지고 리후에 공항 항공편이 멈췄다. 로웰은 9월 8일 오후 모든 경보가 해제됐으며, 확인된 피해는 오아후 마카하 콘도미니엄 침수다.
 

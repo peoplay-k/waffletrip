@@ -11,6 +11,7 @@ published_id: c-bed94ffed7f91de65596d0a5b5ce88774e95008d
 published_on: '2026-09-18'
 sources:
 - https://visasnews.com/en/laos-temporarily-extends-e-visa-validity-from-60-to-180-days/
+photo: /img/ai/20260918_laos_evisa_extension.webp
 ---
 라오스 당국이 전자비자(e-Visa) 승인서 유효기간을 기존 60일에서 180일로 한시적으로 늘렸다. 여행자에게 발송되는 승인 통보서에도 이 조치가 명시되고 있다.
 

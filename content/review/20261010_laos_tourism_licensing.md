@@ -13,6 +13,7 @@ published_id: c-de6a5fdf89bbc1c893e78d78146b113aeded484e
 published_on: '2026-10-10'
 sources:
 - https://laotiantimes.com/2026/10/09/laos-shifts-tourism-licensing-powers-to-provincial-district-authorities/
+photo: /img/ai/20261010_laos_tourism_licensing.webp
 ---
 라오스 정부가 관광업 허가 권한을 지방·지구 당국으로 넘기기로 했다. 제로달러 투어와 야생동물 관련 위반에 대한 단속도 강화해 현지 관광업체를 보호한다는 방침이다.
 

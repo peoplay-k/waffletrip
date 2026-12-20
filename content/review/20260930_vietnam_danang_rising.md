@@ -13,6 +13,7 @@ published_on: '2026-10-02'
 sources:
 - https://www.vietnam.vn/ko/da-nang-ghi-dau-an-voi-13-giai-thuong-tai-world-travel-awards-2026
 - https://www.ajunews.com/amp/20260928084733869
+photo: /img/ai/20260930_vietnam_danang_rising.webp
 ---
 다낭이 2026년 아시아·오세아니아·인도양 지역 월드 트래블 어워드에서 13개 상을 받았다. 짧아진 추석 연휴로 근거리 해외여행 수요가 몰리면서 다낭과 나트랑은 인기 여행지로도 꼽혔다.
 

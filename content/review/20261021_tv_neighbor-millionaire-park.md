@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-cdb1f124005fcaf31379d9213e6eb66cdc1f18f0
 published_on: '2026-10-21'
+photo: /img/ai/20261021_tv_neighbor-millionaire-park.webp
 ---
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 서장훈의 이웃집 백만장자

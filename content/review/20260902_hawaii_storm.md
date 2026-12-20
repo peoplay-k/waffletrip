@@ -9,6 +9,7 @@ summary: "열대성 폭풍 로웰과 카리나가 동시에 하와이 인근으�
 status: published
 published_id: c-f858426d92f6fe21b440696997346a65f743e70e
 published_on: '2026-09-02'
+photo: /img/ai/20260902_hawaii_storm.webp
 ---
 열대성 폭풍 로웰과 카리나가 동시에 하와이 인근으로 다가오고 있다. 공식 예보는 로웰이 하와이 남쪽을 지날 것으로 보고 있지만, 예보 기관은 두 폭풍의 예상 경로에 불확실성이 크다고 밝혔다.
 

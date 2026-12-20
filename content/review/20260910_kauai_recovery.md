@@ -9,6 +9,7 @@ summary: 허리케인 로웰이 지나간 카우아이의 리후에 공항이 �
 status: published
 published_id: c-a5911ba8a9be497027995aef8207f85c95438fd4
 published_on: '2026-09-10'
+photo: /img/ai/20260910_kauai_recovery.webp
 ---
 허리케인 로웰이 지나간 카우아이의 리후에 공항이 다시 열렸지만 항구는 닫혀 있고 섬 대부분 지역에 전기가 끊겨 있다. 그린 주지사는 카우아이 피해액이 4억 달러를 넘을 것으로 보고 연방정부에 재난 선포를 요청했다.
 

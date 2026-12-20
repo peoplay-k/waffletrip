@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-8ec0d660829e192dcb303b73db75351ee9d61f58
 published_on: '2026-10-23'
+photo: /img/ai/20261023_industry_hanatour-siemreap-charter.webp
 ---
 하나투어가 12월 24일부터 내년 2월 28일까지 인천-시엠립 직항 전세기를 운영한다. 트리니티항공을 이용해 유네스코 세계문화유산 앙코르와트로 가는 길을 넓혔다.
 

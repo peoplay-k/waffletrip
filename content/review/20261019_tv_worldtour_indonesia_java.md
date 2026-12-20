@@ -13,6 +13,7 @@ summary: EBS1 '세계테마기행' '섬.숨.삶, 인도네시아' 1부가 19일 
 status: published
 published_id: c-b43323afb1772208eb480aa6c429eba8e4d82028
 published_on: '2026-10-19'
+photo: /img/ai/20261019_tv_worldtour_indonesia_java.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 회차 · '섬.숨.삶, 인도네시아' 1부

@@ -23,6 +23,7 @@ sources:
 - https://www.obsnews.co.kr/news/articleView.html?idxno=1538597
 - https://www.ppss.kr/news/articleView.html?idxno=312185
 - https://www.hankyung.com/article/202609233176H
+photo: /img/ai/20260925_ent_chuseok_boxoffice.webp
 ---
 영화 '암살자(들)'이 추석 연휴 첫날 관객 28만 명을 모으며 박스오피스 1위에 올랐다. 23일 한국 영화 세 편이 나란히 개봉한 가운데 '타짜: 벨제붑의 노래'는 2위로 출발했고, 공포영화 '살목지'는 누적 관객 324만 명을 넘겼다.
 

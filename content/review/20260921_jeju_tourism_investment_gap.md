@@ -11,6 +11,7 @@ published_id: c-1dc7b7918ea92b6bb91d785b19feadbaa2c3c6eb
 published_on: '2026-09-21'
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=506725
+photo: /img/ai/20260921_jeju_tourism_investment_gap.webp
 ---
 17.6조원 규모로 승인된 제주 관광개발사업의 실제 투자실적률이 당초 계획의 절반 수준인 52.2%에 그쳤다. 도민고용률과 지역업체참여율도 계획에 못 미쳤다.
 

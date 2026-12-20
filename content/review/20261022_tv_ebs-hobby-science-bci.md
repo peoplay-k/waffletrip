@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6595f895a359d7f1794a85a71cd309e3a5e9f316
 published_on: '2026-10-22'
+photo: /img/ai/20261022_tv_ebs-hobby-science-bci.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학

@@ -23,6 +23,7 @@ sources:
 - https://www.yna.co.kr/view/AKR20260919026600051
 - https://www.munhwa.com/article/11619432
 - https://www.hani.co.kr/arti/culture/entertainment/1279467.html
+photo: /img/ai/20260925_ent_startrip_week.webp
 ---
 이번 주 스타들은 토론토와 베네치아, 타이베이, 도쿄를 거쳤고 다음 달에는 일본 감독이 서울을 찾는다. 이민호는 '암살자(들)'로 토론토국제영화제 갈라 전 회차를 매진시켰고, 박지현은 한국 여배우 최초로 국제 에미상 후보에 올랐다.
 

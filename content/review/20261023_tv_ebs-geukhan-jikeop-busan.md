@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-02c298655a1b084ccf150b144451a3b70155cd68
 published_on: '2026-10-23'
+photo: /img/ai/20261023_tv_ebs-geukhan-jikeop-busan.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 극한직업 | 편 · 부산 야시장과 일본행 크루즈

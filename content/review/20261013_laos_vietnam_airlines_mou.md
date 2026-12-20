@@ -14,6 +14,7 @@ published_on: '2026-10-13'
 sources:
 - https://www.vietnam.vn/ko/vietnam-airlines-bat-tay-doi-tac-lao-campuchia-thuc-day-du-lich-dong-duong
 - https://www.vietnam.vn/ko/vietnam-airlines-bat-tay-doi-tac-tai-lao-campuchia-thuc-day-du-lich-dong-duong
+photo: /img/ai/20261013_laos_vietnam_airlines_mou.webp
 ---
 베트남항공이 라오스·캄보디아 파트너사와 국경을 넘는 관광 상품 개발과 항공 연결성 확대를 위한 양해각서(MOU) 두 건을 맺었다. 인도차이나 3국을 잇는 관광 연결을 넓히려는 행보다.
 

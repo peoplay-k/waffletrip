@@ -13,6 +13,7 @@ summary: KBS2 음악 오디션 '해피투게더-혼자가 아니어서 좋아'�
 status: published
 published_id: c-728538de5aebdfc61255bdd046d51a2f2087a369
 published_on: '2026-10-16'
+photo: /img/ai/20261016_tv_happytogether_final.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 해피투게더-혼자가 아니어서 좋아 | 회차 · 12회(마지막 회)

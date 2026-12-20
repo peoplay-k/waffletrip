@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-43acdda826c15bfa838aa6403c0bb6e99fa1c657
 published_on: '2026-10-23'
+photo: /img/ai/20261023_tv_ebs-yeohaeng-andong.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 최태성 서경석의 여행본색 | 편 · 갈동? 말동? 안동!

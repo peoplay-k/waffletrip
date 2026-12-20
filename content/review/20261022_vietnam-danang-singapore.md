@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-4c77263941176be4f21227437559a426c7bed724
 published_on: '2026-10-22'
+photo: /img/ai/20261022_vietnam-danang-singapore.webp
 ---
 올해 1~9월 다낭을 방문한 싱가포르 관광객이 10만 5천 명을 넘어 지난해 같은 기간보다 37.3% 늘었다. 다낭시는 고소득 해외 관광객을 겨냥해 홍보와 기업 연계, 상품 개발을 넓히고 있다.
 

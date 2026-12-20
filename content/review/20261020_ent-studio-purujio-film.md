@@ -17,6 +17,7 @@ sources:
 - https://www.hankyung.com/article/202610190866i
 - https://www.obsnews.co.kr/news/articleView.html?idxno=1540858
 - https://www.hyunbulnews.com/news/articleView.html?idxno=505852
+photo: /img/ai/20261020_ent-studio-purujio-film.webp
 ---
 대우건설 자회사 스튜디오 푸르지오의 첫 투자 작품인 영화 '여전히 찬란하게'가 10월 21일 전국 개봉한다. 배우 김혜자가 9년 만에 스크린에 서는 작품으로, 건설사가 문화 콘텐츠 투자로 영역을 넓힌 사례다.
 

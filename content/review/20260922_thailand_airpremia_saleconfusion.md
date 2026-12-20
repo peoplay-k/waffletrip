@@ -12,6 +12,7 @@ published_on: '2026-09-22'
 sources:
 - https://www.thetrippick.com/news/articleView.html?idxno=4238
 - https://biz.chosun.com/industry/company/2026/09/21/FTODQSUUJNB6TMIBXJKWUPNJBI/
+photo: /img/ai/20260922_thailand_airpremia_saleconfusion.webp
 ---
 에어프레미아가 9월 15일부터 28일까지 전 노선을 대상으로 최대 85% 할인 특가를 판매한다. 인천~삿포로 노선에만 9월 30일까지 적용되는 5% 할인코드 프로모션과는 별개다.
 

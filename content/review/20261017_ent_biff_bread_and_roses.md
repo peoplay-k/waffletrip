@@ -14,6 +14,7 @@ published_id: c-9b352524634a2973b113f7de27307b98f8758335
 published_on: '2026-10-17'
 sources:
 - https://news.sbs.co.kr/news/endPage.do?news_id=N1008800523&plink=ORI&cooper=RSS
+photo: /img/ai/20261017_ent_biff_bread_and_roses.webp
 ---
 인도 영화 '빵과 책'이 제31회 부산국제영화제(BIFF) 경쟁 부문인 부산어워드 대상을 받았다. 마지드 마지디 감독의 작품으로, 15일 폐막식에서 수상이 발표됐다.
 

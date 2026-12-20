@@ -13,6 +13,7 @@ summary: EBS1 '취미는 과학'이 16일 밤 10시 50분 후성유전학을 주
 status: published
 published_id: c-1301e979cd520cf188380bd0deb951cfa5ab1ed3
 published_on: '2026-10-16'
+photo: /img/ai/20261016_tv_hobby_science_epigenetics.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학 | 회차 · 후성유전학, 유전자의 운명을 바꿀 수 있을까

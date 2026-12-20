@@ -20,6 +20,7 @@ sources:
 - https://sports.donga.com/ent/article/all/20261020/134871656/1
 - https://www.yonhapnewstv.co.kr/news/AKR20261018134455vjD
 - https://m.newspim.com/news/view/20261019000069
+photo: /img/ai/20261020_ent-boxoffice-roundup.webp
 ---
 영화 '암살자(들)'이 개봉 5주 차에도 한국영화 박스오피스 1위를 지키며 누적 관객 326만 명을 넘었다. '타짜: 벨제붑의 노래'는 191만 명을 넘어 한국 상업영화 좌석 판매율 1위에 올랐고, 21일 개봉하는 '실낙원'은 개봉 전부터 한국영화 예매율 1위를 지키고 있다.
 

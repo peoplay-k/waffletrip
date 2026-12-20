@@ -14,6 +14,7 @@ published_on: '2026-10-09'
 sources:
 - https://www.vietnam.vn/ko/khach-nga-tang-manh-nha-trang-khanh-hoa-dinh-hinh-du-lich-4-mua
 - https://www.vietnam.vn/ko/nha-trang-xay-dung-diem-den-an-toan-van-minh-than-thien
+photo: /img/ai/20261009_vietnam_nhatrang_russian_surge.webp
 ---
 러시아 관광객 복귀세로 베트남 나트랑-칸호아 지역이 계절을 가리지 않는 연중 관광지로 떠오르며 방문객 수와 항공편 네트워크가 늘고 있다. 늘어난 방문객과 교통량으로 현지 행정 당국의 관리 부담도 커졌다.
 

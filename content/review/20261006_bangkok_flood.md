@@ -15,6 +15,7 @@ sources:
 - https://www.jnilbo.com/news/articleView.html?idxno=90000069264
 - https://www.vietnam.vn/ko/thai-lan-bangkok-ngap-lut-tiep-tuc-cat-giam-cac-chuyen-bay
 - https://www.asiatoday.co.kr/kn/view.php?key=20260929010010159
+photo: /img/ai/20261006_bangkok_flood.webp
 ---
 태국 방콕을 덮친 폭우로 수완나품 국제공항의 운항과 수하물 처리가 동시에 마비됐다. 한국인 승객 수백명이 10시간 넘게 발이 묶였고, 타이항공은 예정 항공편의 30%를 줄이기로 했다.
 

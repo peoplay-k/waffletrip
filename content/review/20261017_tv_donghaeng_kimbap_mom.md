@@ -13,6 +13,7 @@ summary: KBS1 '동행' 579회가 17일 오후 6시 방송된다. 홀로 아들 �
 status: published
 published_id: c-c208668edf082cbc8ba9b117773c8befb435c0f6
 published_on: '2026-10-17'
+photo: /img/ai/20261017_tv_donghaeng_kimbap_mom.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 동행 | 회차 · 제579회 김밥 엄마와 건희의 인생 달리기

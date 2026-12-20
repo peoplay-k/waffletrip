@@ -9,6 +9,7 @@ summary: "대만관광서가 9월부터 재방문 관광객과 MICE·인센티�
 status: published
 published_id: c-2c040ac9240ab8c55731a6842c54cf0a6a8100a5
 published_on: '2026-09-16'
+photo: /img/ai/20260916_taiwan_revisit_incentive.webp
 ---
 대만관광서가 9월부터 재방문 관광객과 MICE·인센티브 투어를 겨냥한 '관광 투 트랙' 전략을 시행하고 있다. 재방문객에게 최대 8000대만달러를 지원한다는 내용은 9월 11일 발표에 처음 나왔고, 9월 14일 정책 소개에서는 빠졌다.
 

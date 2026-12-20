@@ -11,6 +11,7 @@ published_id: c-fb61c773430136fd1bb6e8a3ab07acde59757f7e
 published_on: '2026-09-24'
 sources:
 - https://www.discoverynews.kr/news/articleView.html?idxno=1102463
+photo: /img/ai/20260924_thailand_kpop_subculture_tat.webp
 ---
 태국관광청이 글로벌 K팝 팬덤을 겨냥한 '서브컬처 경제(Sub-Culture Economy)' 전략을 본격 가동했다. 첫 무대는 그룹 블랙핑크 멤버 지수(JISOO)의 신곡 'CLICK' 뮤직비디오 촬영지인 방콕 시암 어메이징 파크(Siam Amazing Park)다.
 

@@ -15,6 +15,7 @@ sources:
 - https://www.vietnam.vn/ko/thai-lan-mo-cac-kenh-khan-cap-ho-tro-du-khach-trong-vung-lut-bangkok
 - https://www.vietnam.vn/ko/thai-lan-trien-khai-giai-phap-khan-ho-tro-khach-ra-san-bay
 - https://ko.laodong.vn/ban-tin/can-canh-tham-hoa-ngap-lut-tai-thu-do-bangkok-thai-lan-1773335.ldo
+photo: /img/ai/20260928_thailand_bangkok_flood_travelers.webp
 ---
 방콕에 폭우와 침수가 이어지며 교통이 크게 막히자 태국 당국이 비상 조치를 잇달아 내놨다. 주민과 관광객의 공항 이동을 돕고 항공편 지연·결항 문제를 처리하는 한편, 침수 지역 관광객을 위한 긴급 지원 채널도 열었다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-f3db815428aa24b6ee797d0d3de797c307f17d7a
 published_on: '2026-10-24'
+photo: /img/ai/20261024_tv_kbs-sarangi-onda-24.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 사랑이 온다 | 회차 · 24회

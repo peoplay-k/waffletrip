@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-44d17d9744b48e9799bb533d329dec2c2354fef5
 published_on: '2026-10-22'
+photo: /img/ai/20261022_tv_ebs-myungui-kidney.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 명의

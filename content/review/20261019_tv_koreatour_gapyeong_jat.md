@@ -13,6 +13,7 @@ summary: EBS1 '한국기행' '익어가는 가을' 1부가 19일 밤 9시 35분 
 status: published
 published_id: c-dab73e1d06b79d52f70acb9e0b8e02aa09cb2993
 published_on: '2026-10-19'
+photo: /img/ai/20261019_tv_koreatour_gapyeong_jat.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 회차 · '익어가는 가을' 1부

@@ -13,6 +13,7 @@ sources:
 - https://beatofhawaii.com/kauai-reopening-but-six-famous-parks-remain-closed/
 - https://www.hawaiinewsnow.com/2026/09/19/insurance-helping-hawaii-conservationists-repair-coral-reefs-after-lala-lowell-storms/
 - https://www.discoverynews.kr/news/articleView.html?idxno=1102054
+photo: /img/ai/20260919_hawaii_kauai_reef_recovery.webp
 ---
 허리케인 로웰이 지나간 카우아이에서 도로 복구는 진전되고 있지만 주요 주립공원 여섯 곳은 재개 날짜 없이 폐쇄돼 있다. 하와이 산호초는 허리케인 라라와 로웰이 남긴 피해를 보험금으로 복구하고 있고, 와이키키는 10월 레스토랑 위크를 준비하고 있다.
 

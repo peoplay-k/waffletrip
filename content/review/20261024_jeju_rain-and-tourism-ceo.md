@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-c8099be9b5a96c43dcecb58d204d41dd91808aca
 published_on: '2026-10-24'
+photo: /img/ai/20261024_jeju_rain-and-tourism-ceo.webp
 ---
 태풍 참피의 간접 영향으로 제주에 23일 낮부터 26일까지 비가 이어지는 곳이 있다. 제주관광공사 제7대 사장 후보자로 문성종 제주한라대학교 교수가 지명됐으며, 인사청문회는 11월 5일 열린다.
 

@@ -13,6 +13,7 @@ summary: EBS1 'AI 석학 특강 - 넥스트 비전'이 10월 20일 오후 5시 5
 status: published
 published_id: c-29eaecc2a6451eb484f400de140f78af2724315c
 published_on: '2026-10-20'
+photo: /img/ai/20261020_tv_ebs-ai-jeffdean.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · AI 석학 특강 - 넥스트 비전

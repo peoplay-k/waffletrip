@@ -12,6 +12,7 @@ published_id: c-196f265862f84568f1f888ae6a10357f9d3cbd46
 published_on: '2026-09-29'
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72183
+photo: /img/ai/20260929_taiwan_tpo_good_tourism.webp
 ---
 글로벌도시관광진흥기구(TPO)가 대만 타이중에서 열린 제10차 포럼에서 새 비전 '굿투어리즘(Good Tourism)'을 처음 선포했다. 관광객 수를 늘리는 것을 넘어 관광이 도시에 남기는 가치에 주목하겠다는 내용이다.
 

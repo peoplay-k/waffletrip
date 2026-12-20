@@ -13,6 +13,7 @@ published_id: c-75fd2e72912d85e82877baca90816a3bc241df7a
 published_on: '2026-10-14'
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=507324
+photo: /img/ai/20261014_jeju_usfk_best_pacific.webp
 ---
 제주가 주한미군을 상대로 한 국내 휴양지 선호도 조사에서 1위에 올랐다. 제주는 '베스트 오브 더 퍼시픽' 독자 투표에서 '최고의 국내 휴양지'로 선정됐다.
 

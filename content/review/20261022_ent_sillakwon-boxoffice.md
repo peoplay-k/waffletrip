@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-05c1825b503e614e1bd8e61b1e4de12eafa589d6
 published_on: '2026-10-22'
+photo: /img/ai/20261022_ent_sillakwon-boxoffice.webp
 ---
 연상호 감독의 심리 스릴러 '실낙원'이 개봉 첫날 2만625명을 동원해 한국영화 박스오피스 1위에 올랐다. 전체 박스오피스 1위는 '극장판 치이카와: 인어 섬의 비밀'이 8일 연속으로 지키고 있다.
 

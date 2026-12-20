@@ -13,6 +13,7 @@ published_id: c-b00f972ce56442f2cbbf3f958d6a302b030057d5
 published_on: '2026-10-08'
 sources:
 - https://www.consumuch.com/news/articleView.html?idxno=79191
+photo: /img/ai/20261008_bangkok_flood_pax.webp
 ---
 태국 방콕 폭우로 타이항공 항공편이 잇따라 지연·결항하면서 대체 항공권을 다시 사거나 수하물을 제때 받지 못한 승객 피해 사례가 나왔다. 앞서 불거진 운항 차질과 최고경영자(CEO) 해임 사태가 승객 개개인의 피해로 이어진 것이다.
 

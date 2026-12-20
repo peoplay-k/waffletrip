@@ -14,6 +14,7 @@ published_id: c-a801c4bdf0e823861d4d0df55d4e63e9d287b1be
 published_on: '2026-10-06'
 sources:
 - https://www.newsin.co.kr/news/articleView.html?idxno=134113
+photo: /img/ai/20261004_ent_cyber_cartel_release.webp
 ---
 거대 기업이 지배하는 디스토피아 미래 도시를 그린 네오 SF 스릴러 '사이버 카르텔'이 10월 8일 개봉을 확정했다. 개봉 확정과 함께 위험천만한 미래 도시의 모습을 담은 메인 포스터도 공개됐다.
 

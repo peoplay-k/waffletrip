@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-ea2f7df1be621ca16dac7c4a57be1f5ed73d340d
 published_on: '2026-10-22'
+photo: /img/ai/20261021_tv_ingangeukjang-hyewon.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 편성 · 5부작 '새콤달콤 혜원이 왔다!' 중 4부

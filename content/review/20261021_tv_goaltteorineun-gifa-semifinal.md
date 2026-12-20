@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a56580d0489655ea628c233fd8188dcb838b3d9e
 published_on: '2026-10-21'
+photo: /img/ai/20261021_tv_goaltteorineun-gifa-semifinal.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 골 때리는 그녀들

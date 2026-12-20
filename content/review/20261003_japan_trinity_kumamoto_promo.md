@@ -15,6 +15,7 @@ sources:
 - https://www.mt.co.kr/industry/2026/09/29/2026092908404121055
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72218
 - http://www.travelnbike.com/news/articleView.html?idxno=92809
+photo: /img/ai/20261003_japan_trinity_kumamoto_promo.webp
 ---
 트리니티항공이 구마모토공항과 함께 인천~구마모토 노선 공동 프로모션을 진행한다. 프로모션은 10월 11일까지이며, 10월 1일부터 12월 31일까지 탑승하는 항공권을 최대 15% 할인된 가격에 살 수 있다.
 

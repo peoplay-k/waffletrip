@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-036c1b69ca1d043d98d7456d84ca3fc7ce68b569
 published_on: '2026-10-23'
+photo: /img/ai/20261023_industry_exchange-rate-drop.webp
 ---
 주요 해외여행 목적지 통화의 원화 환산 가치가 낮아지면서 여행객들의 환율 부담이 가벼워졌다. 일본 엔화는 100엔당 830원대, 호주달러는 1호주달러당 930원대로 내려왔다.
 

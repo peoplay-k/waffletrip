@@ -13,6 +13,7 @@ summary: EBS1 '건축탐구 집' '제주가 좋아 지은 집'이 20일 밤 9시
 status: published
 published_id: c-4d0a0b54b85328fb7a73e2ad7390f4bd9b8d559e
 published_on: '2026-10-19'
+photo: /img/ai/20261019_tv_architecture_jeju_house.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 건축탐구 집 | 회차 · '제주가 좋아 지은 집'

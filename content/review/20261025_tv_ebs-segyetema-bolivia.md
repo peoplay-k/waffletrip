@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-3dc16e5e7bda9f1bae69f33857eddd468084c82e
 published_on: '2026-10-25'
+photo: /img/ai/20261025_tv_ebs-segyetema-bolivia.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 주제 · 우유니를 품은 나라, 볼리비아

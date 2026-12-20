@@ -14,6 +14,7 @@ sources:
 - https://www.vietnam.vn/ko/nghi-quyet-26-tao-da-de-da-nang-vuon-tam-do-thi-le-hoi
 - https://www.vietnam.vn/ko/nghi-quyet-26-goi-ten-do-thi-le-hoi-da-nang-dung-truoc-van-hoi-lon
 - https://www.vietnam.vn/ko/da-nang-huong-toi-dong-khach-luu-tru-dai-ngay-tu-nga-va-cis
+photo: /img/ai/20260926_vietnam_danang_festival_city.webp
 ---
 베트남 정치국 결의안 26호가 '축제 도시' 개념을 국가 경제·관광 인프라 목록에 처음 넣으면서 다낭이 10년 가까이 다져온 축제 도시 이미지가 국가전략에 이름을 올렸다. 같은 주 다낭시는 한국에 이어 러시아·CIS 지역 장기 체류 관광객을 유치하기 위한 파트너십 행사를 열었다.
 

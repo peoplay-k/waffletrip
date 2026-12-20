@@ -9,6 +9,7 @@ summary: 허리케인 로웰이 지나간 지 나흘째인 9월 10일(목)에도
 status: published
 published_id: c-d005fb78aa042dc01529263c24b297e69677cace
 published_on: '2026-09-11'
+photo: /img/ai/20260911_kauai_airport_wait.webp
 ---
 허리케인 로웰이 카우아이를 지나간 지 나흘째인 10일(목)에도 섬 가구의 44%가 정전 상태다. 다시 문을 연 리후에 공항은 비상전력으로 운영되고 있어 보안검색에 두 시간이 걸린다.
 

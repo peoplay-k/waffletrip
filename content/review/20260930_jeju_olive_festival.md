@@ -12,6 +12,7 @@ published_id: c-2b36fa788042ea56da4a8cb056b3f304962a6cbc
 published_on: '2026-10-02'
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=506915
+photo: /img/ai/20260930_jeju_olive_festival.webp
 ---
 제주올리브영농조합법인과 제주올리브연구회가 10월 3일부터 5일까지 서귀포시 대정읍 일대에서 '2026 제주 올리브 축제'를 연다. 올리브 수확과 바닷길 걷기를 함께 즐기는 가을 축제다.
 

@@ -14,6 +14,7 @@ published_on: '2026-10-17'
 sources:
 - https://www.vietnam.vn/ko/hai-chuyen-tau-viet-nam-vao-top-20-dep-nhat-the-gioi-nam-2026
 - https://www.vietnam.vn/ko/tuyen-tau-hue-da-nang-vao-top-10-chuyen-tau-hoa-dep-nhat-the-gioi-nam-2026
+photo: /img/ai/20261017_vietnam_train_condenast_top20.webp
 ---
 콘데 나스트 트래블러(미국판) 독자투표로 뽑은 '2026년 세계에서 가장 아름다운 기차여행 20선'에 후에-다낭 노선의 두 열차가 이름을 올렸다. '베트남 센트럴 헤리티지 커넥션'이 10위, '더 비에티지 바이 아난타라'가 14위다.
 

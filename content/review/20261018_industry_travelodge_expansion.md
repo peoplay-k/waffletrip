@@ -13,6 +13,7 @@ published_id: c-ca2d6072749eebd60297d0accc7a44b479192262
 published_on: '2026-10-18'
 sources:
 - http://www.inews24.com/view/2015990
+photo: /img/ai/20261018_industry_travelodge_expansion.webp
 ---
 명동 중심이던 호텔 체인 트레블로지가 강남으로 무대를 넓힌다. 오피스 건물을 호텔로 바꾸는 방식으로 내년 서울에 3곳을 더 열고, 2030년까지 국내 호텔을 30개로 늘릴 계획이다.
 

@@ -23,6 +23,7 @@ sources:
 - https://www.imaeil.com/page/view/2026092218495563626
 - https://www.edaily.co.kr/News/Read?newsId=04204966645582416&mediaCodeNo=257
 - https://www.topstarnews.net/news/articleView.html?idxno=16207750
+photo: /img/ai/20260925_ent_biff_preview.webp
 ---
 10월 6일 개막하는 제31회 부산국제영화제가 뉴 커런츠상 심사위원으로 리마 다스·샨주오롱·심은경을, 올해의 배우상 심사위원으로 유연석·고아성을 확정했다. 칸 영화제 여우주연상 수상자 샤를로트 갱스부르가 부산을 찾고, 수입사 찬란의 초청작 6편과 영화 '사피엔스'는 예매 오픈과 함께 매진됐다.
 

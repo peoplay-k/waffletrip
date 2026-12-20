@@ -15,6 +15,7 @@ sources:
 - https://www.vietnam.vn/ko/da-nang-thuc-day-du-lich-xanh-ben-vung
 - https://www.vietnam.vn/ko/du-lich-xanh-da-nang-tim-loi-giai-cho-bai-toan-phat-trien-ben-vung
 - https://www.vietnam.vn/ko/don-dong-khach-mo-co-hoi-kinh-doanh-tai-da-nang
+photo: /img/ai/20261016_vietnam_danang_green_tourism.webp
 ---
 다낭이 '다낭 그린 스테이' 숙박 모델과 플라스틱 폐기물 감소, 청정에너지 도입을 축으로 친환경 관광 체질 개선에 나섰다. 목적지 수용 능력 관리와 지역 문화 연계 상품 개발도 함께 추진한다.
 

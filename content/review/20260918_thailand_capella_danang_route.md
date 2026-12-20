@@ -13,6 +13,7 @@ sources:
 - https://www.gukjenews.com/news/articleView.html?idxno=3698948
 - https://www.vietnam.vn/ko/ngay-1-12-thai-airways-khai-truong-duong-bay-moi-ket-noi-da-nang-voi-bangkok
 - https://www.vietnam.vn/ko/ket-noi-du-lich-thuong-mai-da-nang-tai-thai-lan
+photo: /img/ai/20260918_thailand_capella_danang_route.webp
 ---
 방콕의 럭셔리 호텔 카펠라 방콕이 '2026 세계 50대 호텔'에서 2위에 올랐다. 타이항공은 12월 1일 다낭과 방콕을 잇는 신규 노선을 취항하고, 방콕에서는 '2026 태국-베트남 주간' 행사가 열리고 있다.
 

@@ -14,6 +14,7 @@ published_on: '2026-10-07'
 sources:
 - https://newsk.net/sg/?idx=174946205&bmode=view
 - https://www.yna.co.kr/view/AKR20261003036000104
+photo: /img/ai/20261007_thai_airways_ceo.webp
 ---
 방콕 폭우로 수완나품 국제공항의 운항과 수하물 처리가 동시에 마비된 사태의 책임을 물어 타이항공이 최고경영자(CEO) 교체에 나섰다. 타이항공 이사회는 차이 암시리 CEO에 대한 직무 정지와 해임 절차에 착수했다.
 

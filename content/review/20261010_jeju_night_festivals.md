@@ -15,6 +15,7 @@ sources:
 - https://www.jejusori.net/news/articleView.html?idxno=507167
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500516
 - https://www.jejusori.net/news/articleView.html?idxno=507232
+photo: /img/ai/20261010_jeju_night_festivals.webp
 ---
 제주시 원도심에서 야간관광 축제가, 서귀포항에서는 은갈치 축제가 잇따라 열린다. 원도심 축제에는 2000명이 밤길을 걸을 것으로 기대된다.
 

@@ -13,6 +13,7 @@ sources:
 - https://www.sisajournal-e.com/news/articleView.html?idxno=423925
 - https://www.jejusori.net/news/articleView.html?idxno=506831
 - http://www.jejunews.com/news/articleView.html?idxno=2227892
+photo: /img/ai/20260925_jeju_chuseok_weather_trend.webp
 ---
 짧아진 추석 연휴에 먼 여행지 대신 제주·일본처럼 가까운 곳을 짧게 다녀오는 여행객이 늘었다는 분석이 나왔다. 정작 제주 하늘은 연휴 내내 흐리고 후반에는 비까지 내릴 전망이다.
 

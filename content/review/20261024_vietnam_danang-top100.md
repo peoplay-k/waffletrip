@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-c8e5ed448819dc3c27496810446240c939e3176c
 published_on: '2026-10-24'
+photo: /img/ai/20261024_vietnam_danang-top100.webp
 ---
 다낭시 문화체육관광국이 23일 '2026 다낭 100대 명소'를 발표했다. 접수된 후보 1,500건 가운데 100곳을 골라 정체성·맛·청결함·평온함·순간·삶 여섯 테마로 나눴다.
 

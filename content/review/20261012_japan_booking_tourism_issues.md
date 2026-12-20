@@ -11,6 +11,7 @@ summary: 부킹닷컴이 일본 관광업계 포럼에서 외국인 관광객의
 status: published
 published_id: c-8efdb08b01c41a2e7a8da8eeca8d91c82928256d
 published_on: '2026-10-12'
+photo: /img/ai/20261012_japan_booking_tourism_issues.webp
 ---
 부킹닷컴이 일본 관광업계 포럼에서 외국인 관광객의 특정 지역 쏠림과 숙박업계 인력난을 일본 관광산업의 과제로 짚었다. 참석자들은 인공지능(AI)과 디지털 기술을 활용한 대응 방안을 논의했다.
 

@@ -13,6 +13,7 @@ published_on: '2026-09-29'
 sources:
 - https://www.shinailbo.co.kr/news/articleView.html?idxno=5065754
 - https://www.chosun.com/economy/industry-company/2026/09/25/4MX7E2WJZ5F4NKVV6Z3WHIODUA/
+photo: /img/ai/20260929_vietnam_airseoul_fire_followup.webp
 ---
 지난 24일 다낭행 에어서울 항공기에서 난 보조배터리 화재가 인명피해 없이 진압됐다. 항공사가 대체 항공편을 투입하면서 승객들은 예정보다 2시간 50분 늦게 출발했다.
 

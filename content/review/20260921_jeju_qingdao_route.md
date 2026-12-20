@@ -11,6 +11,7 @@ published_id: c-b58407c1da7df69e5d30c1a333cca5a5639ecfd7
 published_on: '2026-09-21'
 sources:
 - http://www.jejunews.com/news/articleView.html?idxno=2227841
+photo: /img/ai/20260921_jeju_qingdao_route.webp
 ---
 위성곤 제주도지사가 다이빙 주한중국대사를 만나 제주~칭다오 카페리 항로의 정상화를 요청했다. 제주도는 노선 운영을 두고 중국 측 선사와 협상을 벌이고 있다.
 

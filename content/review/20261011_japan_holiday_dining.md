@@ -14,6 +14,7 @@ published_on: '2026-10-11'
 sources:
 - https://www.haveagood-holiday.com/ko/articles/four-seasons-tokyo-otemachi-festive-afternoon-tea-2026
 - https://www.haveagood-holiday.com/ko/articles/royal-park-hotel-iconic-osaka-midosuji-holiday-season-menu-2026
+photo: /img/ai/20261011_japan_holiday_dining.webp
 ---
 포시즌스 호텔 도쿄 앳 오테마치가 11월 16일부터 북유럽풍 크리스마스 애프터눈 티를 선보인다. 로얄 파크 호텔 아이코닉 오사카 미도스지는 10월 9일부터 노엘 디너·런치·애프터눈 티 예약을 받기 시작했다.
 

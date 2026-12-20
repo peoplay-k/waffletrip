@@ -15,6 +15,7 @@ sources:
 - https://www.etnews.com/20260916000329
 - https://www.ngetnews.com/news/articleView.html?idxno=553298
 - https://www.mk.co.kr/en/culture/12151244
+photo: /img/ai/20260917_hotel_vs_people.webp
 ---
 괌 관광 재도약을 두고 호텔과 정부가 서로 다른 전략을 내세우고 있다. 롯데호텔 괌은 익숙함과 기본기로 가족 여행객을 공략하고, 괌정부관광청은 차모로 환대와 정체성을 앞세워 사람과 문화 중심 여행지로 이미지를 바꾸려 한다.
 

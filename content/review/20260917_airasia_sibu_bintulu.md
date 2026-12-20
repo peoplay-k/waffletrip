@@ -12,6 +12,7 @@ published_on: '2026-09-17'
 sources:
 - https://kuchingborneo.info/airasia-starts-kota-kinabalu-sibu-and-kota-kinabalu-bintulu-flights-in-november-2026/
 - https://www.nomadlawyer.org/airasia-restores-kota-kinabalu-bintulu-sibu-flights-2026
+photo: /img/ai/20260917_airasia_sibu_bintulu.webp
 ---
 에어아시아가 11월부터 코타키나발루에서 사라왁 주 시부(Sibu)와 빈툴루(Bintulu)로 가는 직항 노선을 재개한다. 사바 주와 사라왁 주를 잇는 항공편이 늘면서 코타키나발루를 거쳐 보르네오 안쪽으로 들어가는 여행 동선이 넓어진다.
 

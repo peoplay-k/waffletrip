@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-652b0f4163a074fae382bf9259721be3274f779c
 published_on: '2026-10-21'
+photo: /img/ai/20261021_tv_gachi-samsida-378.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 황신혜의 같이 삽시다 | 회차 · 378회

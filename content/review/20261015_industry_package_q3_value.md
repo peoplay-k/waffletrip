@@ -14,6 +14,7 @@ published_on: '2026-10-15'
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500520
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500534
+photo: /img/ai/20261015_industry_package_q3_value.webp
 ---
 여름 성수기와 추석이 낀 3분기에도 해외 패키지 여행객이 줄었다. 장거리 여행지가 크게 빠진 가운데 쇼핑·옵션을 뺀 중고가 패키지는 오히려 비중을 키웠다.
 

@@ -16,6 +16,7 @@ sources:
 - https://news.kbs.co.kr/news/view.do?ncd=8671834
 - https://news.jkn.co.kr/post/997710
 - https://news.sbs.co.kr/news/endPage.do?news_id=N1008770532
+photo: /img/ai/20260927_japan_flight_demand.webp
 ---
 올해 1~8월 국제선 여객이 6,843만 5천 명으로 지난해 같은 기간보다 9.8% 늘었다. 일본·중국행은 20%대 증가율을 보였지만 동남아행은 유류할증료 부담으로 줄었다.
 

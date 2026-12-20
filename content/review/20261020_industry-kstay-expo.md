@@ -15,6 +15,7 @@ sources:
 - https://www.tournews21.com/news/articleView.html?idxno=146070
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72386
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72373
+photo: /img/ai/20261020_industry-kstay-expo.webp
 ---
 공유숙박 창업에 대한 관심은 높지만 실제 창업까지 넘어야 할 문턱은 여전히 높다. 국내 최초 공유숙박 박람회 'K-Stay EXPO 2026'의 현장 조사에서 이런 간극이 드러났다.
 

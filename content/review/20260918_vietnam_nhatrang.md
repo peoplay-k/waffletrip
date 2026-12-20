@@ -12,6 +12,7 @@ published_on: '2026-09-18'
 sources:
 - https://www.vietnam.vn/ko/nha-trang-lot-top-2-diem-den-duoc-khach-han-quoc-tim-kiem-dip-chuseok
 - https://ko.laodong.vn/xa-hoi/ga-nha-trang-khong-di-doi-khoi-trung-tam-huong-toi-diem-du-lich-van-hoa-1767010.ldo
+photo: /img/ai/20260918_vietnam_nhatrang.webp
 ---
 베트남 나트랑이 올해 추석 연휴 한국인 관광객이 가장 많이 검색한 해외 여행지 순위에서 도쿄에 이어 2위에 올랐다. 비슷한 시기 나트랑의 오래된 기차역은 옮기지 않고 현재 자리에 보존해 문화 관광지로 만드는 방향이 정해졌다.
 

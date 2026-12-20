@@ -25,6 +25,7 @@ sources:
 - https://www.nc.press/news/articleView.html?idxno=627123
 - https://sports.donga.com/ent/article/all/20260922/134721944/1
 - https://www.khan.co.kr/article/202609241856011
+photo: /img/ai/20260925_ent_october_drama_ott.webp
 ---
 tvN 20주년 특별기획 '100일의 거짓말', MBC 금토드라마 '라이어', 라이프타임 '밑도 끝도 없이, 너다'가 10월 첫 방송을 앞뒀다. SBS 새 예능 '거장항준'은 10월 15일 시작하고, 넷플릭스 '대환장 기안장 시즌2'는 공개 이틀 만에 국내 1위에 올랐다.
 

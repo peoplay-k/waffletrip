@@ -14,6 +14,7 @@ published_on: '2026-10-20'
 sources:
 - https://www.tournews21.com/news/articleView.html?idxno=146173
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72393
+photo: /img/ai/20261020_industry-fiji-airways.webp
 ---
 피지항공이 2027년 도쿄·홍콩·싱가포르 등 아시아 주요 노선의 운항 횟수를 늘린다. 이번 증편으로 아시아 노선 좌석이 12만5000석 늘어나며, 피지로 가는 항공편 선택지가 넓어진다.
 

@@ -15,6 +15,7 @@ sources:
 - https://www.onews.tv/news/articleView.html?idxno=288521
 - https://www.vietnam.vn/ko/hieu-ung-eurovision-khien-nhu-cau-du-lich-bangkok-cua-nguoi-viet-tang-manh
 - http://www.indifocus.kr/82793
+photo: /img/ai/20261007_bangkok_eurovision.webp
 ---
 11월 태국 방콕에서 처음 열리는 '유로비전 아시아 그랜드파이널'을 앞두고 방콕 숙소 검색량이 지난해보다 14% 늘었다. 베트남 여행객의 방콕 숙소 검색량은 105% 늘어 더 큰 폭으로 뛰었다.
 

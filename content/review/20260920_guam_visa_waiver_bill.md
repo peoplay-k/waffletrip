@@ -13,6 +13,7 @@ sources:
 - https://www.islapublic.org/news/2026-09-15/delegates-want-to-expand-visa-waiver-program-to-improve-tourism-in-guam-cnmi
 - https://www.guampdn.com/news/25k-more-visitors-11m-projected-from-philippines-inclusion-in-guam-cnmi-visa-waiver-program/article_70809519-1532-4123-8aaa-4183728aa132.html
 - https://www.kuam.com/story/364065178/our-lives-depend-on-it-guam-and-cnmi-push-visa-waiver-expansion-in-congress
+photo: /img/ai/20260920_guam_visa_waiver_bill.webp
 ---
 괌-북마리아나 무비자 프로그램에 필리핀을 추가하고 베트남·태국·인도네시아·인도·몽골까지 자격을 넓히는 법안이 의회에 발의됐다. 필리핀 편입 효과만 방문객 2만5000명, 직접 지출 약 1100만 달러로 추산됐다.
 

@@ -9,6 +9,7 @@ summary: "괌정부관광청이 '2026 메가 팸투어'를 계기로 괌을 관�
 status: published
 published_id: c-2a0155de363558f1d7623398fb03184ef333f6ae
 published_on: '2026-09-13'
+photo: /img/ai/20260913_guam_megafam_wellness.webp
 ---
 괌정부관광청이 '2026 메가 팸투어'를 계기로 괌을 관광상품이 아닌 '사람·문화·관계' 중심의 여행지로 내세우는 브랜드 전환에 나섰다. 같은 주 롯데면세점은 13년간 운영해 온 괌공항 매장을 접기로 했다.
 

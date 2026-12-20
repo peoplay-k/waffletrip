@@ -14,6 +14,7 @@ published_on: '2026-10-19'
 sources:
 - http://www.jejunews.com/news/articleView.html?idxno=2228286
 - https://www.jejusori.net/news/articleView.html?idxno=507474
+photo: /img/ai/20261019_jeju_olle_walking_festival.webp
 ---
 '2026 제주올레걷기축제'가 11월 5일부터 7일까지 제주올레 19·20코스(제주시 조천~김녕~하도 일원)에서 열린다. 제주도가 주최하고 사단법인 제주올레가 주관하며, 주제는 '올레길에서 행복하라!'다.
 

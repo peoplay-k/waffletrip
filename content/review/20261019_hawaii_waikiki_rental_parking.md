@@ -13,6 +13,7 @@ published_id: c-39cc1ed0bb10dd4418233f981589dfe1c0239f94
 published_on: '2026-10-19'
 sources:
 - https://beatofhawaii.com/the-259-rental-car-bargain-has-a-530-waikiki-parking-problem/
+photo: /img/ai/20261019_hawaii_waikiki_rental_parking.webp
 ---
 와이키키에서 7일 259달러짜리 렌터카를 구해도 호텔 주차비를 함께 계산하면 사정이 달라진다. 일부 리조트에서는 차를 갖고 있는 비용이 렌트비 자체보다 더 비싸질 수 있다.
 

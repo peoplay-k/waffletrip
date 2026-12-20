@@ -13,6 +13,7 @@ summary: EBS1 경제 다큐멘터리 '은행 너머 은행' 1부 '은행이 사�
 status: published
 published_id: c-2336180cf811c6a3732712c5e6ac8c062fdd142b
 published_on: '2026-10-17'
+photo: /img/ai/20261017_tv_bank_beyond_bank.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 은행 너머 은행(Beyond Bank) | 회차 · 1부 '은행이 사라졌다'

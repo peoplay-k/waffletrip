@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-79b6bba5f7e35e939a3763a0ec8cd378f0b75043
 published_on: '2026-10-23'
+photo: /img/ai/20261023_tv_mbc-insaeng-naejo.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 인생도 각본이 필요해 | 회차 · 2회

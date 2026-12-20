@@ -21,6 +21,7 @@ sources:
 - http://www.acn-news.com/news/articleView.html?idxno=13074
 - https://www.mhns.co.kr/news/articleView.html?idxno=762264
 - https://www.baccro.com/news/articleView.html?idxno=66497
+photo: /img/ai/20261003_ent_biff_opening.webp
 ---
 제31회 부산국제영화제(BIFF)가 10월 6일부터 15일까지 열흘간 영화의전당 등 부산 곳곳에서 열린다. 59개국 247편의 공식 초청작이 상영되며, 김종관 감독의 '낮과 밤은 서로에게'가 개막작으로 세계 최초 공개된다.
 

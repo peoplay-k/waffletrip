@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-8b5114efac4c7d2e63a820a33ecb950a9d7e7e44
 published_on: '2026-10-25'
+photo: /img/ai/20261025_tv_ebs-jisikchannel-e-mosquito.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 지식채널e

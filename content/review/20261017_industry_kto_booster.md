@@ -13,6 +13,7 @@ published_id: c-3c7112c4c34d00325d6e7021cf00c4194debd00c
 published_on: '2026-10-17'
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72350
+photo: /img/ai/20261017_industry_kto_booster.webp
 ---
 한국관광공사가 민간업계·지자체와 함께 인구감소지역의 관광 수요를 만드는 신규 사업 '지역관광 부스터'를 본격 추진한다. 외지인 방문이 적은 지역의 관광 매력을 알려 실제 방문과 지역 소비로 이어지게 하는 것이 목표다.
 

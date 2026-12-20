@@ -13,6 +13,7 @@ published_id: c-7f561b8f796a996b892e20e4b42332a8c4a3ab09
 published_on: '2026-10-10'
 sources:
 - https://www.vietnam.vn/ko/du-lich-thai-lan-lo-that-thu-vi-ngap-lut
+photo: /img/ai/20261010_thai_flood_tourism_loss.webp
 ---
 방콕 등 태국 여러 지역의 광범위한 홍수가 성수기 관광에 타격을 줬다. 황금연휴 기간 태국을 찾은 중국인 관광객 수는 예상치를 밑돌았다.
 

@@ -11,6 +11,7 @@ published_id: c-07405d964d245ef286b605083f39ad08d3f79338
 published_on: '2026-09-17'
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500365
+photo: /img/ai/20260917_golf_bangkok_pattaya.webp
 ---
 올겨울 태국 골프 여행 수요는 새로운 목적지보다 수요가 검증된 방콕과 파타야에 몰릴 전망이다. 기온과 습도가 낮아지는 11월부터 2월까지가 골프 여행에 유리한 시기로 꼽힌다.
 

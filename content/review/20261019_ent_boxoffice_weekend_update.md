@@ -17,6 +17,7 @@ sources:
 - https://www.bntnews.co.kr/article/view/bnt202610190003
 - https://www.mt.co.kr/entertainment/2026/10/19/2026101908547238611
 - https://www.nc.press/news/articleView.html?idxno=628829
+photo: /img/ai/20261019_ent_boxoffice_weekend_update.webp
 ---
 영화 '암살자(들)'이 20일 연속 한국영화 박스오피스 1위를 지키며 누적 관객 324만 명을 넘어 2026년 한국영화 흥행 4위에 올랐다. 같은 기간 주말(16~18일) 전체 박스오피스 1위는 '극장판 치이카와: 인어 섬의 비밀'이 37만8,484명으로 차지했다.
 

@@ -14,6 +14,7 @@ published_id: c-db9e1b8fb490f25c43046bde067b107806d9aeb0
 published_on: '2026-10-19'
 sources:
 - https://m.newspim.com/news/view/20261019000069
+photo: /img/ai/20261019_ent_sillakwon_hawaii_festival.webp
 ---
 연상호 감독의 영화 '실낙원'이 제46회 하와이국제영화제에 공식 초청되고 해외 118개국에 판매됐다. 영화는 10월 21일 국내 개봉한다.
 

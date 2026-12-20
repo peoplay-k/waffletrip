@@ -12,6 +12,7 @@ published_on: '2026-09-22'
 sources:
 - http://www.jejunews.com/news/articleView.html?idxno=2227848
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500427
+photo: /img/ai/20260922_jeju_chuseok_airport_and_route.webp
 ---
 추석 연휴 제주공항 이용객이 43만여 명에 이를 것으로 전망된다. 인천에서 제주로 가는 유일한 국내선은 겨울에도 운항을 이어가지만 여전히 한 항공사가 혼자 맡고 있다.
 

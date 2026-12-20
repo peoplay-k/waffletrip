@@ -13,6 +13,7 @@ published_id: c-f4ade1557c0d38b38b2dca38b5118f38f457e4f7
 published_on: '2026-10-18'
 sources:
 - https://www.surprisenews.kr/news/articleView.html?idxno=708040
+photo: /img/ai/20261018_vietnam_danang_mice_growth.webp
 ---
 다낭시가 2026년 마이스(MICE) 방문객 약 9만3000명 유치를 목표로 세웠다. 전년보다 12% 늘어난 규모로, 호텔들도 비즈니스 행사에 맞춘 운영 방식을 새로 선보이고 있다.
 

@@ -12,6 +12,7 @@ published_on: '2026-09-21'
 sources:
 - https://www.stvnews.kr/news/articleView.html?idxno=16345
 - https://biz.newdaily.co.kr/site/data/html/2026/09/20/2026092000012.amp.html
+photo: /img/ai/20260921_vietnam_shilla_hanoi.webp
 ---
 호텔신라가 10월 23일 베트남 하노이에 5성급 라이프스타일 호텔 '신라모노그램 하노이 웨스트레이크'를 연다. 신라모노그램 브랜드로는 네 번째, 베트남에서는 다낭에 이어 두 번째 거점으로, 휴양 중심이던 공략 지역을 하노이의 비즈니스 수요까지 넓힌다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e512a5706e3bee0e8cd901fd069ac00ef44b84da
 published_on: '2026-10-22'
+photo: /img/ai/20261022_tv_ebs-great-minds-parijs.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 위대한 수업, 그레이트 마인즈 | 주제 · 필리프 판 파레이스의 '21세기 정의론'

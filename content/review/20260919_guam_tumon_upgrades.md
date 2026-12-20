@@ -14,6 +14,7 @@ sources:
 - https://www.gukjenews.com/news/articleView.html?idxno=3699645
 - https://www.daehanilbo.co.kr/news/articleView.html?idxno=66941
 - https://www.fnnews.com/news/202609181452191280
+photo: /img/ai/20260919_guam_tumon_upgrades.webp
 ---
 괌 투몬 지역의 일요 야시장이 개장 1년 만에 관광객과 현지인이 함께 찾는 명소로 자리잡았다. 같은 지역의 럭셔리 호텔 더 츠바키 타워는 수영장에서 해변으로 바로 내려가는 투숙객 전용 계단을 새로 열었다.
 

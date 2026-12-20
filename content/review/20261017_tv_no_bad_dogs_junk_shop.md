@@ -13,6 +13,7 @@ summary: EBS1 '세상에 나쁜 개는 없다'가 17일 밤 10시 만물상을 �
 status: published
 published_id: c-edca3948870647e110abe0b4f893bd95b09143d4
 published_on: '2026-10-17'
+photo: /img/ai/20261017_tv_no_bad_dogs_junk_shop.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세상에 나쁜 개는 없다 | 회차 · 만물상 할머니와 수상한 개들

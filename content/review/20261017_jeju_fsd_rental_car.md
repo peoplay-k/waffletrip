@@ -13,6 +13,7 @@ published_id: c-3f67d2de4284451f43d09984097c8fb7bb10296f
 published_on: '2026-10-17'
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=507464
+photo: /img/ai/20261017_jeju_fsd_rental_car.webp
 ---
 제주 렌터카 시장에 테슬라의 주행 보조 기술인 FSD Lite를 탑재한 차량이 등장했다. SK렌터카를 비롯한 일부 업체가 관광객이 주로 이용하는 렌터카에 이 기술을 투입하고 있다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e11dc9258972a6f4bf2338185e4e0caddd1ccdad
 published_on: '2026-10-22'
+photo: /img/ai/20261022_tv_ebs-blank-interview.webp
 ---
 > **공개 정보**
 > 채널 · 유튜브 EBSCulture, 학교 밖 청소년 플랫폼 '유스캠퍼스' | 프로그램 · 블랭크(BLANK)

@@ -17,6 +17,7 @@ sources:
 - https://www.yonhapnewstv.co.kr/news/AKR20261015123527bYl
 - https://www.koreaes.com/news/articleView.html?idxno=406715
 - https://www.dailian.co.kr/news/view/1701903/%EC%A0%9C31%ED%9A%8C-%EB%B6%80%EC%82%B0%EA%B5%AD%EC%A0%9C%EC%98%81%ED%99%94%EC%A0%9C-%EA%B4%80%EA%B0%9D-20-%EB%AA%85-2026
+photo: /img/ai/20261016_ent_biff_200k_record.webp
 ---
 제31회 부산국제영화제(BIFF)가 2015년 이후 11년 만에 유료 관객 20만 명을 넘기고 막을 내렸다. 국제영화제작자연맹(FIAPF) A-리스트 영화제로 선정된 뒤 처음 치른 행사다.
 

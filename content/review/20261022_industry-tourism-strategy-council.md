@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-d3c761c32d95d8cb480178a4f2d1e74d365ed89c
 published_on: '2026-10-22'
+photo: /img/ai/20261022_industry-tourism-strategy-council.webp
 ---
 국가관광전략회의가 대통령 소속 회의체로 격상된다. 정부는 20일 국무회의에서 이 회의의 구성·운영 규정 전부개정안을 의결했다.
 

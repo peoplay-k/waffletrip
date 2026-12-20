@@ -14,6 +14,7 @@ published_on: '2026-10-06'
 sources:
 - https://www.goodmorningvietnam.co.kr/news/article.html?no=83880
 - https://chaovietnam.co.kr/190112/
+photo: /img/ai/20261006_japan_ttdi_rank.webp
 ---
 일본이 세계경제포럼(WEF)의 2026년 여행·관광개발지수(TTDI)에서 미국을 제치고 1위에 올랐다. 2025년 일본을 찾은 외국인 관광객은 4270만명으로 역대 최고치를 기록했다.
 

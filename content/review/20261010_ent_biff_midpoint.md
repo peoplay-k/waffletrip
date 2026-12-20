@@ -19,6 +19,7 @@ sources:
 - https://news.kbs.co.kr/news/view.do?ncd=8679998
 - https://www.bntnews.co.kr/article/view/bnt202610090064
 - https://www.yna.co.kr/view/AKR20261002155652051
+photo: /img/ai/20261010_ent_biff_midpoint.webp
 ---
 제31회 부산국제영화제 기간 중 알폰소 쿠아론 감독이 처음 한국을 찾아 기자회견을 열었고, (여자)아이들 슈화가 스크린 데뷔작으로 영화제를 찾았다. 영화제 공식 마켓인 아시아콘텐츠&필름마켓도 10일 개막한다.
 

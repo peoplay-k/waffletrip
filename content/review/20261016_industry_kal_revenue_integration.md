@@ -14,6 +14,7 @@ published_on: '2026-10-16'
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500570
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72357
+photo: /img/ai/20261016_industry_kal_revenue_integration.webp
 ---
 대한항공이 올해 3분기 역대 분기 최대인 5조 원대 매출을 기록했다. 한국발 여객 수요는 고유가와 원화 약세로 주춤했지만 방한객과 인천공항 환승, 항공화물 수요가 실적을 받쳤다.
 

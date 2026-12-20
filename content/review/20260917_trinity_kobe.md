@@ -13,6 +13,7 @@ sources:
 - http://www.travelnbike.com/news/articleView.html?idxno=92800
 - https://www.econovill.com/news/articleView.html?idxno=751024
 - https://www.news1.kr/industry/general-industry/6292635
+photo: /img/ai/20260917_trinity_kobe.webp
 ---
 트리니티항공이 12월 18일부터 인천-고베 노선에 매일 취항한다. 그동안 오사카와 교토에 몰렸던 한국인의 간사이 여행에 고베라는 새 출발점이 생긴다.
 

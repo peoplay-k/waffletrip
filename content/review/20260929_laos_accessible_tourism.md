@@ -14,6 +14,7 @@ sources:
 - https://www.gokorea.kr/news/articleView.html?idxno=879800
 - https://www.kdpress.co.kr/news/articleView.html?idxno=208898
 - https://m.gosiweek.com/amp/1065574872606224
+photo: /img/ai/20260929_laos_accessible_tourism.webp
 ---
 국내 스타트업 에이치솔루션즈가 라오스 루앙프라방에서 장애인과 고령자 등 이동약자를 위한 무장애 관광 현장 실증을 진행했다. 확보한 데이터를 바탕으로 맞춤형 관광코스를 개발하고, 장기적으로 라오스 다른 지역과 동남아시아로 넓힐 계획이다.
 

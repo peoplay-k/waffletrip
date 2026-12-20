@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-f5a7456d3b763aa6834dddc09ec5ec42472b85a8
 published_on: '2026-10-25'
+photo: /img/ai/20261025_tv_ebs-hangukgihaeng-tteok.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 주제 · 웬 떡이냐

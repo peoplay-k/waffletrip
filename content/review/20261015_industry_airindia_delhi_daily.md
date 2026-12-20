@@ -13,6 +13,7 @@ published_id: c-0df028821c7e3f73dbb4ad36c76cb961c32c2a8e
 published_on: '2026-10-15'
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500557
+photo: /img/ai/20261015_industry_airindia_delhi_daily.webp
 ---
 에어인디아가 26일부터 인천-델리 노선을 주 7회로 늘려 매일 운항한다. 4월 주 5회에서 주 6회로 늘린 데 이어 올해 두 번째 증편으로, 탑승률이 85~90%를 유지한 것이 배경이다.
 

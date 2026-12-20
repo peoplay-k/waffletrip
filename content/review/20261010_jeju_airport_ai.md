@@ -13,6 +13,7 @@ published_id: c-06113e87f7e7888c51d253d6dd79c10c90b3f937
 published_on: '2026-10-10'
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=507179
+photo: /img/ai/20261010_jeju_airport_ai.webp
 ---
 한국공항공사가 제주국제공항의 상습적인 항공기 지연을 줄이기 위해 인공지능(AI)과 빅데이터 기술 도입을 검토한다. 1억원을 들여 제주·김해공항의 지상 이동시간 예측과 턴어라운드 도입 효과를 분석하는 연구 용역을 진행한다.
 

@@ -13,6 +13,7 @@ published_id: c-148d8666d5d0e147cb99d49382c7b7481e52f718
 published_on: '2026-10-17'
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72355
+photo: /img/ai/20261017_industry_airpremia_west_coast.webp
 ---
 에어프레미아의 와이드 프리미엄 클래스가 미주 서부 노선에서 이코노미 클래스보다 높은 탑승률을 기록했다. 장거리 비행에서 이코노미와 비즈니스 사이의 좌석을 택하는 승객이 늘고 있다.
 

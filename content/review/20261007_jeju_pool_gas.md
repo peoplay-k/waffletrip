@@ -16,6 +16,7 @@ sources:
 - https://www.jejusori.net/news/articleView.html?idxno=507058
 - http://www.jejunews.com/news/articleView.html?idxno=2228064
 - https://www.jejusori.net/news/articleView.html?idxno=507112
+photo: /img/ai/20261007_jeju_pool_gas.webp
 ---
 서귀포시 중문관광단지의 5성급 호텔 그랜드조선 제주 수영장에서 지난 1일 염소가스가 새어 나와 59명이 병원으로 옮겨졌다. 제주도는 수영장 관리업체 직원이 소독약을 PH 조절제 통에 잘못 넣은 것이 원인이라고 밝혔다.
 

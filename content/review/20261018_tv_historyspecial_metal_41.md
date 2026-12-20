@@ -13,6 +13,7 @@ summary: KBS1 '역사스페셜 시간여행자' 41회 '역사를 바꾼 과학�
 status: published
 published_id: c-56d9033571f2686ec6456ab853b57d09cc3f2b41
 published_on: '2026-10-18'
+photo: /img/ai/20261018_tv_historyspecial_metal_41.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 역사스페셜 시간여행자 | 회차 · 41회

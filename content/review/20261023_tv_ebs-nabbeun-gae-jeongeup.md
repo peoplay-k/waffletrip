@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d678154ff3046845bd1fecc35d6659b73d022f06
 published_on: '2026-10-23'
+photo: /img/ai/20261023_tv_ebs-nabbeun-gae-jeongeup.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세상에 나쁜 개는 없다

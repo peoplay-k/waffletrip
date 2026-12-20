@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-62b146a9fc8a910419e3cd777eb5ae15bc52d4fc
 published_on: '2026-10-21'
+photo: /img/ai/20261021_tv_ebs-logout-sns.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 기획취재 세계는 로그아웃 중? - 내 아이의 폰은 오늘도

@@ -15,6 +15,7 @@ published_on: '2026-10-15'
 sources:
 - https://www.imaeil.com/page/view/2026101212174050173
 - https://www.yna.co.kr/view/AKR20261012083600005
+photo: /img/ai/20261013_ent_avengers_doomsday_release.webp
 ---
 영화 '어벤져스: 둠스데이'가 12월 16일 개봉한다. 올해 최고 기대작 가운데 하나로 꼽힌다.
 

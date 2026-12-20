@@ -13,6 +13,7 @@ published_id: c-680bad38c437e946945b3eedcbdb1be37478316e
 published_on: '2026-10-19'
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500527
+photo: /img/ai/20261019_industry_cruise_entry_barrier.webp
 ---
 4~5박짜리 단거리 국내 출발 크루즈 상품이 크루즈 입문의 문턱을 낮추고 있다. 긴 휴가를 낸 여행객 중심이던 크루즈 시장에 새 수요가 들어오고 있다.
 

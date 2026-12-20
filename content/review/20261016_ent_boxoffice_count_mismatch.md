@@ -17,6 +17,7 @@ sources:
 - https://enews.imbc.com/News/RetrieveNewsInfo/521449
 - https://www.ize.co.kr/news/articleView.html?idxno=81671
 - https://www.econovill.com/news/articleView.html?idxno=753679
+photo: /img/ai/20261016_ent_boxoffice_count_mismatch.webp
 ---
 '암살자(들)'이 16일 기준 17일 연속 한국영화 박스오피스 1위를 지키는 동안 '극장판 치이카와: 인어 섬의 비밀'은 전체 박스오피스에서 이틀째 1위에 올랐다. 누적 흥행에서는 '암살자(들)'이, 최근 하루 동원력에서는 '치이카와'가 앞선다.
 

@@ -13,6 +13,7 @@ summary: EBS1 '극한직업'이 17일 밤 9시 5분 청주여자교도소 교도
 status: published
 published_id: c-1d60a1f9fd765782f030d29d1d28d2ebb92223db
 published_on: '2026-10-17'
+photo: /img/ai/20261017_tv_extreme_job_prison.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 극한직업 | 회차 · 청주여자교도소

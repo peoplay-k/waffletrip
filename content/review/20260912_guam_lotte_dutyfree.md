@@ -9,6 +9,7 @@ summary: 롯데면세점이 13년간 운영해 온 괌 국제공항 면세점을
 status: published
 published_id: c-fb2990625d8cf5f28c8d0904099f8a2e5f81d2cc
 published_on: '2026-09-12'
+photo: /img/ai/20260912_guam_lotte_dutyfree.webp
 ---
 롯데면세점이 13년간 운영해 온 괌 국제공항 면세점을 12월 20일까지만 운영하고 철수한다. 신규 사업자로는 여행 리테일 기업 Avolta가 잠정 낙찰됐으며, 같은 시기 대한항공은 괌 왕복 항공권을 경품으로 건 스카이패스 프로모션을 진행했다.
 

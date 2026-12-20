@@ -15,6 +15,7 @@ sources:
 - https://www.vietnam.vn/ko/ben-trong-doan-tau-chat-luong-cao-sai-gon-nha-trang-vua-ra-mat-co-gi-dac-biet
 - https://www.vietnam.vn/ko/di-tau-du-lich-chat-luong-cao-tu-tphcm-toi-nha-trang-het-8-tieng
 - https://www.vietnam.vn/ko/suc-hut-du-lich-4-mua-dang-lam-thay-doi-nha-trang-ra-sao
+photo: /img/ai/20261014_vietnam_nhatrang_transit_upgrade.webp
 ---
 호찌민(사이공)-나트랑(냐짱) 노선에 고품질 열차 SNT1/SNT2가 새로 투입되고 그 내부가 공개됐다. 호찌민-나트랑 고급 크루즈는 8시간이 걸리며, 연중 300일 넘는 맑은 날씨와 교통 인프라가 나트랑을 사계절 관광지로 바꾸고 있다는 분석도 나왔다.
 

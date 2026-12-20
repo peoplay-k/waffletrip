@@ -13,6 +13,7 @@ published_id: c-525553c94b1de34c3ad322ec5435ac1dec45820a
 published_on: '2026-10-15'
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=507322
+photo: /img/ai/20261015_jeju_flatfish_festival_close.webp
 ---
 제9회 제주광어대축제가 지난 9일부터 11일까지 사흘간 열려 도민과 관광객 약 3만5000명이 다녀갔다. 제주 대표 수산물인 광어를 알리고 지역 사회와 온정을 나누는 축제다.
 

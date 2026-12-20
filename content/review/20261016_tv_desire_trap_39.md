@@ -13,6 +13,7 @@ summary: KBS2 일일드라마 '욕망의 덫' 39회가 16일 밤 7시 50분 방�
 status: published
 published_id: c-e381618d6ed1cb9d92ed4347997605c645be07ae
 published_on: '2026-10-16'
+photo: /img/ai/20261016_tv_desire_trap_39.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 욕망의 덫 | 회차 · 39회

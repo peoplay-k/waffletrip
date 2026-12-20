@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-65a3deb45e4d69853d88b3c1233d0c290180c749
 published_on: '2026-10-25'
+photo: /img/ai/20261025_vietnam_hoian-quiet-season.webp
 ---
 다낭 당국이 비수기 들어 관광객이 줄어든 호이안 고대 도시를 두고 '한 달간의 휴식기'라는 공식 입장을 냈다. 같은 시기 다낭 국제공항은 연간 승객 1,000만~1,750만 명 규모 공항 부문 후보에 올랐다.
 

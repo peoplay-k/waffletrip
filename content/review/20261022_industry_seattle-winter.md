@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-fdbc1613c28c2be37fb7bfef74b85c4ed62691f4
 published_on: '2026-10-23'
+photo: /img/ai/20261022_industry_seattle-winter.webp
 ---
 시애틀관광청이 11월부터 연말연시까지 이어지는 홀리데이 행사와 겨울 명소를 소개했다. 크리스마스 선박 퍼레이드와 홀리데이 마켓, 빛 축제, 새해맞이 불꽃놀이 등이 시애틀 곳곳에서 열린다.
 

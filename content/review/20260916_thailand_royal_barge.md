@@ -9,6 +9,7 @@ summary: "태국의 전통 수상 의례인 왕실 바지선 행렬이 11월 6�
 status: published
 published_id: c-7827d12375eb1d899321e1b535b896e080c93455
 published_on: '2026-09-16'
+photo: /img/ai/20260916_thailand_royal_barge.webp
 ---
 태국의 전통 수상 의례인 왕실 바지선 행렬이 11월 6일 방콕 짜오프라야강에서 열린다. 태국관광청은 본행사에 앞서 9~10월 진행되는 리허설과 본 행렬 관람 안내를 시작했다.
 

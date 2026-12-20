@@ -15,6 +15,7 @@ sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500537
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500529
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500523
+photo: /img/ai/20261019_industry_value_over_grade_travel.webp
 ---
 여행 소비의 기준이 좌석·호텔 등급이나 '올인클루시브'에서 개인의 취향과 가치로 옮겨가고 있다. 프리미엄 여행과 허니문·트레킹 전문여행, 자유여행 모두에서 중요하게 여기는 부분에 돈을 쓰는 흐름이 나타난다.
 

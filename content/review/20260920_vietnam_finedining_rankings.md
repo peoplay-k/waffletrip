@@ -13,6 +13,7 @@ sources:
 - https://e.vnexpress.net/news/travel/food-recipes/hanoi-restaurant-makes-world-s-top-3-fine-dining-list-5121674.html
 - https://e.vnexpress.net/news/travel/food-recipes/3-vietnamese-restaurants-earn-platinum-status-in-global-fine-dining-list-5120845.html
 - https://e.vnexpress.net/news/travel/food-recipes/4-vietnamese-restaurants-removed-from-tripadvisor-list-of-asia-s-best-fine-dining-5120797.html
+photo: /img/ai/20260920_vietnam_finedining_rankings.webp
 ---
 베트남 레스토랑들이 같은 주에 서로 다른 세 개의 파인다이닝 순위에 이름을 올렸다. 하노이의 한 레스토랑은 세계 3위에 올랐지만 아시아 순위에서는 베트남 식당 4곳이 빠지며 결과가 엇갈렸다.
 

@@ -21,6 +21,7 @@ sources:
 - https://www.chosun.com/entertainments/music/2026/09/19/MM3DQZTFG43GMMLCMU4WCNJQGA/
 - https://news.kbs.co.kr/news/view.do?ncd=8671251
 - https://www.hankyung.com/article/202609233145i
+photo: /img/ai/20260925_ent_charts_week.webp
 ---
 아이들 소연의 솔로 타이틀곡 '퇴사할게여'가 멜론·지니·벅스·바이브 일간 차트 1위를 모두 차지했다. 임영웅은 빌보드 코리아 차트에 13곡을 동시에 올렸고, 하이브 신인 튜이드는 빌보드 이머징 아티스트 1위에 올랐다.
 

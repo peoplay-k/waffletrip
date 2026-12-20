@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-61f1fb2d72a3e7bf7b657e074749298ee388edfd
 published_on: '2026-10-24'
+photo: /img/ai/20261024_ent_sbs-gayodaejun-lineup.webp
 ---
 30주년을 맞은 '2026 SBS 가요대전'이 12월 24일과 25일 일산 킨텍스에서 사상 처음 이틀 동안 열린다. SBS는 1차 라인업으로 스트레이 키즈와 투모로우바이투게더, 아이브 등 22팀을 공개했다.
 

@@ -9,6 +9,7 @@ summary: "타이비엣젯항공이 8월 한 달 동안 보잉 B737-8 여섯 대�
 status: published
 published_id: c-afcabf8c020770d43b528d4f046bd8ee64fb8407
 published_on: '2026-09-09'
+photo: /img/ai/20260909_vietjet_capacity_discount.webp
 ---
 타이비엣젯항공이 8월 한 달 동안 보잉 B737-8 여섯 대를 들여와 인천~방콕 노선 등 국제선 공급을 늘린다. 공급 확대 소식이 나온 지 엿새 만에 같은 노선 항공권을 15% 할인하는 일주일짜리 프로모션도 내놨다.
 

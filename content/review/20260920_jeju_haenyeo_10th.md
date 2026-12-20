@@ -14,6 +14,7 @@ sources:
 - https://www.jejusori.net/news/articleView.html?idxno=506715
 - http://www.jejunews.com/news/articleView.html?idxno=2227817
 - https://www.jejusori.net/news/articleView.html?idxno=506720
+photo: /img/ai/20260920_jeju_haenyeo_10th.webp
 ---
 제주해녀문화의 유네스코 인류무형문화유산 등재 10주년을 맞아 9월 18일부터 20일까지 사흘 동안 기념포럼과 제19회 제주해녀축제, 도두항 해양관광 프로그램 소식이 이어졌다. 이 가운데 도두항 프로그램은 지난 6월부터 운영 중인 상시 체험이다.
 

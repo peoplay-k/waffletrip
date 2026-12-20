@@ -13,6 +13,7 @@ summary: EBS1 'AI 석학 특강-넥스트 비전'에서 구글 브레인 공동�
 status: published
 published_id: c-f1852decc155dadd7ecf2b3fcbcb41a167341725
 published_on: '2026-10-19'
+photo: /img/ai/20261019_tv_nextvision_jeffdean.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · AI 석학 특강-넥스트 비전 | 회차 · 제프 딘 강연 (16~20일 중 마지막 편)

@@ -9,6 +9,7 @@ summary: 올해 추석 연휴를 앞두고 나온 해외여행 검색 조사 두
 status: published
 published_id: c-4b85315badf80b1a2a994993056e1a9e17de69ed
 published_on: '2026-09-08'
+photo: /img/ai/20260908_chuseok_search.webp
 ---
 올해 추석 연휴를 앞두고 나온 해외여행 검색 조사 두 건이 서로 다른 1위를 꼽았다. 아고다는 후쿠오카를, 호텔스컴바인·카약은 오사카를 1위로 집계했지만 상위 세 곳이 모두 일본 도시라는 점은 같았다.
 

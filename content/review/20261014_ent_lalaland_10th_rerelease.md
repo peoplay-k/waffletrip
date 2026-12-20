@@ -16,6 +16,7 @@ sources:
 - https://www.yna.co.kr/view/AKR20261012106500005
 - http://www.mhns.co.kr/news/articleView.html?idxno=763733
 - https://www.bntnews.co.kr/article/view/bnt202610120110
+photo: /img/ai/20261014_ent_lalaland_10th_rerelease.webp
 ---
 오스카 6관왕 영화 '라라랜드'가 개봉 10주년을 맞아 11월 11일 국내에서 재개봉한다. 배급사 판씨네마가 재개봉을 확정하고 10주년 기념 포스터를 공개했다.
 

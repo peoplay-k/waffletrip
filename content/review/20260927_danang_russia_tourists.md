@@ -18,6 +18,7 @@ sources:
 - https://www.vietnam.vn/ko/khach-nga-den-da-nang-tang-manh-bat-dau-tim-noi-o-va-co-hoi-dau-tu
 - https://www.vietnam.vn/ko/da-nang-tang-toc-khai-thac-thi-truong-nga-va-cis
 - https://www.vietnam.vn/ko/da-nang-trang-bi-ky-nang-so-cap-cuu-cho-doi-ngu-ho-tro-du-khach-va-xich-lo-du-lich
+photo: /img/ai/20260927_danang_russia_tourists.webp
 ---
 올해 1~8월 베트남 다낭을 찾은 러시아·독립국가연합(CIS) 관광객이 40만 명을 넘었다. 증가율은 94.2%와 151.4%로 집계마다 엇갈리며, 다낭시는 이들을 장기 체류·고액 소비층으로 키워 관광객 유치 목표에 다가선다는 계획이다.
 

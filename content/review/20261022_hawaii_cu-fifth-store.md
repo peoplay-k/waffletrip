@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-89ab0d02e3b69d38e2501da05b149e027d0dabfa
 published_on: '2026-10-22'
+photo: /img/ai/20261022_hawaii_cu-fifth-store.webp
 ---
 편의점 CU가 하와이에서 1호점 개장 11개월 만에 5호점을 열었다. 분기당 한 곳꼴로 출점하며, 관광지보다 오피스·주거지·대학가로 무게중심을 옮기고 있다.
 

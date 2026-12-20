@@ -13,6 +13,7 @@ published_id: c-2ce9ab46baadcfefc98a4ad487bcafdeb1af9a1f
 published_on: '2026-10-06'
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500492
+photo: /img/ai/20261003_jeju_autumn_roadshow.webp
 ---
 제주특별자치도와 제주도관광협회가 10월 한 달간 서울·광주·충남 등 주요 거점에서 '찾아가는 제주관광안내소'와 관광홍보관을 운영한다. 수도권과 호남·충청권의 여행 수요를 제주 방문으로 연결해 가을철 관광객을 유치하려는 현장 마케팅이다.
 

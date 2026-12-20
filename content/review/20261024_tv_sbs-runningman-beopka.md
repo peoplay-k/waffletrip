@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-8ddf056788aeb5d9ca5299a9888a7241ff85d541
 published_on: '2026-10-24'
+photo: /img/ai/20261024_tv_sbs-runningman-beopka.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 런닝맨

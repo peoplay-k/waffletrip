@@ -13,6 +13,7 @@ summary: KBS2 주말드라마 '사랑이 온다' 22회가 17일 밤 8시 방송�
 status: published
 published_id: c-d8779fafffc544bd280892bb0056a30c880d58f3
 published_on: '2026-10-17'
+photo: /img/ai/20261017_tv_loveonthemenu_22.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 주말드라마 사랑이 온다 | 회차 · 22회

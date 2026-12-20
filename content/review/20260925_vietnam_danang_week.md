@@ -13,6 +13,7 @@ sources:
 - https://www.vietnam.vn/ko/da-nang-vao-danh-sach-diem-den-noi-bat-cua-chau-a-nam-2027
 - https://vovworld.vn/ko-KR/nyuseu/beteunam-danang-hangug-gwangwanggaege-chuseog-seonmul-bottali-pundachoedae-gogaege-gamsa-insa-2467532.vov5
 - https://www.shinailbo.co.kr/news/articleView.html?idxno=5065754
+photo: /img/ai/20260925_vietnam_danang_week.webp
 ---
 베트남 다낭이 론리 플래닛이 꼽은 2027년 아시아 최고의 여행지 5곳에 이름을 올렸고, 다낭시는 추석을 맞아 한국 관광객에게 5,000여 개의 사은품과 혜택을 제공한다. 같은 주 인천에서 다낭으로 향하려던 에어서울 항공기에서는 보조배터리 발화로 추정되는 불이 나 출발이 늦어졌다.
 

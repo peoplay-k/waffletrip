@@ -15,6 +15,7 @@ sources:
 - https://www.dominilbo.com/news/articleView.html?idxno=280004
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=72264
 - http://www.ttlnews.com/news/articleView.html?idxno=3150857
+photo: /img/ai/20261013_japan_kyushu_routes_winter.webp
 ---
 일본 규슈의 소도시 구마모토로 가는 하늘길이 청주와 제주에서 함께 늘어난다. 청주에서는 정기편이, 제주에서는 부정기편이 각각 새로 뜬다.
 

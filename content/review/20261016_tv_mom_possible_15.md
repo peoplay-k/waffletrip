@@ -13,6 +13,7 @@ summary: KBS1 일일드라마 '엄마가 미쳤어요' 15회가 16일 밤 8시 3
 status: published
 published_id: c-a56ef2427d51bde0a42dce72cc546c1617e45697
 published_on: '2026-10-16'
+photo: /img/ai/20261016_tv_mom_possible_15.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 엄마가 미쳤어요 | 회차 · 15회

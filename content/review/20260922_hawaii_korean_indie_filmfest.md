@@ -13,6 +13,7 @@ sources:
 - http://www.sukbakmagazine.com/news/articleView.html?idxno=69477
 - https://www.erounews.kr/news/articleView.html?idxno=5217
 - https://www.tournews21.com/news/articleView.html?idxno=144080
+photo: /img/ai/20260922_hawaii_korean_indie_filmfest.webp
 ---
 '2026 하와이 한국 독립영화제'가 9월 25일부터 27일까지 사흘간 호놀룰루 미술관 도리스 듀크 시어터에서 열린다. 호놀룰루에서 처음 열리는 한국 독립영화제로, 한국 독립영화 장·단편 9편이 상영되고 배우 예수정이 현지를 찾는다.
 

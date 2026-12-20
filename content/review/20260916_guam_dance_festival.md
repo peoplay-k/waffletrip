@@ -9,6 +9,7 @@ summary: "괌 관광청이 7월 관광객이 지난해보다 37% 줄자 '사람 
 status: published
 published_id: c-fed69cb753b9d6e90cea339f8d93b9d8c22e1467
 published_on: '2026-09-16'
+photo: /img/ai/20260916_guam_dance_festival.webp
 ---
 괌 관광청이 7월 관광객이 지난해보다 37% 줄자 '사람 중심' 브랜드 전략을 내건 데 이어 12월 국제 댄스 페스티벌 참가팀 접수를 시작했다. 새 브랜드 방향을 실제 행사 일정으로 옮긴 첫 사례다.
 

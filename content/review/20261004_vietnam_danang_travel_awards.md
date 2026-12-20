@@ -14,6 +14,7 @@ published_on: '2026-10-06'
 sources:
 - https://www.vietnam.vn/ko/du-lich-da-nang-dat-13-giai-thuong-tai-world-travel-awards-2026
 - https://www.vietnam.vn/ko/da-nang-ghi-dau-an-voi-13-giai-thuong-tai-world-travel-awards-2026
+photo: /img/ai/20261004_vietnam_danang_travel_awards.webp
 ---
 다낭이 2026년 월드 트래블 어워드 아시아·오세아니아·인도양 지역 시상식에서 13개 상을 받았다. 아시아 부문 7개, 베트남 부문 6개다.
 

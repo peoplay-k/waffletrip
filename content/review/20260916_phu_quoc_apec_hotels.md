@@ -9,6 +9,7 @@ summary: "2027년 APEC 정상회의를 앞둔 베트남 푸꾸옥에서 호텔·
 status: published
 published_id: c-45043eda14ea244ddda25069ef99f408dc411c7b
 published_on: '2026-09-16'
+photo: /img/ai/20260916_phu_quoc_apec_hotels.webp
 ---
 2027년 APEC 정상회의를 앞둔 베트남 푸꾸옥에서 호텔·컨벤션·교통 인프라 개발이 이어지고 있다. 객실 공급이 늘면서 리조트 간 경쟁도 한층 치열해질 전망이다.
 

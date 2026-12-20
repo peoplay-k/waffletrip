@@ -9,6 +9,7 @@ summary: 제주도가 문화체육관광부·한국관광공사와 함께하는 
 status: published
 published_id: c-7b7ce519f5ce6af7bb9dc703c0c23328aa8703d9
 published_on: '2026-09-16'
+photo: /img/ai/20260916_jeju_outlying_island_discount.webp
 ---
 제주도가 추자도·우도 같은 부속섬에서만 쓸 수 있는 숙박 할인 상품을 새로 만들었다. 올가을 부속섬에서 묵으면 숙박료를 최대 5만원까지 할인받을 수 있다.
 

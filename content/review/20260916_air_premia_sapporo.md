@@ -9,6 +9,7 @@ summary: "에어프레미아가 12월 2일부터 인천~삿포로 노선에 신�
 status: published
 published_id: c-58caaf115d87e835b0a3fc605c05e98bf112c539
 published_on: '2026-09-16'
+photo: /img/ai/20260916_air_premia_sapporo.webp
 ---
 에어프레미아가 12월 2일부터 인천~삿포로 노선에 신규 취항한다. B787-9를 투입해 수·목·토·일 주4회 운항하며, 인천~삿포로 노선에 항공사 선택지가 하나 더 생긴다.
 

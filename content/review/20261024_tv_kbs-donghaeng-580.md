@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-128a57f1ac7bebb874184d5357037ddcb79e285a
 published_on: '2026-10-24'
+photo: /img/ai/20261024_tv_kbs-donghaeng-580.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 동행 | 회차 · 제580회

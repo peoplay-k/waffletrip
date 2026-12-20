@@ -13,6 +13,7 @@ summary: EBS1 '명의'가 16일 밤 9시 55분 '갑자기 침침해진 눈, 내 
 status: published
 published_id: c-d591fb608b58f628ae18bf895ed8d2cc95ba22d3
 published_on: '2026-10-16'
+photo: /img/ai/20261016_tv_myeongui_eye.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 명의 | 회차 · '갑자기 침침해진 눈, 내 눈에 무슨 일이?' 편

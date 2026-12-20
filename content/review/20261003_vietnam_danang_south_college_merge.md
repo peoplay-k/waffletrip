@@ -14,6 +14,7 @@ published_on: '2026-10-06'
 sources:
 - https://www.vietnam.vn/ko/da-nang-mo-rong-khong-gian-du-lich-ve-phia-nam
 - https://www.vietnam.vn/ko/phuong-an-sap-nhap-8-truong-cao-dang-du-lich-tai-nha-trang-da-lat-va-cac-noi
+photo: /img/ai/20261003_vietnam_danang_south_college_merge.webp
 ---
 다낭시가 관광 영역을 남쪽으로 넓히는 가운데 베트남 문화체육관광부는 전국 8개 관광대학을 4개로 통합하는 계획을 추진하고 있다. 관광지는 넓히고 관광 인력 교육기관은 줄이는 정비가 같은 시기에 맞물렸다.
 

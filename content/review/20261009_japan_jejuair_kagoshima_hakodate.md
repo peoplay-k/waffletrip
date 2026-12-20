@@ -15,6 +15,7 @@ sources:
 - https://www.starnewskorea.com/business-life/2026/10/08/2026100816443379931
 - https://www.asiae.co.kr/article/2026100810034559000
 - https://www.travie.com/news/articleView.html?idxno=56077
+photo: /img/ai/20261009_japan_jejuair_kagoshima_hakodate.webp
 ---
 제주항공이 10월 25일부터 인천~가고시마 노선을, 12월 1일부터 인천~하코다테 노선을 주 7회(매일) 일정으로 재운항한다. 에어부산도 두 도시 노선을 다시 띄우면서 이번 겨울 일본 소도시 여행의 선택지가 넓어진다.
 

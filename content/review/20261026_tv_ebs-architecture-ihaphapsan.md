@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-ebf47fc6d8dfb82b684f42cfe96c519dc2a38368
 published_on: '2026-10-26'
+photo: /img/ai/20261026_tv_ebs-architecture-ihaphapsan.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 건축탐구 집 | 회차 · '모으니 좋구나! 이합집산'

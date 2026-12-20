@@ -13,6 +13,7 @@ published_id: c-fe1f57b713ad033647fd76881a1b6764676d3ec7
 published_on: '2026-10-20'
 sources:
 - http://www.jejunews.com/news/articleView.html?idxno=2228324
+photo: /img/ai/20261020_jeju-airport-delay.webp
 ---
 국토교통부가 이재명 대통령의 전국체전 개막식 참석으로 제주공항 지연 사태가 벌어졌다는 의혹에 대해 사실과 다르다고 해명했다. 지난 16일 전국체전 개막식으로 평소보다 많은 비행기가 뜨고 내리면서 연결지연이 발생했다는 설명이다.
 

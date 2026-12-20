@@ -13,6 +13,7 @@ summary: EBS1 '위대한 수업, 그레이트 마인즈' 게르하르트 슈뢰�
 status: published
 published_id: c-9ad6f99c3e3301b1788e63d0df5e3052940034f4
 published_on: '2026-10-19'
+photo: /img/ai/20261019_tv_greatminds_schroeder.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 위대한 수업, 그레이트 마인즈 | 회차 · 게르하르트 슈뢰더 '결단의 정치'

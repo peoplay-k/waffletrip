@@ -15,6 +15,7 @@ sources:
 - https://www.vietnam.vn/ko/khai-mac-ngay-hoi-du-lich-quoc-te-da-nang-2026-ditf-2026
 - https://www.vietnam.vn/ko/da-nang-mo-rong-thi-truong-du-lich-tu-hon-7-000-ket-noi-giao-thuong
 - https://www.vietnam.vn/ko/da-nang-ung-dung-ai-nang-cao-trai-nghiem-du-lich-thong-minh
+photo: /img/ai/20261019_vietnam_danang_tourism_festival.webp
 ---
 2026 다낭 국제관광축제(DITF 2026)가 18일 다낭 아리야나 국제컨벤션센터에서 개막했다. 다낭시는 숙박부터 의료까지 묶은 비즈니스 공간을 꾸리는 한편 TripC.AI 플랫폼으로 스마트 관광 경험도 넓히고 있다.
 

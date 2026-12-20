@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-0b8cfba4926d702c67d68dbd5a96fc7f5ac505ce
 published_on: '2026-10-24'
+photo: /img/ai/20261024_tv_kbs-bulhu-gungjung.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 불후의 명곡 | 특집 · 2026 궁중문화축전 – 궁, 예술을 깨우다

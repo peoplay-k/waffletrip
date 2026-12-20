@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-d52aa92d6cdef539bbbb541a2397d75955b55ab0
 published_on: '2026-10-22'
+photo: /img/ai/20261021_ent_tvn-gift-kimwoobin.webp
 ---
 tvN이 12월 5일 새 토일드라마 '기프트'를 처음 방송한다. 주인공은 전국 최하위 고교 야구부를 맡은 감독 정민용이고, 배우 김우빈이 연기한다.
 

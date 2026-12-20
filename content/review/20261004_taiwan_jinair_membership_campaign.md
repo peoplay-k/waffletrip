@@ -13,6 +13,7 @@ published_id: c-06fa29df201530c6e67c6350036ad9e03dc98f7d
 published_on: '2026-10-06'
 sources:
 - http://www.ttlnews.com/news/articleView.html?idxno=3148954
+photo: /img/ai/20261004_taiwan_jinair_membership_campaign.webp
 ---
 진에어가 10월 1일부터 31일까지 한국·일본·대만 3개국 이용자를 대상으로 한 달간 글로벌 신규 회원 확보 캠페인을 가동했다. 동아시아 하늘길을 둘러싼 저비용항공사들의 외국인 관광객 유치전이 한층 뜨거워지고 있다.
 

@@ -15,6 +15,7 @@ published_on: '2026-10-11'
 sources:
 - https://www.hankookilbo.com/news/article/A2026100922110004787
 - https://news.sbs.co.kr/news/endPage.do?news_id=N1008783854
+photo: /img/ai/20261011_ent_biff_yeoh_award.webp
 ---
 제31회 부산국제영화제(BIFF)가 올해의 아시아영화인상을 양쯔충에게 수여했다. 양쯔충의 영화제 방문은 15년 만이며, 올해 영화제에서는 처음으로 애니메이션 특별전도 열린다.
 

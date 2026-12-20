@@ -18,6 +18,7 @@ sources:
 - https://www.econovill.com/news/articleView.html?idxno=753971
 - https://www.edaily.co.kr/News/Read?newsId=01207046645614232&mediaCodeNo=257
 - https://www.donga.com/news/Entertainment/article/all/20261017/134859054/1
+photo: /img/ai/20261018_ent_boxoffice_weekend.webp
 ---
 '암살자(들)'이 개봉 4주 차에도 18일 연속 한국영화 박스오피스 1위를 지켰고, 일본 애니메이션 '극장판 치이카와: 인어 섬의 비밀'은 전체 박스오피스에서 4일 연속 1위에 오르며 누적 170만 명에 다가서고 있다. 연상호 감독의 신작 '실낙원'은 개봉을 나흘 앞두고 한국 영화 예매율 1위에 올랐다.
 

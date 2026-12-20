@@ -17,6 +17,7 @@ sources:
 - https://www.hankyung.com/article/202610165882H
 - https://www.yonhapnewstv.co.kr/news/AKR20261016161141tyc
 - https://www.hani.co.kr/arti/culture/music/1282692.html
+photo: /img/ai/20261017_ent_a2o_lite_melon_no1.webp
 ---
 이수만 A2O엔터테인먼트 키 프로듀서가 제작한 신인 걸그룹 A2O 라이트(A2O LITE)의 데뷔곡 '니온(NEON)'이 발매 29시간 만에 멜론 톱100 차트 1위에 올랐다. 이수만 전 SM엔터테인먼트 총괄 프로듀서가 새 회사를 세운 뒤 국내에서 선보이는 첫 행보다.
 

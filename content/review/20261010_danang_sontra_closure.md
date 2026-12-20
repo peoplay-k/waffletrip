@@ -15,6 +15,7 @@ sources:
 - https://www.vietnam.vn/ko/da-nang-tam-dung-hoat-dong-tham-quan-ban-dao-son-tra-do-mua-lon
 - https://www.vietnam.vn/ko/da-nang-tam-dung-tham-quan-ban-dao-son-tra-do-nguy-co-sat-lo
 - https://www.pinpointnews.co.kr/news/articleView.html?idxno=492545
+photo: /img/ai/20261010_danang_sontra_closure.webp
 ---
 폭우와 산사태 위험으로 베트남 다낭 손트라반도의 관광 활동이 10월 8일부터 무기한 중단됐다. 같은 시기 에어서울은 다낭을 포함한 국제선 전 노선을 대상으로 '임박 특가'를 18일까지 판매한다.
 

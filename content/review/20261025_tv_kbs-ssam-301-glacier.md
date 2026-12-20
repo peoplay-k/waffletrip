@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-0a514739e2b3958fe00efb5879356afe196fc118
 published_on: '2026-10-25'
+photo: /img/ai/20261025_tv_kbs-ssam-301-glacier.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 이슈 PICK 쌤과 함께 | 회차 · 제301회

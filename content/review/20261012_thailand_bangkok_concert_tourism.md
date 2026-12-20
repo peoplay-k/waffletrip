@@ -11,6 +11,7 @@ summary: "11월 방콕에서 열리는 '유로비전 아시아 그랜드 파이�
 status: published
 published_id: c-b7941386c5071d706972254ac02729bc897ee317
 published_on: '2026-10-12'
+photo: /img/ai/20261012_thailand_bangkok_concert_tourism.webp
 ---
 11월 방콕에서 열리는 '유로비전 아시아 그랜드 파이널'을 앞두고 베트남 여행객의 방콕 숙박 검색이 105% 늘었다. 같은 시기 콘서트 티켓을 구해 방콕 여행을 계획하는 개인 사례도 나오며 공연을 보러 가는 여행 수요가 커지고 있다.
 

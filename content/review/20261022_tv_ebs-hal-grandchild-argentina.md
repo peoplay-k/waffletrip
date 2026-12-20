@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-90ae85b8fef02f6705dc7110deb4133e81224a0e
 published_on: '2026-10-22'
+photo: /img/ai/20261022_tv_ebs-hal-grandchild-argentina.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 왔다! 내 손주

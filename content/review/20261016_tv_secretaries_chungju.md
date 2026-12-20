@@ -13,6 +13,7 @@ summary: SBS 금요 예능 '무엇이든 해줄지니-비서진'이 16일 밤 11
 status: published
 published_id: c-9db06b1f9514fb7aa65639dbfe5be0b4b2d99d39
 published_on: '2026-10-16'
+photo: /img/ai/20261016_tv_secretaries_chungju.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 무엇이든 해줄지니-비서진 | 회차 · 충주지씨 편

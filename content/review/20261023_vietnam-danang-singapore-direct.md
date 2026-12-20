@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-c6d1ef522761d80787d0f593fbcbb963a79d511b
 published_on: '2026-10-23'
+photo: /img/ai/20261023_vietnam-danang-singapore-direct.webp
 ---
 베트남항공이 11월 17일부터 다낭과 싱가포르 창이공항을 잇는 직항편을 매일 띄운다. 베트남-싱가포르 노선은 주 42회로 늘어나고, 다낭시는 같은 시기 싱가포르에서 고급·MICE 관광객을 겨냥한 홍보 행사를 열었다.
 

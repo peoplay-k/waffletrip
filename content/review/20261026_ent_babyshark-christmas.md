@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-bc870244a92d18b845611cab55b710296c6b7314
 published_on: '2026-10-26'
+photo: /img/ai/20261026_ent_babyshark-christmas.webp
 ---
 '아기상어'가 올겨울 크리스마스 영화로 극장가를 찾는다. 산타 선발 대회를 소재로 한 크리스마스 애니메이션이 12월 5일 CGV에서 개봉한다.
 

@@ -12,6 +12,7 @@ published_on: '2026-09-25'
 sources:
 - https://news.mtn.co.kr/newswire/detail/5052952_KO52952_9
 - https://www.newstravel.co.kr/news/article.html?no=27666
+photo: /img/ai/20260925_thailand_yotel_bangkok.webp
 ---
 글로벌 호텔 브랜드 요텔(YOTEL)이 방콕 남부 수쿰윗의 신설 복합개발단지 클라우드 11에 태국 첫 호텔 '요텔 방콕 수쿰윗'을 연다. 객실은 250개이며 10월 15일 숙박분부터 예약을 받고 있다.
 

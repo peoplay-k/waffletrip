@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-2f76b4d99102b80143479d1bafc37f05fba87bcd
 published_on: '2026-10-23'
+photo: /img/ai/20261022_jeju_champi-marathon.webp
 ---
 제30호 태풍 참피가 타이완을 지나며 세력이 약해지고 진로도 오른쪽으로 꺾일 전망이다. 25일 열리는 제18회 아름다운제주국제마라톤은 예정대로 치러질 것으로 보인다.
 

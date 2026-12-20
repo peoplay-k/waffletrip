@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1026b4506e03f98a369ed1f2af32fe73d466c278
 published_on: '2026-10-26'
+photo: /img/ai/20261026_ent_limyoungwoong-stadium2.webp
 ---
 가수 임영웅의 데뷔 10주년 기념 스타디움 콘서트를 담은 실황 영화 '아임 히어로 더 스타디움 2'가 11월 18일 개봉한다. 공연장을 찾지 못한 팬들도 극장에서 그날의 무대를 다시 볼 수 있게 됐다.
 

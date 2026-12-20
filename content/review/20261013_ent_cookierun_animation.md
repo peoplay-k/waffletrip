@@ -15,6 +15,7 @@ published_on: '2026-10-13'
 sources:
 - https://www.thisisgame.com/articles/430834
 - https://www.etnews.com/20261012000031
+photo: /img/ai/20261013_ent_cookierun_animation.webp
 ---
 게임사 데브시스터즈가 자사 IP '쿠키런'을 장편 애니메이션 영화로 만든다. 2029년 글로벌 개봉이 목표다.
 

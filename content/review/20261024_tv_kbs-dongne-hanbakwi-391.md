@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1c454192bd1eb70b3f10c66cb6617d5455eb2707
 published_on: '2026-10-24'
+photo: /img/ai/20261024_tv_kbs-dongne-hanbakwi-391.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 동네 한 바퀴 | 회차 · 391화 '가을이 오래 머물다 – 전북특별자치도 진안군 편'

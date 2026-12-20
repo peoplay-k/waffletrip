@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-745feaccb84cba70a96f7ec34aa339eb1fff82a4
 published_on: '2026-10-26'
+photo: /img/ai/20261026_hawaii_flood-watch.webp
 ---
 하와이 섬 남서쪽에서 발달한 저기압이 가까워지면서 이번 주 화요일과 수요일 불안정한 날씨와 함께 열대성 수분이 대량으로 유입될 것으로 예보됐다. 집중호우와 뇌우, 홍수 위험에 대비하라는 경보가 내려졌다.
 

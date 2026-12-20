@@ -12,6 +12,7 @@ published_on: '2026-09-20'
 sources:
 - https://www.yna.co.kr/view/AKR20260919040600542
 - https://www.discoverynews.kr/news/articleView.html?idxno=1102054
+photo: /img/ai/20260920_hawaii_restaurant_week.webp
 ---
 하와이 와이키키에서 10월 1일부터 11일까지 처음으로 '레스토랑 위크'가 열린다. 아웃리거 리조트는 행사 기간에 맞춰 숙박과 식음료 혜택을 묶은 미식 프로그램을 선보인다.
 

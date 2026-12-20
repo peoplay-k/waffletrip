@@ -16,6 +16,7 @@ sources:
 - https://www.hankyung.com/article/202610153095H
 - https://www.bntnews.co.kr/article/view/bnt202610140001
 - https://www.youthdaily.co.kr/news/article.html?no=228363
+photo: /img/ai/20261015_ent_biff_closing.webp
 ---
 제31회 부산국제영화제(BIFF)가 10월 15일 폐막하며 배우 임시완이 단독으로 폐막식 사회를 맡는다. 공식 마켓 ACFM은 첫 통합 시상식에서 총 4억8천만 원 상당의 지원 성과를 발표했고, 고 안성기 추모 특별전도 일정을 마쳤다.
 

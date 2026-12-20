@@ -14,6 +14,7 @@ published_on: '2026-10-13'
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=507239
 - http://www.jejunews.com/news/articleView.html?idxno=2228138
+photo: /img/ai/20261013_jeju_bus_network_overhaul.webp
 ---
 제주특별자치도가 버스 노선 체계를 다시 짜는 '대중교통 노선체계 재정립 및 실행방안 수립 용역'을 발주하고 사업자 선정에 들어갔다. 9년 만의 대대적인 개편으로, 마을 안길까지 들어가는 생활권 순환버스 도입도 함께 검토한다.
 

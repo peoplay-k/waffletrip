@@ -14,6 +14,7 @@ sources:
 - https://www.jejusori.net/news/articleView.html?idxno=506866
 - https://www.jejusori.net/news/articleView.html?idxno=506681
 - https://www.jejusori.net/news/articleView.html?idxno=506831
+photo: /img/ai/20260926_jeju_chuseok_rain_and_custom.webp
 ---
 추석 연휴 마지막 날인 26일 오전 제주 북부·동부·중산간과 추자도에 호우주의보가, 대부분 지역에 강풍주의보가 내려졌다. 같은 시기 제주에서는 차례상에 케이크를 올리고 문중 벌초를 가족별로 나누는 등 명절을 휴식이나 여행으로 채우는 흐름도 커지고 있다.
 

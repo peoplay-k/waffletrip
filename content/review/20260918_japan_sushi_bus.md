@@ -14,6 +14,7 @@ sources:
 - http://www.mediadale.com/news/articleView.html?idxno=290014
 - https://www.newskorea.ne.kr/news/articleView.html?idxno=21494
 - https://www.2news.co.kr/news/articleView.html?idxno=25686
+photo: /img/ai/20260918_japan_sushi_bus.webp
 ---
 2층 오픈톱 버스에 회전초밥 레일을 설치한 '스시버스(SUSHI BUS)'가 10월부터 도쿄에서 운행을 시작한다. 시부야·긴자·아사쿠사 등 도쿄 도심을 돌며 버스 안에서 초밥을 즐기는 관광 상품이다.
 

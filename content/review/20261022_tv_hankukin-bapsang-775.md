@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b6fa185fced66d0923f4cb50e3c803f0e59e1e75
 published_on: '2026-10-22'
+photo: /img/ai/20261022_tv_hankukin-bapsang-775.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 한국인의 밥상 | 회차 · 775회

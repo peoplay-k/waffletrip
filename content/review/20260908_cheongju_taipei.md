@@ -9,6 +9,7 @@ summary: "에어로케이의 청주~타이베이 노선이 취항 3년 만에 �
 status: published
 published_id: c-2a82e75891fa407360eed25e325cf1f1bf7477ee
 published_on: '2026-09-08'
+photo: /img/ai/20260908_cheongju_taipei.webp
 ---
 에어로케이의 청주~타이베이 노선이 취항 3년 만에 누적 승객 39만478명을 기록했다. 대만인 승객 비중은 2024년 16.4%에서 올해 1~8월 31.9%로 늘었고, 10월부터는 매일 운항한다.
 

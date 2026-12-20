@@ -14,6 +14,7 @@ sources:
 - https://mobile.newsis.com/view_amp.html?ar_id=NISX20260918_0003795876
 - https://m.megaeconomy.co.kr/news/amp.html?ncode=1065598707024258
 - https://www.fnnews.com/news/202609161122282200
+photo: /img/ai/20260919_japan_flight_roundup.webp
 ---
 대한항공이 태풍에 따른 악기상으로 도쿄 하네다·나리타 항공편의 비정상 운항이 예상된다고 공지했다. 트리니티항공은 인천-나고야 노선을 새로 열어 고베에 이어 일본 노선을 넓히고, 대한항공의 10월 유류할증료는 미국 동부 노선이 오르는 반면 도쿄 등 동북아 노선은 내린다.
 

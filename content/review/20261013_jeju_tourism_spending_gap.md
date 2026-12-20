@@ -13,6 +13,7 @@ published_id: c-fab05d411dc788e456c65c863457569eea011daf
 published_on: '2026-10-13'
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500510
+photo: /img/ai/20261013_jeju_tourism_spending_gap.webp
 ---
 올해 상반기 제주를 찾은 외국인 관광객의 소비액이 전년 동기보다 44.4% 늘었다. 반면 같은 기간 내국인 관광객 소비는 1.5% 줄었다.
 

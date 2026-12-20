@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7c8490cee6340f21cc8876fb2fe7f58e99d1eee3
 published_on: '2026-10-21'
+photo: /img/ai/20261021_tv_wattda-naeson-ju-haru-argentina.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 왔다! 내 손주

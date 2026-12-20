@@ -12,6 +12,7 @@ published_on: '2026-09-19'
 sources:
 - https://www.vietnam.vn/ko/nha-trang-them-san-pham-du-lich-ve-dem
 - https://www.vietnam.vn/ko/kdi-group-hop-tac-cung-the-ascott-limited-dua-chuan-van-hanh-quoc-te-den-alora-nha-trang
+photo: /img/ai/20260919_vietnam_nhatrang_investment.webp
 ---
 나트랑(카인호아성)에 야간 식사·엔터테인먼트 공간 '스카이 블루 스테이션'이 문을 열었다. 같은 주 리베라 나트랑 복합단지는 싱가포르계 호텔 운영사 아스코트와 손잡고 알로라 나트랑에 국제 운영 기준을 들여온다.
 

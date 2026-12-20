@@ -12,6 +12,7 @@ published_on: '2026-09-24'
 sources:
 - https://www.vietnam.vn/ko/du-lich-da-nang-khat-vong-vuon-tam-quoc-gia-bai-cuoi-dot-pha-de-tang-suc-canh-tranh
 - https://www.vietnam.vn/ko/da-nang-nang-cao-chat-luong-hoat-dong-cua-doanh-nghiep-lu-hanh
+photo: /img/ai/20260924_vietnam_danang_national_ambition.webp
 ---
 다낭이 베트남 국가 관광 성장 중심지 3곳 가운데 하나로 선정되면서 관광객 수보다 방문객 1인당 가치 창출을 목표로 내걸었다. 다낭시는 여행 서비스 사업자를 대상으로 법규 안내 설명회를 여는 등 실무 정비에도 나섰다.
 

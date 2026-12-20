@@ -15,6 +15,7 @@ sources:
 - https://www.vietnam.vn/ko/danago-sap-ra-mat-doi-xe-du-lich-16-cho-tai-da-nang-tu-2027
 - https://www.vietnam.vn/ko/da-nang-thuc-day-du-lich-xanh-ben-vung
 - https://www.vietnam.vn/ko/lang-nghe-truyen-thong-da-nang-hut-khach-quoc-te
+photo: /img/ai/20261015_vietnam_danang_tourism_push.webp
 ---
 다낭 여행사 다나고(DANAGO)가 2027년부터 16인승 관광 차량을 확대 도입하고, 다낭 관광업계는 '그린 스테이' 모델로 친환경 관광을 밀고 있다. 다낭의 전통 공예 마을은 올해 22만 명 넘는 방문객을 맞을 것으로 전망된다.
 

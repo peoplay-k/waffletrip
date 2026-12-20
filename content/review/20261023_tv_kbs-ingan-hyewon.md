@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-940e864b11d1e9af4567bae8567218c8dc9278b2
 published_on: '2026-10-23'
+photo: /img/ai/20261023_tv_kbs-ingan-hyewon.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장

@@ -15,6 +15,7 @@ sources:
 - https://www.yna.co.kr/amp/view/AKR20260928071851104
 - https://www.hankyung.com/article/2026092895417
 - https://www.newskorea.ne.kr/news/articleView.html?idxno=21626
+photo: /img/ai/20260930_thailand_bangkok_flood_timeline.webp
 ---
 방콕 폭우와 침수로 재난 피해지역이 전체 50개 구로 확대된 뒤 항공편이 최대 11시간 지연되며 한국인 승객 수백 명이 발이 묶였다. 이후 수완나품공항은 정상 운영을 재개했지만 수하물 처리 혼란은 이어지고 있다.
 

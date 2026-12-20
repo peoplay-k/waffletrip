@@ -12,6 +12,7 @@ published_on: '2026-09-24'
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=506857
 - http://www.jejunews.com/news/articleView.html?idxno=2227848
+photo: /img/ai/20260924_jeju_airport_infra_verification.webp
 ---
 추석 연휴 43만여 명이 몰릴 것으로 전망되는 제주국제공항의 단기 인프라 확충사업을 두고 국회에서 효과 검증에 나선다. 3천억원 넘게 투입된 이 사업에 대해 관제 인력 공백과 사업 평가 미흡 문제가 지적됐다.
 

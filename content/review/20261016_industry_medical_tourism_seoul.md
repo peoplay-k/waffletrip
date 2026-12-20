@@ -13,6 +13,7 @@ published_id: c-8175ef87e18dcb8ba7ce6784e8e4f349a1b244c0
 published_on: '2026-10-16'
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500563
+photo: /img/ai/20261016_industry_medical_tourism_seoul.webp
 ---
 외국인 환자 10명 중 9명 이상이 수도권 의료기관을 찾으면서, 일반 관광객보다 3.8배 많은 1인 673만 원을 쓰는 의료관광의 수혜가 수도권에 쏠리고 있다는 지적이 국정감사에서 나왔다. 지역 의료 인프라와 관광상품을 연계해 수요를 분산해야 한다는 의견도 제기됐다.
 

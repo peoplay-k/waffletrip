@@ -13,6 +13,7 @@ summary: EBS1 '건축탐구 집'이 10월 20일 밤 9시 55분 방송됩니다. 
 status: published
 published_id: c-5a631e34f927b5a28241a22adc0136a8ed1f243f
 published_on: '2026-10-20'
+photo: /img/ai/20261020_tv_architecture-jeju-houses.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 건축탐구 집

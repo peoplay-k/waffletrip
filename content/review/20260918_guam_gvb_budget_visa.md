@@ -14,6 +14,7 @@ sources:
 - https://eturbonews.com/guam-news-gvb-fy2027-budget-guam-tourism/
 - https://www.guampdn.com/news/25k-more-visitors-11m-projected-from-philippines-inclusion-in-guam-cnmi-visa-waiver-program/article_70809519-1532-4123-8aaa-4183728aa132.html
 - https://www.nomadlawyer.org/guam-expands-japan-tourism-links-with-new-educational-travel-partnership-for-future-visito
+photo: /img/ai/20260918_guam_gvb_budget_visa.webp
 ---
 괌정부관광청(GVB)이 2027회계연도 운영예산 2897만 달러(약 390억 원)를 승인했다. 필리핀이 괌·북마리아나 무비자 프로그램에 포함되면서 괌 방문객은 약 2만5000명, 직접 지출은 약 1100만 달러 늘어날 것으로 추산됐다.
 
