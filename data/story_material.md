@@ -60,15 +60,15 @@
   - vietnam.vn: 베트남항공은 이번 항공기 2대 추가 임대 계약을 통해 2027년 설 연휴 성수기 동안 국내선 노선에 약 450편의 항공편과 9만 석의 좌석을 추가할 수 있게 됩니다.
     https://www.vietnam.vn/ko/vietnam-airlines-thue-them-2-tau-bay-phuc-vu-cao-diem-tet-nguyen-dan-dinh-mui
 
-### 다낭시는 해양 스포츠 및 엔터테인먼트 구역 내 8개 지역의 임대 계약을 일시적으로 중단했습니다.
+### 하노이시는 18개의 지하철 노선을 개발할 계획입니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 호앙사 - 보응우옌지압 - 쯔엉사 노선(다낭)을 따라 위치한 여러 필지의 토지에 대해 종합적인 검토와 규정 준수를 보장하는 임대 및 개발 계획 수립을 위해 임대가 일시적으로 중단되었습니다.
-    https://www.vietnam.vn/ko/da-nang-tam-dung-cho-thue-doi-voi-8-vi-tri-khu-the-thao-giai-tri-bien
+  - vietnam.vn: 하노이시청(TPO)이 발표한 100년 비전의 지하 공간 개발 계획안은 도시 전체 지하 공간을 4단계 깊이로 나누어 관리하고, 50미터보다 깊은 지역은 전략적 예비 구역으로 지정하는 내용을 담고 있습니다. 또한, 약 979km에 달하는 18개 도시철도 노선을 모두 지하로 건설할 계획입니다
+    https://www.vietnam.vn/ko/ha-noi-dinh-huong-quy-hoach-18-tuyen-duong-sat-di-ngam
 
-### 2026 닌빈 관광 및 음식 축제 개막식
+### 나트랑 - 칸화성은 2027년 새해를 맞이하기 위한 일련의 축제와 카운트다운 행사를 시작합니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 12월 19일 저녁, 닌빈성 문화체육관광부는 "고대 수도의 맛 - 문화유산 지역의 선물"이라는 주제로 2026 닌빈 관광 및 음식 축제 개막식을 개최했습니다.
-    https://www.vietnam.vn/ko/khai-mac-lien-hoan-am-thuc-du-lich-ninh-binh-nam-2026
+  - vietnam.vn: 2027년 새해 연휴를 맞아 나트랑은 축제 행사를 강화하고 있으며, 해변과 섬 관광이라는 강점을 바탕으로 예상되는 해외 관광객과 해외 거주 베트남인들의 유입으로 지역 관광 산업이 활성화될 전망입니다.
+    https://www.vietnam.vn/ko/nha-trang-khanh-hoa-tung-loat-le-hoi-dem-nguoc-chao-nam-moi-2027
 
 ## 코타키나발루
 
@@ -121,11 +121,13 @@
 ## 일본
 
 ### 트리니티항공, 인천~나고야·고베 신규 취항…일본 노선 확대
-- 매체 2곳 · 경북신문 · 뉴스핌  ← 여러 곳이 썼다
+- 매체 3곳 · 경북신문 · 뉴스핌 · 신아일보  ← 여러 곳이 썼다
   - 뉴스핌: [서울=뉴스핌] 김지헌 기자= 소노트리니티그룹 트리니티항공이 일본 중부와 간사이 지역으로 신규 취항하며 일본 노선 경쟁력 강화에 나섰다. 트리니티항공은 18일 인천~나고야, 인천~고베 노선에 신규 취항했다고 밝혔다.
     https://www.newspim.com/news/view/20261218000960
   - 경북신문: 
     https://www.kbsm.net/news/view.php?idx=546624
+  - 신아일보: 
+    https://news.google.com/rss/articles/CBMicEFVX3lxTE9zVWNwc2hHY1ZtVFpGMXlSMVJqREtFTGxwQ3Z3TVN3d0cwWGEtNGFRUDdoQV9IWGNrMmpvWTE5RWd4cmpPMzB5eS1WT21wcHFxeWZ6ZkNWWS1GaFczUjFGanlZV2FJbEI3OWVfTUVFQ2s?oc=5
 
 ### 트리니티항공, 부산~하네다 노선 신규 취항…첫날 탑승률 93%
 - 매체 2곳 · 디스커버리뉴스(DISCOVERYNEWS) · 불교방송  ← 여러 곳이 썼다
@@ -269,6 +271,13 @@
   - SBS 뉴스: 대한항공과 아시아나항공이 한 회사가 됐습니다. 새로운 출발에 대한 기대만큼 풀어야 할 과제도 적지 않습니다.
     https://news.sbs.co.kr/news/endPage.do?news_id=N1008898631
 
+### 제주항공 참사 유가족협의회, 정부 주관 2주기 추모식 불참
+- 매체 2곳 · 뉴시스 · 연합뉴스  ← 여러 곳이 썼다
+  - 뉴시스: 
+    https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtQU5ZZVNDakNEcDVMU3gwbFEwYllPelNYMEpLVE5wOXN5QngzclVnQW9YWGlVMXJ2d2F2clNhSTlHdEJKVkZxdVA2b2R0M3lWV3hSLW1SU0FXbHpKWkRBdNIBeEFVX3lxTE9ld1JzX2pDYUJ6ME9sVUJNS05PMHpIMXVlbHpwUVR1QW44OWwzejlQcEc3ckxOaWl0aHVlQ2pwcTVyaEdXU0c3blJ0NXVXS2JqRXpuQUdna0laVjJjM0RUaUpYNGc1cjdyTHlaUkZaMmZQLU9zei00eA?oc=5
+  - 연합뉴스: '제주항공 여객기 참사 유가족협의회'는 오는 29일 참사 2주기에 맞춰 열릴 정부 주관 추모행사에 불참을 표명했습니다. 유가족협의회는 오늘(20일.
+    https://www.yna.co.kr/amp/view/MYH20261220012000038
+
 ### [대한항공] AI 분석 리포트
 - 매체 2곳 · MAI 에이전트 · 뉴스핌  ← 여러 곳이 썼다
   - MAI 에이전트: 종목 AI 리포트
@@ -315,11 +324,6 @@
 - 매체 1곳 · 트래비
   - 트래비: 여행을 좋아하고, 좋은 호텔에서의 하룻밤에 관심이 많은 여행 기자가 직접 발급받아 사용한 호텔 카드 4가지를 소개한다. 유럽 여행 경비를 아껴주는 카드부터 럭셔리 호텔의 문턱을 낮춰주는 카드까지, 써본 사람만 아는 장단점도 솔직하게 담았다.
     https://www.travie.com/news/articleView.html?idxno=56350
-
-### [주말판] 비행기 없이 만나는 네팔의 숨은 히말라야
-- 매체 1곳 · 트래블데일리
-  - 트래블데일리: 네팔 히말라야 트레킹의 대표적인 목적지는 에베레스트 베이스캠프(Everest Base Camp)와 안나푸르나 베이스캠프(Annapurna Base Camp)다. 하지만 네팔에는 아직 외국인 여행객의 발길이 많이 닿지 않은 매력적인 트레킹 코스가 남아 있다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=73074
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 27건)
 
@@ -506,6 +510,13 @@
   - 충북뉴스: (충북뉴스 오정열 기자) 청주시립교향악단이 다음달 14일(목) 오후 7시 30분 청주예술의전당 대공연장에서 제207회 정기연주회 '2027 신년음악회-찬란한 비상'을 개최한다고 밝혔다. 김경희 예술감독 겸 상임지휘자가 이끄는 이번 무대에는 소프라노 김기선과 비올리스트 에토레 카우사(Et
     http://www.cbnews.kr/news/articleView.html?idxno=247602
 
+### [stage] [모던 아트의 탄생] 방학 앞둔 가족관람객도 ‘눈이 가네’…미술관 문턱 낮추는 ‘쉬운 패널’부터 #해시태그, ‘전시감상지도’까지
+- 매체 1곳 · 서울신문
+  - 서울신문: 
+    https://news.google.com/rss/articles/CBMiekFVX3lxTE9laTJZRWdWaWFjamNWYXhOcDhrM2FKYXZMeGdLcFEwZld4LUZDZ20zNFU2OEJNRFBsT0YwUVZsM3pza3hrY3JMeWpkQWY3dDRHblBUMTZvOTdnZjFwX3hRc2RNOThDcWlMamJHTGkzSUFaVk1WVll2ZHNR?oc=5
+  - 서울신문: 서울 용산구 국립중앙박물관 특별전 ‘모던 아트의 탄생’이 어린이박물관과 협업한 쉬운 패널과 전시감상지도로 주목받았다. 패널은 입체주의, 상징주의, 초현실주의, 다다이즘을 질문 형식으로 풀고, 감상지도는 관람객이 작품을 직접 찾아보며 색과 형태의 변화를 살피도록 구성했다.
+    https://www.seoul.co.kr/news/life/exhibition/2026/12/21/20261221018001
+
 ### [stage] 배재호 작가 개인전 인사동 갤러리 레스토랑 DAM에서 개최
 - 매체 2곳 · artworldnews · 아트월드뉴스
   - artworldnews: 배재호 작가의 개인전이 12월 1일부터 31일까지 서울 인사동 갤러리 레스토랑 DAM에서 열리고 있다. 이번 전시는 텍스타일 디자이너로 활동했던 작가의 풍부한 경험
@@ -535,13 +546,8 @@
   - 문화뉴스: 기초과학과 첨단 나노소재 분야 연구자들의 성과를 공유하고 학문후속세대의 연구역량 강화와 공동연구 활성화 방안을 모색하는 자리가 마련됐다. 국립창원대학교 G-램프(LAMP)사업단은 지난 18일 최충경 도서관과 대학본부 인송홀에서 경남생명항노화 핵심연구지원센터와 공동으로 ‘3차년도 연구성과
     https://www.mhns.co.kr/news/articleView.html?idxno=773237
 
-### [stage] 세종늘벗학교, 학생들이 음악으로 소통한 연주 실력 뽐네
-- 매체 1곳 · 충청매일
-  - 충청매일: 
-    https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZNFZXNXd5MWUtUnNDcTl3SFZSTkpWcHQ4eDlfdFJlN1BiczFpUUJ0OU5mNTNFSFNaM1lvZzVtV29pLTFIa0Iyc2RLcTRLOGtsSGdobVRUdlBFdFlEai1UamVzMlVTYnBsYXc?oc=5
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 31개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 30개 확인, 사진 줄 1개)
 
 ### 🔥 화제(매체 25곳) [movie] ‘어벤져스’, 혹평에도 올해 최단 200만 돌파… ‘듄3’도 특별관 불티
 - 매체 1곳 · 이데일리
@@ -565,6 +571,14 @@
     https://www.starnewskorea.com/music/2026/12/19/2026121907314946707
   - KBS 뉴스: 그룹 방탄소년단(BTS)의 정규 5집 '아리랑'(ARIRANG)이 영국 음악 전문지 NME가 선정한 '2026년 최고의 앨. ..
     https://news.kbs.co.kr/news/view.do?ncd=8743249
+
+### 🔥 화제(매체 6곳) [startrip] 놀면 뭐하니 95 서울가요제, 로이킴 대상
+- 매체 2곳 · MBC · bnt뉴스  ← 여러 곳이 썼다
+- 사진(자유 이용, 로이킴): `![로이킴 · 사진 dispatchsns · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/1/13/180531_%EB%A1%9C%EC%9D%B4%ED%82%B4.jpg)`
+  - bnt뉴스: 
+    https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Wjg0MXl0aWU3TEhXMnM1RHV3d2NyS2VtcC02Q3lWUl9obEpsRnlDYk9HRmpWLTJzeVY4MnlXRGJFVXRKVDVCNlc4X2daVE5OUGtPbTNNbzNYczV1eHlmVWtkblQ?oc=5
+  - MBC: TV 보다 더 큰 세상, iMBC
+    https://m.imbc.com/enews/view/528724
 
 ### 🔥 화제(매체 6곳) [startrip] 티모시 샬라메가 입은 ‘이 옷’에 中 발끈…‘듄3’ 시사회 줄취소 [월드픽]
 - 매체 2곳 · 서울신문 · 한국일보  ← 여러 곳이 썼다
@@ -601,18 +615,12 @@
   - 연합뉴스: (서울=연합뉴스) 정래원 기자 = 할리우드 블록버스터 '어벤져스: 둠스데이'와 '듄: 파트 3'가 나란히 개봉한 지난 16일 미국 독립영화 감독. ..
     https://www.yna.co.kr/view/AKR20261218128700005
 
-### 🔥 화제(매체 3곳) [startrip] 놀면 뭐하니 95 서울가요제, 로이킴 대상
-- 매체 1곳 · bnt뉴스
-- 사진(자유 이용, 로이킴): `![로이킴 · 사진 dispatchsns · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/1/13/180531_%EB%A1%9C%EC%9D%B4%ED%82%B4.jpg)`
-  - bnt뉴스: 
-    https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Wjg0MXl0aWU3TEhXMnM1RHV3d2NyS2VtcC02Q3lWUl9obEpsRnlDYk9HRmpWLTJzeVY4MnlXRGJFVXRKVDVCNlc4X2daVE5OUGtPbTNNbzNYczV1eHlmVWtkblQ?oc=5
-
-### 🔥 화제(매체 3곳) [drama] 웨이브, 2026년 장르별 인기 콘텐츠 공개…‘나 혼자 산다’ 시청 1위
-- 매체 2곳 · 로이슈 · 지피코리아  ← 여러 곳이 썼다
-  - 로이슈: 웨이브가 올해 이용자들의 시청 기록을 바탕으로 장르별 인기 콘텐츠를 공개했다. 올해 1월 1일부터 11월 30일까지의 이용 데이터를 집계한 결과 예능에서는 ‘나 혼자 산다’, 드라마에서는 ‘21세기 대군부인’, 개별구매 영화에서는 ‘왕과 사는 남자’가 각각 1위를 차지했다.
-    https://www.lawissue.co.kr/view.php?ud=202612181829098148204ead0791_12
-  - 지피코리아: 웨이브 이용자들이 올해 가장 많이 본 콘텐츠는 MBC 예능 '나 혼자 산다'로 나타났다. 드라마 부문에서는 '21세기 대군부인', 영화플러스(개별구매)에서는 '왕과 사는 남자'가 각각 1위를 차지했다.
-    https://www.gpkorea.com/news/articleView.html?idxno=149770
+### 🔥 화제(매체 3곳) [startrip] 송혜교, ‘핑계고’ 시상식서 신인상 "데뷔 30주년에 받아"
+- 매체 2곳 · JTBC · iMBC 연예  ← 여러 곳이 썼다
+  - JTBC: 
+    https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuVTROTUpjYmlEZXd3VnVFazY2TFpRbnRXZ0VRYm5UdGE2NG5fVy1iSzdDZ3lNMDFWNGxmb190NU1VTUdwTWs4ZXRfNVIzOEFCWS04dA?oc=5
+  - iMBC 연예: 
+    https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHZm44cldSOElHVzQ3bENaNFg5ZjFnb2ZJNUpQNG8yWERtcnYwekZmZlE1YTZYYmY0VnVKMjk5OVNmYzVVcjFCTTMxeDBCLUdvRDlvRUhOVm5tOXVfLVF4TA?oc=5
 
 ---
 거리 116건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
@@ -625,64 +633,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 810,127회 · 5일 전
+- 채널 JYP Entertainment · 조회수 812,151회 · 5일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
 
-## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 430,063회 · 6일 전
-- `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
+## [놀면 뭐하니?] 미나미만의 음색으로 물든 먹먹한 무대, ＜날 위한 이별＞🎤, MBC 261219 방송
+- 채널 MBCentertainment · 조회수 655,035회 · 1일 전
+- `@youtube fHrDDVz7dJE` · https://www.youtube.com/watch?v=fHrDDVz7dJE
+
+## [놀면 뭐하니?] 거미가 부르는 ＜인디안 인형처럼＞🪩 하하X허경환이 함께하는 파워풀 퍼포먼스, MBC 261219 방송
+- 채널 MBCentertainment · 조회수 561,258회 · 1일 전
+- `@youtube wIIdqHwH9lI` · https://www.youtube.com/watch?v=wIIdqHwH9lI
+
+## [놀면 뭐하니?] 객석을 뜨겁게 달군 화려한 퍼포먼스!✨ 도훈X유노윤호의 ＜나를 돌아봐＞, MBC 261219 방송
+- 채널 MBCentertainment · 조회수 459,306회 · 1일 전
+- `@youtube r35Oyjr_FWg` · https://www.youtube.com/watch?v=r35Oyjr_FWg
 
 ## [41화 선공개] 네가 왜 거기서 나와 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 302,859회 · 0일 전
+- 채널 KBS Drama · 조회수 438,202회 · 0일 전
 - `@youtube pdBLecBOyPE` · https://www.youtube.com/watch?v=pdBLecBOyPE
 
+## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 431,101회 · 6일 전
+- `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
+
+## [놀면 뭐하니?] 로이킴의 ＜넌 할 수 있어＞🥹 객석에 감동과 울림을 전하는 목소리, MBC 261219 방송
+- 채널 MBCentertainment · 조회수 394,159회 · 1일 전
+- `@youtube lEzsClU6o7U` · https://www.youtube.com/watch?v=lEzsClU6o7U
+
+## [놀면 뭐하니?] 워워우 워우워~ 곽범X효연의 파워풀한 무대, ＜너는 왜＞🕺 , MBC 261219 방송
+- 채널 MBCentertainment · 조회수 328,607회 · 1일 전
+- `@youtube D_CkHuFJMJ8` · https://www.youtube.com/watch?v=D_CkHuFJMJ8
+
+## 로이킴×주우재×정승환, 감미로운 목소리로 파이널 무대 여는 ＜유재하 - 그대 내 품에＞🎵
+- 채널 SBS Entertainment · 조회수 316,667회 · 5일 전
+- `@youtube igMyy0fkaHs` · https://www.youtube.com/watch?v=igMyy0fkaHs
+
+## [놀면 뭐하니?] 많은 관객들을 울린 이선민의 감동적인 무대, ＜이등병의 편지＞🎵, MBC 261219 방송
+- 채널 MBCentertainment · 조회수 290,882회 · 1일 전
+- `@youtube E5xBR9YeEYA` · https://www.youtube.com/watch?v=E5xBR9YeEYA
+
 ## [12월 22일 예고] ‘GOOD 파트너’ 장나라×김혜윤, 크리스마스 앞두고 틈 친구들에게 닥친 위기🔥
-- 채널 SBS Entertainment · 조회수 285,787회 · 4일 전
+- 채널 SBS Entertainment · 조회수 288,085회 · 4일 전
 - `@youtube bRUKWJVzlUs` · https://www.youtube.com/watch?v=bRUKWJVzlUs
 
 ## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 253,386회 · 2일 전
+- 채널 KBS Drama · 조회수 256,611회 · 2일 전
 - `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
 
-## “ 무엄한 것이 죽으려고 ” 만류에도 단약에 의존하는 양현민 [문무] | KBS 261219 방송
-- 채널 KBS Drama · 조회수 224,683회 · 1일 전
-- `@youtube RXadxRCg7yU` · https://www.youtube.com/watch?v=RXadxRCg7yU
-
 ## [1차 티저] ‘구마사제’ 이준혁, 입시 지옥 파고든 악령에게서 아이들 구하기 위한 영혼 건 사투💥ㅣ‘각성’ 1/15[금] 오후 9시 50분 SBS 첫 방송
-- 채널 SBS 스브스 Drama · 조회수 222,969회 · 2일 전
+- 채널 SBS 스브스 Drama · 조회수 227,618회 · 2일 전
 - `@youtube tfzCibhB5Zo` · https://www.youtube.com/watch?v=tfzCibhB5Zo
 
-## ＂조흥식이 어때서!＂박유나의 진심을 묻는 배정남 [사랑이 온다] | KBS 261219 방송
-- 채널 KBS Drama · 조회수 176,337회 · 1일 전
-- `@youtube OYR6rv59KS4` · https://www.youtube.com/watch?v=OYR6rv59KS4
-
-## [나 혼자 산다 679회 예고] 특별한 연말을 준비하는 던🎄 & 사랑 가득한 덩어리즈 구성환X김신영X이선민✨, MBC 261225 방송
-- 채널 MBCentertainment · 조회수 175,647회 · 1일 전
-- `@youtube IMOxSO-vHGs` · https://www.youtube.com/watch?v=IMOxSO-vHGs
-
-## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
-- 채널 JTBC Drama · 조회수 149,318회 · 6일 전
-- `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
-
-## [11화 예고] 당의 창과 신라의 방패가 만난다면... [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 142,679회 · 6일 전
-- `@youtube bKR2ApI4GnU` · https://www.youtube.com/watch?v=bKR2ApI4GnU
-
 ## ［41회 예고］나만 빠져주면 되는 건가 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 142,487회 · 1일 전
+- 채널 KBS Drama · 조회수 156,523회 · 1일 전
 - `@youtube z5Vzr6ECwsA` · https://www.youtube.com/watch?v=z5Vzr6ECwsA
 
-## [79화 예고] 내 인생에 진짜는 아무것도 없어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 132,564회 · 5일 전
-- `@youtube 1RyUX46D1r4` · https://www.youtube.com/watch?v=1RyUX46D1r4
-
-## [80화 예고] 사람 정리는 이렇게 하는 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 124,321회 · 4일 전
-- `@youtube kzitzS161hM` · https://www.youtube.com/watch?v=kzitzS161hM
-
-## [81화 예고] 내가 고작 할 수 있는 게 이런 거 밖에는 없어 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 114,775회 · 3일 전
-- `@youtube 48DPfVUOpJE` · https://www.youtube.com/watch?v=48DPfVUOpJE
+## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
+- 채널 JTBC Drama · 조회수 149,933회 · 6일 전
+- `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
 
 
 
