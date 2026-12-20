@@ -44,7 +44,9 @@ def person_image(c: httpx.Client, name: str) -> dict | None:
     """연예인으로 확인된 사람의 대표 사진 파일명. {qid, label, desc, file} 또는 None."""
     found = c.get(WD, params={"action": "wbsearchentities", "search": name, "language": "ko",
                               "uselang": "ko", "type": "item", "limit": 5, "format": "json"}).json()
-    hits = [h for h in found.get("search") or [] if h.get("label") == name]
+    # 이름이 표제어이거나 별칭으로 정확히 맞는 항목(BTS ↔ 방탄소년단). 부분 일치는 받지 않는다.
+    hits = [h for h in found.get("search") or []
+            if h.get("label") == name or (h.get("match") or {}).get("text") == name]
     if not hits:
         return None
     ents = c.get(WD, params={"action": "wbgetentities", "ids": "|".join(h["id"] for h in hits),
@@ -56,11 +58,42 @@ def person_image(c: httpx.Client, name: str) -> dict | None:
         kinds = {cl["mainsnak"].get("datavalue", {}).get("value", {}).get("id")
                  for cl in claims.get("P31") or []}
         person = "Q5" in kinds and JOBS.search(_desc(e))
-        if not (person or kinds & GROUPS) or not claims.get("P18"):
+        if not (person or kinds & GROUPS):
+            continue
+        # 대표 사진(P18)이 없어도 공용 분류(P373)가 있으면 그 분류의 자유 이용 사진을 쓴다
+        # (2026-12-21 사장님: "연예기사도 사진 쓸수있으면 무조건쓰자"). 대표 사진만 보던 때는
+        # 12월 연예 기사 200편 가운데 20편에만 사진이 붙었다.
+        file = _claim_value(claims, "P18")
+        category = _claim_value(claims, "P373")
+        if not (file or category):
             continue
         return {"qid": h["id"], "label": name, "desc": _desc(e).strip(),
-                "file": claims["P18"][0]["mainsnak"]["datavalue"]["value"]}
+                "file": file, "category": category}
     return None
+
+
+def _claim_value(claims: dict, prop: str) -> str | None:
+    for cl in claims.get(prop) or []:
+        v = (cl.get("mainsnak") or {}).get("datavalue", {}).get("value")
+        if isinstance(v, str) and v.strip():
+            return v.strip()
+    return None
+
+
+CATEGORY_TRIES = 8
+_IMAGE_FILE = re.compile(r"\.(jpe?g|png|webp)$", re.I)
+
+
+def category_files(c: httpx.Client, category: str, limit: int = 30) -> list[str]:
+    """공용 분류에 바로 든 사진 파일 이름(최근 올린 것부터). 하위 분류는 보지 않는다 —
+    '○○의 앨범 표지' 같은 하위 분류에 엉뚱한 그림이 섞인다."""
+    r = c.get(COMMONS, params={"action": "query", "list": "categorymembers",
+                               "cmtitle": f"Category:{category}", "cmtype": "file",
+                               "cmsort": "timestamp", "cmdir": "desc", "cmlimit": limit,
+                               "format": "json"}).json()
+    names = [m.get("title", "").removeprefix("File:")
+             for m in (r.get("query") or {}).get("categorymembers") or []]
+    return [n for n in names if _IMAGE_FILE.search(n)]
 
 
 def file_credit(c: httpx.Client, filename: str) -> dict | None:
@@ -86,10 +119,17 @@ def photo_for(c: httpx.Client, name: str) -> dict | None:
     person = person_image(c, name)
     if not person:
         return None
-    credit = file_credit(c, person["file"])
-    if not credit or not (credit["url"] or "").startswith("https://upload.wikimedia.org/"):
-        return None
-    return {**person, **credit}
+    candidates = [person["file"]] if person.get("file") else []
+    if person.get("category"):
+        try:
+            candidates += [f for f in category_files(c, person["category"]) if f not in candidates]
+        except Exception:  # noqa: BLE001 — 분류를 못 읽어도 대표 사진은 쓴다
+            pass
+    for filename in candidates[:CATEGORY_TRIES]:
+        credit = file_credit(c, filename)
+        if credit and (credit["url"] or "").startswith("https://upload.wikimedia.org/"):
+            return {**person, "file": filename, **credit}
+    return None
 
 
 def markdown_line(p: dict) -> str:

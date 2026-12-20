@@ -20,6 +20,10 @@ _LIST = re.compile(r"^([-*·]|\d+\.)\s+")
 # 한 줄 전체가 사진일 때만 사진으로 본다. 캡션 자리에 출처를 쓴다 — "사진: KBS 1TV".
 # 방송사 공식 유튜브 예고편(2026-10-17). 영상 id 는 11자 고정 문자만 받는다.
 _YOUTUBE = re.compile(r"^@youtube\s+([\w-]{11})$")
+# 스타 본인 인스타그램 게시물(2026-12-21 사장님: "연예기사도 사진 쓸수있으면 무조건쓰자").
+# 사진을 내려받지 않고 인스타그램이 내주는 공식 퍼가기 창(/embed/)으로 원본을 그대로 보여 준다.
+# 게시물·릴스 주소의 짧은 코드만 받는다 — 다른 주소나 계정 페이지는 줄째 버린다.
+_INSTAGRAM = re.compile(r"^@instagram\s+https://(?:www\.)?instagram\.com/(p|reel)/([A-Za-z0-9_-]{5,40})/?(?:\?[^\s]*)?$")
 _IMAGE = re.compile(r"^!\[([^\]]*)\]\((https://[^)\s]+)\)$")
 # 여행 카툰 컷(2026-11-18 사장님: "이미지 4장 이상, 스토리 있게"). 우리가 그린 카툰 그림
 # (/img/cartoon/ 아래 파일 하나)만 받는다. 남의 주소·상위 폴더(..)는 받지 않고 줄째 버린다.
@@ -154,6 +158,16 @@ def render(src: str) -> str:
                        'title="방송사 공식 예고 영상" loading="lazy" allowfullscreen '
                        'referrerpolicy="strict-origin-when-cross-origin" '
                        'allow="encrypted-media; picture-in-picture"></iframe></div>' % yt.group(1))
+            i += 1
+            continue
+
+        if stripped.startswith("@instagram"):
+            ig = _INSTAGRAM.match(stripped)
+            if ig:
+                out.append('<div class="ig"><iframe src="https://www.instagram.com/%s/%s/embed/" '
+                           'title="본인 인스타그램 게시물" loading="lazy" scrolling="no" '
+                           'referrerpolicy="strict-origin-when-cross-origin" '
+                           'allow="encrypted-media"></iframe></div>' % (ig.group(1), ig.group(2)))
             i += 1
             continue
 
