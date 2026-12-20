@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-76dbf9837670d908726ad513ddf234ad5b5cf8f4
 published_on: '2026-12-20'
+photo: /img/ai/20261220_tv_kbs-open-concert-1603-h1-key-jeon-yujin.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 열린음악회 | 회차 · 1603회

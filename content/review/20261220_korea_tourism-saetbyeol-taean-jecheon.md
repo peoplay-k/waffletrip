@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-2a8984dca97f8eb190e481c96421be5b6ad5fec9
 published_on: '2026-12-20'
+photo: /img/ai/20261220_korea_tourism-saetbyeol-taean-jecheon.webp
 ---
 충남 태안군과 충북 제천시가 지역관광 혁신 경진대회 '한국관광의 샛별'에서 나란히 수상했다. 두 지자체는 상과 함께 특별교부세도 확보했다.
 

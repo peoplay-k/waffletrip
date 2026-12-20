@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-f72a00221fa3099102fc2a13c4ec4998d5ef2165
 published_on: '2026-12-20'
+photo: /img/ai/20261220_tv_sbs-running-man-kwon-eunbi-kim-dongjun.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 런닝맨

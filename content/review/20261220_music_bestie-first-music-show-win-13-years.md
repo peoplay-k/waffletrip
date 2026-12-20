@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-ea9378075aca3a9a6d14708a1e6f6eb8d9c16e8e
 published_on: '2026-12-20'
+photo: /img/ai/20261220_music_bestie-first-music-show-win-13-years.webp
 ---
 걸그룹 베스티가 데뷔 13년 만에 처음으로 음악 방송 1위를 차지했다.
 차트를 거꾸로 올라온 곡 '연애의 조건'이 만든 결과다.

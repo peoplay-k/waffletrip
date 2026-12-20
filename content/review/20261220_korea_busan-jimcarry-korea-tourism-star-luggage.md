@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6ddc5ac8d25fb37dda57f01194586255c501cf6d
 published_on: '2026-12-20'
+photo: /img/ai/20261220_korea_busan-jimcarry-korea-tourism-star-luggage.webp
 ---
 부산에서 창업한 관광벤처 '짐캐리'가 정부 시상식에서 상을 받았다.
 여행자의 짐을 대신 옮기는 서비스로 이름을 알렸다.

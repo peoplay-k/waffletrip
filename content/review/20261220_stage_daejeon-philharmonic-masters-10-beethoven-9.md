@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-89a38a6a0a8d119d148e0bd8d2e3f04a77144d4e
 published_on: '2026-12-20'
+photo: /img/ai/20261220_stage_daejeon-philharmonic-masters-10-beethoven-9.webp
 ---
 대전시립교향악단이 한 해의 끝을 베토벤으로 닫는다.
 22일과 23일 이틀 연속 송년음악회를 연다.

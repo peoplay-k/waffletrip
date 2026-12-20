@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-8ca4d20e2420770a2f27c21346643b9746f83353
 published_on: '2026-12-20'
+photo: /img/ai/20261220_hawaii_mainland-nonstops-boise-chicago-maui.webp
 ---
 연말을 앞두고 하와이로 가는 미국 본토 직항이 늘었다.
 알래스카항공·아메리칸항공·델타항공 세 곳이 나섰다.

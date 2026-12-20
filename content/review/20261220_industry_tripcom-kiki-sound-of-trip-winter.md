@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-b69f0df272f75c6cde5766faf98eaad6f0d2a535
 published_on: '2026-12-20'
+photo: /img/ai/20261220_industry_tripcom-kiki-sound-of-trip-winter.webp
 ---
 광고회사 이노션이 글로벌 온라인 여행 플랫폼 트립닷컴과 손잡고 걸그룹 키키가 함께한 겨울 캠페인을 선보였다. '사운드 오브 트립 키키편'이다.
 

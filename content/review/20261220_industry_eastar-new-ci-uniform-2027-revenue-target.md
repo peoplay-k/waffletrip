@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-5dda85c2a0f76ea17e56698212985e45c45f9dca
 published_on: '2026-12-20'
+photo: /img/ai/20261220_industry_eastar-new-ci-uniform-2027-revenue-target.webp
 ---
 이스타항공이 새 얼굴로 20주년을 맞는다.
 회사 상징인 CI와 객실승무원 유니폼을 모두 바꾸고, 내년 매출 목표도 1조1500억 원으로 잡았다.

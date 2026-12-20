@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-849de962ae174518cd2ae74a454bf3ef6618a989
 published_on: '2026-12-20'
+photo: /img/ai/20261220_tv_ebs-ai-drama-resurrection-class-yi-sang.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · AI 드라마 - 부활수업 | 편 · 이상

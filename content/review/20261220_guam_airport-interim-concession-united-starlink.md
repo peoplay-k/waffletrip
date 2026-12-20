@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-b37078d85d191ae6327937226e129ca8f4f5b102
 published_on: '2026-12-20'
+photo: /img/ai/20261220_guam_airport-interim-concession-united-starlink.webp
 ---
 연말 괌을 오가는 여행자에게 달라지는 것이 몇 가지 생겼다.
 공항 상점 운영, 기내 와이파이, 정부 휴무일이다.

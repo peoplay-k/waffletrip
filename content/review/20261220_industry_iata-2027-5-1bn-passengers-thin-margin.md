@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-a7799241be61b1365f64c3e3fa9cfc7a9de2cbf8
 published_on: '2026-12-20'
+photo: /img/ai/20261220_industry_iata-2027-5-1bn-passengers-thin-margin.webp
 ---
 내년 세계 항공업계는 승객이 늘어도 수익성은 나빠질 전망이다.
 국제항공운송협회(IATA)는 2027년 항공 승객이 약 51억 명으로 늘 것으로 내다봤다.

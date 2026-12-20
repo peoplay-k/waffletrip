@@ -644,6 +644,12 @@ def render_site(items: list[Item], out_dir: str, today: str) -> list[str]:
     for item in items:
         item.source_name = byline_for(item)
 
+    # AI 이미지(/img/ai/)는 발행 작업이 받아 구운 뒤에야 파일이 생긴다. 아직 없으면 사진
+    # 자리를 비워 두고 아래 지역 사진 배정을 받게 한다 — 깨진 그림을 걸지 않는다.
+    from src.render.ai_images import exists as ai_exists, is_ai
+    for item in items:
+        if is_ai(item.photo) and not ai_exists(item.photo):
+            item.photo = None
     manifest = load_manifest()
     credits = photo_credits(manifest) if manifest else {}
     if manifest:
@@ -752,7 +758,7 @@ def render_site(items: list[Item], out_dir: str, today: str) -> list[str]:
     # 방송 기사의 글자 카드(/img/tv/)는 사진이 아니다. 여행이 먼저다(같은 날 "연예보단 여행
     # 먼저") — 실제 사진이 있는 여행 기사 → 실제 사진이 있는 기사 → 그림이 있는 기사 순.
     def _real_photo(i):
-        return bool(i.photo) and not str(i.photo).startswith(("/img/tv/", "/img/cartoon/"))
+        return bool(i.photo) and not str(i.photo).startswith(("/img/tv/", "/img/cartoon/", "/img/ai/"))
     # 편집실 '홈 배치'에서 머리기사를 고정했으면 그것(2026-10-30). 내렸거나 지면 기간이 지나
     # 목록에 없으면 자동으로 돌아간다.
     pinned = next((i for i in articles if HOME["pinned_lead"] and i.id == HOME["pinned_lead"]), None)
@@ -1132,6 +1138,8 @@ def render_site(items: list[Item], out_dir: str, today: str) -> list[str]:
     # 한다 — 인스타 서버가 로그인 없이 가져간다.
     from src.render.cartoons import copy_cartoons
     copy_cartoons(out_dir)
+    from src.render.ai_images import copy_ai_images
+    copy_ai_images(out_dir, photos=[i.photo for i in items if i.photo])
     video_src = os.path.join("static", "video")
     if os.path.isdir(video_src):
         video_dst = os.path.join(out_dir, "video")

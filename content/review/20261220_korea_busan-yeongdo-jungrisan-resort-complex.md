@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-7d21931486a8e2857506aca450fa6904ac862a36
 published_on: '2026-12-20'
+photo: /img/ai/20261220_korea_busan-yeongdo-jungrisan-resort-complex.webp
 ---
 부산 영도에 머무는 관광지가 생긴다.
 중리산 옛 예비군훈련장이 대규모 관광단지로 개발된다.

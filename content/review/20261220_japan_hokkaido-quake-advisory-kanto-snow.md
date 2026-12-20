@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-29daecd4ed87d3b7d7421a8a001079b1faf0c882
 published_on: '2026-12-20'
+photo: /img/ai/20261220_japan_hokkaido-quake-advisory-kanto-snow.webp
 ---
 연말 일본 여행에 지진과 눈이라는 두 변수가 겹쳤다.
 홋카이도 앞바다에서 강진이 났다.

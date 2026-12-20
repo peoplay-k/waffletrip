@@ -347,6 +347,13 @@ def main(argv: list[str]) -> int:
     import httpx
     from tools.free_photos import UA
     dry = "--dry-run" in argv
+    # AI 이미지 대기열을 먼저 받는다(2026-12-20). 이 단계가 길게 돌다 끊겨도 기사 사진은 붙게.
+    if not dry:
+        try:
+            from tools.ai_photo import fetch_queue
+            fetch_queue()
+        except Exception as e:
+            print(f"  AI 이미지 대기열 실패: {e}", file=sys.stderr)
     manifest = load_manifest()
     total = 0
     pruned = 0 if dry else prune_small(manifest)

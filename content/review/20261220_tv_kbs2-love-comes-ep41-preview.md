@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d46073b002c70bf5c6d7a6164a1a90b83dc863d0
 published_on: '2026-12-20'
+photo: /img/ai/20261220_tv_kbs2-love-comes-ep41-preview.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 주말드라마 사랑이 온다 | 회차 · 41회

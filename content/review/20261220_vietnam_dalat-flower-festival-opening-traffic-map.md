@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-8909774c3dbca510491b96fc8fdfeafbcdd1a74f
 published_on: '2026-12-20'
+photo: /img/ai/20261220_vietnam_dalat-flower-festival-opening-traffic-map.webp
 ---
 베트남 고원 도시 달랏의 꽃 축제가 20일 문을 연다.
 올해로 11회째다.

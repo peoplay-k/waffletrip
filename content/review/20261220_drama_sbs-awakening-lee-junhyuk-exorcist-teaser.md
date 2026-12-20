@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-ed0f24145e3605c4affea9cc53fae2dd58c48d73
 published_on: '2026-12-20'
+photo: /img/ai/20261220_drama_sbs-awakening-lee-junhyuk-exorcist-teaser.webp
 ---
 SBS 새 금토드라마 '각성'의 1차 티저가 공개됐다.
 SBS 드라마 공식 유튜브 채널에 올라온 영상의 조회수는 213,457회를 기록했다.

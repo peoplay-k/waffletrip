@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-87171524ba68fa794c7be8c500bc9a73c10c5c9b
 published_on: '2026-12-20'
+photo: /img/ai/20261220_industry_tourism-special-zones-global-regional-split.webp
 ---
 관광특구 제도가 두 갈래로 바뀐다.
 '지역거점 관광특구'와 '글로벌 관광특구'로 나누는 방안이 추진된다.

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-ce01a4e5922f3916820c2e0b654cca0bd8e1e809
 published_on: '2026-12-20'
+photo: /img/ai/20261220_drama_wavve-2026-year-end-top30-i-live-alone.webp
 ---
 웨이브 이용자가 올해 가장 많이 본 콘텐츠는 '나 혼자 산다'였다.
 웨이브는 18일 2026년 장르별 인기 콘텐츠를 모은 '연말결산 스페셜관'을 연다고 밝혔다.

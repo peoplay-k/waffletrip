@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-9ee272ed07fc3d3e0703b847bdf75b0c55dcef19
 published_on: '2026-12-20'
+photo: /img/ai/20261220_industry_travel-mice-workforce-training-2026.webp
 ---
 여행·MICE 업계의 올해 교육 실적이 나왔다.
 여행업 종사자 2,301명이 직무역량 강화 교육을 마쳤다.
