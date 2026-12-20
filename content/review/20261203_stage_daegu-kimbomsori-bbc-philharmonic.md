@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-07d1b2b91e9ef4c28112e7a5983e299c6db18356
 published_on: '2026-12-03'
+photo: /img/ai/20261203_stage_daegu-kimbomsori-bbc-philharmonic.webp
 ---
 대구콘서트하우스가 올해 명연주시리즈를 바이올리니스트 김봄소리와 영국 BBC 필하모닉 오케스트라의 무대로 닫는다. 공연은 16일(수) 오후 7시 30분 그랜드홀에서 열린다.
 

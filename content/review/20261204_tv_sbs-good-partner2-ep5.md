@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-7298c931907b07768597428848614aacb92b316b
 published_on: '2026-12-04'
+photo: /img/ai/20261204_tv_sbs-good-partner2-ep5.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 굿파트너2 | 회차 · 5회

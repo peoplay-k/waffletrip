@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-2d7b22300d5dcbf05be1dc04b0e3a7d57cd637ca
 published_on: '2026-12-08'
+photo: /img/ai/20261208_tv_ebs-architecture-house-china-1.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 건축탐구 집 | 편 · 해외 중국 1편 '옛것을 품고 오늘을 살다'

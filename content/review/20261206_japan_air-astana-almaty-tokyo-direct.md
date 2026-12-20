@@ -23,6 +23,7 @@ sources:
 status: published
 published_id: c-2ae88fc709c7128fea68848d5c15035c2f6ca968
 published_on: '2026-12-06'
+photo: /img/ai/20261206_japan_air-astana-almaty-tokyo-direct.webp
 ---
 카자흐스탄 국적 항공사 에어아스타나가 일본 하늘길을 열었다. 알마티와 도쿄를 잇는 직항이 이번 겨울 주 2회 뜬다.
 

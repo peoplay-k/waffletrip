@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-708abae295d10c26977d2b25b8fa358b96e9d23c
 published_on: '2026-12-06'
+photo: /img/ai/20261206_tv_mbc-docuprime-university-region.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 다큐프라임 | 특집 · 대학이 살아야 지역이 산다

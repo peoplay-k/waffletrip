@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-92c37efae4236cf8381997daa1cd32b4d8b1b800
 published_on: '2026-12-08'
+photo: /img/ai/20261208_korea_gyeongbuk-foreign-visitors-466man-apec.webp
 ---
 경상북도를 찾은 외국인 관광객이 올해 466만 명으로 늘었다. 경주 APEC 정상회의와 안동 한일 정상회담 효과가 컸다는 것이 경북도의 설명이다.
 

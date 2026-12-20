@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-cea516978c272819ae9464406e149e644c12ee7e
 published_on: '2026-12-09'
+photo: /img/ai/20261209_industry_tripstore-inbound-b2b-kto-kata.webp
 ---
 방한 외국인을 겨냥한 여행업계 움직임이 이어진다.
 해외 패키지 비교 플랫폼 트립스토어가 방한 여행 상품 공급에 뛰어들었다.

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-85c393484a8a862f5c234d68689b3278031eccc0
 published_on: '2026-12-06'
+photo: /img/ai/20261206_stage_daejeon-artphil-western-film-music.webp
 ---
 서부 영화의 말발굽 소리와 하모니카 선율이 오케스트라 연주로 되살아난다. 대전아트필하모닉오케스트라가 서부 영화음악을 엮은 기획연주회를 연다.
 

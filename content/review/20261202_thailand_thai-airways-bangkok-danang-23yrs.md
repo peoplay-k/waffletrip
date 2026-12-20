@@ -21,6 +21,7 @@ sources:
 status: published
 published_id: c-bceeb8fb9dd0fdba38327ab3d8d1dab20274e119
 published_on: '2026-12-02'
+photo: /img/ai/20261202_thailand_thai-airways-bangkok-danang-23yrs.webp
 ---
 타이항공이 23년 만에 방콕~다낭 직항 노선을 다시 띄웠다. 하루 두 차례 왕복하며, 방콕을 거쳐 유럽·호주 장거리 노선과 다낭을 잇는다.
 

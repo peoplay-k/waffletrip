@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-6c54c64b4b1b3ddaf2afef802accd744bac349fc
 published_on: '2026-12-06'
+photo: /img/ai/20261206_taiwan_busan-taipei-tourism-mou.webp
 ---
 부산관광공사가 대만 타이베이시와 관광협력에 손을 잡았다. 대만은 부산을 찾는 외국인 가운데 가장 큰 시장이다.
 

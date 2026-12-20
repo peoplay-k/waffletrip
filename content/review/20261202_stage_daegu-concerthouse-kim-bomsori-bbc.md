@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-1f10581825cd8c05a22116d5cb7d53fa27ed903a
 published_on: '2026-12-02'
+photo: /img/ai/20261202_stage_daegu-concerthouse-kim-bomsori-bbc.webp
 ---
 대구콘서트하우스가 바이올리니스트 김봄소리와 BBC 필하모닉 오케스트라의 공연을 연다. 오는 16일 그랜드홀에서 열리는 2026 명연주시리즈의 마지막 무대다.
 

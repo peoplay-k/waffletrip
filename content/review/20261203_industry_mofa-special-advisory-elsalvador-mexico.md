@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-c02a2bb718df18fcaf6d92a9ca1e04d2ff053844
 published_on: '2026-12-03'
+photo: /img/ai/20261203_industry_mofa-special-advisory-elsalvador-mexico.webp
 ---
 외교부가 특별여행주의보 만료를 앞둔 나라들을 점검해 주의보를 조정했다.
 엘살바도르 전역과 멕시코 과나후아토주의 주의보가 풀렸다.

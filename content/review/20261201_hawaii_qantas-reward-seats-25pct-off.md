@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-60629851536ef3142460044a3e9999ba28264241
 published_on: '2026-12-01'
+photo: /img/ai/20261201_hawaii_qantas-reward-seats-25pct-off.webp
 ---
 콴타스 마일리지를 모아 둔 사람이라면 볼 만한 소식이다.
 

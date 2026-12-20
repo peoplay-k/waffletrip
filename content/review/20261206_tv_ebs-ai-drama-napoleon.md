@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1a0b402801832449fbba7c871b0a1074549f88e0
 published_on: '2026-12-06'
+photo: /img/ai/20261206_tv_ebs-ai-drama-napoleon.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · AI 드라마 - 부활수업 | 편 · 정복자들, 나폴레옹

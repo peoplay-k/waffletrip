@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-c55832c6e2368e21b0cdc1a4acc19bc727d51f4e
 published_on: '2026-12-01'
+photo: /img/ai/20261201_industry_kto-2027-trend-framing.webp
 ---
 내년 여행의 키워드가 나왔다.
 한국관광공사가 26일 '제3회 요즘, 한국관광 데이터 세미나'에서 발표했다.

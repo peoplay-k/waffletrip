@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-f4ee29d627d57c03572b0955d46a51e3d8f62e3e
 published_on: '2026-12-08'
+photo: /img/ai/20261208_vietnam_dalat-flower-festival-dec20.webp
 ---
 베트남 고원 도시 달랏에 꽃 축제가 돌아온다. 올해로 11회째다.
 

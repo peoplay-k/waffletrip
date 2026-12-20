@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-19972971961aacb5459076b757ba4992b02ce5f4
 published_on: '2026-12-03'
+photo: /img/ai/20261203_tv_kbs1-hanguk-bapsang-781-chungnam-jongga.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 한국인의 밥상 | 회차 · 781회

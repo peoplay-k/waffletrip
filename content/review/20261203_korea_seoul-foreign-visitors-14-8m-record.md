@@ -23,6 +23,7 @@ sources:
 status: published
 published_id: c-28641845565d734e830292fc91bb6773d6a4ef13
 published_on: '2026-12-03'
+photo: /img/ai/20261203_korea_seoul-foreign-visitors-14-8m-record.webp
 ---
 올해 서울을 찾은 외국인 관광객이 10월까지 1480만 명을 기록했다. 열 달 만에 지난해 한 해 방문객 수를 넘어섰다.
 

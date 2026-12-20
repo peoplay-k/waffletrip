@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b0e37cd9d98196b738bf77b2e5177fd477616545
 published_on: '2026-12-01'
+photo: /img/ai/20261201_hawaii_no-tsunami-alaska-m7-quake.webp
 ---
 알래스카 강진 소식에 하와이가 긴장했지만 피해 우려는 없었다.
 

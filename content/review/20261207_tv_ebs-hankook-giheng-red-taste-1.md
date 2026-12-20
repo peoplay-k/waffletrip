@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1121baea77fea202be70d121c085914da33a9451
 published_on: '2026-12-07'
+photo: /img/ai/20261207_tv_ebs-hankook-giheng-red-taste-1.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 주제 · 어른들의 빨간 맛 1부

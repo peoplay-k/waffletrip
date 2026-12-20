@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-bb2aa4bff2acdd93fdd6c5d0bff3fc193e839deb
 published_on: '2026-12-09'
+photo: /img/ai/20261209_industry_airpremia-incheon-ningbo-first-china.webp
 ---
 에어프레미아가 중국 본토 노선에 처음 취항했다. 인천과 저장성 닝보를 잇는 정기노선이다.
 

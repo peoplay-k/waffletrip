@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7ea8860646a60fda4c0f6c593555479d7875a6dd
 published_on: '2026-12-06'
+photo: /img/ai/20261206_tv_sbs-miwoosae-jeonju-day-trip.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 미운 우리 새끼 | 방송 · 2026년 12월 6일(일) 밤 9시

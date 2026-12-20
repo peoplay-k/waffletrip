@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-ea9c0c8603fe809a28eef9ddb415e3a2bb8a181e
 published_on: '2026-12-07'
+photo: /img/ai/20261207_japan_jtb-year-end-domestic-drop-korea-up.webp
 ---
 연말연시 일본인의 여행 지도가 바뀐다. 국내 여행은 줄고, 비싸진 해외여행 가운데서도 가까운 한국행은 늘 전망이다.
 

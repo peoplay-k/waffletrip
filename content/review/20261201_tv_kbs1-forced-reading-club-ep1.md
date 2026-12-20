@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-490077bb826972e13d0a5cb8beb5179fe77107c7
 published_on: '2026-12-01'
+photo: /img/ai/20261201_tv_kbs1-forced-reading-club-ep1.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 억지로 독서 클럽 | 회차 · 1기

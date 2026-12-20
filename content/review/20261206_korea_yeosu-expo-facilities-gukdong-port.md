@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-4811687a2f83e159224b8d6ce853116f206019c0
 published_on: '2026-12-06'
+photo: /img/ai/20261206_korea_yeosu-expo-facilities-gukdong-port.webp
 ---
 여수시가 세계섬박람회 행사장에서 뜯어낸 시설물로 국동항을 새로 꾸민다. 철거될 자재를 관광객 편의시설로 되살리는 방식이다.
 

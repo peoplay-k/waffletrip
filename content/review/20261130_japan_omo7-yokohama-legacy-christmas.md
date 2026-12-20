@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-ec5aef0af12e456013a55b97a163d946e300d70f
 published_on: '2026-11-30'
+photo: /img/ai/20261130_japan_omo7-yokohama-legacy-christmas.webp
 ---
 요코하마의 옛 시청사가 크리스마스 무대가 됐다.
 OMO7 요코하마가 '레거시 크리스마스'를 처음 연다.

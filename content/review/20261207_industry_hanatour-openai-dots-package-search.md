@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-09f569f68bce2f7558e658318e04ff9a750bdbc0
 published_on: '2026-12-07'
+photo: /img/ai/20261207_industry_hanatour-openai-dots-package-search.webp
 ---
 하나투어가 패키지 여행을 찾는 길을 하나 더 열었다.
 자사 앱과 홈페이지 밖, 챗GPT 안에서다.

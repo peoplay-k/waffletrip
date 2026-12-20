@@ -23,6 +23,7 @@ sources:
 status: published
 published_id: c-1eb53427af4001be04578b6bb83e5b65ccaed86a
 published_on: '2026-12-02'
+photo: /img/ai/20261202_industry_chungbuk-express-bus-cheongju-airport.webp
 ---
 충북도가 보은·옥천과 청주국제공항을 잇는 광역버스 2개 노선 도입을 추진한다. 2027년 7월 운행 시작이 목표다.
 

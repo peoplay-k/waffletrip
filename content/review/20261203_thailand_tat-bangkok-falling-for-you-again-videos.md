@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-8d411119abe4bc0538cc6d415cef75765887bc32
 published_on: '2026-12-03'
+photo: /img/ai/20261203_thailand_tat-bangkok-falling-for-you-again-videos.webp
 ---
 태국관광청이 방콕을 여러 번 찾은 한국인 여행객을 겨냥한 홍보 영상 두 편을 내놨다. 낮과 밤으로 나눈 일정을 통해 익숙한 도시의 새로운 얼굴을 보여 주는 영상이다.
 

@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-357a0206a314624e5575fe968f4ff1f8ece2bcc0
 published_on: '2026-12-08'
+photo: /img/ai/20261208_stage_daegu-opera-house-year-end-gala-dec18.webp
 ---
 대구오페라하우스가 올해 마지막 공연으로 '송년 갈라 콘서트'를 연다. 한 해 동안 오페라를 찾아 준 관객에게 건네는 연말 무대다.
 

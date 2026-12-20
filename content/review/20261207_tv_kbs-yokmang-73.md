@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-60c8fdb9945cdb6af0f71f40833c0957af6c7c4e
 published_on: '2026-12-07'
+photo: /img/ai/20261207_tv_kbs-yokmang-73.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 욕망의 덫 | 회차 · 73회

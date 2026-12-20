@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-4a73505986117479d8341470cffebc46281e4fce
 published_on: '2026-12-08'
+photo: /img/ai/20261208_music_bestie-love-options-100m-yuquiz.webp
 ---
 13년 전 노래가 1억 번 재생됐다.
 그룹 베스티의 '연애의 조건(Love Options)'이 유튜브 뮤직 누적 재생 1억 회를 넘었다.

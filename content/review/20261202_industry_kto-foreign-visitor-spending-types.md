@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-e472517115f67b63f3d3324bc966174ae0343549
 published_on: '2026-12-02'
+photo: /img/ai/20261202_industry_kto-foreign-visitor-spending-types.webp
 ---
 한국관광공사가 외국인 카드결제 데이터를 바탕으로 방한 관광객의 소비 여정을 유형별로 분석해 발표했다. 방한 목적에 따라 소비 규모와 지출 업종, 재방문 성향이 뚜렷하게 갈리는 것으로 나타났다.
 

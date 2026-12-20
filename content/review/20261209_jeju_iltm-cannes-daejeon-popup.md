@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-e4862258b2f191ab5cf0bc8ed809b565c415021d
 published_on: '2026-12-09'
+photo: /img/ai/20261209_jeju_iltm-cannes-daejeon-popup.webp
 ---
 제주가 해외 고급 여행시장과 국내 시장을 함께 두드렸다.
 제주도와 제주관광공사는 프랑스 칸과 대전에서 잇따라 홍보 행사를 열었다.

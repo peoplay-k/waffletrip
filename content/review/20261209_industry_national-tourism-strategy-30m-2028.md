@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-0b1218167d4ee62501dfee2d1d1adf031fc986e4
 published_on: '2026-12-09'
+photo: /img/ai/20261209_industry_national-tourism-strategy-30m-2028.webp
 ---
 정부가 연간 방한 외국인 관광객 3000만 명 달성 목표를 2030년에서 2028년으로 앞당겼다. 입국부터 체류와 소비까지 지역에서 이어지는 관광 구조를 만든다는 계획이다.
 

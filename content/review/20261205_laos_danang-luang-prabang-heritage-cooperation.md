@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-f1489bfd5a4c01692361dd3fbfb9caae616d6479
 published_on: '2026-12-05'
+photo: /img/ai/20261205_laos_danang-luang-prabang-heritage-cooperation.webp
 ---
 베트남 다낭시와 라오스 루앙프라방이 협력에 나선다. 두 지역은 관광 개발과 문화유산 보존을 중심으로 손잡을 방향을 논의했다.
 

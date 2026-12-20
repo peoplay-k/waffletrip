@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-ec049ce6f21329c8c54420cc2687be3b413c37dd
 published_on: '2026-12-02'
+photo: /img/ai/20261202_drama_tvn-second-signal-trailer.webp
 ---
 tvN 새 월화드라마 '두번째 시그널'이 종합 예고를 공개했다.
 김혜수와 이제훈이 10년 만에 다시 무전으로 과거와 현재를 잇는다.

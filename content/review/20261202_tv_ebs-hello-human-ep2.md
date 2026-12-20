@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7e34f3389fa98cbfda161cd7c86adda383c4a693
 published_on: '2026-12-02'
+photo: /img/ai/20261202_tv_ebs-hello-human-ep2.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 안녕, 휴먼 | 회차 · 2부

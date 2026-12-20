@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-e80202ca93d785de6231b1a7e3fa5d75b5a99503
 published_on: '2026-12-05'
+photo: /img/ai/20261205_stage_gogung-expo-joseon-daehan-empire.webp
 ---
 국가유산청 국립고궁박물관이 5일 특별전 '만국박람회, 세계 앞에 선 조선과 대한제국'을 연다. 조선과 대한제국이 세계 박람회에 참가했던 기록과 유물 180여 건을 한자리에 모았다.
 

@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-c1311a6923819adc9940ca1415dc2ce6afbc57a1
 published_on: '2026-12-08'
+photo: /img/ai/20261208_korea_boryeong-culture-tourism-foundation-jan.webp
 ---
 충남 보령의 축제·관광 재단이 몸집을 키운다. 문화예술 기능까지 더해 새로 출범한다.
 

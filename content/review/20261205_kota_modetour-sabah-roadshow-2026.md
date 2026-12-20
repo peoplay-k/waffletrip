@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-a0f95cdd00e23e6c7169da08fd9731dd2c640713
 published_on: '2026-12-05'
+photo: /img/ai/20261205_kota_modetour-sabah-roadshow-2026.webp
 ---
 모두투어가 지방 도시를 돌며 코타키나발루 상품 판매망을 다졌다.
 겨울 성수기를 앞두고 현지 관광업계와 직접 얼굴을 맞댄 행보다.

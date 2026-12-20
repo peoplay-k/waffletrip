@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-84ebd6b6f6c3f450518127828dd93f2e5197b359
 published_on: '2026-12-07'
+photo: /img/ai/20261207_thailand_langham-custom-house-bangkok-dec20.webp
 ---
 방콕 차오프라야 강변의 옛 세관 건물이 호텔로 다시 태어난다. 랭함 브랜드가 방콕에 새로 들어서는 자리다.
 

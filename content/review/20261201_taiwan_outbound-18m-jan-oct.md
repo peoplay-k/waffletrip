@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-8392716dc77595e2ca6108f59242cb7f92b8c27b
 published_on: '2026-12-01'
+photo: /img/ai/20261201_taiwan_outbound-18m-jan-oct.webp
 ---
 대만 사람들이 해외로 많이 나가고 있다.
 한국관광공사 타이베이지사 보고서 내용이다.

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-639a640cc7e8b2ebd0779ba83bba9bf5a4063c46
 published_on: '2026-12-01'
+photo: /img/ai/20261201_tv_sbs-teummanamyeon-kimwoobin-hyehwa.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 틈만나면, | 출연 · 유재석, 유연석, 김우빈, 양현민

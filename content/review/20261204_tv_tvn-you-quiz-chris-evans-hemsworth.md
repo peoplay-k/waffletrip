@@ -26,6 +26,7 @@ sources:
 status: published
 published_id: c-607d0e9d3a099436583b18bd5a0a4cc51dda6aa0
 published_on: '2026-12-04'
+photo: /img/ai/20261204_tv_tvn-you-quiz-chris-evans-hemsworth.webp
 ---
 > **방송 정보**
 > 채널 · tvN | 프로그램 · 유 퀴즈 온 더 블럭

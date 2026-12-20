@@ -25,6 +25,7 @@ sources:
 status: published
 published_id: c-403b09af94cada9adfb036368b61567c25d206f6
 published_on: '2026-12-03'
+photo: /img/ai/20261203_vietnam_danang-new-year-festival-2027.webp
 ---
 다낭이 2027년 새해를 맞는 닷새짜리 축제를 연다. 올해 숙박 관광객은 1980만 명에 이를 전망이다.
 

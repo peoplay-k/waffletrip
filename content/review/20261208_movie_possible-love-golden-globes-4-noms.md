@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-e67d91d2f9b139c79d751e5df6ef3a240eefe04d
 published_on: '2026-12-08'
+photo: /img/ai/20261208_movie_possible-love-golden-globes-4-noms.webp
 ---
 '가능한 사랑'이 골든글로브 후보 명단에 올랐다.
 한국 영화 가운데 가장 많은 부문의 후보다.

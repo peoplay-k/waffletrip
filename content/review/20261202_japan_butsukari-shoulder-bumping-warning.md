@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-5817b6b0de3a3a5b0ff376b02af7f8d3cbb8fe87
 published_on: '2026-12-02'
+photo: /img/ai/20261202_japan_butsukari-shoulder-bumping-warning.webp
 ---
 일본 도심에서 행인에게 일부러 몸을 부딪치는 '부츠카리'가 사회문제로 떠올랐다.
 부딪친 뒤에는 아무 일 없었다는 듯 자리를 뜬다.

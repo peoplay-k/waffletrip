@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-0958a5ac04adad2532667aa116ff33a552167a8d
 published_on: '2026-12-04'
+photo: /img/ai/20261204_taiwan_busan-metro-linepay-taiwan.webp
 ---
 부산을 찾은 대만 관광객이 원화 환전 없이 지하철을 탈 수 있게 됐다. 교통카드를 따로 살 필요도 없다.
 

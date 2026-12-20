@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-9207858ea8fa9bd5088d42396d15603ce4db3924
 published_on: '2026-12-03'
+photo: /img/ai/20261203_industry_modetour-q1-bookings-up-28pct.webp
 ---
 모두투어는 내년 1분기 출발 해외여행 예약이 전년 같은 시점보다 28.7% 늘었다고 밝혔다. 일본과 중국 비중이 커지면서 동남아 휴양지에 집중됐던 수요가 여러 방면으로 나뉘는 흐름이다.
 

@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-be0a518f79dd7cda951f1299500eea5e98668be8
 published_on: '2026-12-08'
+photo: /img/ai/20261208_korea_new-year-sunrise-gangwon-train-namhae-sangju.webp
 ---
 2027년은 정미년, 붉은 양의 해다.
 새해 첫 해를 보는 길이 동쪽과 남쪽에 하나씩 마련됐다.

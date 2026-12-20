@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b777b5cab76b8e9ae90ee5eaeffafdcc4d62f52f
 published_on: '2026-12-07'
+photo: /img/ai/20261207_tv_ebs-world-theme-travel-georgia-winter-1.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 주제 · 겨울이 오면 조지아 1부

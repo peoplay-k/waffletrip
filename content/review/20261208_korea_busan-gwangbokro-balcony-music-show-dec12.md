@@ -21,6 +21,7 @@ sources:
 status: published
 published_id: c-759d30b919bdc7197698a7d9216d09dd43b39421
 published_on: '2026-12-08'
+photo: /img/ai/20261208_korea_busan-gwangbokro-balcony-music-show-dec12.webp
 ---
 부산 원도심 광복로가 크리스마스 공연장이 된다. 건물 발코니와 거리가 무대다.
 

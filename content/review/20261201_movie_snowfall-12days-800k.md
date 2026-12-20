@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-f4986b9287c7a50ef114aceaeca9105bbc28b3b3
 published_on: '2026-12-01'
+photo: /img/ai/20261201_movie_snowfall-12days-800k.webp
 ---
 영화 '폭설'이 개봉 12일 만에 누적 관객 80만 명을 넘었다. 박스오피스 1위 자리도 계속 지키고 있다.
 

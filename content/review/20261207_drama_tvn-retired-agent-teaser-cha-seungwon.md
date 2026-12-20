@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-f91b9b11d1737ff09d70e5e0da7e49ae82a5452d
 published_on: '2026-12-07'
+photo: /img/ai/20261207_drama_tvn-retired-agent-teaser-cha-seungwon.webp
 ---
 tvN 새 월화드라마 '은퇴요원+관리팀'이 티저 영상을 내놨다.
 배우 차승원과 김도훈이 한 팀으로 묶인다.

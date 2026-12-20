@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-c55320f7b6b4300409b0394649ad0f4c4b940bce
 published_on: '2026-12-01'
+photo: /img/ai/20261201_jeju_school-trip-visitors-down-14pct.webp
 ---
 제주는 오랫동안 수학여행 1번지였다.
 올해는 사정이 다르다.

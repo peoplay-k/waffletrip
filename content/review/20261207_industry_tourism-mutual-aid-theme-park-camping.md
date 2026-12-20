@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-251725eff02390590ae6d66bf0147053bedfc73b
 published_on: '2026-12-07'
+photo: /img/ai/20261207_industry_tourism-mutual-aid-theme-park-camping.webp
 ---
 관광공제에 가입할 수 있는 업종이 늘어난다. 여행자를 위한 공제 상품도 이르면 내년 나온다.
 

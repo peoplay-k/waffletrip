@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-03b9b483580f684405ab16e502d24475cbe9fbda
 published_on: '2026-12-09'
+photo: /img/ai/20261209_industry_hoan-group-myeongdong-hohe-hotel.webp
 ---
 호안그룹이 서울 명동에 라이프스타일 호텔 '명동 호헤 호텔'을 열었다. 숙박에 웰니스와 K뷰티 체험을 묶은 쇼룸형 호텔이다.
 

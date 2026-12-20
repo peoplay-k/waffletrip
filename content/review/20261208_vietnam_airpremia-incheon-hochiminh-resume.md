@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-bb2e9dbef2a13d1a0646ee180b8226649e5114dd
 published_on: '2026-12-08'
+photo: /img/ai/20261208_vietnam_airpremia-incheon-hochiminh-resume.webp
 ---
 에어프레미아가 인천~호치민 노선 운항을 재개했다. 2023년 9월 운항을 종료한 지 약 3년 3개월 만이다.
 

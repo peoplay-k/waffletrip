@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-768964b98390cb7b2f0556e53437ef8106d26056
 published_on: '2026-11-30'
+photo: /img/ai/20261130_tv_kbs-human-theater-namiae-inhyo.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 편 · 환갑의 신혼 일기

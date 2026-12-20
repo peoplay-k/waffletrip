@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-97b67ee666fb60b900b759532fad2bf00f4b8ec1
 published_on: '2026-12-01'
+photo: /img/ai/20261201_stage_shinsegae-jean-jullien-lugo.webp
 ---
 신세계백화점이 프랑스 현대미술 작가 장 줄리앙(Jean Jullien)의 개인전 'LUGO'를 연다. 전시는 12월 3일부터 내년 1월 5일까지 이어진다.
 

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-85eada0735d37cec7f5a4792650df4882c8a5398
 published_on: '2026-12-04'
+photo: /img/ai/20261204_stage_nmk-marie-antoinette-style-ticketing.webp
 ---
 국립중앙박물관이 18세기 프랑스 왕비의 취향을 다룬 특별전을 연다.
 '마리 앙투아네트 스타일'은 18일 개막한다.

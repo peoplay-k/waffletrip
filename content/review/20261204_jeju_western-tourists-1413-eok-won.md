@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-8bb2c90a76343bb019be63de1795a4e61f93218e
 published_on: '2026-12-04'
+photo: /img/ai/20261204_jeju_western-tourists-1413-eok-won.webp
 ---
 북미·유럽·오세아니아에서 온 관광객이 제주의 새 소비층으로 떠올랐다. 올해 1~9월 이들이 제주에서 카드로 쓴 돈은 1413억 원이다.
 

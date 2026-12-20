@@ -24,6 +24,7 @@ sources:
 status: published
 published_id: c-a916dfb4dd8b0037b3771c4e98c319c050b15d9e
 published_on: '2026-12-04'
+photo: /img/ai/20261204_korea_namhae-pyeongsan-tourism-complex-2505.webp
 ---
 경남 남해군 남면 평산리에 체류형 관광단지가 들어선다. 2029년까지 2505억 원을 들이는 사업이다.
 

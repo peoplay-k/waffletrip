@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-2a91cacf0c85fe52b98ba0d921504783c8701021
 published_on: '2026-12-01'
+photo: /img/ai/20261201_industry_hanatour-busan-cruise-may2027.webp
 ---
 하나투어가 내년 5월 부산항에서 출발하는 한·중·일 3개국 크루즈 전세선 상품을 출시했다. 가정의 달 효도·가족 여행 수요를 겨냥한 상품이다.
 

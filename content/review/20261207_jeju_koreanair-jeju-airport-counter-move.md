@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-cffee1b45061a0712e39f8c0620d8fd0261f0a65
 published_on: '2026-12-07'
+photo: /img/ai/20261207_jeju_koreanair-jeju-airport-counter-move.webp
 ---
 대한항공이 10일부터 제주국제공항 국내선 체크인 카운터를 옮긴다. 기존 A존에서 C존으로 자리를 바꾼다.
 

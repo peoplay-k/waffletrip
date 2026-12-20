@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-77fe875f64133ad761878a6938424908290522cb
 published_on: '2026-12-09'
+photo: /img/ai/20261209_korea_daejeon-transit-bread-map.webp
 ---
 대전 도시철도역에서 유명 빵집과 관광지를 잇는 길을 바로 찾을 수 있게 됐다. 대전의 대표 관광콘텐츠로 자리 잡은 '빵지도'를 대중교통 이용 활성화 수단으로 끌어왔다.
 

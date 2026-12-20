@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-d168ab5df4ca3200033387585c7c24f00a9d4ee7
 published_on: '2026-12-01'
+photo: /img/ai/20261201_korea_hwacheon-sancheoneo-taiwan-promo.webp
 ---
 겨울 축제 손님을 바다 건너에서 찾는다.
 화천군이 대만으로 향했다.

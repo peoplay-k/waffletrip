@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-594d0db13889168aa7d27403d6a4401e45ff6e9a
 published_on: '2026-12-05'
+photo: /img/ai/20261205_music_cortis-redred-youtube-top-song.webp
 ---
 코르티스의 'REDRED'가 한국 유튜브 연간 '최고 인기곡' 차트에 이름을 올렸다.
 보이그룹 가운데서는 유일하다.

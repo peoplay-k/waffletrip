@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-eab34c632728b641c899ac56d01a1afec39b4f4d
 published_on: '2026-12-07'
+photo: /img/ai/20261207_startrip_noh-hongchul-fukuoka-capsule-hotel.webp
 ---
 방송인 노홍철이 일본 후쿠오카로 떠났다.
 여행길에서 새 사업 구상도 꺼냈다.

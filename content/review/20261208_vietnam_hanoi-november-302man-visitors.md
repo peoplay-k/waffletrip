@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-aff94f54f88f3cd6729408e187f421c45dca22bd
 published_on: '2026-12-08'
+photo: /img/ai/20261208_vietnam_hanoi-november-302man-visitors.webp
 ---
 베트남 하노이의 관광 지표가 11월에도 올랐다. 현지에서는 11월을 호황의 달로 평가했다. 방문객보다 수입이 더 빠르게 늘었다.
 

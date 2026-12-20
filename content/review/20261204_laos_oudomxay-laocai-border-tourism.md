@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-495aafc7a31848b33fdb47d78d7b7bc761d081f7
 published_on: '2026-12-04'
+photo: /img/ai/20261204_laos_oudomxay-laocai-border-tourism.webp
 ---
 라오스 우돔사이주와 베트남 라오까이성이 관광 협력에 나섰다. 국경을 넘나드는 여행 일정을 함께 만든다는 구상이다.
 

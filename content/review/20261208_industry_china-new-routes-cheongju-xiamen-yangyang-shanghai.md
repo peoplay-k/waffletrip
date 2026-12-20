@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-89620d78e6bfe532bb2630e5c51f2cc09fa80db6
 published_on: '2026-12-08'
+photo: /img/ai/20261208_industry_china-new-routes-cheongju-xiamen-yangyang-shanghai.webp
 ---
 지방 공항에서 중국으로 가는 하늘길이 겨울 들어 잇따라 열린다. 이스타항공은 청주에서 샤먼으로, 파라타항공은 양양에서 상하이로 노선을 낸다.
 

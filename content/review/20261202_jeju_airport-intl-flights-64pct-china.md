@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-0e5ebcf678651e4bed9247256e6cab2509ceaee1
 published_on: '2026-12-02'
+photo: /img/ai/20261202_jeju_airport-intl-flights-64pct-china.webp
 ---
 올해 제주국제공항에 들어온 검역 대상 항공기의 63.6%가 중국발이었다. 제주 국제선 여객은 2년 연속 역대 최대를 기록했다. 대만·일본·싱가포르 노선도 빠르게 커지고 있다.
 

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-90ba790db830d7385e330bf69139b8ba2c2010fb
 published_on: '2026-12-02'
+photo: /img/ai/20261202_korea_kto-photo-contest-2026-exhibition.webp
 ---
 한국관광공사가 '2026 대한민국 관광공모전(사진 부문)' 수상작 96점을 선정하고 서울에서 전시를 시작했다. 대상은 제주 녹차밭을 담은 '오설록의 봄'이 받았다.
 

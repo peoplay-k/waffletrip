@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-5569e34b9e001f3d02ad12497581ffd78f85af01
 published_on: '2026-12-04'
+photo: /img/ai/20261204_music_taeyeon-unspecial-mv.webp
 ---
 소녀시대 태연이 정규 4집 'Unspecial'(언스페셜)로 돌아왔다.
 타이틀곡 뮤직비디오는 공개 사흘 만에 조회수 181만 회를 넘었다.

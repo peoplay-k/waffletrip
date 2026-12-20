@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-eb9f21964e64561f5d5f02797dc43e05f287a48b
 published_on: '2026-12-06'
+photo: /img/ai/20261206_korea_boryeong-island-biennale-mud-festival.webp
 ---
 충남 보령시가 2027년 보령에서 열리는 국제행사를 주한 외교사절단에 알렸다.
 

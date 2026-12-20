@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-994f820c66b724dc6faab390fef76acdc6b7c775
 published_on: '2026-12-02'
+photo: /img/ai/20261202_industry_seoul-foreigner-payment-app-mar2027.webp
 ---
 서울시가 외국인 관광객이 앱 하나로 본인인증과 결제, 부가가치세 환급까지 마칠 수 있는 전용 결제 플랫폼을 만든다. 국내 휴대전화 번호나 은행 계좌가 없는 여행자도 쓸 수 있게 하는 것이 핵심이다.
 

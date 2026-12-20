@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e4791ca0725d4ef2fe6b69bc01521c7e7a7d099e
 published_on: '2026-12-05'
+photo: /img/ai/20261205_tv_ebs-extreme-jobs-jjimjilbang-comedians.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 극한직업 | 편 · 1박 3식 찜질방과 추억의 코미디언

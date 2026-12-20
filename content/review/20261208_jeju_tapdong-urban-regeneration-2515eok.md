@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-a3d3c99a45df55597ce661bccf5b47c5192350ea
 published_on: '2026-12-08'
+photo: /img/ai/20261208_jeju_tapdong-urban-regeneration-2515eok.webp
 ---
 제주시 탑동의 낡은 해변공연장이 바뀐다. 창업과 문화·관광 기능을 묶은 거점이 들어선다.
 

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-305c3cfa4b0fb209f0d2f1dc2f8d569805e3721a
 published_on: '2026-12-06'
+photo: /img/ai/20261206_stage_daejeon-philharmonic-christmas-in-newyork.webp
 ---
 대전시립교향악단이 뉴욕의 크리스마스 풍경을 음악으로 옮긴 연말 무대를 올린다. 공연은 디스커버리 시리즈 7 '크리스마스 in New York'이다.
 

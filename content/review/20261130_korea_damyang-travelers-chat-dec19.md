@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-6b44f4d99e8ea6722468a55c66b7153e34759adf
 published_on: '2026-11-30'
+photo: /img/ai/20261130_korea_damyang-travelers-chat-dec19.webp
 ---
 담양군문화재단이 12월 19일 해동문화예술촌 오색동에서 주민과 여행자가 이야기를 나누는 '여행자들의 수다'를 연다.
 담양의 일상과 여행 경험을 함께 나누는 소통 행사다.

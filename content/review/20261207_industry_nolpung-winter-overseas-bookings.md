@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-bfc5f2fd97c4e2f09405b6bd4026fbe2d8d675ca
 published_on: '2026-12-07'
+photo: /img/ai/20261207_industry_nolpung-winter-overseas-bookings.webp
 ---
 올겨울 해외여행 예약에서 일본이 가장 큰 비중을 차지했다. 베트남이 2위, 중국이 3위로 뒤를 이었다.
 

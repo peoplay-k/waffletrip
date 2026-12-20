@@ -21,6 +21,7 @@ sources:
 status: published
 published_id: c-4776b3c53fb954cfe26fc75edb517e8b96b22744
 published_on: '2026-12-04'
+photo: /img/ai/20261204_industry_molit-foreign-airlines-total-fare-15-fined.webp
 ---
 국토교통부가 항공운임 총액 표기 규정을 어긴 외국항공사 15곳에 과태료를 부과했다.
 처음 실시한 일제점검의 결과다.

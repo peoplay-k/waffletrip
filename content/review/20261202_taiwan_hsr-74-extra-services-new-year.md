@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-2a43cbe7c2bd244f12fe145d40e49998f4b56f94
 published_on: '2026-12-02'
+photo: /img/ai/20261202_taiwan_hsr-74-extra-services-new-year.webp
 ---
 대만 고속철이 새해 연휴에 열차 74편을 더 띄운다. 대만의 두 철도 회사가 닷새 연휴에 몰리는 이동 수요에 맞춰 함께 증편한다.
 

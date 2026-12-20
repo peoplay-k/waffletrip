@@ -27,6 +27,7 @@ sources:
 status: published
 published_id: c-998868c1cd582ab282a27d5edb470016c2361670
 published_on: '2026-12-03'
+photo: /img/ai/20261203_industry_airbusan-busan-guangzhou-regular.webp
 ---
 에어부산이 부산~중국 광저우 정기편 운항을 시작했다.
 두 도시를 잇는 정기 노선이 6년 만에 다시 열렸다.

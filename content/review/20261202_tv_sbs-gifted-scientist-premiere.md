@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-be7faa2c9e404bb995fa93a29d64164b05853f11
 published_on: '2026-12-02'
+photo: /img/ai/20261202_tv_sbs-gifted-scientist-premiere.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 영재발굴단 더 사이언티스트 | 회차 · 1회

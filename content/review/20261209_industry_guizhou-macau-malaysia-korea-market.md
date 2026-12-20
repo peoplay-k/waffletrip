@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-cb059a8afbd4774d296fecb644938beca4cc169c
 published_on: '2026-12-09'
+photo: /img/ai/20261209_industry_guizhou-macau-malaysia-korea-market.webp
 ---
 해외 관광지들이 연말 한국 여행시장 공략에 속도를 낸다.
 중국 구이저우성은 보조금을, 마카오는 스포츠 여행상품을 내걸었다.

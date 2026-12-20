@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-a7b268a70221cfd0821ce77b4849d9b5c7d694de
 published_on: '2026-12-08'
+photo: /img/ai/20261208_korea_geoje-christmas-miracle-fireworks-dec25.webp
 ---
 거제시는 25일 흥남철수기념공원에서 기념행사와 송년불꽃축제를 연다.
 행사 이름은 '거제, 크리스마스의 기적'이다.

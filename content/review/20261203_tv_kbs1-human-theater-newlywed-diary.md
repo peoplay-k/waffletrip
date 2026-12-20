@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-0cde866862dacf019d27ae9bcb32a94e4f448c9b
 published_on: '2026-12-03'
+photo: /img/ai/20261203_tv_kbs1-human-theater-newlywed-diary.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 편성 · 5부작 중 4일 차

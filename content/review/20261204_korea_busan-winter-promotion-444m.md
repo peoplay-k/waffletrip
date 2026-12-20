@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-0423f2009fdc34e35275e971ccf51d5b4a92b06f
 published_on: '2026-12-04'
+photo: /img/ai/20261204_korea_busan-winter-promotion-444m.webp
 ---
 부산을 찾은 외국인 관광객이 올해 10월까지 444만 명을 넘어 역대 최고치를 새로 썼다.
 부산시와 부산관광공사는 이 기세를 겨울까지 잇기 위해 내년 2월까지 통합 프로모션을 연다.

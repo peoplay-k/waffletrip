@@ -21,6 +21,7 @@ sources:
 status: published
 published_id: c-ee8065c025b22ff212892c85020d819977622934
 published_on: '2026-12-05'
+photo: /img/ai/20261205_industry_koreanair-executive-promotions-25.webp
 ---
 대한항공이 통합 항공사 출범을 앞두고 정기 임원인사를 냈다.
 승진 인사는 모두 25명이다.

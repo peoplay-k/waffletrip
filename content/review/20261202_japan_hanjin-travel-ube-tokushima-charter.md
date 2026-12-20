@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-e3bbfa2f2fe4e88a00585b9c972fc9cf8d7349a8
 published_on: '2026-12-02'
+photo: /img/ai/20261202_japan_hanjin-travel-ube-tokushima-charter.webp
 ---
 한진트래블이 내년 1~2월 겨울 시즌과 설 연휴에 일본 소도시 우베와 도쿠시마로 가는 대한항공 직항 전세기를 운영한다. 두 곳 모두 정기 직항편이 없는 노선이다.
 

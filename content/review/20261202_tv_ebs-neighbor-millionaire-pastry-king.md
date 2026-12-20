@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-cc825929660132d0f431263858ae45bc3318f65a
 published_on: '2026-12-02'
+photo: /img/ai/20261202_tv_ebs-neighbor-millionaire-pastry-king.webp
 ---
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 서장훈의 이웃집 백만장자

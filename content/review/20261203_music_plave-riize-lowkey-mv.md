@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-504528c63f4d76c6d9b40b9ab24fd49199cafa62
 published_on: '2026-12-03'
+photo: /img/ai/20261203_music_plave-riize-lowkey-mv.webp
 ---
 플레이브와 라이즈가 함께한 신곡 'Lowkey'(로우키)가 나왔다.
 뮤직비디오는 공개 이틀 만에 조회수 169만 회를 넘겼다.

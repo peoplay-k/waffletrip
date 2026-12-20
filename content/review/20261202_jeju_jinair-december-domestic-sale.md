@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-579c6ebc8684ed735fedac6dfb92da247a76b5e5
 published_on: '2026-12-02'
+photo: /img/ai/20261202_jeju_jinair-december-domestic-sale.webp
 ---
 진에어가 12월 13일까지 국내선 특가 '12월 제철코어 국내선 특집'을 연다. 청주발 제주행 항공권은 편도 총액 2만9400원부터다.
 

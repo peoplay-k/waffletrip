@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-1de4d6d561d99d60a6f822d4e7b9ad51738431c2
 published_on: '2026-12-01'
+photo: /img/ai/20261201_stage_danglim-lee-jongmu-retrospective.webp
 ---
 당림미술관이 당림 이종무(1916~2003) 화백의 회고전 '오래 그린 세계'를 연다. 전시는 12월 3일부터 31일까지 열린다.
 

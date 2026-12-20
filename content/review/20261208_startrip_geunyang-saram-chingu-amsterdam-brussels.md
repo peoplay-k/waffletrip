@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-fbb68ef9b555290cd83ee7ba4a90831546af8679
 published_on: '2026-12-08'
+photo: /img/ai/20261208_startrip_geunyang-saram-chingu-amsterdam-brussels.webp
 ---
 오랜 친구 여섯이 유럽을 돌고 있다.
 나영석 PD의 tvN 여행 예능 '그냥사람친구'다.

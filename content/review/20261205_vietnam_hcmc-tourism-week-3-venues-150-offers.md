@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-fd5206c04bf039bb99a5735ff9a62fc3e1e84645
 published_on: '2026-12-05'
+photo: /img/ai/20261205_vietnam_hcmc-tourism-week-3-venues-150-offers.webp
 ---
 호치민시가 제6회 관광주간의 막을 올렸다. 올해는 처음으로 세 곳에서 동시에 열리고, 150개가 넘는 홍보 프로그램이 함께 운영된다.
 

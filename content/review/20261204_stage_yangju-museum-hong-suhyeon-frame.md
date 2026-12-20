@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-54bc301e03408465d77b74ab97062dfbfea6623f
 published_on: '2026-12-04'
+photo: /img/ai/20261204_stage_yangju-museum-hong-suhyeon-frame.webp
 ---
 양주시립미술관이 입주작가 개인전으로 올해 릴레이 전시를 마무리한다.
 10기 입주작가 홍수현의 개인전이 4일 문을 열었다.

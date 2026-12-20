@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-f49c65046d608a13c86ec4c466d65d3965d6abba
 published_on: '2026-12-06'
+photo: /img/ai/20261206_movie_possible-love-critics-choice-3-noms.webp
 ---
 이창동 감독의 영화 '가능한 사랑'이 미국 크리틱스 초이스 어워즈 3개 부문 후보에 올랐다.
 작품상과 최우수외국어영화상, 여우주연상이다.

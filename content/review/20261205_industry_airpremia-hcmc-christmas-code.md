@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-7907bb3f0e578c02f08c2f81c99816ee11a2a3c0
 published_on: '2026-12-05'
+photo: /img/ai/20261205_industry_airpremia-hcmc-christmas-code.webp
 ---
 에어프레미아가 아시아 노선을 넓히고 연말 할인에 나섰다.
 인천~호치민 노선이 3년 3개월 만에 다시 열린다.

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-94609b67e08fd3cf529616995fc1f8eaa9555d09
 published_on: '2026-11-30'
+photo: /img/ai/20261130_tv_ebs-korea-travel-winter-3sec.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 편 · 겨울, 3초 전

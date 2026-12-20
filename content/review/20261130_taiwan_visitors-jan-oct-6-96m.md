@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-b492aab1811e28d2fbd9f70ca5910f1c7a359d8e
 published_on: '2026-11-30'
+photo: /img/ai/20261130_taiwan_visitors-jan-oct-6-96m.webp
 ---
 대만 관광이 조금씩 늘고 있다.
 대만 관광서가 1~10월 방문객 통계를 냈다.

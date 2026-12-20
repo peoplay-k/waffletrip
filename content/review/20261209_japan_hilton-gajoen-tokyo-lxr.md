@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-06cdfad38b4ead21093018faf90c22b355f6d163
 published_on: '2026-12-09'
+photo: /img/ai/20261209_japan_hilton-gajoen-tokyo-lxr.webp
 ---
 힐튼이 도쿄 메구로구의 '가조엔 도쿄'를 새 간판으로 열었다.
 호텔 이름은 '가조엔 도쿄 LXR 호텔 & 리조트'다.

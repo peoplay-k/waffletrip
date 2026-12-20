@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-1bbedfbcb946555ed71310b0184a2a318cd3fb2e
 published_on: '2026-12-05'
+photo: /img/ai/20261205_jeju_gourmet-night-sports-tourism-townhall.webp
 ---
 제주도가 야간·미식·스포츠 관광 육성에 나선다. 제주도는 4일 오후 제주웰컴센터 웰컴홀에서 관광 분야 '타운홀 미팅'을 열고 지역 관광의 새 방향을 논의했다.
 

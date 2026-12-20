@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-ab2a1ad9035a75a65c907b15a1623da7f57cb7a5
 published_on: '2026-12-01'
+photo: /img/ai/20261201_industry_jejuair-busan-manila-dec17.webp
 ---
 제주항공이 다음 달 17일 부산에서 필리핀 마닐라로 가는 노선을 새로 연다. 일주일에 다섯 번 뜨는 정기편으로, 부산을 출발점으로 둔 동남아 선택지가 하나 더 늘어난다.
 

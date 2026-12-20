@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-b756a69ec2c71a16d80c4f458fdcae2dd4f5f44e
 published_on: '2026-12-08'
+photo: /img/ai/20261208_stage_il-tenore-returns-july-2027.webp
 ---
 창작 뮤지컬 '일 테노레'가 3년 만에 무대로 돌아온다. 내년 7월부터 10월까지 서울에서 관객을 만난다.
 

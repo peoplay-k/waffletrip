@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-b12b9e898dcbff56385d45d6dbf2fcf4746487b4
 published_on: '2026-12-04'
+photo: /img/ai/20261204_jeju_seopjikoji-geopark-representative-site.webp
 ---
 서귀포시 성산읍 섭지코지가 제주 유네스코 세계지질공원 대표명소에 이름을 올렸다. 땅과 바다를 합쳐 1.01㎢가 새로 지정됐다.
 

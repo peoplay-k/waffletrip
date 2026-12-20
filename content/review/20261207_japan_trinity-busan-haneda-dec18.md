@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-a6393138f9619caa424bb0c45a93ce9b390e2209
 published_on: '2026-12-07'
+photo: /img/ai/20261207_japan_trinity-busan-haneda-dec18.webp
 ---
 트리니티항공이 18일 부산과 도쿄 하네다공항을 잇는 신규 노선에 취항한다. 영남권에서 일본 수도권으로 가는 직항편이 하나 더 생긴다.
 

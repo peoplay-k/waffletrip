@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-00f1441b9e90e5679ec8ddac1093a2c867f39802
 published_on: '2026-12-09'
+photo: /img/ai/20261209_japan_kyoto-bus-dual-fare-ordinance.webp
 ---
 일본 교토에서 관광객이 시민보다 비싼 버스 요금을 내게 된다. 교토시의회가 8일 본회의에서 시내버스 운임을 거주자와 비거주자로 나눠 받는 조례 개정안을 가결했다.
 

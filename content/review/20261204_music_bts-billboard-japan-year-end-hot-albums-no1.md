@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-70d59e597bcc81243e4cbfdba050f933ec6b48b7
 published_on: '2026-12-04'
+photo: /img/ai/20261204_music_bts-billboard-japan-year-end-hot-albums-no1.webp
 ---
 방탄소년단이 일본 연말 결산 차트에서도 정상에 올랐다.
 정규 5집 '아리랑'(ARIRANG)이 빌보드 재팬 연간 차트 1위를 차지했다.

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-a4b4c9c525ca872afc481277ed9a68f5bb8361eb
 published_on: '2026-12-03'
+photo: /img/ai/20261203_stage_seoseoul-shezad-dawood-future-memory.webp
 ---
 서울시립 서서울미술관이 영국 작가 셰자드 다우드의 개인전 《셰자드 다우드: 미래의 기억》을 연다. 3일 개막해 2027년 2월 28일까지 이어진다.
 

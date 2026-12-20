@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6e371fff056dd2ed8a7c26eafb970aa9247ebc70
 published_on: '2026-12-01'
+photo: /img/ai/20261201_tv_ebs-youth-rerouting-ep5-blank.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 청춘, 경로의 재구성 | 편 · 5부 '청년, 기꺼이 빈칸'

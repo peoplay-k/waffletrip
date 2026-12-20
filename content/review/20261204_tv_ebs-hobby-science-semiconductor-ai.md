@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b54aa682b182e76f39acdbccc3e12f0e4bff1781
 published_on: '2026-12-04'
+photo: /img/ai/20261204_tv_ebs-hobby-science-semiconductor-ai.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학 | 편 · 반도체, 어떻게 AI 시대를 열었나?

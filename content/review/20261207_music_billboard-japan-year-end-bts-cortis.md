@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-f1266343c16187ca2dc4703299d34db65b40e935
 published_on: '2026-12-07'
+photo: /img/ai/20261207_music_billboard-japan-year-end-bts-cortis.webp
 ---
 빌보드 재팬이 발표한 올해 연간 차트에서 한국 가수들이 일본 시장 성과를 나란히 확인했다. BTS는 앨범 부문에서, 코르티스는 해외 아티스트 최고 순위로 이름을 올렸다.
 

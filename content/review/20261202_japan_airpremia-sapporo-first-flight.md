@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-d17c7917d4aab1e1909ed449cca38a82308222fe
 published_on: '2026-12-02'
+photo: /img/ai/20261202_japan_airpremia-sapporo-first-flight.webp
 ---
 에어프레미아가 인천~삿포로 노선에 취항했다. 주 4회 운항하며 첫 편은 좌석이 거의 찼다.
 

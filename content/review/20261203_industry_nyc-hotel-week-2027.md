@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-227239f8445d72eef367dc3f42c50922764f7a1f
 published_on: '2026-12-03'
+photo: /img/ai/20261203_industry_nyc-hotel-week-2027.webp
 ---
 뉴욕관광청이 겨울 숙박 할인 행사 '2027 뉴욕 호텔 위크'의 사전 예약을 열었다.
 뉴욕 5개 자치구 호텔 148곳이 참여한다.

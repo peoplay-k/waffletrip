@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-f4d3481a494c1ad1fdd251863b8a977f4373e87c
 published_on: '2026-12-07'
+photo: /img/ai/20261207_stage_maritime-museum-sea-trade-exhibition.webp
 ---
 부산 국립해양박물관이 유럽과 동아시아를 잇던 바닷길의 역사를 돌아보는 기획전을 연다. 전시 제목은 '바닷길이 바꾼 세계: 유럽과 동아시아의 해상무역'이다.
 

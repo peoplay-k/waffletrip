@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-48182fb415181a00bd5011a14fff2a0a6290d623
 published_on: '2026-12-01'
+photo: /img/ai/20261201_korea_taean-half-price-trip-4th-dec3.webp
 ---
 충남 태안군이 올해 마지막 '태안 반값여행' 참가자를 모집한다. 4차 사전 신청은 12월 3일부터 시작한다.
 

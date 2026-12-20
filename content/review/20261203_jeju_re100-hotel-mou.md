@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-81d6288dd294f143a013a2ed4d2f21cb3a0bbee5
 published_on: '2026-12-03'
+photo: /img/ai/20261203_jeju_re100-hotel-mou.webp
 ---
 제주에 재생에너지 전력만으로 냉난방과 온수를 해결하는 호텔이 들어선다. 제주도는 객실 난방까지 바람과 햇빛으로 만든 전기로 돌리는 'RE100 호텔' 사업을 본격 추진한다.
 

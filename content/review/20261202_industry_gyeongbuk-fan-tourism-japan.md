@@ -23,6 +23,7 @@ sources:
 status: published
 published_id: c-c0067ec3adb6fd84b7926e4ffefee5991871014e
 published_on: '2026-12-02'
+photo: /img/ai/20261202_industry_gyeongbuk-fan-tourism-japan.webp
 ---
 경북문화관광공사가 일본의 '오시카츠(최애 활동)' 문화를 겨냥한 팬투어리즘 마케팅에 나섰다. 명소 위주 단체관광에서 벗어나 팬덤과 미식을 묶은 체험형 상품을 내세운다.
 

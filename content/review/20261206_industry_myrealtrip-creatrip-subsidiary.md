@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-5c1f5046fb07592436106a2a8ab5a996c698306e
 published_on: '2026-12-06'
+photo: /img/ai/20261206_industry_myrealtrip-creatrip-subsidiary.webp
 ---
 마이리얼트립이 외국인의 한국 여행 시장에 뛰어든다. 방한 외국인 전용 플랫폼 크리에이트립을 완전 자회사로 품었다.
 

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-17d7054767144a2bfa9c8800cff7304e8680bc7b
 published_on: '2026-12-09'
+photo: /img/ai/20261209_industry_cheongju-airport-5m-civil-runway.webp
 ---
 청주국제공항의 연간 이용객이 500만 명 돌파를 앞두고 있다. 국내선 이용객이 늘고 국제선 노선이 넓어지면서 중부권 거점공항으로서 성장세가 이어지고 있다.
 

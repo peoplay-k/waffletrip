@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a20c775a0c366d8291ce22ca9e7af89aa261e958
 published_on: '2026-12-07'
+photo: /img/ai/20261207_tv_ebs-jisik-channel-e-tickle-map.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 지식채널e | 주제 · 간지럼 지도

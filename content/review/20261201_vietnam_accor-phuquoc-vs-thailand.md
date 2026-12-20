@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-95e51eef876ff3fa2ed92adce2491e3f7fd67345
 published_on: '2026-12-01'
+photo: /img/ai/20261201_vietnam_accor-phuquoc-vs-thailand.webp
 ---
 동남아 휴양지 경쟁에 푸꾸옥이 이름을 올렸다.
 아코르 그룹 임원이 푸꾸옥의 잠재력을 높게 평가했다.

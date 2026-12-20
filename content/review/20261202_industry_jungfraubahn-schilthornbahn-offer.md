@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-6dcfcce149e3b9943c7607531e47d0a250c79baa
 published_on: '2026-12-02'
+photo: /img/ai/20261202_industry_jungfraubahn-schilthornbahn-offer.webp
 ---
 스위스 융프라우철도가 쉴트호른 케이블카 운영사 쉴트호른반의 과반 지분 확보에 나섰다. 주식 공개매수 가격은 주당 1,800스위스프랑이다.
 

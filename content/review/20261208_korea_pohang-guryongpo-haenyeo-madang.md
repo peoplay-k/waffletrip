@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-3aaf1512103400f2bd681a1585b144576620ecde
 published_on: '2026-12-08'
+photo: /img/ai/20261208_korea_pohang-guryongpo-haenyeo-madang.webp
 ---
 포항시는 7일 구룡포읍 구룡포리에서 '해녀마당' 준공식을 열었다.
 정식 이름은 구룡포 해녀복지비즈니스타운이다.

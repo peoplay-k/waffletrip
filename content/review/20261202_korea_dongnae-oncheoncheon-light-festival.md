@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-3f6d45e731b77d3bb5cc70fa30f94bf5bca1bcce
 published_on: '2026-12-02'
+photo: /img/ai/20261202_korea_dongnae-oncheoncheon-light-festival.webp
 ---
 부산 동래구 온천천 산책로가 겨울밤 바닷속으로 바뀐다. 해양생물과 바닷속 풍경을 담은 빛 조형물이 1.1km 구간을 밝힌다.
 

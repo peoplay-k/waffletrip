@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-b47cba546c2d24a157b01ea1cf2377c5e39e7fd8
 published_on: '2026-12-07'
+photo: /img/ai/20261207_jeju_seaworld-ferry-odod-platform.webp
 ---
 배를 타고 제주에 가는 여행자가 승선권과 차량 선적, 현지 여행상품을 한곳에서 예약하게 됐다. 여객선사가 직접 여행 플랫폼을 열었다.
 

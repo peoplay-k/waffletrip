@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-a958181142ba5861b17cd92e26ce707555a59f25
 published_on: '2026-12-08'
+photo: /img/ai/20261208_jeju_suite-hotel-5star-beophwan-village-lodging-1st.webp
 ---
 제주 숙소 두 곳이 나란히 평가 결과를 받았다.
 하나는 특급호텔, 하나는 어촌 마을 숙소다.

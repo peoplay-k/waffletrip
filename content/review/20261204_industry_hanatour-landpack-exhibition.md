@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-bf3acb213428446b6f9e1199eb90e1f86941f264
 published_on: '2026-12-04'
+photo: /img/ai/20261204_industry_hanatour-landpack-exhibition.webp
 ---
 하나투어가 항공권을 뺀 현지 일정 상품을 모아 선보였다.
 '랜드팩' 기획전이다.

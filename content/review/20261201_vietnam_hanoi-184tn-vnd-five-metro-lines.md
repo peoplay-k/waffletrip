@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-daddd27528cb109b7339780d213cac30368289ea
 published_on: '2026-12-01'
+photo: /img/ai/20261201_vietnam_hanoi-184tn-vnd-five-metro-lines.webp
 ---
 베트남 하노이시가 도시철도 5개 노선에 184조 동(VND)을 투입할 계획이다. 개발 투자 재원을 우선 배정한 결과다.
 

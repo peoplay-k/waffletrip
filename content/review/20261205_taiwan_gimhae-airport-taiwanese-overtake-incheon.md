@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-eaba25c5433fd416f4c6613ffdf80386e676594d
 published_on: '2026-12-05'
+photo: /img/ai/20261205_taiwan_gimhae-airport-taiwanese-overtake-incheon.webp
 ---
 한국을 찾는 대만인이 인천보다 김해공항으로 더 많이 들어오고 있다.
 외국인 관광객 입국이 수도권에 쏠리던 구도가 조금씩 바뀌는 모양새다.

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-a277f597acd53c71e76f0be2560d8e434ae3f5b2
 published_on: '2026-11-30'
+photo: /img/ai/20261130_laos_adb-30m-sustainable-tourism.webp
 ---
 라오스 관광에 국제 자금이 들어간다.
 아시아개발은행이 3000만 달러 지원을 승인했다.

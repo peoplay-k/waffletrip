@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-8ce58c687c1263a77eaae97abe015dabe14fa87d
 published_on: '2026-12-02'
+photo: /img/ai/20261202_industry_china-visa-free-49-countries-2028.webp
 ---
 중국이 한국을 포함한 49개국에 적용하는 일방향 무비자 입국 정책을 2028년 말까지 연장한다. 한국인은 관광 등의 목적으로 중국을 찾을 때 최장 30일까지 비자 없이 머물 수 있다.
 

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-3a87c0245a0325c51a0f37c33eec42400c493ba6
 published_on: '2026-12-01'
+photo: /img/ai/20261201_industry_lotte-tour-400bn-pef-jeju-vip.webp
 ---
 제주 드림타워가 해외 VIP 손님을 겨냥해 판을 키운다.
 

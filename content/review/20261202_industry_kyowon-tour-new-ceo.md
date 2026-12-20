@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-a818f5fb0e90081acaba0be4c6081d6f62659715
 published_on: '2026-12-02'
+photo: /img/ai/20261202_industry_kyowon-tour-new-ceo.webp
 ---
 교원투어가 서동혁 신임 사업대표 체제에 들어갔다. 계열사 교원라이프와 사업 시너지를 넓히고 여행사업 경쟁력 강화에 속도를 낸다.
 

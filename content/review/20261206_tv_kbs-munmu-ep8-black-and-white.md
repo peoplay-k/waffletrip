@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-1905641b5c9ca64b2c52ad4cb7a81141b92c0fcf
 published_on: '2026-12-06'
+photo: /img/ai/20261206_tv_kbs-munmu-ep8-black-and-white.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 문무 | 회차 · 8회

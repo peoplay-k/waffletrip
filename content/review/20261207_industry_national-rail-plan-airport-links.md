@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-c7ae6aa62778bca461f17a9dcdf57a56ed4c4e0d
 published_on: '2026-12-07'
+photo: /img/ai/20261207_industry_national-rail-plan-airport-links.webp
 ---
 앞으로 10년 철도 지도의 밑그림이 나왔다.
 공항으로 가는 길이 여러 갈래 새로 그려졌다.

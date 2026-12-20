@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-879e642fd2e98d21bbe7b4e8550c6337f9c76bef
 published_on: '2026-12-07'
+photo: /img/ai/20261207_korea_gyeongju-bomun-night-trail-15eok.webp
 ---
 경주 보문관광단지에 밤에도 걸을 수 있는 산책길이 생겼다. 보문호 일대 관광이 해 진 뒤까지 이어진다.
 

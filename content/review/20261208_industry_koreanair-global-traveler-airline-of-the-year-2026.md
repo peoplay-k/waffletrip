@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-3ad387eee5e72c2c548a3ec772346b20839ff208
 published_on: '2026-12-08'
+photo: /img/ai/20261208_industry_koreanair-global-traveler-airline-of-the-year-2026.webp
 ---
 대한항공이 비즈니스 여행 전문지 글로벌 트래블러가 꼽은 '2026 올해의 항공사(Airline of the Year)'에 선정됐다. 대한항공은 4일 이 사실을 밝혔다.
 

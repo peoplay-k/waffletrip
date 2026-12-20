@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-047c82f83b22d1557faa8f00acd33049406f2398
 published_on: '2026-12-08'
+photo: /img/ai/20261208_stage_nutcracker-daejeon-ulsan-dec.webp
 ---
 크리스마스 시즌을 앞두고 차이콥스키의 '호두까기인형'이 대전과 울산 무대에 오른다. 대전은 발레로, 울산은 교향악단 연주로 만난다.
 

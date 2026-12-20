@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-64507a95b40fb39cfa317586f2c699b995d452f6
 published_on: '2026-12-08'
+photo: /img/ai/20261208_industry_hanatour-be-a-mingler-global-mingling-time.webp
 ---
 혼자 떠나도 여행지에서 또래를 만날 수 있다.
 하나투어가 1인 여행객을 잇는 여행 상품을 키운다.

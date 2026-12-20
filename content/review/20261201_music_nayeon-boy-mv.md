@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-530757f3abc9e6d77834cefa6ee8fae19d4450cf
 published_on: '2026-12-01'
+photo: /img/ai/20261201_music_nayeon-boy-mv.webp
 ---
 'BOY' 뮤직비디오가 빠르게 조회수를 쌓고 있다.
 

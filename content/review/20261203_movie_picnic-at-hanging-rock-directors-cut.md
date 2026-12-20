@@ -21,6 +21,7 @@ sources:
 status: published
 published_id: c-28062e297988a0bb55b20784c82153d2e95043ae
 published_on: '2026-12-03'
+photo: /img/ai/20261203_movie_picnic-at-hanging-rock-directors-cut.webp
 ---
 피터 위어 감독의 '행잉록에서의 소풍: 디렉터스 컷'이 9일 국내 극장에서 정식 개봉한다.
 1975년 제작된 지 51년 만이다.

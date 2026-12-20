@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-909c53ae036fead1eb8ab23a52bb1f1722d25d00
 published_on: '2026-12-04'
+photo: /img/ai/20261204_tv_ebs-myeongui-obesity-treatment.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 명의 | 편 · 살, 빼지 마라! 이제 비만을 치료하라!

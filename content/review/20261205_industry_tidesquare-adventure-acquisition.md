@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-b63796e10e39ec024e058d23537a836c399c0000
 published_on: '2026-12-05'
+photo: /img/ai/20261205_industry_tidesquare-adventure-acquisition.webp
 ---
 일본 온라인 여행사 어드벤처가 국내 여행 플랫폼 타이드스퀘어를 품었다.
 인수 지분은 100%다.

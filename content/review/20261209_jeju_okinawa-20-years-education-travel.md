@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-439803f576533c81dee8537c9c0dd5eec177d8b3
 published_on: '2026-12-09'
+photo: /img/ai/20261209_jeju_okinawa-20-years-education-travel.webp
 ---
 제주와 오키나와의 관광 교류가 20년을 맞았다.
 제주도관광협회는 5일부터 8일까지 일본 오키나와를 방문했다.

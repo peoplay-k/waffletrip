@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-8697568f94fb065eb77455b76ddbbe270ea5b03e
 published_on: '2026-12-03'
+photo: /img/ai/20261203_tv_sbs-secretary-jin-hwasa-preview.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 무엇이든 해줄지니 - 비서진

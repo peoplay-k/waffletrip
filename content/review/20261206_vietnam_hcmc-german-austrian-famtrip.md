@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-3574398fc2debe0eb598960658ba3a78aa36a5be
 published_on: '2026-12-06'
+photo: /img/ai/20261206_vietnam_hcmc-german-austrian-famtrip.webp
 ---
 독일과 오스트리아 여행업계가 호치민시를 새 여행 목적지로 눈여겨보고 있다.
 

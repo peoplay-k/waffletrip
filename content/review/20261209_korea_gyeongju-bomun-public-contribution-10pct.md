@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-dd7deec100049239ca2c10ebc5266c4ff7de589e
 published_on: '2026-12-09'
+photo: /img/ai/20261209_korea_gyeongju-bomun-public-contribution-10pct.webp
 ---
 경주시와 경북문화관광공사가 보문관광단지 민간투자 사업자들과 공공기여 협약을 맺었다. 사업자들은 토지가치 상승분의 10%를 공공에 내놓는다.
 

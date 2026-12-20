@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-6c50161f5edae53360f3d6dde9bb0ee9e8d452bd
 published_on: '2026-12-07'
+photo: /img/ai/20261207_industry_spain-tourism-korea-eclipse-camino-2027.webp
 ---
 스페인이 한국인 여행객을 핵심 고객으로 꼽았다. 내년에는 대도시와 여름에 몰린 발길을 내륙과 북부, 비수기로 넓힐 계획이다.
 

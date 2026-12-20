@@ -23,6 +23,7 @@ sources:
 status: published
 published_id: c-eac025d5cd44f24a0ae10f6bb0f36b9535c674e3
 published_on: '2026-12-02'
+photo: /img/ai/20261202_industry_trinity-incheon-jeju-macau.webp
 ---
 트리니티항공이 인천과 제주에서 마카오로 가는 노선에 취항했다. 인천~마카오 노선은 취항일부터 매일 운항한다.
 

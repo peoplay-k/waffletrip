@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-32911f116e7d5d1bab97c366d99d532bdddd3711
 published_on: '2026-12-03'
+photo: /img/ai/20261203_korea_busan-gwangbokro-winter-light-tree-festival.webp
 ---
 부산 중구가 4일부터 광복로와 산복도로 일대에서 겨울 빛 축제를 연다. 축제는 내년 1월 31일까지 59일간 이어지며, 대형 트리와 빛 조형물로 원도심 야경을 꾸민다.
 

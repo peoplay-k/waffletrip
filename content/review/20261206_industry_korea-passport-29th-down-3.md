@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-834c08218f587b1b4d962db72dcd183e92293d61
 published_on: '2026-12-06'
+photo: /img/ai/20261206_industry_korea-passport-29th-down-3.webp
 ---
 한국 여권의 종합 경쟁력이 세계 29위로 내려앉았다. 해외여행 편의성은 최상위권이지만 종합 평가에서는 순위가 밀렸다.
 

@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-2429bcceb581e5c276c856638b9fd77cdf624554
 published_on: '2026-12-08'
+photo: /img/ai/20261208_industry_lcc-free-inflight-wifi-jinair-parata.webp
 ---
 싼 항공권을 사도 기내에서 인터넷을 쓸 수 있게 됐다.
 대한항공과 아시아나항공이 무료 기내 와이파이를 시작하자 저비용항공사(LCC)도 경쟁에 뛰어들었다.

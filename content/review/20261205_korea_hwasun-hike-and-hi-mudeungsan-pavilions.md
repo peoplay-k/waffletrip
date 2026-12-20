@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-59dc7b29e21f596d8525c819d4ba9d6391859e78
 published_on: '2026-12-05'
+photo: /img/ai/20261205_korea_hwasun-hike-and-hi-mudeungsan-pavilions.webp
 ---
 무등산 트레킹과 화순의 전통 누정을 묶은 관광 상품이 시험대에 오른다. 외국인 유학생 40명이 1박 2일 일정으로 먼저 걷는다.
 

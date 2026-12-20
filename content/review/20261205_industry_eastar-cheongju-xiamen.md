@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-66d6891cb9f2746c9599a5f932d1a86ff25a37d7
 published_on: '2026-12-05'
+photo: /img/ai/20261205_industry_eastar-cheongju-xiamen.webp
 ---
 이스타항공이 청주공항과 중국 샤먼을 잇는 직항 노선을 열었다.
 지방공항을 거점으로 중국 노선을 넓히는 행보다.

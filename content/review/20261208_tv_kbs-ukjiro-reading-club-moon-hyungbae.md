@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-cb238b84c685b0fc604adce3203ff32b4cb4f3c0
 published_on: '2026-12-08'
+photo: /img/ai/20261208_tv_kbs-ukjiro-reading-club-moon-hyungbae.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 억지로 독서 클럽 | 회차 · 2기

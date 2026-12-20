@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-254654a1f0975e9dcb2f35eed589d3d9d3fb167c
 published_on: '2026-12-02'
+photo: /img/ai/20261202_industry_shinsegae-incheon-airport-penalty-suit.webp
 ---
 신세계면세점이 인천국제공항공사를 상대로 1000억 원대 부당이득반환 청구 소송을 냈다. 앞서 소송을 낸 신라면세점과 합치면 두 회사의 위약금 반환 청구액은 2000억 원을 넘는다.
 

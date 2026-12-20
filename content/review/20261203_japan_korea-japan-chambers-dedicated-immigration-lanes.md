@@ -21,6 +21,7 @@ sources:
 status: published
 published_id: c-be357228145160f9b57dcc8947e4087ef9939bfc
 published_on: '2026-12-03'
+photo: /img/ai/20261203_japan_korea-japan-chambers-dedicated-immigration-lanes.webp
 ---
 한국과 일본 경제계가 양국 국민 전용 입국심사대를 늘 운영해 달라고 건의했다. 출발 전 상대국 입국심사를 마치는 사전 입국심사제 도입도 요청했다.
 

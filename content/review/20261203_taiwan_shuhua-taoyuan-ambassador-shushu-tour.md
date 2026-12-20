@@ -21,6 +21,7 @@ sources:
 status: published
 published_id: c-a45ece0cd8e5cb85245376a21c19f968a1909db0
 published_on: '2026-12-03'
+photo: /img/ai/20261203_taiwan_shuhua-taoyuan-ambassador-shushu-tour.webp
 ---
 그룹 아이들의 슈화가 대만 타오위안 알리기에 나섰다. 고향 타오위안의 관광홍보대사를 2년째 맡고 있다.
 

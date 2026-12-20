@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-419a4876112a6d12463b0e8ad6a12b517b66bd30
 published_on: '2026-11-30'
+photo: /img/ai/20261130_tv_ebs-world-theme-tianshan-road.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 편 · 톈산 로드, 천 개의 삶

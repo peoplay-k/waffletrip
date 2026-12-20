@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-6dec0c6797431a65b7e14b8ff3b83c8b17b6844b
 published_on: '2026-11-30'
+photo: /img/ai/20261130_korea_yeosu-island-half-price-trip-dec15.webp
 ---
 여수시가 '전남광주 섬 반값여행' 사업을 12월 15일까지 연장한다. 섬을 찾은 관광객의 여행 경비 절반을 돌려주는 사업이다.
 

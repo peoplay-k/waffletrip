@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-d8004b9943b9f1d8043f11893163fe6d5ca7a1da
 published_on: '2026-12-05'
+photo: /img/ai/20261205_korea_busan-night-festa-251k.webp
 ---
 부산 야간관광이 서쪽으로 번지고 있다.
 올해 10월까지 약 25만 1000명이 찾았다.

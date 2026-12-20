@@ -23,6 +23,7 @@ sources:
 status: published
 published_id: c-650c1859b83f16c293a30d1225e1905ac1702302
 published_on: '2026-12-02'
+photo: /img/ai/20261202_vietnam_phuquoc-foreign-visitors-2-4m.webp
 ---
 베트남 휴양섬 푸꾸옥의 외국인 관광객이 올해 240만 명에 이르렀다. 1년 새 51% 늘었는데, 아시아·유럽 직항 노선 확대가 증가를 이끌었다.
 

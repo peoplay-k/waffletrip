@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-6283a61a350d363a729a04e1e50b27bb43548efb
 published_on: '2026-12-02'
+photo: /img/ai/20261202_movie_whale-sea-jeju-dolphin-doc.webp
 ---
 다큐멘터리 영화 '고래의 바다'가 2일 전국 극장에서 개봉한다.
 제주 바다의 남방큰돌고래를 10년 동안 기록한 작품이다.

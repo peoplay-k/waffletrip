@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-db307abc601429f9c7ed922bf8be79426e012a2d
 published_on: '2026-12-07'
+photo: /img/ai/20261207_jeju_sound-bunker-guide.webp
 ---
 제주 여행지를 눈이 아니라 귀로 고르는 안내서가 나왔다.
 제주도와 제주관광공사는 '사운드벙커 가이드'를 공개했다고 6일 밝혔다.

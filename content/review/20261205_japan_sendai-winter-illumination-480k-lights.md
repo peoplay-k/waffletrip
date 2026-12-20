@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-f0819a17835e0ee960bd66bda03cc558a4dc46b6
 published_on: '2026-12-05'
+photo: /img/ai/20261205_japan_sendai-winter-illumination-480k-lights.webp
 ---
 일본 미야기현 센다이가 겨울 불빛으로 물든다. 매년 12월 48만 개의 불빛이 도시를 황금빛으로 밝히는 축제가 열린다.
 

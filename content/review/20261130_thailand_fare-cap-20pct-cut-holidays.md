@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-7dd1e9c0a71f2cd0ebd6c3e2e8199bc98041a9dc
 published_on: '2026-11-30'
+photo: /img/ai/20261130_thailand_fare-cap-20pct-cut-holidays.webp
 ---
 연말 태국 국내선 항공권 값이 내려갈 수 있다.
 항공사 5곳이 최고 운임 인하를 검토한다.

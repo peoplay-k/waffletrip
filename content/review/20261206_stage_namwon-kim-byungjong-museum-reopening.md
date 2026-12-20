@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-fec8382096bc89a4a46b6db7dd94aa88c1ddde2f
 published_on: '2026-12-06'
+photo: /img/ai/20261206_stage_namwon-kim-byungjong-museum-reopening.webp
 ---
 전북 남원시립김병종미술관이 반년 가까이 이어진 개보수를 마치고 문을 다시 연다. 새단장을 기념하는 행사와 함께 특별전 두 건이 같은 날 막을 올린다.
 

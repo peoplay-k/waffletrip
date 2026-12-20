@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-9c8f62cce32f18410764c647dd42e919fd685123
 published_on: '2026-11-30'
+photo: /img/ai/20261130_vietnam_vietnam-travel-site-beats-thailand.webp
 ---
 온라인에서 베트남 여행을 찾는 사람이 늘었다.
 베트남 관광 공식 사이트가 태국 사이트를 앞질렀다.

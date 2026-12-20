@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-2e459a369efe0371be522b9bda83d897b88c8ce3
 published_on: '2026-12-09'
+photo: /img/ai/20261209_korea_daegu-suseong-timeslip-taiwan.webp
 ---
 대구 수성구가 대만 관광객 모시기에 속도를 낸다.
 수성문화재단은 4일 타이베이에서 홍보설명회를 열었다고 8일 밝혔다.

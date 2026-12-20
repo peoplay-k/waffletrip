@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-b13c4a5fa9c513037add05548de2ac65993ffb3a
 published_on: '2026-12-06'
+photo: /img/ai/20261206_industry_visit-korea-year-steering-committee.webp
 ---
 '2027~2029 한국방문의 해'를 앞두고 외래관광객을 지방으로 분산하고 관광 소비를 늘리기 위한 민관 협력이 본격화된다.
 

@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-5196347bd15a293d51336c9d7b4d0c3182120fff
 published_on: '2026-12-07'
+photo: /img/ai/20261207_industry_warm-winter-ski-resorts-muju-closure.webp
 ---
 12월인데 눈 대신 비가 내린다.
 겨울 장사를 시작한 스키장들이 문을 닫거나 개장을 미루고 있다.

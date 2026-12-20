@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-cf90cad56265d9d9e371a6f6d605aff4e897707c
 published_on: '2026-12-01'
+photo: /img/ai/20261201_thailand_visitors-28-1m-korea-5th.webp
 ---
 태국을 찾는 한국인이 올해도 100만 명을 넘었다.
 

@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-3d9ac2947e0692182bc46f6f2d93f909cde71184
 published_on: '2026-12-08'
+photo: /img/ai/20261208_korea_gyeongbuk-meti-mvti-december-winter.webp
 ---
 경북문화관광공사가 12월 여행 콘텐츠 두 편을 내놨다.
 하나는 미식여행 'METI' 12월호다.

@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-73bbcca9beb72b13f827ac3c9c66b8a332d1eebf
 published_on: '2026-12-08'
+photo: /img/ai/20261208_industry_kakaobank-visa-travel-check-card.webp
 ---
 해외여행용 체크카드 시장에 인터넷은행이 또 뛰어들었다.
 카카오뱅크가 글로벌 결제 기술 기업 비자와 손잡고 '카카오뱅크 트래블 체크카드'를 출시했다.

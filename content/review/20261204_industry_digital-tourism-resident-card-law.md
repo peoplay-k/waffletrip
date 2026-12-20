@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-a3a1a2f707e1c42878becaaeee7c047c5a22a966
 published_on: '2026-12-04'
+photo: /img/ai/20261204_industry_digital-tourism-resident-card-law.webp
 ---
 인구감소지역을 여행하면 할인을 받는 '디지털관광주민증'에 법적 근거가 생겼다.
 내년부터는 지역에 머문 실적에 따라 포인트를 쌓는 시범사업도 시작한다.

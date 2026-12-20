@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-e44fad1a2b85f2ca7e6efedae5a9f5597e1304b3
 published_on: '2026-12-03'
+photo: /img/ai/20261203_industry_aerok-nov-intl-1455k.webp
 ---
 에어로케이항공이 11월 한 달 동안 청주국제공항 국제선에서 탑승객 13만 명을 태웠다. 올해 1~11월 누적 국제선 탑승객은 145만5000여 명으로, 지난해 같은 기간보다 32.7% 늘었다.
 

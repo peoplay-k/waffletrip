@@ -21,6 +21,7 @@ sources:
 status: published
 published_id: c-2f2f99825b5c53f597a7a8cf2d55c20ba508076d
 published_on: '2026-12-04'
+photo: /img/ai/20261204_industry_kto-vk-alliance-40-members.webp
 ---
 한국관광공사가 국내 관광기업과 함께 해외 마케팅에 나선다.
 '2027 VK 얼라이언스' 회원사 40곳을 9일까지 모집한다.

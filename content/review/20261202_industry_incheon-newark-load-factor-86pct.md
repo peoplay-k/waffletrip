@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-f7d0e6837a4c6d33dd5df0c34083533eab39b245
 published_on: '2026-12-02'
+photo: /img/ai/20261202_industry_incheon-newark-load-factor-86pct.webp
 ---
 인천에서 미국 뉴어크로 가는 노선의 탑승률이 운항 편수를 늘린 뒤에도 오름세를 보였다. 10월 평균 탑승률은 86.2%다.
 

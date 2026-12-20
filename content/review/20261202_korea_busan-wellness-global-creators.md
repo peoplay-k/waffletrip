@@ -25,6 +25,7 @@ sources:
 status: published
 published_id: c-a10c4fa8149eb202f0ca27437b44bbdc991b9e92
 published_on: '2026-12-02'
+photo: /img/ai/20261202_korea_busan-wellness-global-creators.webp
 ---
 해외 크리에이터들이 부산의 숲과 온천을 세계에 소개했다. 넉 달 동안 만든 콘텐츠 39건이 조회수 5만8027회를 기록했다.
 

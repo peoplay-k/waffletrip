@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-3b15a4fcd1515e3db4a9c7ccdb67354cc5c50993
 published_on: '2026-12-01'
+photo: /img/ai/20261201_korea_seoul-night-super-pass-dec13.webp
 ---
 서울의 밤을 외국인 관광객에게 판다.
 

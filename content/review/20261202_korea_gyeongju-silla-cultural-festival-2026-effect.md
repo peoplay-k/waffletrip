@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-a4cce0cb65ec7c94dd3b64b27c1fc07bd3137e08
 published_on: '2026-12-02'
+photo: /img/ai/20261202_korea_gyeongju-silla-cultural-festival-2026-effect.webp
 ---
 경주 신라문화제가 올해 방문객과 소비액을 함께 끌어올렸다. 외지에서 온 관광객 소비가 특히 크게 늘었다.
 

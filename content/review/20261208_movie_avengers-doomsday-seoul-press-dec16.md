@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-97b209ffb7f70f1c7d9a8eacf28972ac324cbcf8
 published_on: '2026-12-08'
+photo: /img/ai/20261208_movie_avengers-doomsday-seoul-press-dec16.webp
 ---
 '어벤져스'의 두 주역이 한국을 찾았다.
 신작 '어벤져스: 둠스데이'는 16일 한국에서 전 세계 최초로 개봉한다.

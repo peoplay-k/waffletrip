@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-f203d4d3e266c3400442efcac46e3bb2d52c4284
 published_on: '2026-12-05'
+photo: /img/ai/20261205_jeju_seogwipo-starlight-walk-night-city-tour.webp
 ---
 중문관광단지에 묵는 관광객을 위한 밤 여행 코스가 생겼다. 제주시티투어의 야간 코스 '서귀포 별빛 산책'이다.
 

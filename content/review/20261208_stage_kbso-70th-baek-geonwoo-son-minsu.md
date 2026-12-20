@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-d1d0c33afdc0a981bf118efb0e67288595f58681
 published_on: '2026-12-08'
+photo: /img/ai/20261208_stage_kbso-70th-baek-geonwoo-son-minsu.webp
 ---
 KBS교향악단이 창단 70주년을 맞은 올해를 피아니스트 두 명과의 협연으로 닫는다. 24일 송년음악회와 30일 정기연주회가 그 무대다.
 

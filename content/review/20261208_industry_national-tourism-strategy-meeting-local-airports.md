@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-76e8bd19c5a69aab1e2890f6a4045d115004466c
 published_on: '2026-12-08'
+photo: /img/ai/20261208_industry_national-tourism-strategy-meeting-local-airports.webp
 ---
 외국인 관광객을 지방으로 보내는 길이 넓어진다.
 정부가 인천공항에 쏠린 입국 구조를 바꾸기로 했다.

@@ -23,6 +23,7 @@ sources:
 status: published
 published_id: c-61b641ca72d90eca00ff8e016299d4dc97eed7eb
 published_on: '2026-12-08'
+photo: /img/ai/20261208_industry_7th-airport-development-plan-16-4-trillion.webp
 ---
 앞으로 5년 동안 어느 공항이 커지는지 윤곽이 나왔다.
 국토교통부는 7일 세종국책연구단지 연구지원동에서 '제7차 공항개발 종합계획(2026~2030)(안)' 공청회를 열었다.

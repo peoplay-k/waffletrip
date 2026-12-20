@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-4034eb7b05a0a21c545ffcf8402f8a49b4687765
 published_on: '2026-11-30'
+photo: /img/ai/20261130_korea_jeonju-kimjang-festival-700-teams.webp
 ---
 전주에서 김장 축제가 열렸다.
 제8회 전주김장문화축제가 성황리에 마무리됐다.

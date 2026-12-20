@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-d31e51a9e6b509b76670de9f0a0fa3e0637a6a59
 published_on: '2026-12-01'
+photo: /img/ai/20261201_industry_modetour-seol2027-early-booking.webp
 ---
 내년 설 연휴 해외여행 예약에서 일본이 가장 앞섰다. 일본과 동남아, 중국 같은 근거리가 전체의 약 78%를 차지한다.
 

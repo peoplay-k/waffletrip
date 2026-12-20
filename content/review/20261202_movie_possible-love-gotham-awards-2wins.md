@@ -25,6 +25,7 @@ sources:
 status: published
 published_id: c-ccb53fe49164668418eae0f76f6e8a466b2ade88
 published_on: '2026-12-02'
+photo: /img/ai/20261202_movie_possible-love-gotham-awards-2wins.webp
 ---
 이창동 감독의 영화 '가능한 사랑'이 미국 고담어워즈에서 2관왕에 올랐다.
 국제장편영화상과 각본상을 받았다.

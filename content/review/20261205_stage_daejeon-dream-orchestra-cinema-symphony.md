@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-09f48468347e72f7d5677dcc4e899719af6ae2f9
 published_on: '2026-12-05'
+photo: /img/ai/20261205_stage_daejeon-dream-orchestra-cinema-symphony.webp
 ---
 대전문화재단이 대전꿈의오케스트라의 제16회 정기연주회 'CINEMA SYMPHONY'를 13일 연다. 클래식과 영화음악을 아우르는 무대에 바이올리니스트 대니 구가 협연자로 오른다.
 

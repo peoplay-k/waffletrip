@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-0045339f8b3eab40e0b3f805640cc67f7ac0d552
 published_on: '2026-11-30'
+photo: /img/ai/20261130_stage_gunsan-modern-history-museum-donation-exhibit.webp
 ---
 군산근대역사박물관이 기증 특별전 '군산, 잘 간직하고 싶어서'를 연다.
 

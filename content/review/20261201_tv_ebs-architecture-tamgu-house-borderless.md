@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-4926fbf461fd0d1a83bc2a766d3309a01e3818d9
 published_on: '2026-12-01'
+photo: /img/ai/20261201_tv_ebs-architecture-tamgu-house-borderless.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 건축탐구 집 | 편 · 사랑도 촌집도 국경은 없다

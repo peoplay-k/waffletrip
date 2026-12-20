@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-f1a16d628934385d36dff78d22c5cf2730c26e39
 published_on: '2026-12-05'
+photo: /img/ai/20261205_thailand_bangkok-icao-aam-uam-team-korea-pavilion.webp
 ---
 한국 도심항공교통(UAM) 업계가 방콕 국제 무대에 섰다. 13개 기관·기업이 '팀코리아' 이름으로 한국관을 꾸렸다.
 

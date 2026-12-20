@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-21c9120aca54e9705955aedeb67a76c316b29b01
 published_on: '2026-12-06'
+photo: /img/ai/20261206_laos_vientiane-guesthouse-site-hotel-197-rooms.webp
 ---
 라오스 수도 비엔티안의 옛 영빈관 터에 새 호텔이 들어섰다. 공항과 가깝고 공원과 야시장도 걸어서 닿는 자리다.
 

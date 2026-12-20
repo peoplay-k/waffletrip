@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-74b21577bc2da68a67d97ae4a8772bbde9ec44b6
 published_on: '2026-12-01'
+photo: /img/ai/20261201_industry_gangwon-china-cruise-port-sales.webp
 ---
 강원도가 중국 크루즈 손님을 부른다.
 강원관광재단이 상하이에서 유치 활동을 펼쳤다.

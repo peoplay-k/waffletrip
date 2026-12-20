@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-5ece65a72e23d2f592d0bb0621ccb2fcdbafc224
 published_on: '2026-12-06'
+photo: /img/ai/20261206_movie_snowfall-1m-box-office.webp
 ---
 김윤석과 구교환이 주연한 영화 '폭설'이 개봉 18일째인 5일 누적 관객 100만 명을 넘었다.
 

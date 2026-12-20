@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7481242681e7c85ee693b19ec52bf1c17f2084bf
 published_on: '2026-12-01'
+photo: /img/ai/20261201_japan_osaka-glico-sign-replacement.webp
 ---
 오사카에 가도 한동안 '글리코상'을 볼 수 없다.
 도톤보리의 글리코 광고판이 새 단장에 들어간다.

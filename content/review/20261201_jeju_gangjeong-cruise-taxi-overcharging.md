@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-5fe7bdd20b2268e80651c683252199b9523e0cc0
 published_on: '2026-12-01'
+photo: /img/ai/20261201_jeju_gangjeong-cruise-taxi-overcharging.webp
 ---
 크루즈를 타고 제주에 온 외국인이 첫 관문에서 바가지를 만나고 있다.
 서귀포 강정항 크루즈터미널의 일이다.

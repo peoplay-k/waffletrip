@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-26e0ed219647af22439b8f83cdd42d4ef9a2db8a
 published_on: '2026-12-03'
+photo: /img/ai/20261203_stage_seoul-opera-gala-movie-arias.webp
 ---
 서울시오페라단이 연말에 영화 속 오페라 명곡을 모은 무대를 연다. '오페라 갈라: 영화 속 오페라'가 12일 오후 5시 세종문화회관 대극장에서 열린다.
 

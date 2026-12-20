@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-c4652b6737f88566f7c834336c91caba32196131
 published_on: '2026-12-08'
+photo: /img/ai/20261208_drama_tvn-second-signal-premiere-ahn-jaehong.webp
 ---
 '시그널'의 무전이 다시 울렸다.
 tvN 새 월화드라마 '두번째 시그널'이 7일 밤 첫 방송했다.

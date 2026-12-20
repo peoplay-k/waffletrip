@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-ae0c52928279ffbf88903144ebbf3d007a1117d2
 published_on: '2026-12-05'
+photo: /img/ai/20261205_tv_kbs1-neighborhood-hongseong.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 동네 한 바퀴 | 회차 · 397회

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-189532f026f8d710f00539f9b6412694801ca0a3
 published_on: '2026-11-30'
+photo: /img/ai/20261130_stage_national-maritime-museum-sea-trade-exhibit.webp
 ---
 국립해양박물관이 12월 1일 기획전 '바닷길이 바꾼 세계 : 유럽과 동아시아의 해상무역'을 연다.
 

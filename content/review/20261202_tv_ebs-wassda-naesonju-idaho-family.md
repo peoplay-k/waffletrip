@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-79833b870541e851a2c70975d9d3b4bc5277d573
 published_on: '2026-12-02'
+photo: /img/ai/20261202_tv_ebs-wassda-naesonju-idaho-family.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 왔다! 내 손주 | 회차 · 흥생흥사! 미국 흥부자 패밀리가 떴다!

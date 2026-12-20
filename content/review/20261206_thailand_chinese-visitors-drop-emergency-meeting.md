@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-c2b603ba3638d72bc13710539032af3cc61a4e42
 published_on: '2026-12-06'
+photo: /img/ai/20261206_thailand_chinese-visitors-drop-emergency-meeting.webp
 ---
 중국 정부의 안전 경고 이후 태국을 찾는 중국인 관광객이 빠르게 줄고 있다. 태국 정부는 긴급회의를 열고 관광객 안전 대책을 내놨다.
 

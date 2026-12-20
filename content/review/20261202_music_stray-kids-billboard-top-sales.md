@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-adda0d58b349c82abd83f99f0307b8b69fc5c549
 published_on: '2026-12-02'
+photo: /img/ai/20261202_music_stray-kids-billboard-top-sales.webp
 ---
 그룹 스트레이 키즈가 미국 빌보드 연말 결산 차트에서 새 기록을 세웠다. K팝 아티스트로는 처음으로 '톱 앨범 세일즈 아티스트' 부문 1위에 올랐다.
 

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-5b7a5c3368fcbbccb910116b75ecd5f0b2a36f02
 published_on: '2026-12-09'
+photo: /img/ai/20261209_korea_damyang-santa-festival-dec24.webp
 ---
 담양에서 크리스마스 연휴를 겨울 축제로 보낼 수 있게 됐다. 공연과 체험, 야간경관을 한데 묶은 행사다.
 

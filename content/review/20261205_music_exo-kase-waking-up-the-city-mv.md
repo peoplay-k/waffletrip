@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-89c5403252e711fdeefef43a1ddba4a5689c3e86
 published_on: '2026-12-05'
+photo: /img/ai/20261205_music_exo-kase-waking-up-the-city-mv.webp
 ---
 엑소의 새 유닛 엑소-카이세훈(EXO-KASE)의 'Waking Up The City' 뮤직비디오가 SM엔터테인먼트 공식 유튜브 채널 SMTOWN에 올라왔다.
 조회수는 9,820,333회를 기록했다.

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-595ee57abe924d32688d77269a456f02c0c5bfe4
 published_on: '2026-12-01'
+photo: /img/ai/20261201_music_bts-billboard-year-end-top-duo-group.webp
 ---
 그룹 방탄소년단이 미국 빌보드 연말 결산 차트에서 새 기록을 세웠다. '톱 듀오/그룹' 부문 1위에 올라, 이 부문 정상을 세 차례 차지한 첫 사례가 됐다.
 

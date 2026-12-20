@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-4733adc359824c2d6144b4d7129ff63c5ac52741
 published_on: '2026-12-09'
+photo: /img/ai/20261209_industry_koreanair-jinair-flightpulse-ge.webp
 ---
 대한항공이 조종사가 비행 데이터를 직접 들여다보는 새 안전 시스템을 들여온다. 사고 뒤 점검에 그치지 않고 정상 운항 중에 숨은 위험까지 미리 걸러내겠다는 취지다.
 

@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-fcacefda0ceb4162332c344dac5bf570d7b24fcc
 published_on: '2026-12-08'
+photo: /img/ai/20261208_vietnam_hcmc-can-gio-national-tourism-zone.webp
 ---
 호찌민시가 깐지오를 국가관광지역으로 키운다. 맹그로브 숲과 바다를 앞세운 생태관광지다.
 

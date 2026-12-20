@@ -23,6 +23,7 @@ sources:
 status: published
 published_id: c-7a06e2a6d1903c57972c14be15f8d15f831b90c6
 published_on: '2026-12-05'
+photo: /img/ai/20261205_industry_2027-tourism-budget-17570.webp
 ---
 내년 관광 부문 예산이 1조7570억 원으로 확정됐다.
 올해보다 2766억 원, 18.7% 늘었다.

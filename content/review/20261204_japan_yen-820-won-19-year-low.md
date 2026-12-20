@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-2da4d12fde29ce1557116e4f2f41df03bf60faf1
 published_on: '2026-12-04'
+photo: /img/ai/20261204_japan_yen-820-won-19-year-low.webp
 ---
 원·엔 환율이 100엔당 820원대로 내려앉았다. 19년 만의 최저치로, 일본 여행이 늘고 엔화 예금이 불고 있다.
 

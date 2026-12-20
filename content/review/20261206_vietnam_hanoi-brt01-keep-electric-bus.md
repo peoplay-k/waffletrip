@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-fa5baf4cd28619923ed041e63d5910af285080c4
 published_on: '2026-12-06'
+photo: /img/ai/20261206_vietnam_hanoi-brt01-keep-electric-bus.webp
 ---
 하노이 건설국이 BRT 01 급행버스 노선을 계속 운행하자고 제안했다. 차량을 전기버스로 바꾸는 방안도 함께 검토한다.
 

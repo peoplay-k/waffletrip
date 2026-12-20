@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-195d6e59e1a9b0dd3cb5b50d2bfaab55fef9afe0
 published_on: '2026-12-04'
+photo: /img/ai/20261204_industry_korea-turkey-regional-airport-rights-7weekly.webp
 ---
 한국 지방공항과 튀르키예를 잇는 여객 운수권이 주 3회에서 주 7회로 늘어난다.
 취항할 수 있는 튀르키예 도시도 이스탄불에서 전역으로 넓어진다.

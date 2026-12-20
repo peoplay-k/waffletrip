@@ -24,6 +24,7 @@ sources:
 status: published
 published_id: c-53d6b5827e7ed9adc618614b74457e743f4d11b1
 published_on: '2026-12-06'
+photo: /img/ai/20261206_music_itzy-aaa-2026-music-icon.webp
 ---
 그룹 있지(ITZY)가 'AAA 2026'에서 대상을 받았다.
 부문 이름은 '올해의 뮤직 아이콘'이다.

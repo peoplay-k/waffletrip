@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-cfe95e1b7fd273cce009bdac26551e852c26fb06
 published_on: '2026-12-03'
+photo: /img/ai/20261203_industry_jeju-air-coatroom-december.webp
 ---
 제주항공이 겨울 휴양지로 떠나는 승객을 위해 공항 외투 보관 서비스를 할인한다. 12월 한 달간 인천국제공항과 김해국제공항에서 '코트룸 서비스' 할인 혜택을 제공한다.
 
