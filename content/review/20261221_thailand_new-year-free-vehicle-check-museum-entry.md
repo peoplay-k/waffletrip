@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-75a5e8e0f447ebad26e0ba1d0c340ba62cb64787
 published_on: '2026-12-21'
+photo: /img/ai/20261221_thailand_new-year-free-vehicle-check-museum-entry.webp
 ---
 태국이 새해 연휴를 앞두고 두 가지 혜택을 내놓았다. 연휴 이동에 쓸 차량을 무료로 점검해 주고, 국립박물관과 유적지는 입장료를 받지 않는다.
 

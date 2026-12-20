@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-787c0c03c07b36149d1a44f9781e8341868279d6
 published_on: '2026-12-21'
+photo: /img/ai/20261221_industry_yangyang-airport-international-resume-parata-shanghai.webp
 ---
 강원 양양공항에 국제선 정기편이 3년 7개월 만에 다시 뜬다. 파라타항공이 양양과 중국 상하이를 잇는 노선을 주 2회 운항한다.
 

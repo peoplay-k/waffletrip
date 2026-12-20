@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-824ccde1273dbc59acda901ce74f8d3ae3a38214
 published_on: '2026-12-21'
+photo: /img/ai/20261221_tv_ebs-korea-travel-gangwon-winter.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 기획 · 요즘, 강원도 5부작

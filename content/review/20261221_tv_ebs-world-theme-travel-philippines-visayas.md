@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-5e7751cb8d155df72c17e59335424850d2e30bde
 published_on: '2026-12-21'
+photo: /img/ai/20261221_tv_ebs-world-theme-travel-philippines-visayas.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 기획 · 섬마다 다른 얼굴, 필리핀 비사야

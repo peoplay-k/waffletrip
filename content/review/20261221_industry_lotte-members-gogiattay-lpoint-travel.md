@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-55a364cf1c2031d20d60a342b42058ac87c82f30
 published_on: '2026-12-21'
+photo: /img/ai/20261221_industry_lotte-members-gogiattay-lpoint-travel.webp
 ---
 롯데멤버스가 여행·여가 플랫폼 여기어때와 손잡고 엘포인트 적립·사용 서비스를 시작한다. 국내외 숙소와 렌터카 상품을 예약할 때 포인트를 쌓고 쓸 수 있다.
 

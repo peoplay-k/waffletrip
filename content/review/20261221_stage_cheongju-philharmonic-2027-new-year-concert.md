@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-fa3f1b3202ffb5bea284c8c0e120dc03c24fed79
 published_on: '2026-12-21'
+photo: /img/ai/20261221_stage_cheongju-philharmonic-2027-new-year-concert.webp
 ---
 청주시립교향악단이 새해 첫 정기연주회를 연다. 다음 달 14일(목) 오후 7시 30분 청주예술의전당 대공연장에서 제207회 정기연주회 '2027 신년음악회-찬란한 비상'이 열린다.
 

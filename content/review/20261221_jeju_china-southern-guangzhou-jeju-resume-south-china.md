@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-e4878dec814165fd4d2143197c27cc02a55337f5
 published_on: '2026-12-21'
+photo: /img/ai/20261221_jeju_china-southern-guangzhou-jeju-resume-south-china.webp
 ---
 제주와 중국 광저우를 잇는 직항 하늘길이 약 10년 만에 다시 열렸다. 중국남방항공이 제주-광저우 노선에 복항하면서 제주 관광시장이 중국 화남지역으로 넓어질 전망이다.
 

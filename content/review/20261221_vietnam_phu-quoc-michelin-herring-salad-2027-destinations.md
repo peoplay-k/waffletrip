@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-aa21a8ee26f9318746f35044e1dd92785f9150c5
 published_on: '2026-12-21'
+photo: /img/ai/20261221_vietnam_phu-quoc-michelin-herring-salad-2027-destinations.webp
 ---
 베트남 푸꾸옥의 향토 음식이 미슐랭 가이드의 눈에 들었다. 미슐랭 가이드는 푸꾸옥을 찾으면 꼭 먹어봐야 할 음식으로 '청어 샐러드'를 꼽았다.
 
