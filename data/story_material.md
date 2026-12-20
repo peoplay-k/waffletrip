@@ -14,6 +14,13 @@
   - Hawaii News Now: Trade winds are strengthening, with especially windy conditions in some exposed areas through early Tuesday. Showers will become more widespread over the next c
     https://www.hawaiinewsnow.com/2026/12/20/first-alert-forecast-stronger-winds-enhanced-showers-huge-surf-horizon/
 
+### Woman in critical condition after apparent hit-and-run in Ewa Beach area
+- 매체 2곳 · Hawaii News Now · KHON2  ← 여러 곳이 썼다
+  - Hawaii News Now: A woman is in critical condition after a hit-and-run collision Friday night in the Ewa Beach area.
+    https://www.hawaiinewsnow.com/2026/12/19/woman-critical-condition-after-hit-and-run-ewa-beach-area/
+  - KHON2: A 27-year-old pedestrian was critically injured during a late night collision in the Ewa Beach area on Friday.
+    https://www.khon2.com/traffic/ewa-beach-hit-and-run-pedestrian/
+
 ## 베트남
 
 ### 철도청은 설 연휴 기간 동안 하노이와 하이퐁 간 열차 운행 횟수를 6회 늘릴 예정이다.
@@ -132,6 +139,13 @@
 
 ## 국내
 
+### 남해 다랭이바닷길, 대한민국 관광도로 2호로 선정
+- 매체 2곳 · 경남도민일보 · 이트레블뉴스_E-TRAVELNEWS  ← 여러 곳이 썼다
+  - 경남도민일보: 
+    https://www.idomin.com/news/articleView.html?idxno=2022619
+  - 이트레블뉴스_E-TRAVELNEWS: [이트레블뉴스=이형찬 기자] 남해군의 ‘남해 다랭이바닷길’이 국토교통부가 주관하는 2026 대한민국 관광도로 지정 공모에서 최종 선정됐다. 남해군은 지난 16일 이 같은 선정 결과를 공식 발표했다.
+    https://m.momonews.com/a.html?uid=82415&section=section3&section2=%EB%B6%80%EC%82%B0%20/%20%EA%B2%BD%EB%82%A8
+
 ### 태안군, ‘바다 환전소’ 한국관광의 샛별 최우수상 수상
 - 매체 2곳 · 아시아뉴스통신 · 충남일보  ← 여러 곳이 썼다
   - 충남일보: 
@@ -160,11 +174,6 @@
   - 시사매거진: 부산 공식 관광포털 '비짓부산(VISIT BUSAN)'이 올해 11월까지 누적 방문자 564만명을 기록하며 국내 웹사이트 평가에서 2년 연속 대상을 받았다.
     https://www.sisamagazine.co.kr/article/1000000001773
 
-### 속초관광수산시장, 티맵 비수도권 인기 목적지 전국 1위
-- 매체 1곳 · 강원일보
-  - 강원일보: 속초관광수산시장이 올해 ‘티맵’ 비수도권 목적지 검색 순위 전국 1위에 올랐다. 강원지역 4개 시·군 관광명소 8곳이 상위 50위권에 이름을 올리며 관광 경쟁력을 입증했다.
-    https://www.kwnews.co.kr/article/20261220501158
-
 ## 여행업계
 
 ### [시사천국] '통합 대한항공' 출범…편익 기대와 독과점 우려 사이
@@ -183,6 +192,13 @@
   - 트래블데일리: 눈 대신 따사로운 햇살이 내리쬐고, 두꺼운 외투 대신 가벼운 여름옷을 입고 크리스마스를 맞이한다면 어떨까? 한국이 추운 겨울을 보내는 12월, 남반구에 위치한 호주는 한여름의 크리스마스 시즌을 맞이한다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73083
 
+### '아시아나항공, 기억속으로'
+- 매체 2곳 · 노컷뉴스 · 뉴시스  ← 여러 곳이 썼다
+  - 노컷뉴스: 아시아나항공이 38년간의 비행에 마침표를 찍은 16일 김포공항 국제선 청사에서 비행을 마친 기장과 승무원들이 입국장을 나서고 있다.
+    https://m.nocutnews.co.kr/news/6623070?page=1
+  - 뉴시스: [서울=뉴시스] 류인선 기자 = 통합 대한항공 출범으로 국내 항공 산업이 38년 만에 단일 대형항공사(FSC) 체제로 재편됐다. 저비용항공사(LCC)들은 내년 3월 통합 진에어 출범을 앞두고 새 활로를 찾고 있다.
+    https://www.newsis.com/view/NISX20261220_0003916525
+
 ### 양양공항 국제선 3년 7개월 만에 재개…파라타항공, 상하이 주 2회 운항
 - 매체 2곳 · 경향신문 · 뉴시스  ← 여러 곳이 썼다
   - 뉴시스: 
@@ -197,12 +213,26 @@
   - 연합뉴스: '제주항공 여객기 참사 유가족협의회'는 오는 29일 참사 2주기에 맞춰 열릴 정부 주관 추모행사에 불참을 표명했습니다. 유가족협의회는 오늘(20일.
     https://www.yna.co.kr/amp/view/MYH20261220012000038
 
+### 2027년에 개최될 136개의 문화, 스포츠 및 관광 행사를 발표합니다.
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 12월 20일 오후, 문화체육관광부는 관광 진흥 회의를 개최하고 2027년 탄화성 관광 활성화 계획을 발표했습니다. 이번 회의는 탄화성의 관광 잠재력과 상품을 소개하고, 관광 시장과의 연계를 확대하며, 연중 관광 개발을 위한 동력을 창출하는 것을 목표로 합니다.
+    https://www.vietnam.vn/ko/cong-bo-136-su-kien-van-hoa-the-thao-va-du-lich-nam-2027
+  - vietnam.vn: 오늘 오후, 12월 20일, 탄화성 문화체육관광국은 "탄화 관광 - 사계절의 아름다움"이라는 주제로 관광 진흥 및 2027년 문화, 스포츠, 관광 행사 발표회를 개최했습니다. 이번 행사는 연중 다양한 시기에 관광객들이 경험할 수 있는 다채로운 관광 상품을 개발하여 관광 활동을 다각화하고
+    https://www.vietnam.vn/ko/thanh-hoa-du-kien-to-chuc-136-hoat-dong-su-kien-van-hoa-the-thao-va-du-lich-nam-2027
+
 ### [대한항공] AI 분석 리포트
 - 매체 2곳 · MAI 에이전트 · 뉴스핌  ← 여러 곳이 썼다
   - MAI 에이전트: 종목 AI 리포트
     https://mai.mk.co.kr/stock/analysis/stock/003490
   - 뉴스핌: 
     https://news.google.com/rss/articles/CBMiXEFVX3lxTE51RnRYMEh4b2ZXRnlCWmdsYjNuMnBneDAzYlg3RkR3SE1mZXBaQUEzRlhxLS1TNEJ6cG9YTnE2dUZJSUlXOW1pVXJPVUUtVU5Hd3RwYW10b0t1Q3dD?oc=5
+
+### "美항공청, 일부 항공관제 AI로 대체 추진…관제사 비상시 개입"
+- 매체 2곳 · 연합뉴스 · 조선일보  ← 여러 곳이 썼다
+  - 연합뉴스: (뉴욕=연합뉴스) 임수정 특파원 = 미국 연방항공청(FAA)이 항공관제사 업무 일부를 인공지능(AI)으로 대체하는 방안을 내부적으로 검토 중인 ...
+    https://www.yna.co.kr/view/AKR20261220001800072
+  - 조선일보: 미국 연방항공청이 AI를 활용해 항공기 운항 지시를 자동화하는 항공교통 관리 체계 개편을 추진함. 기상과 경로 데이터를 분석하는 스마트 시스템 도입으로 효율성을 높이고 있으나, 시스템의 오류와 안전성 검증 미흡에 대한 현장 전문가들의 비판이 제기되는 상황임.
+    https://www.chosun.com/economy/tech_it/2026/12/21/UQRBH2CNUFFDPFUNIHZ5R55SPE/
 
 ### 롯데멤버스, 여기어때와 제휴…여행 상품 엘포인트 적립·사용
 - 매체 2곳 · 불교방송 · 세계일보  ← 여러 곳이 썼다
@@ -211,37 +241,43 @@
   - 세계일보: 
     https://m.segye.com/ampView/20261218506348
 
-### [인천공항 탑승률 통계] 홍콩, 여객 24% 늘며 탑승률 89%로 상승
+### 환율 1,500원 뚫고 기름값 고공행진…고비용에 출렁인 여행산업
 - 매체 1곳 · 여행신문
-  - 여행신문: 일본·중국을 제외한 인천발 아시아 노선 중 여객이 가장 많은 인천-홍콩 노선의 탑승률이 한 달 만에 크게 올랐다. 한국교통연구원의 10월 항공통계 자료에 따르면,
-    https://www.traveltimes.co.kr/news/articleView.html?idxno=500959
+  - 여행신문: 5월이 되자 여행업계는 숫자와 체감이 정반대로 움직이는 기묘한 상황을 맞았다. 1분기 성적표는 화려했지만 현장은 비상경영 중이었다.
+    https://www.traveltimes.co.kr/news/articleView.html?idxno=500926
 
-### 두바이···남은 건 '대한항공' 복항
-- 매체 1곳 · 트래블데일리
-  - 트래블데일리: 두바이관광청이 우리 정부의 여행경보와 항공 접근성 등으로 인한 관광 수요 감소에도 불구하고 한국 시장에 대한 장기적인 투자와 협력을 이어간다. 기존 럭셔리 중심의 관광 이미지에서 벗어나 웰니스, 로컬 문화, 미식 등으로 관광 콘텐츠를 다각화하고 재방문 수요 창출에 집중한다는 방침이다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=73091
-
-### ‘제8회 서울관광인의 날’ 성료
-- 매체 1곳 · 트래블데일리
-  - 트래블데일리: 서울특별시관광협회는 지난 12월 16일 세빛섬 플로팅 아일랜드에서 ‘제8회 서울관광인의 날’을 개최하고, 서울 관광산업의 발전 방향을 모색하는 한편 관광업계 종사자들과 함께 한 해의 성과를 나누고 화합을 다지는 시간을 가졌다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=73090
-
-### [칼럼] AI 시대, 여행사는 무엇으로 경쟁할 것인가?
-- 매체 1곳 · 트래블데일리
-  - 트래블데일리: 인공지능(AI)이 일상생활 깊숙이 들어오면서 여행산업에도 근본적인 변화가 시작되고 있다. 과거 해외여행을 준비하려면 주변 지인이나 여행사를 통해 여행지 정보를 얻거나 SNS를 검색하는 것이 일반적이었다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=73089
-
-## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 27건)
+## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 30건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
 
+- [2026-12-21·여행업계] 환율 1,500원 뚫고 기름값 고공행진…고비용에 출렁인 여행산업
+  5월이 되자 여행업계는 숫자와 체감이 정반대로 움직이는 기묘한 상황을 맞았다. 1분기 성적표는 화려했지만 현장은 비상경영 중이었다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500926
 - [2026-12-21·일본] “OTA·개별 예약 늘어도 여행사는 중요”…일본 호텔그룹의 B2B 전략
   호텔 직접 예약과 OTA 시장이 확대되는 가운데 일본의 대형 호텔 운영사 HMJ(Hotel Management Japan)는 오히려 한국 여행사와의 협력에 힘을
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500916
+- [2026-12-21·여행업계] 지방공항 외래객 느는데 지역 잇는 교통·제도는 ‘미흡’
+  지방공항으로 입국하는 외래객이 빠르게 늘고 있지만 지원과 제도는 따라오지 못하고 있다. 12월 14일 국회에서 열린 ‘지방공항 연계 지역관광 활성화 협력 토론회’에서 나온 현황과 노선, 이동 과제를 짚었다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500948
+- [2026-12-21·여행업계] AI 비서님, 우리 상품 좀 [기자수첩]
+  이제 곧 2026년의 막도 내린다. 올 한 해 직장인들의 업무 뇌 지도를 그려본다면 공통적으로 꽤 넓은 영역을 차지하는 것은 AI가 아닐까 싶다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500929
+- [2026-12-21·여행업계] 종전 합의에도 더딘 회복… 버티며 체질 바꾼 넉 달
+  1분기 흑자 소식에도 여행업계는 비상경영 속에 5월을 맞았다. 환율은 1,500원을 넘었고, 6월 종전 합의 뒤에도 회복은 시차를 두고 찾아왔다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500928
+- [2026-12-21·여행업계] “요즘 AI 비서가 여행상품을 문의합니다”…AI에 문 열고 선 긋는 여행업계
+  “앞으로는 여행사나 기업이 아니라 AI 비서를 상대로 영업해야 할 수도 있지 않을까요? ”최근 만난 한 외항사 관계자의 말이다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500927
 - [2026-12-21·여행업계] [인천공항 탑승률 통계] 홍콩, 여객 24% 늘며 탑승률 89%로 상승
   일본·중국을 제외한 인천발 아시아 노선 중 여객이 가장 많은 인천-홍콩 노선의 탑승률이 한 달 만에 크게 올랐다. 한국교통연구원의 10월 항공통계 자료에 따르면,
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500959
+- [2026-12-21·여행업계] 김해공항, 21일부터 공식 주차대행 서비스
+  고질적인 주차난을 겪고 있는 김해국제공항에 공식 주차대행 서비스가 도입된다. 공항 외부에 1000면 이상의 주차공간을 추가로 확보해 해외여행객들의 주차 불편이 다소 해소될 전망이다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500967
+- [2026-12-21·여행업계] 2027년 법인 결산과 대책(2)
+  법인결산 중 흔히 하는 실수 중 하나는 연구개발비에서 특수관계자에게 지출한 인건비 등을 제외하지 않는 것이다. 기업이 지출한 연구개발비는 다양한 세금 혜택을 받는다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500944
 - ✅ [2026-12-18·여행업계] 두바이, 웰니스·미식으로 한국인 재방문 유도
   두바이관광청이 내년 한국인 재방문객 유치에 주력한다. 웰니스와 미식을 앞세워 한국인 여행객의 두바이 체류 기간도 늘릴 계획이다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500958
@@ -364,27 +400,6 @@
 - [2026-12-10·여행업계] 할리우드 콘텐츠로 관광객 유치…LA 촬영지 여행 마케팅 강화
   로스앤젤레스관광청이 할리우드 영화·드라마 콘텐츠를 활용해 한국인 여행객 유치에 나선다. 이를 위해 글로벌 여행 플랫폼 익스피디아와 함께 촬영지 여행을 테마로 한 ‘고 베케이션 온 로케이션(Go Vacation on Location)’ 캠페인을 선보였다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500891
-- [2026-12-10·여행업계] 축구 직관부터 F1까지…해외 스포츠 티켓으로 승부를 건 스타트업
-  유럽 축구 직관부터 F1 그랑프리, 해외 아티스트의 콘서트까지 스포츠와 공연 관람이 여행의 주요 동기로 자리 잡고 있다. 경기나 공연 일정에 맞춰 여행 목적지와 시기를 결정하는 만큼 티켓 확보가 여행 준비의 출발점이 되는 셈이다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500894
-- [2026-12-10·여행업계] 전 세계 관광객 수 1.3% 증가할 때 한국은 22% 증가
-  올해 세계 관광시장이 지정학적 불확실성과 여행비용 상승에도 성장세를 이어갔다. 다만 중동 분쟁 여파로 성장폭은 제한적이었으며, 지역별로도 뚜렷한 온도차를 보였다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500888
-- ✅ [2026-12-09·여행업계] 방한객 3,000만 명 달성 시점 앞당긴다…‘방향’ 넘어 ‘실행’ 구체화
-  정부가 12월 7일 인천국제공항에서 열린 ‘제12차 국가관광전략회의’에서 방한객 3,000만 명 달성 시점을 2028년으로 2년 앞당겼다. 2월 제11차 회의에서 지역관광 중심의 정책 방향을 제시했다면, 이번에는 지방 숙박률과 지방 입국객 수 등 수치 목표와 함께 구체적인 실행 계획을 내놨다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500883
-- [2026-12-09·여행업계] 여행은 짧아지고 취향은 깊어진다…2027년 무엇이 팔릴까
-  여행은 짧아지고 취향은 깊어진다. 한 번의 긴 휴가보다 짧은 여행을 여러 차례 즐기고, 미식·스포츠·팬덤 등 특정 목적에 집중하는 수요가 커질 전망이다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500879
-- ✅ [2026-12-09·여행업계] AI로 제안서 쓰고 업무 자동화까지…여행업 교육도 AI 열풍
-  여행업 종사자 2,301명이 올해 직무역량 강화 교육을 수료했다. 교육 과정에서는 인공지능(AI)을 활용한 업무 자동화와 데이터 분석, 여행 콘텐츠 제작 등 현장에서 바로 쓸 수 있는 실무 역량에 무게가 실렸다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500884
-- [2026-12-09·여행업계] 북미 교육여행·해외연수 경쟁력 강화한 이 랜드사
-  미국·캐나다 전문 랜드사 레나투어(Lenna Tour)가 2027년 북미 교육여행 및 해외연수 시장 공략에 나선다. 한국과 미국에 전문 인력을 보강하고 국내 여행사의 입찰 준비 단계부터 현지 교육기관 및 기업 섭외, 행사 운영까지 지원 체계를 강화했다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500882
-- ✅ [2026-12-09·여행업계] 말레이시아 방문의 해 2027년까지 연장…한국 시장 공략 지속
-  말레이시아관광청이 ‘말레이시아 방문의 해(Visit Malaysia)’ 캠페인을 2027년 12월까지 연장하고 한국 시장 공략에 힘을 싣는다. 말레이시아관광청 서울사무소는 12월 3일 미디어 디너를 개최하고 내년도 관광 홍보 및 협력 방향을 공유했다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500877
 
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
@@ -427,6 +442,11 @@
   - ABC뉴스: ABC뉴스=성원백 기자 / 20일 오후 한국소리문화의 전당 명인홀 공연장. 무대 중앙에 놓인 그랜드 피아노와 객석의 시선이 한곳으로 모이며 공연 전부터 잔잔한 긴장감과 설렘이 감돌았다.
     https://www.abcn.kr/news/articleView.html?idxno=95827
 
+### [stage] 박보검, 알고 보니 뮤지컬학과 출신..안은진·이상이 '전설의 10학번' 깜짝 재회 ('보검매직컬2')
+- 매체 1곳 · 조선일보
+  - 조선일보: tvN 예능 보검매직컬 시즌2에 출연한 박보검이 자신의 뮤지컬학과 진학 경험을 토대로 진로를 고민하는 팬에게 조언을 건넸다. 또한 방송에는 한국예술종합학교 10학번 동기인 배우 안은진이 깜짝 등장해 이상이와 16년째 이어온 우정을 과시하며 시청자들의 눈길을 끌었다.
+    https://www.chosun.com/entertainments/broadcast/2026/12/21/HFRTIYRSG4ZWIOJTGUYTSNZUGI/
+
 ### [stage] 국립창원대 G-램프사업단, 3차년도 연구성과 전시·학술교류회 개최
 - 매체 1곳 · 문화뉴스
   - 문화뉴스: 기초과학과 첨단 나노소재 분야 연구자들의 성과를 공유하고 학문후속세대의 연구역량 강화와 공동연구 활성화 방안을 모색하는 자리가 마련됐다. 국립창원대학교 G-램프(LAMP)사업단은 지난 18일 최충경 도서관과 대학본부 인송홀에서 경남생명항노화 핵심연구지원센터와 공동으로 ‘3차년도 연구성과
@@ -437,25 +457,27 @@
   - 게임포커스: '소녀전선2: 망명'의 서비스 2주년을 기념하는 오케스트라 공연 '설하 인형 야상곡'이 20일 서울 경희대학교 평화의전당에서 열렸다. ...
     http://www.gamefocus.co.kr/detail.php?number=181437
 
-### [stage] 이천시립월전미술관, 24일 기획전 ‘민화, 가장 동시대적인’ 개막
-- 매체 1곳 · 경기일보
-  - 경기일보: 이천시립월전미술관(관장 장학구)이 2026년 마지막 전시로 기획전 ‘민화, 가장 동시대적인’을 오는 24일부터 연다. 이번 전시에는 곽수연, 김민수, 문선영, 서하나, 소소영, 손동현, 오진실, 정학진, 지민선, 최재이 등 현대 작가 10명이 참여한다.
-    https://www.kyeonggi.com/article/20261220580300
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 27개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 29개 확인, 사진 줄 1개)
 
 ### 🔥 화제(매체 25곳) [movie] ‘어벤져스’, 혹평에도 올해 최단 200만 돌파… ‘듄3’도 특별관 불티
 - 매체 1곳 · 이데일리
   - 이데일리: 할리우드 블록버스터 ‘어벤져스: 둠스데이’와 ‘듄: 파트3’가 연말 극장가에 흥행 열기를 지피고 있다. ‘어벤져스: 둠스데이’는 쏟아지는 혹평에도 개봉 나흘 만에 200만 관객을 돌파하며 흥행에 속도를 내고 있고, ‘듄: 파트3’도 40만 관객을 넘어섰다.
     https://www.edaily.co.kr/News/Read?newsId=01193926645680488&mediaCodeNo=257
 
-### 🔥 화제(매체 22곳) [movie] ‘어벤져스: 둠스데이’ 4일 만에 200만 돌파…올해 흥행 12위 [12월 19일 영화 박스오피스]
+### 🔥 화제(매체 24곳) [movie] ‘어벤져스: 둠스데이’ 4일 만에 200만 돌파…올해 흥행 12위 [12월 19일 영화 박스오피스]
 - 매체 2곳 · ER 이코노믹리뷰 · 톱스타뉴스  ← 여러 곳이 썼다
   - ER 이코노믹리뷰: ‘어벤져스: 둠스데이’가 개봉 4일 만에 200만 관객을 돌파하며 올해 흥행 12위에 올랐다. ‘듄: 파트 3’는 누적 관객 40만명을 넘어섰다.
     https://www.econovill.com/news/articleView.html?idxno=761565
   - 톱스타뉴스: 
     https://news.google.com/rss/articles/CBMickFVX3lxTE9odU5oQW9keXdoTjJCZ2JSOUFON3otRUs5SmpESGtOTTZxVW1GWDhWWkp3NlRmZXVfQ0dfN3FTbDJOeWs2VDNSMjVBSGtiWlkzZUV2UFI3YlRBbGktUEFGMVlpM0xGUlhTUkhsMnhXaUdkZw?oc=5
+  - 톱스타뉴스: 영화 '어벤져스: 둠스데이'가 개봉 5일 만에 누적 관객 수 277만 명을 돌파하며 올해 영화 흥행 11위에 올랐다. 같은 날 개봉한 '듄: 파트 3'는 누적 관객 수 54만 명을 넘어섰다.
+    https://www.topstarnews.net/news/articleView.html?idxno=16305498
+
+### 🔥 화제(매체 17곳) [movie] '어벤져스: 둠스데이'·'듄: 파트 3' 주말 관객 94%…극장 매출 전주 4.2배 [12월 18~20일 주말 영화 박스오피스]
+- 매체 1곳 · ER 이코노믹리뷰
+  - ER 이코노믹리뷰: ‘어벤져스: 둠스데이’가 개봉 첫 주말 172만 관객을 동원했다. ‘듄: 파트 3’는 36만 관객을 모았다.
+    https://www.econovill.com/news/articleView.html?idxno=761607
 
 ### 🔥 화제(매체 6곳) [movie] "달라이 라마 옷에서 영감"…말 한마디에 '듄3' 中시사회 줄취소
 - 매체 2곳 · 뉴스피릿 · 한국일보  ← 여러 곳이 썼다
@@ -498,20 +520,13 @@
   - bnt뉴스: 
     https://www.bntnews.co.kr/article/view/bnt202612180024
 
-### [startrip] 11년 만에 뭉친 클릭비…연말 콘서트 개최
-- 매체 2곳 · 연합뉴스 · 연합뉴스TV  ← 여러 곳이 썼다
-  - 연합뉴스TV: 11년 만에 완전체로 재결합한 1세대 아이돌 밴드 클릭비가 연말 콘서트를 열고 팬들과 만납니다. 클릭비는 오는 30일과 31일 서울 연세대학교 대강당에서 연말 콘서트 ’송(SONG)∼년회’를 엽니다.
-    https://www.yonhapnewstv.co.kr/news/AKR202612201047242xh
-  - 연합뉴스: (서울=연합뉴스) 류효림 기자 = 그룹 클릭비가 16일 서울 광진구 자양동의 한 카페에서 연합뉴스와 인터뷰에 앞서 포즈를 취하고 있다. 2026...
-    https://www.yna.co.kr/amp/view/PYH20261218142400013
-
-### [movie] '지우러 가는 길' 유재인 감독 "어른과 아이의 사랑은 달라야죠"
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: (서울=연합뉴스) 박원희 기자 = 영화 '지우러 가는 길'의 고등학생 윤지(심수빈 분)는 사랑에 충실하다. 그는 귀여운 동생에게 애정을 쏟고, ...
-    https://www.yna.co.kr/view/AKR20261219060900005
+### [music] 베스티 데뷔 13년 만에 첫 음악방송 1위…‘연애의 조건’ 역주행
+- 매체 1곳 · 전남일보|진일보
+  - 전남일보|진일보: 걸그룹 베스티가 역주행 인기를 얻고 있는 ‘연애의 조건’으로 데뷔 13년 만에 TV 음악 프로그램 첫 1위를 차지했다. KBS는 18일 ‘뮤직뱅크’ 홈페이지를 통해
+    https://www.jnilbo.com/news/articleView.html?idxno=90000095382
 
 ---
-거리 106건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 107건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -521,64 +536,64 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 814,062회 · 5일 전
+- 채널 JYP Entertainment · 조회수 821,292회 · 5일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
 
-## [놀면 뭐하니?] 미나미만의 음색으로 물든 먹먹한 무대, ＜날 위한 이별＞🎤, MBC 261219 방송
-- 채널 MBCentertainment · 조회수 744,712회 · 1일 전
-- `@youtube fHrDDVz7dJE` · https://www.youtube.com/watch?v=fHrDDVz7dJE
-
-## [놀면 뭐하니?] 거미가 부르는 ＜인디안 인형처럼＞🪩 하하X허경환이 함께하는 파워풀 퍼포먼스, MBC 261219 방송
-- 채널 MBCentertainment · 조회수 700,059회 · 1일 전
-- `@youtube wIIdqHwH9lI` · https://www.youtube.com/watch?v=wIIdqHwH9lI
-
-## [놀면 뭐하니?] 객석을 뜨겁게 달군 화려한 퍼포먼스!✨ 도훈X유노윤호의 ＜나를 돌아봐＞, MBC 261219 방송
-- 채널 MBCentertainment · 조회수 531,908회 · 1일 전
-- `@youtube r35Oyjr_FWg` · https://www.youtube.com/watch?v=r35Oyjr_FWg
-
 ## [41화 선공개] 네가 왜 거기서 나와 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 516,948회 · 1일 전
+- 채널 KBS Drama · 조회수 577,578회 · 1일 전
 - `@youtube pdBLecBOyPE` · https://www.youtube.com/watch?v=pdBLecBOyPE
 
-## [놀면 뭐하니?] 로이킴의 ＜넌 할 수 있어＞🥹 객석에 감동과 울림을 전하는 목소리, MBC 261219 방송
-- 채널 MBCentertainment · 조회수 469,050회 · 1일 전
-- `@youtube lEzsClU6o7U` · https://www.youtube.com/watch?v=lEzsClU6o7U
+## [40화 선공개] 결이가 협박을 당했다고요? [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 471,401회 · 1일 전
+- `@youtube 22d57T963Lo` · https://www.youtube.com/watch?v=22d57T963Lo
 
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 431,988회 · 7일 전
+- 채널 KBS Drama · 조회수 434,891회 · 7일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
 
-## [놀면 뭐하니?] 워워우 워우워~ 곽범X효연의 파워풀한 무대, ＜너는 왜＞🕺 , MBC 261219 방송
-- 채널 MBCentertainment · 조회수 383,220회 · 1일 전
-- `@youtube D_CkHuFJMJ8` · https://www.youtube.com/watch?v=D_CkHuFJMJ8
-
-## [놀면 뭐하니?] 많은 관객들을 울린 이선민의 감동적인 무대, ＜이등병의 편지＞🎵, MBC 261219 방송
-- 채널 MBCentertainment · 조회수 337,054회 · 1일 전
-- `@youtube E5xBR9YeEYA` · https://www.youtube.com/watch?v=E5xBR9YeEYA
-
 ## [12월 22일 예고] ‘GOOD 파트너’ 장나라×김혜윤, 크리스마스 앞두고 틈 친구들에게 닥친 위기🔥
-- 채널 SBS Entertainment · 조회수 289,907회 · 5일 전
+- 채널 SBS Entertainment · 조회수 294,041회 · 5일 전
 - `@youtube bRUKWJVzlUs` · https://www.youtube.com/watch?v=bRUKWJVzlUs
 
 ## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 259,991회 · 3일 전
+- 채널 KBS Drama · 조회수 269,654회 · 3일 전
 - `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
 
 ## [1차 티저] ‘구마사제’ 이준혁, 입시 지옥 파고든 악령에게서 아이들 구하기 위한 영혼 건 사투💥ㅣ‘각성’ 1/15[금] 오후 9시 50분 SBS 첫 방송
-- 채널 SBS 스브스 Drama · 조회수 232,997회 · 2일 전
+- 채널 SBS 스브스 Drama · 조회수 246,979회 · 2일 전
 - `@youtube tfzCibhB5Zo` · https://www.youtube.com/watch?v=tfzCibhB5Zo
 
 ## ［41회 예고］나만 빠져주면 되는 건가 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 168,636회 · 1일 전
+- 채널 KBS Drama · 조회수 183,690회 · 1일 전
 - `@youtube z5Vzr6ECwsA` · https://www.youtube.com/watch?v=z5Vzr6ECwsA
 
 ## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
-- 채널 JTBC Drama · 조회수 150,314회 · 7일 전
+- 채널 JTBC Drama · 조회수 151,831회 · 7일 전
 - `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
 
-## [11화 예고] 당의 창과 신라의 방패가 만난다면... [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 144,049회 · 7일 전
-- `@youtube bKR2ApI4GnU` · https://www.youtube.com/watch?v=bKR2ApI4GnU
+## [79화 예고] 내 인생에 진짜는 아무것도 없어  [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 134,442회 · 6일 전
+- `@youtube 1RyUX46D1r4` · https://www.youtube.com/watch?v=1RyUX46D1r4
+
+## [80화 예고] 사람 정리는 이렇게 하는 거야 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 125,723회 · 5일 전
+- `@youtube kzitzS161hM` · https://www.youtube.com/watch?v=kzitzS161hM
+
+## [81화 예고] 내가 고작 할 수 있는 게 이런 거 밖에는 없어 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 115,149회 · 4일 전
+- `@youtube 48DPfVUOpJE` · https://www.youtube.com/watch?v=48DPfVUOpJE
+
+## [가족관계증명서 105회 예고] ＂엄청난 선물을 들고 올 거니까＂, MBC 261221 방송
+- 채널 MBCdrama · 조회수 113,961회 · 2일 전
+- `@youtube 4bBAVr7zIXc` · https://www.youtube.com/watch?v=4bBAVr7zIXc
+
+## [12화 예고] 신라가 너희를 이길 수도 있는 것 아니겠는가 [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 94,399회 · 1일 전
+- `@youtube o-tXR-FlfIU` · https://www.youtube.com/watch?v=o-tXR-FlfIU
+
+## ［42회 예고］너희들이 하면 로맨스고 내가 하면 불륜이냐 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 89,039회 · 0일 전
+- `@youtube psLn51cKvTI` · https://www.youtube.com/watch?v=psLn51cKvTI
 
 
 

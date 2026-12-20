@@ -4,16 +4,17 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "양양공항 국제선 정기편 3년 7개월 만에 재개, 파라타항공 상하이 주 2회"
+title: 양양공항 국제선 정기편 3년 7개월 만에 재개, 파라타항공 상하이 주 2회
 source_name: ''
 source_url: ''
-summary: "강원 양양공항에 국제선 정기편이 21일 다시 뜬다. 3년 7개월 만의 재개다. 파라타항공이 상하이 노선을 주 2회 운항한다."
+summary: 강원 양양공항에 국제선 정기편이 21일 다시 뜬다. 3년 7개월 만의 재개다. 파라타항공이 상하이 노선을 주 2회 운항한다.
 sources:
-  - https://www.khan.co.kr/article/202612202110005
-  - https://news.google.com/rss/articles/CBMiYEFVX3lxTE14MFd0Y0dKX09aaElKQy1sTXg3YzA3clZnQ1E5YXVYNjlRbDhiYTd2YTlqXzRMYXZ6WXNpd0lRRHkyOTM1cWthb2lnUXJGV3hJVnpUMktNWlZ1LVNvYXRmS9IBeEFVX3lxTE44TmNWam1lRFo3ZFRtQ2llY1J2cm9RSENJdnVHemxlQVZNd25XZXJvakYzRDNGdm43RTNzUjkwallBZmNGN3djd2xfWV9CYTBGRlY3WTdxNTNnWk00VVhiNzBHclVmOHhhU082R3E3eW1ncUR6NUJvUg?oc=5
-status: approved
+- https://www.khan.co.kr/article/202612202110005
+- https://news.google.com/rss/articles/CBMiYEFVX3lxTE14MFd0Y0dKX09aaElKQy1sTXg3YzA3clZnQ1E5YXVYNjlRbDhiYTd2YTlqXzRMYXZ6WXNpd0lRRHkyOTM1cWthb2lnUXJGV3hJVnpUMktNWlZ1LVNvYXRmS9IBeEFVX3lxTE44TmNWam1lRFo3ZFRtQ2llY1J2cm9RSENJdnVHemxlQVZNd25XZXJvakYzRDNGdm43RTNzUjkwallBZmNGN3djd2xfWV9CYTBGRlY3WTdxNTNnWk00VVhiNzBHclVmOHhhU082R3E3eW1ncUR6NUJvUg?oc=5
+status: published
+published_id: c-787c0c03c07b36149d1a44f9781e8341868279d6
+published_on: '2026-12-21'
 ---
-
 강원 양양공항에 국제선 정기편이 3년 7개월 만에 다시 뜬다. 파라타항공이 양양과 중국 상하이를 잇는 노선을 주 2회 운항한다.
 
 국토교통부는 20일 양양공항에 국제선 정기편이 21일 다시 개설된다고 밝혔다. 지금까지 양양공항에서는 양양과 제주를 오가는 국내선 정기편만 운항해 왔다.
