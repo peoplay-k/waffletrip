@@ -6,6 +6,7 @@
     "00041a0345d18fdca526b299c3ba02161fff0681",
     "000631efff594aae4a00d61eb41303bed6788304",
     "000911dd9c99af0373c58e4a31af407ebf64f4a7",
+    "000956dcf35b649a5914dd6c09a48db4669faa00",
     "000ab5a8d5006cef30118506563d9da0ecf89210",
     "000acfa60695bfc40dc28bc7a8a12b09c9c4742d",
     "000e1f14effbea676846090c354be4b43562b0c4",
@@ -110,6 +111,7 @@
     "00a848f65b097c4d84690bdc6d774f8a2bbd9358",
     "00a94e03d1331b69699f19908dba80b8a5b30d82",
     "00aa54fd7450ab1cdae1961e695484b5ab3b7482",
+    "00aad8c35d1445b646a0d32df8a730e1839add3f",
     "00ab6c5f27098cceefecc866fb69753f3264f38c",
     "00adb68c84faf2e09d7132475c331383f18d92c1",
     "00ae477b8f3cfa69dfdf246e1b634dd30ca56cc7",
@@ -380,6 +382,7 @@
     "01fcc40508a76cc67e1b42bd74c6a2ece54ab1f0",
     "01fd952f008e5a44f53928eba78f223997815550",
     "0201348c92796e6401a16a326525f6d32f9f95d8",
+    "02022d85b6d369af672dcdb10d417c7e8b82940f",
     "0204d7b6ac8ca4e48184d7d74a3319070ba46089",
     "02065263cdd9a173474e8511e0cb8e0b7b5c36ec",
     "02068b515373c64052e530238c7de4b8317d4612",
@@ -1327,6 +1330,7 @@
     "07408cf7933e7bede79486a93709d345f3651845",
     "07418fd51dfa89615c60da29d1ff08e4c454e8a2",
     "07437af54d3de5c549791e9f8c9cd1b4478cf9b5",
+    "07440d650b6e878bf63ddfb19381b7429cf8daf2",
     "0744d54de00a97312c9c4bd83ff0b57c7d00895e",
     "074d6220b2c20fe9b3f5e452d6992c7b528d5f43",
     "074ed0621774d7b85787f9165b5983c8b6a89913",
@@ -1479,6 +1483,7 @@
     "080abcf51f6fb417285aa99a53a1d7edbcc05766",
     "080b46ecf88be3b084c9570a5acebd6ac536c7bb",
     "080c04fd585a2b169ac21e97852a19fe141a9578",
+    "080f128380671d1aa15cd6cdf5e515986e103930",
     "08100548086ddce5160771ce43fb58500396fd26",
     "081154f42f3e19cbb8df8c0b273e690ef41b1c15",
     "08122ee4167286a9dd23816c9f030cc858f8deee",
@@ -1989,6 +1994,7 @@
     "0a8c538d339dec07a332a0fd74966c4007070247",
     "0a8df9463496ba923a48809614cae812f7a630e0",
     "0a8ee2d14c7a698b6603e3b0e60598e3b37d5b5c",
+    "0a8f674d5b582e0152519cd6135126a98e087348",
     "0a9370c89b729728fcbbf07f3f30d27b3c7c95a1",
     "0a93d0884e9ee1454cb77150b6cf0a3807758c30",
     "0a9475b549dd865be0367518937760caa7d9dc24",
@@ -2503,6 +2509,7 @@
     "0d56dead1507566dfe3bbdb8e1a3c9d838e4bc56",
     "0d587e947788d6d06b98ef64b32388a899b06800",
     "0d58aa4a534b816509145c6c97c0bda7e2fd9503",
+    "0d595a4f377b86617613a73b26a95c3a1bf4d331",
     "0d5a2db5487daa78b113b7f8e470620c4ed27768",
     "0d5a512e2ddcbf01bb700a434478a70de2d2f069",
     "0d5bed88cf4eb48e3eee4568437b720c189b8e90",
@@ -3686,6 +3693,7 @@
     "13b1290075bb37ca316f3ad32f9b972346439bca",
     "13b1b0cb0fe4b81222927e773e0d516a11640509",
     "13b6ed1f00fb7c600fb54457ef4a6e2228f1ba99",
+    "13b982e111cfc48e96f81b08680b2cc3722cae10",
     "13ba717d4a484ead464a2ce63ea98f0443231adc",
     "13baafecf1c1eb49aea483e7ae8bd9f1592251ea",
     "13bb1d45c0dbb0492c48d2c801cfcb175e6c19cb",
@@ -4636,6 +4644,7 @@
     "188f9d9b0fd20af406f8c5e21ec078d4831debb6",
     "188fe69fbe6f739e13cd28a677e9cf9c6671652c",
     "18914cf8d5501399c0eccb64b162c7d8c3f88f93",
+    "18949fbe95514e158259a081cf7733a88adf4071",
     "189682f08cb6690f844a07e58637756083fe0b13",
     "189960361bc37f7d7aefe84630c4e934e8cde653",
     "189acf80e439f91696277d34110344594fbbacec",
@@ -6266,6 +6275,7 @@
     "2120a158374fcade83a9f762ed8c183eb22a13e9",
     "2121d45f45798663087ac5ce9b7086bcab19ddd3",
     "2122126cbd160051f8e0f083768315953fa684a6",
+    "212455ba4f435f1eb4304c6e2193440935326846",
     "2124ea8bb71920e1d33ebdea8e00984e5080c545",
     "21261da1f9d598fcdbfb74e9c5cc9099cce995bf",
     "212661bfebddb082fa42996c1899d0b44ed3e93a",
@@ -6372,6 +6382,7 @@
     "21a353dbe608c3d9efc90c655891dd0236edbe93",
     "21a73df59047dd5a977ae0ced215b25cb7a9b3df",
     "21ad40a71515d4e0d00d216c6651b9ed4b1fb20a",
+    "21ae9dfed205d66e7cd6985ea417c5d0f30472ea",
     "21af384336ed634637715b1b376c0d2b57f43d89",
     "21af609706b116f3f8a97359b6afa1d9eda41d85",
     "21b03ca534c7c9aa4f2f098b2c9ff2fa6e538c27",
@@ -6539,6 +6550,7 @@
     "229495e9906cf11e6a40930300913a89ded670d3",
     "229611e8493517be32e17526b44f3d50315699af",
     "22962a45b52e159bf30af95a8663c0b6a290dfd2",
+    "2297e4ac27e194565d7dff228912d241cc816df3",
     "22980dbf7985931f85785665f85fbe3ac6021b40",
     "22983867e2a345a866cea1afe6850c30dabcbfd6",
     "229ac5330158d55bfe602ca07494b86b781e0d95",
@@ -6679,6 +6691,7 @@
     "234f1660c145d789878d6de11cfeb16cfafdca8c",
     "234f4327452d8cf8dc03ae5419e112a168a56d40",
     "23518d88acfb75f5ca056e3a866e1bbed07545df",
+    "2352ecf7f6e23e4d37bc74a09541b62f1b960444",
     "235411952884bfc21cf7b04421aeb69da04013d3",
     "2355e264c00c332b5c6e19bd315eb71049a3d15b",
     "23580808ac626dddc8e790a85f8b678913da5cc0",
@@ -7914,6 +7927,7 @@
     "2a17aea7b8e9411518d54e737e3e9f03679c813e",
     "2a18ab45cccc0eedbffb55f4548734aa57ef3f4d",
     "2a194b29d238c8b84df8d1f121ab30797d5ed3c3",
+    "2a1bd4efd212387dad98217455b3c99ed953ddd3",
     "2a1d2c53d82b59a1180f07a5ba492de38e55c977",
     "2a1fa13224e01cb90ad8fa0578f22325adef6503",
     "2a1ff4eced87b580a2c8f238d540f75c583f5ba2",
@@ -9343,6 +9357,7 @@
     "31549d4ba54bcb6da6073134d858742b31287276",
     "31560888f5c3fdb5bb370582683bee955340ff71",
     "315a19583c3e39c91dfb671ea29a20fefdc00f9a",
+    "315a392acdaa52eaff5e0b869dd230d3aac1f0b1",
     "315a81806da4b1118cace986d0daa0b026befb98",
     "315c7c9cdacc42998d3da9832ddf8007489c74f8",
     "315cd3b8a8e994d07be7c9609b9db06794d5fc3d",
@@ -10065,6 +10080,7 @@
     "3552252101ac82924c566c50b70d7162938c1520",
     "3552f8d60992dfa965851643fa8066126bf126a2",
     "355334bee6a2110a5b004229c6479b3004288325",
+    "3553e103cd1d4347909db421f5beed5e3ff0f454",
     "3554b7cf576fd6a9e4e7bd9e8595d2d278ab4281",
     "3554c0c8b52d8a4dc746e5f857178fbdc2cbba1e",
     "35553177153c466c85de0e164383c1c8869c26d3",
@@ -15294,6 +15310,7 @@
     "512f50db5e8cf5d4f1eda77fc6f12870554715a5",
     "51304fe4effe2a61eb899e31769b5c5e01a9a952",
     "51312b7f1cabfcb9e8d3caaae5319bc50d51e013",
+    "51330740f24862e14b6163073b1c95a6fb568151",
     "5135a40acc6f3e24a5fc664d8cee93986ac79bf7",
     "5135bbb0e945d8dd1de9aa16dded5f305ee57753",
     "513611cc0145a03b1306140d7defa0d938a94545",
@@ -16104,6 +16121,7 @@
     "55701ba5e56964c531c58e5ea744e923215900bb",
     "55711dc2746c9e3dac1c722d5f7850fec7b637fe",
     "55721309eda1e2aedf457c1e10ba6e97f3c65cab",
+    "5575337dee54fb5acfae40b54c7a98c317fdb625",
     "5575bb27a1c44ee6d1b7ada16ff47cc6ebc8ee00",
     "5577ac68e0b48ad8f63c28a5c3bb6c2674fe2888",
     "557842aa8037140993fcc3856d2dda925ae62bac",
@@ -16971,6 +16989,7 @@
     "5a464dde41460d51f9da919ef52e38f9e1879bc0",
     "5a46542644939ef271818fa3cfa6f3a3ac5b03d3",
     "5a469cee84af8fba02bacf361d9697684152912c",
+    "5a49287982ff4ac5edc038a5ae9840b9c68da22b",
     "5a4b8bbd774e431f33b7170db092e49cfe227b4a",
     "5a4c7a0086409be5fe2a9faef5300dd2bb917e1c",
     "5a4e836422d9bb83e144bf27c6c9e3f00343c0ef",
@@ -17486,6 +17505,7 @@
     "5d2261a1b127d87d14c98d9d48403499b1caa371",
     "5d226c56b0143c34ff46ff8efa8e5d32da853b55",
     "5d22d3b707e58b4e46edb933cc95efc26451d2ed",
+    "5d2304122e7e25481eb17804fd946e4354150428",
     "5d2316d693c40543f1046698010a86e5511ed6c1",
     "5d23565bd58a883d2b2dd7da64b6e70d869a5de5",
     "5d257a5fc54dfc23417787d8724060f9683b243d",
@@ -18811,6 +18831,7 @@
     "63f5429d69677fcbbd340484cdfc79a2b6673ee4",
     "63f69455f17b1eb452ee16b9029750b61ab6ba6e",
     "63f6f4f80521d101e856ee85865edd86e8c2dbca",
+    "63f897fa24d27f6c2f898bbf10911ab9daf00f81",
     "63ff637344a33238aa6ca1cee2612591c2fdf5ea",
     "63ff67fa06001a985bf1200f649f53001b040a1b",
     "63ff92c05a7b06a37eca5214ccc9dddbd49aadb7",
@@ -18916,6 +18937,7 @@
     "648532c5465ba14d8b234038469b346adec38711",
     "6486cca51090b8010ed70ad61b9fe7d52e42abf9",
     "6487561db74ed0d193c24dc5d73aaf1abee2f98d",
+    "648885c44ae33313cf60f05f74ce08ea4c90e8cc",
     "648a0f32c7251e03463627ba55e89e83fed13573",
     "648b87b8b5180e7941a323351e194a1f4fad2391",
     "648c98478f60b14c028cbe965d01bd673d51b5e6",
@@ -19618,6 +19640,7 @@
     "67f45efa261a2a00b926eb522217efde2273151e",
     "67f49cfe02fd6f969608ce29a5518fe2d6d3bfa0",
     "67f70e2ad7dfcc2c3d208cb42feef04b45876520",
+    "67f7a2d3530f0080114035d19519bad180fb417d",
     "67f88eba2b69e277036e2df832c6f720d7113b40",
     "67f93e64a39a78d43e74863cf7b8f85b334e2c1b",
     "67f9ae05b7002cec74a871e79e74133a7f0d648f",
@@ -20946,6 +20969,7 @@
     "6ed84e8a7757e595e663eee75eb1f9890819e6e0",
     "6ed86390dc04f52e631b9505806bf4dfb01bc35f",
     "6ed8f9c0d363365ba9b91f7fae8dc7c9a393b446",
+    "6edbc75ebcfe05d940e274df7ea1c7df3dc43513",
     "6edcf7dae0a5c7578f7bdacea53bcaf21b6659d3",
     "6edd91d3d6275bccd4848b2de1ec65ac4f884bad",
     "6eddc1175ddaa95dc16f3e5af83960259e7f5188",
@@ -21830,6 +21854,7 @@
     "73b37e9dd2cdf2171402ace0203a2acd1c7895ad",
     "73b48ea9d1038fb15b1e0759abd19dde61919375",
     "73b9d40e7c03d83c950cb533da39aa5dee2d13ea",
+    "73bc1e932d572412bf16105d894f4d7ff56e5b89",
     "73be10db59e394d2a871151f726a0bb018f461a0",
     "73bfc11ede583affa7ac03df45ae8f588461ca9c",
     "73c1462d668dc791266a4c19ecccf2ea74e84edd",
@@ -24452,6 +24477,7 @@
     "81b4ca52fe89f84e6bdd0d77877e9e3b56eb3d3e",
     "81b676e6d459b3a27eec55bfbe8718a35a1388ae",
     "81b715aa7e8efc3e1e682e13f0784ee9e956baf5",
+    "81b8a0b18df44cda94c5ade48d971e15964cebb2",
     "81ba91cbc5576e94f13434403da0f28048986c14",
     "81bb2c36c1a686fc492300498e8cb40f004ea849",
     "81bda477c95c0aacf63394c15b487c9ac02bfded",
@@ -25669,6 +25695,7 @@
     "88924cb73ed8219eb144d510170e9d5c426269ed",
     "88928186bfc4bbf04183aa892579ff79fb2f5223",
     "8893fc45ee94a28f06b21c048b9768016651d6da",
+    "88958ee89c24a1d8ef6029f77a3d82cee4038a13",
     "8896458c7da2c4c90a14141a6cf52e358e43af34",
     "8897d304512e8b15126473dca2a936eb20550d72",
     "8898d812abc4d51bf185d2f6bb728ec54d4bf7ea",
@@ -25765,6 +25792,7 @@
     "891781f8b4561c16ea075f20c89eeab6f7f94bc7",
     "8917a198755159bf614a9efb8b838f8e059baa78",
     "891d7610d9f9ea004c455d5a3dde5ec739b0b079",
+    "891dd3a23eec442ccf07982dd229dcb954870770",
     "891e1aa53436c62a735f315563e131b962299c39",
     "891e4e12560917c798859fb97ddaa1914ff9fb30",
     "891f67fc9a20f37f216759671a026fa75c2fbdc3",
@@ -28613,6 +28641,7 @@
     "98fdb3b1e9d6c497201000c7a55abc8fcf30e421",
     "98fdd06d095c22456703642d4526dcfbdafa21fd",
     "98ff6298b65fc3d2a62dbdc292beca2a5666aafb",
+    "9900a7f4ccebb9a672c9ae6778422ef265e34d50",
     "9901561c5b5fbb8c33cd1ae4306d9516beb75524",
     "99024f68210dd8f142c54da5940223cd8e481811",
     "99032263f05e6f5b20b2e4ffd121ebb881cbae14",
@@ -28907,6 +28936,7 @@
     "9a78c16a369fbf886342f3e6350688a9e4ce7be2",
     "9a7936b75ac002de2d2660a530d4b82236e618ff",
     "9a7bb4974dcb7096b415f1690b6ca45c064c3c27",
+    "9a7c86fe4df6917954e0787ea85c1a8f37c88d40",
     "9a7d1401b5bf5c6dfb76187b4a8f1a8fe43e2bd6",
     "9a7d9fce5b32f16365d82e024a911845c61888fd",
     "9a7dd62e9cf1dcf754369e2160ffb99bf2454d94",
@@ -29080,6 +29110,7 @@
     "9b70a785ed460ef56d22de4739b6051f1508f5cb",
     "9b7236a6203243ea75a2a6df72cb07084c8019fb",
     "9b726a48e395757194df02a478147d60076b9cf2",
+    "9b7554c0ff17d477065ccff5abb1b554846d52b4",
     "9b790e549c86d9210e3e14eec6ef258adabd3de0",
     "9b79bb315dfd361daed03cb002c2e8dac46f545a",
     "9b7a6d14e09e2b942de99d1646e09b4235193a71",
@@ -29598,6 +29629,7 @@
     "9e59c5251d03bf751c2ca173c652a583896294c6",
     "9e5b2f4d3b9590ce6bf2e59aadb33f7fd7fd29d1",
     "9e5bef602efd53afec339bf3366b589c3ab6f0a5",
+    "9e5c31ed99a16b163d4b4edbe344c158cb9441fd",
     "9e5e32fbe81db80ea92ff7e6562e221e11c5d29b",
     "9e62f617b5281184280df4a2297cf68758a0c071",
     "9e63d33486929005d3795d9aa0a0394f82df3f58",
@@ -33293,6 +33325,7 @@
     "b1bddfbcecf3d7df23bf9000ddb1b9aae52ab17c",
     "b1bee68bc222a520687bf535844a5f4c5a76207f",
     "b1bf3155104e867f9ee1dffcdb2ef0965df86cd6",
+    "b1bf7f7db1224be0ac674d4ddad60dff93c3d059",
     "b1c00198ed0aaed571ebdc2517fcb28a3e726256",
     "b1c13e8ea855f8383e7f3b7be7d375a77ff3b4f3",
     "b1c1afc937e19625e9e1126ca050c4557a931476",
@@ -34504,6 +34537,7 @@
     "b8303e3811f21bce9eae3c8fb8b42a8cb81e4a1a",
     "b835a305c4adc3e49e30c701c9b46a4aa8aa64e2",
     "b8371d6a34c32c5fff8efff3630a028e7d6cdf52",
+    "b83acb65d4e016f9e4b9951e8c9ebd4521519278",
     "b83baac2785e685b449760e00d1a024377abb6c6",
     "b83becdd60839b3eaca2bc04e11e97fba1414ee6",
     "b83cdd4d402c3612177b1d28b140f8ff04c12136",
@@ -35199,6 +35233,7 @@
     "bbe4518effec69502d59349a7bcfbce69611e5b2",
     "bbe5b805dafb8669ed03a799f18888283c839d00",
     "bbe781a04ea79f9763ea6901b54c389b2dfd3dcc",
+    "bbe916f1b92b88b1aff16b5e56cfa931e65605da",
     "bbea4861c73c934d7a0cb461931bf9829b683129",
     "bbea77bd258a383eae6cae3ec2cc21271004bd80",
     "bbeaac79d0102fb5ab30846147e26083762a93c9",
@@ -38231,6 +38266,7 @@
     "c32a1763703fd68e5a6901a02bda73da924b558d",
     "c32b73966daa4df23aa4b1b626dcb8d5f3cbca04",
     "c32c75885791bfbfc75d2afe07fef7f61a92cb9c",
+    "c332f99fa3112a11d4676ab3e8eac8537a354969",
     "c336094d911ea1a08639b076bbe43e8652eab1fc",
     "c336a1c940ce9994b7d80c6c44506f0a8615de9a",
     "c3387cd32bb961c31785064ba9cbdd35f33d5a04",
@@ -38911,6 +38947,7 @@
     "c6fc4317c4cc6c546344546a632519f13d67d36d",
     "c6fcd14c243e49396ff986eed579c5d07a23df59",
     "c6fe9b000471bf4dde2c1f3ad36d3b4775ed3582",
+    "c6ffdf8bae989df5c5651407d2918ab5f57fc87d",
     "c6fff68846b7f0a94cfc760e95de0bfec97fcd63",
     "c70130dfd4a87700498812d5dfecf446d3154209",
     "c7014822e0ff6069f390f8e4e7b2c00fd4cf8ccd",
@@ -40078,6 +40115,7 @@
     "cd40cfd87cad5eb9007bed041d675fe0221962f1",
     "cd412f2c41fb8d965a2ae4c8aa2d48790161c918",
     "cd435415d72be35a69b2f2e40823957bcae17800",
+    "cd441dd1912ee934075350cf1ad33d688af255dd",
     "cd445749520fa91b6a412cd2e3701a3caecd2847",
     "cd445a0023580eea9e1c698694413697f07566a6",
     "cd445dab526919a449fa61f102b311524cc66e44",
@@ -40366,6 +40404,7 @@
     "cef6851a91d8eae017c912f839652b63d20ccff1",
     "cef6ed4c12fcbb7337cbce7a9fc5bf46336f8f32",
     "cef8edc945e46adc79b6b9c207f22ecf7b3c6ef3",
+    "cef937bbbea04a91019f9e468bb677970db3011f",
     "cefa4ea154e263473f25d6628df18be1f89e63b9",
     "cefd763e089958a74be8e2fcd416a0f009436a2e",
     "cefd7acdb5d75eb907c37f96a51845d01274cab9",
@@ -41237,6 +41276,7 @@
     "d37c855e7c7501bf1aeca7606d6b91dec326c588",
     "d37c95116ea7bd4025740b4d7d73eb3d97cbe3ca",
     "d37d32bb1ec5dff25ade8fbaa07a59d37a36bce1",
+    "d37e725f087cf01d2b24c9cd06ef3d3b7f6ead48",
     "d37f46b2258d976b75d0b2354c4459da9ad7910b",
     "d3829aae0c4a2fc735db9b6afefb2e2de1ad6747",
     "d382d300006839733bea3fff4f58f1f207c3fc24",
@@ -41323,6 +41363,7 @@
     "d3f6b3ef0405d48a4ed23974b995145908babccd",
     "d3f7a44d3f820a389177606f07fd3c40f7964ed2",
     "d3f837b0dfd55de71c9fb87727572e838269a8b2",
+    "d3fbc6f968c7e06f9c4fe8c9c73f1afa81fd1d1f",
     "d3fca2a96a53948258f436cbd62f289622cc6587",
     "d3ff6a18c58309ec56a69932e7af638f86ae0956",
     "d3ff985b71944e3435f1abf08d4ce1c263cf714a",
@@ -41684,6 +41725,7 @@
     "d5d2ee1a700117c5ab510cfe1586dbec2e1b19d0",
     "d5d3bc4fd164ab88fc78b8c4c64989a168a50af3",
     "d5d3ca82a536f419686e7005055e400bdc1a2640",
+    "d5d5300fc7c510f71032a6592024fc5d7cbaac9e",
     "d5d8f4143ee288b4cec8ae1462e92787c78fe412",
     "d5da344203d1911d84864dfb24e645ed4928feca",
     "d5db207965f1ba53782077d3cbdb29addeedc4a5",
@@ -43091,6 +43133,7 @@
     "dd17be40a69c54d56c1b3ead8a5a380a005be96f",
     "dd1999448a18c7cb3364c156d0363491bed65efc",
     "dd1b3a0324cd7f21602cf4f7b9add976aca0e630",
+    "dd1bba5ce7e316ebed76945cf6d133d7da8d80de",
     "dd202c76787660f26ec015933a8b6e75f3339e5c",
     "dd20bd190b59d515f842f94298b543ba80b998d5",
     "dd22600b81dd637b23d8d2e8db22c04247e49c52",
@@ -46199,6 +46242,7 @@
     "edacecd67ecb6ccb78f681825625dc077394936d",
     "edb0f52075e512ba15d45bcfd69f3dba6d7c15e7",
     "edb253a2adddaa5d431f70960f02bbe5fdde1b62",
+    "edb4ce348fb6f68f969c701b1f435742f74bc9d5",
     "edb52a835031277b6ecffd355c568a9685251687",
     "edb6ea8959adc5ad3c4b291502b44acf63ec5b14",
     "edb754c48d0c289043d12b18432bf74b37fcae45",
@@ -47267,6 +47311,7 @@
     "f38c03c9d8db2a254ea42f9c2232b5fa98687073",
     "f38c7142b677a5305442d4179ccba7778fa57c8a",
     "f38e913c859afcdaedf0ba6bb9be8e54a7066c83",
+    "f3904e62eff223589d3c4e482773f616292789f7",
     "f39193f029c81625806017acf3f9f78a37dbef9d",
     "f391a1379ec8bb672fe160ed1ddd0db916e8c18c",
     "f39229148321cbfae205356c1bb697b4b01fe354",
@@ -47421,6 +47466,7 @@
     "f45cd8b111f73a795c07a6e93eccb65210a3a581",
     "f45ce71efb02000665d3b09f3ce46b63c3ef434f",
     "f45d0fa966db8216f48755cd43ab83f81651a616",
+    "f45e65d08d39b74d69818846e0521e3fecc93996",
     "f45f07131a455456436932748586e2ba743d5948",
     "f4618ad16ed03d1ef551a9f4cd198496bb732104",
     "f461fa2ff49f8f1c1281fa03e0d191a2191e9e1b",
@@ -48227,6 +48273,7 @@
     "f8756a5391d8c75aaf4c283ae2867450fa4ca83f",
     "f87627be7e47525f422080f4d5d4d1424e06ed18",
     "f87664ec21efc0f9e5c8bf2c23531323780b5ce8",
+    "f876f0f17ae00a5babb973399093fbd3b5506b9f",
     "f87a6fdc8e1b99e64ca328fdfbb4135dc7bcd82f",
     "f87d5e7ccc73a9b1aa2a4b590cbfc259f4774eff",
     "f8811d0a8a96adb7511b6ee5b0c2b480eeb35235",
@@ -48270,6 +48317,7 @@
     "f8bc7822ca06fe8c013c236f90469da375e91345",
     "f8bcd2b506e7574e3501f994a19daeb5fc7c2e50",
     "f8c1a56793ebe3f9a0af86eb6047dd432216d1c9",
+    "f8c24552be95cc1b82b4798f34940f959ebd62a1",
     "f8c4a52c06e78560a1a469d9f32133ff489f2844",
     "f8c51a92d4604a7442e913746a1188fbd23ba002",
     "f8c6d307e8427e4bae97ec55dfe6ed3f15967d11",
@@ -210733,6 +210781,342 @@
     {
       "id": "c6c11615869289969f1d6591e2058760a965b306",
       "title": "[류재림의 포토다큐]서울 청계천 밝히는 형형색색 빛의 향연…\"2026 서울빛초롱축제\" 개막",
+      "date": "2026-12-20",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "5575337dee54fb5acfae40b54c7a98c317fdb625",
+      "title": "화천군, 내년에 장병 화천사랑카드 사용처 늘고 환급 절차도 간편",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "212455ba4f435f1eb4304c6e2193440935326846",
+      "title": "\"무인택시·로봇 탄다\" 가족여행 몰려…출장 가던 中실리콘밸리의 '반전' [신용현의 트래블랩]",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "67f7a2d3530f0080114035d19519bad180fb417d",
+      "title": "한일정상회담 타고 세계로 뻗은 안동 관광…외국인 방문객 36% 늘었다",
+      "date": "2026-12-20",
+      "region": "korea",
+      "grade": "B"
+    },
+    {
+      "id": "b1bf7f7db1224be0ac674d4ddad60dff93c3d059",
+      "title": "하루 100만원 객실, 50만원에 내놔도 예약없다…‘관광 1번지’ 파리의 몰락",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "2352ecf7f6e23e4d37bc74a09541b62f1b960444",
+      "title": "'핑계고 시상식' 이성민·윤경호, 대상 후보 격돌 \"많은 사랑 감사\"",
+      "date": "2026-12-20",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "88958ee89c24a1d8ef6029f77a3d82cee4038a13",
+      "title": "전남광주 관광명소·맛집 구글지도 등록…시민참여 캠페인",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "d5d5300fc7c510f71032a6592024fc5d7cbaac9e",
+      "title": "문화도시 리더 속초시, 내년에 대한민국 문화도시 이끈다",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "13b982e111cfc48e96f81b08680b2cc3722cae10",
+      "title": "무주덕유산리조트, 영하권 추위에 제설 재개…스키장 정상화 기대",
+      "date": "2026-12-20",
+      "region": "korea",
+      "grade": "B"
+    },
+    {
+      "id": "2a1bd4efd212387dad98217455b3c99ed953ddd3",
+      "title": "무주, 태권도 격파대회 첫발…전국 선수권대회로 키운다",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "5d2304122e7e25481eb17804fd946e4354150428",
+      "title": "“팥으로 메주를 쑨다”…안동 종가가 지켜온 소두장의 맛",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "f8c24552be95cc1b82b4798f34940f959ebd62a1",
+      "title": "호남권 최초 ‘JW메리어트호텔 여수’ 가시권 들어오다",
+      "date": "2026-12-20",
+      "region": "korea",
+      "grade": "B"
+    },
+    {
+      "id": "315a392acdaa52eaff5e0b869dd230d3aac1f0b1",
+      "title": "[주말여행가이드] 연말연시 국내 겨울여행 추천 3선…강릉 크리스마스·부안 해넘이·영동곶감축제",
+      "date": "2026-12-20",
+      "region": "korea",
+      "grade": "B"
+    },
+    {
+      "id": "080f128380671d1aa15cd6cdf5e515986e103930",
+      "title": "부산광역시의회 행정문화위원회 해상관광택시 시험운항 현장 점검",
+      "date": "2026-12-20",
+      "region": "korea",
+      "grade": "B"
+    },
+    {
+      "id": "0d595a4f377b86617613a73b26a95c3a1bf4d331",
+      "title": "대한항공 열어보니 '어라?'...아시아나 품고 달라진 풍경 [자막뉴스]",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "cef937bbbea04a91019f9e468bb677970db3011f",
+      "title": "한일정상회담으로 바낀 안동 관광...사계절 축제와 체류형 관광콘텐츠 확대",
+      "date": "2026-12-20",
+      "region": "korea",
+      "grade": "B"
+    },
+    {
+      "id": "73bc1e932d572412bf16105d894f4d7ff56e5b89",
+      "title": "K팝, 한국인 없는 아이돌도 한류인가 [K엔터의 문법②]",
+      "date": "2026-12-20",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "d37e725f087cf01d2b24c9cd06ef3d3b7f6ead48",
+      "title": "음원 차트 1위·드라마 액션…AI가 바꾼 2026년 문화계",
+      "date": "2026-12-20",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "891dd3a23eec442ccf07982dd229dcb954870770",
+      "title": "제주 마을여행 '카름스테이' 5년…주민사업체 378개로 성장",
+      "date": "2026-12-20",
+      "region": "jeju",
+      "grade": "B"
+    },
+    {
+      "id": "9900a7f4ccebb9a672c9ae6778422ef265e34d50",
+      "title": "닭한마리 먹으러 서울 그렇게 오더니…日 관광객들 '돌변'",
+      "date": "2026-12-20",
+      "region": "japan",
+      "grade": "B"
+    },
+    {
+      "id": "5a49287982ff4ac5edc038a5ae9840b9c68da22b",
+      "title": "인천시, ‘2026 시민참여 대토론회’ 개최... 2027년 시정 방향 논의",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "81b8a0b18df44cda94c5ade48d971e15964cebb2",
+      "title": "인천시, 인천탁주와 ‘2028 G20 정상회의’ 유치 홍보 협약... 새해부터 ‘소성주’에 홍보 라벨 부착",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "9e5c31ed99a16b163d4b4edbe344c158cb9441fd",
+      "title": "인천시, 행안부 ‘지방보조금 부정수급 관리 우수 지방정부’ 선정... 특별교부세 4억 원 확보",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "edb4ce348fb6f68f969c701b1f435742f74bc9d5",
+      "title": "인천시 보건환경연구원, 강화 현미·옹진 톳 발효빵 개발... 숙면 성분 최대 2.13배 높아",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "21ae9dfed205d66e7cd6985ea417c5d0f30472ea",
+      "title": "‘어벤져스’, 혹평에도 올해 최단 200만 돌파… ‘듄3’도 특별관 불티",
+      "date": "2026-12-20",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "02022d85b6d369af672dcdb10d417c7e8b82940f",
+      "title": "이용진-이기택, 생애 첫 ‘KBS 연예대상’ 트로피 정조준 “수상 공약은…” (1박 2일)",
+      "date": "2026-12-20",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "cd441dd1912ee934075350cf1ad33d688af255dd",
+      "title": "파르나스호텔, 서울·제주 넘어 동해안 진출…‘인스케이프 양양’ 개관",
+      "date": "2026-12-20",
+      "region": "korea",
+      "grade": "B"
+    },
+    {
+      "id": "0a8f674d5b582e0152519cd6135126a98e087348",
+      "title": "문화체육관광부는 체육 및 스포츠 분야 관리에 관한 규정을 조정합니다.",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "51330740f24862e14b6163073b1c95a6fb568151",
+      "title": "제주 마을의 일상을 여행으로…'카름스테이' 우수 사업체 4곳 선정",
+      "date": "2026-12-20",
+      "region": "jeju",
+      "grade": "B"
+    },
+    {
+      "id": "f876f0f17ae00a5babb973399093fbd3b5506b9f",
+      "title": "대가야박물관, ‘세계유산 합천 옥전고분군’ 특별전 개막",
+      "date": "2026-12-20",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "f3904e62eff223589d3c4e482773f616292789f7",
+      "title": "청양군, 인천공항 직행버스 개통 ‘하루 왕복 3회’",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "18949fbe95514e158259a081cf7733a88adf4071",
+      "title": "Japan's Hotel Competition Intensifies",
+      "date": "2026-12-20",
+      "region": "japan",
+      "grade": "B"
+    },
+    {
+      "id": "f45e65d08d39b74d69818846e0521e3fecc93996",
+      "title": "'조선 사대부' 밥상+한옥 온돌방 '하룻밤' 여행…영양 두들마을",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "c6ffdf8bae989df5c5651407d2918ab5f57fc87d",
+      "title": "남해 다랭이바닷길, 대한민국 관광도로 2호로 선정",
+      "date": "2026-12-20",
+      "region": "korea",
+      "grade": "B"
+    },
+    {
+      "id": "c332f99fa3112a11d4676ab3e8eac8537a354969",
+      "title": "부여 부소산성, 왕궁터에서 백마강까지 걷는 1400년 백제 역사 여행",
+      "date": "2026-12-20",
+      "region": "korea",
+      "grade": "B"
+    },
+    {
+      "id": "dd1bba5ce7e316ebed76945cf6d133d7da8d80de",
+      "title": "[2026결산/호텔관광] 호텔은 호황, 여행사는 체질 개선…관광산업의 성장과 과제",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "07440d650b6e878bf63ddfb19381b7429cf8daf2",
+      "title": "[Travel] 영화 ‘1987’ 골목 걸으며 항구 겨울 만끽하기...유달산 걷고 홍어삼합까지, 겨울 목포 여행 : AI해설",
+      "date": "2026-12-20",
+      "region": "korea",
+      "grade": "B"
+    },
+    {
+      "id": "63f897fa24d27f6c2f898bbf10911ab9daf00f81",
+      "title": "Japan Airlines Adds an Early Sapporo to Osaka Flight for Christmas",
+      "date": "2026-12-20",
+      "region": "japan",
+      "grade": "B"
+    },
+    {
+      "id": "3553e103cd1d4347909db421f5beed5e3ff0f454",
+      "title": "카네기홀 크리스마스 오페라 갈라(12/22) 막판 취소의 이유는?",
+      "date": "2026-12-20",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "d3fbc6f968c7e06f9c4fe8c9c73f1afa81fd1d1f",
+      "title": "카나헤이의 작은 동물들과 함께 떠나는 신베이시 여행! 신베이시 크리스마스 타운에서 만나는 네 테마 구역과 일곱 빛 회랑",
+      "date": "2026-12-20",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "2297e4ac27e194565d7dff228912d241cc816df3",
+      "title": "Canada has travel warnings for Mexico, Thailand and more. Here’s what to know about your insurance coverage to avoid thousands in costs",
+      "date": "2026-12-20",
+      "region": "thailand",
+      "grade": "B"
+    },
+    {
+      "id": "000956dcf35b649a5914dd6c09a48db4669faa00",
+      "title": "지드래곤, 플로라이다 피처링 '하트브레이커' 공개",
+      "date": "2026-12-20",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "bbe916f1b92b88b1aff16b5e56cfa931e65605da",
+      "title": "박은영 아나, 황정민 후임DJ 발탁…9월4일 첫방송",
+      "date": "2026-12-20",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "00aad8c35d1445b646a0d32df8a730e1839add3f",
+      "title": "마마무·십센치, 신선한 조합 '열무 콘서트' 개최",
+      "date": "2026-12-20",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "648885c44ae33313cf60f05f74ce08ea4c90e8cc",
+      "title": "Taiwan raises travel warning for Xinjiang after MERS death",
+      "date": "2026-12-20",
+      "region": "taiwan",
+      "grade": "B"
+    },
+    {
+      "id": "9a7c86fe4df6917954e0787ea85c1a8f37c88d40",
+      "title": "[오늘종영] '허수아비' 30년만 마주한 진실, 끝나지 않은 싸움",
+      "date": "2026-12-20",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "9b7554c0ff17d477065ccff5abb1b554846d52b4",
+      "title": "골든디스크, 임영웅·에스파 출연…방탄소년단은 LA공연 실황 공개",
+      "date": "2026-12-20",
+      "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "6edbc75ebcfe05d940e274df7ea1c7df3dc43513",
+      "title": "호치민시는 의료 관광이라는 \"황금광산\"을 깨우고 있다.",
+      "date": "2026-12-20",
+      "region": "vietnam",
+      "grade": "B"
+    },
+    {
+      "id": "b83acb65d4e016f9e4b9951e8c9ebd4521519278",
+      "title": "리센느, 첫 단독 콘서트 5분만 전석 매진…대전·광주·부산 추가 공연",
       "date": "2026-12-20",
       "region": "",
       "grade": "B"

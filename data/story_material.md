@@ -77,6 +77,11 @@
 
 ## 제주
 
+### 제주 마을여행 '카름스테이' 5년…주민사업체 378개로 성장
+- 매체 1곳 · 연합뉴스
+  - 연합뉴스: (제주=연합뉴스) 변지철 기자 = 제주의 돌담길과 마을 밥상, 해녀 문화 등 주민의 일상을 관광상품으로 개발한 '카름스테이'가 출범 5년 만에 ...
+    https://www.yna.co.kr/view/AKR20261220015700056
+
 ### # 제주생태관광지원센터
 - 매체 1곳 · 오마이뉴스
   - 오마이뉴스: 모든 시민은 기자다
@@ -97,11 +102,6 @@
   - 서울경제: 미국 뉴욕타임스(NYT)의 여행 담당 기자와 편집자들이 올해 직접 다녀온 최고의 여행지 가운데 하나로 제주도를 꼽았다. 검은 현무암 돌담길부터 안개 낀 숲, 한라산에서 내려다본 바다까지 제주의 다채로운 자연에 반했다는 평가다.
     https://www.sedaily.com/article/20127911
 
-### 제주도, NYT가 꼽은 ‘올해의 여행지 12곳’에
-- 매체 1곳 · 세계일보
-  - 세계일보: 
-    https://m.segye.com/ampView/20261216516490
-
 ## 일본
 
 ### 트리니티항공, 인천~나고야·고베 신규 취항…일본 노선 확대
@@ -110,6 +110,11 @@
     https://www.newspim.com/news/view/20261218000960
   - 경북신문: 
     https://www.kbsm.net/news/view.php?idx=546624
+
+### 닭한마리 먹으러 서울 그렇게 오더니…日 관광객들 '돌변'
+- 매체 1곳 · 한국경제
+  - 한국경제: 닭한마리 먹으러 서울 그렇게 오더니…日 관광객들 '돌변' , 日 연말연시 해외여행지 지각변동 서울 제치고 타이베이 1위 대만 지방공항 노선 확대 효과 엔저에 해외여행비 1인당 291만원 해외여행객 80% 이상 아시아로 고물가에 일본인 76% &ldquo;여행 안 간다&rdquo;
+    https://www.hankyung.com/article/202612200743i
 
 ### 어른은 못 듣고 아이들만 듣는 소리…일본의 비행청소년 퇴치 장치?
 - 매체 1곳 · 주간경향
@@ -125,11 +130,6 @@
 - 매체 1곳 · 동아일보
   - 동아일보: 일반 항공편으로 2주 걸릴 해외 출장을 전용기로 사흘 만에 마친 기업이 있다. 서울~도쿄 전용기 이용 비용은 10명 기준 약 6000만~7000만 원이다.
     https://www.donga.com/news/Economy/article/all/20261218/135195762/2
-
-### 연말 무서워서 일본 가겠니...홋카이도 강진에 쓰나미 공포
-- 매체 1곳 · 매일경제
-  - 매일경제: 18일 밤 홋카이도 동쪽 7.4 강진 日 기상청 “일주일 요주의” 당부 7일 이내 거대지진 발생할수도 삿포로 한국인 톱10 핫플로 꼽혀
-    https://www.mk.co.kr/news/society/12238312
 
 ## 태국
 
@@ -176,11 +176,13 @@
     https://www.donga.com/news/shareiframe?idx=article/all/20050228/8164257/9
 
 ### Taiwan issues travel advisory for Xinjiang after China reports MERS death
-- 매체 2곳 · Focus Taiwan - CNA English News · Taipei Times  ← 여러 곳이 썼다
+- 매체 3곳 · Focus Taiwan - CNA English News · Taipei Times · Taiwan News  ← 여러 곳이 썼다
   - Focus Taiwan - CNA English News: Taiwan's Centers for Disease Control (CDC) on Saturday issued a Level 1 (Watch) travel health advisory for China's Xinjiang Uyghur Autonomous Region after three
     https://focustaiwan.tw/society/202612190007
   - Taipei Times: 
     https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869787
+  - Taiwan News: 
+    https://www.taiwannews.com.tw/news/6490814
 
 ## 국내
 
@@ -196,11 +198,20 @@
     https://www.industrynews.co.kr/news/articleView.html?idxno=91863
 
 ### 부산시의회 행정문화위, 해상관광택시 시험운항 현장 점검
-- 매체 2곳 · (주) 서울경제티브이 · 국토일보  ← 여러 곳이 썼다
+- 매체 3곳 · (주) 서울경제티브이 · 국토일보 · 영남신문 | 경남·경북·영남지역 뉴스  ← 여러 곳이 썼다
   - 국토일보: [국토일보 이동훈 기자] 부산시의회 행정문화위원회(위원장 송우현)가 18일 해상관광택시 시험운항에 참여해 운항 여건과 승선장 조성계획을 점검하고, 정식 운항에 앞서 안전대책과 운영·관리체계를 구체화할 것을 부산시에 주문했다.
     http://www.ikld.kr/news/articleView.html?idxno=346181
   - (주) 서울경제티브이: 부산의 새로운 해양관광 교통수단으로 추진 중인 해상관광택시가 정식 운항을 앞두고 안전성과 운영체계 점검을 받았다. 부산시의회 행정문화위원회
     https://www.sentv.co.kr/article/view/sentv202612180170
+  - 영남신문 | 경남·경북·영남지역 뉴스: 부산광역시의회 행정문화위원회(위원장 송우현, 위원 배영숙·정영수·최홍찬·하은미)는 2026년 12월 18일(금) 부산 해상관광택시 시험운항에 참여해 수영만 권역 운항 여건과 승선장 조성계획을 점검하였다.
+    https://www.ynamnews.co.kr/news/articleView.html?idxno=150752
+
+### [주말여행가이드] 12월 국내 겨울여행 추천 3선…함평 겨울빛·부산 온천천·해남 땅끝마을
+- 매체 1곳 · 강릉뉴스  ← 여러 곳이 썼다
+  - 강릉뉴스: 크리스마스와 연말연시를 앞두고 전국 곳곳이 아름다운 겨울 풍경으로 물들고 있다. 화려한 조명이 수놓은 겨울 정원과 따뜻한 온천, 붉은 태양이 떠오르는 겨울 바다는
+    https://www.gangneungnews.kr/news/articleView.html?idxno=71141
+  - 강릉뉴스: 한 해를 마무리하고 새로운 시작을 준비하는 연말연시다. 차가운 겨울바람 속에서도 전국 곳곳에서는 따뜻한 추억을 만들 수 있는 축제와 여행이 기다리고 있다.
+    https://www.gangneungnews.kr/news/articleView.html?idxno=71184
 
 ### 부산 짐캐리, 2026 한국관광의 별 선정
 - 매체 2곳 · 에너지뉴스 · 트래블아이  ← 여러 곳이 썼다
@@ -209,15 +220,10 @@
   - 에너지뉴스: 부산에서 창업한 관광벤처기업 짐캐리(대표 손진현)가 16일 열린 시상식에서 ‘2026 한국관광의 별’ 국민 여행경험 혁신 서비스 부문 문화체육관광부 장관상을 수상
     https://www.2news.co.kr/news/articleView.html?idxno=35731
 
-### 제천, 빨간오뎅축제 앞두고 맛·위생·화재 안전 점검
-- 매체 1곳 · 신아일보
-  - 신아일보: 충북 제천시가 제3회 제천빨간오뎅축제 개막을 앞두고 매대별 음식 품질과 위생 상태, 화재 대응 역량을 점검하며 방문객 맞이 준비에 나섰다. 시는 지난 17일 여성새
-    https://www.shinailbo.co.kr/news/articleView.html?idxno=5096927
-
-### 보령 ‘2026 대천겨울바다사랑축제’ 24~27일 개최
-- 매체 1곳 · 와우투데이
-  - 와우투데이: 충남 보령의 대천해수욕장에서 크리스마스를 맞아 겨울바다를 배경으로 공연과 체험행사, 불꽃쇼가 어우러지는 겨울축제가 펼쳐진다. 보령시는 오는 24~27일 나흘간 대천해수욕장 일원에서 ‘2026 대천겨울바다사랑축제’를 개최한다고 밝혔다.
-    https://wowtoday.co.kr/View.aspx?No=4364081
+### 한일정상회담 타고 세계로 뻗은 안동 관광…외국인 방문객 36% 늘었다
+- 매체 1곳 · 더팩트
+  - 더팩트: 사계절 축제·안동반값여행·야간관광 확대…지역경제 선순환 기반 마련 경북 안동시가 올해 한일정상회담을 계기로 지역 관광자원의 세계적 인지도를 높이고, 사계절 축제와 체류…
+    https://news.tf.co.kr/read/national/2403241.htm
 
 ## 여행업계
 
@@ -451,6 +457,13 @@
   - KtN (K trendy NEWS): [KtN 임우경기자]유니버설발레단(단장 문훈숙, 예술감독 유병헌)이 클래식 명작부터 드라마 발레까지 아우르는 2027년 시즌 라인업을 공개했다. 정기공연은 세계적인 발레리노 다닐 심킨과 함께하는 을 시작으로 , , 순으로 이어진다.
     https://www.k-trendynews.com/news/articleView.html?idxno=208002
 
+### [stage] 대가야와 다라국의 만남…고령·합천 박물관, 유네스코 세계유산 옥전고분군 공동특별전 개막
+- 매체 2곳 · 경북매일 · 더피플매거진
+  - 더피플매거진: 밭에서 옥과 유리구슬이 쏟아져 ‘옥전(玉田)’이라 불린 옛 다라국의 유물 200여 점이 고령에 모였다. 유네스코 세계유산 ‘가야고분군’의 두 축인 경북 고령과 경
+    https://www.thepeoplemagazine.co.kr/news/articleView.html?idxno=31050
+  - 경북매일: 고령군 대가야박물관은 18일 기획전시실에서 제32회 기획특별전 ‘세계유산 합천 옥전고분군’을 개막했다. 이번 전시에서는 목걸이와 귀걸이, 금동관, 관모, 토기 등 합천 옥전고분군에서 출토된 유물 200여 점을 선보인다.
+    https://www.kbmaeil.com/article/20261220500105
+
 ### [stage] 청주시립교향악단 ‘2027 신년음악회-찬란한 비상’ 개최
 - 매체 2곳 · 메가충청뉴스 · 충북뉴스
   - 메가충청뉴스: [메가충청뉴스] 청주시립교향악단은 오는 1월 14일 저녁 7시 30분 청주예술의전당 대공연장에서 제207회 정기연주회 ‘2027 신년음악회-찬란한 비상’을 개최한
@@ -493,13 +506,13 @@
   - YTN: 올해도 어김없이 성탄절이 다가오고 있는데요. 평소엔 묵직한 오페라가 열리는 공연장 벽면에 대형 트리가 걸리고 눈사람이 설치돼 관객들에게 예술 공간을 더 친숙하게 만들고 있습니다.
     https://www.ytn.co.kr/_ln/0106_202612200548412074
 
-### [stage] KMJ아트갤러리, 성탄·연말 특별기획 ‘50만원 선물展’ 개최
-- 매체 1곳 · 아트코리아방송
-  - 아트코리아방송: 성탄절과 연말을 맞아 미술작품을 선물하고 소장할 수 있는 특별한 전시가 인천에서 열린다. 인천 남동구 KMJ아트갤러리(대표관장 김민자)가 19일부터 31일까지 성탄·연말·연시 특별기획전 '2026 50만원 선물展'을 개최한다.
-    https://www.artkoreatv.com/news/articleView.html?idxno=106184
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 29개 확인, 사진 줄 1개)
+
+### 🔥 화제(매체 25곳) [movie] ‘어벤져스’, 혹평에도 올해 최단 200만 돌파… ‘듄3’도 특별관 불티
+- 매체 1곳 · 이데일리
+  - 이데일리: 할리우드 블록버스터 ‘어벤져스: 둠스데이’와 ‘듄: 파트3’가 연말 극장가에 흥행 열기를 지피고 있다. ‘어벤져스: 둠스데이’는 쏟아지는 혹평에도 개봉 나흘 만에 200만 관객을 돌파하며 흥행에 속도를 내고 있고, ‘듄: 파트3’도 40만 관객을 넘어섰다.
+    https://www.edaily.co.kr/News/Read?newsId=01193926645680488&mediaCodeNo=257
 
 ### 🔥 화제(매체 23곳) [movie] '어벤져스 둠스데이' 오늘 개봉
 - 매체 3곳 · ER 이코노믹리뷰 · SeattleN · 톱스타뉴스  ← 여러 곳이 썼다
@@ -563,11 +576,6 @@
   - 금강일보: 배우 마동석과 김재영이 주연을 맡은 영화 ‘범죄도시5’가 2027년 개봉을 확정했다. ‘범죄도시5’는 광역수사대 팀장으로 승진한 마석도(마동석)가 8년 만에 모습을 드러낸 최악의 범죄자 이강태(김재영)와 맞서 싸우는 이야기를 그린다.
     http://www.ggilbo.com/news/articleView.html?idxno=1199599
 
-### [startrip] 전도연 이어 설경구도 美비평가단체서 수상‥플로리다協 주연상
-- 매체 1곳 · MBC 뉴스
-  - MBC 뉴스: 이창동 감독의 영화 '가능한 사랑'에 출연한 배우 설경구가 미국 지역 비평가 단체로부터 첫 남우주연상을 받았습니다. 플로리다영화비평가협회는 현지시간 18일 홈페이지를 통해 남우주연.
-    https://imnews.imbc.com/news/2026/world/article/10001714_36925.html
-
 ---
 거리 114건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
@@ -579,64 +587,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 802,085회 · 4일 전
+- 채널 JYP Entertainment · 조회수 803,749회 · 4일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
 
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 426,931회 · 6일 전
+- 채널 KBS Drama · 조회수 427,324회 · 6일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
 
+## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 283,116회 · 7일 전
+- `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
+
 ## [12월 22일 예고] ‘GOOD 파트너’ 장나라×김혜윤, 크리스마스 앞두고 틈 친구들에게 닥친 위기🔥
-- 채널 SBS Entertainment · 조회수 282,218회 · 4일 전
+- 채널 SBS Entertainment · 조회수 282,687회 · 4일 전
 - `@youtube bRUKWJVzlUs` · https://www.youtube.com/watch?v=bRUKWJVzlUs
 
 ## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 247,244회 · 2일 전
+- 채널 KBS Drama · 조회수 247,829회 · 2일 전
 - `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
 
 ## [1차 티저] ‘구마사제’ 이준혁, 입시 지옥 파고든 악령에게서 아이들 구하기 위한 영혼 건 사투💥ㅣ‘각성’ 1/15[금] 오후 9시 50분 SBS 첫 방송
-- 채널 SBS 스브스 Drama · 조회수 214,418회 · 1일 전
+- 채널 SBS 스브스 Drama · 조회수 215,331회 · 2일 전
 - `@youtube tfzCibhB5Zo` · https://www.youtube.com/watch?v=tfzCibhB5Zo
 
 ## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
-- 채널 JTBC Drama · 조회수 147,669회 · 6일 전
+- 채널 JTBC Drama · 조회수 147,904회 · 6일 전
 - `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
 
 ## [11화 예고] 당의 창과 신라의 방패가 만난다면... [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 140,853회 · 6일 전
+- 채널 KBS Drama · 조회수 141,016회 · 6일 전
 - `@youtube bKR2ApI4GnU` · https://www.youtube.com/watch?v=bKR2ApI4GnU
 
 ## 광인시에 영수네가 떴다 [가족계획 시즌2] 1, 2화 하이라이트
-- 채널 쿠팡플레이 Coupang Play · 조회수 132,332회 · 1일 전
+- 채널 쿠팡플레이 Coupang Play · 조회수 136,963회 · 1일 전
 - `@youtube h3-RHTR-CEQ` · https://www.youtube.com/watch?v=h3-RHTR-CEQ
 
 ## [79화 예고] 내 인생에 진짜는 아무것도 없어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 131,837회 · 5일 전
+- 채널 KBS Drama · 조회수 131,925회 · 5일 전
 - `@youtube 1RyUX46D1r4` · https://www.youtube.com/watch?v=1RyUX46D1r4
 
 ## [80화 예고] 사람 정리는 이렇게 하는 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 123,483회 · 4일 전
+- 채널 KBS Drama · 조회수 123,598회 · 4일 전
 - `@youtube kzitzS161hM` · https://www.youtube.com/watch?v=kzitzS161hM
 
-## [81화 예고] 내가 고작 할 수 있는 게 이런 거 밖에는 없어 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 114,408회 · 3일 전
-- `@youtube 48DPfVUOpJE` · https://www.youtube.com/watch?v=48DPfVUOpJE
-
 ## ＂조흥식이 어때서!＂박유나의 진심을 묻는 배정남 [사랑이 온다] | KBS 261219 방송
-- 채널 KBS Drama · 조회수 113,006회 · 0일 전
+- 채널 KBS Drama · 조회수 120,856회 · 1일 전
 - `@youtube OYR6rv59KS4` · https://www.youtube.com/watch?v=OYR6rv59KS4
 
-## [가족관계증명서 105회 예고] ＂엄청난 선물을 들고 올 거니까＂, MBC 261221 방송
-- 채널 MBCdrama · 조회수 94,620회 · 1일 전
-- `@youtube 4bBAVr7zIXc` · https://www.youtube.com/watch?v=4bBAVr7zIXc
+## [81화 예고] 내가 고작 할 수 있는 게 이런 거 밖에는 없어 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 114,444회 · 3일 전
+- `@youtube 48DPfVUOpJE` · https://www.youtube.com/watch?v=48DPfVUOpJE
 
 ## ［41회 예고］나만 빠져주면 되는 건가 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 91,730회 · 0일 전
+- 채널 KBS Drama · 조회수 98,595회 · 0일 전
 - `@youtube z5Vzr6ECwsA` · https://www.youtube.com/watch?v=z5Vzr6ECwsA
 
-## [5화 예고] 논란 터진 김우빈과 분란 생긴 야구부까지🤯 혼란 속 맞이한 1R 영인고전! 덕천고의 운명은? #기프트 EP.5
-- 채널 tvN DRAMA · 조회수 82,670회 · 6일 전
-- `@youtube RQNhpm-MJME` · https://www.youtube.com/watch?v=RQNhpm-MJME
+## [가족관계증명서 105회 예고] ＂엄청난 선물을 들고 올 거니까＂, MBC 261221 방송
+- 채널 MBCdrama · 조회수 95,405회 · 1일 전
+- `@youtube 4bBAVr7zIXc` · https://www.youtube.com/watch?v=4bBAVr7zIXc
 
 
 

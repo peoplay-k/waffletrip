@@ -577,10 +577,11 @@
     },
     {
       "date": "2026-12-20",
-      "collected": 4363,
-      "published": 216,
+      "collected": 4346,
+      "published": 264,
       "ours": 21,
       "failed_sources": [
+        "gn_focustaiwan_en",
         "guam_pdn",
         "guam_post",
         "kr_hotelavia",
