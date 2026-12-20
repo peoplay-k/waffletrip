@@ -60,15 +60,15 @@
   - vietnam.vn: 베트남항공은 이번 항공기 2대 추가 임대 계약을 통해 2027년 설 연휴 성수기 동안 국내선 노선에 약 450편의 항공편과 9만 석의 좌석을 추가할 수 있게 됩니다.
     https://www.vietnam.vn/ko/vietnam-airlines-thue-them-2-tau-bay-phuc-vu-cao-diem-tet-nguyen-dan-dinh-mui
 
+### 항공사들이 운항 횟수를 늘리면서, 호치민시에서 빈까지 가는 설 연휴 항공권 가격이 편도 600만 VND를 넘어섰습니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: (단찌신문) - 설 연휴 성수기 동안 호치민시에서 빈과 탄화로 가는 항공편이 며칠간 매진된 후, 현재 추가 좌석이 확보되었습니다. 항공사들은 항공기를 추가 투입하고 공급을 늘리기 위해 서두르고 있지만, 남은 티켓 가격은 여전히 ​​편도 500만~610만 VND 수준입니다.
+    https://www.vietnam.vn/ko/hang-tang-tau-bay-ve-tet-tphcm-vinh-hon-6-trieu-dong-chieu
+
 ### 하노이시는 18개의 지하철 노선을 개발할 계획입니다.
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: 하노이시청(TPO)이 발표한 100년 비전의 지하 공간 개발 계획안은 도시 전체 지하 공간을 4단계 깊이로 나누어 관리하고, 50미터보다 깊은 지역은 전략적 예비 구역으로 지정하는 내용을 담고 있습니다. 또한, 약 979km에 달하는 18개 도시철도 노선을 모두 지하로 건설할 계획입니다
     https://www.vietnam.vn/ko/ha-noi-dinh-huong-quy-hoach-18-tuyen-duong-sat-di-ngam
-
-### 나트랑 - 칸화성은 2027년 새해를 맞이하기 위한 일련의 축제와 카운트다운 행사를 시작합니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 2027년 새해 연휴를 맞아 나트랑은 축제 행사를 강화하고 있으며, 해변과 섬 관광이라는 강점을 바탕으로 예상되는 해외 관광객과 해외 거주 베트남인들의 유입으로 지역 관광 산업이 활성화될 전망입니다.
-    https://www.vietnam.vn/ko/nha-trang-khanh-hoa-tung-loat-le-hoi-dem-nguoc-chao-nam-moi-2027
 
 ## 코타키나발루
 
@@ -136,6 +136,11 @@
   - 디스커버리뉴스(DISCOVERYNEWS): [디스커버리뉴스=정기환 기자] 트리니티항공이 지난 18일 부산~하네다(도쿄) 노선에 신규 취항하며 영남권 출발 일본 노선 네트워크를 확대했다. 트리니티항공은 취항 당일 김해국제공항에서 신규 운항 기념 행사를 열었다.
     https://www.discoverynews.kr/news/articleView.html?idxno=1110291
 
+### 숙소·버스투어·e심까지 앱 하나로…클룩으로 줄인 겨울 삿포로 여행의 번거로움
+- 매체 1곳 · 동아일보
+  - 동아일보: 겨울철 일본 삿포로 여행은 눈길과 추위, 환승 대기 등으로 다른 계절보다 체력 소모가 크다. 그동안 자유여행객은 숙소, 당일 투어, 통신 상품을 서로 다른 채널에서 예약하고 출국 전후마다 바우처를 따로 찾아야 했다.
+    https://www.donga.com/news/Culture/article/all/20261220/135234625/1
+
 ### 닭한마리 먹으러 서울 그렇게 오더니…日 관광객들 '돌변'
 - 매체 1곳 · 한국경제
   - 한국경제: 닭한마리 먹으러 서울 그렇게 오더니…日 관광객들 '돌변' , 日 연말연시 해외여행지 지각변동 서울 제치고 타이베이 1위 대만 지방공항 노선 확대 효과 엔저에 해외여행비 1인당 291만원 해외여행객 80% 이상 아시아로 고물가에 일본인 76% &ldquo;여행 안 간다&rdquo;
@@ -145,11 +150,6 @@
 - 매체 1곳 · 주간경향
   - 주간경향: 일본을 여행 중인 아이들이 저녁만 되면 이상한 소리가 들린다고 한다. 귀에 거슬리는 금속성 소리다.
     https://weekly.khan.co.kr/article/202612192225001
-
-### “엔믹스 설윤·해원이랑 같이 일본 가시죠”…이스타항공의 계산된 마케팅
-- 매체 1곳 · 매일경제
-  - 매일경제: 한류스타 손 잡는 항공사 해외 소비자들 접점 확대 팬덤으로 항공 수요 공략
-    https://www.mk.co.kr/news/business/12238439
 
 ## 태국
 
@@ -228,6 +228,13 @@
   - 인더스트리뉴스: 
     https://news.google.com/rss/articles/CBMickFVX3lxTE16T2RMYkhVQ3R4Z0s4Q1prRm81WVdpSEZ4bU9EOF81QkZxamRJOUM0YUFTUGkyOWFMcFJPWml1N2ZRby1KVDJVMkswNjdQTHNjWjBuOEZFTE9TSXl4VVRrNTVsVjFHdXdMS0NFVGVrZndQQQ?oc=5
 
+### 고성 마동호·부안 줄포만 '생태관광지역' 신규 지정
+- 매체 2곳 · 뉴시스 · 연합뉴스  ← 여러 곳이 썼다
+  - 뉴시스: 
+    https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJdWk3VHpCelRYYWdrcXphMmVKYmFOOVotdm83eFFXUlgydDNIR3VuTXJsMUhXeDdHb00zMGpDV1JtNlo5R0lDVW1QTWVIa25ZdjI3b0MyelRUV1dDZzVrTWJR?oc=5
+  - 연합뉴스: (서울=연합뉴스) 옥성구 기자 = 람사르 습지로 지정된 경남 고성군 마동호와 전북 부안군 줄포만이 생태관광지역으로 새로 지정됐다.
+    https://www.yna.co.kr/view/AKR20261219030300530?section=local/all&input=feed_linkareer
+
 ### [주말여행가이드] 12월 국내 겨울여행 추천 3선…함평 겨울빛·부산 온천천·해남 땅끝마을
 - 매체 1곳 · 강릉뉴스  ← 여러 곳이 썼다
   - 강릉뉴스: 크리스마스와 연말연시를 앞두고 전국 곳곳이 아름다운 겨울 풍경으로 물들고 있다. 화려한 조명이 수놓은 겨울 정원과 따뜻한 온천, 붉은 태양이 떠오르는 겨울 바다는
@@ -241,13 +248,6 @@
     https://traveli.net/traveli/article-1797602792854-9986240d
   - 에너지뉴스: 부산에서 창업한 관광벤처기업 짐캐리(대표 손진현)가 16일 열린 시상식에서 ‘2026 한국관광의 별’ 국민 여행경험 혁신 서비스 부문 문화체육관광부 장관상을 수상
     https://www.2news.co.kr/news/articleView.html?idxno=35731
-
-### 부산 영도 옛 예비군훈련장, 숙박·레저 아우르는 관광단지로 탈바꿈
-- 매체 2곳 · 뉴스1 · 매일경제  ← 여러 곳이 썼다
-  - 뉴스1: 
-    https://www.news1.kr/local/busan-gyeongnam/6388159
-  - 매일경제: 지방공사 첫 국유지 위탁개발
-    https://www.mk.co.kr/news/culture/12235741
 
 ## 여행업계
 
@@ -547,7 +547,7 @@
     https://www.mhns.co.kr/news/articleView.html?idxno=773237
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 30개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 28개 확인, 사진 줄 2개)
 
 ### 🔥 화제(매체 25곳) [movie] ‘어벤져스’, 혹평에도 올해 최단 200만 돌파… ‘듄3’도 특별관 불티
 - 매체 1곳 · 이데일리
@@ -572,20 +572,20 @@
   - KBS 뉴스: 그룹 방탄소년단(BTS)의 정규 5집 '아리랑'(ARIRANG)이 영국 음악 전문지 NME가 선정한 '2026년 최고의 앨. ..
     https://news.kbs.co.kr/news/view.do?ncd=8743249
 
-### 🔥 화제(매체 6곳) [startrip] 놀면 뭐하니 95 서울가요제, 로이킴 대상
-- 매체 2곳 · MBC · bnt뉴스  ← 여러 곳이 썼다
-- 사진(자유 이용, 로이킴): `![로이킴 · 사진 dispatchsns · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/1/13/180531_%EB%A1%9C%EC%9D%B4%ED%82%B4.jpg)`
-  - bnt뉴스: 
-    https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Wjg0MXl0aWU3TEhXMnM1RHV3d2NyS2VtcC02Q3lWUl9obEpsRnlDYk9HRmpWLTJzeVY4MnlXRGJFVXRKVDVCNlc4X2daVE5OUGtPbTNNbzNYczV1eHlmVWtkblQ?oc=5
-  - MBC: TV 보다 더 큰 세상, iMBC
-    https://m.imbc.com/enews/view/528724
-
 ### 🔥 화제(매체 6곳) [startrip] 티모시 샬라메가 입은 ‘이 옷’에 中 발끈…‘듄3’ 시사회 줄취소 [월드픽]
 - 매체 2곳 · 서울신문 · 한국일보  ← 여러 곳이 썼다
   - 서울신문: 영화 듄: 파트 3의 주인공 의상이 달라이 라마에서 영감을 받았다는 발언이 나온 뒤 중국이 민감하게 반응했다. 중국 주요 도시에서 예정됐던 시사회가 잇따라 취소됐고, 듄3 측은 중국 공식 시사회와 관련 상영 행사를 모두 취소한다고 밝혔다.
     https://www.seoul.co.kr/news/international/2026/12/19/20261219500034
   - 한국일보: ① 듄3 의상 디자이너가 달라이 라마 복장에서 영감을 얻었다고 말한 뒤 중국에서 시사회가 잇따라 취소됐습니다. ② 베이징과 상하이 등 8개 도시 시사회가 갑자기 중단되면서 예매자에게 환불 안내가 발송됐습니다.
     https://www.hankookilbo.com/news/article/A2026121916480001024
+
+### 🔥 화제(매체 5곳) [startrip] 놀면 뭐하니 95 서울가요제, 로이킴 대상
+- 매체 2곳 · MBC · bnt뉴스  ← 여러 곳이 썼다
+- 사진(자유 이용, 로이킴): `![로이킴 · 사진 dispatchsns · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/1/13/180531_%EB%A1%9C%EC%9D%B4%ED%82%B4.jpg)`
+  - bnt뉴스: 
+    https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Wjg0MXl0aWU3TEhXMnM1RHV3d2NyS2VtcC02Q3lWUl9obEpsRnlDYk9HRmpWLTJzeVY4MnlXRGJFVXRKVDVCNlc4X2daVE5OUGtPbTNNbzNYczV1eHlmVWtkblQ?oc=5
+  - MBC: TV 보다 더 큰 세상, iMBC
+    https://m.imbc.com/enews/view/528724
 
 ### 🔥 화제(매체 5곳) [startrip] [OTT리뷰] 시즌2
 - 매체 3곳 · 씨네21 · 쿠팡 뉴스룸 · 톱스타뉴스  ← 여러 곳이 썼다
@@ -615,12 +615,17 @@
   - 연합뉴스: (서울=연합뉴스) 정래원 기자 = 할리우드 블록버스터 '어벤져스: 둠스데이'와 '듄: 파트 3'가 나란히 개봉한 지난 16일 미국 독립영화 감독. ..
     https://www.yna.co.kr/view/AKR20261218128700005
 
-### 🔥 화제(매체 3곳) [startrip] 송혜교, ‘핑계고’ 시상식서 신인상 "데뷔 30주년에 받아"
-- 매체 2곳 · JTBC · iMBC 연예  ← 여러 곳이 썼다
-  - JTBC: 
-    https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuVTROTUpjYmlEZXd3VnVFazY2TFpRbnRXZ0VRYm5UdGE2NG5fVy1iSzdDZ3lNMDFWNGxmb190NU1VTUdwTWs4ZXRfNVIzOEFCWS04dA?oc=5
+### 🔥 화제(매체 4곳) [startrip] 장항준 '서울국제영화대상 올해의 감독상 수상' [포토]
+- 매체 2곳 · bnt뉴스 · iMBC 연예  ← 여러 곳이 썼다
+- 사진(자유 이용, 장항준): `![장항준 · 사진 한국문화예술위원회(ARKO) · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/f/f7/%28%EC%A0%84%EC%B2%B4%29_%EC%95%84%EB%A5%B4%EC%BD%94_%EC%98%88%EC%88%A0-%EC%9D%B8%EB%AC%B8%EC%BD%98%EC%84%9C%ED%8A%B8_%EC%98%A4%EB%8A%98_%EC%9E%A5%ED%95%AD%EC%A4%80%28140515%29_24m57s.png)`
+  - bnt뉴스: 
+    https://www.bntnews.co.kr/article/view/bnt202612180025
+  - bnt뉴스: 
+    https://www.bntnews.co.kr/article/view/bnt202612180022
   - iMBC 연예: 
-    https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHZm44cldSOElHVzQ3bENaNFg5ZjFnb2ZJNUpQNG8yWERtcnYwekZmZlE1YTZYYmY0VnVKMjk5OVNmYzVVcjFCTTMxeDBCLUdvRDlvRUhOVm5tOXVfLVF4TA?oc=5
+    https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1YkZKTW0tdWkxOW92RlFpdm9aeDBScENPaUVEc0h1LUc2QWVlcExmcHQzWFp5cFIzaG5HWERyNWhzbU5rNnU0dHh0bDZaNXdURjQ1Y2RLSmZySXRwVTllMw?oc=5
+  - bnt뉴스: 
+    https://www.bntnews.co.kr/article/view/bnt202612180024
 
 ---
 거리 116건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
@@ -633,64 +638,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 812,151회 · 5일 전
+- 채널 JYP Entertainment · 조회수 812,362회 · 5일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
 
-## [놀면 뭐하니?] 미나미만의 음색으로 물든 먹먹한 무대, ＜날 위한 이별＞🎤, MBC 261219 방송
-- 채널 MBCentertainment · 조회수 655,035회 · 1일 전
-- `@youtube fHrDDVz7dJE` · https://www.youtube.com/watch?v=fHrDDVz7dJE
-
-## [놀면 뭐하니?] 거미가 부르는 ＜인디안 인형처럼＞🪩 하하X허경환이 함께하는 파워풀 퍼포먼스, MBC 261219 방송
-- 채널 MBCentertainment · 조회수 561,258회 · 1일 전
-- `@youtube wIIdqHwH9lI` · https://www.youtube.com/watch?v=wIIdqHwH9lI
-
-## [놀면 뭐하니?] 객석을 뜨겁게 달군 화려한 퍼포먼스!✨ 도훈X유노윤호의 ＜나를 돌아봐＞, MBC 261219 방송
-- 채널 MBCentertainment · 조회수 459,306회 · 1일 전
-- `@youtube r35Oyjr_FWg` · https://www.youtube.com/watch?v=r35Oyjr_FWg
-
 ## [41화 선공개] 네가 왜 거기서 나와 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 438,202회 · 0일 전
+- 채널 KBS Drama · 조회수 450,603회 · 1일 전
 - `@youtube pdBLecBOyPE` · https://www.youtube.com/watch?v=pdBLecBOyPE
 
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 431,101회 · 6일 전
+- 채널 KBS Drama · 조회수 431,231회 · 6일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
 
-## [놀면 뭐하니?] 로이킴의 ＜넌 할 수 있어＞🥹 객석에 감동과 울림을 전하는 목소리, MBC 261219 방송
-- 채널 MBCentertainment · 조회수 394,159회 · 1일 전
-- `@youtube lEzsClU6o7U` · https://www.youtube.com/watch?v=lEzsClU6o7U
-
-## [놀면 뭐하니?] 워워우 워우워~ 곽범X효연의 파워풀한 무대, ＜너는 왜＞🕺 , MBC 261219 방송
-- 채널 MBCentertainment · 조회수 328,607회 · 1일 전
-- `@youtube D_CkHuFJMJ8` · https://www.youtube.com/watch?v=D_CkHuFJMJ8
-
-## 로이킴×주우재×정승환, 감미로운 목소리로 파이널 무대 여는 ＜유재하 - 그대 내 품에＞🎵
-- 채널 SBS Entertainment · 조회수 316,667회 · 5일 전
-- `@youtube igMyy0fkaHs` · https://www.youtube.com/watch?v=igMyy0fkaHs
-
-## [놀면 뭐하니?] 많은 관객들을 울린 이선민의 감동적인 무대, ＜이등병의 편지＞🎵, MBC 261219 방송
-- 채널 MBCentertainment · 조회수 290,882회 · 1일 전
-- `@youtube E5xBR9YeEYA` · https://www.youtube.com/watch?v=E5xBR9YeEYA
-
 ## [12월 22일 예고] ‘GOOD 파트너’ 장나라×김혜윤, 크리스마스 앞두고 틈 친구들에게 닥친 위기🔥
-- 채널 SBS Entertainment · 조회수 288,085회 · 4일 전
+- 채널 SBS Entertainment · 조회수 288,313회 · 4일 전
 - `@youtube bRUKWJVzlUs` · https://www.youtube.com/watch?v=bRUKWJVzlUs
 
 ## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 256,611회 · 2일 전
+- 채널 KBS Drama · 조회수 256,611회 · 3일 전
 - `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
 
 ## [1차 티저] ‘구마사제’ 이준혁, 입시 지옥 파고든 악령에게서 아이들 구하기 위한 영혼 건 사투💥ㅣ‘각성’ 1/15[금] 오후 9시 50분 SBS 첫 방송
-- 채널 SBS 스브스 Drama · 조회수 227,618회 · 2일 전
+- 채널 SBS 스브스 Drama · 조회수 228,256회 · 2일 전
 - `@youtube tfzCibhB5Zo` · https://www.youtube.com/watch?v=tfzCibhB5Zo
 
 ## ［41회 예고］나만 빠져주면 되는 건가 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 156,523회 · 1일 전
+- 채널 KBS Drama · 조회수 157,974회 · 1일 전
 - `@youtube z5Vzr6ECwsA` · https://www.youtube.com/watch?v=z5Vzr6ECwsA
 
 ## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
 - 채널 JTBC Drama · 조회수 149,933회 · 6일 전
 - `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
+
+## [79화 예고] 내 인생에 진짜는 아무것도 없어  [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 133,237회 · 6일 전
+- `@youtube 1RyUX46D1r4` · https://www.youtube.com/watch?v=1RyUX46D1r4
+
+## [80화 예고] 사람 정리는 이렇게 하는 거야 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 124,665회 · 5일 전
+- `@youtube kzitzS161hM` · https://www.youtube.com/watch?v=kzitzS161hM
+
+## [가족관계증명서 105회 예고] ＂엄청난 선물을 들고 올 거니까＂, MBC 261221 방송
+- 채널 MBCdrama · 조회수 106,334회 · 2일 전
+- `@youtube 4bBAVr7zIXc` · https://www.youtube.com/watch?v=4bBAVr7zIXc
+
+## [12화 예고] 신라가 너희를 이길 수도 있는 것 아니겠는가 [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 84,182회 · 1일 전
+- `@youtube o-tXR-FlfIU` · https://www.youtube.com/watch?v=o-tXR-FlfIU
+
+## 신의 구슬 4회 예고편 - 반란을 일으키자는 겁니까?
+- 채널 JTBC Drama · 조회수 80,906회 · 7일 전
+- `@youtube lvH_pgLAaPM` · https://www.youtube.com/watch?v=lvH_pgLAaPM
+
+## [가족관계증명서 103회 예고] ＂이용당한 거라고요＂, MBC 261217 방송
+- 채널 MBCdrama · 조회수 80,617회 · 4일 전
+- `@youtube GpGHwaJojnQ` · https://www.youtube.com/watch?v=GpGHwaJojnQ
+
+## [가족관계증명서 101회 예고] ＂100억까지 가능할까요?＂, MBC 261215 방송
+- 채널 MBCdrama · 조회수 65,650회 · 6일 전
+- `@youtube opLXf0gf180` · https://www.youtube.com/watch?v=opLXf0gf180
 
 
 
@@ -751,16 +756,6 @@ Copyright © SBS & SBSi. All rights reserved.
 
 소련 해체 35년, 러시아는 어디로 가나 1991년 12월 26일, 크리스마스 다음 날. 세계 지도에서 강대국의 이름 하나가 사라졌다. 20세기 후반 미국과 양극 체제를 이루며 냉전을 이끌었던 초강대국 소비에트 연방, 소련의 붕괴였다. 그러나 소련 역사 70년의 유산은 러시아에 이어져, 오늘날까지 영향을 미치고 있다. 2026년 현재, 세계에서 가장 넓은 영토를 가진 나라이자, 핵보유국, UN 안보리 상임이사국인 러시아. 오늘날 러시아는 소련이라는 과거의 위상의 어디까지 이어받고, 붕괴된 소련과 무엇을 달리하며 향하고 있을까?12월 20일 KBS 1TV <이슈 PICK 쌤과 함께>에서는 상명대학교 역사콘텐츠학과 류한수 교수와 함께 소련 70년의 흥망 이후 러시아의 35년 굴곡을 되짚어보고, 향후 러시아의 향방이 세계정세를 비롯해 한반도에는 어떤 영향을 미칠지 가늠해본다. 트럼프의 ‘MY FRIEND’ 푸틴, 국제적 고립에서 벗어나다?! 지난 11월 중국 선전에서 APEC 정상회의가 열렸다. 사상 처음으로 미국과 중국, 러시아 3국 정상이 한자리에 모였다. 회담 이후 트럼프 대통령은 자신의 SNS에 푸틴과 악수하는 사진을 올리며 ‘MY FRIEND(나의 친구)’라는 문구를 달기도 했다. 이번 회담의 가장 큰 승자로 뽑힌 건 역시나 푸틴. 회담 결과가 어찌됐건 미중 정상과 한자리에 앉았다는 사실만으로도 정치적 존재감을 확인한 것이다. 류 교수는 세계 패권의 중심이 대서양에서 태평양으로 옮겨왔다는 의미로도 해석할 수 있다며, 러시아 역시 과거 소련이 그랬듯 강대국의 테이블에 앉아 영향력을 행사하려 한다고 설명한다. 소련에 위기가 닥치면 TV에 ‘백조의 호수’가 등장했다? 초강대국 소련의 두 얼굴 1991년 8월 19일, 소련 공산당 강경파가 쿠데타를 일으켰을 당시 소련의 TV에서는 발레 공연 ‘백조의 호수’가 방영됐다. 흥미로운 건 이전에도 소련에 국가적 위기가 닥쳤을 때 TV에 ‘백조의 호수’가 등장했다는 것. 그렇다면 한때 세계를 양분했던 초강대국 소련은 어떤 나라였을까. 스탈린의 경제개발 5개년 계획을 통해 급성장한 소련은 제2차 세계대전을 거치며 미국과 어깨를 나란히 하는 초강대국으로 올라섰지만, 그 이면에는 강제적인 농업 집단화로 인한 대기근과 대숙청 등 스탈린의 공포정치가 존재했다. 이에 류 교수는 초강대국 소련의 성장 과정과 그 이면을 짚어본다. 초강대국 소련의 몰락, 그리고 경제 회복과 함께 열린 푸틴의 시대 그렇다면 이토록 강성했던 소련은 왜 무너진 걸까. 류 교수는 경제 성장 둔화에 국제 유가 하락과 아프가니스탄 전쟁 장기화가 겹치면서 소련의 위기가 가속화됐다고 설명한다. 게다가 소련을 살리기 위한 고르바초프의 개혁과 개방이 오히려 사회주의 이념의 결속력을 약화시켰다는 것. 반면 2000년 집권한 푸틴에게는 유가 상승이 경제 회복의 호재가 됐다. 이에 류 교수는 초강대국 소련의 몰락부터 푸틴의 등장, 러-우 전쟁의 발발까지 30여 년의 역사적 흐름을 짚어본다. 5년째, 끝나지 않는 러-우 전쟁 러시아의 향방과 우리의 외교 전략은? 류 교수는 러-우 전쟁의 배경에는 소련 해체 이후 러시아가 잃어버린 국제적 위상에 대한 상실감도 깔려 있다고 분석한다. 옛 소련권을 중심으로 독자적인 세력권을 구축하려는 푸틴의 구상에서 빠질 수 없는 나라가 바로 우크라이나였다는 것. 최근 전면전 발발 이후 최대 규모의 포로 교환이 시작됐지만, 영토와 안보 문제를 둘러싼 양국은 여전히 종전의 돌파구를 찾지 못하고 있다. 그렇다면 안보와 경제로 러시아와 얽혀 있는 우리는 어떻게 해야 할까. 류 교수는 북러 관계와 별개로 러시아와의 소통 창구를 열어두고 우리 국익을 챙기는 것이 중요하다고 강조한다. 이에 러시아의 향방과 우리의 외교 전략을 짚어본다. KBS 1TV <이슈 PICK 쌤과 함께>는 지금 가장 핫한 이슈에 정통한 최고의 ‘쌤’을 초대해 지식부터 지혜와 통찰까지 배우는 강연 토크쇼다. KBS 이승현 아나운서가 사회를 맡고 있으며, 개그맨 유민상, 경제 유튜버 슈카, 유빈(오마이걸), 개그우먼 홍윤화가 함께한다. 제309회 ’소련 해체 35년, 러시아는 어디로 가나‘ 편은 2026년 12월 20일(일) 저녁 7시 10분 KBS 1TV에서 방송된다.
 
-## KBS2 주말드라마 사랑이 온다 · 41회 — 12/20 20:00 방송
-- 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/loveonthemenu
-- 보도자료 제목: [주말드라마 사랑이 온다] 12월 20일 예고편 / 20:00 방송
-- 유튜브 예고(공식 KBS Drama): `@youtube z5Vzr6ECwsA` — ［41회 예고］나만 빠져주면 되는 건가 [사랑이 온다] | KBS 방송
-- 사진(자유 이용, 출연자 하석진): `![하석진 · 사진 디스패치 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/0/0b/190604_%ED%95%98%EC%84%9D%EC%A7%84.jpg)`
-- 사진(자유 이용, 출연자 안희연): `![안희연 · 사진 Cheer on LE · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/d/db/180802_2018_%EC%BD%94%EB%A6%AC%EC%95%84_%EB%AE%A4%EC%A7%81_%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%28KMF%29_%EA%B3%A0%EC%B2%99%EB%8F%94_EXID_%ED%95%98%EB%8B%88_%EC%A7%81%EC%B0%8D_%281%29.jpg)`
-- 사진(자유 이용, 출연자 박유나): `![박유나 · 사진 WIP엔터테인먼트 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/7/73/Parkyoona2019.png)`
-
-41회 한결(윤하빈)은 다시 규림(안희연)의 품으로 돌아오지만, 어느새 친아빠 현범(양대혁)을 자연스럽게 ‘아빠’라 부른다. 그런 한결을 지켜보는 규림과 무진(하석진)은 각자 복잡한 마음을 감추려 애쓰는데...한편, 옥선(진경)과의 만남을 앞둔 석중(류승수)은 뜻밖의 사실을 알게 되면서 예상치 못한 행동에 나서는데...
-
 ## KBS1 상동, 리플레이 — 12/20 20:10 방송
 - 출처: KBS 미리보기 · https://program.kbs.co.kr/1tv/culture/sangdong
 - 보도자료 제목: [상동, 리플레이] [보도자료] 상동, 리플레이 
@@ -771,6 +766,8 @@ KBS UHD 특집 다큐멘터리 2부작 〈상동, 리플레이〉 마을을 지�
 - 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/munmu
 - 보도자료 제목: [대하드라마 문무] 12화 죽음이 연 문 / 12월 20일 21:20 방송
 - 사진(자유 이용, 출연자 장혁): `![장혁 · 사진 tenasia10 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/5/56/Jang-hyuk_in_2017_2.jpg)`
+- 사진(자유 이용, 출연자 김강우): `![김강우 · 사진 PARKJAEHWAN (kinocine.com) · CC BY-SA 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/7/7a/Kim_Kang-woo_in_Dec_2019_%28Revised%29.png)`
+- 사진(자유 이용, 출연자 박성웅): `![박성웅 · 사진 김등등 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/e/e1/160206_Park_Sung-woong_6_cropped.jpg)`
 
 이세민이 죽었다는 소식을 들은 연개소문은 신라 공격을 준비한다. 춘추는 법민을 당으로 보내고, 새 황제 이치를 만난 법민은 그의 욕망을 자극하는데...
 
@@ -805,6 +802,22 @@ EBS <AI 드라마 - 부활수업> '이상‘ 편,
 이상 편의 대사와 사유는 「오감도」·「거울」·「날개」를 비롯한 그의 작품과 생애 기록을 토대로 재구성됐다. 신범순 교수의 학술 자문을 거쳐, 도면과 숫자, 거울 같은 소재가 '분열된 자아'가 아니라 사람을 재고 나누는 근대 세계의 표상이며 이상은 그 세계를 비판적으로 바라보았다는 해석을 반영했다. AI가 대사를 자유롭게 생성하는 것이 아니라, 작품과 전문가 자문, 인간 작가의 집필을 거친 내용을 AI 기술로 시청각화하는 <AI 드라마 - 부활수업>의 제작 원칙은 이상 편에서도 그대로 적용됐다.
 역사 속 인물이 건네는 '부활수업'
 <AI 드라마 - 부활수업>은 차세대 제작 프로
+
+## MBC ? — 12/20 방송
+- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37057
+- 보도자료 제목: 탐사기획 [스트레이트] ‘기흥 3라인’의 아픈 아이들…반도체 호황의 이면
+
+* 방송 : 12월 20일(일) 저녁 8시 30분
+[스트레이트] ‘기흥 3라인’의 아픈 아이들…반도체 호황의 이면
+국내 반도체 기업들의 기록적인 호황. 삼성전자의 3분기 영업이익이 100조 원을 돌파하는 등 역대급 성과를 올리면서, 올해에 이어 내년에도 반도체 부문 직원들이 받을 성과급은 수억 원에 이를 전망이 나온다.
+하지만 이런 화려한 결실에서 철저히 소외된 이들이 있다. 청춘을 모두 이곳에 바쳤던 생산직 노동자들. 지난 2007년 급성골수성백혈병으로 황유미 씨가 숨진 뒤 하나둘 반도체 공장 직업병 피해자들이 드러났고, 유족들의 힘겨운 싸움을 벌인 끝에, 삼성은 2018년 공식 사과와 함께 보상을 약속했다. 하지만 지금도 중병에 걸리거나 목숨을 잃고도 제대로 보상받지 못한 피해자들이 적지 않다. 특히 노동자 본인뿐만 아니라 자녀들에게까지 심각한 장애와 질병이 대물림되고 있지만, 산업재해로 인정받는 길은 요원하기만 하다.
+과거 노동자들이 직접 유해 화학 물질을 다뤘던 공정은 상당 부분 개선됐다. 하지만 화학 물질로 설비를 정비하고, 폐기물을 처리하는 등의 위험한 공정은 여전히 사람의 손을 거쳐야 한다. 이 위험한 공정은 다른 색깔의 옷을 입고 최저임금 수준의 처우를 받는 하청업체 노동자들의 몫이다.
+<스트레이트>는 본인은 물론 자녀까지 심각한 질병으로 고통받고 있는 반도체 직업병 피해자들의 목소리를 직접 들어봤다. 또 반도체 공장에서 하청업체 노동자들이 겪고 있는 위험천만하고 불합리한 현실을 심층 보도한다.
+[스트레이트] 990원 남는 사장님의 호소…“민생은 몇 번째입니까?”
+지난 8일, 국회를 찾은 한 무리의 사람들. 거대 플랫폼들이 부과하는 막대한 수수료에 생존마저 위협받고 있는 자영업자들이었다. 이들은 의원회관 곳곳을 돌며, 제발 상임위 법안소위에서 온라인플랫폼법을 논의라도 해달라고 호소했다. 하지만 이들의 간절한 바람과는 달리, 이번에도 소위 안건에 올라가지 못했다. 22대 국회 시작과 함께 여야를 막론하고 비슷한 취지의 법안들이 발의됐지만, 올 한 해 이 법안이 소위에서 논의된 적은 단 한 번도 없다.
+다른 민생법안의 상황도 다르지 않다. 역대급 전월세난으로 고통받고 있는 서민들이 많지만, 주택공급 관련 법안들은 국회에 발목 잡혀 있고, 전세사기 피해자들을 구제하는 특별법 기한을 연장할 법안 등도 진전이 없다.
+조작기소특별법, 조희대 대법원장 탄핵 등 민감한 정치 현안에 여야 갈등이 극대화되면서 완전히 멈춰 선 국회. 올해 마지막인 임시국회 역시 사실상 휴업 상태다. 입법이 시급한 민생 법안은 뒷전으로 밀려 버린 상황. 정치권을 바라보는 시민들의 시선은 차갑기만 하다.
+<스트레이트>는 22대 국회에서 민생 법안들의 진행 상황을 심층 분석했다. 그리고 제 할 일을 제대로 하지 않고 있는 파행의 원인과 책임은 어디에 있는지 짚어본다.
 
 ## EBS 한국기행 — 12/21 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005738136
@@ -968,5 +981,3 @@ EBS <AI 드라마 - 부활수업> '이상‘ 편,
 [261219] 지식채널e 12월 21일~12월 23일 주요 방송 (월~수 밤 12시 40분, EBS1).hwp
 [261
 
----
-수집 실패: MBC 목록: timed out
