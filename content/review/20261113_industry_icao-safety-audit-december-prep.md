@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-7c6ce952ce38a343dbe470f104706ade07478bf7
 published_on: '2026-11-13'
+photo: /img/ai/20261113_industry_icao-safety-audit-december-prep.webp
 ---
 정부가 다음 달 예정된 국제민간항공기구(ICAO)의 항공안전평가에 대비해 관계기관 합동 점검에 들어갔다. 항공기 운항과 공항 안전 등 9개 분야의 국제기준 이행 상황을 살피고, 공항 안전감독을 맡을 전담 조직 신설도 추진한다.
 

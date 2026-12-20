@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-f8ff4e3797e7b73a5603b0f6c35788e7b21470f3
 published_on: '2026-10-31'
+photo: /img/ai/20261031_vietnam_phucat-second-runway-macau-charter.webp
 ---
 베트남 중부 자라이성의 푸깟공항이 두 번째 활주로를 열었다. 개통 첫날 마카오에서 출발한 국제 전세기가 새 활주로에 내렸고, 베트남 정부는 이 공항을 국제공항으로 키우겠다는 계획을 내놨다.
 

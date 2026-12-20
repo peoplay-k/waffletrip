@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-0901f9fbfd149932dea10bd228f0b587be22d1c3
 published_on: '2026-11-18'
+photo: /img/ai/20261118_korea_pohang-fireworks-festival-2026.webp
 ---
 '2026 포항국제불빛축제'가 19일 막을 올린다. 21일까지 사흘간 영일대해수욕장과 송도 포항구항 일원에서 열린다.
 

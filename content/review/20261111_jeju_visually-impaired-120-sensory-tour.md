@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-612ae2b353a8799238397a710a6645aaf4240e29
 published_on: '2026-11-11'
+photo: /img/ai/20261111_jeju_visually-impaired-120-sensory-tour.webp
 ---
 눈 대신 손끝과 귀, 코로 제주를 만나는 여행이 열리고 있다. 제주특별자치도와 제주관광공사는 지난 9일부터 11일까지 제주를 찾은 대한안마사협회 충북지회 소속 시각장애인 등 방문단 120여 명을 위해 맞춤형 여행 프로그램을 운영하고 있다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-f532604403da2055357c27a9c78bbd975fd18320
 published_on: '2026-10-26'
+photo: /img/ai/20261026_tv_kbs-ingangeukjang-tteokjip.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 편 · 떡집 사위 아베 신

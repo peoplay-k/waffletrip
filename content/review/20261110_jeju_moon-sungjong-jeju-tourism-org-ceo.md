@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-e1abbc1b4af755f7e068c7bca5f5d9701a53a3c7
 published_on: '2026-11-10'
+photo: /img/ai/20261110_jeju_moon-sungjong-jeju-tourism-org-ceo.webp
 ---
 제주관광공사가 새 사장 체제에 들어갔다. 제주관광공사는 9일 제주웰컴센터에서 제7대 문성종 사장 취임식을 열었다. 문 사장은 제주한라대학교 교수 출신으로, 임기는 2026년 11월 9일부터 2029년 11월 8일까지 3년이다.
 

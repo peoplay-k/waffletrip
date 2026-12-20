@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-ff56e9496aff99230ebd9baa472748a88f25dfd9
 published_on: '2026-11-07'
+photo: /img/ai/20261107_industry_jinair-q3-record-sales-japan.webp
 ---
 진에어가 일본 노선 확대 효과에 힘입어 3분기에 역대 최대 매출을 올리고 흑자로 돌아섰다.
 

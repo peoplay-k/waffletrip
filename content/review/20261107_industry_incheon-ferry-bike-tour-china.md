@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-ab181c7be6b5fcaf44aa8288545c5fb3f9f514a0
 published_on: '2026-11-07'
+photo: /img/ai/20261107_industry_incheon-ferry-bike-tour-china.webp
 ---
 중국 자전거 동호인이 자기 자전거를 배에 싣고 인천에 와서 달리는 관광상품이 나왔다. 인천시와 인천관광공사는 위동페리와 공동으로 한·중 카페리를 활용한 자전거 관광상품 '허벅허벅 인천(骑行仁川)'을 개발했다고 5일 밝혔다.
 

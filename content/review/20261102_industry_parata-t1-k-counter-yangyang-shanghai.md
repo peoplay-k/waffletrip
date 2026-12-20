@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-1600c84cabb93448882f2f7e5836e14d885a7714
 published_on: '2026-11-02'
+photo: /img/ai/20261102_industry_parata-t1-k-counter-yangyang-shanghai.webp
 ---
 파라타항공이 인천공항 체크인 카운터를 옮기고 겨울 노선 준비에 들어갔다. 12월에는 양양에서 중국 상하이로 가는 정기편을 새로 띄운다.
 

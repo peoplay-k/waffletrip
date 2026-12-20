@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-7cdea60fb421d7844a7d017ab352df4a3b3789dc
 published_on: '2026-11-09'
+photo: /img/ai/20261109_taiwan_taipei-deputy-mayor-daegu-tourism.webp
 ---
 대만 타이베이시 대표단이 자매도시 대구를 찾았다. 장온덕(張溫德) 타이베이시 부시장을 비롯한 대표단은 11월 6일 대구를 방문해 심영재 대구시 행정부시장과 두 도시의 교류 협력 강화 방안을 논의했다.
 

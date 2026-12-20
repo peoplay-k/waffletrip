@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-983afd1e0f072bb506a9f99fbbbbf33a36960937
 published_on: '2026-11-04'
+photo: /img/ai/20261104_movie_october-boxoffice-down21.webp
 ---
 10월 극장가가 한산했다. 한 달 동안 극장을 찾은 관객은 775만1,765명으로, 지난해 같은 달보다 약 21% 줄었다.
 

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-3468532701b640d67f152ea33d6c1bc92b373450
 published_on: '2026-11-16'
+photo: /img/ai/20261116_tv_tvn-100days-lie-ep12-13-trailers.webp
 ---
 tvN 첩보 로맨스 '100일의 거짓말'의 다음 회 예고가 잇달아 공개됐다. tvN DRAMA 공식 유튜브에 올라온 12화 예고는 조회수 33만 회를, 하루 뒤 올라온 13화 예고는 공개 당일 34만 회를 넘었다.
 

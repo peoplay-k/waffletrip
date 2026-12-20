@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-014f3a1ddbbc755d6a1c40c4098bbf7642115afb
 published_on: '2026-11-07'
+photo: /img/ai/20261107_korea_forest-100-best-travel-info.webp
 ---
 전국의 '대한민국 100대 명품숲' 위치와 주변 관광지를 여행정보 플랫폼에서 한 번에 찾아볼 수 있게 됐다. 숲길을 걷고 인근 관광지까지 이어 가는 산림관광 일정을 짜는 데 쓸 수 있다.
 

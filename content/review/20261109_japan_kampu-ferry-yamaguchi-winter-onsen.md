@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-35485a7f620f392992fa28f959aac0d2011f7a39
 published_on: '2026-11-09'
+photo: /img/ai/20261109_japan_kampu-ferry-yamaguchi-winter-onsen.webp
 ---
 부산에서 배를 타고 일본 온천 마을로 가는 겨울 여행상품이 나왔다. 부산과 시모노세키를 잇는 부관훼리는 겨울 성수기를 앞두고 일본 야마구치현과 기타큐슈 지역을 연계한 동계 여행상품을 선보였다.
 

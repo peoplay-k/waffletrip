@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-039c3543fce90402af47ff5c3297535d83e1de33
 published_on: '2026-10-30'
+photo: /img/ai/20261030_tv_kbs-sound-track-teaser.webp
 ---
 > **방송 정보**
 > 채널 · KBS | 프로그램 · KBS 드라마스페셜 2026 '사운드:트랙'

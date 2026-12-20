@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-cad1e163b20f3ddfc919412344572f18f0895eb9
 published_on: '2026-11-19'
+photo: /img/ai/20261119_industry_korea-china-fta-travel-agency-23regions.webp
 ---
 한국과 중국이 자유무역협정 서비스·투자 후속협상을 실질적으로 마무리했다.
 한국 여행사가 중국 현지에서 중국인 관광객을 직접 모집하는 길이 열린다.

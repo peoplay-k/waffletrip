@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-be98cf656416ab3c5173907c80ba28f629a3bd49
 published_on: '2026-11-08'
+photo: /img/ai/20261108_jeju_mosulpo-yellowtail-festival-1119.webp
 ---
 제주 겨울철을 대표하는 수산물 축제 '최남단 방어축제'가 19일부터 22일까지 나흘간 서귀포시 대정읍 모슬포항 일원에서 열린다. 올해로 26회째다.
 

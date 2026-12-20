@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-2c5005140198cddcd3b99a91595d629227a357cb
 published_on: '2026-11-06'
+photo: /img/ai/20261106_stage_dec-stage-shoot-the-crow-kbs-symphony.webp
 ---
 연말 공연 무대에 새 작품과 정기 공연이 잇따라 오른다.
 

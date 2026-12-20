@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-3d495b109193dbf636108e7b4822737f723d03c0
 published_on: '2026-11-01'
+photo: /img/ai/20261101_industry_airpremia-blackfriday-sale.webp
 ---
 에어프레미아가 인천 출발 전 노선을 대상으로 블랙프라이데이 할인 프로모션을 연다. 11월 2일부터 15일까지 공식 홈페이지와 모바일 앱에서 진행된다.
 

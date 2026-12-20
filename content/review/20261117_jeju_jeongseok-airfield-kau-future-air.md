@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6ef83b9de1bc04ad7d120d1c5c60f609dfc625a2
 published_on: '2026-11-17'
+photo: /img/ai/20261117_jeju_jeongseok-airfield-kau-future-air.webp
 ---
 제주도와 한국항공대학교가 제주 정석비행장을 미래 항공 기술 연구 기지로 바꾼다. 20여 년간 여객기 조종사를 길러 온 훈련장이 드론택시와 무인기를 시험하는 곳으로 옮겨 간다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c898ffe43655bf87a3323de91c71585ac29ceb18
 published_on: '2026-11-11'
+photo: /img/ai/20261111_music_txt-steal-the-wind-tour-trailer.webp
 ---
 그룹 투모로우바이투게더(TOMORROW X TOGETHER·TXT)가 새 월드투어의 막을 올린다. TXT는 월드투어 'STEAL THE WIND'의 공식 트레일러를 하이브 레이블즈 유튜브에 공개했다. 영상은 공개 하루 만에 조회수 24만 회를 넘었다.
 

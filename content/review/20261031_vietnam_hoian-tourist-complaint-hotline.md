@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-c062c1bc0ca5028c4bb70249207d308572ee19f6
 published_on: '2026-10-31'
+photo: /img/ai/20261031_vietnam_hoian-tourist-complaint-hotline.webp
 ---
 베트남 호이안을 찾는 관광객이 불만이나 의견을 접수할 수 있는 공식 핫라인이 생겼다. 접수된 내용은 24시간 안에 처리하는 것이 원칙이다.
 

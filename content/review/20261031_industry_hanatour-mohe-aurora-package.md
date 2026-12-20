@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-ade09ef8b01b89d9fc5ee9d212e058fdfef3728a
 published_on: '2026-10-31'
+photo: /img/ai/20261031_industry_hanatour-mohe-aurora-package.webp
 ---
 하나투어가 중국 최북단 도시 모허를 찾아 오로라를 노리는 겨울 상품 '하얼빈·모허 5일'을 출시했다. 오로라를 보려고 반드시 북유럽까지 갈 필요가 없다는 점을 앞세운 신상품이다.
 

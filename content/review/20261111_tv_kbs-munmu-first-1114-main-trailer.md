@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-1bc2f99595c7beaf3c010966e3b0f808f386cf9f
 published_on: '2026-11-11'
+photo: /img/ai/20261111_tv_kbs-munmu-first-1114-main-trailer.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 대하드라마 '문무'

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6a668033623dbcc6ee3ee5b4de3f7d0ef2a13adb
 published_on: '2026-11-10'
+photo: /img/ai/20261110_music_ebs-space-gonggam-dec-lineup.webp
 ---
 EBS는 음악 프로그램 '스페이스 공감'의 12월 공연 라인업을 공개하고 관객 모집을 시작했다. 일본 인디 록부터 힙합, 전자음악까지 폭을 넓혔고, 18일부터는 연말 기획 'SPACE NIGHT'가 네 번의 밤으로 이어진다.
 

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-3793d5cec20d6e6579c2971cd7952d25183dd927
 published_on: '2026-11-18'
+photo: /img/ai/20261118_industry_hanjin-travel-egypt-9days-charter.webp
 ---
 한진트래블이 이집트 9일 특가 상품을 출시했다.
 대한항공 직항 전세기를 타고 간다.

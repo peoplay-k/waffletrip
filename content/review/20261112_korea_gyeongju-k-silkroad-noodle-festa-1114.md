@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-0cc8b4fde6945eb138986941ac986a72fb960097
 published_on: '2026-11-12'
+photo: /img/ai/20261112_korea_gyeongju-k-silkroad-noodle-festa-1114.webp
 ---
 경주에서 세계의 국수를 맛보는 축제가 열린다. 경북문화관광공사가 주최하는 '2026 K실크로드 푸드 페스티벌–누들페스타'가 11월 14일부터 15일까지 이틀 동안 경주 APEC기념공원 백결공연장과 문화센터 일원에서 열린다.
 

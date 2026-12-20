@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-279c0390cd779f3fcb1e52f74f57209883e5986e
 published_on: '2026-11-06'
+photo: /img/ai/20261106_jeju_olle-walking-festival-stargazing-trip.webp
 ---
 가을 끝자락 제주에서 걷는 행사와 별을 보는 행사가 잇따라 열린다. '2026 제주올레걷기축제'가 5일 개막해 7일까지 이어지고, 14일에는 제주별빛누리공원에서 '별 볼 일 있는 천문 여행'이 열린다.
 

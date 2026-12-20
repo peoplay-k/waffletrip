@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-1c06456990d53e6be182e0b7e42ce7b7a0222cf2
 published_on: '2026-11-05'
+photo: /img/ai/20261105_music_rescene-pulse-with-melon-no1.webp
 ---
 그룹 리센느가 새 앨범을 내자마자 음원 차트 정상에 올랐다. 네 번째 미니앨범 'PULSE'의 타이틀곡 'With'가 발매 2시간 만에 멜론 TOP100 1위를 차지했다.
 

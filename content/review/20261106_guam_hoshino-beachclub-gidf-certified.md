@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-97e3b42a16639e741e090f073c23e2a1b1d5c223
 published_on: '2026-11-06'
+photo: /img/ai/20261106_guam_hoshino-beachclub-gidf-certified.webp
 ---
 괌에 해변에서 먹고 쉬고 즐길 수 있는 비치클럽이 처음으로 문을 열었고, 12월 초에는 국제 인증을 받은 무용 축제가 열린다. 연말 괌 여행을 계획하는 여행자가 일정에 넣을 만한 새 선택지가 두 가지 생겼다.
 

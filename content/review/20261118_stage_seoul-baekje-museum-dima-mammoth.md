@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-4c45a3565645822b555df3c7e83884b49e4459cf
 published_on: '2026-11-18'
+photo: /img/ai/20261118_stage_seoul-baekje-museum-dima-mammoth.webp
 ---
 서울백제어린이박물관이 빙하기 매머드를 주제로 한 특별전을 열었다.
 아기 매머드 '디마'를 따라가며 어린이들이 빙하기를 체험하는 전시다.

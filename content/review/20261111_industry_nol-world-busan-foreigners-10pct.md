@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-4d7e14103666221946942b186893a95c37ef4f5a
 published_on: '2026-11-11'
+photo: /img/ai/20261111_industry_nol-world-busan-foreigners-10pct.webp
 ---
 외국인 관광객을 부산으로 끌어오기 위한 할인 행사가 열린다. 놀유니버스가 운영하는 외국인 관광객 대상 여행·티켓 플랫폼 '놀 월드(NOL World)'는 부산관광공사와 협력해 'Your Perfect Busan Autumn Getaway' 프로모션을 11월 30일까지 진행한다고 10일 밝혔다.
 

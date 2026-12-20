@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-87905f5b578cf0546caec9e1a0ce1f29f1630de6
 published_on: '2026-11-17'
+photo: /img/ai/20261117_stage_frozen-musical-jan-tickets-26.webp
 ---
 뮤지컬 '겨울왕국' 한국 초연의 1월 공연 티켓이 26일 풀린다. 예매는 이날 오후 2시에 시작한다.
 

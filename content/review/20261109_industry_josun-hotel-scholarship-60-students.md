@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-1be2e0ca941ef6ec41ae1c179d08c746e0ddaafb
 published_on: '2026-11-09'
+photo: /img/ai/20261109_industry_josun-hotel-scholarship-60-students.webp
 ---
 호텔 업계가 관광 인재를 키우는 데 나섰다. 조선호텔앤리조트는 호텔과 관광, 조리 분야 진로를 준비하는 전국 관광특성화고 학생 60명에게 장학금을 지원한다고 8일 밝혔다.
 

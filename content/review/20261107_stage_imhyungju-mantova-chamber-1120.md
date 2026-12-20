@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-8377bdf8adea6f4be96185545cb973130b73da25
 published_on: '2026-11-07'
+photo: /img/ai/20261107_stage_imhyungju-mantova-chamber-1120.webp
 ---
 이탈리아 만토바 체임버 오케스트라가 처음으로 한국 무대에 서고, 테너 임형주가 협연자로 오른다.
 

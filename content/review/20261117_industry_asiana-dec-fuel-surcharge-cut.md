@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-0e98f75ff09544441dc71d066e03ba3bf7cb6415
 published_on: '2026-11-17'
+photo: /img/ai/20261117_industry_asiana-dec-fuel-surcharge-cut.webp
 ---
 아시아나항공이 2026년 12월 한국 출발 국제선 유류할증료를 내린다. 일본 노선은 편도 기준 최대 7,900원, 미주·유럽 등 장거리 노선은 2만8,700원 낮아진다.
 

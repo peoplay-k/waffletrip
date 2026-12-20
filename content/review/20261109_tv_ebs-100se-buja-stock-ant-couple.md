@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-73c87f509b13f2ae415446b521bba6d6d694e029
 published_on: '2026-11-09'
+photo: /img/ai/20261109_tv_ebs-100se-buja-stock-ant-couple.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 백세부자

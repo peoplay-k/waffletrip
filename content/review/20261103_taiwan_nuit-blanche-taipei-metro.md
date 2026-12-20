@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c0fc59bae00a19afbddf7c031923ca095afc3841
 published_on: '2026-11-03'
+photo: /img/ai/20261103_taiwan_nuit-blanche-taipei-metro.webp
 ---
 대만 타이베이의 밤을 예술로 채우는 '백야(Nuit Blanche) 예술축제'가 올해도 열렸다. 제11회 축제는 10월 31일(토) 밤 위안산 일대에서 시작해 1일(일) 새벽 막을 내렸다.
 

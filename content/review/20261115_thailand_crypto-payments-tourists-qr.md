@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d94c3e8d8b86af85da1d1e327406158106938d5d
 published_on: '2026-11-15'
+photo: /img/ai/20261115_thailand_crypto-payments-tourists-qr.webp
 ---
 태국에서 외국인 관광객이 가상자산으로 여행 경비를 낼 수 있는 길이 열렸다. 새 서비스 'WORPT'는 관광객이 가진 스테이블코인 USDT·USDC를 태국 바트화로 바꾼 뒤, 태국 전역의 QR코드 결제 가맹점에서 쓸 수 있게 한다.
 

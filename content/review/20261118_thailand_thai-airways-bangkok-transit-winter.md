@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-d1c1f47eed0edca983bd192bbc65478eb698d96b
 published_on: '2026-11-18'
+photo: /img/ai/20261118_thailand_thai-airways-bangkok-transit-winter.webp
 ---
 타이항공이 동계 시즌 인천~방콕 노선을 하루 3회 운항한다.
 방콕을 경유하는 태국 국내선과 이원 구간 판매에도 힘을 싣는다.

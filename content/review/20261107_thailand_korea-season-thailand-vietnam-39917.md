@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-f6b4f3118cff091f44efcb459b02be023eb00915
 published_on: '2026-11-07'
+photo: /img/ai/20261107_thailand_korea-season-thailand-vietnam-39917.webp
 ---
 태국과 베트남에서 열리는 한국문화 행사 '2026 코리아시즌'에 지금까지 3만9917명이 참여하거나 공연을 관람했다.
 

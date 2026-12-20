@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-6b74976ca8298c84d9e144965e05a11bdc69cf12
 published_on: '2026-11-06'
+photo: /img/ai/20261106_tv_ebs-extreme-jobs-fusion-tteok-egg-1107.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 극한직업

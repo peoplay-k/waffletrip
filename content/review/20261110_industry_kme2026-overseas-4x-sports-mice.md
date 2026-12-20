@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d6b1f8c84295f9aa20e36d512fb63716fe336e82
 published_on: '2026-11-10'
+photo: /img/ai/20261110_industry_kme2026-overseas-4x-sports-mice.webp
 ---
 국내 최대 MICE 전문박람회가 몸집을 키우고 있다. '2026 코리아 마이스 엑스포(KOREA MICE EXPO 2026·KME2026)'는 해외 참가자를 4년 만에 4배로 늘렸다. 한국MICE협회는 11월 6일 서울에서 기자간담회를 열고 KME2026의 주요 내용을 소개했다.
 

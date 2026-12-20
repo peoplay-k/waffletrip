@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-aa5817a94d022b31be47ab7c5974b982fe994529
 published_on: '2026-10-27'
+photo: /img/ai/20261027_tv_ebs-classic-parkyooshin.webp
 ---
 > **방송 정보**
 > 채널 · EBS FM(수도권 104.5MHz) | 프로그램 · 정경의 클래식 클래식 '수요 초대석' | 진행 · 정경

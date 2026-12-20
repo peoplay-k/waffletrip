@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-586f7653244196a79ef4a1bea277a927b19ff78e
 published_on: '2026-11-13'
+photo: /img/ai/20261113_tv_ebs-myeongui-aml-aging.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 명의 | 회차 · '노화로 인한 급성 골수성 백혈병, 50대 이후 생명을 위협한다!'

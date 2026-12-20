@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e5dfb472a4b4439105f3bf35c509b6685a79dfdc
 published_on: '2026-11-15'
+photo: /img/ai/20261115_industry_odyssey-residential-cruise-seized.webp
 ---
 '바다 위의 평생 거주지'를 내세웠던 미국 업체의 거주형 크루즈선이 운항을 멈춘 데 이어 압류됐다. 배에 타고 있던 승객 203명은 이미 내렸고, 미리 낸 선실 구매비와 이용료를 돌려받을 수 있을지는 불투명하다.
 

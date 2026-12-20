@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-d1107b67c2ca9fbe3612cf33ee7ae20d0848810a
 published_on: '2026-11-15'
+photo: /img/ai/20261115_japan-mounjaro-clinic-tour-products.webp
 ---
 해외에서 처방받은 비만치료제 마운자로를 국내에 가지고 들어올 수 있게 되면서, 일본 현지 진료와 관광을 결합한 여행상품이 등장했다. 일본 내 약값이 국내보다 상당히 싸다는 점에 착안한 상품이다.
 

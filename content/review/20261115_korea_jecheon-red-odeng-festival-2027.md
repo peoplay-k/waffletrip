@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-94f036c9073129245e0f27c36963f84a5bc9d968
 published_on: '2026-11-15'
+photo: /img/ai/20261115_korea_jecheon-red-odeng-festival-2027.webp
 ---
 충북 제천시가 겨울철 대표 먹거리인 빨간오뎅을 내세운 '제3회 제천빨간오뎅축제'를 2027년 1월 22일부터 24일까지 연다. 올해는 장소를 시내 중심 상권으로 옮겨 관광객이 찾아가기 쉽게 했다.
 

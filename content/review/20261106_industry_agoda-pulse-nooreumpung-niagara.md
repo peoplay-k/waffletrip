@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-63cf0c19d5e16f29b3940397341ebf1a69542383
 published_on: '2026-11-06'
+photo: /img/ai/20261106_industry_agoda-pulse-nooreumpung-niagara.webp
 ---
 내년 해외여행 수요는 횟수보다 질로 옮겨 갈 전망이다. 아고다가 한국을 포함한 아시아 여행 트렌드를 전망한 '2027 아시아 트래블 펄스' 보고서를 발표했다.
 

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-7faec9e850defce47c0629aca27ff7327104c08e
 published_on: '2026-11-18'
+photo: /img/ai/20261118_jeju_airport-main-second-airport-sub.webp
 ---
 제주의 두 공항이 맡을 역할에 대한 제주도의 구상이 나왔다.
 제주도는 제주공항과 제2공항의 역할 분담 의견을 제주지방항공청에 냈다고 17일 밝혔다.

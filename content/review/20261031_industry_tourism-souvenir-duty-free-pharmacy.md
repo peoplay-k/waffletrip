@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-d15a8ef8b4efc712ea41c2310da830217268c1d5
 published_on: '2026-10-31'
+photo: /img/ai/20261031_industry_tourism-souvenir-duty-free-pharmacy.webp
 ---
 한국관광공사가 대한민국 관광공모전 기념품 부문 수상작의 판매처를 면세점에서 약국까지 넓힌다. 외국인 관광객이 자주 찾는 쇼핑 거점에서 우리 관광기념품을 접할 기회를 늘리겠다는 취지다.
 

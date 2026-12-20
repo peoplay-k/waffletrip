@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-9b5f2304315a6dc4a75c0e7e61ee10e023193b91
 published_on: '2026-11-10'
+photo: /img/ai/20261110_tv_ebs-youth-route-redesign-ep2.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 특집 다큐 청춘, 경로의 재구성 | 회차 · 2부 '헤매 본 사람이 길을 찾는다'

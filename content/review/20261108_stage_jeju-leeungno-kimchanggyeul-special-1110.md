@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-230076eeb559221d8563424d6bbc831df9aca4f9
 published_on: '2026-11-08'
+photo: /img/ai/20261108_stage_jeju-leeungno-kimchanggyeul-special-1110.webp
 ---
 파리를 무대로 활동한 이응노와 김창열의 작품이 제주에서 한자리에 놓인다. 제주도립 김창열미술관이 10일 특별전 '이응노·김창열'을 열고 내년 3월 1일까지 이어 간다.
 

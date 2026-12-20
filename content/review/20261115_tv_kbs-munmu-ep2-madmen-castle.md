@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a0c403bc030c35d085b22c5f7bae24ba09aab5bd
 published_on: '2026-11-15'
+photo: /img/ai/20261115_tv_kbs-munmu-ep2-madmen-castle.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 문무 | 회차 · 2회

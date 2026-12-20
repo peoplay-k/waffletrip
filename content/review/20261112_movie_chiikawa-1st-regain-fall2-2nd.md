@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-afff89d289099f859acf5844d30c5de8d29873f7
 published_on: '2026-11-12'
+photo: /img/ai/20261112_movie_chiikawa-1st-regain-fall2-2nd.webp
 ---
 '극장판 치이카와: 인어 섬의 비밀'이 사흘 만에 박스오피스 1위로 돌아왔다. 11일 하루 1만 9,659명이 이 영화를 봤고, 누적 관객은 282만 5,115명이 됐다.
 

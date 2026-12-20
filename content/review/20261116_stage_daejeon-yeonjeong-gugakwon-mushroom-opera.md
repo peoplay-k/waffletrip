@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-19b2efe6d1a63e99439af673a27a4f8ee127fc3d
 published_on: '2026-11-16'
+photo: /img/ai/20261116_stage_daejeon-yeonjeong-gugakwon-mushroom-opera.webp
 ---
 서양 오페라에 국악기를 얹은 무대가 대전에서 열린다. 대전시립연정국악원은 2026 시즌공연으로 '국악기가 함께하는 오페라 버섯전'을 19일과 20일 이틀간 올린다고 밝혔다.
 

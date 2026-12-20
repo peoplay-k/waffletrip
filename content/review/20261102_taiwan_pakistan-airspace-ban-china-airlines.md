@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-0cc23faafb162aedee286e4fe98488674e151733
 published_on: '2026-11-02'
+photo: /img/ai/20261102_taiwan_pakistan-airspace-ban-china-airlines.webp
 ---
 파키스탄 정부가 대만 국적 항공사의 자국 영공 통과를 전면 금지했다. 대만 국적 항공사인 중화항공과 에바항공은 조치 이후 파키스탄 영공을 피해 항로를 바꿔 운항하고 있다.
 

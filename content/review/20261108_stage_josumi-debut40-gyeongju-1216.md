@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-45361acff4f827c1eb70068595df326c8b0b4095
 published_on: '2026-11-08'
+photo: /img/ai/20261108_stage_josumi-debut40-gyeongju-1216.webp
 ---
 소프라노 조수미가 세계무대 데뷔 40주년을 기념하는 무대를 경주에서 연다. 공연은 12월 16일 오후 7시 30분 경주예술의전당 화랑홀에서 열린다.
 

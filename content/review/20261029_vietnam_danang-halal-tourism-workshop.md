@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-37a1c67b6de7b4bec35b2f661511554a724cbb8f
 published_on: '2026-10-29'
+photo: /img/ai/20261029_vietnam_danang-halal-tourism-workshop.webp
 ---
 베트남 다낭시가 이슬람권 여행객을 겨냥한 할랄 관광 개발에 나선다. 27일 오전 다낭에서는 관련 국제 워크숍이 열려 해외 사례와 다낭의 가능성을 짚었다.
 

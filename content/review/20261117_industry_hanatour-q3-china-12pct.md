@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-e01a140558d34812e4235249f8beecb0c3063308
 published_on: '2026-11-17'
+photo: /img/ai/20261117_industry_hanatour-q3-china-12pct.webp
 ---
 하나투어의 올해 3분기 중국 여행 기획상품 이용객이 1년 전보다 12% 늘었다. 하나투어는 기존 주요 관광지에 더해 자연과 문화 체험을 앞세운 상품으로 중국 노선을 넓히고 있다.
 

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-a37ea2e4c9e66e8f55928939109a73a95d8b3dd2
 published_on: '2026-11-07'
+photo: /img/ai/20261107_industry_nolbu-citybus-passengers-30pct.webp
 ---
 서울 도심 관광버스 노랑풍선시티버스의 올해 누적 탑승객이 전년 같은 기간보다 약 30% 늘었다. 방한 외국인 관광객이 증가하면서 시티투어 이용도 함께 커졌다.
 

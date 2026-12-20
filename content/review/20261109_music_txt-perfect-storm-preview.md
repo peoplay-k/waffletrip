@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-639191668b05ffcf68febe5c5954b46c5047dc1b
 published_on: '2026-11-09'
+photo: /img/ai/20261109_music_txt-perfect-storm-preview.webp
 ---
 그룹 투모로우바이투게더(TOMORROW X TOGETHER·TXT)가 컴백을 앞두고 새 앨범의 노래를 먼저 들려줬다. TXT는 미니 9집 'PERFECT STORM'의 프리뷰 영상을 하이브 레이블즈 공식 유튜브에 공개했다. 영상은 공개 나흘 만에 조회수 72만 회를 넘었다.
 

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-ccc97123a2c05d9a7514e948baf7f12fcda0dc32
 published_on: '2026-11-01'
+photo: /img/ai/20261101_korea_yeosu-nangdo-carnival.webp
 ---
 전남 여수의 작은 섬 낭도에서 이어지던 전통 변장 축제 '낭도 카니발'이 50여 년 만에 모습을 되찾는다. 2026여수세계섬박람회 조직위원회는 박람회장에서 31일부터 11월 1일까지 이틀간 이 축제를 재현한다.
 

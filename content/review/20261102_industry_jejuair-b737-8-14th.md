@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-6c3373260fa1afbc224a276af69f3157b0f02c15
 published_on: '2026-11-02'
+photo: /img/ai/20261102_industry_jejuair-b737-8-14th.webp
 ---
 제주항공이 차세대 항공기 B737-8 14호기를 새로 들여왔다. 고유가로 연료비 부담이 커진 상황에서 연료 효율이 높은 신형기 중심으로 기단을 바꾸는 작업을 이어 가는 것이다.
 

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-e14dff9ee689f666315a5c565bda68af82f5d8b0
 published_on: '2026-11-17'
+photo: /img/ai/20261117_jeju_aclab17-2027-jeju-confirmed.webp
 ---
 제주특별자치도와 제주관광공사는 16일 2027년 열리는 '제17회 아시아유산균학회(ACLAB 17)'의 제주 개최가 최종 확정됐다고 밝혔다.
 

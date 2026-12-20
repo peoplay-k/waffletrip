@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-3fbcfb1b128170134ee702a3a189ab444b778836
 published_on: '2026-11-10'
+photo: /img/ai/20261110_stage_paris-opera-ballet-romeo-juliet-park-seye-1122.webp
 ---
 파리 오페라 발레의 '로미오와 줄리엣'이 22일 국내 극장에서 개봉한다. 한국인 최초로 이 발레단의 최고 등급인 에투알에 오른 발레리나 박세은이 줄리엣을 맡았다.
 

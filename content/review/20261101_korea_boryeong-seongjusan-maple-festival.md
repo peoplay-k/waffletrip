@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-d275cb244beac8b253b17d9953db31f599bb89fd
 published_on: '2026-11-01'
+photo: /img/ai/20261101_korea_boryeong-seongjusan-maple-festival.webp
 ---
 충남 보령의 대표 단풍 명소 성주산에서 늦가을 축제가 열린다. 보령시 성주면은 11월 7일 성주문화복지센터 일원에서 '제23회 성주산 단풍축제'를 개최한다.
 

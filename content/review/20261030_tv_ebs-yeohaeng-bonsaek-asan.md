@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c5b5b049234d56e9ebbcdc062067fe4b0707c5f5
 published_on: '2026-10-30'
+photo: /img/ai/20261030_tv_ebs-yeohaeng-bonsaek-asan.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 최태성 서경석의 여행본색

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-d4f89aad8041781a91d614089502feffcc8758e3
 published_on: '2026-11-18'
+photo: /img/ai/20261118_music_ampersandone-first-full-album-pathfinder.webp
 ---
 앰퍼샌드원이 첫 정규 앨범으로 돌아왔다.
 앨범 이름은 '패스파인더(PATHFINDER)'다.

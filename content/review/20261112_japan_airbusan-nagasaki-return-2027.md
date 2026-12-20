@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-1d6c666dca18d0ab8d9fde81b45fc23932bbc48d
 published_on: '2026-11-12'
+photo: /img/ai/20261112_japan_airbusan-nagasaki-return-2027.webp
 ---
 에어부산이 부산(김해)과 일본 나가사키를 오가는 직항 노선에 다시 취항한다. 내년 1~2월 주 3회 띄우며, 요금은 편도 12만 9,900원부터다.
 

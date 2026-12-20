@@ -23,6 +23,7 @@ sources:
 status: published
 published_id: c-9795a9c1ae81cb8c7dc87d7c4244ec99203e18ec
 published_on: '2026-10-30'
+photo: /img/ai/20261030_hawaii_maui-flood-hana-highway-closed.webp
 ---
 하와이 상공에 길게 머문 기압골이 마우이 카운티와 하와이섬에 며칠째 폭우를 뿌리면서 동부 마우이의 하나 하이웨이가 침수와 낙석으로 끊겼다. 기상 당국은 금요일부터 날씨가 차츰 나아지고 이번 주말에는 무역풍이 다시 불 것으로 내다봤다.
 

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-d62779992fd3d473b5284ee71ced2cf3ffcca3ee
 published_on: '2026-11-04'
+photo: /img/ai/20261104_jeju_jungsangan-village-stay-gyorae-geotrail.webp
 ---
 제주 관광이 해안을 넘어 중산간 마을로 넓어져야 한다는 분석이 나왔다. 중산간을 찾는 발길은 많지만 대부분 당일치기에 그쳐 마을 상권의 소비로 이어지지 못한다는 진단이다.
 

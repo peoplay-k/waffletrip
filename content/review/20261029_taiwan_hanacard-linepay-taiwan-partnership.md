@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-c5a85ae8b438201acf3b7b525bf06ab2fc3eb6c5
 published_on: '2026-10-29'
+photo: /img/ai/20261029_taiwan_hanacard-linepay-taiwan-partnership.webp
 ---
 하나카드가 대만 최대 모바일 결제 플랫폼 라인페이 대만과 손잡고 대만 관광객을 위한 모바일 직결 결제망을 구축한다. 서울 명동 등 핵심 상권에 몰렸던 방한 외국인의 결제망을 지방 상권과 소규모 가맹점까지 넓히는 것이 목표다.
 

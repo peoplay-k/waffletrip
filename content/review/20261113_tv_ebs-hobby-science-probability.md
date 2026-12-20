@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d006453b3d12acb0b843cad70bf8a4348f2069bc
 published_on: '2026-11-13'
+photo: /img/ai/20261113_tv_ebs-hobby-science-probability.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학 | 회차 · 109화 '확률, 왜 이렇게 맞히기 어려울까'

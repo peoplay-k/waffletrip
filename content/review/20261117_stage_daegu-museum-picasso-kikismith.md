@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-3f3f21940aff0b908809c2a8836e9930e7f90b3e
 published_on: '2026-11-17'
+photo: /img/ai/20261117_stage_daegu-museum-picasso-kikismith.webp
 ---
 대구미술관이 한·불 수교 140주년을 기념해 특별전 '피카소부터 키키스미스까지-모더니티의 초상'을 17일 개막했다. 전시는 2027년 3월 14일까지 이어진다.
 

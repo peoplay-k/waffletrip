@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-bdf9a03c3091b5c5b8fe52a7b61b444735cff708
 published_on: '2026-11-17'
+photo: /img/ai/20261117_industry_koreanair-pilots-union-tentative-deal.webp
 ---
 대한항공과 조종사 노동조합이 임금·단체협약 잠정합의안을 마련했다. 교섭이 접점을 찾으면서 조종사 파업은 피하게 됐다.
 

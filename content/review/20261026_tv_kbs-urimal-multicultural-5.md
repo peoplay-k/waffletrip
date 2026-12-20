@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-63e871d5435f5842aded59d2bc99c1a992f45283
 published_on: '2026-10-26'
+photo: /img/ai/20261026_tv_kbs-urimal-multicultural-5.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 우리말 겨루기 | 회차 · 다문화 청소년 특집 5부

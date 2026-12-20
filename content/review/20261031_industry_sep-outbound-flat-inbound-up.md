@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-2717da01fd5f6b8b818e747f48bc68d56602deb3
 published_on: '2026-10-31'
+photo: /img/ai/20261031_industry_sep-outbound-flat-inbound-up.webp
 ---
 9월 방한 외래관광객이 1년 전보다 21.1% 늘었지만, 국민 해외관광객은 1.5% 증가에 그쳤다. 들어오는 사람은 크게 늘고 나가는 사람은 제자리걸음인 흐름이 이어졌다.
 

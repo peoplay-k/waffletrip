@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e54757bfa8c84af97a4afd9e5d429a58d574fbdb
 published_on: '2026-11-10'
+photo: /img/ai/20261110_tv_ebs-architecture-quest-house-love.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 건축탐구 집 | 편 · 그 남자의 사랑법 나 그대에게 집을 드리리

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b93360b786064c6c0085595dc9f1ead115b6c8cc
 published_on: '2026-10-27'
+photo: /img/ai/20261027_tv_kbs-eommaga-michyeosseoyo-22.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 엄마가 미쳤어요 | 회차 · 22회

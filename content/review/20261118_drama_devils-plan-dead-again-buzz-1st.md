@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-c1d04e9f3abce65c5e75d022f8dbef6f31b8ae80
 published_on: '2026-11-18'
+photo: /img/ai/20261118_drama_devils-plan-dead-again-buzz-1st.webp
 ---
 '데블스 플랜: 데드 어게인'이 첫 주부터 화제를 모았다.
 공개 첫 주 TV·OTT 비드라마 화제성 1위에 올랐다.

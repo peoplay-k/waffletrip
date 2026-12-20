@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-5a71fe570a9394949d17ad17a6a899b9476adf7a
 published_on: '2026-10-30'
+photo: /img/ai/20261030_tv_ebs-hobby-science-star-death.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학

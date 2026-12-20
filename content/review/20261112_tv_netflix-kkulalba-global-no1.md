@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-c783128e2576d0465187f01aae7bc47f38fd8cd2
 published_on: '2026-11-12'
+photo: /img/ai/20261112_tv_netflix-kkulalba-global-no1.webp
 ---
 넷플릭스 시리즈 '꿀알바'가 세계 시청자를 사로잡았다. '꿀알바'는 공개 2주 차에 시청수 870만을 기록하며 넷플릭스 글로벌 TOP 10 비영어 쇼 부문 1위에 올랐다.
 

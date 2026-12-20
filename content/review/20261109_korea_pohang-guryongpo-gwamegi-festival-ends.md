@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-ac52fd53da99d9f9ad928b6ba1b479abce3925ff
 published_on: '2026-11-09'
+photo: /img/ai/20261109_korea_pohang-guryongpo-gwamegi-festival-ends.webp
 ---
 경북 포항의 겨울 별미 과메기를 앞세운 축제가 이틀 일정을 마치고 문을 닫았다. 포항시는 시민과 관광객 3,000여 명이 참여한 가운데 '제27회 포항 구룡포 과메기 축제'가 마무리됐다고 8일 밝혔다.
 

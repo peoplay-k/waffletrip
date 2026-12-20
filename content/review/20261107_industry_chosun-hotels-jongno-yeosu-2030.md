@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-8050bda4ad0d1fa53cdb82a982329db09075a5c4
 published_on: '2026-11-07'
+photo: /img/ai/20261107_industry_chosun-hotels-jongno-yeosu-2030.webp
 ---
 조선호텔앤리조트가 국내 호텔 사업을 본격적으로 넓힌다. 내년 서울 종로와 전남 여수에 새 호텔 두 곳을 열고, 이후에도 지방 도시로 거점을 늘려 2030년까지 국내 호텔을 14곳으로 만든다는 계획이다.
 

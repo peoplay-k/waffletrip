@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-de849d4effdd5ae6e4b5b5c654522f337372bccb
 published_on: '2026-11-10'
+photo: /img/ai/20261110_korea_busan-on-tour-citytour-spa.webp
 ---
 부산 여행에 '목욕'이 상품으로 들어왔다. 부산관광공사는 부산시티투어버스와 지역 온천·스파 시설을 연계한 웰니스 관광상품 '부산 온(溫) 투어(BUSAN ON TOUR)'를 출시한다고 9일 밝혔다.
 

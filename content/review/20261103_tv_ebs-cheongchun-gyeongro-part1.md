@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-39c3ed0d9bbe6f0057e160dc497405c592a9c0f1
 published_on: '2026-11-03'
+photo: /img/ai/20261103_tv_ebs-cheongchun-gyeongro-part1.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 특집 다큐 '청춘, 경로의 재구성'(5부작) | 회차 · 1부 '학생은 아니지만 청소년입니다'

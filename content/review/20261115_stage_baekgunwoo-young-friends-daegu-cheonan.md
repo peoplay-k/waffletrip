@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-6d12526773095a00ebe70bdcae48f43ba9ac30b0
 published_on: '2026-11-15'
+photo: /img/ai/20261115_stage_baekgunwoo-young-friends-daegu-cheonan.webp
 ---
 데뷔 70주년을 맞은 피아니스트 백건우(80)가 이달 말 대구에서 젊은 연주자들과 한 무대에 서고, 연말에는 천안에서 오케스트라와 협연한다.
 

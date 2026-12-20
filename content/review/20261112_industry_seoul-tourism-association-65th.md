@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-967be0ea8bf4c719831c58f207b954125c972078
 published_on: '2026-11-12'
+photo: /img/ai/20261112_industry_seoul-tourism-association-65th.webp
 ---
 서울 관광업계를 대표하는 단체가 65번째 생일을 맞았다. 서울시관광협회(STA)는 창립 65주년을 맞아 협회 사무처에서 내부 기념행사를 열고 서울 관광산업의 발전과 새로운 도약을 다짐했다.
 

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-5a49fb46ce017f2a68f74b33b13e97cf2462982b
 published_on: '2026-11-12'
+photo: /img/ai/20261112_tv_tvn-my-guilty-person-ep8-9-trailers.webp
 ---
 tvN 드라마 '나의 유죄인간'의 예고 영상이 공식 채널에서 꾸준히 재생되고 있다. tvN DRAMA 공식 유튜브의 8화 예고는 공개 이틀 만에 조회수 44만 회를, 9화 예고는 하루 만에 43만 회를 넘었다.
 

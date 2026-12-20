@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-f6eff734746668d1d99bdd53d5cdaee47d9a5397
 published_on: '2026-11-03'
+photo: /img/ai/20261103_guam_giaa-seat-capacity-down-23.webp
 ---
 괌으로 가는 하늘길이 크게 줄었다. 올해 11월 괌 노선의 좌석 공급과 운항 편수가 1년 전보다 20% 넘게 감소했다.
 

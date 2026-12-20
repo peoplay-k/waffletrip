@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6a815ae8e1099da60393fc8f825e9b704a2d2f93
 published_on: '2026-10-30'
+photo: /img/ai/20261030_tv_mbc-insaengdo-gakbon-jeonwon-ilgi.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 인생도 각본이 필요해 시즌2 | 회차 · 3회

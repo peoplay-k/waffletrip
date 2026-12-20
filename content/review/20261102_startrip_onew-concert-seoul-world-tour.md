@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-47b830910a513f94973cae74393f8281ab438149
 published_on: '2026-11-02'
+photo: /img/ai/20261102_startrip_onew-concert-seoul-world-tour.webp
 ---
 그룹 샤이니 멤버 온유가 서울 올림픽공원 올림픽홀에서 단독 콘서트 '2026 ONEW CONCERT [ONEW THE LIVE : Q] IN SEOUL'을 성공적으로 마무리했다. 솔로 아티스트로서 아시아 투어의 마지막 일정을 서울에서 치른 것이다.
 

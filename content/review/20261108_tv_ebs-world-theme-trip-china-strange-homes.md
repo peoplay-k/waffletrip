@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-adcc66bc461b7f47663113cc9a59e459b7c4ee1f
 published_on: '2026-11-08'
+photo: /img/ai/20261108_tv_ebs-world-theme-trip-china-strange-homes.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 편 · 여기 산다고? 중국

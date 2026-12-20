@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-23329b717e68bedd66ace4da88574f9bc7ab4db2
 published_on: '2026-11-16'
+photo: /img/ai/20261116_jeju_visa-free-entry-repeal-bill.webp
 ---
 제주에 적용되는 외국인 무사증(무비자) 입국 제도를 아예 없애자는 법안이 국회에 처음으로 발의됐다. 송언석 의원은 제주특별자치도의 외국인 무사증 입국 특례를 폐지하고 입국심사와 체류관리를 강화하는 내용의 제주특별법 개정안을 대표 발의했다.
 

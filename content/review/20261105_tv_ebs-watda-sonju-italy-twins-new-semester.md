@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-75810313e0266262ae84057a355e0275715ad5bd
 published_on: '2026-11-05'
+photo: /img/ai/20261105_tv_ebs-watda-sonju-italy-twins-new-semester.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 왔다! 내 손주 | 회차 · '이탈리아 쌍둥이 남매의 새 학기 대작전!'

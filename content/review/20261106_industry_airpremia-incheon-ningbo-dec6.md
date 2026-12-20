@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-8c016c91ab69778af8ecca55bd66132a268807cb
 published_on: '2026-11-06'
+photo: /img/ai/20261106_industry_airpremia-incheon-ningbo-dec6.webp
 ---
 에어프레미아가 12월 6일 인천과 중국 닝보를 잇는 정기노선을 연다. 회사가 중국 정기노선을 운항하는 것은 이번이 처음이다.
 

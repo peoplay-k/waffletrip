@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-911080ae79c0734a1878a80c581986a7ecc24b7d
 published_on: '2026-11-16'
+photo: /img/ai/20261116_hawaii-kauai-hurricane-lowell-emergency-extended.webp
 ---
 하와이 카우아이섬이 허리케인 로웰(Lowell)에 따른 비상 기간을 60일 더 늘렸다. 카우아이 군수는 비상 기간 연장을 발표하며, 그동안 면제해 온 폐기물 반입 수수료는 11월부터 다시 받는다고 밝혔다.
 

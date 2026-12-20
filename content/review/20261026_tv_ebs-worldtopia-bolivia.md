@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1b9d18a882ad5ed269fb4c3292e846af3f74809a
 published_on: '2026-10-26'
+photo: /img/ai/20261026_tv_ebs-worldtopia-bolivia.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 회차 · 1부(우유니 소금 사막과 사람들)

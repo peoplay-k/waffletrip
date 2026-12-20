@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-dda4fc663f21c9c54fdaacbe378f1372af543dba
 published_on: '2026-11-11'
+photo: /img/ai/20261111_industry_parata-incheon-shenzhen.webp
 ---
 파라타항공이 인천과 중국 선전을 잇는 정기 노선에 취항했다. 자사의 첫 중국 노선으로, 중국 네트워크 확대와 환승 수요 공략을 함께 겨냥한다.
 

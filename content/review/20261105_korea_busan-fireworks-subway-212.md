@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-6cef99eba4589b7bb01752739d29ddeaa27d5ed2
 published_on: '2026-11-05'
+photo: /img/ai/20261105_korea_busan-fireworks-subway-212.webp
 ---
 부산교통공사가 7일 광안리해수욕장 일대에서 열리는 제21회 부산불꽃축제에 맞춰 도시철도 1~3호선 열차를 212회 추가 운행한다. 관람객이 몰리는 역에는 안전인력 1341명을 두고, 혼잡이 심해지면 역 출입을 통제한다.
 

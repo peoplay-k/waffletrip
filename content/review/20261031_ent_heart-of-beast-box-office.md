@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-d8ac340a200c3f3a814bccd61d193f6c42f3a976
 published_on: '2026-10-31'
+photo: /img/ai/20261031_ent_heart-of-beast-box-office.webp
 ---
 브래드 피트 주연 '하트 오브 비스트'가 개봉 2일 차에 전체 박스오피스 1위에 올랐다. 그동안 1위를 지켜 온 극장판 '치이카와'의 장기 집권이 끝났다.
 

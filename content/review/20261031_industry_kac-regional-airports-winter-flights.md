@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-5113adf69bc73c2d82b4693e78a9c310204b6393
 published_on: '2026-10-31'
+photo: /img/ai/20261031_industry_kac-regional-airports-winter-flights.webp
 ---
 지방공항에서 떠나는 국제선 비행기가 이번 겨울 늘어난다. 한국공항공사가 전국 14개 공항의 국제선 운항을 11.6% 확대한다.
 

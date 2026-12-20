@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-78b4bcae86fa799f7ee546cf7c42235073feaa2a
 published_on: '2026-11-09'
+photo: /img/ai/20261109_industry_paxtour-urban-core-stay-americas.webp
 ---
 미주 여행상품의 틀이 바뀐다. 팍스투어는 도심 숙박을 중심에 둔 '어반 코어 스테이' 방식으로 미주 여행상품을 재정비한다고 밝혔다.
 

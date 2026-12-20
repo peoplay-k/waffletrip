@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-a80381ac635eae2293642810ed248dba85b236c7
 published_on: '2026-11-07'
+photo: /img/ai/20261107_tv_tvn-my-guilty-person-ep6-7-trailer.webp
 ---
 tvN 드라마 '나의 유죄인간'의 예고 영상이 공식 채널에서 잇따라 조회수를 끌어올리고 있다. tvN DRAMA 공식 유튜브에 올라온 7화 예고는 공개 사흘 만에 조회수 30만 회를, 6화 예고는 나흘 만에 23만 회를 넘었다. 두 영상을 합하면 50만 회가 넘는다.
 

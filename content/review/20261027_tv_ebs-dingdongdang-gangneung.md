@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-97d90436548181770be44ab5c0b9db27d62d6609
 published_on: '2026-10-27'
+photo: /img/ai/20261027_tv_ebs-dingdongdang-gangneung.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 딩동댕 딩동댕 | 편성 · 강릉 특집 2부작

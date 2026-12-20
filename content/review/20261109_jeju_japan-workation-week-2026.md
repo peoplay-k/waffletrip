@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-57dad2821561f1ec5e706a83435bab4579b03d6b
 published_on: '2026-11-09'
+photo: /img/ai/20261109_jeju_japan-workation-week-2026.webp
 ---
 일본의 원격근무자와 디지털노마드가 제주에서 일하면서 지역을 경험하는 체류형 상품이 운영됐다. 관광지를 훑고 지나가는 대신 일상 업무를 제주에서 이어 가도록 짠 일정이다.
 

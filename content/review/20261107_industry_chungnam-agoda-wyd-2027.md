@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-ddcbf10faebcff012d52cffab0e40c66b816983b
 published_on: '2026-11-07'
+photo: /img/ai/20261107_industry_chungnam-agoda-wyd-2027.webp
 ---
 충청남도가 2027년 세계청년대회를 앞두고 글로벌 숙박 예약 플랫폼과 손을 잡았다. 충남도는 6일 도청 상황실에서 아고다와 '2027 세계청년대회 연계 충남 관광 활성화 및 국내외 관광객 유치를 위한 업무협약'을 맺었다. 협약식에는 박수현 충남지사와 이준환 아고다 동북아시아 대표 등이 참석했다.
 

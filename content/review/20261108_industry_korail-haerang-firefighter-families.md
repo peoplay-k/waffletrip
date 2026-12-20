@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c6006f07f6ee6513826664661d73fa33946737fc
 published_on: '2026-11-08'
+photo: /img/ai/20261108_industry_korail-haerang-firefighter-families.webp
 ---
 코레일관광네트웍스가 제64주년 소방의 날을 이틀 앞두고 순직 소방공무원 유가족을 레일크루즈 '해랑'에 초청했다. 7일부터 8일까지 1박 2일 일정으로 남도를 돈다.
 

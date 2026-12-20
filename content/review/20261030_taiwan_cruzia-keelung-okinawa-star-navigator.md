@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-ecbeb33a485870ec1dc6d78357db729a253ff747
 published_on: '2026-10-30'
+photo: /img/ai/20261030_taiwan_cruzia-keelung-okinawa-star-navigator.webp
 ---
 크루즈 예약 플랫폼 크루지아가 대만 기륭항에서 출발하는 스타드림 크루즈의 '스타 내비게이터' 운항 일정을 공개했다. 대만 도시 관광과 일본 오키나와 크루즈를 한 여정으로 묶을 수 있는 동선이다.
 

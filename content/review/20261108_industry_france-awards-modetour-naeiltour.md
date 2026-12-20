@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-c21682545918827ac5eabfa29dc189a1e42ddeea
 published_on: '2026-11-08'
+photo: /img/ai/20261108_industry_france-awards-modetour-naeiltour.webp
 ---
 프랑스관광청이 프랑스 여행 시장에 기여한 국내 여행사들에 상을 줬다. 프랑스관광청이 주관한 '제3회 프랑스 어워즈(France Awards)' 시상식이 10월 28일 서울 중구 앰배서더 서울 풀만 호텔에서 열린 '프렌치 데이즈 인 서울 2026' 공식 VIP 갈라 디너에서 진행됐다.
 

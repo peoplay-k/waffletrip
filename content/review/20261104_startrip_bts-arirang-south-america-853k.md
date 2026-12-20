@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-d05e0d9dd0540fcd86feff8936d07eb85c873b63
 published_on: '2026-11-04'
+photo: /img/ai/20261104_startrip_bts-arirang-south-america-853k.webp
 ---
 방탄소년단(BTS)이 남미 투어를 모두 매진으로 마쳤다. 월드투어 '아리랑(ARIRANG)'의 남미 일정에서 5개 도시 14회 공연으로 85만3천 명을 모았다.
 

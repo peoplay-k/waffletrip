@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-9038b8d49c812d1050ce5f312ff9d6c2081b12d6
 published_on: '2026-11-03'
+photo: /img/ai/20261103_jeju_biennale-free-admission-1103.webp
 ---
 제5회 제주비엔날레가 막을 내리기 전 문을 활짝 연다. 3일부터 모든 전시장을 무료로 개방한다.
 

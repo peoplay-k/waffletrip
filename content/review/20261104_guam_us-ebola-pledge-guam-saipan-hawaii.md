@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-1401471e7e4b98addd56b3fdc8394f16ab78572e
 published_on: '2026-11-04'
+photo: /img/ai/20261104_guam_us-ebola-pledge-guam-saipan-hawaii.webp
 ---
 미국으로 가는 항공편을 타려면 4일 오후부터 에볼라 관련 서약서를 내야 한다. 미국 본토는 물론 하와이와 미국령 괌·사이판으로 가는 승객도 모두 대상이다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c09c50997ecf434fbc030100d97041be3c0bfe86
 published_on: '2026-11-15'
+photo: /img/ai/20261115_korea_miryang-india-yoga-healing-tourism.webp
 ---
 경남 밀양시가 인도의 요가·명상 전문기관과 손잡고 치유관광 사업에 나선다. 요가와 명상 체험을 체류형 웰니스 관광으로 확장해 글로벌 치유관광도시로 자리 잡겠다는 구상이다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-76ec5479559bb0d444e5efa90c83dc3e0c29eedb
 published_on: '2026-11-08'
+photo: /img/ai/20261108_thailand_koh-chang-island-fee-debate.webp
 ---
 태국의 섬 여행에 '입도료'가 붙을지 모른다. 태국은 동부의 섬 꼬창을 찾는 관광객에게 새로 요금을 받는 방안을 검토하고 있다. 섬의 자연을 지키는 데 쓸 재원을 마련하려는 것이다.
 

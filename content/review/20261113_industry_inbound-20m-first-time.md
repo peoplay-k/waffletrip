@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-fb86420153f3a00abd9e95ba0096d6cf4f617fcf
 published_on: '2026-11-13'
+photo: /img/ai/20261113_industry_inbound-20m-first-time.webp
 ---
 올해 한국을 찾은 외국인 관광객이 사상 처음으로 연간 2,000만 명을 넘어섰다. 외래 관광객이 1,000만 명을 처음 돌파한 2012년 이후 14년 만에 규모가 두 배가 됐다.
 

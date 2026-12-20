@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-b1e57139985bc571704b0787a7959978af7faf83
 published_on: '2026-10-27'
+photo: /img/ai/20261027_industry_expedia-unpack27-busan.webp
 ---
 호텔스닷컴이 공개한 익스피디아 그룹의 2027년 여행 트렌드 보고서 '언팩 27'에서 한국인 95%가 여가 목적의 1박 호텔 숙박을 계획하고 있는 것으로 나타났다. 부산은 '2027 올해의 여행지' 10곳 가운데 한국 도시로는 유일하게 이름을 올렸다.
 

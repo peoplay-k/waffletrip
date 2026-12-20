@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-3723bbfbed58dd13cb9641fea804911c37af0bd5
 published_on: '2026-10-29'
+photo: /img/ai/20261029_industry_winter-air-japan-china.webp
 ---
 올겨울 국제선 하늘길이 코로나19 이전 수준을 넘어서며 확대된다. 다만 늘어나는 항공 공급은 일본과 중국 노선에 더욱 집중되는 모습이다.
 

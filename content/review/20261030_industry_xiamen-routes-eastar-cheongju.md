@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-778d45033cc640691bb0e8ce950593bf468980b4
 published_on: '2026-10-30'
+photo: /img/ai/20261030_industry_xiamen-routes-eastar-cheongju.webp
 ---
 중국 남부 휴양 도시 샤먼으로 가는 하늘길이 넓어진다. 이스타항공이 인천~샤먼 노선을 새로 열었고, 청주공항에서도 샤먼 직항이 처음 생긴다.
 

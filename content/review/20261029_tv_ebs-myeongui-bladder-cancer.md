@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1a2c0495110addeafbdf1c13d757162ef4211b59
 published_on: '2026-10-29'
+photo: /img/ai/20261029_tv_ebs-myeongui-bladder-cancer.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 명의

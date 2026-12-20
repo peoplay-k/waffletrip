@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-0e36794e47ec3a799897e91b8c9d1c894a27819b
 published_on: '2026-11-14'
+photo: /img/ai/20261114_industry_hotel-inheritance-deduction-bill.webp
 ---
 가업상속공제에서 빠질 위기에 놓인 호텔업을 구하기 위한 법안이 국회에 올라왔다. 호텔업의 특성을 고려해 가업상속공제를 계속 받을 수 있도록 하는 법안이 제출된 것이다.
 

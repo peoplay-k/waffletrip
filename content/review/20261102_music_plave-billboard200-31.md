@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-d7dc46fe8a9c38f06269fda6fcdf76eec4489d0e
 published_on: '2026-11-02'
+photo: /img/ai/20261102_music_plave-billboard200-31.webp
 ---
 버추얼 아이돌 그룹 플레이브가 미국 빌보드 메인 앨범 차트 '빌보드 200'에서 31위를 기록했다. 이 차트에서 낸 가장 높은 순위다.
 

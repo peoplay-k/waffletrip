@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-0bb136ddb4c6db18a90100897c73fe6b6359bb0c
 published_on: '2026-11-11'
+photo: /img/ai/20261111_taiwan_daegu-taipei-exchange-expand.webp
 ---
 대구와 타이베이의 교류가 관광을 넘어 첨단산업과 재난 대응으로 넓어진다. 타이베이시 장온덕 부시장을 비롯한 대표단이 지난 6일 대구를 찾아 대구시와 협력 확대 방안을 논의했다.
 

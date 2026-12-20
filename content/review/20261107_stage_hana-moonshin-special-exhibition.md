@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-49981624c64076916bd442dbfed01ce42c446724
 published_on: '2026-11-07'
+photo: /img/ai/20261107_stage_hana-moonshin-special-exhibition.webp
 ---
 하나은행이 한국 현대 조각가 문신(1922~1995)의 작품과 생전 기록물을 한자리에 모은 특별전 'MOON SHIN_하나가 되다'를 연다.
 

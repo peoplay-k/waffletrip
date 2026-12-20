@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-5db44efa757df90dee1229b9b804b6ddb5fb8da4
 published_on: '2026-11-01'
+photo: /img/ai/20261101_jeju_winter-offseason-domestic-seats-cut.webp
 ---
 제주를 찾는 내국인 관광객이 증가세에서 감소세로 돌아섰다. 겨울철 국내선 항공 공급까지 지난해보다 줄어들 것으로 예상돼 비수기 제주 관광이 더 움츠러들 전망이다.
 

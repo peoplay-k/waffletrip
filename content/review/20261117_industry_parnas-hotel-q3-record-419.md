@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-23494a07c13175b740415e6dd36d5392f79c925a
 published_on: '2026-11-17'
+photo: /img/ai/20261117_industry_parnas-hotel-q3-record-419.webp
 ---
 파르나스호텔이 분기 기준 가장 좋은 성적을 냈다.
 3분기 영업이익은 419억 원이다.

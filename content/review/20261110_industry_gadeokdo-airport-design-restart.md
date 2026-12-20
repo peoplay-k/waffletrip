@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-ed3f573c024b97f27cc571cfb5c5f567820e3942
 published_on: '2026-11-10'
+photo: /img/ai/20261110_industry_gadeokdo-airport-design-restart.webp
 ---
 가덕도신공항 부지조성공사가 실시설계 단계에 들어갔다. 공사비를 둘러싼 협의가 멈춘 뒤에도 2035년 개항 목표는 그대로 두고, 설계부터 먼저 진행하는 방식으로 일정을 이어간다.
 

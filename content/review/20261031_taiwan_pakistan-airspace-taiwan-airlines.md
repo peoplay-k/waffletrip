@@ -22,6 +22,7 @@ sources:
 status: published
 published_id: c-8fca0f0718b716e5097077637c9c58de1bec4a1a
 published_on: '2026-10-31'
+photo: /img/ai/20261031_taiwan_pakistan-airspace-taiwan-airlines.webp
 ---
 파키스탄이 대만 국적 항공사의 자국 영공 통과를 금지했다가 몇 시간 만에 이를 거둬들였다. 금지 기간 대만 항공사들은 파키스탄 영공을 피해 우회 비행을 해야 했다.
 

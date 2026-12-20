@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-5d9dadb5350de1ea20e574803678e893563062ac
 published_on: '2026-11-17'
+photo: /img/ai/20261117_industry_aman-atma-djokovic.webp
 ---
 아만 그룹이 6년 만에 새 호텔 브랜드를 선보였다.
 이름은 '아트마(ATMA)'다.

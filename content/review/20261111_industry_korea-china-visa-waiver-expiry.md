@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-d5387b958b55051c7c1ba6eb05fa11654c0a2212
 published_on: '2026-11-11'
+photo: /img/ai/20261111_industry_korea-china-visa-waiver-expiry.webp
 ---
 한국과 중국을 오가는 길을 터 준 무비자 제도가 연말을 기점으로 갈림길에 선다. 양국이 상대국 국민에게 적용해 온 무비자 입국 제도가 올해 말 나란히 종료를 앞두고 있다.
 

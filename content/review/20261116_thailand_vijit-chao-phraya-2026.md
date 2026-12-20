@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-02ad06da38119605ce45a42a1e33d9470afffa63
 published_on: '2026-11-16'
+photo: /img/ai/20261116_thailand_vijit-chao-phraya-2026.webp
 ---
 방콕의 밤 강변이 한 달 동안 빛으로 물든다. 태국관광청(TAT)은 짜오프라야강 강변에서 빛 축제 '비짓 짜오프라야(Vijit Chao Phraya) 2026'을 11월 13일부터 12월 13일까지 31일 밤 동안 연다고 밝혔다.
 

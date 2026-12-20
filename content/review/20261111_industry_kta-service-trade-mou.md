@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-e280d8d61c9e93f57339bd7974e722e4482efb98
 published_on: '2026-11-11'
+photo: /img/ai/20261111_industry_kta-service-trade-mou.webp
 ---
 한국관광협회중앙회가 한국무역협회를 비롯한 5개 기관과 손잡고 '서비스무역' 협력 체계를 만든다. 관광을 포함한 서비스 분야를 무역 플랫폼 안으로 끌어들이려는 첫 단계다.
 

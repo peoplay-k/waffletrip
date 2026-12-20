@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-ae892f57f2bd6b8efacdf92af2a7481c54ee9db2
 published_on: '2026-11-10'
+photo: /img/ai/20261110_vietnam_hanoi-gia-binh-airport-rail-link.webp
 ---
 하노이가 공항과 도심을 철도로 곧장 잇는 방안을 서두르고 있다. 부 다이 탕 하노이 인민위원회 위원장은 11월 9일 자빈 국제공항 연결 계획과 도시철도 노선·역 위치 계획을 보고받는 회의를 주재했다. 부이 쑤언 중 건설부 차관도 회의에 참석했다.
 

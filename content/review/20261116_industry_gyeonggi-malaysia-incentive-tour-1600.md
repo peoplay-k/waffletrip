@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-b4052c9154041a5ea3bf66a8626bb39d3072a308
 published_on: '2026-11-16'
+photo: /img/ai/20261116_industry_gyeonggi-malaysia-incentive-tour-1600.webp
 ---
 말레이시아 기업 BE 인터내셔널(BE International) 임직원 1600여 명이 포상관광(인센티브 투어)으로 한국을 찾는다. 경기관광공사가 이 단체를 유치했다.
 

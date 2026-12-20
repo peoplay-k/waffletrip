@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-80944186c38ea4203236f9212800a84e21818845
 published_on: '2026-11-01'
+photo: /img/ai/20261101_tv_kbs-history-special-43.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 역사스페셜 시간여행자 | 회차 · 43회

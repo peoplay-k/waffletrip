@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-71a8f6e7a3e014609089d4558c9de60c01159954
 published_on: '2026-11-17'
+photo: /img/ai/20261117_thailand_thai-airways-tg925-delhi-diversion.webp
 ---
 타이항공 여객기가 엔진 이상으로 목적지를 바꿨다.
 독일 뮌헨에서 방콕으로 가던 TG925편이 인도 뉴델리로 비상 착륙했다.

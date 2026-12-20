@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-9e475602cee130bc4ecf2b494995b81c2d746c96
 published_on: '2026-11-07'
+photo: /img/ai/20261107_industry_kyowon-china-q4-bookings-853.webp
 ---
 교원투어 여행이지가 올해 4분기 출발 기준 중국 여행 상품의 모객 건수가 지난해 같은 기간보다 85.3% 늘었다고 밝혔다. 회사는 수요 회복에 맞춰 중국 프리미엄 패키지 구성을 넓힌다.
 

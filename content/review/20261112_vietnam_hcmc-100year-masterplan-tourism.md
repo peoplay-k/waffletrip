@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-3dcffcfd3ba3f5f4b26eea049a9c7f560a7e42df
 published_on: '2026-11-12'
+photo: /img/ai/20261112_vietnam_hcmc-100year-masterplan-tourism.webp
 ---
 베트남 최대 도시 호찌민시가 앞으로 100년을 내다보는 도시 마스터플랜을 짜고 있다. 이 과정에서 관광 산업을 도시 구조를 다시 짜는 핵심 축으로 넣어야 한다는 주장이 나왔다.
 

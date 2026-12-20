@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-28e39aa4377a1f1dd39ad81d42aa65adc71c99a2
 published_on: '2026-11-01'
+photo: /img/ai/20261101_tv_kbs-ssam-302-cancer-vaccine.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 이슈 픽 쌤과 함께 | 회차 · 302회

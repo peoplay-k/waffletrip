@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-13ddb227000c83ae33a637c8d47db7cd5c09fd3e
 published_on: '2026-11-09'
+photo: /img/ai/20261109_movie_chiikawa-weekend-first-2-7m.webp
 ---
 일본 애니메이션 '극장판 치이카와: 인어 섬의 비밀'이 주말 극장가 1위 자리를 되찾았다. '극장판 치이카와'는 11월 7일 '최종면접'을 제치고 박스오피스 1위에 올랐다. 엿새 만의 1위 복귀다.
 

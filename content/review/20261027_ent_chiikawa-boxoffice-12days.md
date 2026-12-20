@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-e009bd8060e09121312f9ec442f96bf8b85cebaa
 published_on: '2026-10-27'
+photo: /img/ai/20261027_ent_chiikawa-boxoffice-12days.webp
 ---
 일본 애니메이션 '극장판 치이카와: 인어 섬의 비밀'이 개봉 한 달 가까이 박스오피스 정상을 지키고 있다. 12일 연속 1위를 기록하며 누적 관객 약 224만 명을 넘어섰고, 2026년 개봉작 흥행 순위 10위에 올랐다.
 

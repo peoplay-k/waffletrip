@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-4fface693d476a5d5ad0f340c867052c89b87573
 published_on: '2026-11-07'
+photo: /img/ai/20261107_taiwan_yeogi-taiwan-tourism-promotion.webp
 ---
 여행·여가 플랫폼 여기어때가 대만관광청과 함께 대만 여행 할인 행사를 시작한다. 숙소와 항공권, 현지 투어를 한꺼번에 묶어 근거리 해외여행 수요를 겨냥했다.
 

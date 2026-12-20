@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-31f48bb4851e888fd431c1ae057b7820e74dccf1
 published_on: '2026-11-18'
+photo: /img/ai/20261118_tv_kbs-mom-gone-crazy-38.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 엄마가 미쳤어요 | 회차 · 38회

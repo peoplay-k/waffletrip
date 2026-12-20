@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-af37b844bcab0a86dbccf4da2b09d45f6144af17
 published_on: '2026-11-17'
+photo: /img/ai/20261117_music_girlset-young-and-dumb-mv-7m.webp
 ---
 GIRLSET의 새 뮤직비디오가 빠르게 재생되고 있다.
 JYP엔터테인먼트 공식 유튜브의 'GIRLSET "young & dumb" Music Video'는 공개 사흘 만에 조회수 699만 회를 넘었다.

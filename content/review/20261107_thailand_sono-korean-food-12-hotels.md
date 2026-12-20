@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-aec468d89d7611f643b15e40b98ecd19fbb3a959
 published_on: '2026-11-07'
+photo: /img/ai/20261107_thailand_sono-korean-food-12-hotels.webp
 ---
 소노인터내셔널이 태국과 인도네시아, 일본에서 운영하는 소노호텔앤리조트 12곳에 '한국의 맛'을 주제로 한 한식 식음료 메뉴를 선보였다.
 

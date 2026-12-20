@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-8de8b6f9dcd2384f1ab6753385ada8e553695523
 published_on: '2026-11-18'
+photo: /img/ai/20261118_industry_finnair-europe-16-routes-25pct.webp
 ---
 핀에어가 블랙프라이데이를 맞아 유럽 16개 노선 항공권을 최대 25% 할인한다.
 겨울 여행 수요를 겨냥한 특가 판매다.

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-87d3ea953c06ad044ae54007180a30e9696e34a5
 published_on: '2026-11-09'
+photo: /img/ai/20261109_industry_incheon-qingdao-load-factor-sept.webp
 ---
 꽉 차서 날던 인천~칭다오 노선의 빈자리가 늘었다. 한국교통연구원의 9월 항공통계 자료에 따르면 인천~칭다오 노선의 평균 탑승률은 8월 94.7%에서 9월 80.3%로 내려갔다. 한 달 사이 14.4%포인트 떨어진 것이다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-f15091a56abc829bc5a770c612850d0598a3728b
 published_on: '2026-10-29'
+photo: /img/ai/20261029_industry_korea-grand-festival-regional-tourism.webp
 ---
 정부가 방한 외국인 관광객 3,000만 명 시대에 대비해 지역관광 중심의 성장 기반 확충에 나선다. 지방공항을 거점으로 한 관광권을 육성하고, 대규모 소비축제에 관광·문화 프로그램을 결합해 외국인의 지역 방문과 소비를 늘린다는 구상이다.
 

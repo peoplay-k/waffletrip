@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-ee43b74461acb902173df2dfd8a4ba32523c8933
 published_on: '2026-11-17'
+photo: /img/ai/20261117_taiwan_itf-busan-booth-visitors-survey.webp
 ---
 대만 여행객에게 부산은 이미 익숙한 여행지였다.
 대만에서 열린 관광박람회의 부산 홍보부스 방문객을 조사한 결과다.

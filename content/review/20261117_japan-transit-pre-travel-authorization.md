@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-3f56ca617fbdd8a263a915265d51be4bacb81801
 published_on: '2026-11-17'
+photo: /img/ai/20261117_japan-transit-pre-travel-authorization.webp
 ---
 일본 공항을 거쳐 가기만 해도 사전 인증이 필요해질 수 있다.
 일본 정부는 자국에 입국하지 않는 일부 환승객에게도 사전 여행 인증을 의무화할 방침이다.

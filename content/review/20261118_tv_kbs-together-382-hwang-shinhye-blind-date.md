@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-cc35337724c9bd1c352ef9802c09567503d91db0
 published_on: '2026-11-18'
+photo: /img/ai/20261118_tv_kbs-together-382-hwang-shinhye-blind-date.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 황신혜의 같이 삽시다 | 회차 · 382회

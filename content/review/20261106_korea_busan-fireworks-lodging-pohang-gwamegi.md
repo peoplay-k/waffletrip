@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-0bcd9e0bbabc6b7b4fcea4f7824242ba899d11c4
 published_on: '2026-11-06'
+photo: /img/ai/20261106_korea_busan-fireworks-lodging-pohang-gwamegi.webp
 ---
 7일 열리는 제21회 부산불꽃축제를 앞두고 행사장 주변 숙박요금이 평균 94.5% 올랐다. 부산시는 인상률이 상대적으로 낮은 '공정가격 숙박업소' 34곳을 골라 공개했다.
 

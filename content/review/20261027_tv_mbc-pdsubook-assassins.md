@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-bbb3c2bcf3849b8076552ea708fc8933d8b64aff
 published_on: '2026-10-27'
+photo: /img/ai/20261027_tv_mbc-pdsubook-assassins.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · PD수첩

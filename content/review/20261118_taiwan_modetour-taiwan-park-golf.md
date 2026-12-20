@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6f6858cfd4bb56223154468c2adbef887f62c6c2
 published_on: '2026-11-18'
+photo: /img/ai/20261118_taiwan_modetour-taiwan-park-golf.webp
 ---
 모두투어가 대만 파크골프 상품을 처음 선보였다. 36홀 라운드에 온천 휴양과 현지 관광을 묶어 시니어와 동호회 고객의 선택 폭을 넓힌다.
 

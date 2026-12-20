@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7568bea58be4a68bab525659e298b03569d1070c
 published_on: '2026-10-28'
+photo: /img/ai/20261028_ent_assassins-6weeks-boxoffice.webp
 ---
 허진호 감독의 영화 '암살자(들)'이 개봉 6주차에도 한국영화 박스오피스 1위 자리를 지켰다. 누적 관객 수는 338만명을 넘어섰다.
 

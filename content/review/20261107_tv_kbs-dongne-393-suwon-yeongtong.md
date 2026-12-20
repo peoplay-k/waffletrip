@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-8fd63629e93e829c69f04dc1a04854ba95e870f8
 published_on: '2026-11-07'
+photo: /img/ai/20261107_tv_kbs-dongne-393-suwon-yeongtong.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 동네 한 바퀴 | 회차 · 393화 '행복 곁에 산다 – 수원특례시 영통구' 편

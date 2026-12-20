@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-6bf29446a235b34dfda1a5ef8214f8a6f08ed26c
 published_on: '2026-11-06'
+photo: /img/ai/20261106_industry_jejuair-3q-operating-profit-549.webp
 ---
 제주항공이 3분기에 흑자로 돌아섰다. 제주항공이 11월 3일 공시한 2026년 3분기 잠정 실적에 따르면 별도 기준 매출은 4,896억원, 영업이익은 549억원이다. 지난해 같은 기간에는 영업 적자였다.
 

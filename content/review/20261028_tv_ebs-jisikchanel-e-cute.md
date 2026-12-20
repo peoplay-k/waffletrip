@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-1ee1d8b2ed15f4ac53fdbb43b4492e5fa38b425b
 published_on: '2026-10-28'
+photo: /img/ai/20261028_tv_ebs-jisikchanel-e-cute.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 지식채널e | 편 제목 · 귀여움이 세상을 구한다?

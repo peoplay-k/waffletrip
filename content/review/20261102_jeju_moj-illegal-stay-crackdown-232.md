@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6f296d3d36836a93cf7f80c12f9e0677b390813d
 published_on: '2026-11-02'
+photo: /img/ai/20261102_jeju_moj-illegal-stay-crackdown-232.webp
 ---
 법무부가 제주 무사증 입국 제도를 악용한 불법체류 단속에 나섰다. 3주간의 집중단속에서 232명을 적발했고, 무사증 외국인이 허가 없이 제주를 벗어나지 못하게 하는 확인 절차도 새로 만든다.
 

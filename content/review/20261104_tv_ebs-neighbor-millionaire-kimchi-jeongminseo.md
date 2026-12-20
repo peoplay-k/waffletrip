@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a6f578f90512557749dd0f6de256a0f7a4ed8955
 published_on: '2026-11-04'
+photo: /img/ai/20261104_tv_ebs-neighbor-millionaire-kimchi-jeongminseo.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 서장훈의 이웃집 백만장자

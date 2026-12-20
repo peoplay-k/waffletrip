@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-66d4e56a222c8f7277b0eaa8c90fd2a75f4b1cb9
 published_on: '2026-10-30'
+photo: /img/ai/20261030_tv_ebs-geukhanjikeop-buffet-refurb.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 극한직업 | 편 · 9,000원 뷔페식당과 리퍼브 할인매장

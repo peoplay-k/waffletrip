@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-121210c9f1b885ccbf023d99ad82a79c21eb903b
 published_on: '2026-11-01'
+photo: /img/ai/20261101_tv_kbs-loveotheryours-14-finale.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 너 말고 다른 연애 | 회차 · 14회(마지막회)

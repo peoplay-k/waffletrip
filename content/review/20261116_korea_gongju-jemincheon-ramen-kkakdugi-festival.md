@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-77848a0e5ddb1c14e7dc30f7c5331504cadfaf35
 published_on: '2026-11-16'
+photo: /img/ai/20261116_korea_gongju-jemincheon-ramen-kkakdugi-festival.webp
 ---
 충남 공주시 원도심 제민천 일대에서 라면과 깍두기를 주제로 한 작은 축제가 열린다. 공주시는 오는 21일 오전 11시부터 오후 5시까지 반죽동 당간지주공원 일원에서 '2026 공주 제민천 감성라면 & 깍두기 축제'를 개최한다고 밝혔다.
 

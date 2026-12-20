@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-471640aba8871ce66c6f06cc15da5f35c6fbc90a
 published_on: '2026-11-18'
+photo: /img/ai/20261118_tv_ebs-neighbor-millionaire-rice-cake.webp
 ---
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 서장훈의 이웃집 백만장자

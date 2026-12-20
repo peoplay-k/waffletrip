@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-635c962c72eab26de5e1a9ca9851641e6a1967d6
 published_on: '2026-11-04'
+photo: /img/ai/20261104_japan_korean-visitors-8-26m-asia-share.webp
 ---
 일본을 찾은 한국인이 올해 처음으로 연간 1,000만 명을 넘어설 가능성이 커졌다. 9월까지 누적 방문객이 이미 800만 명을 훌쩍 넘었다.
 

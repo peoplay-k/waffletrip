@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6096f3474106c2882947aed34c507978c930884a
 published_on: '2026-11-18'
+photo: /img/ai/20261118_tv_ebs-space-gonggam-han-youngae-50th.webp
 ---
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 스페이스 공감 | 특집 · 한영애 데뷔 50주년 '코뿔소'

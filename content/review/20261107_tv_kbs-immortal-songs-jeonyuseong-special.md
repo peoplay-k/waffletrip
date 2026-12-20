@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-916ec1456439c8f504f3c071f4dde19ffa854615
 published_on: '2026-11-07'
+photo: /img/ai/20261107_tv_kbs-immortal-songs-jeonyuseong-special.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 불후의 명곡 | 회차 · 전유성 없는 전유성 특집

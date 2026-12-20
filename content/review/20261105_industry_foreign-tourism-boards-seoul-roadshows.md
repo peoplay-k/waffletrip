@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-75333b44a89d6849c7ca3a63efb5bd7e09531e34
 published_on: '2026-11-05'
+photo: /img/ai/20261105_industry_foreign-tourism-boards-seoul-roadshows.webp
 ---
 10월 하순 해외 관광청들이 잇따라 서울을 찾아 한국 여행업계와 만났다. 단순 관광지 소개를 넘어 체류 일정을 늘리거나 새 목적지를 알리는 데 힘을 쏟았다.
 

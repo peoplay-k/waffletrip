@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-26046afd53b84d836a0a39471c5bc492e154ac6d
 published_on: '2026-11-13'
+photo: /img/ai/20261113_thailand_chiang-mai-airfares-yi-peng.webp
 ---
 태국 북부 치앙마이의 대표 축제를 앞두고 항공권 값이 치솟았다. 러이끄라통과 이뻥 축제 기간 방콕~치앙마이 왕복 항공권이 온라인 예약 사이트에서 최고 2만 8천 바트에 올라와 있다.
 

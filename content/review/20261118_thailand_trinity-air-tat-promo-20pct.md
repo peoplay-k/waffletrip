@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-3b5c2fc2b6c22496b396d0c5d4764328c7f57a00
 published_on: '2026-11-18'
+photo: /img/ai/20261118_thailand_trinity-air-tat-promo-20pct.webp
 ---
 트리니티항공이 태국정부관광청과 손잡고 태국행 항공권 할인에 나섰다.
 행사는 12월 13일까지 이어진다.

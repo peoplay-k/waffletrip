@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-340b06573c2ecb4a92f35094231361ee98968dc5
 published_on: '2026-11-07'
+photo: /img/ai/20261107_japan_visa-korean-premium-card-golden-week.webp
 ---
 일본을 찾은 한국인 여행객이 현지에서 쓰는 돈이 커지고 있다. 비자(Visa)의 결제 데이터에 따르면 일본 골든위크 기간 한국인의 프리미엄 카드 결제액은 1년 전보다 75% 늘었다. 1.75배로 불어난 셈이다.
 

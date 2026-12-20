@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-86fb9394679027094c8bebecaa8b06fcb981302a
 published_on: '2026-11-11'
+photo: /img/ai/20261111_jeju_china-southern-guangzhou-jeju-december.webp
 ---
 중국남방항공이 12월부터 광저우와 제주를 잇는 노선을 새로 연다. 올해 한국 시장 수송객이 27% 늘어 역대 최고를 기록한 데 따른 노선 확대다.
 

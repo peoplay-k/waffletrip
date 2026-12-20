@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-2eabaa7c05cf1f8662794bd8fffe16180fb0d5b5
 published_on: '2026-11-02'
+photo: /img/ai/20261102_korea_danyang-gugyeong-market-halloween.webp
 ---
 충북 단양의 대표 전통시장인 단양구경시장이 핼러윈을 맞아 마늘과 드라큘라를 한데 묶은 축제장으로 바뀌었다. 단양군은 1일 지난달 30일과 31일 시장 일원에서 'K-관광마켓 스마일 캠페인'이 열려 많은 방문객이 찾았다고 밝혔다.
 

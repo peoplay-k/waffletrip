@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-11a6dea56c893a41602629bbbe8bc745d92c317b
 published_on: '2026-11-07'
+photo: /img/ai/20261107_korea_busan-fireworks-today-kakao-kt.webp
 ---
 오늘(7일) 저녁 부산 광안리 밤하늘이 불꽃으로 물든다. 부산시는 7일 오후 7시부터 8시까지 광안리해수욕장과 이기대, 동백섬 일원에서 '제21회 부산불꽃축제'를 연다. 광안대교와 부산 앞바다를 배경으로 세 지점에서 불꽃을 쏘아 올린다.
 

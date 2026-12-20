@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-69463401f67b559f625fbb012e9ec4d0b6f631d1
 published_on: '2026-11-13'
+photo: /img/ai/20261113_korea_boryeong-cheonbuk-oyster-festival.webp
 ---
 충남 보령시 천북면 굴단지에서 14일부터 이틀간 제21회 천북굴축제가 열린다. 겨울 제철을 맞은 천북굴을 구이와 국밥으로 맛보고, 굴을 직접 까 보는 체험도 즐길 수 있다.
 

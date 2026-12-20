@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-3f1ebb66697936f35e52a3051f7a86ea3541a008
 published_on: '2026-11-13'
+photo: /img/ai/20261113_industry_hk-express-korea-1m-seongsu-popup.webp
 ---
 홍콩 저비용항공사 홍콩익스프레스가 한국 소비자를 직접 만나러 나섰다. 홍콩익스프레스는 12일 서울 성수동 언더스탠드에비뉴에서 '홍콩 갈 땐? 홍콩익스프레스항공'을 주제로 국내 첫 오프라인 소비자 대상 브랜드 행사를 열었다.
 

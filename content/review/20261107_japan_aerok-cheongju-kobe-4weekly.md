@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-098508035f4e960ec9e342922ac4ccf5eefd5d9e
 published_on: '2026-11-07'
+photo: /img/ai/20261107_japan_aerok-cheongju-kobe-4weekly.webp
 ---
 에어로케이항공이 청주와 일본 고베를 잇는 항공편을 주 4회 운항한다. 하루 세 차례 띄우는 청주-오사카 노선에 고베 노선이 더해져 청주에서 일본 간사이 지역으로 가는 선택지가 넓어졌다.
 

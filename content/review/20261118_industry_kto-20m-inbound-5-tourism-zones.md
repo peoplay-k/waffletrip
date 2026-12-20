@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-91b9466a157a495a4d406e9f01bd28dde125e041
 published_on: '2026-11-18'
+photo: /img/ai/20261118_industry_kto-20m-inbound-5-tourism-zones.webp
 ---
 올해 한국을 찾은 외국인 관광객이 사상 처음으로 연 2,000만 명을 넘어섰다.
 정부는 수도권에 몰린 수요를 지방으로 넓히기 위해 지방공항 중심의 '5대 관광권'을 만든다.

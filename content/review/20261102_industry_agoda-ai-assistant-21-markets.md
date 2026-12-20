@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-eb58be316b2088639d3023c64c8c01f03353e4cb
 published_on: '2026-11-02'
+photo: /img/ai/20261102_industry_agoda-ai-assistant-21-markets.webp
 ---
 온라인 여행 플랫폼 아고다가 AI 어시스턴트 서비스를 전 세계 21개 시장으로 확대했다. 이용자는 인공지능과 대화하는 것만으로 여행 계획부터 상품 예약까지 진행할 수 있다.
 

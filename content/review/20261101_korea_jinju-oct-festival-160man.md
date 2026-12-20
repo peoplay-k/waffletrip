@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-39114950042a9cb575887a89b7cf30c711b101f7
 published_on: '2026-11-01'
+photo: /img/ai/20261101_korea_jinju-oct-festival-160man.webp
 ---
 진주시가 올해 10월 연 축제에 160만명이 다녀갔다고 밝혔다. 외국인 방문객도 1만3천여명에 달해 글로벌 관광축제로 발돋움할 가능성을 확인했지만, 안전관리와 교통 혼잡, 편의시설은 내년에 보완해야 할 과제로 남았다.
 

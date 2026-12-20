@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-2ae50105fdeb8c40f5ba7891643cbcfca21b487d
 published_on: '2026-11-11'
+photo: /img/ai/20261111_guam_japan-china-shift-guam-saipan-half.webp
 ---
 국제선 여객은 늘었는데 괌·사이판을 찾는 여행객은 오히려 줄었다. 신혼여행지·가족여행지로 꼽혀 온 두 노선의 이용객이 큰 폭으로 빠지면서, 수요가 일본·중국 쪽으로 옮겨가고 있다는 분석이 나온다.
 

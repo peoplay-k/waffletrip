@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-10130cfc4aa8b79592589bc3da698400402ffda8
 published_on: '2026-11-02'
+photo: /img/ai/20261102_tv_yokmang-ui-deot-49.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 욕망의 덫 | 회차 · 49회

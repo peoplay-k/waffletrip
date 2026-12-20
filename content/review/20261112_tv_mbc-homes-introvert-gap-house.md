@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7d2dcc4206cf2d21c14563cbbcfdcaffb4da0549
 published_on: '2026-11-12'
+photo: /img/ai/20261112_tv_mbc-homes-introvert-gap-house.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 구해줘! 홈즈

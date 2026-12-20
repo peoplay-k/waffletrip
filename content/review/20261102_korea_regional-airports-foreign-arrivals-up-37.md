@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-832f23a4507e50bdab3736b3449fca7dcc9bfa14
 published_on: '2026-11-02'
+photo: /img/ai/20261102_korea_regional-airports-foreign-arrivals-up-37.webp
 ---
 수도권을 거치지 않고 지방공항으로 곧장 들어오는 외국인이 늘고 있다. 제주·김해·청주·대구공항을 통한 외국인 입국이 올해 들어 9월까지 약 324만 명으로 집계됐다.
 

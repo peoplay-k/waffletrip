@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b850337f08997943dc06545eafd87952ab6be572
 published_on: '2026-11-16'
+photo: /img/ai/20261116_taiwan_hot-spring-gourmet-carnival-2027.webp
 ---
 대만 관광당국이 진행하는 '2026-2027 대만 온천·미식 카니발'이 2027년 6월 30일까지 이어진다. 쌀쌀해지는 계절에 맞춰 온천과 현지 음식을 함께 즐기는 여행을 앞세운 행사다.
 

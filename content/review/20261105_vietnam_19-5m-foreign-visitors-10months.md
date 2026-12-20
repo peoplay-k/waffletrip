@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1c36a00a874666ebbba75c78b449951f11c1f141
 published_on: '2026-11-05'
+photo: /img/ai/20261105_vietnam_19-5m-foreign-visitors-10months.webp
 ---
 베트남을 찾는 외국인 관광객이 꾸준히 늘고 있다. 올해 1~10월 베트남을 방문한 외국인 관광객은 1,950만 명으로, 1년 전보다 13.8% 증가했다.
 

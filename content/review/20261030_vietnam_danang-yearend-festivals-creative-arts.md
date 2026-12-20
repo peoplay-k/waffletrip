@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-4208196a1153a6b5c9d2411ad3d375fe3f460331
 published_on: '2026-10-30'
+photo: /img/ai/20261030_vietnam_danang-yearend-festivals-creative-arts.webp
 ---
 베트남 다낭시가 연말을 축제와 예술 행사로 채운다. 문화·예술·유산·새해를 주제로 한 행사를 시내 곳곳에서 열고, 20개가 넘는 창의 체험 프로그램을 새 관광 상품으로 묶었다.
 

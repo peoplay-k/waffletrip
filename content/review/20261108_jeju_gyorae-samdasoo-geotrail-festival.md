@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-ab27d7b8feb856e8694160a7f21417e616adabfb
 published_on: '2026-11-08'
+photo: /img/ai/20261108_jeju_gyorae-samdasoo-geotrail-festival.webp
 ---
 제주 중산간 교래리에서 지질 자원을 따라 걷는 축제가 열리고 있다. '2026 교래 삼다수 마을 지질트레일 삼삼오오 걷기 축제'가 지난 6일부터 8일까지 사흘 동안 제주시 조천읍 교래리 삼다수 숲길 일대에서 진행 중이다. 개막식은 7일 열렸다.
 

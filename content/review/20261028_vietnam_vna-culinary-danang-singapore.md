@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-12ad81bb8eefb1278c44a3d10509c63faef83c2c
 published_on: '2026-10-28'
+photo: /img/ai/20261028_vietnam_vna-culinary-danang-singapore.webp
 ---
 베트남항공이 아시아 항공사 가운데 처음으로 '세계 최고 기내식 항공사'에 이름을 올렸다. 11월부터는 다낭과 싱가포르를 잇는 직항 노선을 매일 운항하며 국제선 노선도 넓힌다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7cb94ff915ce1c98c53064d8b725d882a7595d04
 published_on: '2026-11-12'
+photo: /img/ai/20261112_vietnam_haiphong-four-season-tourism-links.webp
 ---
 베트남 북부의 항구도시 하이퐁이 사계절 관광지로 발돋움하겠다고 나섰다. 하이퐁시는 11월 11일 관광 개발을 촉진하고 홍보하며 지역 간 연계를 넓히기 위한 컨퍼런스를 열었다.
 

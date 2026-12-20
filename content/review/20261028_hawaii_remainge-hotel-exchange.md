@@ -12,6 +12,7 @@ sources:
 status: published
 published_id: c-a6ff830afc02d1d29dc27f6c66e4be3c9ebaaa05
 published_on: '2026-10-28'
+photo: /img/ai/20261028_hawaii_remainge-hotel-exchange.webp
 ---
 하와이 카운티 주요 인사로 구성된 방문단이 인천 영종도 미단시티의 리메인지호텔을 찾아 명추국 회장과 회동했다. 양측은 인천국제영화제와 연계한 문화·예술 교류 가능성을 논의했다.
 

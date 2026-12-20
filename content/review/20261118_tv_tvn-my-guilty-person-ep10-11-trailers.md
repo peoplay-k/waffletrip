@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-0d059f716e6f9009d5efb11ba9bece9059e4a4f3
 published_on: '2026-11-18'
+photo: /img/ai/20261118_tv_tvn-my-guilty-person-ep10-11-trailers.webp
 ---
 tvN '나의 유죄인간'의 다음 회 예고가 잇달아 공개됐다.
 10화 예고는 공개 하루 만에 조회수 30만 회를, 11화 예고는 공개 당일 13만 회를 넘었다.

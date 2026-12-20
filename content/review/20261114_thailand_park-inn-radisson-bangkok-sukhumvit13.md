@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-7a3540870da2b56d90aaf980351208642093dfce
 published_on: '2026-11-14'
+photo: /img/ai/20261114_thailand_park-inn-radisson-bangkok-sukhumvit13.webp
 ---
 방콕 도심에 새 호텔 브랜드가 들어섰다. 래디슨 호텔 그룹은 '파크인 바이 래디슨 방콕 수쿰빗 13(Park Inn by Radisson Bangkok Sukhumvit 13)'을 열고 태국에서 운영하는 호텔을 늘렸다.
 

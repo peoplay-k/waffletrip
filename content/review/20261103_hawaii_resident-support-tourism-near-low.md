@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-6a36ec58c462391d18f3bafe232a9bef640fb1bc
 published_on: '2026-11-03'
+photo: /img/ai/20261103_hawaii_resident-support-tourism-near-low.webp
 ---
 하와이 주민들 사이에서 관광산업에 대한 지지가 식고 있다. 관광의 이득이 비용보다 크다고 보는 주민이 줄면서, 관광산업의 전반적 가치에 대한 지지도가 역대 최저 수준에 가까워졌다.
 

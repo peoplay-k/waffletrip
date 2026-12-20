@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-5e012c9999667abe804342c6a638b0552aa72b1d
 published_on: '2026-11-13'
+photo: /img/ai/20261113_vietnam_hanoigo-ai-360vr-platform.webp
 ---
 하노이 여행을 스마트폰으로 미리 둘러볼 수 있는 플랫폼이 나온다. 하노이시는 인공지능(AI)과 360도 가상현실(VR)을 결합한 문화관광 디지털 플랫폼 '하노이고(HanoiGo)'를 곧 운영한다.
 

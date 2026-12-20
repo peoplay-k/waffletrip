@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-4a6a351784b6fc898851b95d4ea8567ba878f410
 published_on: '2026-11-18'
+photo: /img/ai/20261118_vietnam_phuquoc-tourism-revenue-63tn-dong.webp
 ---
 베트남 휴양섬 푸꾸옥에 관광객이 몰리고 있다.
 올해 1~10월 푸꾸옥을 찾은 외국인 관광객은 200만 명을 넘었다.

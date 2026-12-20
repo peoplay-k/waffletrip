@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-3db644011ec0d163fa1ae0e22f68c56ee240cfe4
 published_on: '2026-11-18'
+photo: /img/ai/20261118_music_jennie-dracula-billboard-hot100-3rd.webp
 ---
 블랙핑크 제니가 호주 사이키델릭 록 프로젝트 테임 임팔라와 함께한 '드라큘라'가 미국 빌보드 메인 싱글 차트 '핫 100'에서 3위를 지켰다.
 이 곡은 59주째 차트에 이름을 올렸다.

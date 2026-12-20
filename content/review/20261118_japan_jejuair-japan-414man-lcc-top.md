@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-90362b044fadf1bcc32fc198e7feeb932dfc2e46
 published_on: '2026-11-18'
+photo: /img/ai/20261118_japan_jejuair-japan-414man-lcc-top.webp
 ---
 제주항공이 올해 일본노선에서 저비용항공사(LCC) 가운데 가장 많은 여객을 실어 날랐다.
 10개월 만에 지난해 연간 일본노선 수송 실적을 넘어섰다.

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-717343ea539ded252c099c1e2b5c44be1cba9cab
 published_on: '2026-11-11'
+photo: /img/ai/20261111_jeju_seogwipo-urban-forest-barrier-free.webp
 ---
 서귀포시가 서홍동 칠십리시공원 일대에 누구나 다닐 수 있는 무장애 도시숲을 만든다. 사업비의 절반은 국비로 확보했다.
 

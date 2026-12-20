@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-3e494a2535a05d9019acfe0b0ffde56335b75f30
 published_on: '2026-11-13'
+photo: /img/ai/20261113_jeju_taiwan-visitors-up-53pct.webp
 ---
 대만이 제주 해외관광의 새 축으로 떠오르고 있다. 제주도와 제주관광공사에 따르면 올해 10월까지 제주를 찾은 대만 관광객은 28만 3천여 명으로, 지난해 같은 기간보다 약 53% 늘었다.
 

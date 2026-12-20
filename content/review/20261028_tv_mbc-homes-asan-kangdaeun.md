@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-013466d64b38293597aaaa1d5a53c0f3b19eef29
 published_on: '2026-10-28'
+photo: /img/ai/20261028_tv_mbc-homes-asan-kangdaeun.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 구해줘! 홈즈

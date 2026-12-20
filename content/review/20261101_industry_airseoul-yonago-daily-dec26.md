@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-0ad1c417d1c3fa8b7a7ac3e72caa03ee1b2834bb
 published_on: '2026-11-01'
+photo: /img/ai/20261101_industry_airseoul-yonago-daily-dec26.webp
 ---
 에어서울이 인천과 일본 돗토리현 요나고를 잇는 노선을 12월 26일부터 매일 띄운다. 취항 10주년에 맞춰 주 7회 체제로 바꾸는 것으로, 소도시 일본 노선의 수요가 받쳐 준 결과다.
 

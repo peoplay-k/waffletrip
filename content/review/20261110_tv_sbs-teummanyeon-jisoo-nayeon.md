@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7a543946c1db85d4a52f82c8d298f6557b56563a
 published_on: '2026-11-10'
+photo: /img/ai/20261110_tv_sbs-teummanyeon-jisoo-nayeon.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 틈만나면, | 회차 · 11월 10일 방송분

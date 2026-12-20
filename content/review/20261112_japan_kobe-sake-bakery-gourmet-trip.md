@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-5e374a89e4cf5050867adeeea523a91792454a61
 published_on: '2026-11-12'
+photo: /img/ai/20261112_japan_kobe-sake-bakery-gourmet-trip.webp
 ---
 고베를 '반나절 코스'가 아니라 미식 여행지로 보자는 제안이 나왔다. 오사카·교토 여행 중 잠깐 들르는 곳으로 알려진 일본 고베에서, 사케 양조장과 빵집을 찾아다니며 머무는 미식 여행 코스가 소개됐다.
 

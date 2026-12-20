@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b4f76d39df556fb62b4928c5595ad95c97f6aa87
 published_on: '2026-11-13'
+photo: /img/ai/20261113_industry_jinair-airbusan-airseoul-merger-approved.webp
 ---
 대한항공 계열 저비용항공사 세 곳이 하나로 합쳐지는 길이 열렸다. 국토교통부는 진에어가 에어부산·에어서울과 통합하려고 신청한 법인 합병을 '항공사업법'에 따라 심사한 끝에 인가했다고 12일 밝혔다. 공정거래위원회도 이 합병에 대한 기업결합 신고를 승인했다.
 

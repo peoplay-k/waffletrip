@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-73fe80aaa1b0371ada7d1293f36627ebe973be29
 published_on: '2026-10-31'
+photo: /img/ai/20261031_vietnam_nhatrang-cruise-8h-ashore-3h-transfer.webp
 ---
 나트랑을 찾는 크루즈 승객이 육지에 머무는 시간은 약 8시간이다. 그런데 깜란 국제항에서 나트랑 시내 중심부까지, 또 그 반대로 오가는 데만 최대 3시간이 걸린다. 칸화성 크루즈 관광의 주요 병목 가운데 하나로 꼽히는 대목이다.
 

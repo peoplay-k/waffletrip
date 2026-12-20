@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-19d08efe68aee5613e889fbb008b703395a46efb
 published_on: '2026-11-15'
+photo: /img/ai/20261115_tv_sbs-miusaeng-namjin-seolwoondo-100years.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 미운 우리 새끼

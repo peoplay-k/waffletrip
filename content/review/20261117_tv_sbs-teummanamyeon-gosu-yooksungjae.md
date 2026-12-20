@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-391c3ab49aa03f6235781c6c0c3650c32893eda8
 published_on: '2026-11-17'
+photo: /img/ai/20261117_tv_sbs-teummanamyeon-gosu-yooksungjae.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 틈만나면, | 회차 · 11월 17일 방송분

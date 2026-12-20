@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-4e7abe7b98a4fe40b6d488cccb31274f167a595c
 published_on: '2026-11-11'
+photo: /img/ai/20261111_stage_paik-kunwoo-70th-memoir-joint-concert.webp
 ---
 피아니스트 백건우가 데뷔 70주년을 맞아 자신의 음악 인생을 책으로 펴냈다. 올해 여든인 백건우는 첫 자서전을 출간하고, 젊은 피아니스트들과 한 무대에 오른다.
 

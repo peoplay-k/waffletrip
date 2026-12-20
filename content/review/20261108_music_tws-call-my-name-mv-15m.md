@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-c6a7b5ee5f364c050cdbcf09e5937767aaaaec9c
 published_on: '2026-11-08'
+photo: /img/ai/20261108_music_tws-call-my-name-mv-15m.webp
 ---
 그룹 투어스(TWS)의 새 뮤직비디오가 빠르게 조회수를 쌓고 있다. 하이브 레이블즈 공식 유튜브에 올라온 싱글 2집 'TO US' 타이틀곡 '내 이름을 불러줘' 뮤직비디오는 공개 닷새 만에 조회수 1,500만 회를 넘었다.
 

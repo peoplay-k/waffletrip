@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-5fdb5da90fa67ee6b10d0f61e6eaaef57b828066
 published_on: '2026-11-10'
+photo: /img/ai/20261110_korea_pohang-light-festival-1119.webp
 ---
 부산불꽃축제에 이어 이번엔 포항 밤바다가 불꽃으로 물든다. '2026 포항국제불빛축제'가 19일부터 21일까지 사흘 동안 포항 영일대해수욕장과 송도 일원에서 열린다.
 

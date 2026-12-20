@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e2301e644287a30b048fcd0e8979aa57b224c0de
 published_on: '2026-11-10'
+photo: /img/ai/20261110_tv_kbs-ingangeukjang-wrestling-three-generations.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 주제 · 다시 뜨겁게 레슬링 삼부자

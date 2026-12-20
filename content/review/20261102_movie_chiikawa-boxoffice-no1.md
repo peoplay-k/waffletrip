@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-18a2e25c1a5c80d9f82402fbba7c3872241bc297
 published_on: '2026-11-02'
+photo: /img/ai/20261102_movie_chiikawa-boxoffice-no1.webp
 ---
 일본 애니메이션 '극장판 치이카와: 인어 섬의 비밀'이 박스오피스 1위를 이어 가고 있다. 10월 31일까지 누적 관객은 249만811명으로, 250만 명 돌파를 눈앞에 뒀다.
 

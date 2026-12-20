@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-9d7da52ae3738e17c038aff5c344900fc1db2a92
 published_on: '2026-11-15'
+photo: /img/ai/20261115_music_meomuru-melon-top100-no1-ai-singer.webp
 ---
 작곡과 가창에 인공지능(AI)을 활용한 노래가 국내 음원 플랫폼 멜론의 톱100 차트에서 처음으로 1위에 올랐다. AI 프로젝트 머무르(MEOMURU)의 디지털 싱글 '꿈꾸던 어른이 되었나요?'가 주인공이다.
 

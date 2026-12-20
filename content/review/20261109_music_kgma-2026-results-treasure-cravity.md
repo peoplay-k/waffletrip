@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-97c1bfbd9a947d3bcae20671ec78a00e669436c0
 published_on: '2026-11-09'
+photo: /img/ai/20261109_music_kgma-2026-results-treasure-cravity.webp
 ---
 그룹 트레저가 '제3회 코리아 그랜드 뮤직 어워즈(2026 KGMA)'에서 대상을 품었다. 크래비티는 3관왕, 앤더블은 2관왕에 올랐다.
 

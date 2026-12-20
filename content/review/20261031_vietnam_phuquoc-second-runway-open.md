@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-556840e83a6104a67691c213b0489e62d7e48475
 published_on: '2026-10-31'
+photo: /img/ai/20261031_vietnam_phuquoc-second-runway-open.webp
 ---
 베트남 남부 휴양지 푸꾸옥의 국제공항이 두 번째 활주로를 열었다. 길이 3,300m의 새 활주로는 보잉 787·777, 에어버스 A350 같은 광동체 여객기가 오르내릴 수 있는 규격이다.
 

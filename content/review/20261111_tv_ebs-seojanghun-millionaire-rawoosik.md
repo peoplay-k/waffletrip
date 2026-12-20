@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-749cab846772cef6261ec317c79e464135f2c5aa
 published_on: '2026-11-11'
+photo: /img/ai/20261111_tv_ebs-seojanghun-millionaire-rawoosik.webp
 ---
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 서장훈의 이웃집 백만장자 | 회차 · 11월 11일 방송분

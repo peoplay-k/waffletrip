@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-8e5f7d20270d6898046de1b466844769dfea9bfd
 published_on: '2026-11-08'
+photo: /img/ai/20261108_tv_kbs-munmu-special-two-parts.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 문무 스페셜 1·2부

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-4a8c5d21260658e488ad9f857076854b634a7f2b
 published_on: '2026-11-11'
+photo: /img/ai/20261111_industry_ytf-osaka-umeda-hotel.webp
 ---
 노랑풍선이 일본 오사카 현지 호텔과 손잡고 패키지 여행 상품의 숙박 구성을 바꾼다. 우메다 지역의 호텔 한 곳을 처음으로 상품에 넣어 일본 패키지 경쟁력을 높이겠다는 계획이다.
 

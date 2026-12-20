@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-5ecd7e26ef5e3c6e2138d67d72d1346b89231b90
 published_on: '2026-11-11'
+photo: /img/ai/20261111_korea_gyeongbuk-meti-andong-ginger-dokdo-yellowtail.webp
 ---
 늦가을 경북을 맛으로 여행하는 방법이 나왔다. 경북문화관광공사는 경북의 제철 식재료와 지역 고유의 음식문화를 담은 '경북 미식여행 METI(Monthly Eating Travel Initiative)' 11월호를 공개했다.
 

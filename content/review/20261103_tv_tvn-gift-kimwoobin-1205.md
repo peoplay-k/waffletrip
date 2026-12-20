@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-c7dbc22a4fe028bcdf3a280c7531335e244eaed4
 published_on: '2026-11-03'
+photo: /img/ai/20261103_tv_tvn-gift-kimwoobin-1205.webp
 ---
 배우 김우빈이 주연을 맡은 tvN 새 토일드라마 '기프트'가 첫 방송 날짜를 확정했다. 12월 5일 밤 9시 10분 첫 회를 내보낸다.
 

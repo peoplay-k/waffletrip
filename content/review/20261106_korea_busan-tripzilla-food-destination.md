@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-076e7291915eb5f3696ea196f1fb284bd559eee3
 published_on: '2026-11-06'
+photo: /img/ai/20261106_korea_busan-tripzilla-food-destination.webp
 ---
 부산이 동남아시아 여행 시장에서 음식으로 주목받았다. 부산시는 동남아시아 대표 온라인 여행 미디어 트립질라가 주관하는 '2026 트립질라 엑설런스 어워즈'에서 '최고의 미식 관광 목적지'로 선정됐다고 5일 밝혔다.
 

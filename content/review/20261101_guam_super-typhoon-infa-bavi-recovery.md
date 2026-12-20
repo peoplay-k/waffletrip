@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-6f4e9281101c6edea9d8799576920f82774ed9b0
 published_on: '2026-11-01'
+photo: /img/ai/20261101_guam_super-typhoon-infa-bavi-recovery.webp
 ---
 슈퍼태풍 인파가 북마리아나제도 북쪽 끝을 지나갔다. 괌과 사이판 등 남쪽 섬들은 직접 영향을 피해 맑은 날씨를 보였지만, 바다에는 위험한 파도가 일었다.
 

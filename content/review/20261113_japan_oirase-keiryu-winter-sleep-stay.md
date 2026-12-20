@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-febc62bf23aa14f7a46b6c39896e928cf4bf1a2a
 published_on: '2026-11-13'
+photo: /img/ai/20261113_japan_oirase-keiryu-winter-sleep-stay.webp
 ---
 눈 덮인 계곡의 고요함을 숙박 상품으로 내놓은 호텔이 있다. 일본 오이라세 계류를 따라 세워진 유일한 리조트 호텔 '오이라세 계류 호텔 by 호시노 리조트'는 2027년 1월 10일부터 2월 28일까지 새 숙박 플랜 '겨울의 오이라세 슬립 스테이'를 선보인다.
 

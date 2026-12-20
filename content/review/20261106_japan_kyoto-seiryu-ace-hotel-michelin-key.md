@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-8f1d328c1743b4739549a18fbfbf27a420ec421e
 published_on: '2026-11-06'
+photo: /img/ai/20261106_japan_kyoto-seiryu-ace-hotel-michelin-key.webp
 ---
 교토에서 옛 공공건물을 호텔로 되살린 두 곳이 미쉐린 키에 2년 연속 이름을 올렸다. 옛 초등학교 건물을 활용한 '더 호텔 세이류 교토 기요미즈'와 옛 전화국 건물을 활용한 '에이스 호텔 교토'다.
 

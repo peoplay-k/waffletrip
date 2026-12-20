@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-277b8a420697b9cda1bb3725a47e3676f4eb3e50
 published_on: '2026-11-08'
+photo: /img/ai/20261108_korea_gimpo-daemyeong-port-fishing-village-newdeal.webp
 ---
 경기 김포 대명항이 새 단장을 마쳤다. 해양수산부는 7일 경기 김포시 대명항에서 '어촌뉴딜300사업' 개장식을 열었다고 밝혔다. 271억원을 들여 수산물을 사고파는 시설과 관광시설을 새로 들였다.
 

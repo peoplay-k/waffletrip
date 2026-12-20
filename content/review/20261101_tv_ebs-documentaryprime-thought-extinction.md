@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-bf62b2b805f25ec32d9d25ae834448ad91e8872c
 published_on: '2026-11-01'
+photo: /img/ai/20261101_tv_ebs-documentaryprime-thought-extinction.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 다큐프라임 - 생각의 멸종 | 회차 · 1부(3부작)

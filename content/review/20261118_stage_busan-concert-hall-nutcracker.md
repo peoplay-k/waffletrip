@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-358ff3aed6d9961593cca0ddb7ebaedf976d34bf
 published_on: '2026-11-18'
+photo: /img/ai/20261118_stage_busan-concert-hall-nutcracker.webp
 ---
 부산콘서트홀 무대에 '호두까기 인형'이 오른다.
 발레와 오케스트라 연주를 함께 보는 공연이다.

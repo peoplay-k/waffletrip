@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-94ef5e69567dcac5b70003b6e9b4e15d95d7d6d1
 published_on: '2026-11-13'
+photo: /img/ai/20261113_industry_cheongju-airport-intl-checkin-split.webp
 ---
 충북 청주국제공항의 국제선 탑승수속장이 두 구역으로 나뉘어 운영된다. 항공사에 따라 수속 구역이 달라지므로 항공사별 카운터 위치가 구역마다 다르다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1fe768e9598334ebec15348bb8805af0314d2b3d
 published_on: '2026-11-15'
+photo: /img/ai/20261115_tv_kbs-history-special-45-silla-tang.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 역사스페셜 시간여행자 | 회차 · 45회

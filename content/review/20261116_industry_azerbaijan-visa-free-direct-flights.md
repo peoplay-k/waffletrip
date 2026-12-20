@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-6f5f3710af8cf6af0f5b1420e6c28248d634591e
 published_on: '2026-11-16'
+photo: /img/ai/20261116_industry_azerbaijan-visa-free-direct-flights.webp
 ---
 아제르바이잔을 비자 없이 여행할 수 있게 됐다. 아제르바이잔은 한국인 여행객의 체류 기간을 늘리고 단독 여행지로 자리 잡는 데 힘을 쏟겠다고 밝혔다. 한국과 잇는 직항 노선 개설도 추진한다.
 

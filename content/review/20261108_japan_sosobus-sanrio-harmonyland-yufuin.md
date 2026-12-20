@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-3964112d2194ea45ea1bd7990f572b6b71286c9c
 published_on: '2026-11-08'
+photo: /img/ai/20261108_japan_sosobus-sanrio-harmonyland-yufuin.webp
 ---
 후쿠오카에서 출발해 헬로키티와 온천마을을 하루에 만나는 버스투어가 나왔다. 후쿠오카 전문 버스투어 업체 소소버스투어는 오이타현의 산리오 하모니랜드와 유후인을 하루에 둘러보는 '산리오 하모니랜드 & 유후인 투어'를 출시했다고 6일 밝혔다.
 

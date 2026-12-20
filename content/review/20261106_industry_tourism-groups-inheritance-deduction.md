@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-08c3eed809f91077331aa93a318e1813d042ab68
 published_on: '2026-11-06'
+photo: /img/ai/20261106_industry_tourism-groups-inheritance-deduction.webp
 ---
 가업상속공제 대상 업종을 둘러싸고 관광업계가 한목소리를 내고 있다. 정부가 가업상속공제 제도를 개편하면서 관광호텔업을 공제 대상에서 제외하자, 관광 관련 12개 단체가 공동 대응에 나섰다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-fd3a7be94e017f8640589e65784d7b1931e7924c
 published_on: '2026-11-11'
+photo: /img/ai/20261111_industry_incheon-airport-songgu-yeongsin-decor.webp
 ---
 인천국제공항 제1여객터미널(T1)이 '송구영신'을 주제로 한 연말 장식으로 단장한다. 묵은해를 보내고 새해를 맞는 우리 전통 분위기를 공항 안으로 옮겨 놓았다.
 

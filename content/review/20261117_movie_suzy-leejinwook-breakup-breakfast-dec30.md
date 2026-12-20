@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-393d258c2f81389e00bf120a69e765eaa61c6b29
 published_on: '2026-11-17'
+photo: /img/ai/20261117_movie_suzy-leejinwook-breakup-breakfast-dec30.webp
 ---
 수지와 이진욱이 주연한 영화 '실연당한 사람들을 위한 일곱 시 조찬모임'이 12월 30일 개봉한다. 배급사 바이포엠스튜디오는 16일 개봉일을 확정하고 포스터와 메인 예고편을 공개했다고 밝혔다.
 

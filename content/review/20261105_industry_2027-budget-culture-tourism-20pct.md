@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-7b307e8c8aab78051e4be74c11e473b4c9aceec2
 published_on: '2026-11-05'
+photo: /img/ai/20261105_industry_2027-budget-culture-tourism-20pct.webp
 ---
 2027년도 정부 예산안에서 문화·체육·관광 분야 예산이 올해보다 20.4% 늘어난 11조6099억원으로 편성됐다. 정부 12개 재원배분 분야 가운데 증가율이 세 번째로 높다.
 

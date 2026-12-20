@@ -24,6 +24,7 @@ sources:
 status: published
 published_id: c-f101fbbb44e3a036aae3850bb9021e2e4f75ddbc
 published_on: '2026-10-30'
+photo: /img/ai/20261030_vietnam_jinair-incheon-hochiminh-1224.webp
 ---
 진에어가 성탄 전날인 12월 24일부터 인천~호찌민 노선을 새로 띄운다. 주 7회 매일 운항한다.
 

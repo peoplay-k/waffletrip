@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-863aadfa813fafdad21a00645fbd5a31cacb77f7
 published_on: '2026-11-06'
+photo: /img/ai/20261106_industry_philadelphia-winter-duchamp-chosungjin.webp
 ---
 미국 필라델피아가 올겨울 문화예술 여행지로 손을 들었다. 필라델피아관광청은 전시와 공연을 중심에 두고 도심의 역사 명소, 거리 예술, 미식을 엮은 겨울 여행 테마를 한국 시장에 소개했다.
 

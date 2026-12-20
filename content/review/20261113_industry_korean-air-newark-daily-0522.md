@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-b73ef424a83808edbfc3b049db74164f87d9b42c
 published_on: '2026-11-13'
+photo: /img/ai/20261113_industry_korean-air-newark-daily-0522.webp
 ---
 뉴욕으로 가는 대한항공 직항편이 하나 더 생긴다. 대한항공은 2027년 5월 22일부터 인천~미국 뉴어크 노선을 매일 운항한다고 12일 밝혔다. 주 7회 정기 노선이다.
 

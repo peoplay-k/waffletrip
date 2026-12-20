@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-46efe9482ed206cb9259c33eb36c9d056446dcf2
 published_on: '2026-10-31'
+photo: /img/ai/20261031_jeju_haenyeo-cruise-asuka3-port-call.webp
 ---
 제주 해녀문화가 일본 크루즈 관광객을 위한 유료 기항 관광상품으로 처음 나왔다. 해녀박물관 견학부터 미식, 공연까지 하루 일정에 담았다.
 

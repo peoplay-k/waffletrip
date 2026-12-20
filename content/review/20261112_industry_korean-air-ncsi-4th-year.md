@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-80e5603fae23cc6d56ebd8d217a3fffa5728672a
 published_on: '2026-11-12'
+photo: /img/ai/20261112_industry_korean-air-ncsi-4th-year.webp
 ---
 대한항공이 국가고객만족도 조사에서 또 한 번 대형항공사 1위를 지켰다. 대한항공은 한국생산성본부가 주관하는 국가고객만족도(NCSI·National Customer Satisfaction Index) 조사에서 대형항공(FSC) 부문 1위에 올랐다. 4년 연속이다.
 

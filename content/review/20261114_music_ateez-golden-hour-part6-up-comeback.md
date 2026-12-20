@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-357dd040d2fb61e95fcc1a3e4f76a236be92c006
 published_on: '2026-11-15'
+photo: /img/ai/20261114_music_ateez-golden-hour-part6-up-comeback.webp
 ---
 그룹 에이티즈가 미니 15집 '골든 아워 : 파트 6(GOLDEN HOUR : Part.6)'으로 돌아왔다. 타이틀곡은 '업(UP)'이다.
 

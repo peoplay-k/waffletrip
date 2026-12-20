@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-83784004e78311cfdfb3e426ba6ef5953a7785c0
 published_on: '2026-11-07'
+photo: /img/ai/20261107_music_rescene-with-melon-no1.webp
 ---
 걸그룹 리센느의 신곡 '위드(With)'가 발매 첫날 국내 음원 플랫폼 멜론 '톱 100' 정상에 올랐다. 앨범에 실린 5곡은 모두 톱10에 들었다.
 

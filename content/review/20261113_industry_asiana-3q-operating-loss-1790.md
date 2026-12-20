@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-8cd97d3def508f463edffde095ddd0e640b3bca1
 published_on: '2026-11-13'
+photo: /img/ai/20261113_industry_asiana-3q-operating-loss-1790.webp
 ---
 대한항공과의 통합을 앞둔 아시아나항공이 3분기에도 영업적자를 냈다. 아시아나항공은 12일 올해 3분기 매출 1조5,262억원, 영업손실 1,790억원을 기록했다고 밝혔다. 매출은 지난해 같은 기간보다 619억원 늘었다.
 

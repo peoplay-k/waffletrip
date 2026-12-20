@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-bc55dc9313ee2196b54a471174b806012ab901cb
 published_on: '2026-11-03'
+photo: /img/ai/20261103_tv_mbc-kimyeonkoung2-ratings.webp
 ---
 MBC 예능 '신인감독 김연경2'가 일요일 예능 정상을 지키고 있다. 2054 시청률에서 4주 연속 일요일 예능 1위에 올랐다.
 

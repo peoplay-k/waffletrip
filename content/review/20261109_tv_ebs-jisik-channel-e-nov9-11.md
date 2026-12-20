@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-4c5d1b8a18358d262f8e97d37f36b2c6f2ab1d98
 published_on: '2026-11-09'
+photo: /img/ai/20261109_tv_ebs-jisik-channel-e-nov9-11.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 지식채널e | 편 · 11월 9일~11일 3편

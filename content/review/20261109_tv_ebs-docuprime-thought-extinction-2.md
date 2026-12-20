@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-aec34121132c835bf77ed25ed1bc2d2954760e5d
 published_on: '2026-11-09'
+photo: /img/ai/20261109_tv_ebs-docuprime-thought-extinction-2.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 다큐프라임 | 편 · 생각의 멸종 2부 '내겐 너무 완벽한 AI'

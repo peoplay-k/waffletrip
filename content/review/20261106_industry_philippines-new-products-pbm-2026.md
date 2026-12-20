@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-31f8e25fab24f655739ded514f91d95be40210d8
 published_on: '2026-11-06'
+photo: /img/ai/20261106_industry_philippines-new-products-pbm-2026.webp
 ---
 필리핀이 '바다와 리조트'만으로는 한국 여행객을 붙잡기 어렵다고 보고 상품 구성을 바꾸고 있다. 휴양 중심이던 관광상품에 미식과 문화, 자연 체험을 더한 새 여행 콘텐츠를 앞세워 한국 시장을 공략한다는 것이다.
 

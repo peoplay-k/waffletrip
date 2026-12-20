@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-b28020f356fc584b3e04af73ef9856fcb273c682
 published_on: '2026-10-28'
+photo: /img/ai/20261028_ent_imyoungwoong-stadium2-film.webp
 ---
 가수 임영웅의 데뷔 10주년 기념 스타디움 콘서트 실황 영화 '임영웅│아임 히어로 더 스타디움 2'가 11월 18일 전국 CGV에서 개봉한다. 영화에는 9월 고양종합운동장 주경기장에서 사흘간 약 9만 5천 명이 함께한 공연이 담긴다.
 

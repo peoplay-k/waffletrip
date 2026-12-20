@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-a38e71eefbb73cac9fbb601099b879c86c38ccff
 published_on: '2026-11-16'
+photo: /img/ai/20261116_japan-skyliner-reservation-leak.webp
 ---
 도쿄 도심과 나리타공항을 잇는 특급열차 '스카이라이너'의 예약 시스템에 외부의 무단 접근이 있었다. 이 때문에 고객 정보가 최대 337만 건 유출됐을 수 있는 것으로 알려졌다.
 

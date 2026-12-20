@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-752bddeadfe43e002ec494e3d7a010daa626e9da
 published_on: '2026-11-14'
+photo: /img/ai/20261114_vietnam_hanoi-creative-design-festival-2026.webp
 ---
 하노이 도심 한가운데서 디자인 축제가 막을 올렸다. '하노이 창의디자인 페스티벌 2026'이 11월 13일 호안끼엠 호수 동쪽 광장에서 개막했다.
 

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-c62933aaaf417f1e47090ae13ae6bd59af0f9992
 published_on: '2026-11-16'
+photo: /img/ai/20261116_industry_kata-seodaemun-tourism-mou.webp
 ---
 한국여행업협회(KATA)와 서대문구청이 서대문구 관광 활성화와 국내외 관광객 유치를 위한 업무협약을 맺었다. 양 기관은 구의 역사·문화·자연을 살린 관광상품을 함께 개발한다.
 

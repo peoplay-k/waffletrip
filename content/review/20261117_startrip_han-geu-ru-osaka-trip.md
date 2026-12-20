@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-20e9a882e421e1528113b637f5b4efe5579c7199
 published_on: '2026-11-17'
+photo: /img/ai/20261117_startrip_han-geu-ru-osaka-trip.webp
 ---
 한그루가 오사카에서 여행 근황을 전했다.
 여행 첫날에는 오사카 호텔 로비에서 찍은 사진을 올렸다.

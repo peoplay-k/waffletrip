@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-0352f48a2864beb403a4398570cfdcab7c5058f7
 published_on: '2026-11-04'
+photo: /img/ai/20261104_tv_ebs-fm-classic-cho-ikhyun.webp
 ---
 > **방송 정보**
 > 채널 · EBS FM(수도권 104.5MHz) | 프로그램 · 정경의 클래식 클래식 '수요 초대석'

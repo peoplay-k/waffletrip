@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-f119fb75b9148d059d2bd788782bd58fea4a78f1
 published_on: '2026-11-10'
+photo: /img/ai/20261110_startrip_illit-break-even-billboard200-6th.webp
 ---
 그룹 아일릿(ILLIT)이 미국 빌보드 메인 앨범차트 톱 10에 처음 이름을 올렸다. 빌보드가 8일(현지시간) 공식 홈페이지에 낸 차트 예고아일릿의 미니 5집 '브레이크 이븐(BREAK EVEN)'은 11월 14일 자 '빌보드 200'에 6위로 데뷔했다.
 

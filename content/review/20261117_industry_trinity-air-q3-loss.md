@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a4273b98702b11e84d5a356a8ba7b5da98c7f300
 published_on: '2026-11-17'
+photo: /img/ai/20261117_industry_trinity-air-q3-loss.webp
 ---
 트리니티항공이 올해 3분기 영업손실 419억원을 기록했다. 적자 폭은 지난해보다 크게 줄었고 매출은 두 자릿수로 늘었다.
 

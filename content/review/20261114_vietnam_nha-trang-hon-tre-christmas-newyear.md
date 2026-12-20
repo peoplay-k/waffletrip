@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-15ce73647a63aa342f38c7f556c3b58947085c6c
 published_on: '2026-11-14'
+photo: /img/ai/20261114_vietnam_nha-trang-hon-tre-christmas-newyear.webp
 ---
 나트랑 앞바다의 섬에서 연말을 보내는 선택지가 나왔다. 나트랑 메리어트 리조트 & 스파 혼트레 아일랜드는 2026년 12월 15일부터 혼트레 섬에서 크리스마스와 새해를 맞는 다양한 행사를 연다.
 

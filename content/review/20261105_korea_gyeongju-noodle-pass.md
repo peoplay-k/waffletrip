@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-a5ee25622bd4b868f12f48382d224b3b82c306bc
 published_on: '2026-11-05'
+photo: /img/ai/20261105_korea_gyeongju-noodle-pass.webp
 ---
 경북문화관광공사가 경주의 면요리와 야경 명소를 한 번에 즐기는 미식 관광상품 '경주 누들패스'를 출시했다. 이용자는 지역 면요리 전문점의 대표 메뉴를 맛본 뒤 동궁과 월지 야경까지 둘러볼 수 있다.
 

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-519a55690276f6b42c936d70013779b23bdce974
 published_on: '2026-11-11'
+photo: /img/ai/20261111_vietnam_hanoi-luu-xa-weekend-tourist-train.webp
 ---
 하노이에서 기차를 타고 북쪽 타이응우옌성으로 떠나는 주말 여행길이 열린다. 베트남 철도 업계는 11월 14일부터 하노이~루싸(타이응우옌) 구간에서 QT1/QT2 여객열차를 운행한다.
 

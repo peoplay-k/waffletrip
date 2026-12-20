@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-820d4d37cb2e9fd2a526e941f2e79869708fd602
 published_on: '2026-11-16'
+photo: /img/ai/20261116_industry_us-faa-ground-stop-recovery.webp
 ---
 미국 연방항공청(FAA)이 13일(현지시간) 항공관제 통신 이상을 이유로 전국 모든 항공편의 이륙을 막았다가 약 4시간 20분 만에 해제했다. 조치는 풀렸지만 항공기와 승무원 배치가 줄줄이 꼬이면서 결항과 지연이 이튿날까지 이어졌다.
 

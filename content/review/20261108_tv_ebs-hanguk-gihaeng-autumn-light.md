@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e72587449dabcc44c7cdc5ccedae720e16f32494
 published_on: '2026-11-08'
+photo: /img/ai/20261108_tv_ebs-hanguk-gihaeng-autumn-light.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 편 · 찬란하다, 가을빛

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-ddfcf3fb919bc216b6b135ccbdf6ebd40df1c415
 published_on: '2026-11-11'
+photo: /img/ai/20261111_thailand_thailand-china-tourist-protection.webp
 ---
 태국과 중국이 관광객 보호를 위해 손을 잡는다. 태국 관광체육부와 방콕 주재 중국 대사관은 중국인 관광객 보호를 강화하기 위한 공동 실무그룹을 설립할 예정이라고 밝혔다.
 

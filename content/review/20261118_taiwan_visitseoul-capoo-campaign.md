@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-6c13db470e3775baa1afe6ccaa0030e007461d3a
 published_on: '2026-11-18'
+photo: /img/ai/20261118_taiwan_visitseoul-capoo-campaign.webp
 ---
 서울관광재단이 대만 인기 캐릭터 '카푸(CAPOO)'와 손잡고 서울 관광 홍보에 나선다. 캠페인은 27일까지 이어진다.
 

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-825bfd60734f61e012357923bb1f9925513cc0a5
 published_on: '2026-11-17'
+photo: /img/ai/20261117_stage_national-opera-don-carlos-french-5act.webp
 ---
 베르디의 걸작 오페라 '돈 카를로스'가 13년 만에 국내 무대에 선다. 국립오페라단은 다음 달 3일부터 6일까지 서울 예술의전당 오페라극장에서 이 작품을 공연한다고 밝혔다.
 

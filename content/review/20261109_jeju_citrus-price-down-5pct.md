@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-c216a946a77cb139d3731726a88c1ea434e74fa1
 published_on: '2026-11-09'
+photo: /img/ai/20261109_jeju_citrus-price-down-5pct.webp
 ---
 올해 제주 노지감귤 값이 지난해보다 낮은 수준에서 움직이고 있다. 수확이 한창인 시기에 비 오는 날이 잦아 가격이 좀처럼 오르지 않는 모습이다.
 

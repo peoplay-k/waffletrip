@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b1ebf2f5c71e57848bf374a4845b90dd5704c0a7
 published_on: '2026-11-11'
+photo: /img/ai/20261111_tv_sbs-golttaeri-wonderwoman-balladream.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 골 때리는 그녀들 | 회차 · 11월 11일 방송분

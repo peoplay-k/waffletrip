@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-62a1e3ef244454333c94a7dff093d110d8801a54
 published_on: '2026-11-16'
+photo: /img/ai/20261116_music_mma2026-day1-bts-aespa-daesang.webp
 ---
 2026 멜론뮤직어워드(MMA 2026) 첫날 대상 격인 '올해의 앨범'은 방탄소년단이 가져갔다. 에스파는 '올해의 글로벌-K 아티스트'를 받아, 두 팀이 첫날 나란히 큰 상을 나눠 가졌다.
 

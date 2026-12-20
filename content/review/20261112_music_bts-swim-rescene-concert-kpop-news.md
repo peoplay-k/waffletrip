@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-80451d66b4250fd80673127ce87f101676211288
 published_on: '2026-11-12'
+photo: /img/ai/20261112_music_bts-swim-rescene-concert-kpop-news.webp
 ---
 방탄소년단의 'SWIM'이 애플뮤직이 꼽은 올해의 노래 목록에 한국 그룹 최초로 올랐고, 걸그룹 리센느는 데뷔 후 처음으로 단독 콘서트를 연다. 11일 전해진 K팝 소식 두 가지다.
 

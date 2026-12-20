@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a9796c1e33960142b49e1d50cdc7f5671e0efef1
 published_on: '2026-11-13'
+photo: /img/ai/20261113_tv_ebs-great-minds-homer-nagy.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 위대한 수업, 그레이트 마인즈 | 회차 · 그레고리 나지 '호메로스' (5강)

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-4be9c6a723214c501e2f8eeab6528adca6cabc05
 published_on: '2026-11-01'
+photo: /img/ai/20261101_korea_gunsan-fireworks-1114.webp
 ---
 전북 군산시가 11월 14일 밤 군산 내항의 밤하늘과 금강 물결을 함께 불꽃으로 수놓는다. '2026 군산불꽃축제'가 이날 오후 8시 내항 친수공원 일원에서 열리며, 올해는 '군산의 밤을 물들이다'를 주제로 마련됐다.
 

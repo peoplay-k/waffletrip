@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-54a29d487cb4c1cf063c2ed2a89da6bf918e9a8e
 published_on: '2026-11-12'
+photo: /img/ai/20261112_industry_modetour-2027-charter-cruise-twice.webp
 ---
 부산에서 출발하는 단독 크루즈가 내년에는 두 번 뜬다. 모두투어는 2027년 5월 17일과 10월 8일 단독 크루즈 전세선 '모두의 크루즈'를 운항한다고 11일 밝혔다.
 

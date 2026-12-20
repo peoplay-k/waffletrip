@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-bb287f7e6f5277fff667a9f53d3132dbd7f4aa51
 published_on: '2026-11-11'
+photo: /img/ai/20261111_korea_jecheon-uirimji-natural-healing-extension.webp
 ---
 충북 제천시가 의림지뜰 자연치유특구를 체류형 관광단지로 다시 짠다. 사업 기간은 3년 늘어나고, 시설을 짓는 데 무게를 뒀던 계획은 자연과 어우러진 복합 공간으로 바뀐다.
 

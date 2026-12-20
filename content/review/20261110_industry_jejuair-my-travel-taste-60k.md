@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-17e37328a3f7315b433694d81b70a7cd8e0d5697
 published_on: '2026-11-10'
+photo: /img/ai/20261110_industry_jejuair-my-travel-taste-60k.webp
 ---
 항공권 특가를 '내 취향'에 맞춰 받아 보는 서비스가 호응을 얻고 있다. 제주항공은 고객의 여행 선호도를 반영해 관심 있는 노선의 항공권 특가 정보를 맞춤형으로 알려 주는 '내 여행 취향' 서비스를 운영하고 있다고 9일 밝혔다. 이 서비스는 누적 6만 건을 넘어섰다.
 

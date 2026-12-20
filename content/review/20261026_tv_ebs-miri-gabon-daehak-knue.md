@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d380add87ff6a0cbeeb6bddb309e0b340bee35ec
 published_on: '2026-10-26'
+photo: /img/ai/20261026_tv_ebs-miri-gabon-daehak-knue.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 미리 가본 대학(4부작) | 편명 · 한국교원대학교 편

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-c13fbfdd5e32bfe45fa62c3c8af29a31c12dd585
 published_on: '2026-11-19'
+photo: /img/ai/20261119_industry_saemangeum-airport-appeal-cancel-upheld.webp
 ---
 새만금국제공항 건설에 또 제동이 걸렸다.
 서울고법 행정4-2부는 18일 새만금공항 기본계획 취소 소송에서 1심처럼 원고 승소로 판결했다.

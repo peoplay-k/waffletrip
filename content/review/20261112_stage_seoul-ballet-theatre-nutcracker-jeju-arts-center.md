@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-af3cf1e9b94be9923ee113e8965abdcb419cea40
 published_on: '2026-11-12'
+photo: /img/ai/20261112_stage_seoul-ballet-theatre-nutcracker-jeju-arts-center.webp
 ---
 서울발레시어터가 연말 제주 관객을 만난다. 제주아트센터는 12월 11일부터 12일까지 이 단체의 고전 발레 '호두까기인형'을 무대에 올린다고 밝혔다.
 

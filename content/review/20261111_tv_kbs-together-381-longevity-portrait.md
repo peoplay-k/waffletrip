@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-04dc68e37c70d21bd5ae9cad7998612e271f5ea2
 published_on: '2026-11-11'
+photo: /img/ai/20261111_tv_kbs-together-381-longevity-portrait.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 황신혜의 같이 삽시다 | 회차 · 381회

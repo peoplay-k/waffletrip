@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-c3752f9fd80efcfc2563b4cd89127ef8d901f3b5
 published_on: '2026-11-17'
+photo: /img/ai/20261117_startrip_gary-kyushu-family-onsen-tattoo.webp
 ---
 개리가 가족과 일본 규슈를 여행했다.
 13일 유튜브 채널 '강개리'에 '큐슈에서 보낸 낭만 가득 가족 여행' 영상이 올라왔다.

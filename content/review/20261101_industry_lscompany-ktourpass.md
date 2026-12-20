@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-ff7c795eb9b1b5098df5139b3da457ef7dc385d8
 published_on: '2026-11-01'
+photo: /img/ai/20261101_industry_lscompany-ktourpass.webp
 ---
 국내 지역 투어패스 전문 운영사 엘에스컴퍼니가 한국관광공사의 외국인 전용 관광상품 'K-투어패스'를 구축하고 운영한다. 내국인 중심이던 사업 영역이 외국인 관광객 시장으로 넓어진다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-99af8cce9029a37dc5bb6c69299431b85305b8a4
 published_on: '2026-11-05'
+photo: /img/ai/20261105_industry_inbound-record-card-transit.webp
 ---
 한국을 찾는 외국인 관광객이 역대 최다 기록을 갈아치웠다. 올해 방한객은 10월 말 지난해 연간 기록을 넘어섰고, 2,000만 명 돌파를 눈앞에 두고 있다.
 

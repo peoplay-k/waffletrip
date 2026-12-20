@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-894c3dec657f47f792e5f24de41c5f08c4a1d79d
 published_on: '2026-11-15'
+photo: /img/ai/20261115_tv_mbc-nahonsan-674-preview-kimshinyoung-yeonjun.webp
 ---
 MBC '나 혼자 산다' 674회 예고가 공개됐다. MBCentertainment 공식 유튜브에 올라온 예고 영상은 공개 당일 조회수 16만 회를 넘었다.
 

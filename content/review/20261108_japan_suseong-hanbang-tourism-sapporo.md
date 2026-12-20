@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-41d1b561048fb8080aca1e657d27e802af5fc391
 published_on: '2026-11-08'
+photo: /img/ai/20261108_japan_suseong-hanbang-tourism-sapporo.webp
 ---
 대구 수성구가 일본 홋카이도 삿포로에서 한방·웰니스 관광 홍보에 나섰다. 수성구는 지난 1일 주삿포로 대한민국 총영사관과 함께 현지에서 설명회 '글로벌한방스쿨 in 삿포로'를 열었다고 밝혔다.
 

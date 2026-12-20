@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-8ad3d252722057012d70cff5d9cf97730196c36f
 published_on: '2026-10-27'
+photo: /img/ai/20261027_tv_sbs-teummanamyeon-seohyunjin.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 틈만나면, | 연출 · 최보필

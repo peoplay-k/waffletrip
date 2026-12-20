@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-ec99dc19c53c9e482fb5a0edd3c2ca9ccb005438
 published_on: '2026-11-07'
+photo: /img/ai/20261107_jeju_seogwipo-theater-cultural-space.webp
 ---
 서귀포 원도심의 옛 서귀포관광극장이 복합문화공간으로 다시 태어난다. 제주도가 6일 제주도의회에 제출한 공유재산관리계획안에 따르면 서귀포시는 35억7천만원을 투입해 서귀동 519번지 일대 옛 관광극장을 복합문화공간으로 조성한다.
 

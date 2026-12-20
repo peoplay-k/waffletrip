@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-9125342c2dfa978b1b7c2b46f23588e3ff00bf9d
 published_on: '2026-11-04'
+photo: /img/ai/20261104_hawaii_kilauea-episode56-lydgate-closed.webp
 ---
 하와이섬 킬라우에아 화산이 다시 분출할 채비에 들어갔다. 할레마우마우 분화구에서 이어지고 있는 분출의 56번째 단계를 앞두고 전조 활동이 시작됐다.
 

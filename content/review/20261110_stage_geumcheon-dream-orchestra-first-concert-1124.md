@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-f0bcfe556ac11cc051e74b6fe3f52d9bedfb0ff8
 published_on: '2026-11-10'
+photo: /img/ai/20261110_stage_geumcheon-dream-orchestra-first-concert-1124.webp
 ---
 금천문화재단이 '꿈의 오케스트라 금천'의 첫 정기연주회 '우리들의 첫 번째 선율'을 11월 24일 오후 7시 30분 금천뮤지컬센터에서 연다.
 

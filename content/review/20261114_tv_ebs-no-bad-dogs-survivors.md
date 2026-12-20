@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-37095a18ab5dd19acf2a652ea1863190e4101ed8
 published_on: '2026-11-14'
+photo: /img/ai/20261114_tv_ebs-no-bad-dogs-survivors.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세상에 나쁜 개는 없다 | 회차 · 위기의 개들 특집 2부 '지옥에서 살아남은 개들'

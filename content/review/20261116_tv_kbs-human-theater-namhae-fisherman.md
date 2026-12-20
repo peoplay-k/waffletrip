@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-60b1b36f9d4a117b4fd6d5d9580486caa4a82452
 published_on: '2026-11-16'
+photo: /img/ai/20261116_tv_kbs-human-theater-namhae-fisherman.webp
 ---
 KBS1 '인간극장'이 이번 주 경남 남해로 간다. 16일부터 20일까지 오전 7시 50분에 방송되는 '어부 동선 씨의 행복할 결심'은 서울 직장인에서 남해의 어부가 된 신동선(36) 씨의 이야기다.
 

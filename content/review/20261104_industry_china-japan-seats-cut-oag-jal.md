@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-4cf7555ddf926ca7c9403ebf28a2fe2c6cb055cf
 published_on: '2026-11-04'
+photo: /img/ai/20261104_industry_china-japan-seats-cut-oag-jal.webp
 ---
 중국과 일본을 잇는 하늘길이 올겨울 크게 줄어든다. 외교 갈등으로 중국인의 일본 여행 수요가 가라앉자 항공사들이 좌석을 대거 덜어내고 있다.
 

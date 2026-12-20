@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-09577c703d8d61e0c7629288e1ab4b2e5878220f
 published_on: '2026-11-14'
+photo: /img/ai/20261114_jeju_megashow-travel-show-group-5man.webp
 ---
 제주가 수도권 여행객을 직접 만나러 나섰다. 제주특별자치도와 제주특별자치도관광협회는 11월 12일부터 15일까지 나흘 동안 경기 고양시 킨텍스에서 열리는 라이프스타일 박람회 '메가쇼&트래블쇼 2026 시즌2'에 참가해 제주관광 홍보관을 운영하고 있다.
 

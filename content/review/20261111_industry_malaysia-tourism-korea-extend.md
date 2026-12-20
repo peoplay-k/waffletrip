@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-94a669324419046ad42e44bd0ee8b7fd4b7c4064
 published_on: '2026-11-11'
+photo: /img/ai/20261111_industry_malaysia-tourism-korea-extend.webp
 ---
 말레이시아가 한국 여행객에게 더 오래, 더 자주 와 달라고 손짓한다. 말레이시아관광청은 '말레이시아 방문의 해'를 2027년까지 연장하고 한국 시장에서 장기 체류와 재방문 수요를 집중적으로 공략한다고 밝혔다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d4dbff53787b40aaa077d5395fdd6b74e790592b
 published_on: '2026-11-09'
+photo: /img/ai/20261109_tv_ebs-deongi-kwaengi-wanggeon.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 덩이랑 쾡이랑 인물 한국사 | 편 · 왕건

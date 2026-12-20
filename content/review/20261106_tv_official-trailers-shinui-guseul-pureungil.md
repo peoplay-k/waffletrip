@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-e0416b7c78b4e350748432fddb2282cc3b534c3e
 published_on: '2026-11-06'
+photo: /img/ai/20261106_tv_official-trailers-shinui-guseul-pureungil.webp
 ---
 연말 방송·OTT 기대작들이 공식 영상으로 먼저 시청자를 만나고 있다. 방송사·플랫폼 공식 유튜브에 지난 일주일 올라온 영상 가운데 조회수 상위권에 든 두 편을 골랐다.
 

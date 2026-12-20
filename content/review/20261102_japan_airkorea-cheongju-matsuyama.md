@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-fbf2055cb0ffacadd22b281fc66a07834fa723dc
 published_on: '2026-11-02'
+photo: /img/ai/20261102_japan_airkorea-cheongju-matsuyama.webp
 ---
 에어로케이가 청주국제공항과 일본 에히메현 마쓰야마를 잇는 정기 노선을 새로 연다. 충청권 여행객이 수도권을 거치지 않고 일본 소도시로 갈 수 있는 길이 하나 더 생긴다.
 

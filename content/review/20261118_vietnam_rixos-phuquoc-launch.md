@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-b636a581f838cc72fbce8b9e4ec6850e564f32f0
 published_on: '2026-11-18'
+photo: /img/ai/20261118_vietnam_rixos-phuquoc-launch.webp
 ---
 글로벌 럭셔리 호텔 브랜드 릭소스가 베트남 푸꾸옥에 아시아 첫 올인클루시브 리조트를 연다. 12월 초 일부가 먼저 문을 열고 소프트 오픈에 들어간다.
 

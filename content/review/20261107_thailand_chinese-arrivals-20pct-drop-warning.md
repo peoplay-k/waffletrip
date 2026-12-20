@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-8c381106287798b16f31048ac9919b454956204b
 published_on: '2026-11-07'
+photo: /img/ai/20261107_thailand_chinese-arrivals-20pct-drop-warning.webp
 ---
 태국 관광업계가 연말 성수기를 앞두고 중국 시장을 걱정하고 있다. 태국여행업협회(ATTA)는 11월과 12월 두 달 동안 태국을 찾는 중국인 관광객이 지난해 같은 기간보다 20% 줄어들 수 있다고 경고했다. 주태국 중국 대사관이 내놓은 여행 안전 경고가 원인으로 꼽혔다. 협회는 정부에 긴급 대책을 요구했다.
 

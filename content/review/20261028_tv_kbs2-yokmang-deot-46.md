@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c5886c6825f73c32564446afce31d17b6c141697
 published_on: '2026-10-28'
+photo: /img/ai/20261028_tv_kbs2-yokmang-deot-46.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 욕망의 덫 | 회차 · 46회

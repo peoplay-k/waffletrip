@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-db7de588e4a89f9cb5d0475bec0eeeb71f5ec16e
 published_on: '2026-11-14'
+photo: /img/ai/20261114_japan_aerok-fujidream-1plus1-event.webp
 ---
 에어로케이항공이 일본 지역 항공사 후지드림항공(Fuji Dream Airlines)과 공동 SNS 이벤트 '더 자유롭고 넓어지는 일본 여행'을 연다. 국제선과 국내선을 이어 붙인 여행 코스를 소개하고, 추첨으로 두 항공사의 왕복항공권을 각각 한 장씩 주는 이벤트다.
 

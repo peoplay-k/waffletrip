@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a4a0cd939d3c62cad5d0bec11b1c481cf5aae1f3
 published_on: '2026-10-28'
+photo: /img/ai/20261028_tv_ebs-space-gonggam-jazz.webp
 ---
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 스페이스 공감

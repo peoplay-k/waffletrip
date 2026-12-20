@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-72d2d058e65e9c10100880aedeedeccc45fb619e
 published_on: '2026-10-29'
+photo: /img/ai/20261029_tv_sbs-geojangjunghang-jo-jungseok.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 거장항준

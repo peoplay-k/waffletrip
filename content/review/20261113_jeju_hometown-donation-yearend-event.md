@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e9e0692fab5df589a86505d3657c2a3dfd144c26
 published_on: '2026-11-13'
+photo: /img/ai/20261113_jeju_hometown-donation-yearend-event.webp
 ---
 제주도가 연말 고향사랑기부제 참여를 늘리기 위해 기부자에게 5성급 호텔 스위트룸 숙박권과 모바일 상품권 등을 주는 특별 행사를 연다.
 

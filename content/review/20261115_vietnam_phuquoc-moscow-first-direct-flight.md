@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-13558cd4622f8f93c31420487bc3d349300eff7e
 published_on: '2026-11-15'
+photo: /img/ai/20261115_vietnam_phuquoc-moscow-first-direct-flight.webp
 ---
 썬푸꾸옥항공(SPA)이 러시아 모스크바와 베트남 푸꾸옥을 잇는 첫 직항편을 띄웠다. 러시아 관광객 247명을 태운 첫 편이 14일 푸꾸옥국제공항에 내렸고, 푸꾸옥은 유럽 방면으로 노선을 넓히는 첫걸음을 뗐다.
 

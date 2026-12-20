@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-ea06933d49d961fd271509f1cfb950e077ce22af
 published_on: '2026-11-17'
+photo: /img/ai/20261117_industry_goodchoice-black-week-86pct.webp
 ---
 여기어때가 연말 국내 여행객을 겨냥한 할인 행사를 연다.
 '블랙위크'는 다음 달 30일까지 이어진다.

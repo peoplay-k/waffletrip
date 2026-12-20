@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1041d6226faee7622f72c081ccce317205634c3f
 published_on: '2026-11-09'
+photo: /img/ai/20261109_japan_shizuoka-quake-shindo5-strong-107yrs.webp
 ---
 일본 시즈오카현에서 강한 지진이 발생했다. 시즈오카현 서부에서 규모 5.7 지진이 일어나, 이 지역에서 107년 만에 처음으로 진도 5강의 강한 흔들림이 관측됐다.
 

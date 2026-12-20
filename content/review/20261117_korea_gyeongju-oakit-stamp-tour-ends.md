@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-e4d009362f51af2b57dbc4426cdaabbe9d3c72cf
 published_on: '2026-11-17'
+photo: /img/ai/20261117_korea_gyeongju-oakit-stamp-tour-ends.webp
 ---
 국립공원공단 경주국립공원사무소가 운영한 '경주 명산 오악잇기 스탬프투어'가 지난 10월 31일 끝났다. 올해로 4회째를 맞았다.
 

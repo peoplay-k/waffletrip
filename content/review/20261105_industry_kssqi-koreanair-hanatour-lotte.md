@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-37a437f6338268cb3802127f184434678cee6e72
 published_on: '2026-11-05'
+photo: /img/ai/20261105_industry_kssqi-koreanair-hanatour-lotte.webp
 ---
 한국표준협회가 주관하는 '2026 한국서비스품질지수(KS-SQI)'에서 대한항공이 항공사 부문 5년 연속 1위를 차지했다. 여행사 부문에서는 하나투어가 같은 5년 연속 1위에 올랐다.
 

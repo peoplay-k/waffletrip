@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6892b16b048c9d081c0ced660fa2d006238d6978
 published_on: '2026-10-31'
+photo: /img/ai/20261031_tv_ebs-ai-drama-buhwal-spinoza.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · AI 드라마 - 부활수업 | 회차 · 철학자들의 인생상담 '바뤼흐 데 스피노자' 편

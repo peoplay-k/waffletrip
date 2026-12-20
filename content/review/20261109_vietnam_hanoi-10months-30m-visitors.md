@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-5b5a4e9d63e257135658b0b13bf3cc2bab6cc653
 published_on: '2026-11-09'
+photo: /img/ai/20261109_vietnam_hanoi-10months-30m-visitors.webp
 ---
 베트남 수도 하노이가 올해 열 달 만에 방문객 3,000만 명을 넘어섰다. 하노이 관광 부문은 2026년 1월부터 10월까지 방문객 3,036만 명을 맞았다. 지난해 같은 기간보다 6.8% 늘어난 숫자다.
 

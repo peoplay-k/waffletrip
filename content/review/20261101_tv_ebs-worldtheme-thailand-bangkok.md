@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-94a564ddf8463f8547927d7697f8e4227eb24e97
 published_on: '2026-11-01'
+photo: /img/ai/20261101_tv_ebs-worldtheme-thailand-bangkok.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 편성 · 구석구석 가성비 투어, 태국(4부작)

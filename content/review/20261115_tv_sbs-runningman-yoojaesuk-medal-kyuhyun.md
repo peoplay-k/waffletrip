@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-53ca148dadf26eb7a57537ed392057b231b8dd75
 published_on: '2026-11-15'
+photo: /img/ai/20261115_tv_sbs-runningman-yoojaesuk-medal-kyuhyun.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 런닝맨

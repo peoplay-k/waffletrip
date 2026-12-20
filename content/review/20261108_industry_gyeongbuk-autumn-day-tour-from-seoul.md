@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1370f5174fbd720c38f59f4a507b6f17b59ee0a6
 published_on: '2026-11-08'
+photo: /img/ai/20261108_industry_gyeongbuk-autumn-day-tour-from-seoul.webp
 ---
 서울에서 하루 만에 경북의 가을을 보고 올 수 있는 여행상품이 나왔다. 경북문화관광공사는 서울에서 출발해 경북 지역 단풍 명소를 둘러보는 당일 관광상품 '경북 가을한컷'을 운영한다고 밝혔다.
 

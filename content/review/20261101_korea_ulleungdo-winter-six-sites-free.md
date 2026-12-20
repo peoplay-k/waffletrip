@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-491d393cba8834f2b5f6a9f374cbe92210cd06c0
 published_on: '2026-11-01'
+photo: /img/ai/20261101_korea_ulleungdo-winter-six-sites-free.webp
 ---
 울릉도를 겨울에 찾는 여행자는 케이블카와 모노레일을 무료로 탈 수 있다. 울릉군이 비수기 관광객을 늘리기 위해 대표 유료 관광시설 6곳을 4개월 동안 문 열어 두기로 했다.
 

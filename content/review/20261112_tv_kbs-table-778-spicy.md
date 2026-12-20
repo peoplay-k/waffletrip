@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-de3e955e4147c95b1de39367cc53d8c49ee1ba52
 published_on: '2026-11-12'
+photo: /img/ai/20261112_tv_kbs-table-778-spicy.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 한국인의 밥상 | 회차 · 778회 '눈이 번쩍, 혀가 얼얼! 한국인의 매운맛'

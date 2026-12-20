@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-057fa70ab975f1311cde4f3d980e594e8ba2283b
 published_on: '2026-11-12'
+photo: /img/ai/20261112_korea_nowon-itda-stay-tourism.webp
 ---
 서울 동북쪽 노원구가 흩어진 여가 시설을 하나로 엮어 '머무는 관광지'를 만들겠다고 나섰다. 노원구는 지역의 여가 자원을 하나로 연결하는 '잇다' 프로젝트를 추진한다고 11일 밝혔다.
 

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-417cd5ad553d037e65d14f6891d11479e8fc28b3
 published_on: '2026-10-30'
+photo: /img/ai/20261030_ent_inlifelaundry-movie-release.webp
 ---
 영화 '인생세탁소'가 11월 4일 개봉한다. 사라져가는 제주의 옛 풍경 속에서 서로의 상처를 보듬고 새로운 삶을 찾아가는 가족의 이야기를 그린다.
 

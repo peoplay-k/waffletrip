@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-8061d6cee7a82210baec995d3d04523ecf537346
 published_on: '2026-11-06'
+photo: /img/ai/20261106_tv_ebs-docu-youth-education-travel-1107.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 특집 다큐 청소년 성장로그, 교육여행

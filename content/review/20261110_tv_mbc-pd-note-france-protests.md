@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e7558bc2ee1b20399c638f76bbccbb6a627757e8
 published_on: '2026-11-10'
+photo: /img/ai/20261110_tv_mbc-pd-note-france-protests.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · PD수첩 | 편 · 성난 민중들, 흔들리는 프랑스에 가다

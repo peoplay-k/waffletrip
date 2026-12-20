@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-fb6d20b9bea35539e5e9867141289b8e88c699df
 published_on: '2026-11-05'
+photo: /img/ai/20261105_taiwan_aerok-cheongju-taipei-twice-daily.webp
 ---
 에어로케이항공이 27일부터 청주국제공항과 타이베이를 잇는 노선을 하루 2회 정기 운항한다. 겨울철에는 심야편 운항도 검토 중이다.
 

@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-03061ebe2edb9504ea1344474001c91d68443244
 published_on: '2026-11-05'
+photo: /img/ai/20261105_jeju_singapore-route-load-factor-85.webp
 ---
 제주공항에서 싱가포르로 가는 노선이 운항을 크게 늘리면서도 탑승률을 끌어올렸다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e730a5e6e996102dc885bcc2a294e1bd017eb038
 published_on: '2026-11-13'
+photo: /img/ai/20261113_tv_ebs-ordinary-record-retrospective.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 보통의 기록 회고 | 회차 · 1~5부

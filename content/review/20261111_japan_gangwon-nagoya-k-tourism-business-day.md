@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-47b69fd8d630bc25c527b196cfaceedc9516d1e9
 published_on: '2026-11-11'
+photo: /img/ai/20261111_japan_gangwon-nagoya-k-tourism-business-day.webp
 ---
 강원관광재단이 일본 나고야에서 현지 여행업계를 만나 강원 관광상품을 알렸다. 도쿄와 오사카에 이어 일본 중부 지역을 '제3의 방한시장'으로 키우겠다는 계획이다.
 

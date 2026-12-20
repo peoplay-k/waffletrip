@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-21d96a600fb07f829ca1792788b08c14ac92366c
 published_on: '2026-10-30'
+photo: /img/ai/20261030_tv_ebs-senagae-pregnant-sisters.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세상에 나쁜 개는 없다

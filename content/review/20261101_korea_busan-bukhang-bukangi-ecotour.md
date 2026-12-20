@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-082bb3a157856f950b7f6d719255cbfa8400c06d
 published_on: '2026-11-01'
+photo: /img/ai/20261101_korea_busan-bukhang-bukangi-ecotour.webp
 ---
 부산관광공사가 부산 북항친수공원에 나타나 화제가 된 상어 '부캉이'를 지속 가능한 생태관광 상품으로 키운다. 해외 시장을 겨냥해 중국·일본 인바운드 여행사와 상품 개발 논의에 들어갔고, 북항과 원도심을 잇는 관광 코스도 함께 짠다.
 

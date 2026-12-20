@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-20b5deef4cc70010e38280480a0316293d682d5a
 published_on: '2026-11-16'
+photo: /img/ai/20261116_korea_danyang-autumn-visitors-up-11-7.webp
 ---
 충북 단양을 찾은 올가을 단풍철 방문객이 지난해보다 11.7% 늘었다. 단풍 명소로 꼽히는 보발재 일대가 연일 붐볐고, 전통시장도 가을 관광 수요를 함께 누렸다.
 

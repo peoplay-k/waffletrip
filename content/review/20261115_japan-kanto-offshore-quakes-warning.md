@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-95c4755cff82ff1df658d041594d33155162ee7e
 published_on: '2026-11-15'
+photo: /img/ai/20261115_japan-kanto-offshore-quakes-warning.webp
 ---
 일본 도쿄 수도권과 맞닿은 해역에서 규모 5~6대 지진이 잇따라 일어나자, 일본 정부가 더 큰 지진이 올 가능성을 경고하고 나섰다. 한국인 관광객이 많이 찾는 지역과 가까운 곳에서 지진 활동이 활발해지면서 일본 여행을 앞둔 여행객들의 걱정도 커지고 있다.
 

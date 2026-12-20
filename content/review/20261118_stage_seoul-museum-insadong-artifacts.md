@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-02344d96a82d7e9c8bef68c07ac21496e401d947
 published_on: '2026-11-18'
+photo: /img/ai/20261118_stage_seoul-museum-insadong-artifacts.webp
 ---
 서울역사박물관이 서울 종로구 인사동 유적에서 나온 유물을 모은 기획전을 열었다.
 조선시대부터 근대까지 서울 도심이 변해 온 모습을 보여준다.

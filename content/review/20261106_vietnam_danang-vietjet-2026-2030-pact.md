@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-72c7f6432a4d72470a6b41881ad99ede3022c688
 published_on: '2026-11-06'
+photo: /img/ai/20261106_vietnam_danang-vietjet-2026-2030-pact.webp
 ---
 베트남 중부 다낭시가 저비용항공사 비엣젯항공과 5년짜리 협력 관계를 맺었다. 다낭시 인민위원회와 비엣젯항공은 11월 4일 오전 2026년부터 2030년까지 이어지는 포괄 협력 협약 체결식을 열었다.
 

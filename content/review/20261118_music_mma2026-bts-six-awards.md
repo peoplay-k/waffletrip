@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-cf3f06ec0f3ccaa28d711f99852892142b4ac998
 published_on: '2026-11-18'
+photo: /img/ai/20261118_music_mma2026-bts-six-awards.webp
 ---
 방탄소년단이 '2026 멜론뮤직어워드(MMA2026)'에서 대상 2개를 포함해 6관왕에 올랐다. 이번 시상식 최다 수상이다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-bae421a17382851a7d2b70f9d38cf9839f72cf47
 published_on: '2026-10-27'
+photo: /img/ai/20261027_tv_ebs-ai-seokhak-daniela-rus.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · AI 석학 특강 – 넥스트 비전

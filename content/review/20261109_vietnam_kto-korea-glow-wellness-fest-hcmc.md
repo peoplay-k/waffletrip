@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6afc3f05b952349ce9a367ea518bf04860cb38be
 published_on: '2026-11-09'
+photo: /img/ai/20261109_vietnam_kto-korea-glow-wellness-fest-hcmc.webp
 ---
 한국관광공사가 베트남 호치민시에서 건강·미용 관광 행사를 열고 현지 여행객에게 한국 여행 정보를 소개했다. 행사 이름은 '코리아 글로우 & 웰니스 페스트 2026'으로, 한국 여행 전반과 함께 건강·미용 관광에 관심 있는 베트남 관광객을 주된 대상으로 삼았다.
 

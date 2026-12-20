@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-1008b6878cd06cb135e08423d3856ed1ffe03dee
 published_on: '2026-11-15'
+photo: /img/ai/20261115_thailand_chiang-dao-stargazing-narit-tat.webp
 ---
 태국 북부 치앙마이가 '별 보기' 여행지로 나선다. 태국 국립천문연구원(NARIT)과 태국관광청(TAT)은 치앙마이주 치앙다오 지역을 별 관측 여행지로 개발하는 공동 사업을 추진하고 있다. 치앙마이를 태국의 천문 수도로 만들겠다는 계획이다.
 

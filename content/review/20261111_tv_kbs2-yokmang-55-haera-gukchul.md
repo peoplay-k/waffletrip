@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-feb597657d3f106fa5f81ed51a065dfa17173f1b
 published_on: '2026-11-11'
+photo: /img/ai/20261111_tv_kbs2-yokmang-55-haera-gukchul.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 욕망의 덫 | 회차 · 55회

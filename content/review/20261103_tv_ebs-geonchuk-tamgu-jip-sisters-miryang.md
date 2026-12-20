@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-3c52bc54bcfe3a4efeca9481649f03799241c824
 published_on: '2026-11-03'
+photo: /img/ai/20261103_tv_ebs-geonchuk-tamgu-jip-sisters-miryang.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 건축탐구 집 | 회차 · '남 편 말고 내 편이랑 사는 집'

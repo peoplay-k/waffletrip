@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-93f487b24e6949c65ab9b00dacf9e4eff142e019
 published_on: '2026-11-12'
+photo: /img/ai/20261112_tv_ebs-wattda-nepal-liana-k-wedding.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 왔다! 내 손주

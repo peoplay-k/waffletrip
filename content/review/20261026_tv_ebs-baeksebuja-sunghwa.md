@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a7dd5059e38bd48909937816f836c379d2341459
 published_on: '2026-10-26'
+photo: /img/ai/20261026_tv_ebs-baeksebuja-sunghwa.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 백세부자 | 편명 · 팔랑귀 남편의 '사업병' 노후가 위험하다

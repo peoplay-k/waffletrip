@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-9c00be4778f5c66b005ceb0e8817a031eb144779
 published_on: '2026-11-12'
+photo: /img/ai/20261112_thailand_korean-visitors-sept-down-30pct.webp
 ---
 한국인의 해외여행 발길이 태국에서 일본으로 옮겨 가는 흐름이 숫자로 드러났다. 9월 태국을 방문한 한국인은 지난해 같은 달보다 30.1% 줄었다. 같은 기간 일본을 찾은 한국인은 25.6% 늘었다.
 

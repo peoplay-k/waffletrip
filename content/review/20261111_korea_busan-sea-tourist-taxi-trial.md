@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-e1662014b0a4c173f96ffcbc19cd1ee47403289f
 published_on: '2026-11-11'
+photo: /img/ai/20261111_korea_busan-sea-tourist-taxi-trial.webp
 ---
 부산시가 수영강과 광안리, 해운대를 바닷길로 잇는 '부산해상관광택시'의 시험운항을 11일 진행했다. 본격 운항은 내년 하반기를 목표로 추진한다.
 

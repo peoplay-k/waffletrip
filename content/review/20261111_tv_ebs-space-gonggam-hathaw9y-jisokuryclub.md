@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-b77c9403af518921a9dd63705a986226a2f8c80b
 published_on: '2026-11-11'
+photo: /img/ai/20261111_tv_ebs-space-gonggam-hathaw9y-jisokuryclub.webp
 ---
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 스페이스 공감 | 부제 · 이 밴드가 사는 법

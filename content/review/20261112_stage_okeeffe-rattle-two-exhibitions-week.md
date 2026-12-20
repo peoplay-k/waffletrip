@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-cef1d938300caab017aff6468b7f04169d6c7f6d
 published_on: '2026-11-12'
+photo: /img/ai/20261112_stage_okeeffe-rattle-two-exhibitions-week.webp
 ---
 미국 모더니즘 화가 조지아 오키프의 대규모 특별전이 12일 막을 올리고, 세계적인 지휘자 사이먼 래틀이 바이에른 방송교향악단과 함께 서울 무대에 선다. 이번 주 전시와 공연 소식을 정리한다.
 

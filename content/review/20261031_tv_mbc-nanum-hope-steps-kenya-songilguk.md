@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-49c9f6c231f515d771cb09dab97a8e571370974a
 published_on: '2026-10-31'
+photo: /img/ai/20261031_tv_mbc-nanum-hope-steps-kenya-songilguk.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · MBC 나눔 프로젝트 희망의 발걸음 | 편 · 케냐 아이들의 버릴 수 없는 꿈-케냐 송일국 편

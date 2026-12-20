@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-7a1d355871df7e28008ffc430356a1bd1ec9d946
 published_on: '2026-11-09'
+photo: /img/ai/20261109_industry_airpremia-tianjin-interline.webp
 ---
 에어프레미아가 중국 항공사 톈진항공과 인터라인 협약을 맺고 양사 노선을 이어 쓰는 연계 항공 상품을 낸다. 중국에서 인천을 거쳐 미국으로 가는 환승객을 인천공항으로 끌어들이려는 전략이다.
 

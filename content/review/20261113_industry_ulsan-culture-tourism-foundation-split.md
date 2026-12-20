@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-5b67c0232c98548ed7646fb4d23d834342fc206e
 published_on: '2026-11-13'
+photo: /img/ai/20261113_industry_ulsan-culture-tourism-foundation-split.webp
 ---
 울산시가 통합 운영해 온 울산문화관광재단을 문화콘텐츠 분야와 관광·전시복합산업(MICE) 분야의 재단 둘로 나누는 절차에 들어갔다. 새 재단 출범 목표 시점은 2029년 하반기다.
 

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-e4654b569bc1fe33f39a1712796dce8c06cf68e0
 published_on: '2026-11-07'
+photo: /img/ai/20261107_taiwan_titf-2026-ulsan-pavilion.webp
 ---
 대만 최대 여행박람회가 타이베이에서 막을 올렸다. '2026 타이베이국제여전(TITF·Taipei International Travel Fair)'이 11월 6일부터 9일까지 나흘 동안 타이베이 난강전람관에서 열린다. 대만관광협회가 주최하는 행사다.
 

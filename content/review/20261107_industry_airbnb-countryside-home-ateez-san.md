@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-81eedabc717e8b624f0050f90205b99a24239195
 published_on: '2026-11-07'
+photo: /img/ai/20261107_industry_airbnb-countryside-home-ateez-san.webp
 ---
 가족에게는 익숙한 시골집이 누군가에게는 특별한 여행지가 될 수 있을까. 에어비앤비가 할머니·할아버지가 사는 시골집을 숙소로 바꿔 주는 프로젝트를 시작한다.
 

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-731e4ddc2f9a890a3536828b9ed9a5cab044bb2c
 published_on: '2026-11-13'
+photo: /img/ai/20261113_startrip_my-name-barcelona-screenplay.webp
 ---
 제주4·3을 다룬 영화가 유럽에서 상을 받았다. 정지영 감독의 영화 '내 이름은'이 제14회 아시안필름페스티벌 바르셀로나(Asian Film Festival Barcelona 2026)에서 최우수 각본상을 받았다.
 

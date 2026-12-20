@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-19c91f2b712a67c990d39377521a63ccf07de344
 published_on: '2026-11-15'
+photo: /img/ai/20261115_music_chaeryeong-lovesick-mv-6-5m.webp
 ---
 그룹 있지(ITZY) 채령의 첫 솔로곡 'Lovesick' 뮤직비디오가 빠르게 재생되고 있다. JYP엔터테인먼트 공식 유튜브에 올라온 'CHAERYEONG(채령) "Lovesick" M/V'는 공개 나흘 만에 조회수 653만 회를 넘었다.
 

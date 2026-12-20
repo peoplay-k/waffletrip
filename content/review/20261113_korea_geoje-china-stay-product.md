@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-c135fccef4aea2fe4ddf19f0f7ed57e3f09fd058
 published_on: '2026-11-13'
+photo: /img/ai/20261113_korea_geoje-china-stay-product.webp
 ---
 거제시가 중국 관광객을 부산에서 한 걸음 더 끌어오겠다고 나섰다. 거제시는 중국 관광객이 김해공항과 부산을 거쳐 거제까지 방문할 수 있도록 체류형 여행상품을 개발하고 관광객 유치에 뛰어들었다.
 

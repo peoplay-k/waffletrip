@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-649ed528e4fcf53cfbe4c5a761f458a0753b489b
 published_on: '2026-11-16'
+photo: /img/ai/20261116_tv_ebs-docuprime-thought-extinction-3.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 다큐프라임 <생각의 멸종> | 회차 · 3부(최종회) '질문하는 사람은 멸종하지 않는다'

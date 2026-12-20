@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-8a373e4859ca9d6e8766a4a6efbf7d9232d4ddd3
 published_on: '2026-10-28'
+photo: /img/ai/20261028_tv_kbs-gachi-sapshida-379.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 황신혜의 같이 삽시다 | 회차 · 379회

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-e9777269e1cdea9815e8f3301bb6900ba211c122
 published_on: '2026-11-18'
+photo: /img/ai/20261118_industry_kyowon-travel-baekdu-vladivostok-package.webp
 ---
 교원투어 여행이지가 백두산과 러시아 블라디보스토크를 함께 둘러보는 패키지를 내놓았다.
 중국 동북지역과 러시아 극동지역을 한 번에 여행하는 상품이다.

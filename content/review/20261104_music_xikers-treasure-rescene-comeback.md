@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-c808ad4342a439f36413d198e99a0a1d64eee611
 published_on: '2026-11-04'
+photo: /img/ai/20261104_music_xikers-treasure-rescene-comeback.webp
 ---
 11월 첫 주 가요계에 그룹들의 신곡이 잇따라 나왔다. 싸이커스와 트레저가 2일, 리센느가 3일 새 음반을 냈다.
 

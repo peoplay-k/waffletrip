@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-78e85a93b369d062c58ba80d448f9a18d1637a89
 published_on: '2026-11-18'
+photo: /img/ai/20261118_jeju_small-biz-oppose-visa-free-repeal.webp
 ---
 제주 무사증 폐지 법안에 지역 소상공인들이 반대하고 나섰다.
 박인철 제주특별자치도소상공인연합회 회장은 17일 서울 여의도 국회의사당 앞에서 1인 시위를 했다.

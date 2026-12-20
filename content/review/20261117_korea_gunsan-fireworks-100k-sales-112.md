@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-fa992cc508437ec424c7ff9416fc7dfb32072635
 published_on: '2026-11-17'
+photo: /img/ai/20261117_korea_gunsan-fireworks-100k-sales-112.webp
 ---
 군산 밤바다에 처음 열린 불꽃축제가 10만 명을 불러 모았다.
 '2026 군산불꽃축제: 군산의 밤을 물들이다'가 14일 군산 내항 친수공원 일원에서 열렸다.

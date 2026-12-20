@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-1e61350e4aa57d1d2e23cb67b6648523b5974595
 published_on: '2026-11-16'
+photo: /img/ai/20261116_industry_tourings-golf-realtime-air-booking.webp
 ---
 골프 전문 여행사 투어링스가 실시간 항공권 예약 서비스를 도입했다. 항공권 검색부터 발권까지 온라인으로 처리해 여행사의 골프 여행 견적 업무를 줄이겠다는 것이다.
 

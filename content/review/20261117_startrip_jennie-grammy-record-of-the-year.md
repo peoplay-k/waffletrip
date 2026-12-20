@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-f4992204c9e07fef54a969808e5a6574ef09cbc4
 published_on: '2026-11-17'
+photo: /img/ai/20261117_startrip_jennie-grammy-record-of-the-year.webp
 ---
 블랙핑크 제니가 그래미 본상 후보에 올랐다.
 제니는 16일 발표된 제69회 그래미 어워즈 후보에 2개 부문 이름을 올렸다.

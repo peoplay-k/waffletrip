@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-7da5ae5f45d4eebbde2f5087033a74ca612fe4cb
 published_on: '2026-11-11'
+photo: /img/ai/20261111_korea_tongyeong-bougainvillea-fest-1121.webp
 ---
 꽃 소식이 뜸한 11월에 꽃축제가 열린다. 경남 통영의 동백커피식물원은 11월 21일부터 30일까지 열흘 동안 '천만 송이 부겐베리아 페스타'를 연다.
 

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-71465eac33ea25e9c8e21b9ce2374abde2c7053e
 published_on: '2026-11-18'
+photo: /img/ai/20261118_industry_swiss-tourism-quiet-luxury.webp
 ---
 스위스정부관광청이 방문 시기를 나누고 한 지역에 오래 머무는 여행상품을 만들어 달라고 국내 여행업계에 제안했다.
 방문객 숫자를 늘리기보다 관광지 혼잡을 줄이는 쪽에 무게를 둔 제안이다.

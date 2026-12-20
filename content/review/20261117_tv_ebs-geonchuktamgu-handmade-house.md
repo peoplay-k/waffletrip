@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c41e7ab7662709391126e186d637f28a53d26234
 published_on: '2026-11-17'
+photo: /img/ai/20261117_tv_ebs-geonchuktamgu-handmade-house.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 건축탐구 집 | 회차 · 위대한 손맛, 수제로 지었습니다

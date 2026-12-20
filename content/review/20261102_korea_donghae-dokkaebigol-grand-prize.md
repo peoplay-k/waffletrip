@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-32d98028fd55669bef0ef050f63efd4d96371130
 published_on: '2026-11-02'
+photo: /img/ai/20261102_korea_donghae-dokkaebigol-grand-prize.webp
 ---
 동해시 도째비골 스카이밸리가 문화체육관광부가 주관한 지역관광개발사업 평가에서 가장 높은 상을 받았다. 전국 최고 득점으로 대상(문화체육관광부 장관상)에 올랐다.
 

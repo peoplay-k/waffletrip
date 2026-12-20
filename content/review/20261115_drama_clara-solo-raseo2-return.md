@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-e82dadd0de9c6fd7be543fddf8ff9f6c5ea43a81
 published_on: '2026-11-15'
+photo: /img/ai/20261115_drama_clara-solo-raseo2-return.webp
 ---
 배우 클라라가 오랜만에 국내 예능에 나온다. SBS Plus와 E채널의 관찰 리얼리티 예능 '솔로라서2' 제작진은 12일 클라라의 출연을 알렸다. 국내 예능 출연은 약 10년 만이다(9년 만이라는 집계도 있다).
 

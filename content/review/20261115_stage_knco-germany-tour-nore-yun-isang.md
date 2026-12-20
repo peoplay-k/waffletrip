@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-fa0eea42e40c76b7377d2f4764d0312cdc48032c
 published_on: '2026-11-15'
+photo: /img/ai/20261115_stage_knco-germany-tour-nore-yun-isang.webp
 ---
 국립심포니오케스트라의 청년 악단인 국립심포니콘서트오케스트라(KNCO)가 독일에서 첫 해외 공연을 마쳤다. 지난 3일부터 5일까지 함부르크와 베를린을 돌며 '노래(Nore)'라는 이름의 탐방 무대를 올렸다.
 

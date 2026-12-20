@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-ba41f96c1b7c9d8ef0dba30e5b4114385bd8b62a
 published_on: '2026-11-16'
+photo: /img/ai/20261116_japan-asakusa-car-free-street-trial.webp
 ---
 일본의 대표 관광지인 도쿄 아사쿠사 일대가 하루 동안 '차 없는 거리'가 됐다. 관광객이 지나치게 몰리는 과잉 관광 문제에 대응하려는 시험 운영이다.
 

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-498bfe17ddbf209667e5ff277c1f190e7ae29ca9
 published_on: '2026-11-15'
+photo: /img/ai/20261114_thailand_thai-airways-passenger-data-breach.webp
 ---
 태국항공이 외부 예약 시스템을 통한 무단 접근으로 여객 정보 6만529건이 유출됐다고 밝혔다. 일부 기록에는 여권번호와 연락처가 들어 있다.
 

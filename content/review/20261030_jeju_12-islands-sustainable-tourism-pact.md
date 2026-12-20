@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-9bb13e66c171396c66c28b55b430da00c6347542
 published_on: '2026-10-30'
+photo: /img/ai/20261030_jeju_12-islands-sustainable-tourism-pact.webp
 ---
 제주특별자치도가 하와이와 발리, 오키나와, 갈라파고스 등 세계 12개 섬 지역과 함께 기후위기에 대응하고 지속가능한 관광을 이끌어가기 위한 공동성명을 채택했다.
 

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-44e756de482e36f8dcdeac05656cd4105ede30b5
 published_on: '2026-11-09'
+photo: /img/ai/20261109_stage_gangneung-solol-cruz-diez.webp
 ---
 강릉시립미술관 솔올이 색채 예술가 카를로스 크루즈 디에즈의 기획전을 연다. 전시는 11일 시작해 2027년 2월 14일까지 석 달 남짓 이어진다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-f021b212d30d7c40eaa18db5e765bcb5a11987ef
 published_on: '2026-11-11'
+photo: /img/ai/20261111_music_ebs-fm-classic-moon-jiyoung.webp
 ---
 피아니스트 문지영이 11일(수) 오전 10시 EBS FM '정경의 클래식 클래식'의 수요 초대석에 출연한다. 올해부터 3년 동안 슈베르트 작품에 집중하기로 한 새 도전과 파리에서의 일상을 전하고, 스튜디오에서 슈베르트를 직접 연주한다.
 

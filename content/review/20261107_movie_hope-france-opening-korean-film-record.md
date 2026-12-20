@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-210da389aeb524b6c4bb29226d5e1453e2b4037f
 published_on: '2026-11-07'
+photo: /img/ai/20261107_movie_hope-france-opening-korean-film-record.webp
 ---
 나홍진 감독의 영화 '호프'가 프랑스 극장가에서 올해 현지 개봉한 한국영화 가운데 가장 높은 오프닝 기록을 세웠다.
 

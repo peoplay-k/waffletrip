@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-ff6f079d4287e4f5ed9b51b86e469b73ef0e27cf
 published_on: '2026-11-01'
+photo: /img/ai/20261101_ent_limyoungwoong-imhero-screenx.webp
 ---
 가수 임영웅의 공연 실황을 담은 영화 '아임 히어로 더 스타디움 2'가 전국 CGV에서 스크린엑스 상영도 함께 열린다. 11월 18일 개봉한다.
 

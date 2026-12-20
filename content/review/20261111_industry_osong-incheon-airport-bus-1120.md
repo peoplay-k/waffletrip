@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-845edc5528f731b94800bec3b4a86d645c4e10cd
 published_on: '2026-11-11'
+photo: /img/ai/20261111_industry_osong-incheon-airport-bus-1120.webp
 ---
 세종·충북 지역에서 인천공항 가는 길이 하나 더 생긴다. 충청북도에 따르면 청주 KTX 오송역과 인천국제공항을 오가는 시외버스가 11월 20일부터 운행을 시작한다.
 

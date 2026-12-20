@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-ac01378645083822f6899b58f200f29aee6f6fac
 published_on: '2026-11-02'
+photo: /img/ai/20261102_tv_ebs-ai-classic-republic.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · AI 고전, 역사를 바꾼 100책 | 편성 · 플라톤 '국가'(10부작)

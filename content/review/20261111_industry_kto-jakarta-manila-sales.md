@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1cf9b9c36995803014cd1cc927c5cc20c144cee2
 published_on: '2026-11-11'
+photo: /img/ai/20261111_industry_kto-jakarta-manila-sales.webp
 ---
 한국관광공사가 동남아시아 방한 시장을 직접 공략하러 나섰다. 박성혁 사장을 앞세운 한국관광공사 세일즈단은 11월 3일부터 7일까지 인도네시아 자카르타와 필리핀 마닐라를 잇달아 찾아 방한 시장 확대를 위한 현지 영업 활동을 펼쳤다.
 

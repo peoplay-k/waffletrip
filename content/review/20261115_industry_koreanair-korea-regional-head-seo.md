@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-c5b8225cd5f923628a6e620a62d6c4ab3034381c
 published_on: '2026-11-15'
+photo: /img/ai/20261115_industry_koreanair-korea-regional-head-seo.webp
 ---
 대한항공이 11월 12일부로 한국지역본부장에 서종우 상무를 임명했다.
 

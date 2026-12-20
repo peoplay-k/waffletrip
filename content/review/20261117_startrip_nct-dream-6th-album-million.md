@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d1d0a349772347e0a710bd8137cb5030fd2c4818
 published_on: '2026-11-17'
+photo: /img/ai/20261117_startrip_nct-dream-6th-album-million.webp
 ---
 NCT 드림이 또 한 번 밀리언셀러를 냈다.
 소속사 SM엔터테인먼트는 16일 정규 6집 '드림 애프터 드림(DREAM AFTER DREAM)'의 첫 주 판매량을 알렸다.

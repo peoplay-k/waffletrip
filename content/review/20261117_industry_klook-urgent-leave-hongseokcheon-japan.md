@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-2a380e71b8818f7c5de31173c8d1561d5e0e69e7
 published_on: '2026-11-17'
+photo: /img/ai/20261117_industry_klook-urgent-leave-hongseokcheon-japan.webp
 ---
 홍석천이 직장인에게 "오늘 일본 가자"고 제안한다.
 클룩의 유튜브 콘텐츠 '긴급연차여행' 이야기다.

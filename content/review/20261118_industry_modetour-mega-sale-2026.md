@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-25c89196552eb9ae1c14ef83036c9495c2cb1b8d
 published_on: '2026-11-18'
+photo: /img/ai/20261118_industry_modetour-mega-sale-2026.webp
 ---
 모두투어가 연말 최대 할인 행사를 시작했다.
 '2026 메가세일'은 11월 16일부터 12월 24일까지 39일간 열린다.

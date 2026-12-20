@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-1b345fb28b4fe5e3b03585ac9c0bb148c1285aff
 published_on: '2026-11-13'
+photo: /img/ai/20261113_thailand_loy-krathong-2026-schedule.webp
 ---
 태국정부관광청이 올해 러이 끄라통(Loi Krathong) 축제를 11월 15일부터 29일까지 15일간 전국에서 연다. 보름달이 뜨는 11월 24일을 전후해 북부 고도부터 방콕, 해안 지역까지 곳곳에서 행사가 이어진다.
 

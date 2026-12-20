@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-1f4051de69ee48a117e4bbffc52ca03cc84eee7e
 published_on: '2026-11-02'
+photo: /img/ai/20261102_music_nayeon-nasty-lightsum-merrykiss.webp
 ---
 11월 가요계에 솔로와 그룹의 새 음반 소식이 이어진다. 트와이스 나연이 솔로 싱글로 돌아오고, 그룹 라잇썸은 일본 시장에 연말 시즌송을 내놓는다.
 

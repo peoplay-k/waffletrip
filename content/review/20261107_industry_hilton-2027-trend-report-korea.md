@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-83e8d69650c4f8a356c1675e774e2738f5506d59
 published_on: '2026-11-07'
+photo: /img/ai/20261107_industry_hilton-2027-trend-report-korea.webp
 ---
 글로벌 호텔 그룹 힐튼이 한국 여행객의 성향을 담은 '2027 트렌드 리포트'를 내놨다. 힐튼은 11월 3일 서울 여의도 콘래드 서울에서 롯데카드, 아메리칸 익스프레스와 함께 '힐튼 아너스 코브랜드 카드 미디어데이'를 열고 리포트 내용과 코브랜드 카드 이용 현황을 발표했다.
 

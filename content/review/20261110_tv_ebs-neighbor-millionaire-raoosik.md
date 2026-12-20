@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e608e9cd8c2602217b84742cb1a7c6f019218f85
 published_on: '2026-11-10'
+photo: /img/ai/20261110_tv_ebs-neighbor-millionaire-raoosik.webp
 ---
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 서장훈의 이웃집 백만장자

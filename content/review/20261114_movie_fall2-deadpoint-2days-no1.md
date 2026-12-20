@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-5cbec07a83755498093838439eda160534b0b967
 published_on: '2026-11-14'
+photo: /img/ai/20261114_movie_fall2-deadpoint-2days-no1.webp
 ---
 극장가 1위 자리에 새 얼굴이 올라섰다. 영화 '폴2: 데드포인트'는 11월 12일 하루 1만2,372명을 모으며 개봉 이틀 만에 박스오피스 1위에 올랐다. 그날 누적 관객은 3만2,505명이었다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-68e508db7113d0604d01677c244d819606309435
 published_on: '2026-10-29'
+photo: /img/ai/20261029_hawaii_jeju-hawaii-40th-reception.webp
 ---
 제주도가 하와이주와 맺은 자매결연 40주년을 맞아 하와이 대표단을 불러 기념 리셉션을 열었다. 1985년 하와이 주지사의 제주 방문으로 시작된 교류는 관광에서 출발해 기후·에너지 협력으로 영역을 넓히는 중이다.
 

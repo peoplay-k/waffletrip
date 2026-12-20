@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-53f92bbc3841666ac741da3e2bbc9f0a6fe5ae4b
 published_on: '2026-11-18'
+photo: /img/ai/20261118_music_p1harmony-billboard200-top10.webp
 ---
 그룹 피원하모니가 미국 빌보드 메인 앨범차트 '빌보드 200'에서 4위에 올랐다.
 그룹의 자체 최고 순위와 타이를 이룬 성적이다.

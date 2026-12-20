@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-e0d4b0972fc8ecf908a4a5e82e0fa82c9b63a35e
 published_on: '2026-11-11'
+photo: /img/ai/20261111_movie_final-interview-boxoffice-1st.webp
 ---
 영화 '최종면접'이 박스오피스 1위를 다시 차지했다. 영화진흥위원회 영화관입장권 통합전산망 집계로, 지난 9일 하루 1만 2395명이 이 영화를 봤고 누적 관객은 17만 9197명이 됐다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-4ff7fe01ac3c7b43243c2fb372f0b7dd47857db8
 published_on: '2026-11-16'
+photo: /img/ai/20261116_tv_ebs-world-theme-travel-pakistan.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 기획 · 방랑의 계절, 파키스탄

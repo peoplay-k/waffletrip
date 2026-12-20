@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-230659d04ed7119fab1a98d749ac601e46d42416
 published_on: '2026-11-01'
+photo: /img/ai/20261101_japan_taxfree-refund-system-1101.webp
 ---
 일본에서 면세 쇼핑을 하는 방식이 11월 1일부터 바뀌었다. 매장에서 소비세를 빼 주던 즉시 면세가 사라지고, 세금까지 모두 낸 뒤 출국할 때 돌려받는 사후 환급(리펀드) 방식이 시행된다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-49ff0fa7b9a8fa46a750a31a5d2601771b33e096
 published_on: '2026-11-08'
+photo: /img/ai/20261108_guam_governor-gvb-jeju-olle-guam-trails-2027.webp
 ---
 괌이 제주올레를 배우러 제주를 찾았다. 괌정부관광청(GVB) 레진 비스코 리 사장이 이끌고 루 레온 게레로 괌 주지사가 함께한 괌 대표단이 '2026 제주올레걷기축제'에 참가했다.
 

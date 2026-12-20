@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a349c58456954f32b0901ca8318e54481e910dc8
 published_on: '2026-11-18'
+photo: /img/ai/20261118_tv_sbs-goal-ddaenyeo-gifa-final.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 골 때리는 그녀들 | 회차 · 제3회 GIFA컵 결승

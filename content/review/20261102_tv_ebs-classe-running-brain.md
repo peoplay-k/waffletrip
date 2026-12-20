@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-41a376a7e8ecaae8ef2f7b2c5201149a8861c065
 published_on: '2026-11-02'
+photo: /img/ai/20261102_tv_ebs-classe-running-brain.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 클래스e | 편성 · 정세희 '달리는 뇌는 늙지 않는다'(6회)

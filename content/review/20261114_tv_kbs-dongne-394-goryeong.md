@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d9ac49b15e881c1a5e5e6238ef49d37966c40ee1
 published_on: '2026-11-14'
+photo: /img/ai/20261114_tv_kbs-dongne-394-goryeong.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 동네 한 바퀴 | 회차 · 394화 '오히려 새롭다 – 경상북도 고령군' 편

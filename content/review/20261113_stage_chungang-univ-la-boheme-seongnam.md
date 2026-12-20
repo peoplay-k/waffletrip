@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-64fe1acea8996451ab3769a1cd8c72a12ab370a7
 published_on: '2026-11-13'
+photo: /img/ai/20261113_stage_chungang-univ-la-boheme-seongnam.webp
 ---
 중앙대학교가 개교 110주년을 맞아 푸치니의 오페라 '라 보엠(La Bohème)'을 무대에 올린다. 공연은 13일 오후 7시 30분과 14일 오후 3시, 경기 성남아트센터 오페라하우스에서 열린다.
 

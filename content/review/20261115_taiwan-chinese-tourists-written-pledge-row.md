@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-fd8c1310a68abe04a4fb90755468c3691a42035b
 published_on: '2026-11-15'
+photo: /img/ai/20261115_taiwan-chinese-tourists-written-pledge-row.webp
 ---
 대만 당국이 중국인 관광객의 입국 심사 과정에서 대만이 독립 국가임을 인정하는 내용의 자필 서약을 요구한 사실이 알려지며 논란이 일었다.
 

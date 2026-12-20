@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-fa0684f3b4a4686e1b224ee725bae336997aff0d
 published_on: '2026-11-17'
+photo: /img/ai/20261117_vietnam_koreanair-flc-quynhon.webp
 ---
 대한항공이 베트남 FLC그룹과 손잡는 방안을 논의했다.
 대한항공 대표단은 13일 하노이 FLC 랜드마크 타워에서 FLC그룹 경영진과 만났다.

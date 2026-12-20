@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-24f2dfd8c84d9e7d9ae2c41a95734f52e3794502
 published_on: '2026-11-13'
+photo: /img/ai/20261113_japan_toshima-suitcase-abandon-fine.webp
 ---
 일본 도쿄 도시마구가 길거리에 여행용 캐리어를 버리거나 방치한 사람에게 최대 2만 엔의 과태료를 물리는 조례를 마련했다. 일본을 찾는 관광객이 늘면서 캐리어를 무단으로 버리는 일이 문제가 되자 내놓은 대책이다.
 

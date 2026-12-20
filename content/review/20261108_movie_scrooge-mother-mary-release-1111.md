@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-e3063fff080147bb7888f0df5111c9cd96000780
 published_on: '2026-11-08'
+photo: /img/ai/20261108_movie_scrooge-mother-mary-release-1111.webp
 ---
 할리우드 배우들의 변신을 볼 수 있는 외화들이 이달 잇따라 극장에 걸린다. 조니 뎁 주연의 '스크루지: 크리스마스 캐럴'과 앤 해서웨이 주연의 '마더 메리'가 11일 나란히 개봉한다.
 

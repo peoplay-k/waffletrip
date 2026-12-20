@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7425195ef4c42c614044252d20588a34e2ad3fb4
 published_on: '2026-11-09'
+photo: /img/ai/20261109_thailand_buddhist-holiday-alcohol-sales-five-venues.webp
 ---
 태국의 불교 기념일 주류 판매 금지 규정이 일부 풀렸다. 태국 정부는 주요 불교 기념일의 주류 판매 금지 규정을 고쳐 5개 범주의 업소에서는 술을 팔 수 있도록 했다. 새 규정은 이미 시행에 들어갔다.
 

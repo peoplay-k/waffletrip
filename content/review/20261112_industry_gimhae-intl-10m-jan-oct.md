@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-19c7cb5ae2ea2186ef70e420009959fdf282333b
 published_on: '2026-11-12'
+photo: /img/ai/20261112_industry_gimhae-intl-10m-jan-oct.webp
 ---
 부산 김해공항이 해외로 나가고 들어오는 승객으로 붐비고 있다. 올해 1월부터 10월까지 김해공항 이용객은 1,500만 명을 넘었고, 이 가운데 국제선 이용객이 1,000만 명을 돌파했다. 전체 이용객과 국제선 이용객 모두 사상 최대다.
 

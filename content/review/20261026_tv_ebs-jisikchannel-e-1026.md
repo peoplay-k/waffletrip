@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-f27e27f93f86df98d6b465b96b66f57fea42ab4a
 published_on: '2026-10-26'
+photo: /img/ai/20261026_tv_ebs-jisikchannel-e-1026.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 지식채널e

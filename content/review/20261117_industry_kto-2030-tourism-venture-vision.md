@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-2ff37e820e0e15c75042a8066728e7284dc88dd4
 published_on: '2026-11-17'
+photo: /img/ai/20261117_industry_kto-2030-tourism-venture-vision.webp
 ---
 문화체육관광부와 한국관광공사가 관광벤처기업 지원 방식을 바꾼다. 두 기관은 16일 '2030 관광기업 육성 비전'을 선포하고 관광 유니콘 육성을 목표로 내걸었다.
 

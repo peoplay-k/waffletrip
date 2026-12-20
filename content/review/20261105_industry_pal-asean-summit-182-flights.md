@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-1a416ac5a14e5c63f0f4280bd1577c4bcc9e112d
 published_on: '2026-11-05'
+photo: /img/ai/20261105_industry_pal-asean-summit-182-flights.webp
 ---
 필리핀 마닐라에서 아세안 정상회의가 열리면서 필리핀항공 항공편 일정이 대거 바뀐다. 조정 대상은 국내선과 국제선을 합쳐 182편이다.
 

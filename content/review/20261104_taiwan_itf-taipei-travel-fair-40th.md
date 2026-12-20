@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b014eca578fb1e38629530b615784bfa6011f682
 published_on: '2026-11-04'
+photo: /img/ai/20261104_taiwan_itf-taipei-travel-fair-40th.webp
 ---
 대만 최대 관광 박람회가 40주년을 맞아 타이베이에서 열린다. '2026 ITF 대만국제여행박람회'가 11월 6일부터 9일까지 나흘간 타이베이 난강 전시관 1관에서 관람객을 맞는다.
 

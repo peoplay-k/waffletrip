@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-155aaf751930f3f13a6478eb70cc0bdc51059d13
 published_on: '2026-10-26'
+photo: /img/ai/20261026_tv_ebs-korea-tteok-ganghwa.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 회차 · 1부(강화의 맛, 떡 빚는 6남매)

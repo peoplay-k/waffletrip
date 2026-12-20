@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-526c6765b26fe4ade4c92818fc8c1b17943909ef
 published_on: '2026-10-27'
+photo: /img/ai/20261027_tv_ebs-millionaire-modular-parkjungjin.webp
 ---
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 서장훈의 이웃집 백만장자

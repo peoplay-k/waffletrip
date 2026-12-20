@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-aae82d271e0f2fefa4a8c6604811cd92b10bed25
 published_on: '2026-11-14'
+photo: /img/ai/20261114_korea_half-price-travel-gangjin-geoje-goseong.webp
 ---
 여행 경비의 절반을 돌려주는 지자체 '반값여행'이 숫자로 효과를 보여 주고 있다.
 

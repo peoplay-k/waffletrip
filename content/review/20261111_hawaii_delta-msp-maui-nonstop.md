@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-148664f69c092d3e32deef5b38ffc94924b574f3
 published_on: '2026-11-11'
+photo: /img/ai/20261111_hawaii_delta-msp-maui-nonstop.webp
 ---
 미국 미니애폴리스에서 하와이 마우이로 가는 길이 짧아졌다. 델타항공이 미니애폴리스-세인트폴(MSP) 국제공항과 마우이를 잇는 직항 노선을 새로 열었다.
 

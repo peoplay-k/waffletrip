@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-99a602e39fb7daf3403b43d8dbd58809544170fe
 published_on: '2026-11-02'
+photo: /img/ai/20261102_industry_airbusan-busan-guangzhou-route.webp
 ---
 에어부산이 부산과 중국 광둥성 중심도시 광저우를 잇는 직항 노선에 새로 취항한다. 두 도시를 오가는 직항 하늘길은 약 6년 만에 다시 열린다.
 

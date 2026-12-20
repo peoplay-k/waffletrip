@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-482e9c88ec42e0c265f71538c4afea6533730cdc
 published_on: '2026-11-12'
+photo: /img/ai/20261112_tv_sbs-geojang-hangjun-ep5-heosungtae.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 거장항준 | 회차 · 5회

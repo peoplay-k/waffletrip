@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-6bfd399d99348b11fbf0c5e11b6b74da7825a77a
 published_on: '2026-11-14'
+photo: /img/ai/20261114_industry_daegu-gyeongbuk-medical-tourism-xian.webp
 ---
 대구·경북이 중국 시안에서 의료관광 홍보에 나선다. 방문단은 16일부터 18일까지 현지에서 의료·관광 홍보설명회와 비즈니스 상담회를 열고 중국 환자 유치 길을 넓힌다.
 

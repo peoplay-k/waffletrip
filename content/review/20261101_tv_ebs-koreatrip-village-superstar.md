@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e9af423d6c19c2ee35b94f9bc2abda57d761a908
 published_on: '2026-11-01'
+photo: /img/ai/20261101_tv_ebs-koreatrip-village-superstar.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 편성 · 우리 동네 슈퍼스타(5부작)

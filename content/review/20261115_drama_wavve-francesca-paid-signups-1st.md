@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-ad47b57b364e3450efa471e481691aaa20de6273
 published_on: '2026-11-15'
+photo: /img/ai/20261115_drama_wavve-francesca-paid-signups-1st.webp
 ---
 웨이브가 독점 공개한 오리지널 드라마 '옆자리, 프란체스카'가 공개 첫날 신규 가입자를 가장 많이 끌어들인 작품이 됐다. 웨이브는 6일 공개한 이 작품이 공개 당일 웨이브 전 장르를 통틀어 신규 유료 가입 견인 1위에 올랐다고 밝혔다.
 

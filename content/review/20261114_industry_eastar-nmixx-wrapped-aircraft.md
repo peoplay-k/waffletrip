@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-dbe61552e4ff38149bd7bd5a0d6dc68149589e56
 published_on: '2026-11-14'
+photo: /img/ai/20261114_industry_eastar-nmixx-wrapped-aircraft.webp
 ---
 이스타항공이 걸그룹 엔믹스(NMIXX)의 이미지를 동체에 입힌 항공기를 띄우고, 국내외 팬을 겨냥한 마케팅에 나선다. 엔믹스의 해외 팬덤을 국제선 노선과 이어 외국인 탑승객을 늘리겠다는 계획이다.
 

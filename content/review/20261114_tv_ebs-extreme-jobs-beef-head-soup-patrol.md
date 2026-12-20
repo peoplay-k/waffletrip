@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-764b9b97d8126e5c6fe23fc720fc44ec5b91bd51
 published_on: '2026-11-14'
+photo: /img/ai/20261114_tv_ebs-extreme-jobs-beef-head-soup-patrol.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 극한직업 | 회차 · 소머리곰탕과 고속도로순찰대 암행순찰팀

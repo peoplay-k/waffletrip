@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-c5f27e7047d002a21daa6117b9e7183cc743be62
 published_on: '2026-10-28'
+photo: /img/ai/20261028_tv_kbs-ingangeukjang-abe-shin.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 편 제목 · 떡집 사위 아베 신

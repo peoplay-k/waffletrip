@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-2b15b2e15d099b8cb2a86d31755998d37e1ab82d
 published_on: '2026-11-02'
+photo: /img/ai/20261102_jeju_nowda-membership-badge-mission.webp
 ---
 제주도 공식 여행멤버십 '나우다(NOWDA)'가 여행지를 다닐수록 기록과 혜택이 쌓이는 방식으로 바뀌었다. 할인 위주였던 서비스에 배지와 미션을 더해 다시 찾는 여행을 이끌겠다는 구상이다.
 

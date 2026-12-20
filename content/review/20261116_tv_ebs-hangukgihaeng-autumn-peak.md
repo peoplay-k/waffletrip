@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-64c0824e977df7ac11f28c776633dd96b09b9bf4
 published_on: '2026-11-16'
+photo: /img/ai/20261116_tv_ebs-hangukgihaeng-autumn-peak.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 기획 · 가을이 절정입니다

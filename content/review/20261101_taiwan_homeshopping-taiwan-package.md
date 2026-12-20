@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-b5d218623fb0f19e290e7be35ef1cc9523ff9cbf
 published_on: '2026-11-01'
+photo: /img/ai/20261101_taiwan_homeshopping-taiwan-package.webp
 ---
 홈앤쇼핑이 대만 여행 성수기인 가을·겨울에 맞춰 팁과 선택관광, 쇼핑을 뺀 대만 패키지를 선보인다. 양명산 국립공원과 티엔라이 노천온천 코스를 더해 온천 여행 수요를 겨냥했다.
 

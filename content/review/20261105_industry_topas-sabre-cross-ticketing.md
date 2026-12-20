@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1caaef48b70fdf88761fc83c54279d3b4d598479
 published_on: '2026-11-05'
+photo: /img/ai/20261105_industry_topas-sabre-cross-ticketing.webp
 ---
 국내 여행업계의 항공권 발권 시스템 장벽이 허물어졌다. 11월 2일부터 국내 양대 글로벌 예약·발권 시스템(GDS)인 토파스와 한진세이버에서 대한항공과 아시아나항공 항공권을 모두 발권할 수 있게 됐다.
 

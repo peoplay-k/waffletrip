@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7f49acb51072724429e263e16fafafc896895791
 published_on: '2026-10-29'
+photo: /img/ai/20261029_tv_sbs-biseojin-ha-jiwon-singapore.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 무엇이든 해줄지니 - 비서진

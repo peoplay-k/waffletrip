@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-b2f15271802eb414245fcb5d903eb06cee1c7cdf
 published_on: '2026-10-27'
+photo: /img/ai/20261027_ent_onewe-ebs-literature.webp
 ---
 밴드 원위의 용훈, 강현, 동명이 교육부와 EBS의 오디오 학습 콘텐츠 '아이돌이 들려주는 교과서 속 문학'에 참여해 「유충렬전」, 「별 헤는 밤」, 「눈물은 왜 짠가」를 낭독한다. 콘텐츠는 28일 오전 9시 '함께학교' 홈페이지와 앱에서 무료로 공개된다.
 

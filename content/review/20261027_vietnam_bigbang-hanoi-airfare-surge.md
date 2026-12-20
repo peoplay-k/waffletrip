@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-41e9655048b1f4f53f19e2a24b32cc0739aafb0b
 published_on: '2026-10-27'
+photo: /img/ai/20261027_vietnam_bigbang-hanoi-airfare-surge.webp
 ---
 그룹 빅뱅의 하노이 콘서트 이틀째 공연이 끝난 26일 하노이에서 호치민·다낭으로 가는 항공권이 부족해졌다. 남아 있던 일부 좌석 요금은 평소보다 훨씬 비싼 600만 동 가까이까지 올랐다.
 

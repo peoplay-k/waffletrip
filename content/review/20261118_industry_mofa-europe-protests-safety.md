@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-ee0c8d0cda659da87107f7c54a2fcbee030e8212
 published_on: '2026-11-18'
+photo: /img/ai/20261118_industry_mofa-europe-protests-safety.webp
 ---
 유럽 여행 중 시위에 주의해야 한다.
 11월 12~15일 해외안전여행정보는 유럽 각국의 대규모 시위가 이어지고 있다고 안내했다.

@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-747675b74c8871eb929a7aaf9b0b4a729d3265f8
 published_on: '2026-11-18'
+photo: /img/ai/20261118_movie_chiikawa-box-office-2949k.webp
 ---
 '극장판 치이카와: 인어 섬의 비밀'이 주말 박스오피스 1위를 지켰다. 누적 관객은 294만9096명으로 300만 명이 눈앞이다.
 

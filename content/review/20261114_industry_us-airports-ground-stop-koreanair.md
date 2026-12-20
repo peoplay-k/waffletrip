@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-1a703ccac6379c86e6168d9b8df24663cc5d39aa
 published_on: '2026-11-15'
+photo: /img/ai/20261114_industry_us-airports-ground-stop-koreanair.webp
 ---
 미국 전역 공항에서 항공기 이륙이 한꺼번에 멈췄다. 관제 통신 시스템 장애가 원인으로, 미국을 오가는 한국 항공편도 운항에 차질을 빚고 있다.
 

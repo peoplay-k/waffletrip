@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-73375767e59c03982cdf17b292be25edca569e2f
 published_on: '2026-11-12'
+photo: /img/ai/20261112_tv_kbs-human-theater-wrestling-trio-plumbers.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 편 · 다시 뜨겁게 레슬링 삼부자(4부)

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-57e893dada0675b63b05248925b8d4dfb8ec5ec6
 published_on: '2026-11-06'
+photo: /img/ai/20261106_tv_ebs-hobby-science-cryptography-ckks.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학 | 회차 · '암호, 왜 이렇게 자주 털리나?'

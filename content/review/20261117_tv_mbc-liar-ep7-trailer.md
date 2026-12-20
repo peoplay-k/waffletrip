@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-900f9ae0d5d353f8b865c22be91d2f53ffa871aa
 published_on: '2026-11-17'
+photo: /img/ai/20261117_tv_mbc-liar-ep7-trailer.webp
 ---
 MBC 금토드라마 '라이어'의 7회 예고가 공개됐다.
 MBCdrama 공식 유튜브에 올라온 예고는 이틀 만에 조회수 25만 회를 넘었다.

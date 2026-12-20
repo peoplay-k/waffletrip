@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-90129ed7266dacaa3d4f83ad2a3ab9fb93805437
 published_on: '2026-11-05'
+photo: /img/ai/20261105_vietnam_danang-christmas-market-dragon-bridge.webp
 ---
 베트남 다낭이 연말 볼거리를 늘린다. 해안가 크리스마스 마켓이 올해도 돌아오고, 다낭의 명물인 용다리 불·물 쇼도 주중에 이틀 더 열린다.
 

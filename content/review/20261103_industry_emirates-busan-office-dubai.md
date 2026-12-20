@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-474ab0842ecda089c68528ce34bf64aad8d917cf
 published_on: '2026-11-03'
+photo: /img/ai/20261103_industry_emirates-busan-office-dubai.webp
 ---
 에미레이트항공이 부산에 지점을 열었다. 부산에서 두바이까지 약 7,000㎞를 갈아타지 않고 잇는 직항 노선 유치도 함께 추진된다.
 

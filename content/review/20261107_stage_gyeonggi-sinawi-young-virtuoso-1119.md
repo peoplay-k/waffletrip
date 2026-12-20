@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-4d29e0fbddcfee9bdb7b4cff6fabd3dfee4663f1
 published_on: '2026-11-07'
+photo: /img/ai/20261107_stage_gyeonggi-sinawi-young-virtuoso-1119.webp
 ---
 경기시나위오케스트라가 창단 30주년을 기념해 젊은 국악 연주자 다섯 명과 한 무대에 선다. 기획공연 '젊은 명인 : Young Virtuoso'는 19일 오후 7시 30분 용인 경기국악원 국악당에서 열린다.
 

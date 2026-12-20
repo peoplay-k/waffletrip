@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-c4ea9e08b62a6859df699a2f4b1dfcc98cf39540
 published_on: '2026-11-11'
+photo: /img/ai/20261111_taiwan_itf-seoul-gangwon-chungnam-booths.webp
 ---
 서울관광재단과 강원관광재단, 충남도, 대구시가 지난 6일부터 9일까지 타이베이에서 열린 대만 최대 관광박람회에 홍보관을 열고 대만 관광객 유치에 나섰다. 서울은 주말 웰니스 상품, 충남은 내년 대형 행사, 대구는 먹거리를 내세웠다.
 
