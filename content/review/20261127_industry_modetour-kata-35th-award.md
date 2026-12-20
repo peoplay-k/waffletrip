@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-77cb704ee6ffdad8b96c1b80e51a361f226abd6e
 published_on: '2026-11-27'
+photo: /img/ai/20261127_industry_modetour-kata-35th-award.webp
 ---
 모두투어가 한국여행업협회(KATA) 창립 35주년을 기념해 처음 만든 '창립동행상'의 첫 수상 기업이 됐다. 임직원과 전문 인솔자도 개인 부문에서 나란히 상을 받았다.
 

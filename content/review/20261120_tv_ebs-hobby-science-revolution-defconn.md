@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-ccd9d36e8437ad1ed5cb6269e93481faf8b08435
 published_on: '2026-11-20'
+photo: /img/ai/20261120_tv_ebs-hobby-science-revolution-defconn.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학 | 주제 · 과학혁명, 판은 어떻게 뒤집히나?

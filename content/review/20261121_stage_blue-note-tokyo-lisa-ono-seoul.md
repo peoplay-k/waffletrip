@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-30fac5d8c1c21510d85fbcdf68dc0425c3b7f6b5
 published_on: '2026-11-21'
+photo: /img/ai/20261121_stage_blue-note-tokyo-lisa-ono-seoul.webp
 ---
 일본 재즈 빅밴드가 처음으로 한국 무대에 선다.
 '블루노트 도쿄 올스타 재즈 오케스트라'가 12월 2~3일 서울 롯데콘서트홀에서 내한 공연을 연다.

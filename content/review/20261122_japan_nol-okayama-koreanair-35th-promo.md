@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-7070b2933ebac58e6de81b6419aa0e18c9347556
 published_on: '2026-11-22'
+photo: /img/ai/20261122_japan_nol-okayama-koreanair-35th-promo.webp
 ---
 '햇살의 고장' 오카야마 여행 기획전이 열렸다.
 놀유니버스가 운영하는 NOL이 오카야마현과 함께 마련했다.

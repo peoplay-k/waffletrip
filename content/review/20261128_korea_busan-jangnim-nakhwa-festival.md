@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-2b73145e406ca512a2bb5771a0bba1da07f45730
 published_on: '2026-11-28'
+photo: /img/ai/20261128_korea_busan-jangnim-nakhwa-festival.webp
 ---
 부산 장림포구에 꽃불이 내린다.
 부산시가 '2026 부네치아 낙낙데이'를 연다.

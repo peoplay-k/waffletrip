@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-cd440c4de68eae08558d131caceb7dd70b3b7b48
 published_on: '2026-11-23'
+photo: /img/ai/20261123_music_zb1-january-18-comeback.webp
 ---
 그룹 제로베이스원이 내년 1월 18일 컴백한다.
 새해를 완전체 활동으로 연다.

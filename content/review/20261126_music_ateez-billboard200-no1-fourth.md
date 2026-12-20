@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-8e43231159af6db904ef41ce8e95fb0ae4af5f3f
 published_on: '2026-11-26'
+photo: /img/ai/20261126_music_ateez-billboard200-no1-fourth.webp
 ---
 그룹 에이티즈가 미니 15집 '골든 아워 : 파트 6'(GOLDEN HOUR : Part.6)로 미국 빌보드 메인 앨범 차트 '빌보드 200'에서 1위에 올랐다. 이 차트 정상은 그룹 통산 네 번째다.
 

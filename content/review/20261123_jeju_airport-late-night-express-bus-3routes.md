@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6f96e3e94fbe94e6f822a3155dcc23420e00b645
 published_on: '2026-11-23'
+photo: /img/ai/20261123_jeju_airport-late-night-express-bus-3routes.webp
 ---
 제주도가 25일부터 제주국제공항발 시외 방면 심야 급행버스를 늘린다. 성산·한경·남원 방면 3개 노선이 각각 한 차례씩 더 달린다.
 

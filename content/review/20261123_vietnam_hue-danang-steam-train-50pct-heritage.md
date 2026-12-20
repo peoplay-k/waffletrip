@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-470182444593d55c1f525df2e50ac46699e82ece
 published_on: '2026-11-23'
+photo: /img/ai/20261123_vietnam_hue-danang-steam-train-50pct-heritage.webp
 ---
 다낭에서 후에로 기차 여행을 간다면 입장료를 아낄 수 있다.
 후에~다낭 증기기관차 승객에게 유적지 입장료 할인이 생겼다.

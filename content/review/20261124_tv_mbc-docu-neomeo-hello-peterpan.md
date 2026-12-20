@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-234f62e801ea96ea65b38d39fcddedc6d1424d1e
 published_on: '2026-11-24'
+photo: /img/ai/20261124_tv_mbc-docu-neomeo-hello-peterpan.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 다큐:너머 | 편성 · '안녕, 피터팬' 1부(2부작)

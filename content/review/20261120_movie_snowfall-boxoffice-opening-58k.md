@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-dc1f1ff0ab0cf4156c76633ee0c3a05da9ac21c1
 published_on: '2026-11-20'
+photo: /img/ai/20261120_movie_snowfall-boxoffice-opening-58k.webp
 ---
 영화 '폭설'이 개봉 첫날 박스오피스 1위에 올랐다. 18일 하루 관객은 5만 8,038명이다. 개봉 전 상영분을 합친 누적 관객은 6만 3,697명이다.
 

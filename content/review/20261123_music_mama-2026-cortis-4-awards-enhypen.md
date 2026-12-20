@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-9e8d85d3da4b768ca6e5599920a22f01fc1f89df
 published_on: '2026-11-23'
+photo: /img/ai/20261123_music_mama-2026-cortis-4-awards-enhypen.webp
 ---
 '2026 MAMA 어워즈'의 주인공이 가려졌다.
 시상식은 20~21일 일본 교세라 돔 오사카에서 열렸다.

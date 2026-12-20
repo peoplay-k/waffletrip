@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-687e915563d8bef87e7c60bb2ae7410346489aea
 published_on: '2026-11-25'
+photo: /img/ai/20261125_industry_jinair-dual-hub-busan.webp
 ---
 통합 저비용항공사의 밑그림이 나왔다.
 진에어가 국내 LCC 최초로 '듀얼 허브'를 운영한다.

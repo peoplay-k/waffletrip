@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-10f82792498e8d557fde4b575db2c05838b445e6
 published_on: '2026-11-27'
+photo: /img/ai/20261127_industry_oct-inbound-216m-outbound-down.webp
 ---
 한국에 오는 사람은 늘고 나가는 사람은 줄었다.
 문화체육관광부와 한국관광공사가 10월 한국관광통계를 냈다.

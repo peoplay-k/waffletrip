@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-0e4a3a5f4446c16ca704ab09edb5cd02e2eeb66a
 published_on: '2026-11-29'
+photo: /img/ai/20261129_industry_incheon-blank-round-veteran.webp
 ---
 전역한 군인의 짐에서 공포탄이 또 나왔다.
 인천공항 보안검색에서 적발됐다.

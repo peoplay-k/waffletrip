@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-383ae9d0e2e46351248a680c676b54d3e14073c1
 published_on: '2026-11-26'
+photo: /img/ai/20261126_japan_klook-year-end-onsen-snow-hotels.webp
 ---
 연말 일본 여행객이 온천과 설경 명소로 몰리고 있다. 온천·설경 명소 11곳의 호텔 예약은 지난여름과 견줘 118.1% 늘었다.
 

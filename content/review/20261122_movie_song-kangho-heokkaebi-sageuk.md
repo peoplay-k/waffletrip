@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-017364ce919c410266bb9e16f9c9cc4d805b9d52
 published_on: '2026-11-22'
+photo: /img/ai/20261122_movie_song-kangho-heokkaebi-sageuk.webp
 ---
 송강호가 사극으로 돌아온다.
 영화 '허깨비' 출연이 확정됐다.

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-16af3814c4f9cde43782d186a381c7ed5cc4dbda
 published_on: '2026-11-22'
+photo: /img/ai/20261122_stage_jinju-silk-museum-exhibition-2026.webp
 ---
 진주실크박물관이 겨울 기획전을 연다.
 제목은 '진주의 날+씨'다.

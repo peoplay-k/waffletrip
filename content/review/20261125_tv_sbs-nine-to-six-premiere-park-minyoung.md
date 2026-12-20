@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-fc62d6a666589615861d5c2873815e2469a55deb
 published_on: '2026-11-25'
+photo: /img/ai/20261125_tv_sbs-nine-to-six-premiere-park-minyoung.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 나인 투 식스 | 회차 · 1회(첫 방송)

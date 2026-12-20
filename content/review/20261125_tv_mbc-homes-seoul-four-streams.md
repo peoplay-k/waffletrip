@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-5f2ee3fd99a9ca5d1d0bdb069b7278ed6f782fe4
 published_on: '2026-11-25'
+photo: /img/ai/20261125_tv_mbc-homes-seoul-four-streams.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 구해줘! 홈즈

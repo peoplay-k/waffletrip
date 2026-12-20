@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-452176ba59ea09631573490e62a10c7e1a669ea3
 published_on: '2026-11-24'
+photo: /img/ai/20261124_industry_koreanair-coatroom-winter.webp
 ---
 대한항공이 겨울 휴양지나 남반구로 떠나는 승객의 두꺼운 외투를 공항에서 맡아 준다. 올겨울에도 '코트룸 서비스'를 열고 출국 승객의 짐 부담을 덜어 준다.
 

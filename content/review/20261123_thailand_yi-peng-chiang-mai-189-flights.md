@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-aba65cd112869333bf75daa27bb5f01828b898eb
 published_on: '2026-11-23'
+photo: /img/ai/20261123_thailand_yi-peng-chiang-mai-189-flights.webp
 ---
 치앙마이 풍등 축제 기간 항공편을 탄다면 일정을 확인해야 한다.
 러이끄라통·이펭 축제를 앞두고 항공편이 대거 조정됐다.

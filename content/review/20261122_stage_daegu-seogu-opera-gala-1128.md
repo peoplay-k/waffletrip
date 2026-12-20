@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-b7e92a98baf5cd4908b43366041f4840eff9e725
 published_on: '2026-11-22'
+photo: /img/ai/20261122_stage_daegu-seogu-opera-gala-1128.webp
 ---
 대구 서구문화회관이 오페라 명곡을 한 무대에 모은다.
 '친절한 오케스트라 시리즈'의 마지막 공연이다.

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-130c23b8e0f1a6cda47368d501b4266bc3c6dcef
 published_on: '2026-11-29'
+photo: /img/ai/20261129_movie_snowfall-11days-700k.webp
 ---
 영화 '폭설'이 11일 연속 박스오피스 정상을 지켰다. 누적 관객은 70만 명을 넘었다.
 

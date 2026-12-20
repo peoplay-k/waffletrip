@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-d6f428f320b4b987974664f0a5c392338ff2f9f4
 published_on: '2026-11-26'
+photo: /img/ai/20261126_industry_jejuair-foreign-passengers-2-76m.webp
 ---
 한국을 찾는 외국인이 늘면서 저비용항공사 승객 구성도 바뀌고 있다.
 제주항공의 외국인 탑승객이 역대 최대를 기록했다.

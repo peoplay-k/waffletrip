@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-cc07ed959d24e503a0fc208b218b7cb260a2802d
 published_on: '2026-11-19'
+photo: /img/ai/20261119_startrip_kim-jisoo-prague-travel-agency-solo2.webp
 ---
 배우 김지수가 체코 프라하에서 여행사를 운영하고 있다.
 서울과 프라하를 오가는 '이중생활'을 예능에서 처음 보여 준다.

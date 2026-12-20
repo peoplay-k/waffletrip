@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-af0086d902aea33e41d8d2976cfe6d256ccd46c8
 published_on: '2026-11-24'
+photo: /img/ai/20261124_korea_jecheon-red-odeng-39days.webp
 ---
 충북 제천시가 '제3회 제천빨간오뎅축제'를 겨울 내내 이어지는 장기 축제로 키운다. 사흘이던 행사 기간이 39일로 늘고, 겨울왕국 페스티벌·얼음썰매장과 한데 묶여 운영된다.
 

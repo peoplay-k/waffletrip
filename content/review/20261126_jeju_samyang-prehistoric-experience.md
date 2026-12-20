@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-47408499ec5ec46b4b39141b1f57ed312db0114f
 published_on: '2026-11-26'
+photo: /img/ai/20261126_jeju_samyang-prehistoric-experience.webp
 ---
 제주 삼양동 유적에서 선사시대 생활을 직접 해 보는 체험 행사가 열린다. 움집을 둘러보고 토기를 빚는 프로그램이다.
 

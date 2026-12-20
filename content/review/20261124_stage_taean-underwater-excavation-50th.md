@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-a939ed39fe20e839e9972128baca53029eb0c391
 published_on: '2026-11-24'
+photo: /img/ai/20261124_stage_taean-underwater-excavation-50th.webp
 ---
 국가유산청 국립해양유산연구소 태안수중유산박물관이 한국 수중발굴 50주년을 기념하는 특별전을 연다. 전시는 25일 시작해 2027년 5월 2일까지 이어진다.
 

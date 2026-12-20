@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b9b6c093ae8577d04f7260689e0b8c5c8be72ac6
 published_on: '2026-11-26'
+photo: /img/ai/20261126_thailand_modetour-sa-bangkok-private.webp
 ---
 모두투어가 일행끼리만 떠나는 방콕 여행 상품 'SA방콕'을 내놓았다. 6명이 예약하면 한 팀만 단독으로 꾸려 5성급 호텔에서 묵는다.
 

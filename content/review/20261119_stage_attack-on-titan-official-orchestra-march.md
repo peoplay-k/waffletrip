@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-a900568d00cba521d99eaf2fd05da382b652fa8d
 published_on: '2026-11-19'
+photo: /img/ai/20261119_stage_attack-on-titan-official-orchestra-march.webp
 ---
 '진격의 거인'의 음악을 오케스트라로 듣는 무대가 서울에 온다.
 시리즈 최초의 공식 라이선스 심포니 콘서트다.

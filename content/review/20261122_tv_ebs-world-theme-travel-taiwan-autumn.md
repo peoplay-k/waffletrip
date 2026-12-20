@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-972ea9d3ff3793d6986d281424fb48e862e1ead8
 published_on: '2026-11-22'
+photo: /img/ai/20261122_tv_ebs-world-theme-travel-taiwan-autumn.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 기획 · 가을엔 타이완, 맛있는 발견

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-7c3a208ce2d7ffcd1a05933072ced948cb354bd7
 published_on: '2026-11-21'
+photo: /img/ai/20261121_japan_yellowballoon-sanin-yonago-tottori-matsue.webp
 ---
 일본 대도시 대신 소도시를 찾는 여행객을 겨냥한 상품이 나왔다.
 노랑풍선의 '요나고·돗토리·마쓰에'다.

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-e08d03085a582812ac3b51d8e05a509172dbc74a
 published_on: '2026-11-28'
+photo: /img/ai/20261128_industry_kto-usfk-tourism-mou.webp
 ---
 한국관광공사가 한미연합군사령부와 손잡고 주한미군 장병과 가족의 한국 문화 체험을 넓힌다.
 두 기관은 '한미 우호 증진 관광 및 문화 교류 활성화를 위한 업무협약'을 서면으로 맺었다.

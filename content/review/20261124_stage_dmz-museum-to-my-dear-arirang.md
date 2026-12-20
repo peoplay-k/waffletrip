@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-932655b37a656ce65444bb120952bdc667974358
 published_on: '2026-11-24'
+photo: /img/ai/20261124_stage_dmz-museum-to-my-dear-arirang.webp
 ---
 강원특별자치도 DMZ박물관이 25일부터 내년 3월 31일까지 특별기획전 'TO MY DEAR 아리랑'을 연다고 24일 밝혔다. 부제는 '지옥으로부터의 귀환'이다.
 

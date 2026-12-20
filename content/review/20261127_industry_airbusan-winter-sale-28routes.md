@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-e53a3d9159b1b6f653de4ad12bec3f9906168af7
 published_on: '2026-11-27'
+photo: /img/ai/20261127_industry_airbusan-winter-sale-28routes.webp
 ---
 에어부산이 겨울과 내년 봄 여행 수요를 겨냥해 국제선 28개 노선 특가 항공권을 판매한다. 판매 기간은 닷새로, 일본 노선은 편도 8만6900원부터 시작한다.
 

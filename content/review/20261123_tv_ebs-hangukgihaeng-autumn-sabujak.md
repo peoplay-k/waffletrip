@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-90ccac5f8351226d91dc250361dc8e71c4d2269b
 published_on: '2026-11-23'
+photo: /img/ai/20261123_tv_ebs-hangukgihaeng-autumn-sabujak.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 기획 · 가을바람 따라 사부작사부작

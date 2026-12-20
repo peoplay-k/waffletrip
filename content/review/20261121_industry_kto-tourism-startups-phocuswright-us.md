@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-3aac5a2d055b124b9839c367e7b9c7a94009821b
 published_on: '2026-11-21'
+photo: /img/ai/20261121_industry_kto-tourism-startups-phocuswright-us.webp
 ---
 국내 관광 스타트업이 미국 무대에 섰다.
 문체부와 한국관광공사가 5개사의 미주 시장 진출을 지원했다.

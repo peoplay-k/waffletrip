@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-2eae74c91cacfc98b15fa1d57b0d991b6dd5f2ed
 published_on: '2026-11-23'
+photo: /img/ai/20261123_industry_lotte-tour-costa-cruises-gsp.webp
 ---
 코스타 크루즈의 한국 판매 창구가 정해졌다.
 롯데관광개발이 단독 공식 총판 계약을 맺었다.

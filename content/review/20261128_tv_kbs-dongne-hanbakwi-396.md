@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-dc97d112b2cf8acfb01a21c9c92c7c72b8e79dc4
 published_on: '2026-11-28'
+photo: /img/ai/20261128_tv_kbs-dongne-hanbakwi-396.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 동네 한 바퀴 | 회차 · 396화

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-67d2f8f5387f96b6f1274e6bdc9f518e533bcbdd
 published_on: '2026-11-23'
+photo: /img/ai/20261123_thailand_airfare-cap-four-travel-sites.webp
 ---
 태국이 온라인 항공권 판매를 들여다본다.
 교통부가 여행 사이트 4곳을 새해 전까지 등록하게 한다.

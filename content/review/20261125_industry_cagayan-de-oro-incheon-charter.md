@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-8f5b0b3e8b64795c6314975ccfc2669241aa05b4
 published_on: '2026-11-25'
+photo: /img/ai/20261125_industry_cagayan-de-oro-incheon-charter.webp
 ---
 필리핀 미사미스 오리엔탈 주정부가 인천과 북부 민다나오를 잇는 직항 전세기를 추진한다. 운항 시기는 2027년 초가 목표다.
 

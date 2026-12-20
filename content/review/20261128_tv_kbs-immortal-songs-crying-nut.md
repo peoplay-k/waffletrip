@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-869a9fd591315fd2f82b9d1e10f2152bcca9c881
 published_on: '2026-11-28'
+photo: /img/ai/20261128_tv_kbs-immortal-songs-crying-nut.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 불후의 명곡 | 회차 · 아티스트 크라잉넛 편

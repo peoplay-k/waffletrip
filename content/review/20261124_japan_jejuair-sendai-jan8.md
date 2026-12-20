@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-ef99b3ae455aa49c6fd94447aca421e3ce29a0e7
 published_on: '2026-11-24'
+photo: /img/ai/20261124_japan_jejuair-sendai-jan8.webp
 ---
 제주항공이 내년 1월 일본 도호쿠 지방의 중심 도시 센다이에 신규 취항한다. 이 노선이 열리면 홋카이도부터 오키나와까지 일본 8개 지방이 제주항공 노선망으로 이어진다.
 

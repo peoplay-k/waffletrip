@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-31ca9464a16613739c52534f4991317d627bc83e
 published_on: '2026-11-22'
+photo: /img/ai/20261122_jeju_icc-winter-festivals-christmas-market.webp
 ---
 제주에서 연말 겨울축제가 한꺼번에 열린다.
 제주국제컨벤션센터가 세 가지 축제를 묶었다.

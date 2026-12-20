@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-5ccb7e8963b5c185f3399c8017210a9b815b1c3e
 published_on: '2026-11-19'
+photo: /img/ai/20261119_industry_trinity-air-paypal-inbound-promo.webp
 ---
 트리니티항공이 해외 여행객을 겨냥한 할인 행사를 시작했다.
 글로벌 간편결제 서비스 페이팔과 함께 진행한다.

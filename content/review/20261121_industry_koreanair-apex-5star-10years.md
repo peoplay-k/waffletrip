@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-5d0189fa79b922d854c866d08401fa3cd98e4809
 published_on: '2026-11-21'
+photo: /img/ai/20261121_industry_koreanair-apex-5star-10years.webp
 ---
 대한항공이 글로벌 항공 서비스 평가에서 10년 연속 최고 등급을 받았다.
 

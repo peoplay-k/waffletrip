@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-168f7f938f23f853bc582e5e42dcecd2a1a990ca
 published_on: '2026-11-29'
+photo: /img/ai/20261129_tv_ebs-ai-drama-buhwal-caesar.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · AI 드라마 - 부활수업 | 편 · 카이사르

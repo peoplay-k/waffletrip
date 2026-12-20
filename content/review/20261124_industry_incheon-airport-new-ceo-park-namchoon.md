@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-d8374900ec238841ede2a72c3046b341588ae904
 published_on: '2026-11-24'
+photo: /img/ai/20261124_industry_incheon-airport-new-ceo-park-namchoon.webp
 ---
 인천국제공항공사 제11대 사장에 박남춘 사장이 23일 취임했다. 사장 자리가 공석이 된 지 9개월 만이다.
 

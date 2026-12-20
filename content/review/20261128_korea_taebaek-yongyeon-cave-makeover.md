@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-6f5ea30cf678637ca1028b83598b4100751fe753
 published_on: '2026-11-28'
+photo: /img/ai/20261128_korea_taebaek-yongyeon-cave-makeover.webp
 ---
 강원 태백시가 대표 관광자원인 용연동굴을 체험과 휴식을 함께 즐기는 체류형 관광명소로 바꾼다.
 용 미끄럼틀과 야생화 정원, 온실 카페가 새로 생긴다.

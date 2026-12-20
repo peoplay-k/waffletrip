@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-503f72cfba58f381fc805b43e42cbf4aca1f0c09
 published_on: '2026-11-19'
+photo: /img/ai/20261119_stage_daegu-turandot-operavision-nov23.webp
 ---
 대구에서 올린 오페라가 전 세계 관객을 만난다.
 '투란도트: 박물관의 수수께끼'가 온라인으로 공개된다.

@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-3b6263570201da978a5e10f32edc785f67248ade
 published_on: '2026-11-27'
+photo: /img/ai/20261127_stage_sejong-youth-symphony-winter-harmony.webp
 ---
 세종시립청소년교향악단이 12월 12일 오후 5시 세종예술의전당에서 제8회 정기연주회 '윈터 하모니, 온(ON:溫)'을 연다. 연말을 맞아 시민에게 따뜻한 음악을 전하려는 무대다.
 

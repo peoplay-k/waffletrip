@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-b86da35d91651fc5c903ea88a8c895e840b7d8e8
 published_on: '2026-11-21'
+photo: /img/ai/20261121_korea_paju-outlet-malaysia-incentive-1600.webp
 ---
 말레이시아 단체 관광객이 대거 파주를 찾았다.
 신세계사이먼은 파주 프리미엄 아울렛에 약 1600명이 방문했다고 20일 밝혔다.

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-424089d946f30a7fe0bcb24445413e74eb4279a2
 published_on: '2026-11-24'
+photo: /img/ai/20261124_stage_dream-orchestra-next-dito-1130.webp
 ---
 '꿈의 오케스트라' 심화 과정에 참여한 청소년 단원 29명이 30일 무대에 오른다. 문화체육관광부와 한국문화예술교육진흥원이 여는 '2026 꿈의 오케스트라 다음' 연주회다.
 

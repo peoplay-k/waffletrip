@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-ac63159bdf5082718d47f2136d5323e82e143e6c
 published_on: '2026-11-28'
+photo: /img/ai/20261128_stage_yeon-kwangchul-winterreise-gyeongnam.webp
 ---
 경남문화예술회관이 12월 2일 베이스 연광철의 '겨울 나그네'를 무대에 올린다.
 슈베르트의 대표 연가곡을 세계 오페라 무대에서 활동해 온 베이스의 목소리로 듣는 공연이다.

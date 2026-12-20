@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-70b5242fe3fbd541d010c2761c355dc65bc4e00b
 published_on: '2026-11-25'
+photo: /img/ai/20261125_movie_theaters-ingan-cineq-gojing.webp
 ---
 경북 곳곳에서 찍은 영화 '인간 초거대 알고리즘'이 25일 전국 극장에서 개봉한다. 예술영화관 씨네큐브는 26일부터 영화제를 열고, 윤경호·김혜윤 주연 '고딩형사'는 내년 1월 관객을 만난다.
 

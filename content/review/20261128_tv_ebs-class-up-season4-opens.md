@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a91bcc13490b0ee613ce1fe7df1912495e48ba93
 published_on: '2026-11-28'
+photo: /img/ai/20261128_tv_ebs-class-up-season4-opens.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 클래스 업! 교실을 깨워라 시즌 4

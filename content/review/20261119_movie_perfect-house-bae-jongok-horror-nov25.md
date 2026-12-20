@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-ed340ce21d79e20d7be8eb64df49eb369798342d
 published_on: '2026-11-19'
+photo: /img/ai/20261119_movie_perfect-house-bae-jongok-horror-nov25.webp
 ---
 배종옥의 첫 공포영화가 극장에 걸린다.
 영화 '완벽한 집'이 25일 개봉한다.

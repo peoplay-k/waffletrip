@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-5018456898ea6436e6568720de09d3ab7ce31e67
 published_on: '2026-11-19'
+photo: /img/ai/20261119_industry_tourism-souvenir-expo-ddp-nov20.webp
 ---
 문화체육관광부와 한국관광공사가 '2026 대한민국 관광기념품 박람회'를 연다. 20일부터 22일까지 사흘간 서울 동대문디자인플라자(DDP) 아트홀 1·2관에서 열린다.
 

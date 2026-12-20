@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-ff66f9414483f5580725cfa661cf1a7b8c8bfdf2
 published_on: '2026-11-22'
+photo: /img/ai/20261122_music_illit-cortis-japan-record-awards.webp
 ---
 K팝 그룹 아일릿이 일본 음악 시상식에서 3년 연속 상을 받았다.
 코르티스도 수상자 명단에 올랐다.

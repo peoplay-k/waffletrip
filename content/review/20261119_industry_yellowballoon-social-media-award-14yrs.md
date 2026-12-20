@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-78b71de4b8df690c604b05f9122f50e30512fbf7
 published_on: '2026-11-19'
+photo: /img/ai/20261119_industry_yellowballoon-social-media-award-14yrs.webp
 ---
 노랑풍선이 소셜미디어 운영 성과로 상을 받았다.
 13일 서울 한국프레스센터에서 열린 '제19회 대한민국소통어워즈'에서다.

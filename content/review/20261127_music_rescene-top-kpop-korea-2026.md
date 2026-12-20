@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-146fb241c846430755de8a3a4a824171909bf6e1
 published_on: '2026-11-27'
+photo: /img/ai/20261127_music_rescene-top-kpop-korea-2026.webp
 ---
 나라마다 사랑받은 K팝 스타가 달랐다.
 각국 주요 음악 플랫폼의 K팝 일간 차트에서 1위를 가장 많이 한 가수를 집계했다.

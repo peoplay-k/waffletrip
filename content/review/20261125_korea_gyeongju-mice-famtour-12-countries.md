@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-53b518e403be566ebbc3a24df7424da6dd685634
 published_on: '2026-11-25'
+photo: /img/ai/20261125_korea_gyeongju-mice-famtour-12-countries.webp
 ---
 APEC을 치른 경주가 국제회의 손님 모시기에 나섰다.
 12개국 MICE 바이어가 경주를 찾았다.

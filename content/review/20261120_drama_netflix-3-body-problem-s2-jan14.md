@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c2da241e79b72cd2219ef9319cedffb8b639a53f
 published_on: '2026-11-20'
+photo: /img/ai/20261120_drama_netflix-3-body-problem-s2-jan14.webp
 ---
 에미상 후보에 올랐던 '삼체'가 돌아온다.
 넷플릭스는 시즌2를 1월 14일 공개한다.

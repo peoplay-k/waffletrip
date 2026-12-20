@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-d656da399532cb1a8909f261e4ef65dcec8f8bb6
 published_on: '2026-11-22'
+photo: /img/ai/20261122_korea_gangneung-christmas-winter-festival-6th.webp
 ---
 강릉에 크리스마스 분위기가 찾아온다.
 제6회 강릉 크리스마스 겨울축제가 22일 문을 연다.

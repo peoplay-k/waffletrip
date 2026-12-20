@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d6a1631d5ea5a9ff1b44e859c845ef0c85d4a767
 published_on: '2026-11-26'
+photo: /img/ai/20261126_tv_ebs-wattda-my-grandchild-nepal.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 왔다! 내 손주

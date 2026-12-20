@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-d34ceb5cd06873d5e00c2e43a5cbfae214a8f4cc
 published_on: '2026-11-26'
+photo: /img/ai/20261126_korea_visitbusan-ai-trip-planner.webp
 ---
 부산 여행 일정을 AI와 대화로 짤 수 있게 됐다.
 '비짓부산'의 AI 여행추천 서비스가 새로 바뀌었다.

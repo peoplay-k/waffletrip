@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-0565e27702686fc4202e7466df415aac4cc4014f
 published_on: '2026-11-26'
+photo: /img/ai/20261126_japan_hotelscombined-near-trips-japan-47pct.webp
 ---
 연말 짧은 해외여행은 가까운 곳, 특히 일본으로 몰리고 있다.
 호텔스컴바인과 카약이 한국인 검색 데이터를 분석했다.

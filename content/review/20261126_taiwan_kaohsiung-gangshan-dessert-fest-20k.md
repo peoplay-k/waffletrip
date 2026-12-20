@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-1ea0417ce94e7ea9bb9a4823ee75e71f54d55619
 published_on: '2026-11-26'
+photo: /img/ai/20261126_taiwan_kaohsiung-gangshan-dessert-fest-20k.webp
 ---
 가오슝 북쪽 강산에서 열린 디저트 축제가 흥행했다.
 제1회 '2026 가오슝 강산 디저트 축제'다.

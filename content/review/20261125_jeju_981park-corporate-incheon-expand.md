@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-33f63adc53a9993e91ae0cd631efb1ab37277e9b
 published_on: '2026-11-25'
+photo: /img/ai/20261125_jeju_981park-corporate-incheon-expand.webp
 ---
 디에스엠이 운영하는 '9.81파크 제주'가 기업 단체 수요에 힘입어 평일 가동률과 수익구조를 함께 개선했다. 디에스엠은 이 흐름을 발판으로 사업을 인천공항 권역까지 넓힐 계획이다.
 

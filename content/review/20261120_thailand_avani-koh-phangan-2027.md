@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-d664c626c1bcd95b0103e72c9dedbbd8495eb01d
 published_on: '2026-11-20'
+photo: /img/ai/20261120_thailand_avani-koh-phangan-2027.webp
 ---
 태국 코팡안에 아바니 브랜드 리조트가 처음 들어선다.
 마이너 호텔이 '아바니 코팡안 리조트' 계획을 발표했다.

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-4dbeb7bf9e5d3085328bfc4d4f2116e9a40f1bf7
 published_on: '2026-11-19'
+photo: /img/ai/20261119_korea_busan-yongdusan-private-operator-call.webp
 ---
 부산관광공사가 부산 원도심 대표 관광명소인 용두산공원에 새 관광 콘텐츠를 들일 민간사업자를 찾는다.
 관광·문화·이벤트 프로그램을 기획하고 운영할 사업자가 대상이다.

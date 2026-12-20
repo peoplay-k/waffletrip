@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-c420baea2ac376592adb51a83ddf27f28abd8282
 published_on: '2026-11-23'
+photo: /img/ai/20261123_taiwan_kaohsiung-coffee-festival-2026.webp
 ---
 커피를 좋아한다면 가오슝 여행 일정에 넣을 만한 행사다.
 가오슝시 관광 사이트가 '2026 가오슝 커피 페스티벌'을 소개했다.

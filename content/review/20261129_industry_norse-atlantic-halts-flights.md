@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-894229c2288eeb29e5cbdd6cbebf14e29e335a5a
 published_on: '2026-11-29'
+photo: /img/ai/20261129_industry_norse-atlantic-halts-flights.webp
 ---
 유럽과 태국을 잇던 저비용항공사가 멈췄다.
 노르웨이 노스 애틀랜틱이 모든 항공편을 중단했다.

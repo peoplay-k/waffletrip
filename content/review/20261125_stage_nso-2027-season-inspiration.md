@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-ee87ed508d483d0a1696ee7c0bbc8455d56e9032
 published_on: '2026-11-25'
+photo: /img/ai/20261125_stage_nso-2027-season-inspiration.webp
 ---
 국립심포니오케스트라가 25일 2027년 시즌 계획을 공개했다. 시즌 이름은 '인스퍼레이션'이다.
 

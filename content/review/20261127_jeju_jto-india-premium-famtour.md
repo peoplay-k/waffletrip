@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-43c84b9ba9d5399163484458bae78e489db84d38
 published_on: '2026-11-27'
+photo: /img/ai/20261127_jeju_jto-india-premium-famtour.webp
 ---
 제주가 한국·인도 합작영화를 발판으로 인도 프리미엄 관광시장 공략에 나섰다. 외래 관광시장을 넓히려는 행보다.
 

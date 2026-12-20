@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-0e397ff342b51b7870417a0e2d1fca04ae1ab5c6
 published_on: '2026-11-25'
+photo: /img/ai/20261125_tv_mbc-enhypen-midnight-love-song.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 엔하이픈 특집 쇼 : 미드나잇 러브 송 | 연출 · 장우성

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c7a853ec2bf19387dfd1ed3be0ae179d97bfc954
 published_on: '2026-11-22'
+photo: /img/ai/20261122_korea_gyeongju-rotating-seondeok-statue.webp
 ---
 경주 첨성대 옆에 새 볼거리가 생겼다.
 신라 최초의 여왕 선덕여왕의 동상이다.

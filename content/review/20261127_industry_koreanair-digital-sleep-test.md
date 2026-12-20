@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-8de3e7882a66660e88c5b90036f82daa075a0b80
 published_on: '2026-11-27'
+photo: /img/ai/20261127_industry_koreanair-digital-sleep-test.webp
 ---
 대한항공이 조종사와 객실승무원의 수면건강을 관리하기 위해 스마트폰 기반 디지털 수면검사를 도입했다. 항공업계에서 처음으로 식품의약품안전처 허가를 받은 수면무호흡 선별 의료기기를 활용한다.
 

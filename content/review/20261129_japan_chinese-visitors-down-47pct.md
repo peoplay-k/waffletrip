@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-096ac9a7b649d974af20e584a8d119b4c378b3ec
 published_on: '2026-11-29'
+photo: /img/ai/20261129_japan_chinese-visitors-down-47pct.webp
 ---
 일본을 찾는 중국인 관광객이 크게 줄었다.
 감소 폭은 47%에 이른다.

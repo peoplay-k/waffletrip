@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-31816fd2f05ee6b8dd00ce49f893fedd120b1060
 published_on: '2026-11-27'
+photo: /img/ai/20261127_jeju_jto-aoc-airlines-cooperation.webp
 ---
 제주로 오는 항공편을 늘리기 위한 머리를 맞댔다.
 제주관광공사가 제주 직항 항공사들과 회의를 열었다.

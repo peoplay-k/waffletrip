@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-5b23338196e3dc2c765041a57aaf857bbe763d53
 published_on: '2026-11-24'
+photo: /img/ai/20261124_korea_pohang-light-festival-170k-closes.webp
 ---
 포항의 밤바다 축제가 막을 내렸다.
 '2026 포항국제불빛축제'에 17만여 명이 찾았다.

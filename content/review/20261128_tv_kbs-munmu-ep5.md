@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-1461b6ad37931279b5e0132788382e4a04aa54fe
 published_on: '2026-11-28'
+photo: /img/ai/20261128_tv_kbs-munmu-ep5.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 문무 | 회차 · 5회

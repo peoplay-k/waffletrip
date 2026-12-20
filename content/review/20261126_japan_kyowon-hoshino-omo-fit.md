@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-51658b14fd58b31c1f539c4bf0a33d76b103fb48
 published_on: '2026-11-26'
+photo: /img/ai/20261126_japan_kyowon-hoshino-omo-fit.webp
 ---
 교원투어 여행이지가 일본 호시노 리조트와 손잡고 자유여행 상품을 선보였다. 일본 주요 도시에 있는 '오모(OMO)' 호텔에 묵는 구성으로, 개별자유여행 시장을 공략한다.
 

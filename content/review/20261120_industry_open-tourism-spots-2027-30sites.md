@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-e065e176633345dc897e9b7b67546b71adc9a3be
 published_on: '2026-11-20'
+photo: /img/ai/20261120_industry_open-tourism-spots-2027-30sites.webp
 ---
 문화체육관광부가 한국관광공사와 함께 2027년 '열린 관광지 조성 사업' 대상지 30곳을 선정했다. 장애인과 고령자, 영유아 동반 가족도 불편 없이 다닐 수 있도록 관광지의 접근성을 높이는 사업이다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-9f96dce6a160176ca2216d34e3c667dd48395a8c
 published_on: '2026-11-19'
+photo: /img/ai/20261119_tv_ebs-wattda-my-grandchild-nepal-folk-song-grandma.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 왔다! 내 손주

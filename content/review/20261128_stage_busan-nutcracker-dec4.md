@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-d829a4fdea1a3e6257635255853205da232751cf
 published_on: '2026-11-28'
+photo: /img/ai/20261128_stage_busan-nutcracker-dec4.webp
 ---
 부산문화회관이 크리스마스 시즌을 앞두고 고전 발레 '호두까기 인형'을 무대에 올린다.
 공연은 12월 4일 오후 7시 30분 부산시민회관 대극장에서 열린다.

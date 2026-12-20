@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-8c0581488c4a92802e9a7148906a3c6dcd36985d
 published_on: '2026-11-27'
+photo: /img/ai/20261127_industry_paju-airport-bus-5800.webp
 ---
 파주시가 운정신도시와 인천국제공항을 직접 잇는 공항버스 5800번 노선을 새로 만든다. 운행은 2027년 1월을 목표로 한다.
 

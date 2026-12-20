@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d06eb062f20af26a49a8a10e9410a0550854bb1f
 published_on: '2026-11-29'
+photo: /img/ai/20261129_stage_chung-myung-whun-kbso-2027.webp
 ---
 정명훈·정경화 남매가 내년 KBS교향악단 무대에서 두 차례 함께 선다.
 

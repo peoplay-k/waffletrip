@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-e4ad1b69428a08f193a9a038e390c3c14dafd6fa
 published_on: '2026-11-22'
+photo: /img/ai/20261122_music_bigbang-mama-2026-giiirip-stage.webp
 ---
 빅뱅이 MAMA 무대에서 20주년을 장식했다.
 21일 방송된 '2026 MAMA 어워즈'에 출연했다.

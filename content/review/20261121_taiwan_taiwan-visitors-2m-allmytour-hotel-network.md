@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-997b42b8d4ba6f8839da55d7c5138f10f44ea2ec
 published_on: '2026-11-21'
+photo: /img/ai/20261121_taiwan_taiwan-visitors-2m-allmytour-hotel-network.webp
 ---
 대만이 한국 관광의 큰 손님이 됐다.
 한국을 찾는 대만 관광객이 200만 명을 넘었다.

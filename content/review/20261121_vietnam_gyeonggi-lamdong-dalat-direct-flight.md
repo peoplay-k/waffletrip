@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-8d1a1f93b0f7221e3af2292338e83e5ceb76befc
 published_on: '2026-11-21'
+photo: /img/ai/20261121_vietnam_gyeonggi-lamdong-dalat-direct-flight.webp
 ---
 달랏으로 가는 직항이 다시 생길지 관심이 모인다.
 경기도의회와 베트남 럼동성 지도부가 20일 경기도의회에서 만났다.

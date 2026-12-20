@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7827c393ab18613e98e0db0773ce6ab9cf4189db
 published_on: '2026-11-25'
+photo: /img/ai/20261125_korea_suncheonbay-ggideuneun-jari-festival.webp
 ---
 광주문화재단이 순천만습지에서 책과 생태, 예술을 잇는 문화축제를 연다. 전남광주특별시 출범 이후 지역서점 지원사업을 전남권까지 넓힌 첫 광역 협력 프로젝트다.
 

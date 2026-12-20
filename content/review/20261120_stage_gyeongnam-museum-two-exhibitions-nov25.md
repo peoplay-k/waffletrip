@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-85f30afe8d0c90ea76bf998529620f58f39aba2f
 published_on: '2026-11-20'
+photo: /img/ai/20261120_stage_gyeongnam-museum-two-exhibitions-nov25.webp
 ---
 경남도립미술관이 올해 마지막 전시로 기획전 두 건을 한꺼번에 연다. 25일 개막하는 '기계 인간 유령'과 '의미는 그렇게 만들어진다'다.
 

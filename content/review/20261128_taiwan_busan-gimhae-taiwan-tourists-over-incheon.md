@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-5087b0e21bf042fbe5f1a19bb5add874ab9fb922
 published_on: '2026-11-28'
+photo: /img/ai/20261128_taiwan_busan-gimhae-taiwan-tourists-over-incheon.webp
 ---
 대만 관광객이 인천이 아닌 부산으로 먼저 들어오고 있다.
 올해 7월부터 9월까지 대만 관광객은 인천공항보다 김해공항으로 더 많이 입국했다.

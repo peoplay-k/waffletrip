@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-880262a7b88bc6d77db4f8750e24f5e51e38f34e
 published_on: '2026-11-20'
+photo: /img/ai/20261120_korea_boryeong-mud-festival-pinnacle-world.webp
 ---
 충남 보령시와 보령축제관광재단은 19일 보령머드축제가 세계축제협회(IFEA) 주관 '2026 피나클 어워즈' 세계대회에서 금상 3개와 은상 1개를 받았다고 밝혔다. 머드 체험 중심이던 축제가 운영과 상품 부문에서도 국제 무대의 평가를 받았다.
 

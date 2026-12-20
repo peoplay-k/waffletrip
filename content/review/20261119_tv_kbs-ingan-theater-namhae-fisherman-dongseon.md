@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-4f001f0100be9f5c4b8500fb3d536ce766d9e561
 published_on: '2026-11-19'
+photo: /img/ai/20261119_tv_kbs-ingan-theater-namhae-fisherman-dongseon.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 연작 · '어부 동선 씨의 행복할 결심'

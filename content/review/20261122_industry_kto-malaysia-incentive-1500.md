@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-9053dbc7f1c5413cb944559ead15b91dae43cdb1
 published_on: '2026-11-22'
+photo: /img/ai/20261122_industry_kto-malaysia-incentive-1500.webp
 ---
 한국관광공사가 말레이시아 기업의 대규모 포상관광단을 유치했다.
 무슬림 관광객에 맞춘 지원이 목적지 선택에 영향을 줬다.

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-df76823e26e5a096dea24f0a6c588f8444e7be09
 published_on: '2026-11-21'
+photo: /img/ai/20261121_tv_kbs-dongne-hanbakwi-changwon-395.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 동네 한 바퀴 | 회차 · 395화

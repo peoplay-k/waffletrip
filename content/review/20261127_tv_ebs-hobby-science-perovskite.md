@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-82c6de0c0c4a3d6651171da82ebaa0b2866f3359
 published_on: '2026-11-27'
+photo: /img/ai/20261127_tv_ebs-hobby-science-perovskite.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학

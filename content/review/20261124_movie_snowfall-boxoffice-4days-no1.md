@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-2b12a5cfe8ab4f14991edd518ab3bf1caf0f70fe
 published_on: '2026-11-24'
+photo: /img/ai/20261124_movie_snowfall-boxoffice-4days-no1.webp
 ---
 김윤석·구교환 주연의 '폭설'이 개봉 첫 주말에도 박스오피스 정상을 지켰다. 개봉 나흘 만에 누적 관객 30만 명을 넘겼다.
 

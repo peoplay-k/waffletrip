@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-93953a81933acf80b7c105851d449c5d2cfa858f
 published_on: '2026-11-25'
+photo: /img/ai/20261125_taiwan_kaohsiung-bts-300k-45bn.webp
 ---
 공연 한 번이 도시 경제를 움직였다.
 방탄소년단의 가오슝 공연 성적표가 나왔다.

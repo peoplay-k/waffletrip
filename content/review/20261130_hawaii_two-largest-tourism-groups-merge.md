@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-ce35568e645184a48a19b88be55c5f5647235f92
 published_on: '2026-11-30'
+photo: /img/ai/20261130_hawaii_two-largest-tourism-groups-merge.webp
 ---
 하와이 관광업계가 한 목소리를 낸다.
 가장 큰 관광업계 단체 두 곳이 합병한다.

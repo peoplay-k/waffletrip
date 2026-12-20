@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-92fdd8c32fa1de1cf0e673f9c4c96a48f7260827
 published_on: '2026-11-30'
+photo: /img/ai/20261130_industry_kto-medical-tourism-data-seminar.webp
 ---
 문화체육관광부와 한국관광공사가 방한 의료관광객의 이동과 소비를 분석한 결과를 공개했다.
 올해 1~9월 부산과 제주의 외국인 의료관광 소비액은 지난해 같은 기간보다 각각 150% 넘게 늘었다.

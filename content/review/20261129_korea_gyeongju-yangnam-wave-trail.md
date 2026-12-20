@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-2f3cda397689cda6835b04ea851a9dcd0000f3b4
 published_on: '2026-11-29'
+photo: /img/ai/20261129_korea_gyeongju-yangnam-wave-trail.webp
 ---
 경주에는 바다 쪽 볼거리도 있다.
 양남 주상절리 파도소리길이다.

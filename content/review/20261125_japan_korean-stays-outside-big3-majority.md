@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-bf656bf99e7ab51df58f37616a3d0a979ac8d385
 published_on: '2026-11-25'
+photo: /img/ai/20261125_japan_korean-stays-outside-big3-majority.webp
 ---
 한국인의 일본 여행 지도가 넓어졌다.
 지난해 한국인 숙박일수의 절반 이상이 3대 도시권 밖에서 나왔다.

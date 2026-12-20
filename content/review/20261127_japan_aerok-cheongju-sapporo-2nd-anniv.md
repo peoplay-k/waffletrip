@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-c97994151d7c89c9ee87d2ddbfb33a60573de90a
 published_on: '2026-11-27'
+photo: /img/ai/20261127_japan_aerok-cheongju-sapporo-2nd-anniv.webp
 ---
 청주국제공항을 거점으로 하는 에어로케이항공의 청주~삿포로 노선이 취항 2년 만에 누적 이용객 32만 명을 넘어섰다. 겨울 시즌에는 하루 최대 4회까지 띄운다.
 

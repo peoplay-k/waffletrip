@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-13de5abdd7d06e448fa974452cd7141ca86557e5
 published_on: '2026-11-20'
+photo: /img/ai/20261120_industry_israel-direct-flight-march-2027.webp
 ---
 한국과 이스라엘을 잇는 직항이 내년 3월 뜬다.
 이스라엘관광청은 이를 발판으로 한국 관광 시장을 다시 키운다.

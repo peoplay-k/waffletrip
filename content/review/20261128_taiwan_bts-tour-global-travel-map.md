@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-bbc565b6325a84e00d1ae6d0df4b7eeb069f049a
 published_on: '2026-11-28'
+photo: /img/ai/20261128_taiwan_bts-tour-global-travel-map.webp
 ---
 K팝 공연이 도시 관광을 움직이고 있다.
 방탄소년단 투어 도시들이 팬을 관광객으로 맞는다.

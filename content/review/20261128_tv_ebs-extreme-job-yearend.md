@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-45f51512f638f903a278634261a3fb3ca5661207
 published_on: '2026-11-28'
+photo: /img/ai/20261128_tv_ebs-extreme-job-yearend.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 극한직업

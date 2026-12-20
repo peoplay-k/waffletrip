@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-90d19fe2a8b768b93c5fd13c5874331780de8183
 published_on: '2026-11-27'
+photo: /img/ai/20261127_drama_jtbc-gods-bead-coupang-simulcast.webp
 ---
 대형 사극 '신의 구슬'을 TV 밖에서도 실시간으로 볼 수 있다.
 쿠팡플레이가 본방송과 동시에 공개한다.

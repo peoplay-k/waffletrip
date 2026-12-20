@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1b5f3947d2e155962991428279defaff97a0852a
 published_on: '2026-11-27'
+photo: /img/ai/20261127_korea_geoje-south-resort-plan-approved.webp
 ---
 오래 멈춰 있던 거제 남부관광단지 사업이 움직인다.
 경남도가 26일 조성계획을 승인해 고시했다.

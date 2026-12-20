@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-8a69e3cfc5d85e30424214bc5bff3e212df3a345
 published_on: '2026-11-24'
+photo: /img/ai/20261124_industry_koreanair-pilots-reject-tentative-deal.webp
 ---
 대한항공 노사의 임금 협상이 원점으로 돌아갔다.
 조종사노조 조합원들이 잠정합의안을 받아들이지 않았다.

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1956f6c19e802781c14e49bbaba30507d67f89fd
 published_on: '2026-11-20'
+photo: /img/ai/20261120_tv_kbs-yokmang-62.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 욕망의 덫 | 회차 · 62회

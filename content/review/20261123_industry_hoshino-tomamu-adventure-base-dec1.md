@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-ef4c47a0cb59b8f25628e643fa0f2152d222986c
 published_on: '2026-11-23'
+photo: /img/ai/20261123_industry_hoshino-tomamu-adventure-base-dec1.webp
 ---
 홋카이도 복합 리조트 호시노 리조트 토마무가 12월 1일 스키장 신규 거점 '어드벤처 베이스'를 연다. 스키와 스노보드 준비를 한곳에서 마치도록 만든 시설이다.
 

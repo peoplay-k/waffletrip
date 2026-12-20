@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b36254a785b17fa048bc97e48e0fae331f96d46d
 published_on: '2026-11-25'
+photo: /img/ai/20261125_tv_kbs1-hwangshinhye-living-together-383.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 황신혜의 같이 삽시다 | 회차 · 383회

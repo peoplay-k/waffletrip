@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-8271f369e2b6faf7c4ed94444f50f7a92aad6a78
 published_on: '2026-11-27'
+photo: /img/ai/20261127_industry_hwang-jesung-korea-dulle-gil-ambassador.webp
 ---
 코리아둘레길에 새 얼굴이 생겼다.
 한국관광공사가 개그맨 황제성을 홍보대사로 위촉한다.

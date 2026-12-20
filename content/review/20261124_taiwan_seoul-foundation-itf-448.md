@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-51c642aaa8ec305ab62131d5382738cbaab2d3ad
 published_on: '2026-11-24'
+photo: /img/ai/20261124_taiwan_seoul-foundation-itf-448.webp
 ---
 서울관광재단이 대만 최대 관광박람회에서 서울의 겨울 축제 여행상품을 팔아 단체 관광객 448명을 미리 확보했다. 비수기에 접어드는 겨울 방한 수요를 겨냥한 공동 마케팅이다.
 

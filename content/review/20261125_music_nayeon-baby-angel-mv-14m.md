@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-5a2116a29b3084125c6e4fb9a8fae1bc43ef6d5b
 published_on: '2026-11-25'
+photo: /img/ai/20261125_music_nayeon-baby-angel-mv-14m.webp
 ---
 나연의 새 뮤직비디오가 빠르게 퍼지고 있다.
 'BABY ANGEL' 뮤직비디오가 공개 나흘 만에 1400만 회를 넘었다.

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-02963e885583c32ce8a1544d3b051bd09d79b1ff
 published_on: '2026-11-19'
+photo: /img/ai/20261119_tv_sbs-teummanamyeon-66-ratings-5-5.webp
 ---
 SBS '틈만나면,'이 또 화요일 밤 1위를 지켰다.
 17일 방송된 66회는 분당 최고 시청률 5.5%를 찍었다.

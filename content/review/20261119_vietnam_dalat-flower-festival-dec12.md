@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-23ecc172f9f61e55525aab634bad52b88472af6c
 published_on: '2026-11-19'
+photo: /img/ai/20261119_vietnam_dalat-flower-festival-dec12.webp
 ---
 
 달랏 꽃 축제 개막일이 확정됐다.

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-dd369b23a1d7fbf7cf427b582f8459ad099cabac
 published_on: '2026-11-20'
+photo: /img/ai/20261120_japan_airbusan-nagasaki-shizuoka-winter.webp
 ---
 에어부산이 겨울 성수기에 맞춰 일본 노선을 늘린다. 부산~나가사키 노선은 다시 띄우고, 부산~시즈오카 노선은 운항 횟수를 늘린다.
 

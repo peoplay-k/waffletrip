@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-d8fc84930fa53caacfa15fcc9207ccabb290b1d4
 published_on: '2026-11-28'
+photo: /img/ai/20261128_japan_tokyo-accommodation-tax-2027.webp
 ---
 도쿄 호텔에 묵을 때 내는 세금이 오른다.
 도쿄도가 숙박세 새 기준을 발표했다.

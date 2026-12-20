@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-cafe264f266789d7e6e2bef108f4f5a77b321c0c
 published_on: '2026-11-20'
+photo: /img/ai/20261120_japan_kochi-ryoma-airport-terminal-korea-routes.webp
 ---
 시코쿠 남쪽 고치현이 한국 여행객을 부른다.
 내세운 것은 골프와 미식이다.

@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-63bb2a361ce630d07afc267f4a93c069c54848cd
 published_on: '2026-11-22'
+photo: /img/ai/20261122_industry_fuel-surcharge-december-cut.webp
 ---
 대한항공과 아시아나항공이 12월 국제선 유류할증료를 내린다.
 두 항공사는 17일 이 같은 내용을 밝혔다.

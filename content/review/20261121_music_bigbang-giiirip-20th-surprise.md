@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-c4184de55ce4d05318326d6bca79e2cc09a98c71
 published_on: '2026-11-21'
+photo: /img/ai/20261121_music_bigbang-giiirip-20th-surprise.webp
 ---
 빅뱅이 데뷔 20주년에 깜짝 신곡을 냈다.
 20일 오후 2시 새 디지털 싱글 '기립'(GiiiRIP)을 공개했다.

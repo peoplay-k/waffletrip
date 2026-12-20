@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-f75507a6b0176b5bf8d73e15e52651d0db34f6b0
 published_on: '2026-11-23'
+photo: /img/ai/20261123_industry_ski-utah-korea-2026-27.webp
 ---
 미국 유타주가 한국 스키 여행객에게 손을 내밀었다.
 유타 스키·스노보드 업계를 대표하는 비영리 협회 '스키 유타'가 방한했다.

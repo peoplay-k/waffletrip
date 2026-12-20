@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-b0d40bea36ab4296d30e7c29bccc4fc9f9e53bc7
 published_on: '2026-11-26'
+photo: /img/ai/20261126_stage_sema-lee-seulgi-yomojomo.webp
 ---
 서울시립미술관이 프랑스 파리를 기반으로 활동하는 현대미술가 이슬기의 개인전 '요모조모 이슬기'를 26일 연다. 국내 국공립미술관에서 여는 이 작가의 첫 개인전이다.
 

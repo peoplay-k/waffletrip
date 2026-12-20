@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-4c03f4afbbade56ea17c6ca95c94c7dc92227588
 published_on: '2026-11-20'
+photo: /img/ai/20261120_industry_booking-holdings-partner-division.webp
 ---
 부킹 홀딩스가 기업 간 거래(B2B)를 전담할 조직을 만들었다.
 이름은 '부킹 파트너 사업부(Booking Partner Division)'다.

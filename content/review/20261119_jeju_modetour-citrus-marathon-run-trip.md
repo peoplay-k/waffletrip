@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-1c16e8f0bd9a4985a5fd244cad01b14c13fa7ce9
 published_on: '2026-11-19'
+photo: /img/ai/20261119_jeju_modetour-citrus-marathon-run-trip.webp
 ---
 모두투어가 러닝 플랫폼 러너블과 함께 기획한 '제주 감귤국제마라톤 런트립'을 마무리했다. 마라톤 대회 참가와 제주 여행을 묶은 스포츠 테마여행 상품이다.
 

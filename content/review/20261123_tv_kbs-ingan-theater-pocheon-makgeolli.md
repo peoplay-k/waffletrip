@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-3e1d7a23d18bca849ab633ee9a800f1188658888
 published_on: '2026-11-23'
+photo: /img/ai/20261123_tv_kbs-ingan-theater-pocheon-makgeolli.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 기획 · 잘 빚었다 내 인생!

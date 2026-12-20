@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-b3ead498a5ce213eb26be372fd85facf3ec7db48
 published_on: '2026-11-27'
+photo: /img/ai/20261127_industry_hanatour-zeusworld-golf-3.webp
 ---
 하나투어가 하이엔드 여행 브랜드 '제우스월드'를 통해 세계 주요 골프 대회 관람과 명문 코스 라운드를 결합한 상품 3종을 선보였다. 대회 현장 관람에 현지 미식과 문화 체험을 더한 테마형 라인업이다.
 

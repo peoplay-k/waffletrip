@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-2cacf41fa1a13f6ea66e309932b4e6fda07dcd48
 published_on: '2026-11-25'
+photo: /img/ai/20261125_industry_maldives-tourism-gst-withdrawn.webp
 ---
 몰디브가 해외 여행사와 온라인 여행사(OTA)에 확대 적용했던 17% 관광 부가세를 거둬들였다. 세금을 도입한 지 50일 만이다.
 

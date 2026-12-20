@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-7edc4d3e200ce3a6811b81690981b0b2ad98760b
 published_on: '2026-11-27'
+photo: /img/ai/20261127_industry_lguplus-wanderjoy-membership.webp
 ---
 LG유플러스가 해외 이동통신사와 손잡고 현지 여행 혜택을 나누는 멤버십 서비스 '원더조이(WanderJoy)'를 내놨다. 해외여행을 가는 U+모바일 고객이 대상이다.
 

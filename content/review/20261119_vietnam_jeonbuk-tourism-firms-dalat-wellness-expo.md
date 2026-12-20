@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-eeed79d0b57b2b4aaab31cdde1f73fa88c491e93
 published_on: '2026-11-19'
+photo: /img/ai/20261119_vietnam_jeonbuk-tourism-firms-dalat-wellness-expo.webp
 ---
 전북 관광기업들이 베트남 달랏에서 판로를 찾는다.
 전북특별자치도문화관광재단은 도내 관광기업 7곳과 함께 현지 박람회에 참가한다.

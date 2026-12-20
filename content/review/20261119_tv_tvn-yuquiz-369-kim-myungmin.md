@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-1330b33d28d858825667e4f879984c202ad674bc
 published_on: '2026-11-19'
+photo: /img/ai/20261119_tv_tvn-yuquiz-369-kim-myungmin.webp
 ---
 배우 김명민이 30년 만에 예능 무대에 섰다.
 18일 밤 방송된 tvN '유 퀴즈 온 더 블럭' 369회에 단독 게스트로 나왔다.

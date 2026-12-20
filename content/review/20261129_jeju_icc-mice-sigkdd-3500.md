@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-4d9995eedf20da08387b303531f4b03107422ad4
 published_on: '2026-11-29'
+photo: /img/ai/20261129_jeju_icc-mice-sigkdd-3500.webp
 ---
 제주에 회의하러 오는 사람이 늘고 있다.
 제주 MICE가 국제회의와 기업 행사로 폭을 넓히고 있다.

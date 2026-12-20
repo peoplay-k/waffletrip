@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-a08633921b327a90affcdcf65981be69fa8059d1
 published_on: '2026-11-21'
+photo: /img/ai/20261121_startrip_bts-arirang-asia-tour-7-cities.webp
 ---
 방탄소년단이 아시아 무대에 오른다.
 월드투어 '아리랑'의 아시아·호주 일정이 대만 가오슝에서 시작됐다.

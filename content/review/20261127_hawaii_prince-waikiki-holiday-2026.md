@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-48bd0e16d02da6143fc18b5e58f07d447b395476
 published_on: '2026-11-27'
+photo: /img/ai/20261127_hawaii_prince-waikiki-holiday-2026.webp
 ---
 와이키키에서는 반팔 차림으로 크리스마스를 맞는다.
 프린스 와이키키가 2026 홀리데이 시즌 프로그램을 연다.

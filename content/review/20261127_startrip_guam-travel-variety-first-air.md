@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-ebd757f025c307c59c92cd4e5272e613b6e724db
 published_on: '2026-11-27'
+photo: /img/ai/20261127_startrip_guam-travel-variety-first-air.webp
 ---
 새 여행 리얼리티 예능 '여행하기 딱 좋은 괌'이 27일 첫 방송된다. 방송인 최미나수와 가수 세 명이 괌에서 각자의 취향에 맞춘 여행을 선보인다.
 

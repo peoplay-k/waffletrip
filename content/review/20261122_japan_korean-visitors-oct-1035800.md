@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a1b39597c8b26e6d1e89e356412ead7466f874a6
 published_on: '2026-11-22'
+photo: /img/ai/20261122_japan_korean-visitors-oct-1035800.webp
 ---
 10월 한 달 일본을 찾은 한국인이 100만 명을 넘었다.
 10월 기준으로는 역대 가장 많다.

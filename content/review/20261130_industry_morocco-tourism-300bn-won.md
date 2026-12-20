@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-0f4ae079d447dfd2af594f041e14fbb506a0ec28
 published_on: '2026-11-30'
+photo: /img/ai/20261130_industry_morocco-tourism-300bn-won.webp
 ---
 모로코가 관광에 큰돈을 쓴다.
 모로코 관광청이 2027년 투자 계획을 내놨다.

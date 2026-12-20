@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-7f65f17fe4a266cf85df311978a0c12d4e9550f8
 published_on: '2026-11-29'
+photo: /img/ai/20261129_thailand_awc-hilton-1000-keys-signia.webp
 ---
 태국에 힐튼 호텔이 대거 늘어난다.
 에셋 월드 코퍼레이션(AWC)과 힐튼이 기본 협약을 맺었다.

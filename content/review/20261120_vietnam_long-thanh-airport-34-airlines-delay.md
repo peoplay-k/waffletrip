@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b6c3d362fd9d8dd5a30da432f00d2aff8a25778c
 published_on: '2026-11-20'
+photo: /img/ai/20261120_vietnam_long-thanh-airport-34-airlines-delay.webp
 ---
 호치민 하늘길이 바뀌는 시점을 두고 항공사들이 시간을 더 달라고 했다.
 베트남 정부가 해외 항공사 34곳에 물었더니 노선 이전을 늦추자는 답이 나왔다.

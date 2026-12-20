@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-c76c838041b7a703a3d1747445a01aaff99dd254
 published_on: '2026-11-26'
+photo: /img/ai/20261126_industry_airpremia-incheon-ningbo-dec6.webp
 ---
 에어프레미아가 처음으로 중국 하늘길을 연다.
 목적지는 중국 동부의 닝보다.

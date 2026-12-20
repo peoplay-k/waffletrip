@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-8e6d33cfbad1a46e73114ae4d2e350f56cdbb4a4
 published_on: '2026-11-29'
+photo: /img/ai/20261129_music_ateez-zero-to-all-europe-tour.webp
 ---
 그룹 에이티즈가 2027년 월드투어 '제로 투 올(ZERO TO ALL)'의 유럽 일정을 알렸다.
 유럽 투어는 내년 3월 31일 영국 런던에서 막을 올린다. 시각은 현지 기준이다.

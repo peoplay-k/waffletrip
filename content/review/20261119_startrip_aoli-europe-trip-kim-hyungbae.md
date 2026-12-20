@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-4a52b6ffd98bc32200d00c107c4cea96a46163ed
 published_on: '2026-11-19'
+photo: /img/ai/20261119_startrip_aoli-europe-trip-kim-hyungbae.webp
 ---
 인플루언서 아옳이가 유럽 여행길에 올랐다.
 연인인 한의사 김형배와 함께다.

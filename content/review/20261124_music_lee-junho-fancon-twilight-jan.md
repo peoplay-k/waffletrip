@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-51912ce235d982280db13438e7c973faf6dc9baa
 published_on: '2026-11-24'
+photo: /img/ai/20261124_music_lee-junho-fancon-twilight-jan.webp
 ---
 이준호가 새해를 팬들과 함께 연다.
 약 2년 만의 팬콘서트다.

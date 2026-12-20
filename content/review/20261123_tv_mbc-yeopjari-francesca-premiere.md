@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d3976fcab1d49439b90d84d92e1aaa7006db010f
 published_on: '2026-11-23'
+photo: /img/ai/20261123_tv_mbc-yeopjari-francesca-premiere.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 옆자리, 프란체스카 | 2부작

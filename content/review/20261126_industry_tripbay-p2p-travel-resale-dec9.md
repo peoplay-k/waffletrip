@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a29f4a591cc0e65a7d4a5515fb1f96ba584c7cee
 published_on: '2026-11-26'
+photo: /img/ai/20261126_industry_tripbay-p2p-travel-resale-dec9.webp
 ---
 갑자기 못 가게 된 여행 상품을 다른 사람에게 넘길 길이 생긴다.
 팀플러스가 '트립베이'를 12월 9일 정식 출시한다.

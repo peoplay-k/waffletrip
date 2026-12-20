@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-693c2520febb7cd97db65653cf5d39b2a0fee6b0
 published_on: '2026-11-29'
+photo: /img/ai/20261129_korea_gyeongbuk-barrier-free-pohang-gyeongju.webp
 ---
 경북 포항과 경주가 하나의 무장애 관광권역으로 묶인다. 휠체어와 유모차로도 두 도시를 오갈 수 있게 환경을 고친다.
 

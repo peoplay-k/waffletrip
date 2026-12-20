@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-dda7d7492432aeb9bc904551486e83c9cd2dab37
 published_on: '2026-11-20'
+photo: /img/ai/20261120_industry_parata-air-mileage-program.webp
 ---
 파라타항공이 17일부터 승객 마일리지 적립 제도를 시행했다. 대형항공사(FSC)급 서비스를 내세우며 서비스 강화에 나선 첫 조치다. 항공권 발권과 탑승분부터 마일리지를 쌓는 방식으로 순차 시행에 들어갔다.
 

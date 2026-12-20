@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-463e9a882916dde6446c15e177118fd4623cf7cd
 published_on: '2026-11-24'
+photo: /img/ai/20261124_industry_hanatour-melco-house-of-dancing-water.webp
 ---
 하나투어가 글로벌 복합 리조트 기업 멜코 리조트 앤 엔터테인먼트와 손잡고 마카오 공연 할인 프로모션을 연다. 대상은 마카오 대표 수중 공연 '하우스 오브 댄싱 워터'다.
 

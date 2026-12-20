@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-2f335d74644b46b4708ab0bf175ec4592a3d9429
 published_on: '2026-11-25'
+photo: /img/ai/20261125_industry_hanjung-fta-china-itb.webp
 ---
 한중 자유무역협정(FTA) 서비스·투자 후속협상이 실질타결되면서 한국 여행사가 중국 현지에서 영업할 길이 열렸다. 중국인 단체관광객을 현지에서 직접 모집하고, 해외여행 개별상품도 팔 수 있게 된다.
 

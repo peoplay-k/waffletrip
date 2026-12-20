@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-3634920c8034d01e2896606ff2b661efd510e16c
 published_on: '2026-11-28'
+photo: /img/ai/20261128_movie_heavy-snow-canada-remake.webp
 ---
 박스오피스 1위 '폭설'이 해외판으로 다시 만들어진다.
 배급사 쇼박스가 27일 캐나다 리메이크 소식을 알렸다.

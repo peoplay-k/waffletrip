@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d58fbfd483021fe83ab52a1fcabc2a423e659ebd
 published_on: '2026-11-21'
+photo: /img/ai/20261121_tv_kbs-immortal-songs-yoon-hang-gi-65th.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 불후의 명곡

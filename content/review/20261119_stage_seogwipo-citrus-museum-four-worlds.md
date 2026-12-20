@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-d4f82be029e04a58140d234e4ec34f3edc670736
 published_on: '2026-11-19'
+photo: /img/ai/20261119_stage_seogwipo-citrus-museum-four-worlds.webp
 ---
 제주 서귀포의 감귤박물관에서 특별기획전이 열린다.
 제목은 '형형색색: 네 개의 세계'다.

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-35436b1e711735429dd189cc58ae0909e22fc94b
 published_on: '2026-11-24'
+photo: /img/ai/20261124_tv_mbc-liar-ep9-trailer.webp
 ---
 '라이어'가 살인 미스터리로 접어든다.
 MBC가 9회 예고를 공개했다.

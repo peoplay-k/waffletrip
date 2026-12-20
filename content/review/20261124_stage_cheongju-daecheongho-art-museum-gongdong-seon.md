@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-e3e44722a774f65f7cdb2eb0134faf9bed7545db
 published_on: '2026-11-24'
+photo: /img/ai/20261124_stage_cheongju-daecheongho-art-museum-gongdong-seon.webp
 ---
 청주시립대청호미술관이 2026년 전시지원 공모 선정전 '공동:선'을 26일부터 2027년 2월 14일까지 연다고 24일 밝혔다.
 

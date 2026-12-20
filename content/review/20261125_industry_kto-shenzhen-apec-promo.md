@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6d75a7bbd9327c6bc20c43816099457e9c2c9efc
 published_on: '2026-11-25'
+photo: /img/ai/20261125_industry_kto-shenzhen-apec-promo.webp
 ---
 문화체육관광부와 한국관광공사가 중국 선전에서 한국 지역관광을 홍보했다. 올해 APEC 정상회의 개최지인 선전에서 지방공항과 연계한 한국 관광상품을 알렸다.
 

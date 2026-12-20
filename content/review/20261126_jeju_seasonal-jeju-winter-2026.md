@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-316879cf30cfb381554240198c4eb1be7de7f9f0
 published_on: '2026-11-26'
+photo: /img/ai/20261126_jeju_seasonal-jeju-winter-2026.webp
 ---
 겨울 제주를 어떻게 즐기면 좋을지 제주관광공사가 답을 내놨다.
 25일 겨울 추천 콘텐츠 '제철 제주 겨울'을 공개했다.

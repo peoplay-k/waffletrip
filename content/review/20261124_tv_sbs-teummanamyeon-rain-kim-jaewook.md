@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-8a46bbdcd50e9c60b521349af25a3dcca3dcfdc5
 published_on: '2026-11-24'
+photo: /img/ai/20261124_tv_sbs-teummanamyeon-rain-kim-jaewook.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 틈만나면, | 틈친구 · 비, 김재욱

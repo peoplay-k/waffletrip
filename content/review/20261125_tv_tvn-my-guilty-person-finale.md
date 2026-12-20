@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-2dc08f6a0e06cfec9328f5f5123eecceff19ca3b
 published_on: '2026-11-25'
+photo: /img/ai/20261125_tv_tvn-my-guilty-person-finale.webp
 ---
 '나의 유죄인간'이 끝났다.
 tvN 월화드라마로 24일 최종회를 방송했다.

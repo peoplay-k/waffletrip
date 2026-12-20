@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-47c72854dfe7445ab05a9b3395dc9c7cfabe0101
 published_on: '2026-11-22'
+photo: /img/ai/20261122_korea_open-tourism-spots-cheongsong-yeonggwang-yongin.webp
 ---
 문화체육관광부와 한국관광공사의 '2027 열린관광지' 공모에서 청송, 영광, 용인이 선정됐다.
 세 곳 모두 이동이 불편한 관광객도 다닐 수 있는 무장애 환경을 만든다.

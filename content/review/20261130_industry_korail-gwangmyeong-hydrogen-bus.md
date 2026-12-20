@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-668293b090f40126f9da9e18c860c9daa9a38faa
 published_on: '2026-11-30'
+photo: /img/ai/20261130_industry_korail-gwangmyeong-hydrogen-bus.webp
 ---
 한국철도공사(코레일)가 광명역과 인천국제공항을 오가는 공항버스에 수소버스를 들인다.
 기존 경유버스가 친환경 차량으로 바뀐다.

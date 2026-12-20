@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-24fd9aa3025a7599a5966e36b5152559317eeba1
 published_on: '2026-11-25'
+photo: /img/ai/20261125_korea_seomjingang-yeogieotte-20000won.webp
 ---
 광양시가 구례·곡성·하동과 손잡고 섬진강권 숙박 할인 행사를 연다. '섬진강여행 여기어때'라는 이름으로 숙박시설 이용객에게 2만원을 깎아 준다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-706bbc8503717ca6c651830e82aaaf639401830c
 published_on: '2026-11-21'
+photo: /img/ai/20261121_tv_mbc-life-needs-script-s2-ep4-choi-jinsil.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 인생도 각본이 필요해 시즌2 | 회차 · 4회

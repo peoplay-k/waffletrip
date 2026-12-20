@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-17403af15de3c85a630049b44c3e44512b17364e
 published_on: '2026-11-29'
+photo: /img/ai/20261129_drama_wavve-love-siblings-2-miyeon.webp
 ---
 '연애남매'가 시즌2로 돌아왔다.
 MC 미연도 2년 만에 다시 자리에 앉았다.

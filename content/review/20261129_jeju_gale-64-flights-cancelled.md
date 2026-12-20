@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-8b259a407a17441e70918708d53635cf596bcf50
 published_on: '2026-11-29'
+photo: /img/ai/20261129_jeju_gale-64-flights-cancelled.webp
 ---
 제주에 강풍이 몰아쳐 하늘길과 바닷길이 흔들렸다.
 일부 지역의 강풍주의보는 경보로 높아졌다.

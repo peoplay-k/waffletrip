@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-20a387adc1ba0b3961be64d92a349173221f4a6e
 published_on: '2026-11-24'
+photo: /img/ai/20261124_thailand_udonthani-horticultural-expo-2026.webp
 ---
 태국 북동부 우돈타니에서 '우돈타니 세계원예박람회 2026'이 열린다. 태국관광청은 국내외 방문객을 초청한다고 밝혔다.
 

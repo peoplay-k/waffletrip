@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-3a158b9174e278b01bceb8347697f5f87c4b7c10
 published_on: '2026-11-22'
+photo: /img/ai/20261122_japan_fukuoka-weekday-stay-20pct-dec16.webp
 ---
 겨울 후쿠오카 여행 숙박비를 줄일 길이 생겼다.
 후쿠오카현이 평일 여행 할인 캠페인을 시작한다.

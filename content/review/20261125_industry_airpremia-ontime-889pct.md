@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-86c85dee143e2f54ecee5eab5f5fe602a7f6a061
 published_on: '2026-11-25'
+photo: /img/ai/20261125_industry_airpremia-ontime-889pct.webp
 ---
 에어프레미아가 올해 3분기까지 시간 약속을 잘 지킨 항공사로 꼽혔다. 1~3분기 누적 시간준수율은 88.9%다.
 

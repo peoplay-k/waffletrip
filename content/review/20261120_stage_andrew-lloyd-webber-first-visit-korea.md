@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-9c36d9f73f07555ab530709018ddd0e8697703af
 published_on: '2026-11-20'
+photo: /img/ai/20261120_stage_andrew-lloyd-webber-first-visit-korea.webp
 ---
 뮤지컬 거장 앤드루 로이드 웨버가 한국을 처음 공식 방문했다.
 그는 16일 한국에 왔다.

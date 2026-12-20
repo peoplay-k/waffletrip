@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-733166e9f9b0ed8eb0b6a8a195035c00706ab4d1
 published_on: '2026-11-24'
+photo: /img/ai/20261124_japan_kanpu-ferry-kyushu-park-golf-winter.webp
 ---
 겨울에도 파크골프를 치고 싶은 사람을 위한 바닷길 상품이 나왔다.
 부관훼리가 규슈 파크골프 패키지를 출시하고 여행사와 함께 판다.

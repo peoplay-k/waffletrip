@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6085f1acdcf1745c9df1d1665c4fa70ef38718bb
 published_on: '2026-11-25'
+photo: /img/ai/20261125_japan_trinity-nagoya-chubu-promo.webp
 ---
 겨울 나고야 여행 항공권 혜택이 나왔다.
 트리니티항공이 나고야 주부 국제공항과 손잡았다.

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-d4ec79ac6261e81fa1ba7fa3137e861d459a317b
 published_on: '2026-11-21'
+photo: /img/ai/20261121_korea_pohang-hwanho-hotel-resort-mou.webp
 ---
 포항 환호공원 일대에 5성급 호텔과 프리미엄 리조트가 들어선다. 총사업비는 4800억 원이다.
 

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-93db0a2dd21ad7dad9998b65208abe09ff570e00
 published_on: '2026-11-29'
+photo: /img/ai/20261129_vietnam_phuquoc-international-visitors-2-7m.webp
 ---
 푸꾸옥이 올해 해외 관광객 270만 명 이상을 맞아 연간 목표를 넘어섰다.
 안장성 관광 부문은 올해 계획한 수치를 모두 웃돌았다.

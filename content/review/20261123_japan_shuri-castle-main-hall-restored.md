@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7483f53c2022b733fe54fdcaec8515ac84217cee
 published_on: '2026-11-23'
+photo: /img/ai/20261123_japan_shuri-castle-main-hall-restored.webp
 ---
 오키나와의 상징 슈리성이 다시 섰다.
 화재로 불탔던 정전이 7년 만에 복원됐다.

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-a19734b480cc2bd4eee4145504565b7d75c7904c
 published_on: '2026-11-20'
+photo: /img/ai/20261120_korea_danyang-sosunam-camping-winter.webp
 ---
 충북 단양의 소선암오토캠핑장이 겨울에도 문을 연다. 단양관광공사는 20일부터 캠핑장 동계 운영을 시작한다고 19일 밝혔다.
 

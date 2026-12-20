@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-f11699c8ceaea80cb1faa5d0a8a217767bc96f21
 published_on: '2026-11-24'
+photo: /img/ai/20261124_industry_delta-outage-1860-delays.webp
 ---
 미국 추수감사절(26일)을 앞두고 또 항공 대란이 났다.
 이번엔 델타항공의 전산 시스템이 멈췄다.

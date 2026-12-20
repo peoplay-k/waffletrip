@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-4371b3d34bf97dadd041fd67b7fadfd158f98b4d
 published_on: '2026-11-28'
+photo: /img/ai/20261128_korea_gyeongpo-moon-art-show-local-shops.webp
 ---
 강릉의 대표 야간 관광 콘텐츠 '경포 달빛 아트쇼, 나의 달'이 12월 1일부터 운영 방식을 바꾼다.
 달 조형물 체험을 지역 상권과 연결한다.

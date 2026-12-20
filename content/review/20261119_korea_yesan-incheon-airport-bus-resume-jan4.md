@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-018c44d3dcd102d974faf6517bea846196bcb3f4
 published_on: '2026-11-19'
+photo: /img/ai/20261119_korea_yesan-incheon-airport-bus-resume-jan4.webp
 ---
 예산과 청양 주민들이 인천공항까지 한 번에 갈 수 있게 된다.
 예산군은 예산종합터미널~인천국제공항 직행버스를 내년 1월 4일부터 다시 운행한다고 18일 밝혔다.

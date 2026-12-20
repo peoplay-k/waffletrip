@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-b39ccc12143e27eb07d738c10719f6a3c8b5f4c9
 published_on: '2026-11-24'
+photo: /img/ai/20261124_hawaii_waikiki-6-9b-economy.webp
 ---
 와이키키가 하와이 경제를 얼마나 떠받치는지 숫자가 나왔다.
 하와이대학교 경제연구기관이 보고서를 냈다.

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-2fc6ee80bb7f40a1cfba36d4250efcb19c827195
 published_on: '2026-11-26'
+photo: /img/ai/20261126_startrip_kim-myungmin-bangkok-english.webp
 ---
 김명민이 인터뷰에서 하와이 대신 방콕으로 간 사연을 밝혔다.
 23일 서울 삼청동에서 열린 영화 '슬픈 열대' 인터뷰에서다.

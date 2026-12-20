@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-86f393f1fa9bf9d44534caf826ee336e1b55cc68
 published_on: '2026-11-20'
+photo: /img/ai/20261120_stage_lotte-concert-hall-2027-lineup.webp
 ---
 롯데콘서트홀이 내년 무대를 미리 내놨다. 소프라노 조수미의 신년음악회와 피아니스트 마르타 아르헤리치의 베토벤 기념 공연이 라인업에 들어갔다.
 

@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-3003d4cfefdce8d236238456872ebf15f7d2f743
 published_on: '2026-11-20'
+photo: /img/ai/20261120_industry_korea-mice-expo-2026-closes.webp
 ---
 국내 최대 MICE 산업 박람회 '2026 코리아 마이스 엑스포'가 19일 서울 코엑스마곡에서 막을 내렸다. 17일 개막해 사흘간 열렸다.
 

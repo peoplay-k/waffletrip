@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-63fff97ef1cc5b7112c64f7e46c3ced300f7a991
 published_on: '2026-11-30'
+photo: /img/ai/20261130_industry_7th-airport-plan-hearing-dec7.webp
 ---
 앞으로 5년 한국 공항의 밑그림이 나온다.
 국토교통부가 제7차 공항개발 종합계획 공청회를 연다.

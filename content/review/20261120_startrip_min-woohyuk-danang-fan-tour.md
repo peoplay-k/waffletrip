@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-406e2fb9153266b1514ded9c117bc6a2c16681ad
 published_on: '2026-11-20'
+photo: /img/ai/20261120_startrip_min-woohyuk-danang-fan-tour.webp
 ---
 뮤지컬 배우 민우혁이 팬들과 해외여행을 떠난다.
 행선지는 베트남 다낭이다.

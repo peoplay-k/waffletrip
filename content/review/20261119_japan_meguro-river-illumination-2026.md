@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-f6ae0158a15a48066f5b0dfbf8a8d7e6d323f711
 published_on: '2026-11-19'
+photo: /img/ai/20261119_japan_meguro-river-illumination-2026.webp
 ---
 도쿄 메구로강 일대가 겨울에도 분홍빛으로 물든다. 도쿄관광한국사무소는 일본 도쿄도 시나가와구 메구로강에서 '메구로강 모두의 일루미네이션 2026'이 열린다고 소개했다.
 

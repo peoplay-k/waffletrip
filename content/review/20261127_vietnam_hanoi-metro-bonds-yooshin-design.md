@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1750908e5a6215fb010a5904eff57a9cbc03ffa8
 published_on: '2026-11-27'
+photo: /img/ai/20261127_vietnam_hanoi-metro-bonds-yooshin-design.webp
 ---
 하노이 지하철 5개 노선 사업이 한 걸음 더 나아갔다.
 돈을 마련할 방법과 설계를 맡을 회사가 정해졌다.

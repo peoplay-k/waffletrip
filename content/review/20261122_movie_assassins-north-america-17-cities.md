@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-ab702e5347d526d9b47264fb95fa44aa0c1c7499
 published_on: '2026-11-22'
+photo: /img/ai/20261122_movie_assassins-north-america-17-cities.webp
 ---
 영화 '암살자(들)'이 북미 극장에 걸린다.
 국내에서 340만 관객을 넘긴 작품이다.

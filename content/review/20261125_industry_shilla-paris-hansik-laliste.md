@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-7f5c4fdbd1114f0e6a3a9d792db5d7a39c0f9dd0
 published_on: '2026-11-25'
+photo: /img/ai/20261125_industry_shilla-paris-hansik-laliste.webp
 ---
 서울신라호텔이 프랑스 파리에서 한국 전통 음식을 선보였다. 세계적 미식 가이드 '라 리스트 2027'에서는 호텔 레스토랑 4곳이 5년 연속 글로벌 1000대 레스토랑에 이름을 올렸다.
 

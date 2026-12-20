@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-65d35e69097513f90a1309a27902a6900f845627
 published_on: '2026-11-19'
+photo: /img/ai/20261119_music_taeyeon-kspo-dome-concert-jan.webp
 ---
 태연이 새해 첫 달 대형 공연장에 선다.
 소녀시대 태연은 내년 1월 일곱 번째 단독 콘서트를 연다.

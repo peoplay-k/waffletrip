@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-fb3d6459d24f9481a1c902ad8e2bc982391e2d51
 published_on: '2026-11-23'
+photo: /img/ai/20261123_tv_tvn-100days-lie-ep14-15-trailers.webp
 ---
 '100일의 거짓말'이 반격의 국면에 들어선다.
 14화와 15화 예고가 잇달아 공개됐다.

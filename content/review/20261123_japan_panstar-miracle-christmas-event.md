@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-65d9d4fef2a18337aab502eb1085cd01f0b33a11
 published_on: '2026-11-23'
+photo: /img/ai/20261123_japan_panstar-miracle-christmas-event.webp
 ---
 팬스타그룹이 부산~오사카 항로 크루즈페리 '팬스타 미라클호'에서 연말 크리스마스 특별행사를 연다. 행사는 12월 31일까지 이어진다.
 

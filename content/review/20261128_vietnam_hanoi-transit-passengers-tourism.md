@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-30cba086aee0be8e9da4cc17ed8259535d4514fb
 published_on: '2026-11-28'
+photo: /img/ai/20261128_vietnam_hanoi-transit-passengers-tourism.webp
 ---
 하노이를 거쳐 가는 사람이 늘고 있다.
 하노이는 이 환승객을 관광 손님으로 바꾸려 한다.

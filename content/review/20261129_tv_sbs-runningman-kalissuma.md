@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-189db23943ed4eb853a99e9fd2b59bd28fd4536e
 published_on: '2026-11-29'
+photo: /img/ai/20261129_tv_sbs-runningman-kalissuma.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 런닝맨

@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-200c3dc3ce4862b61a1e5cb1e37b56a548cb3087
 published_on: '2026-11-25'
+photo: /img/ai/20261125_hawaii_thanksgiving-travel-advisory.webp
 ---
 하와이주 교통국이 추수감사절 연휴를 앞두고 여행객들에게 항공편과 주차, 보안 검색 요건을 미리 확인하라고 당부했다. 공항에는 평소보다 일찍 나와야 한다고 권고했다.
 

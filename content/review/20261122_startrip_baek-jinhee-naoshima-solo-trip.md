@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-fd86505c98879f6e4aa89dc4cadb1a95ba61d6d0
 published_on: '2026-11-22'
+photo: /img/ai/20261122_startrip_baek-jinhee-naoshima-solo-trip.webp
 ---
 배우 백진희가 일본 '예술의 섬' 나오시마로 혼자 떠났다.
 여행기는 백진희의 유튜브 채널 '지니이즈백'에 올라왔다.

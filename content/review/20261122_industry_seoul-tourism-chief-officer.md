@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-8657286c24bdad0316072d2a5084e6dfcee0aede
 published_on: '2026-11-22'
+photo: /img/ai/20261122_industry_seoul-tourism-chief-officer.webp
 ---
 서울시가 관광 정책을 총괄할 민간 전문가를 둔다.
 직함은 '서울관광총괄관'이다.

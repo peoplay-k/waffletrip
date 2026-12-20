@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-ba15ed17ab08ea4f8953a139c8d0fcde3d2f180c
 published_on: '2026-11-25'
+photo: /img/ai/20261125_vietnam_dalat-bangkok-direct-dec19.webp
 ---
 달랏과 방콕을 잇는 하늘길이 다시 열린다.
 람동성은 12월 19일부터 직항을 다시 띄우는 것을 목표로 하고 있다.

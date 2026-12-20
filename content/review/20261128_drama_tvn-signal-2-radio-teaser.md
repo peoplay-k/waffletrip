@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-71a7f3caad0b837251286438766ba8b685d73a97
 published_on: '2026-11-28'
+photo: /img/ai/20261128_drama_tvn-signal-2-radio-teaser.webp
 ---
 '시그널'의 무전기가 다시 울린다.
 tvN이 '두번째 시그널'의 무전기 티저를 공개했다.

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d29c9786b7cddb0073473cd741780ad8debc6d04
 published_on: '2026-11-25'
+photo: /img/ai/20261125_taiwan_aerok-cheongju-taipei-double.webp
 ---
 에어로케이항공이 청주~타이베이 노선을 하루 2회로 늘린다. 운항 횟수는 주 14회로 늘어난다.
 

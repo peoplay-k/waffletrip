@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c7b8d66461076dcf68b307e426eda6381887d50d
 published_on: '2026-11-25'
+photo: /img/ai/20261125_industry_yellowballoon-honeymoon-online-fair.webp
 ---
 2027년 신혼여행 준비가 시작됐다.
 노랑풍선이 온라인 허니문 박람회를 열었다.

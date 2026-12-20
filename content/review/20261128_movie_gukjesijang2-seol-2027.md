@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-b68000edb5d1aefcfed334411edee6947faf9d15
 published_on: '2026-11-28'
+photo: /img/ai/20261128_movie_gukjesijang2-seol-2027.webp
 ---
 2014년 1,400만 관객을 모은 '국제시장'이 12년 만에 속편으로 돌아온다.
 '국제시장2'는 2027년 설 연휴에 극장에 걸린다.

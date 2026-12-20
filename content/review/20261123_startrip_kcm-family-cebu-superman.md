@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-7a85d7e033677106ee0709cee5605c7f4bad5129
 published_on: '2026-11-23'
+photo: /img/ai/20261123_startrip_kcm-family-cebu-superman.webp
 ---
 KCM 가족이 필리핀 세부로 떠났다.
 KBS2 '슈퍼맨이 돌아왔다'가 이 여행을 두 차례 방송했다.

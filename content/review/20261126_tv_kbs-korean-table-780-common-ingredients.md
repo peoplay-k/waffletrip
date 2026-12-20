@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-0db5aa3b565b4242327697be229e4a49b3363e7b
 published_on: '2026-11-26'
+photo: /img/ai/20261126_tv_kbs-korean-table-780-common-ingredients.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 한국인의 밥상 | 회차 · 780회

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-c055011bee5bd087295be67961054f7bccda947b
 published_on: '2026-11-20'
+photo: /img/ai/20261120_japan_kumamoto-m5-7-quake-traffic.webp
 ---
 일본 구마모토현에서 또 지진이 났다.
 규모는 5.7이다.

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-2d85492b1a1fb0f4406046e8d4d523757e81ea71
 published_on: '2026-11-20'
+photo: /img/ai/20261120_korea_gunsan-time-travel-festival-pinnacle-5.webp
 ---
 군산의 대표 축제 두 개가 국제 축제상을 받았다.
 군산시간여행축제와 군산국가유산야행이다.

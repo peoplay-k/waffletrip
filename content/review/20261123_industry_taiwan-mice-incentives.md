@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-872a89b7763618c26837e2bb60c01d2cfcc710b8
 published_on: '2026-11-23'
+photo: /img/ai/20261123_industry_taiwan-mice-incentives.webp
 ---
 타이완이 MICE 손님을 모시려고 지갑을 연다.
 국제 행사와 기업 포상관광 유치를 넓히는 정책을 적극 추진한다.

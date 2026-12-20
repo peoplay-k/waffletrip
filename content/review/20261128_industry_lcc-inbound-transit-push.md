@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-78a2aae67dee5319c78e8ee4e111478558306b3b
 published_on: '2026-11-28'
+photo: /img/ai/20261128_industry_lcc-inbound-transit-push.webp
 ---
 저비용항공사의 눈이 외국인 승객으로 향하고 있다.
 

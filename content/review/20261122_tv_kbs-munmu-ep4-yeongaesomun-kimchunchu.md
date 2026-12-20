@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-ed94e6b0a94ae4d31cdb5b816a9cb60ccdc6a07f
 published_on: '2026-11-22'
+photo: /img/ai/20261122_tv_kbs-munmu-ep4-yeongaesomun-kimchunchu.webp
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 문무 | 회차 · 4회

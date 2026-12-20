@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-3ac6af90d3bdc22b55c4830daaac22003fcaa3b2
 published_on: '2026-11-21'
+photo: /img/ai/20261121_thailand_phuket-drone-taxi-2027.webp
 ---
 푸껫 여행길에 하늘 택시가 생긴다.
 자율주행 드론 택시가 내년 푸껫에 등장한다.

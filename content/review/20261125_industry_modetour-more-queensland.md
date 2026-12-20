@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-c660ab7958a7ba559ac8d46f8ad3f4c63c30b5de
 published_on: '2026-11-25'
+photo: /img/ai/20261125_industry_modetour-more-queensland.webp
 ---
 한국이 추울 때 여름인 호주로 가는 상품이 나왔다.
 모두투어가 퀸즐랜드 기획전을 열었다.

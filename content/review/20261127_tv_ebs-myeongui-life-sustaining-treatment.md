@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-62201d96d748e2ca1d53db440453f99e86da7f55
 published_on: '2026-11-27'
+photo: /img/ai/20261127_tv_ebs-myeongui-life-sustaining-treatment.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 명의

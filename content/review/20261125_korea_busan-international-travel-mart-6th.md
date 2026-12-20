@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-453e0522e88a2551bbf4b5d407e40b5f1b1bf6e9
 published_on: '2026-11-25'
+photo: /img/ai/20261125_korea_busan-international-travel-mart-6th.webp
 ---
 부산시가 부산관광공사와 함께 국제 관광교류 행사를 열었다. '2026 부산국제트래블마트'가 24일 윈덤 그랜드 부산에서 막을 올렸다.
 

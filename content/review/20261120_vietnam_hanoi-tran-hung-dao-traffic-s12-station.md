@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-f127c5138398b68866fbdc6a79a49c14762e024f
 published_on: '2026-11-20'
+photo: /img/ai/20261120_vietnam_hanoi-tran-hung-dao-traffic-s12-station.webp
 ---
 하노이 시내 두 거리의 교통이 달라진다.
 하노이시는 쩐흥다오 거리와 꽌쑤 거리의 차선과 통행 흐름을 조정했다.

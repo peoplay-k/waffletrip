@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-51065a5ae7fb0e9d93a0d14fad141b8f69e516cc
 published_on: '2026-11-29'
+photo: /img/ai/20261129_stage_jindo-hanamho-100th-exhibition.webp
 ---
 진도군립남도전통미술관이 장전 하남호 선생의 탄생 100주년을 기려 특별전을 연다.
 

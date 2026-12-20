@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-efdc032477397262e5e4797b4f0c3b9a16f1a193
 published_on: '2026-11-24'
+photo: /img/ai/20261124_thailand_phuket-load-factor-50pct-sept.webp
 ---
 인천에서 푸껫으로 가는 비행기 좌석 절반이 비었다.
 한국교통연구원의 9월 항공통계에서 드러났다.

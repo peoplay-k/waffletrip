@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d695aa7d9ef5f77a401383efacc7151cdb9b3b32
 published_on: '2026-11-20'
+photo: /img/ai/20261120_drama_netflix-physical-asia-s2.webp
 ---
 '피지컬: 아시아'가 시즌2를 만든다.
 넷플릭스가 19일 이 소식을 알렸다.
