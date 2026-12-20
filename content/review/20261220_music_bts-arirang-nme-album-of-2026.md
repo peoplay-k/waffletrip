@@ -5,14 +5,17 @@ category: music
 region: ''
 section: news
 kind: 해설
-title: "방탄소년단 '아리랑', 영국 NME 선정 '2026년 최고의 앨범'"
+title: 방탄소년단 '아리랑', 영국 NME 선정 '2026년 최고의 앨범'
 source_name: ''
 source_url: ''
-summary: "방탄소년단의 정규 5집 '아리랑'이 영국 NME의 '2026년 최고의 앨범'에 선정됐다. 멤버는 RM, 진, 슈가, 제이홉, 지민, 뷔, 정국 일곱 명이다. 앨범은 연말 결산 평가에서 이름을 올렸다."
+summary: 방탄소년단의 정규 5집 '아리랑'이 영국 NME의 '2026년 최고의 앨범'에 선정됐다. 멤버는 RM, 진, 슈가, 제이홉, 지민,
+  뷔, 정국 일곱 명이다. 앨범은 연말 결산 평가에서 이름을 올렸다.
 sources:
 - https://www.starnewskorea.com/music/2026/12/19/2026121907314946707
 - https://news.kbs.co.kr/news/view.do?ncd=8743249
-status: approved
+status: published
+published_id: c-aaf569c912964273778c12e91cb20b6460fb262f
+published_on: '2026-12-20'
 ---
 방탄소년단 정규 5집 '아리랑'이 영국 NME가 꼽은 '2026년 최고의 앨범'에 올랐다. 연말 결산 평가에서 나온 결과다.
 

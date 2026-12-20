@@ -3,6 +3,15 @@
 여러 매체가 같은 건을 쓴 것부터 놓았다. **문장을 옮기지 말고**
 사실만 가져다 우리 문장으로 쓴다. 인용한 매체는 본문에 밝힌다.
 
+## 괌
+
+### Philippine Airlines (PAL) canceled flight PR110 from Manila to Guam on Dec. 18, after two aircraft tires lost pressure while taxiing, with foreign object debris on the airfield suspected to have caused the punctures. Visit www.gmanetwork.com/news for updates.
+- 매체 2곳 · Facebook · The Filipino Times  ← 여러 곳이 썼다
+  - Facebook: 
+    https://www.facebook.com/gmanews/photos/philippine-airlines-pal-canceled-flight-pr110-from-manila-to-guam-on-dec-18-afte/1841630961341886/
+  - The Filipino Times: Philippine Airlines (PAL) canceled a Manila-to-Guam flight after two of the aircraft’s tires lost pressure while it was taxiing. All passengers disembarked safe
+    https://filipinotimes.net/latest-news/2026/12/19/philippine-airlines-cancels-guam-flight-after-two-tires-lose-pressure/
+
 ## 하와이
 
 ### First Alert Forecast: Big Waves & Upper level low may enhance showers this weekend
@@ -30,6 +39,13 @@
 
 ## 베트남
 
+### 람동성은 제11회 달랏 꽃 축제를 위해 디지털 관광 지도를 시범 운영하고 있습니다.
+- 매체 2곳 · Vietnam.vn · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 람동성은 2026년 제11회 달랏 꽃 축제 기간 동안 주민과 관광객들이 편리하게 정보를 얻고 목적지를 찾을 수 있도록 디지털 관광 지도를 시범 운영하고 있습니다.
+    https://www.vietnam.vn/ko/lam-dong-thu-nghiem-ban-do-so-du-lich-phuc-vu-festival-hoa-da-lat-lan-thu-xi
+  - Vietnam.vn: 
+    https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jdEY3ZkswVzNtNGVvZlFuTWNwSFVSSno4TlpWVXVKX0MxSVhkVGtnWDhPUzkyQ2QxX2tlU0lTcjJhSXc1Q1BJSlctOTJ5cVpnUHhNSVNBcUMxYWxwdFlRR1hxWmxnUmM?oc=5
+
 ### 람동성에서 제11회 달랏 꽃 축제 개막식 리허설이 열렸습니다.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
   - vietnam.vn: 12월 18일 저녁, 람비엔 광장(달랏 쑤언흐엉 동)에서 호반무이 당 중앙위원 겸 람동성 당위원회 부서기 겸 인민위원회 주석을 비롯하여 딘반뚜안 동지, 보응옥히엡 동지 등 람동성 당위원회 위원 겸 인민위원회 부주석들이 2026년 제11회 달랏 꽃 축제 개막식 리허설에 참석했습니다.
@@ -54,11 +70,6 @@
   - vietnam.vn: 12월 19일 저녁, 닌빈성 문화체육관광부는 "고대 수도의 맛 - 문화유산 지역의 선물"이라는 주제로 2026 닌빈 관광 및 음식 축제 개막식을 개최했습니다.
     https://www.vietnam.vn/ko/khai-mac-lien-hoan-am-thuc-du-lich-ninh-binh-nam-2026
 
-### 다낭시는 문명화되고 안전한 관광 환경을 보장하기 위한 노력을 강화하고 있습니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: VHO - 다낭시 인민위원회는 각 부서, 기관 및 지방자치단체에 노숙자와 거지 관리 강화, 관광객 괴롭힘 및 기타 치안 위반 행위의 신속한 시정을 요청하여 문명화되고 안전하며 친근한 관광 환경 조성에 기여할 것을 당부했습니다.
-    https://www.vietnam.vn/ko/da-nang-tang-cuong-bao-dam-moi-truong-du-lich-van-minh-an-toan
-
 ## 코타키나발루
 
 ### XiaMen (XMN) to Kota Kinabalu (BKI) October 2027 Flight Schedule
@@ -70,6 +81,11 @@
 
 ## 라오스
 
+### [출발확정] 라오스 비엔티안/루앙프라방/방비엥 5일유네스코 세계유산 고속열차탑승 꽝시폭포 블루라군 4성급호텔
+- 매체 1곳 · 판다랭크
+  - 판다랭크: 
+    https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TYmVxazhqblJCRC1UVy1UbG5RQlBsMTZpU1dHQV9UaHdQc1N1VnAzWm1CS3VtVzFxYXh6S0prQXpTb2loVlJn?oc=5
+
 ### [노쇼핑/노팁][비엔티엔/루앙프라방/방비엥] $185상당 혜택 라오스공항귀빈라운지 마사지2시간 5일
 - 매체 1곳 · 판다랭크
   - 판다랭크: 
@@ -77,30 +93,30 @@
 
 ## 제주
 
+### 서귀포시, 천지연폭포에 크리스마스 트리 포토존 조성
+- 매체 1곳 · 제주일보
+  - 제주일보: 서귀포시 관광지관리소(소장 오창림)는 연말연시를 맞아 최근 천지연폭포에 크리스마스 트리 포토존을 조성했다고 20일 밝혔다. 서귀포시는 3m 높이의 크리스마스 트리에 화려한 조명과 다양한 장식물로 꾸며 방문객들이 사진을 촬영하며 연말연시의 분위기를 만끽할 수 있도록 했다.
+    http://www.jejunews.com/news/articleView.html?idxno=2229551
+
+### '지진 주의보'...제주도의회, 日 훗카이도 방문 연기
+- 매체 1곳 · 제주일보
+  - 제주일보: 제주특별자치도의회(의장 송영훈)의 일본 훗카이도 방문이 연기됐다. 제주도의회는 일본 훗카이도 해역의 지진으로 오는 22~25일 3박4일 일정으로 홋카이도 삿포로 일원에서 열리는 홋카이도의회 우호협력 교류 방문을 연기했다고 20일 밝혔다.
+    http://www.jejunews.com/news/articleView.html?idxno=2229550
+
+### 제주 멜젓의 변신…전통 발효식품, 온라인 시장서 새 길 찾는다
+- 매체 1곳 · 제주일보
+  - 제주일보: 제주 전통 멜젓이 젓갈을 즐기지 않는 소비자도 부담 없이 맛볼 수 있는 소스로 변신하고 있다. 젓갈 특유의 비린맛은 줄이고 감칠맛은 살려 가정에서 다양하게 활용할 수 있도록 한 것이다.
+    http://www.jejunews.com/news/articleView.html?idxno=2229537
+
+### 제주 관광기업, 디지털로 판로 넓히고 일자리 키운다
+- 매체 1곳 · 제주일보
+  - 제주일보: 온라인 소비 확대와 유통환경 변화 속에서 제주 관광기업의 경쟁력을 높이기 위한 디지털 전환이 본격화하고 있다. 제주 특산물과 지역 콘텐츠를 보유한 기업들이 온라인 시장에 진출하고 새로운 소비자를 만날 수 있도록 판로를 넓히는 한편 이를 신규 일자리 창출로 연결하는 작업이 이뤄지고 있다.
+    http://www.jejunews.com/news/articleView.html?idxno=2229536
+
 ### 제주 마을여행 '카름스테이' 5년…주민사업체 378개로 성장
 - 매체 1곳 · 연합뉴스
   - 연합뉴스: (제주=연합뉴스) 변지철 기자 = 제주의 돌담길과 마을 밥상, 해녀 문화 등 주민의 일상을 관광상품으로 개발한 '카름스테이'가 출범 5년 만에 ...
     https://www.yna.co.kr/view/AKR20261220015700056
-
-### # 제주생태관광지원센터
-- 매체 1곳 · 오마이뉴스
-  - 오마이뉴스: 모든 시민은 기자다
-    https://m.ohmynews.com/NWS_Web/Mobile/at_list.aspx?TAG_NM=%EC%A0%9C%EC%A3%BC%EC%83%9D%ED%83%9C%EA%B4%80%EA%B4%91%EC%A7%80%EC%9B%90%EC%84%BC%ED%84%B0
-
-### “여행의 안전을 설계하다”…제주관광의 새로운 서비스 산업
-- 매체 1곳 · 제주의소리
-  - 제주의소리: 무엇을 보고, 무엇을 먹고, 무엇을 체험할 것인가. 그동안 제주관광의 경쟁력은 주로 관광자원과 체험 콘텐츠, 교통과 숙박, 음식 등을 중심으로 이야기돼 왔다.
-    https://www.jejusori.net/news/articleView.html?idxno=509445
-
-### 이스타항공, 9월 제주행 국내선 257편 증편…25만석 공급
-- 매체 1곳 · 매일경제 마켓
-  - 매일경제 마켓: 이스타항공 항공기[이스타항공 제공. 재.
-    https://stock.mk.co.kr/news/view/218701
-
-### “아니, 한국에 이런 곳이?” 외신 기자도 반했다…올해 최고의 여행지로 꼽힌 ‘제주도’
-- 매체 1곳 · 서울경제
-  - 서울경제: 미국 뉴욕타임스(NYT)의 여행 담당 기자와 편집자들이 올해 직접 다녀온 최고의 여행지 가운데 하나로 제주도를 꼽았다. 검은 현무암 돌담길부터 안개 낀 숲, 한라산에서 내려다본 바다까지 제주의 다채로운 자연에 반했다는 평가다.
-    https://www.sedaily.com/article/20127911
 
 ## 일본
 
@@ -110,6 +126,13 @@
     https://www.newspim.com/news/view/20261218000960
   - 경북신문: 
     https://www.kbsm.net/news/view.php?idx=546624
+
+### 트리니티항공, 부산~하네다 노선 신규 취항…첫날 탑승률 93%
+- 매체 2곳 · 디스커버리뉴스(DISCOVERYNEWS) · 불교방송  ← 여러 곳이 썼다
+  - 불교방송: 트리니티항공이 부산~도쿄 하네다 노선을 신규 취항하며 영남권 일본 하늘길 확대에 나섰습니다. 트리니티항공은 어제 김해국제공항에서 부산~하네다 노선 신규 운항 행사를 열고 첫 운항편이 93%의 탑승률을 기록했다고 밝혔습니다.
+    https://news.bbsi.co.kr/news/articleView.html?idxno=4125900
+  - 디스커버리뉴스(DISCOVERYNEWS): [디스커버리뉴스=정기환 기자] 트리니티항공이 지난 18일 부산~하네다(도쿄) 노선에 신규 취항하며 영남권 출발 일본 노선 네트워크를 확대했다. 트리니티항공은 취항 당일 김해국제공항에서 신규 운항 기념 행사를 열었다.
+    https://www.discoverynews.kr/news/articleView.html?idxno=1110291
 
 ### 닭한마리 먹으러 서울 그렇게 오더니…日 관광객들 '돌변'
 - 매체 1곳 · 한국경제
@@ -125,11 +148,6 @@
 - 매체 1곳 · 매일경제
   - 매일경제: 한류스타 손 잡는 항공사 해외 소비자들 접점 확대 팬덤으로 항공 수요 공략
     https://www.mk.co.kr/news/business/12238439
-
-### 도쿄까지 전용기 7000만원…기업들이 비싼 항공료에도 전용기 타는 이유
-- 매체 1곳 · 동아일보
-  - 동아일보: 일반 항공편으로 2주 걸릴 해외 출장을 전용기로 사흘 만에 마친 기업이 있다. 서울~도쿄 전용기 이용 비용은 10명 기준 약 6000만~7000만 원이다.
-    https://www.donga.com/news/Economy/article/all/20261218/135195762/2
 
 ## 태국
 
@@ -198,13 +216,15 @@
     https://www.industrynews.co.kr/news/articleView.html?idxno=91863
 
 ### 부산시의회 행정문화위, 해상관광택시 시험운항 현장 점검
-- 매체 3곳 · (주) 서울경제티브이 · 국토일보 · 영남신문 | 경남·경북·영남지역 뉴스  ← 여러 곳이 썼다
+- 매체 4곳 · (주) 서울경제티브이 · 국토일보 · 영남신문 | 경남·경북·영남지역 뉴스 · 인더스트리뉴스  ← 여러 곳이 썼다
   - 국토일보: [국토일보 이동훈 기자] 부산시의회 행정문화위원회(위원장 송우현)가 18일 해상관광택시 시험운항에 참여해 운항 여건과 승선장 조성계획을 점검하고, 정식 운항에 앞서 안전대책과 운영·관리체계를 구체화할 것을 부산시에 주문했다.
     http://www.ikld.kr/news/articleView.html?idxno=346181
   - (주) 서울경제티브이: 부산의 새로운 해양관광 교통수단으로 추진 중인 해상관광택시가 정식 운항을 앞두고 안전성과 운영체계 점검을 받았다. 부산시의회 행정문화위원회
     https://www.sentv.co.kr/article/view/sentv202612180170
   - 영남신문 | 경남·경북·영남지역 뉴스: 부산광역시의회 행정문화위원회(위원장 송우현, 위원 배영숙·정영수·최홍찬·하은미)는 2026년 12월 18일(금) 부산 해상관광택시 시험운항에 참여해 수영만 권역 운항 여건과 승선장 조성계획을 점검하였다.
     https://www.ynamnews.co.kr/news/articleView.html?idxno=150752
+  - 인더스트리뉴스: 
+    https://news.google.com/rss/articles/CBMickFVX3lxTE16T2RMYkhVQ3R4Z0s4Q1prRm81WVdpSEZ4bU9EOF81QkZxamRJOUM0YUFTUGkyOWFMcFJPWml1N2ZRby1KVDJVMkswNjdQTHNjWjBuOEZFTE9TSXl4VVRrNTVsVjFHdXdMS0NFVGVrZndQQQ?oc=5
 
 ### [주말여행가이드] 12월 국내 겨울여행 추천 3선…함평 겨울빛·부산 온천천·해남 땅끝마을
 - 매체 1곳 · 강릉뉴스  ← 여러 곳이 썼다
@@ -220,12 +240,25 @@
   - 에너지뉴스: 부산에서 창업한 관광벤처기업 짐캐리(대표 손진현)가 16일 열린 시상식에서 ‘2026 한국관광의 별’ 국민 여행경험 혁신 서비스 부문 문화체육관광부 장관상을 수상
     https://www.2news.co.kr/news/articleView.html?idxno=35731
 
-### 한일정상회담 타고 세계로 뻗은 안동 관광…외국인 방문객 36% 늘었다
-- 매체 1곳 · 더팩트
-  - 더팩트: 사계절 축제·안동반값여행·야간관광 확대…지역경제 선순환 기반 마련 경북 안동시가 올해 한일정상회담을 계기로 지역 관광자원의 세계적 인지도를 높이고, 사계절 축제와 체류…
-    https://news.tf.co.kr/read/national/2403241.htm
+### 부산 영도 옛 예비군훈련장, 숙박·레저 아우르는 관광단지로 탈바꿈
+- 매체 2곳 · 뉴스1 · 매일경제  ← 여러 곳이 썼다
+  - 뉴스1: 
+    https://www.news1.kr/local/busan-gyeongnam/6388159
+  - 매일경제: 지방공사 첫 국유지 위탁개발
+    https://www.mk.co.kr/news/culture/12235741
 
 ## 여행업계
+
+### 통합 대한항공, 항공운송 운항증명 승인 획득…통합사 출범 이상無
+- 매체 2곳 · IT조선 · 뉴스1  ← 여러 곳이 썼다
+  - 뉴스1: 
+    https://www.news1.kr/industry/general-industry/6388807
+  - IT조선: 대한항공은 16일 국토교통부로부터 통합 항공사 항공운송사업운항증명(AOC)을 최종 승인받았다고 밝혔다. AOC는 항공사가 항공기를 안전하게 운항할 수 있는 인력과
+    https://it.chosun.com/news/articleView.html?idxno=3000000003569
+  - 뉴스1: 
+    https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1SWlDY2dHUDNIWDMtZTFoQkZDbWlCOTd0dzJiQmJxNTdhdEx1VW1abU84YkltUnc3ZXMyZDduOTQ3c3VPRUVaT3JCOA?oc=5
+  - 뉴스1: 
+    https://www.news1.kr/photos/8268094
 
 ### 38년 양대 국적기 시대 마감…'글로벌 톱10' 메가캐리어 새출발[통합 대한항공 이륙①]
 - 매체 2곳 · SBS 뉴스 · 뉴시스  ← 여러 곳이 썼다
@@ -236,14 +269,19 @@
   - SBS 뉴스: 대한항공과 아시아나항공이 한 회사가 됐습니다. 새로운 출발에 대한 기대만큼 풀어야 할 과제도 적지 않습니다.
     https://news.sbs.co.kr/news/endPage.do?news_id=N1008898631
 
-### 통합 대한항공, 항공운송 운항증명 승인 획득…통합사 출범 이상無
-- 매체 2곳 · IT조선 · 뉴스1  ← 여러 곳이 썼다
-  - 뉴스1: 
-    https://www.news1.kr/industry/general-industry/6388807
-  - IT조선: 대한항공은 16일 국토교통부로부터 통합 항공사 항공운송사업운항증명(AOC)을 최종 승인받았다고 밝혔다. AOC는 항공사가 항공기를 안전하게 운항할 수 있는 인력과
-    https://it.chosun.com/news/articleView.html?idxno=3000000003569
-  - 뉴스1: 
-    https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1SWlDY2dHUDNIWDMtZTFoQkZDbWlCOTd0dzJiQmJxNTdhdEx1VW1abU84YkltUnc3ZXMyZDduOTQ3c3VPRUVaT3JCOA?oc=5
+### [대한항공] AI 분석 리포트
+- 매체 2곳 · MAI 에이전트 · 뉴스핌  ← 여러 곳이 썼다
+  - MAI 에이전트: 종목 AI 리포트
+    https://mai.mk.co.kr/stock/analysis/stock/003490
+  - 뉴스핌: 
+    https://news.google.com/rss/articles/CBMiXEFVX3lxTE51RnRYMEh4b2ZXRnlCWmdsYjNuMnBneDAzYlg3RkR3SE1mZXBaQUEzRlhxLS1TNEJ6cG9YTnE2dUZJSUlXOW1pVXJPVUUtVU5Hd3RwYW10b0t1Q3dD?oc=5
+
+### 청양서 인천공항까지 환승 없이 간다… 새해 1월 4일 직행버스 개통
+- 매체 2곳 · 뉴스21 통신 · 아시아투데이  ← 여러 곳이 썼다
+  - 뉴스21 통신: ▲인천공항-청양 직행버스 노선 신설 안내 포스터. [뉴스21 통신=이준상 ] 충남 청양에서 인천국제공항까지 버스를 갈아타지 않고 한 번에 갈 수 있게 된다.
+    https://www.news21tongsin.co.kr/news/313482
+  - 아시아투데이: 
+    https://news.google.com/rss/articles/CBMibkFVX3lxTE9xSnRVVXU1MTdqcnV6OVNoUHNRQWRTak02VEhQRG5CcGpDeUk0RERQWDRpczBmREp2RFV5dXk4SlNmdnB1UFBpaXhzVVVwNjBsaGl4aWZiVjhRektESERRM0ZWMlo0aUt5SFkta3Fn?oc=5
 
 ### 대전 대덕구 6층 호텔 2층서 불…심정지 1명 등 31명 부상
 - 매체 2곳 · 뉴시스 · 대전노컷  ← 여러 곳이 썼다
@@ -282,16 +320,6 @@
 - 매체 1곳 · 트래블데일리
   - 트래블데일리: 네팔 히말라야 트레킹의 대표적인 목적지는 에베레스트 베이스캠프(Everest Base Camp)와 안나푸르나 베이스캠프(Annapurna Base Camp)다. 하지만 네팔에는 아직 외국인 여행객의 발길이 많이 닿지 않은 매력적인 트레킹 코스가 남아 있다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73074
-
-### 중국 최초의 파티나 호텔, 톈진의 역사 지구에 문 열다
-- 매체 1곳 · 트래비
-  - 트래비: 카펠라 호텔 그룹(Capella Hotel Group)의 럭셔리 라이프스타일 브랜드 파티나(Patina)가 중국 첫 번째 호텔인 파티나 톈진(Patina Tianjin)을 선보인다. 톈진의 대표적인 역사문화지구인 이탈리아풍 거리에 자리한 호텔은 17개의 역사적 건축물을 복원하고 새로운 
-    https://www.travie.com/news/articleView.html?idxno=56348
-
-### 럭셔리 호텔의 경계를 허무는 아만의 새로운 여정
-- 매체 1곳 · 트래비
-  - 트래비: 럭셔리 호텔의 경쟁 무대가 달라지고 있다. 더 좋은 객실과 레스토랑, 차별화된 웰니스 시설을 갖추는 것만으로는 부족하다.
-    https://www.travie.com/news/articleView.html?idxno=56347
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 27건)
 
@@ -457,6 +485,13 @@
   - KtN (K trendy NEWS): [KtN 임우경기자]유니버설발레단(단장 문훈숙, 예술감독 유병헌)이 클래식 명작부터 드라마 발레까지 아우르는 2027년 시즌 라인업을 공개했다. 정기공연은 세계적인 발레리노 다닐 심킨과 함께하는 을 시작으로 , , 순으로 이어진다.
     https://www.k-trendynews.com/news/articleView.html?idxno=208002
 
+### [stage] 세종늘벗학교, 22일 ‘제2회 늘벗 오케스트라’ 공연 개최
+- 매체 2곳 · 금강일보 · 중부매일 - 충청권 대표 뉴스 플랫폼
+  - 중부매일 - 충청권 대표 뉴스 플랫폼: ［중부매일 신서희 기자］ 세종늘벗학교(교장 박옥남)는 22일 오후 6시 30분부터 8시 30분까지 세종문화예술회관(세종시 조치원읍 문예회관길 22)에서 ‘제2회 늘벗 오케스트라’ 공연을 연다.
+    https://www.jbnews.com/news/articleView.html?idxno=1518599
+  - 금강일보: 
+    https://news.google.com/rss/articles/CBMiakFVX3lxTFBOeTkwemZ0amd4V1RqTVFoTGV3WlFBS09HeHIwYXJKT1hoT3lKbURfRFY1TFBoNzJQaDBSVzFIYktJUnc1WmpHb0YyQlJrbXR2WnZWLUZWODh3TTM5OGhreUFrenlUY2RFd1E?oc=5
+
 ### [stage] 대가야와 다라국의 만남…고령·합천 박물관, 유네스코 세계유산 옥전고분군 공동특별전 개막
 - 매체 2곳 · 경북매일 · 더피플매거진
   - 더피플매거진: 밭에서 옥과 유리구슬이 쏟아져 ‘옥전(玉田)’이라 불린 옛 다라국의 유물 200여 점이 고령에 모였다. 유네스코 세계유산 ‘가야고분군’의 두 축인 경북 고령과 경
@@ -471,6 +506,20 @@
   - 충북뉴스: (충북뉴스 오정열 기자) 청주시립교향악단이 다음달 14일(목) 오후 7시 30분 청주예술의전당 대공연장에서 제207회 정기연주회 '2027 신년음악회-찬란한 비상'을 개최한다고 밝혔다. 김경희 예술감독 겸 상임지휘자가 이끄는 이번 무대에는 소프라노 김기선과 비올리스트 에토레 카우사(Et
     http://www.cbnews.kr/news/articleView.html?idxno=247602
 
+### [stage] 배재호 작가 개인전 인사동 갤러리 레스토랑 DAM에서 개최
+- 매체 2곳 · artworldnews · 아트월드뉴스
+  - artworldnews: 배재호 작가의 개인전이 12월 1일부터 31일까지 서울 인사동 갤러리 레스토랑 DAM에서 열리고 있다. 이번 전시는 텍스타일 디자이너로 활동했던 작가의 풍부한 경험
+    https://www.artworldnews.co.kr/news/articleView.html?idxno=6412
+  - 아트월드뉴스: 
+    https://news.google.com/rss/articles/CBMicEFVX3lxTE5oVERYcGZRWFdYZEM0US1XT2dzalM4OFRZbnVsV3FxWnpidTUwSFBQZU5XNUg0MWF2TzBaRXZvNzRHSzcxSjVSSW1jUHo1MUhYOFR4MlpoaENGZVVzVnUxTVhCM1NoMjAwUDlMNjJwYVI?oc=5
+
+### [stage] 카네기홀 크리스마스 오페라 갈라(12/22) 막판 취소의 이유는?
+- 매체 1곳 · NYCultureBeat
+  - NYCultureBeat: Why Was Carnegie Hall&rsquo;s Christmas Opera Gala (Dec. 22) Cancelled at the Last Minute?
+    https://www.nyculturebeat.com/index.php?mid=Lounge2&document_srl=4199394
+  - NYCultureBeat: 
+    https://news.google.com/rss/articles/CBMie0FVX3lxTE9aenRlOUp4dVRnVWY3VXNTb0tuS3l3anBiTzZnQ0VJc3V4bFVWRUJzUWh3VV9jdE0yTUdWUGN0cXRyVHUyYUxZU0tMdHVzOG9VT2tTeDN0UnRsSmI2NVRxT2J1SkQ4ekhZMW9EZUl5Z3I3QTREZjFLR21Tcw?oc=5
+
 ### [stage] 꿈의 오케스트라 통영, 제12회 정기연주회 개최···단원 80명 무대
 - 매체 1곳 · 최신뉴스
   - 최신뉴스: (최신뉴스 = 경남) 박경아 기자 = 통영국제음악재단이 지난 16일 통영국제음악당 콘서트홀에서 단원 70명과 졸업 단원 10명이 참여해 제12회 '꿈의 오케스트라 통영' 정기연주회를 펼쳤다. 이번 무대는 황은석 음악감독이 지휘로, 단원들은 1년 동안 연습한 곡들을 관객 앞에서 연주했다
@@ -481,47 +530,34 @@
   - ㅍㅍㅅㅅ PPSS: (PPSS 백현석 기자) 서울 서촌의 갤러리 TYA에서 12월 27일까지 《세 가지 구성》이 열린다. 두 작가가 한 팀으로 지원하는 공모에서 선정된 김해인·정혜연
     https://www.ppss.kr/news/articleView.html?idxno=327532
 
-### [stage] 세종늘벗학교, 22일 ‘제2회 늘벗 오케스트라’ 공연 개최
-- 매체 1곳 · 중부매일 - 충청권 대표 뉴스 플랫폼
-  - 중부매일 - 충청권 대표 뉴스 플랫폼: ［중부매일 신서희 기자］ 세종늘벗학교(교장 박옥남)는 22일 오후 6시 30분부터 8시 30분까지 세종문화예술회관(세종시 조치원읍 문예회관길 22)에서 ‘제2회 늘벗 오케스트라’ 공연을 연다.
-    https://www.jbnews.com/news/articleView.html?idxno=1518599
+### [stage] 국립창원대 G-램프사업단, 3차년도 연구성과 전시·학술교류회 개최
+- 매체 1곳 · 문화뉴스
+  - 문화뉴스: 기초과학과 첨단 나노소재 분야 연구자들의 성과를 공유하고 학문후속세대의 연구역량 강화와 공동연구 활성화 방안을 모색하는 자리가 마련됐다. 국립창원대학교 G-램프(LAMP)사업단은 지난 18일 최충경 도서관과 대학본부 인송홀에서 경남생명항노화 핵심연구지원센터와 공동으로 ‘3차년도 연구성과
+    https://www.mhns.co.kr/news/articleView.html?idxno=773237
 
-### [stage] 한 해의 마지막 밤까지 공연장에서…전국 제야 무대 인기
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: (서울=연합뉴스) 권숙희 기자 = 한 해의 마지막 밤을 공연장에서 보내려는 관객들이 몰리면서 주요 공연장의 제야음악회가 잇따라 매진됐다.
-    https://www.yna.co.kr/view/AKR20261220011200005
-
-### [stage] 소천권태호음악관, ‘박정로 피아노 리사이틀’ 개최
-- 매체 1곳 · 안동인터넷신문
-  - 안동인터넷신문: 소천권태호음악관은 오는 12월 22일 오후 7시 30분 음악관 연주홀에서 기획공연 ‘박정로 피아노 리사이틀’을 개최한다. ‘사랑의 변주’를 주제로 열리는 이번 공연의 1부에서는 클라라 슈만의 ‘로베르트 슈만의 주제에 의한 변주곡’과 로베르트 슈만의 ‘다비드 동맹 무곡집’을 연주한다.
-    https://www.andonginews.com/news/articleView.html?idxno=29965
-
-### [stage] 히틀러 생일 때 연주된 ‘합창’ 교향곡…송년 음악회 단골 레퍼토리된 이유
-- 매체 1곳 · 한국일보
-  - 한국일보: ① 정명훈이 이탈리아 라 스칼라 크리스마스 콘서트에서 베토벤 교향곡 9번을 지휘하며 국내 연말 무대에서는 빠졌습니다. ② 한국에서는 여러 교향악단이 송년 음악회에서 합창 교향곡을 잇달아 연주하며 유명 성악가들도 함께 무대에 섰습니다.
-    https://www.hankookilbo.com/news/article/A2026121921180001426
-
-### [stage] 공연장 밖에서 크리스마스 소동?...'스크루지' 뮤지컬도
-- 매체 1곳 · YTN
-  - YTN: 올해도 어김없이 성탄절이 다가오고 있는데요. 평소엔 묵직한 오페라가 열리는 공연장 벽면에 대형 트리가 걸리고 눈사람이 설치돼 관객들에게 예술 공간을 더 친숙하게 만들고 있습니다.
-    https://www.ytn.co.kr/_ln/0106_202612200548412074
+### [stage] 세종늘벗학교, 학생들이 음악으로 소통한 연주 실력 뽐네
+- 매체 1곳 · 충청매일
+  - 충청매일: 
+    https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZNFZXNXd5MWUtUnNDcTl3SFZSTkpWcHQ4eDlfdFJlN1BiczFpUUJ0OU5mNTNFSFNaM1lvZzVtV29pLTFIa0Iyc2RLcTRLOGtsSGdobVRUdlBFdFlEai1UamVzMlVTYnBsYXc?oc=5
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 29개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 31개 확인, 사진 줄 1개)
 
 ### 🔥 화제(매체 25곳) [movie] ‘어벤져스’, 혹평에도 올해 최단 200만 돌파… ‘듄3’도 특별관 불티
 - 매체 1곳 · 이데일리
   - 이데일리: 할리우드 블록버스터 ‘어벤져스: 둠스데이’와 ‘듄: 파트3’가 연말 극장가에 흥행 열기를 지피고 있다. ‘어벤져스: 둠스데이’는 쏟아지는 혹평에도 개봉 나흘 만에 200만 관객을 돌파하며 흥행에 속도를 내고 있고, ‘듄: 파트3’도 40만 관객을 넘어섰다.
     https://www.edaily.co.kr/News/Read?newsId=01193926645680488&mediaCodeNo=257
 
-### 🔥 화제(매체 23곳) [movie] '어벤져스 둠스데이' 오늘 개봉
-- 매체 3곳 · ER 이코노믹리뷰 · SeattleN · 톱스타뉴스  ← 여러 곳이 썼다
+### 🔥 화제(매체 24곳) [movie] '어벤져스 둠스데이' 오늘 개봉
+- 매체 4곳 · ER 이코노믹리뷰 · SeattleN · 뉴스스페이스 · 톱스타뉴스  ← 여러 곳이 썼다
   - 톱스타뉴스: 마블 스튜디오의 신작 '어벤져스: 둠스데이'가 12월 16일 한국에서 개봉하며 예매관객수 169만 명을 기록, 전체 예매율 1위를 차지했다. 러닝타임은 149분 36초로 12세 이상 관람가이며, 로버트 다우니 주니어가 닥터 둠 역으로 출연한다.
     https://www.topstarnews.net/news/articleView.html?idxno=16301901
   - SeattleN: 
     https://www.seattlen.com/hot/72204
   - ER 이코노믹리뷰: ‘어벤져스: 둠스데이’가 개봉 4일 만에 200만 관객을 돌파하며 올해 흥행 12위에 올랐다. ‘듄: 파트 3’는 누적 관객 40만명을 넘어섰다.
     https://www.econovill.com/news/articleView.html?idxno=761565
+  - 뉴스스페이스: 
+    https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JV1FtazFnRVlUal9tMnFfUnlZWDV2R2lrNGVYbVFnRkhvZDlEVXJoa0R4VkZHaVJOWHFBaU8xQVotSGRXRmtQdVFTenh6U0IyS2YteFR6WU1BTkpEZUZBYQ?oc=5
 
 ### 🔥 화제(매체 7곳) [startrip] 방탄소년단 '아리랑', 英 NME '올해 최고의 앨범' 선정 영예
 - 매체 2곳 · KBS 뉴스 · 스타뉴스  ← 여러 곳이 썼다
@@ -529,6 +565,13 @@
     https://www.starnewskorea.com/music/2026/12/19/2026121907314946707
   - KBS 뉴스: 그룹 방탄소년단(BTS)의 정규 5집 '아리랑'(ARIRANG)이 영국 음악 전문지 NME가 선정한 '2026년 최고의 앨. ..
     https://news.kbs.co.kr/news/view.do?ncd=8743249
+
+### 🔥 화제(매체 6곳) [startrip] 티모시 샬라메가 입은 ‘이 옷’에 中 발끈…‘듄3’ 시사회 줄취소 [월드픽]
+- 매체 2곳 · 서울신문 · 한국일보  ← 여러 곳이 썼다
+  - 서울신문: 영화 듄: 파트 3의 주인공 의상이 달라이 라마에서 영감을 받았다는 발언이 나온 뒤 중국이 민감하게 반응했다. 중국 주요 도시에서 예정됐던 시사회가 잇따라 취소됐고, 듄3 측은 중국 공식 시사회와 관련 상영 행사를 모두 취소한다고 밝혔다.
+    https://www.seoul.co.kr/news/international/2026/12/19/20261219500034
+  - 한국일보: ① 듄3 의상 디자이너가 달라이 라마 복장에서 영감을 얻었다고 말한 뒤 중국에서 시사회가 잇따라 취소됐습니다. ② 베이징과 상하이 등 8개 도시 시사회가 갑자기 중단되면서 예매자에게 환불 안내가 발송됐습니다.
+    https://www.hankookilbo.com/news/article/A2026121916480001024
 
 ### 🔥 화제(매체 5곳) [startrip] [OTT리뷰] 시즌2
 - 매체 3곳 · 씨네21 · 쿠팡 뉴스룸 · 톱스타뉴스  ← 여러 곳이 썼다
@@ -548,10 +591,21 @@
   - 뉴스피릿: 할리우드 대작 '듄: 파트 3'가 중국 개봉을 앞두고 예상치 못한 난관에 부딪혔다. 의상 디자이너가 티베트의 정신적 지도자 달라이 라마를 디자인 영감으로 언급한
     https://www.newsspirit.kr/news/articleView.html?idxno=33625
 
+### 🔥 화제(매체 4곳) [startrip] "압도적" 제로베이스원, 美 콤플렉스 선정 '올해 최고의 K팝 앨범' 선정
+- 매체 1곳 · 스타뉴스
+  - 스타뉴스: 그룹 제로베이스원(ZEROBASEONE, 성한빈, 김지웅, 석매튜, 김태래, 박건욱)이 올해 최고의 K팝 앨범에 등극했다.
+    https://www.starnewskorea.com/music/2026/12/19/2026121908121470176
+
 ### 🔥 화제(매체 4곳) [movie] 신작 틈새 파고드는 옛 영화들…재개봉·거장 특별전 잇따라
 - 매체 1곳 · 연합뉴스
   - 연합뉴스: (서울=연합뉴스) 정래원 기자 = 할리우드 블록버스터 '어벤져스: 둠스데이'와 '듄: 파트 3'가 나란히 개봉한 지난 16일 미국 독립영화 감독. ..
     https://www.yna.co.kr/view/AKR20261218128700005
+
+### 🔥 화제(매체 3곳) [startrip] 놀면 뭐하니 95 서울가요제, 로이킴 대상
+- 매체 1곳 · bnt뉴스
+- 사진(자유 이용, 로이킴): `![로이킴 · 사진 dispatchsns · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/1/13/180531_%EB%A1%9C%EC%9D%B4%ED%82%B4.jpg)`
+  - bnt뉴스: 
+    https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Wjg0MXl0aWU3TEhXMnM1RHV3d2NyS2VtcC02Q3lWUl9obEpsRnlDYk9HRmpWLTJzeVY4MnlXRGJFVXRKVDVCNlc4X2daVE5OUGtPbTNNbzNYczV1eHlmVWtkblQ?oc=5
 
 ### 🔥 화제(매체 3곳) [drama] 웨이브, 2026년 장르별 인기 콘텐츠 공개…‘나 혼자 산다’ 시청 1위
 - 매체 2곳 · 로이슈 · 지피코리아  ← 여러 곳이 썼다
@@ -560,24 +614,8 @@
   - 지피코리아: 웨이브 이용자들이 올해 가장 많이 본 콘텐츠는 MBC 예능 '나 혼자 산다'로 나타났다. 드라마 부문에서는 '21세기 대군부인', 영화플러스(개별구매)에서는 '왕과 사는 남자'가 각각 1위를 차지했다.
     https://www.gpkorea.com/news/articleView.html?idxno=149770
 
-### 🔥 화제(매체 3곳) [drama] 오윤아 주연 ‘금지된 여자’…재벌가 인물 공개
-- 매체 1곳 · 재경일보
-- 사진(자유 이용, 오윤아): `![오윤아 · 사진 TV10 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/2/25/Oh_Yoon-ah_in_April_2026.png)`
-  - 재경일보: 
-    https://news.jkn.co.kr/post/1176987
-
-### [movie] '지우러 가는 길' 유재인 감독 "어른과 아이의 사랑은 달라야죠"
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: (서울=연합뉴스) 박원희 기자 = 영화 '지우러 가는 길'의 고등학생 윤지(심수빈 분)는 사랑에 충실하다. 그는 귀여운 동생에게 애정을 쏟고, ...
-    https://www.yna.co.kr/view/AKR20261219060900005
-
-### [movie] '범죄도시5', 2027년 개봉 확정... 한국 영화 최초 시리즈 4연속 천만 돌파할까
-- 매체 1곳 · 금강일보
-  - 금강일보: 배우 마동석과 김재영이 주연을 맡은 영화 ‘범죄도시5’가 2027년 개봉을 확정했다. ‘범죄도시5’는 광역수사대 팀장으로 승진한 마석도(마동석)가 8년 만에 모습을 드러낸 최악의 범죄자 이강태(김재영)와 맞서 싸우는 이야기를 그린다.
-    http://www.ggilbo.com/news/articleView.html?idxno=1199599
-
 ---
-거리 114건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 116건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -587,64 +625,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 803,749회 · 4일 전
+- 채널 JYP Entertainment · 조회수 810,127회 · 5일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
 
 ## ［40회 예고］강성욱이 왜 풀려나?! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 427,324회 · 6일 전
+- 채널 KBS Drama · 조회수 430,063회 · 6일 전
 - `@youtube XBkzQ7LI7VQ` · https://www.youtube.com/watch?v=XBkzQ7LI7VQ
 
-## ［39회 예고］집에 가자 결아 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 283,116회 · 7일 전
-- `@youtube jPtevTS56Eo` · https://www.youtube.com/watch?v=jPtevTS56Eo
+## [41화 선공개] 네가 왜 거기서 나와 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 302,859회 · 0일 전
+- `@youtube pdBLecBOyPE` · https://www.youtube.com/watch?v=pdBLecBOyPE
 
 ## [12월 22일 예고] ‘GOOD 파트너’ 장나라×김혜윤, 크리스마스 앞두고 틈 친구들에게 닥친 위기🔥
-- 채널 SBS Entertainment · 조회수 282,687회 · 4일 전
+- 채널 SBS Entertainment · 조회수 285,787회 · 4일 전
 - `@youtube bRUKWJVzlUs` · https://www.youtube.com/watch?v=bRUKWJVzlUs
 
 ## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 247,829회 · 2일 전
+- 채널 KBS Drama · 조회수 253,386회 · 2일 전
 - `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
 
+## “ 무엄한 것이 죽으려고 ” 만류에도 단약에 의존하는 양현민 [문무] | KBS 261219 방송
+- 채널 KBS Drama · 조회수 224,683회 · 1일 전
+- `@youtube RXadxRCg7yU` · https://www.youtube.com/watch?v=RXadxRCg7yU
+
 ## [1차 티저] ‘구마사제’ 이준혁, 입시 지옥 파고든 악령에게서 아이들 구하기 위한 영혼 건 사투💥ㅣ‘각성’ 1/15[금] 오후 9시 50분 SBS 첫 방송
-- 채널 SBS 스브스 Drama · 조회수 215,331회 · 2일 전
+- 채널 SBS 스브스 Drama · 조회수 222,969회 · 2일 전
 - `@youtube tfzCibhB5Zo` · https://www.youtube.com/watch?v=tfzCibhB5Zo
 
+## ＂조흥식이 어때서!＂박유나의 진심을 묻는 배정남 [사랑이 온다] | KBS 261219 방송
+- 채널 KBS Drama · 조회수 176,337회 · 1일 전
+- `@youtube OYR6rv59KS4` · https://www.youtube.com/watch?v=OYR6rv59KS4
+
+## [나 혼자 산다 679회 예고] 특별한 연말을 준비하는 던🎄 & 사랑 가득한 덩어리즈 구성환X김신영X이선민✨, MBC 261225 방송
+- 채널 MBCentertainment · 조회수 175,647회 · 1일 전
+- `@youtube IMOxSO-vHGs` · https://www.youtube.com/watch?v=IMOxSO-vHGs
+
 ## 신의 구슬 5회 예고편 - 나도 오늘만은 야별초가 되고자 한다
-- 채널 JTBC Drama · 조회수 147,904회 · 6일 전
+- 채널 JTBC Drama · 조회수 149,318회 · 6일 전
 - `@youtube b-6xpbIT3Xs` · https://www.youtube.com/watch?v=b-6xpbIT3Xs
 
 ## [11화 예고] 당의 창과 신라의 방패가 만난다면... [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 141,016회 · 6일 전
+- 채널 KBS Drama · 조회수 142,679회 · 6일 전
 - `@youtube bKR2ApI4GnU` · https://www.youtube.com/watch?v=bKR2ApI4GnU
 
-## 광인시에 영수네가 떴다 [가족계획 시즌2] 1, 2화 하이라이트
-- 채널 쿠팡플레이 Coupang Play · 조회수 136,963회 · 1일 전
-- `@youtube h3-RHTR-CEQ` · https://www.youtube.com/watch?v=h3-RHTR-CEQ
+## ［41회 예고］나만 빠져주면 되는 건가 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 142,487회 · 1일 전
+- `@youtube z5Vzr6ECwsA` · https://www.youtube.com/watch?v=z5Vzr6ECwsA
 
 ## [79화 예고] 내 인생에 진짜는 아무것도 없어  [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 131,925회 · 5일 전
+- 채널 KBS Drama · 조회수 132,564회 · 5일 전
 - `@youtube 1RyUX46D1r4` · https://www.youtube.com/watch?v=1RyUX46D1r4
 
 ## [80화 예고] 사람 정리는 이렇게 하는 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 123,598회 · 4일 전
+- 채널 KBS Drama · 조회수 124,321회 · 4일 전
 - `@youtube kzitzS161hM` · https://www.youtube.com/watch?v=kzitzS161hM
 
-## ＂조흥식이 어때서!＂박유나의 진심을 묻는 배정남 [사랑이 온다] | KBS 261219 방송
-- 채널 KBS Drama · 조회수 120,856회 · 1일 전
-- `@youtube OYR6rv59KS4` · https://www.youtube.com/watch?v=OYR6rv59KS4
-
 ## [81화 예고] 내가 고작 할 수 있는 게 이런 거 밖에는 없어 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 114,444회 · 3일 전
+- 채널 KBS Drama · 조회수 114,775회 · 3일 전
 - `@youtube 48DPfVUOpJE` · https://www.youtube.com/watch?v=48DPfVUOpJE
-
-## ［41회 예고］나만 빠져주면 되는 건가 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 98,595회 · 0일 전
-- `@youtube z5Vzr6ECwsA` · https://www.youtube.com/watch?v=z5Vzr6ECwsA
-
-## [가족관계증명서 105회 예고] ＂엄청난 선물을 들고 올 거니까＂, MBC 261221 방송
-- 채널 MBCdrama · 조회수 95,405회 · 1일 전
-- `@youtube 4bBAVr7zIXc` · https://www.youtube.com/watch?v=4bBAVr7zIXc
 
 
 
@@ -759,22 +797,6 @@ EBS <AI 드라마 - 부활수업> '이상‘ 편,
 이상 편의 대사와 사유는 「오감도」·「거울」·「날개」를 비롯한 그의 작품과 생애 기록을 토대로 재구성됐다. 신범순 교수의 학술 자문을 거쳐, 도면과 숫자, 거울 같은 소재가 '분열된 자아'가 아니라 사람을 재고 나누는 근대 세계의 표상이며 이상은 그 세계를 비판적으로 바라보았다는 해석을 반영했다. AI가 대사를 자유롭게 생성하는 것이 아니라, 작품과 전문가 자문, 인간 작가의 집필을 거친 내용을 AI 기술로 시청각화하는 <AI 드라마 - 부활수업>의 제작 원칙은 이상 편에서도 그대로 적용됐다.
 역사 속 인물이 건네는 '부활수업'
 <AI 드라마 - 부활수업>은 차세대 제작 프로
-
-## MBC ? — 12/20 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37057
-- 보도자료 제목: 탐사기획 [스트레이트] ‘기흥 3라인’의 아픈 아이들…반도체 호황의 이면
-
-* 방송 : 12월 20일(일) 저녁 8시 30분
-[스트레이트] ‘기흥 3라인’의 아픈 아이들…반도체 호황의 이면
-국내 반도체 기업들의 기록적인 호황. 삼성전자의 3분기 영업이익이 100조 원을 돌파하는 등 역대급 성과를 올리면서, 올해에 이어 내년에도 반도체 부문 직원들이 받을 성과급은 수억 원에 이를 전망이 나온다.
-하지만 이런 화려한 결실에서 철저히 소외된 이들이 있다. 청춘을 모두 이곳에 바쳤던 생산직 노동자들. 지난 2007년 급성골수성백혈병으로 황유미 씨가 숨진 뒤 하나둘 반도체 공장 직업병 피해자들이 드러났고, 유족들의 힘겨운 싸움을 벌인 끝에, 삼성은 2018년 공식 사과와 함께 보상을 약속했다. 하지만 지금도 중병에 걸리거나 목숨을 잃고도 제대로 보상받지 못한 피해자들이 적지 않다. 특히 노동자 본인뿐만 아니라 자녀들에게까지 심각한 장애와 질병이 대물림되고 있지만, 산업재해로 인정받는 길은 요원하기만 하다.
-과거 노동자들이 직접 유해 화학 물질을 다뤘던 공정은 상당 부분 개선됐다. 하지만 화학 물질로 설비를 정비하고, 폐기물을 처리하는 등의 위험한 공정은 여전히 사람의 손을 거쳐야 한다. 이 위험한 공정은 다른 색깔의 옷을 입고 최저임금 수준의 처우를 받는 하청업체 노동자들의 몫이다.
-<스트레이트>는 본인은 물론 자녀까지 심각한 질병으로 고통받고 있는 반도체 직업병 피해자들의 목소리를 직접 들어봤다. 또 반도체 공장에서 하청업체 노동자들이 겪고 있는 위험천만하고 불합리한 현실을 심층 보도한다.
-[스트레이트] 990원 남는 사장님의 호소…“민생은 몇 번째입니까?”
-지난 8일, 국회를 찾은 한 무리의 사람들. 거대 플랫폼들이 부과하는 막대한 수수료에 생존마저 위협받고 있는 자영업자들이었다. 이들은 의원회관 곳곳을 돌며, 제발 상임위 법안소위에서 온라인플랫폼법을 논의라도 해달라고 호소했다. 하지만 이들의 간절한 바람과는 달리, 이번에도 소위 안건에 올라가지 못했다. 22대 국회 시작과 함께 여야를 막론하고 비슷한 취지의 법안들이 발의됐지만, 올 한 해 이 법안이 소위에서 논의된 적은 단 한 번도 없다.
-다른 민생법안의 상황도 다르지 않다. 역대급 전월세난으로 고통받고 있는 서민들이 많지만, 주택공급 관련 법안들은 국회에 발목 잡혀 있고, 전세사기 피해자들을 구제하는 특별법 기한을 연장할 법안 등도 진전이 없다.
-조작기소특별법, 조희대 대법원장 탄핵 등 민감한 정치 현안에 여야 갈등이 극대화되면서 완전히 멈춰 선 국회. 올해 마지막인 임시국회 역시 사실상 휴업 상태다. 입법이 시급한 민생 법안은 뒷전으로 밀려 버린 상황. 정치권을 바라보는 시민들의 시선은 차갑기만 하다.
-<스트레이트>는 22대 국회에서 민생 법안들의 진행 상황을 심층 분석했다. 그리고 제 할 일을 제대로 하지 않고 있는 파행의 원인과 책임은 어디에 있는지 짚어본다.
 
 ## EBS 한국기행 — 12/21 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005738136
@@ -938,3 +960,5 @@ EBS <AI 드라마 - 부활수업> '이상‘ 편,
 [261219] 지식채널e 12월 21일~12월 23일 주요 방송 (월~수 밤 12시 40분, EBS1).hwp
 [261
 
+---
+수집 실패: MBC 목록: timed out

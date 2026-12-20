@@ -5,15 +5,17 @@ category: movie
 region: ''
 section: news
 kind: 해설
-title: "'어벤져스: 둠스데이' 개봉 나흘 만에 200만 돌파…'듄: 파트 3' 40만"
+title: '''어벤져스: 둠스데이'' 개봉 나흘 만에 200만 돌파…''듄: 파트 3'' 40만'
 source_name: ''
 source_url: ''
-summary: "'어벤져스: 둠스데이'가 개봉 나흘 만에 누적 관객 200만 명을 넘었다. 올해 개봉작 가운데 흥행 12위에 올랐다. 같은 날 개봉한 '듄: 파트 3'은 40만 명을 넘어섰다."
+summary: '''어벤져스: 둠스데이''가 개봉 나흘 만에 누적 관객 200만 명을 넘었다. 올해 개봉작 가운데 흥행 12위에 올랐다. 같은 날
+  개봉한 ''듄: 파트 3''은 40만 명을 넘어섰다.'
 sources:
 - https://www.econovill.com/news/articleView.html?idxno=761565
 - https://www.edaily.co.kr/News/Read?newsId=01193926645680488&mediaCodeNo=257
 - https://www.topstarnews.net/news/articleView.html?idxno=16301901
-status: approved
+status: duplicate
+duplicate_of: 20261219_movie_avengers-doomsday-1m-snow-30days.md
 ---
 '어벤져스: 둠스데이'가 개봉 나흘 만에 누적 관객 200만 명을 넘어섰다. 올해 개봉한 영화 가운데 흥행 순위 12위에 올랐다.
 

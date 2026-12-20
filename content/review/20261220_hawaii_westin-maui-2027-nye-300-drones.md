@@ -4,14 +4,17 @@ channel: travel
 region: hawaii
 section: news
 kind: 해설
-title: "웨스틴 마우이, 2027 새해맞이 드론 300대 쇼…투숙객 아니어도 관람"
+title: 웨스틴 마우이, 2027 새해맞이 드론 300대 쇼…투숙객 아니어도 관람
 source_name: ''
 source_url: ''
-summary: "웨스틴 마우이 리조트가 2027년 새해맞이로 드론 300대 쇼를 연다. 규모는 지난해의 두 배다. 카아나팔리 해변에서 열려 투숙객이 아니어도 볼 수 있다."
+summary: 웨스틴 마우이 리조트가 2027년 새해맞이로 드론 300대 쇼를 연다. 규모는 지난해의 두 배다. 카아나팔리 해변에서 열려 투숙객이
+  아니어도 볼 수 있다.
 sources:
 - https://mauinow.com/2026/12/18/the-westin-maui-to-ring-in-2027-with-300-drone-show-and-oceanfront-new-years-eve-celebration/
 - https://hoodline.com/2026/12/ka-anapali-resort-doubles-up-with-300-drones-to-ring-in-2027/
-status: approved
+status: published
+published_id: c-e79abd33664135525256a8b4519ab9f480d01c93
+published_on: '2026-12-20'
 ---
 마우이 카아나팔리의 웨스틴 마우이 리조트 앤 스파가 2027년 새해맞이 행사로 드론 300대 쇼를 준비했다. 지난해보다 규모를 두 배로 키웠다.
 
