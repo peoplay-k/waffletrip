@@ -5,13 +5,16 @@ category: movie
 region: ''
 section: news
 kind: 보도자료
-title: "박지현 첫 공연 실황 영화, 내년 1월 CGV 단독 개봉"
+title: 박지현 첫 공연 실황 영화, 내년 1월 CGV 단독 개봉
 source_name: ''
 source_url: ''
-summary: 가수 박지현의 첫 공연 실황 영화가 내년 1월 CGV에서 단독 개봉한다. 제목은 '박지현 콘서트 쇼맨쉽 시즌2 더 무비'다. 21일 개봉 소식과 함께 티저 포스터가 공개됐다.
+summary: 가수 박지현의 첫 공연 실황 영화가 내년 1월 CGV에서 단독 개봉한다. 제목은 '박지현 콘서트 쇼맨쉽 시즌2 더 무비'다. 21일
+  개봉 소식과 함께 티저 포스터가 공개됐다.
 sources:
 - https://www.newspim.com/news/view/20261221000244
-status: approved
+status: published
+published_id: c-b366a39a989a9200439274dd3a6b7a623b494628
+published_on: '2026-12-21'
 ---
 가수 박지현의 첫 공연 실황 영화 '박지현 콘서트 쇼맨쉽 시즌2 더 무비'가 내년 1월 CGV에서 단독 개봉한다.
 

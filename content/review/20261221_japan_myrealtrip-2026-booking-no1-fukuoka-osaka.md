@@ -4,14 +4,17 @@ channel: travel
 region: japan
 section: data
 kind: 해설
-title: "마이리얼트립 올해 예약 집계, 항공 1위 후쿠오카·숙박과 투어 1위 오사카"
+title: 마이리얼트립 올해 예약 집계, 항공 1위 후쿠오카·숙박과 투어 1위 오사카
 source_name: ''
 source_url: ''
-summary: 마이리얼트립이 올해 1~11월 해외여행 예약을 집계했다. 항공권 1위는 후쿠오카, 숙박과 투어·액티비티 1위는 오사카였다. 세 부문 모두 일본 도시가 1위를 차지했다.
+summary: 마이리얼트립이 올해 1~11월 해외여행 예약을 집계했다. 항공권 1위는 후쿠오카, 숙박과 투어·액티비티 1위는 오사카였다. 세 부문
+  모두 일본 도시가 1위를 차지했다.
 sources:
 - https://www.asiae.co.kr/article/2026122109523128282
 - https://www.newstap.co.kr/news/articleView.html?idxno=340709
-status: approved
+status: published
+published_id: c-9e5359ae4a4a7c1aa1c77a11caf91b7019613cd8
+published_on: '2026-12-21'
 ---
 올해 해외여행 예약에서 항공권과 숙박, 투어·액티비티 1위를 모두 일본 도시가 차지했다. 항공권은 후쿠오카, 나머지 두 부문은 오사카가 앞섰다.
 

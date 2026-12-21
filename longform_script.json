@@ -15,7 +15,7 @@
       ],
       "count": 16,
       "photos": [
-        "assets/photos/vietnam/n_PEO_2833_171db2.webp",
+        "assets/photos/vietnam/PEO_3318.webp",
         "assets/photos/jeju/DSC01484.webp"
       ]
     }
@@ -73,6 +73,15 @@
     "kind": "story",
     "n": 1,
     "total": 3,
+    "headline": "트리니티항공, 인천발 나고야·고베 취항…첫 편 탑승률 98%·100%",
+    "summary": "트리니티항공이 18일 인천~나고야, 인천~고베 노선에 취항했다. 두 노선 모두 매일 1회 운항한다. 첫 운항편 탑승률은 나고야 98%, 고베 100%였다",
+    "outlet": "",
+    "narration": "트리니티항공이 18일 인천~나고야, 인천~고베 노선에 취항했다. 두 노선 모두 매일 1회 운항한다."
+  },
+  {
+    "kind": "story",
+    "n": 2,
+    "total": 3,
     "headline": "홋카이도 동쪽 해상 강진에 '후발 지진 주의' 발표…간토엔 폭설 예보",
     "summary": "홋카이도 동쪽 해상에서 18일 밤 강진이 났다. 일본 기상청은 쓰나미 위험은 없다고 밝혔다. 다만 후발 대형 지진 주의와 간토 폭설 예보가 함께 나왔다",
     "outlet": "",
@@ -80,7 +89,7 @@
   },
   {
     "kind": "story",
-    "n": 2,
+    "n": 3,
     "total": 3,
     "headline": "아고다 2026년 결산…한국인 해외여행 최다 예약지는 '일본'",
     "summary": "아고다가 발표한 2026년 결산에서 한국인 여행객의 해외여행 최다 예약지는 일본으로 나타났다. 인천국제공항공사에 따르면 올해 1~11월 해외로 나간 한국인은 3500만 명을 넘어 지난해보다 약 7% 늘었다. 해외여행 수요 증가세가 일본 쏠림과 함께 이어진 셈이다",
@@ -88,21 +97,12 @@
     "narration": "아고다가 발표한 2026년 결산에서 한국인 여행객의 해외여행 최다 예약지는 일본으로 나타났다. 인천국제공항공사에 따르면 올해 1~11월 해외로 나간 한국인은 3500만 명을 넘어 지난해보다 약 7% 늘었다."
   },
   {
-    "kind": "story",
-    "n": 3,
-    "total": 3,
-    "headline": "진에어 인천~기타큐슈 취항 10주년…5625편 운항, 누적 탑승객 82만 명",
-    "summary": "진에어 인천~기타큐슈 노선이 취항 10주년을 맞았다. 11월 말까지 편도 5625편에 약 82만 명이 탔다. 2023년 운항 재개 뒤 평균 탑승률은 90% 초반이다",
-    "outlet": "",
-    "narration": "진에어 인천~기타큐슈 노선이 취항 10주년을 맞았다. 11월 말까지 편도 5625편에 약 82만 명이 탔다."
-  },
-  {
     "kind": "section",
     "name": "베트남",
     "region": "vietnam",
     "count": 3,
     "narration": "베트남 소식입니다.",
-    "photo": "assets/photos/vietnam/n_PEO_1949_b28eee.webp"
+    "photo": "assets/photos/vietnam/n_PEO_6570_3563b8.webp"
   },
   {
     "kind": "story",
@@ -112,7 +112,7 @@
     "summary": "미슐랭 가이드가 푸꾸옥 방문 때 꼭 먹을 음식으로 '청어 샐러드'를 꼽았다. 푸꾸옥은 2027년 최고의 미식 여행지 14곳에도 올랐다. 동남아시아에서는 푸꾸옥이 유일하다",
     "outlet": "",
     "narration": "미슐랭 가이드가 푸꾸옥 방문 때 꼭 먹을 음식으로 '청어 샐러드'를 꼽았다. 푸꾸옥은 2027년 최고의 미식 여행지 14곳에도 올랐다.",
-    "photo": "assets/photos/vietnam/PEO_3317.webp"
+    "photo": "assets/photos/vietnam/PEO_3319.webp"
   },
   {
     "kind": "story",
@@ -122,7 +122,7 @@
     "summary": "제11회 '달랏 꽃 축제'가 20일 람비엔 광장에서 막을 올린다. 개막일 오후부터 광장 주변은 차량 통행이 막힌다. 람동성은 '디지털 관광 지도'를 시범 운영한다",
     "outlet": "",
     "narration": "제11회 '달랏 꽃 축제'가 20일 람비엔 광장에서 막을 올린다. 개막일 오후부터 광장 주변은 차량 통행이 막힌다.",
-    "photo": "assets/photos/vietnam/PEO_3327.webp"
+    "photo": "assets/photos/vietnam/PEO_3330.webp"
   },
   {
     "kind": "story",
@@ -132,7 +132,7 @@
     "summary": "다낭시가 2027년 관광객 '2,150만 명' 유치를 목표로 내걸었다. 내년엔 동네 단위 관리 책임을 키우고 관광객 권리 보호에 힘쓴다. 다낭의 최대 국제 시장은 한국이고, 중국이 그 뒤를 잇는다",
     "outlet": "",
     "narration": "다낭시가 2027년 관광객 '2,150만 명' 유치를 목표로 내걸었다. 내년엔 동네 단위 관리 책임을 키우고 관광객 권리 보호에 힘쓴다.",
-    "photo": "assets/photos/vietnam/n_PEO_7109_f136ec.webp"
+    "photo": "assets/photos/vietnam/n_PEO_2572_76cbff.webp"
   },
   {
     "kind": "section",
@@ -224,7 +224,7 @@
     "region": "guam",
     "count": 3,
     "narration": "괌 소식입니다.",
-    "photo": "assets/photos/guam/n_IMG_2930_d81d2f.webp"
+    "photo": "assets/photos/guam/n_PEO_8940_f645d0.webp"
   },
   {
     "kind": "story",
@@ -244,7 +244,7 @@
     "summary": "노랑풍선이 괌정부관광청과 동계 '괌 골프 패키지'를 내놓았다. PIC 괌은 부력보조복 브랜드 썸쓰와 공동 마케팅에 들어갔다. 일부 리조트는 20대 손님이 늘며 객실과 시설을 바꿨다",
     "outlet": "",
     "narration": "노랑풍선이 괌정부관광청과 동계 '괌 골프 패키지'를 내놓았다. PIC 괌은 부력보조복 브랜드 썸쓰와 공동 마케팅에 들어갔다.",
-    "photo": "assets/photos/guam/n_IMG_3022_2ff937.webp"
+    "photo": "assets/photos/guam/n_IMG_3041_6e3594.webp"
   },
   {
     "kind": "story",
@@ -254,7 +254,7 @@
     "summary": "노랑풍선이 괌정부관광청과 함께 골프·휴양 결합 상품 '괌 골프 패키지'를 16일 선보였다. 소노펠리체 CC 괌 망길라오와 괌 컨트리클럽 오브 더 퍼시픽 골프장을 이용한다. 동계시즌 골프 여행 수요를 겨냥했다",
     "outlet": "",
     "narration": "노랑풍선이 괌정부관광청과 함께 골프·휴양 결합 상품 '괌 골프 패키지'를 16일 선보였다. 소노펠리체 CC 괌 망길라오와 괌 컨트리클럽 오브 더 퍼시픽 골프장을 이용한다.",
-    "photo": "assets/photos/guam/n_PEO_7286_80f381.webp"
+    "photo": "assets/photos/guam/n_PEO_7257_5c9f34.webp"
   },
   {
     "kind": "title",

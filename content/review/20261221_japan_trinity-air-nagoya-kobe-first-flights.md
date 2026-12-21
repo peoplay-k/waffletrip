@@ -4,13 +4,16 @@ channel: travel
 region: japan
 section: flight
 kind: 해설
-title: "트리니티항공, 인천발 나고야·고베 취항…첫 편 탑승률 98%·100%"
+title: 트리니티항공, 인천발 나고야·고베 취항…첫 편 탑승률 98%·100%
 source_name: ''
 source_url: ''
-summary: 트리니티항공이 18일 인천~나고야, 인천~고베 노선에 취항했다. 두 노선 모두 매일 1회 운항한다. 첫 운항편 탑승률은 나고야 98%, 고베 100%였다.
+summary: 트리니티항공이 18일 인천~나고야, 인천~고베 노선에 취항했다. 두 노선 모두 매일 1회 운항한다. 첫 운항편 탑승률은 나고야 98%,
+  고베 100%였다.
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73088
-status: approved
+status: published
+published_id: c-d0f76803f91fe4de74ea31bbe850442c17b4bc96
+published_on: '2026-12-21'
 ---
 트리니티항공이 18일 인천~나고야, 인천~고베 노선에 취항하며 일본 노선망을 넓혔다. 두 노선은 매일 한 차례씩 오간다.
 
