@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e735603c01042798bcc696b5a77ebc8de0c591a7
 published_on: '2026-12-22'
+photo: /img/ai/20261222_korea_buan-julpo-bay-national-eco-tourism-area.webp
 ---
 전북 부안군 줄포만 람사르습지와 노을빛 정원 일원이 '국가생태관광지역'으로 지정됐다. 서해의 붉은 노을과 갯벌, 갈대숲이 어우러진 곳이다.
 

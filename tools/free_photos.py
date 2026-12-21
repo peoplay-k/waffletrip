@@ -81,7 +81,11 @@ def _claim_value(claims: dict, prop: str) -> str | None:
 
 
 CATEGORY_TRIES = 8
-_IMAGE_FILE = re.compile(r"\.(jpe?g|png|webp)$", re.I)
+# 분류에서는 사진(jpg)만 받는다. png·svg 는 대개 로고·앨범 표지·서명이다 — 2026-12-22 아이유 분류에서
+# 'Lilac_logo.png'(앨범 로고)가 사진으로 잡혔다. 파일 이름에 로고·표지 같은 말이 있어도 버린다.
+_IMAGE_FILE = re.compile(r"\.jpe?g$", re.I)
+_NOT_PORTRAIT = re.compile(r"logo|cover|album|poster|signature|autograph|sign\b|wordmark|emblem|"
+                           r"표지|로고|서명|포스터", re.I)
 
 
 def category_files(c: httpx.Client, category: str, limit: int = 30) -> list[str]:
@@ -93,7 +97,7 @@ def category_files(c: httpx.Client, category: str, limit: int = 30) -> list[str]
                                "format": "json"}).json()
     names = [m.get("title", "").removeprefix("File:")
              for m in (r.get("query") or {}).get("categorymembers") or []]
-    return [n for n in names if _IMAGE_FILE.search(n)]
+    return [n for n in names if _IMAGE_FILE.search(n) and not _NOT_PORTRAIT.search(n)]
 
 
 def file_credit(c: httpx.Client, filename: str) -> dict | None:
@@ -119,7 +123,7 @@ def photo_for(c: httpx.Client, name: str) -> dict | None:
     person = person_image(c, name)
     if not person:
         return None
-    candidates = [person["file"]] if person.get("file") else []
+    candidates = [person["file"]] if person.get("file") and not _NOT_PORTRAIT.search(person["file"]) else []
     if person.get("category"):
         try:
             candidates += [f for f in category_files(c, person["category"]) if f not in candidates]

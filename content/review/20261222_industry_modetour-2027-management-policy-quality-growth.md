@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-91bddf9f7d61a5f776d28700d85c2c539f4b83a8
 published_on: '2026-12-22'
+photo: /img/ai/20261222_industry_modetour-2027-management-policy-quality-growth.webp
 ---
 모두투어가 내년 경영방침을 '사업 체질 개선을 통한 질적·양적 동반 성장'으로 정하고 프리미엄·크루즈·테마여행을 전면에 세운다. AI와 데이터를 활용한 운영도 넓혀 외형과 수익성을 함께 끌어올린다는 구상이다.
 

@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-d0f76803f91fe4de74ea31bbe850442c17b4bc96
 published_on: '2026-12-21'
+photo: /img/ai/20261221_japan_trinity-air-nagoya-kobe-first-flights.webp
 ---
 트리니티항공이 18일 인천~나고야, 인천~고베 노선에 취항하며 일본 노선망을 넓혔다. 두 노선은 매일 한 차례씩 오간다.
 

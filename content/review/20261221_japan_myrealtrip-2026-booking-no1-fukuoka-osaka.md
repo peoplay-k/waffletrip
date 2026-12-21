@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-9e5359ae4a4a7c1aa1c77a11caf91b7019613cd8
 published_on: '2026-12-21'
+photo: /img/ai/20261221_japan_myrealtrip-2026-booking-no1-fukuoka-osaka.webp
 ---
 올해 해외여행 예약에서 항공권과 숙박, 투어·액티비티 1위를 모두 일본 도시가 차지했다. 항공권은 후쿠오카, 나머지 두 부문은 오사카가 앞섰다.
 

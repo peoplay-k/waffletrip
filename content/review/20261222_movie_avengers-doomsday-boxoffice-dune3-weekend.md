@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-a334a6aeaf0fa7cb2250ce8bc68b7061d5dbac04
 published_on: '2026-12-22'
+photo: /img/ai/20261222_movie_avengers-doomsday-boxoffice-dune3-weekend.webp
 ---
 영화 '어벤져스: 둠스데이'가 개봉 5일 만에 누적 관객 277만 명을 넘어서며 박스오피스 1위를 지켰다. 올해 개봉작 가운데 흥행 순위는 11위로 올라섰다.
 

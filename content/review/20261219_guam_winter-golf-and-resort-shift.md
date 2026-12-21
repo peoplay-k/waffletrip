@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-094d47796c1d53ebd6f135fa7bac08f676a2c1b1
 published_on: '2026-12-19'
+photo: /img/ai/20261219_guam_winter-golf-and-resort-shift.webp
 ---
 겨울 성수기를 앞두고 괌 여행 상품이 골프와 물놀이, 성인 취향 리조트로 갈래를 넓히고 있다.
 

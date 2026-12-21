@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-6d47d461172463843979e36a415807724eb5a01e
 published_on: '2026-12-22'
+photo: /img/ai/20261222_tv_ebs-docuprime-hanji-part3-gil.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 다큐프라임 한지 | 회차 · 3부 '길'

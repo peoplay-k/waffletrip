@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d0af244e941ddf74489499e27556071273186bd2
 published_on: '2026-12-21'
+photo: /img/ai/20261221_industry_tripcom-korea-campaign-1190k-bookings.webp
 ---
 트립닷컴이 올해 진행한 글로벌 메가세일과 한국 단독 캠페인의 성과를 공개했다. 해외 예약 119만 건을 기록했다고 밝혔다.
 

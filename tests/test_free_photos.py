@@ -55,7 +55,7 @@ def test_p18_still_first():
 
 def test_category_used_when_no_p18():
     c = FakeClient([{"id": "Q2", "label": "송혜교"}], {"Q2": _entity("Q2", "배우", p373="Song Hye-kyo")},
-                   members=["Cover.svg", "Song 2024.jpg"])
+                   members=["Cover.svg", "Lilac_logo.png", "Album cover.jpg", "Song 2024.jpg"])
     p = fp.photo_for(c, "송혜교")
     assert p["file"] == "Song 2024.jpg"          # 사진 파일만 — svg 는 건너뛴다
     assert "위키미디어 공용" in fp.markdown_line(p) and "CC BY-SA 4.0" in fp.markdown_line(p)
@@ -65,6 +65,12 @@ def test_non_free_category_files_skipped():
     c = FakeClient([{"id": "Q2", "label": "송혜교"}], {"Q2": _entity("Q2", "배우", p373="Song")},
                    members=["A.jpg", "B.jpg"], licenses={"A.jpg": "Fair use"})
     assert fp.photo_for(c, "송혜교")["file"] == "B.jpg"
+
+
+def test_logo_p18_skipped_for_category_photo():
+    c = FakeClient([{"id": "Q5", "label": "아이유"}], {"Q5": _entity("Q5", "가수", p18="Lilac_logo.png", p373="IU")},
+                   members=["IU 2025.jpg"])
+    assert fp.photo_for(c, "아이유")["file"] == "IU 2025.jpg"
 
 
 def test_alias_match_accepted_partial_rejected():

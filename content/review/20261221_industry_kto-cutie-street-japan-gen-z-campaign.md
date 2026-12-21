@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a94f1f989f1d8eed243490eec991d12e82abfcb4
 published_on: '2026-12-21'
+photo: /img/ai/20261221_industry_kto-cutie-street-japan-gen-z-campaign.webp
 ---
 문화체육관광부와 한국관광공사가 일본 8인조 여성 아이돌 그룹 '큐티스트리트'(CUTIE STREET)를 홍보대사로 내세워 일본 젊은 층 공략에 나선다.
 

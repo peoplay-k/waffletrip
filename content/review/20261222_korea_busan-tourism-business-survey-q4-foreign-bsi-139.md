@@ -18,6 +18,7 @@ sources:
 status: published
 published_id: c-36de5da183a69bfdf011a8555ebec78342ec7780
 published_on: '2026-12-22'
+photo: /img/ai/20261222_korea_busan-tourism-business-survey-q4-foreign-bsi-139.webp
 ---
 부산 관광업계가 내년 1분기 외국인 관광객 수요는 탄탄할 것으로 내다봤다. 반면 수익성과 내국인 수요는 기준치를 밑돌 것으로 전망했다.
 
