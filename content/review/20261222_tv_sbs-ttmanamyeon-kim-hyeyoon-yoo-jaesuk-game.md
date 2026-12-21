@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'틈만나면,' 김혜윤 두 번째 출연, 유재석 달라진 게임 실력에 감탄"
+title: '''틈만나면,'' 김혜윤 두 번째 출연, 유재석 달라진 게임 실력에 감탄'
 source_name: ''
 source_url: ''
-summary: SBS '틈만나면,'이 22일 밤 9시 김혜윤이 두 번째로 출연한 회차를 방송한다. 시즌1 게임 설욕을 벼른 김혜윤이 유재석의 달라진 실력에 놀란다. 직전 방송은 최고 시청률 5.8%였다.
+summary: SBS '틈만나면,'이 22일 밤 9시 김혜윤이 두 번째로 출연한 회차를 방송한다. 시즌1 게임 설욕을 벼른 김혜윤이 유재석의 달라진
+  실력에 놀란다. 직전 방송은 최고 시청률 5.8%였다.
 sources:
-  - https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9557
-status: approved
+- https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9557
+status: published
+published_id: c-978a6d33640568a42517ab167968098d06244b64
+published_on: '2026-12-22'
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 틈만나면, | 회차 · 시즌5

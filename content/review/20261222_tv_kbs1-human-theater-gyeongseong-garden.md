@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'인간극장' 경성 씨네 꿈꾸는 정원, 겨울에도 영상 27도 온실 농원 가족"
+title: '''인간극장'' 경성 씨네 꿈꾸는 정원, 겨울에도 영상 27도 온실 농원 가족'
 source_name: ''
 source_url: ''
-summary: KBS1 '인간극장'이 21일부터 25일까지 평일 오전 7시 50분에 '경성 씨네 꿈꾸는 정원'을 방송한다. 경기도 여주 온실 농원을 가족 다섯이 함께 일구는 이야기다. 22일 방송은 2부다.
+summary: KBS1 '인간극장'이 21일부터 25일까지 평일 오전 7시 50분에 '경성 씨네 꿈꾸는 정원'을 방송한다. 경기도 여주 온실 농원을
+  가족 다섯이 함께 일구는 이야기다. 22일 방송은 2부다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/human
-status: approved
+- https://program.kbs.co.kr/1tv/culture/human
+status: published
+published_id: c-327063b68093ebe93549ce36c0622501d398c91b
+published_on: '2026-12-22'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 회차 · 경성 씨네 꿈꾸는 정원

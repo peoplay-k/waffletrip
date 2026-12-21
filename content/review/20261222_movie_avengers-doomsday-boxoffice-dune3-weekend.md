@@ -5,16 +5,19 @@ category: movie
 region: ''
 section: news
 kind: 해설
-title: "'어벤져스: 둠스데이' 개봉 5일 277만, '듄: 파트 3'는 54만 넘어"
+title: '''어벤져스: 둠스데이'' 개봉 5일 277만, ''듄: 파트 3''는 54만 넘어'
 source_name: ''
 source_url: ''
-summary: "'어벤져스: 둠스데이'가 개봉 5일 만에 누적 277만 명을 넘겼다. 첫 주말에만 172만 명이 들었다. 같은 날 개봉한 '듄: 파트 3'는 54만 명을 넘었다."
+summary: '''어벤져스: 둠스데이''가 개봉 5일 만에 누적 277만 명을 넘겼다. 첫 주말에만 172만 명이 들었다. 같은 날 개봉한 ''듄:
+  파트 3''는 54만 명을 넘었다.'
 sources:
-  - https://www.topstarnews.net/news/articleView.html?idxno=16305498
-  - https://www.econovill.com/news/articleView.html?idxno=761565
-  - https://www.econovill.com/news/articleView.html?idxno=761607
-  - https://www.addnewsin.com/news/articleView.html?idxno=64902
-status: approved
+- https://www.topstarnews.net/news/articleView.html?idxno=16305498
+- https://www.econovill.com/news/articleView.html?idxno=761565
+- https://www.econovill.com/news/articleView.html?idxno=761607
+- https://www.addnewsin.com/news/articleView.html?idxno=64902
+status: published
+published_id: c-a334a6aeaf0fa7cb2250ce8bc68b7061d5dbac04
+published_on: '2026-12-22'
 ---
 영화 '어벤져스: 둠스데이'가 개봉 5일 만에 누적 관객 277만 명을 넘어서며 박스오피스 1위를 지켰다. 올해 개봉작 가운데 흥행 순위는 11위로 올라섰다.
 
