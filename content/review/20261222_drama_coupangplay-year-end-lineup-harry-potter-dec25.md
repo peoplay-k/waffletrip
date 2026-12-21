@@ -8,17 +8,19 @@ kind: 해설
 title: 쿠팡플레이 연말 라인업 공개…HBO '해리 포터' 25일 국내 독점 공개
 source_name: ''
 source_url: ''
-summary: 쿠팡플레이가 연말·새해 라인업을 공개했다. HBO 시리즈 '해리 포터와 마법사의 돌'은 25일 오후 5시 국내 독점 공개된다. '가족계획2'와 사극 '신의 구슬', 예능 '스마일 클리닉'도 함께 선보인다.
+summary: 쿠팡플레이가 연말·새해 라인업을 공개했다. HBO 시리즈 '해리 포터와 마법사의 돌'은 25일 오후 5시 국내 독점 공개된다. '가족계획2'와
+  사극 '신의 구슬', 예능 '스마일 클리닉'도 함께 선보인다.
 sources:
 - https://www.topstarnews.net/news/articleView.html?idxno=16305916
 - https://www.gpkorea.com/news/articleView.html?idxno=149841
 - https://www.joynews24.com/view/2038944
 - https://news.coupang.com/archives/69846/
 - https://www.youtube.com/watch?v=GPTxzY3Ytv0
-status: approved
+status: published
 photo: /img/ai/20261222_drama_coupangplay-year-end-lineup-harry-potter-dec25.webp
+published_id: c-46dc951667b47c51dd6ed8de2751cdba2b200dbb
+published_on: '2026-12-22'
 ---
-
 쿠팡플레이가 12월과 연말연시에 선보일 콘텐츠 라인업을 공개했다.
 가장 큰 작품은 HBO 오리지널 시리즈 '해리 포터'다.
 오리지널 시리즈와 예능, 콘서트·스포츠 생중계도 이어진다.

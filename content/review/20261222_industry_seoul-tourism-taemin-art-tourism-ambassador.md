@@ -7,16 +7,18 @@ kind: 해설
 title: 서울관광재단, 태민 '서울 예술관광 홍보대사' 위촉…목소리로 예술공간 안내
 source_name: ''
 source_url: ''
-summary: 서울관광재단이 가수 태민을 '서울 예술관광 홍보대사'로 위촉했다. 위촉식은 18일 탕 컨템포러리 아트에서 열렸다. 관광객은 태민의 목소리로 서울 예술공간 안내를 듣게 된다.
+summary: 서울관광재단이 가수 태민을 '서울 예술관광 홍보대사'로 위촉했다. 위촉식은 18일 탕 컨템포러리 아트에서 열렸다. 관광객은 태민의
+  목소리로 서울 예술공간 안내를 듣게 된다.
 sources:
 - https://mobile.newsis.com/photo/NISI20261221_0021574727
 - https://www.munhwa.com/article/11640070
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73098
 - https://www.news1.kr/industry/hotel-tourism/6393058
-status: approved
+status: published
 photo: /img/ai/20261222_industry_seoul-tourism-taemin-art-tourism-ambassador.webp
+published_id: c-abca9513e8dc980cbaa94bd558d7dae3b48d8a6f
+published_on: '2026-12-22'
 ---
-
 가수 태민이 서울의 예술관광을 알리는 얼굴이 됐다.
 국내외 관광객은 그의 목소리로 서울의 예술공간을 소개받는다.
 

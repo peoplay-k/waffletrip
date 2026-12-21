@@ -7,16 +7,18 @@ kind: 해설
 title: 부산역에 관광기념품 통합매장 '부산슈퍼' 개소…온라인 주문하고 역에서 찾는다
 source_name: ''
 source_url: ''
-summary: 부산시가 21일 부산역 유라시아플랫폼에 관광기념품 판매점 '부산슈퍼'를 열었다. 부산 기념품을 한자리에 모은 통합 브랜드다. 온라인으로 주문하고 역에서 찾을 수 있고 해외 배송도 한다.
+summary: 부산시가 21일 부산역 유라시아플랫폼에 관광기념품 판매점 '부산슈퍼'를 열었다. 부산 기념품을 한자리에 모은 통합 브랜드다. 온라인으로
+  주문하고 역에서 찾을 수 있고 해외 배송도 한다.
 sources:
 - https://www.newspim.com/news/view/20261221000019
 - https://www.seoul.co.kr/news/society/2026/12/21/20261221500131
 - http://www.inews24.com/view/9990273
 - https://www.pressian.com/pages/articles/2026122117053352422
-status: approved
+status: published
 photo: /img/ai/20261222_korea_busan-super-busan-station-souvenir-store.webp
+published_id: c-abf0e300bf6da4fbbc290e2ce65f8b47a2abe4d5
+published_on: '2026-12-22'
 ---
-
 부산 여행 막바지에 기념품을 한 번에 살 곳이 부산역에 생겼다.
 부산시는 21일 부산 동구 부산역 유라시아플랫폼에서 관광기념품 판매점 '부산슈퍼' 개소식을 열고 운영을 시작했다.
 

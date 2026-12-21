@@ -12,6 +12,13 @@
 
 ## 하와이
 
+### First Alert Forecast: Showers, rising surf kick off Christmas week
+- 매체 1곳 · Hawaii News Now  ← 여러 곳이 썼다
+  - Hawaii News Now: Minor flooding remains possible Monday in flood-prone areas and along waterways.
+    https://www.hawaiinewsnow.com/2026/12/21/first-alert-forecast-breezy-winds-with-passing-showers-expected-through-tuesday/
+  - Hawaii News Now: A tight pressure gradient will keep winds breezy through Tuesday, then move away and allow for more normal speeds mid-week.
+    https://www.hawaiinewsnow.com/2026/12/21/first-alert-forecast-christmas-week-starts-out-breezy-bit-wet/
+
 ### First Alert Forecast: Stronger winds, enhanced showers and huge surf on the horizon
 - 매체 1곳 · Hawaii News Now  ← 여러 곳이 썼다
   - Hawaii News Now: Trade winds are strengthening, with especially windy conditions in some exposed areas through early Tuesday. Showers will become more widespread over the next c
@@ -27,6 +34,13 @@
     https://www.hawaiinewsnow.com/2026/12/21/annual-christmas-bike-giveaway-brings-holiday-joy-maui-county-keiki/
 
 ## 베트남
+
+### 새로운 행운의 물결: 풀만 푸꾸옥 비치 리조트에서 즐기는 열대 섬 휴가
+- 매체 2곳 · 뉴스트래블 · 뉴시스  ← 여러 곳이 썼다
+  - 뉴시스: 
+    https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMRmMxOFdWa083eGp0dVNWZTdXZGZXRVdjbDl1bEtPQXgwUTllTEx0Q1JHNnNnQmJZRmp1YkZOT0c3emE4YkJIUTlsNk9SaUZVZTU1R0YwWkZGbWt4TTdzWg?oc=5
+  - 뉴스트래블: [뉴스트래블=차우선 기자] 풀만 푸꾸옥 비치 리조트(Pullman Phu Quoc Beach Resort)가 2027년 설을 앞두고 ‘새로운 행운의 물결–새로운 가능성이 밀려오기를(A New Tide of Fortune–Let the New Possibilities Flow)’을 새해 
+    https://www.newstravel.co.kr/news/article.html?no=28503
 
 ### 2030년까지 하노이-동당 철도 노선 투자에 대한 연구.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
@@ -49,11 +63,6 @@
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: 람동성은 12월 20일 저녁 람비엔 광장에서 열리는 제11회 달랏 꽃 축제 개막식에서 약 15분간 저고도 불꽃놀이를 선보일 예정입니다.
     https://www.vietnam.vn/ko/da-lat-ban-phao-hoa-tam-thap-15-phut-trong-dem-khai-mac-festival-hoa
-
-### 다낭은 2027년까지 2150만 명의 관광객을 유치하는 것을 목표로 하고 있습니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: DNVN - 다낭시 문화체육관광국은 12월 21일 2027년 관광 진흥 및 소통 계획을 발표하여, 연초부터 홍보 활동과 시장 개발을 체계적이고 적극적으로 추진하고 2,150만 명의 관광객 유치를 목표로 한다고 밝혔다.
-    https://www.vietnam.vn/ko/da-nang-dat-muc-tieu-don-21-5-trieu-luot-khach-nam-2027
 
 ## 코타키나발루
 
@@ -164,8 +173,8 @@
     https://www.cntraveller.com/hotels/bangkok/aman-nai-lert-bangkok-thailand
   - CN Traveller: Stylish without being snobbish; chic without being dull – this super-central Bangkok belle has it all.
     https://www.cntraveller.com/hotels/bangkok/andaz-one-bangkok
-  - CN Traveller: 
-    https://news.google.com/rss/articles/CBMickFVX3lxTE9NVEY5VmFXR3JiaEpsejd4YmFQNGJ2RzVNbHFucHpuM0oyUUtmYzE3Y0E5c1lnWEctay02cWI2ZTRGc1A4TmxoUGljZzAtaEFEdU1hYV8wYzN3c1NJWnB3cVNzSFhSUVROS0lQX2ViaW12UQ?oc=5
+  - CN Traveller: This is our first-hand review of The Peninsula Bangkok, including top tips for making the most of the hotel, and insights on the rooms, restaurants and bars, as
+    https://www.cntraveller.com/hotels/bangkok/the-peninsula-bangkok
 
 ## 대만
 
@@ -179,12 +188,26 @@
   - ㅍㅍㅅㅅ PPSS: (PPSS 윤동근 기자) 대만관광청이 지난 12월 18일부터 19일까지 이틀간 서울에서 한국 시장 홍보대사인 배우 김혜윤과 함께 체험형 ‘티테일(Teatail)
     https://www.ppss.kr/news/articleView.html?idxno=327870
 
+### 《Mundo Pixar Experience》 대만 전시－가오슝 관광여행 웹사이트
+- 매체 1곳 · 가오슝 관광여행 웹사이트
+  - 가오슝 관광여행 웹사이트: (공지:이벤트정보번역은AI에의해생성되었습니다. )&#39;문도픽사월드투어체험전(MundoPixarExperience)&#39;은세계최대규모의픽사몰입형체험전시입니다.
+    https://khh.travel/ko/event/calendardetail/7955/
+
 ### 타이베이여행 야시장 코스 추천! 대안구 린장제 관광야시장(臨江街觀光夜市, 퉁화 야시장) 탐방 후기 | 김군의 여행스케치
 - 매체 1곳 · 뷰타임즈
   - 뷰타임즈: 
     https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZUg4T04wdTJOUUgxZ3R4b190WldkRDlzTTVXRUthYVpybU1TcW9vcEpaZjZqZ1l1c3RCVm9OX2NTMDZIcndwR2tmWld4TjYwZ2k5bXNHREhBWTjSAWBBVV95cUxPNmdwc01iczVjZVZ3QnExbGJCTmNGTnBQc2ZPMGNFX0RJM3Y2RVZxY3dUQnBTazBHcktTYUpGRGV3am1sT2xhUnF4TnhRSWk1aTM1WlNGQUtST2dlQlhRenQ?oc=5
 
 ## 국내
+
+### [NT 특집] 2025~2026 한국관광 100선 - 84 포항 스페이스워크
+- 매체 2곳 · 뉴스트래블 · 위기브  ← 여러 곳이 썼다
+  - 뉴스트래블: [뉴스트래블=편집국] 하늘을 향해 솟아오른 철제 계단이 거대한 곡선을 그린다. 위로 치솟았다가 아래로 내려오는 트랙은 공중에 떠 있는 롤러코스터를 연상시킨다.
+    https://www.newstravel.co.kr/news/article.html?no=28497
+  - 위기브: 포항송도해변은 예로부터 은빛 모래와 주위의 우거진 소나무 숲으로 둘러싸인 천혜의 자연조건이 좋은 이름난 해변이었지만, 공단 설립과 일부 백사장 유실로 지금은 폭 10~40m의 사장 1,700m 정도이다. 도심권에 위치하여 이용이 편리하며, 음악회 등 행사를 진행하기도 한다.
+    https://www.wegive.co.kr/contents/wetownDetail/126093
+  - 뉴스트래블: [뉴스트래블=편집국] 통영 남망산에 어둠이 내리면 낮에는 평범했던 숲길이 다른 공간으로 바뀐다. 나무와 바위 위로 색색의 영상이 흐르고, 길을 따라 걷는 사람들의 발밑에는 빛의 물결이 번진다.
+    https://www.newstravel.co.kr/news/article.html?no=28512
 
 ### 전주시정연구원, 한중 문화관광 교류 대응방안 제시
 - 매체 3곳 · NSP통신 · 전라매일 · 전북도민일보  ← 여러 곳이 썼다
@@ -204,26 +227,19 @@
   - LG헬로비전: 부산 관광업계가 겨울 비수기를 앞두고 내년 1분기 경기를 어둡게 내다봤지만, 외국인 관광객에 대한 기대는 여전히 높았습니다. 부산관광공사가 지역 관광업계 관계자 425명을 조사한 결과, 내년 1분기 외국인 관광객 경기전망지수는 139.5로 분야 가운데 가장 높았습니다.
     https://news.lghellovision.net/news/articleView.html?idxno=566809
 
+### 전주시정연구원 "중국인 관광객 체류·소비 전략 시급"
+- 매체 2곳 · 연합뉴스 · 이투데이  ← 여러 곳이 썼다
+  - 연합뉴스: (전주=연합뉴스) 김동철 기자 = 한중 자유무역협정(FTA) 서비스·투자 후속 협상 타결의 성과를 전북 전주시의 문화관광 활성화로 연결해야 한다. ..
+    https://www.yna.co.kr/view/AKR20261221061300055
+  - 이투데이: 한중 FTA 연계 관광콘텐츠 다변화영화영상 공동제작·지역기업 수주 지원▲전주시청. (사진제공=전주시)한중 자유무역협정(FTA) 서비스·투자 후속협상
+    https://www.etoday.co.kr/news/view/2663692
+
 ### 부산역에 관광기념품 통합매장 ‘부산슈퍼’ 문 열어
 - 매체 2곳 · 동아일보 · 아이뉴스24  ← 여러 곳이 썼다
   - 아이뉴스24: 지역 대표 상품 한곳에&hellip;통합 브랜드 출범 온라인 구매&middot;역 수령&hellip;쇼핑 편의 강화 부산광역시를 찾은 관광객들이 지역 특색을 담은 기념품을 보다 쉽게 구매할 수 있는 공간이 부산역에 들어섰다.
     http://www.inews24.com/view/9990273
   - 동아일보: 부산의 특색을 담은 관광기념품을 한자리에서 구매할 수 있는 판매시설이 부산역에 문을 열었다. 부산시는 21일 부산 동구 부산역 유라시아플랫폼에 관광기념품 판매시설인 ‘부산슈퍼’를 개소했다고 밝혔다.
     https://www.donga.com/news/Society/article/all/20261221/135242048/2
-
-### 전주관광재단, 책으로 떠나는 전주 여행 ‘독서입덕구역’ 호응
-- 매체 2곳 · 전북도민일보 · 투데이안  ← 여러 곳이 썼다
-  - 전북도민일보: 전주관광재단(대표이사 용선중)이 지난 18~19일 동문헌책도서관에서 운영한 ‘독서입덕구역’이 시민과 관광객들의 호응 속에 성황리 마무리됐다. ‘전주를 읽고, 듣고, 쓰는 여행’을 주제로 열린 이번 행사는 전주의 특화 관광자원인 도서관을 활용해 관광객에게 새로운 여행 경험을 제공하고 동문
-    https://www.domin.co.kr/news/articleView.html?idxno=1579568
-  - 투데이안: -이틀간 연인원 700여 명 참여…체험 프로그램 만족도 4.5점-참여자 60.5% 전주시 외 지역 거주…도서관·골목문화 관광 가능성 확인[투데이안] 전주관광재단이 책과 여행을 결합한 체험형 관광 프로그램을 운영해 시민과 관광객들의 호응을 얻었다.
-    http://www.todayan.com/news/articleView.html?idxno=640892
-
-### 부안 줄포만 '국가생태관광지역' 지정…국비 지원
-- 매체 2곳 · 뉴시스 · 아시아경제  ← 여러 곳이 썼다
-  - 뉴시스: [부안=뉴시스]고석중 기자 = 전북 부안군의 줄포만 람사르습지와 노을빛 정원 일원이 기후에너지환경부가 지정하는 '국가생태관광지역'에 선정됐다. 21일 군에 따르면 지난 10월 전북특별자치도 생태관광지역에 지정돼 사업비 39억원을 확보한 데 이어, 이번 국가 지정으로 관리·운영에 필요한 
-    https://www.newsis.com/view/NISX20261221_0003917960
-  - 아시아경제: 서해의 붉은 노을과 광활한 갯벌, 갈대숲이 어우러진 부안 줄포만이 국가생태관광지역으로 지정됐다.
-    https://www.asiae.co.kr/article/2026122117120949173
 
 ## 여행업계
 
@@ -475,6 +491,13 @@
   - 연합뉴스TV: 프랑스 국립 오케스트라가 내년 4월 서울 예술의전당에서 4년 만에 내한 공연을 엽니다. 1934년 창단된 프랑스 국립 오케스트라는 정통 프랑스 클래식부터 현대 음악까지 다양한 작품을 선보여 온 악단입니다.
     https://www.yonhapnewstv.co.kr/news/AKR202612211142411TD
 
+### [stage] 갤러리 느와, 김서현 개인전 《PASSENGERS》 개최…시간과 기억의 변주를 회화로 표현
+- 매체 2곳 · AP신문 | 온라인뉴스미디어 에이피신문 · 문화뉴스
+  - 문화뉴스: 디자이너 하우스 송지오(SONGZIO)가 서울 도산공원에 위치한 아트 패션 스페이스 ‘갤러리 느와(GALERIE NOIR)’에서 김서현 작가의 개인전 《PASSENGERS》를 개최한다. 전시는 2026년 12월 18일부터 2027년 2월 28일까지 진행된다.
+    https://www.mhns.co.kr/news/articleView.html?idxno=773305
+  - AP신문 | 온라인뉴스미디어 에이피신문: [AP신문 = 김상진 기자] 디자이너 하우스 송지오(SONGZIO)가 서울 도산공원 아트 패션 스페이스 ‘갤러리 느와(GALERIE NOIR)’에서 김서현 작가 개인전 《PASSENGERS》를 연다. 전시는 2026년 12월 18일부터 2027년 2월 28일까지 이어진다.
+    https://www.apnews.kr/news/articleView.html?idxno=3054432
+
 ### [stage] 갤러리 이음, 충남디자인예술고 ‘제13회 압야 예술제 기획전’ 개최
 - 매체 1곳 · 엠뉴스
   - 엠뉴스: 충남교육청(교육감 이병도)은 2026년 12월 21일(월)부터 2027년 1월 28일(목)까지 도교육청 내 갤러리 이음에서 충남디자인예술고등학교의 ‘제13회 압야
@@ -485,17 +508,24 @@
   - 연합뉴스: (부산=연합뉴스) 민영규 기자 = 클래식부산은 21일 내년 부산콘서트홀 기획공연 라인업을 발표했다.
     https://www.yna.co.kr/amp/view/AKR20261221017100051
 
+### [stage] 제천 설화 한자리에…의림지 역사박물관서 기획전 개최
+- 매체 1곳 · 재경일보
+  - 재경일보: 
+    https://news.jkn.co.kr/post/1184281
+
+### [stage] 가톨릭중앙의료원, 설립 90주년 서울윈드오케스트라와 공연
+- 매체 2곳 · 데일리메디 · 메드월드뉴스
+  - 메드월드뉴스: 가톨릭중앙의료원(의료원장 민창기)이 설립 90주년을 기념해 서울윈드오케스트라와 함께하는 크리스마스 연주회를 개최했다. 공연은 가톨릭대학교 성의회관 마리아홀에서 진행됐으며 교직원과 가족, 사전 관람 신청자 등 약 500명의 관객이 참석했다.
+    http://www.medworld.co.kr/news/articleView.html?idxno=267694
+  - 데일리메디: ﻿가톨릭대학교 가톨릭중앙의료원은 최근 설립 90주년을 기념해 서울윈드오케스트라와 함께하는 크리스마스 연주회를 개최했다. 서울시 서초구 가톨릭대학교 성의회관 1층 마리아홀에서 진행된 이번 공연에는 교직원과 가족, 사전 관람 신청자 등 약 500명의 관객이 참석했다.
+    https://www.dailymedi.com/news/news_view.php?wr_id=943897
+
 ### [stage] 꿈의 오케스트라 ‘다음’, 첫 공연부터 성장 과정까지 안방극장서 만난다
 - 매체 2곳 · 뉴스탭 · 한국경제
   - 뉴스탭: 아동·청소년 음악가들의 새로운 도전과 성장 과정을 담은 꿈의 오케스트라 심화 교육 과정 ‘다음’의 첫 결과공연과 특집 다큐멘터리가 안방극장을 찾는다. 문화체육관광부
     https://www.newstap.co.kr/news/articleView.html?idxno=340637
   - 한국경제: 꿈의 오케스트라 ‘다음’의 첫 공연과 성장스토리, 방송으로 만난다, 한국문화예술교육진흥원 '꿈의 오케스트라' 심화 버전 한경arteTV에서 12월22일 공연 실황, 26일 다큐 방송 내년엔 3대 권역별 사업. ..향후 전국으로 확대 추진
     https://www.hankyung.com/article/202612212944i
-
-### [stage] 갤러리 느와, 김서현 개인전 《PASSENGERS》 개최…시간과 기억의 변주를 회화로 표현
-- 매체 1곳 · 문화뉴스
-  - 문화뉴스: 디자이너 하우스 송지오(SONGZIO)가 서울 도산공원에 위치한 아트 패션 스페이스 ‘갤러리 느와(GALERIE NOIR)’에서 김서현 작가의 개인전 《PASSENGERS》를 개최한다. 전시는 2026년 12월 18일부터 2027년 2월 28일까지 진행된다.
-    https://www.mhns.co.kr/news/articleView.html?idxno=773305
 
 ### [stage] 클래식부산, 2027년 부산콘서트홀 기획공연 공개…푸치니의 '토스카'
 - 매체 3곳 · 뉴스핌 · 문화저널21 · 서프라이즈뉴스
@@ -516,20 +546,8 @@
   - 아산데일리: [아산데일리=고미영 기자] 아산교육지원청이 문화예술 체험 기회가 적은 학생 80여 명에게 서울 세종문화회관에서 발레 공연을 관람할 수 있도록 지원했다. 선문대학교 사회공헌센터와 협력해 공연 초대권을 마련했다.
     https://asandaily.kr/View.aspx?No=4367510
 
-### [stage] 제천시 의림지 역사박물관, 하반기 기획전시 ‘글로 남고, 말로 흐르다’ 개최
-- 매체 1곳 · 웹이코노미
-  - 웹이코노미: 의림지 역사박물관은 12월 22일부터 2027년 3월 21일까지 지하 1층 기획전시실에서 ‘글로 남고 말로 흐르다: 제천 설화전’을 연다. 이번 전시는 문헌과 구전
-    https://www.webeconomy.co.kr/news/articleView.html?idxno=2425025
-
-### [stage] 소프라노 손지수 리사이틀 개최
-- 매체 2곳 · 병원신문 · 원주투데이
-  - 원주투데이: 연세대학교 미래캠퍼스가 주최하고 미래기획처 대외협력팀이 주관하는 제129회 연세콘서트 시리즈 ‘소프라노 손지수 리사이틀’이 22일 오후7시 대학교회 대예배실에서
-    https://www.wonjutoday.co.kr/news/articleView.html?idxno=214219
-  - 병원신문: 국내 최초의 롱제비티(Longevity) 음악회 ‘안티에이징(Anti-Aging)’이 오는 12월 30일 오후 7시30분 서울 세종문화회관 세종체임버홀에서 열린다. 바리톤 정경이 음악과 의학을 잇는 새로운 시도에 나섰다.
-    https://www.khanews.com/news/articleView.html?idxno=254467
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 33개 확인, 사진 줄 2개)
+(자유 이용 사진: 이름 후보 33개 확인, 사진 줄 1개)
 
 ### 🔥 화제(매체 37곳) [movie] '어벤져스: 둠스데이'·'듄: 파트 3' 주말 관객 94%…극장 매출 전주 4.2배 [12월 18~20일 주말 영화 박스오피스]
 - 매체 3곳 · ER 이코노믹리뷰 · 국제신문 · 톱스타뉴스  ← 여러 곳이 썼다
@@ -591,14 +609,13 @@
 
 ### 🔥 화제(매체 3곳) [startrip] '냉장고를 부탁해' 페이커·아이유 동반 출연...내년 1월 3일 첫 방송
 - 매체 2곳 · 문화뉴스 · 연합뉴스  ← 여러 곳이 썼다
-- 사진(자유 이용, 아이유): `![아이유 · 사진 Edam Entertainment · Public domain · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/d/d7/Lilac_logo.png)`
   - 문화뉴스: 'e스포츠의 전설' 페이커 이상혁과 가수 아이유가 JTBC 예능 프로그램 '냉장고를 부탁해'에서 만난다. 21일 방송계에 따르면 두 사람은 내년 1월 3일과 10일 방송되는 JTBC '냉장고를 부탁해 신스(since) 2014'에 함께 출연한다.
     https://www.mhns.co.kr/news/articleView.html?idxno=773328
   - 연합뉴스: (서울=연합뉴스) 장진리 기자 = 리그 오브 레전드(LoL) 프로게이머 '페이커' 이상혁과 가수 아이유가 예능으로 만난다.
     https://www.yna.co.kr/view/AKR20261221069300005
 
 ---
-거리 112건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 114건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -607,64 +624,64 @@
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
 (검색어 34개 · 고른 영상 15개)
 
-## Stray Kids “Irreplaceable" M/V Teaser
-- 채널 JYP Entertainment · 조회수 1,079,652회 · 6일 전
-- `@youtube VZpDviIBfdE` · https://www.youtube.com/watch?v=VZpDviIBfdE
-
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 835,467회 · 6일 전
+- 채널 JYP Entertainment · 조회수 835,842회 · 6일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
 
 ## [41화 선공개] 네가 왜 거기서 나와 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 602,996회 · 1일 전
+- 채널 KBS Drama · 조회수 603,074회 · 2일 전
 - `@youtube pdBLecBOyPE` · https://www.youtube.com/watch?v=pdBLecBOyPE
 
 ## 오랜만에 예능 프로그램에서 섭외를 받고 녹화를 하러 왔는데... 쟁쟁한 출연자들 사이에서 긴장한 선근 씨. 표정관리가 안 된다. [인간극장] KBS 261216 방송
-- 채널 KBS 교양 · 조회수 451,282회 · 5일 전
+- 채널 KBS 교양 · 조회수 451,431회 · 5일 전
 - `@youtube CzHtJ68c4ds` · https://www.youtube.com/watch?v=CzHtJ68c4ds
 
 ## [기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0
-- 채널 tvN DRAMA · 조회수 430,173회 · 1일 전
+- 채널 tvN DRAMA · 조회수 433,466회 · 1일 전
 - `@youtube wsoCZC_kvz8` · https://www.youtube.com/watch?v=wsoCZC_kvz8
 
 ## [12월 22일 예고] ‘GOOD 파트너’ 장나라×김혜윤, 크리스마스 앞두고 틈 친구들에게 닥친 위기🔥
-- 채널 SBS Entertainment · 조회수 300,224회 · 6일 전
+- 채널 SBS Entertainment · 조회수 300,314회 · 6일 전
 - `@youtube bRUKWJVzlUs` · https://www.youtube.com/watch?v=bRUKWJVzlUs
 
 ## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 298,332회 · 4일 전
+- 채널 KBS Drama · 조회수 298,406회 · 4일 전
 - `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
 
+## [결심 엔딩] ＂결이는 아빠랑 살고 싶으면..＂친아빠를 찾는 윤하빈에게 안희연이 건넨 말 [사랑이 온다] | KBS 261220 방송
+- 채널 KBS Drama · 조회수 265,934회 · 1일 전
+- `@youtube aJ2lQ9fg1a8` · https://www.youtube.com/watch?v=aJ2lQ9fg1a8
+
 ## 5년 만에 돌아온 선박. 바닥 열었다가 경악한 청소 아주머니｜8일 만에 초대형 선박 새 걸로 만들기｜극한직업｜#골라듄다큐
-- 채널 EBSDocumentary (EBS 다큐) · 조회수 205,273회 · 2일 전
+- 채널 EBSDocumentary (EBS 다큐) · 조회수 205,402회 · 2일 전
 - `@youtube xrNt5ed_qfA` · https://www.youtube.com/watch?v=xrNt5ed_qfA
 
 ## ［41회 예고］나만 빠져주면 되는 건가 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 192,700회 · 2일 전
+- 채널 KBS Drama · 조회수 192,747회 · 2일 전
 - `@youtube z5Vzr6ECwsA` · https://www.youtube.com/watch?v=z5Vzr6ECwsA
 
 ## ［42회 예고］너희들이 하면 로맨스고 내가 하면 불륜이냐 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 164,856회 · 1일 전
+- 채널 KBS Drama · 조회수 165,131회 · 1일 전
 - `@youtube psLn51cKvTI` · https://www.youtube.com/watch?v=psLn51cKvTI
 
 ## [가족관계증명서 105회 예고] ＂엄청난 선물을 들고 올 거니까＂, MBC 261221 방송
-- 채널 MBCdrama · 조회수 130,731회 · 3일 전
+- 채널 MBCdrama · 조회수 131,035회 · 3일 전
 - `@youtube 4bBAVr7zIXc` · https://www.youtube.com/watch?v=4bBAVr7zIXc
-
-## [81화 예고] 내가 고작 할 수 있는 게 이런 거 밖에는 없어 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 116,195회 · 5일 전
-- `@youtube 48DPfVUOpJE` · https://www.youtube.com/watch?v=48DPfVUOpJE
 
 ## [12화 예고] 신라가 너희를 이길 수도 있는 것 아니겠는가 [문무] | KBS 방송
 - 채널 KBS Drama · 조회수 98,050회 · 2일 전
 - `@youtube o-tXR-FlfIU` · https://www.youtube.com/watch?v=o-tXR-FlfIU
 
+## 아나운서 김선근. 주위의 반대를 무릅쓰고 KBS를 퇴사했는데... 큰 빚을 지면서 낮에는 아나운서 학원에서 열강, 밤에는 배달음식 싣고 길을 달린다. [인간극장] KBS 방송
+- 채널 KBS 교양 · 조회수 92,048회 · 2일 전
+- `@youtube G5MRKgPc9fk` · https://www.youtube.com/watch?v=G5MRKgPc9fk
+
 ## 신의 구슬 7회 예고편 - 지금부터 포로가 된 전우를 구하러 명주로 간다
-- 채널 JTBC Drama · 조회수 86,789회 · 1일 전
+- 채널 JTBC Drama · 조회수 87,061회 · 1일 전
 - `@youtube GPTxzY3Ytv0` · https://www.youtube.com/watch?v=GPTxzY3Ytv0
 
 ## [가족관계증명서 103회 예고] ＂이용당한 거라고요＂, MBC 261217 방송
-- 채널 MBCdrama · 조회수 81,517회 · 5일 전
+- 채널 MBCdrama · 조회수 81,604회 · 5일 전
 - `@youtube GpGHwaJojnQ` · https://www.youtube.com/watch?v=GpGHwaJojnQ
 
 
@@ -785,6 +802,32 @@ EBS 다시 얻은 기회와 나다운 선택! nardis·산보·최제니의 진�
 EBS 다큐프라임 한지3부 ‘길’ 방송 (12월 22일 밤 10시 50분, EBS1)다음글
 EBS '크리스마스 특집영화 - 작은 아씨들' 12
 
+## EBS 정경의 클래식클래식 — 12/23 방송
+- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005743936
+- 보도자료 제목: [정경의 클래식 클래식] 아카펠라 그룹 메이트리 출연(12월 23일 (수) 오전 10시, EBS FM)
+- 사진(자유 이용, 출연자 이후): `![이후 · 사진 Moritania · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/e/ed/Lee_Hoo_at_Sfunz_Square_Super_Concert%2C_14_September_2013_02.jpg)`
+
+다섯 목소리로 채우는 크리스마스의 하모니, 메이트리
+EBS FM <정경의 클래식 클래식> 수요 초대석, 아카펠라 그룹 메이트리 출연
+-2000년 창단 이후 26년간 국내외 무대에서 활약해 온 대한민국 대표 아카펠라 그룹
+-바흐부터 베토벤, 영화음악과 팝까지 장르를 넘나드는 메이트리만의 음악 세계
+-크리스마스를 앞두고 클래식 명곡부터 팝까지, 네 곡의 특별한 아카펠라 라이브
+*방송일시 : 2026년 12월 23일 (수) 오전 10시, EBS FM(수도권 기준 104.5MHz)
+악기 하나 없이 오직 사람의 목소리만으로 오케스트라의 선율과 리듬, 풍성한 화음을 만들어내는 아카펠라. 크리스마스를 앞둔 12월 23일, EBS FM <정경의 클래식 클래식> ‘수요 초대석’에 대한민국 대표 아카펠라 그룹 메이트리가 출연한다. 팝과 재즈, K팝과 영화음악까지 장르의 경계를 넘나들며 자신들만의 음악 세계를 구축해 온 메이트리가 이번에는 클래식 프로그램을 위해 특별히 준비한 네 곡의 라이브로 색다른 무대를 선사한다.
+2000년 리더 장상인이 창단한 메이트리는 올해로 활동 26년째를 맞았다. 오스트리아 국제 아카펠라 대회에서 재즈·팝 부문 금상을 두 차례 수상하고, 2014년 월드 콰이어 게임에서 재즈와 팝 합창 부문 금메달을 획득하는 등 국제무대에서도 실력을 인정받았다. 코로나 팬데믹 시기에는 온라인 콘텐츠를 통해 세계 각국의 대중과 접점을 넓혔고, 현재 유튜브와 틱톡 등 글로벌 플랫폼에서 활발히 활동하고 있다. 최근에는 새로운 멤버들과 함께 K팝의 감각과 자체 콘텐츠 제작 역량을 더하며 또 다른 도약을 준비하고 있다.
+26년이라는 긴 시간 동안 메이트리는 멤버 구성뿐 아니라 음악을 선보이는 방식에서도 변화를 거듭해 왔다. 창단 초기 아카펠라의 음악적 기반과 전문성을 다진 시기를 지나, 디지털 플랫폼을 통해 대중과의 접점을 넓혔고, 이제는 K팝의 감각과 자체 콘텐츠 제작 역량을 더해 활동 영역을 확장하고 있다. 서로 다른 음악적 배경과 개성을 지닌 멤버들이 각자의 목소리를 살리면서도 하나의 화음으로 어우러지기까지 어떤 노력을 기울이는지, 그리고 AI가 사람의 목소리까지 정교하게 만들어내는 시대에 메이트리가 생각하는 인간의 목소리만이 가진 특별한 힘은 무엇인지도 이야기를 나눈다.
+이번 방송에서 가장 눈길을 끄는 것은 클래식 명곡을 메이트리만의 아카펠라로 재해석한 무대다. 바흐의 ‘G선상의 아리아’와 엔니오 모리코네의 영화음악 ‘시네마 천국’을 하나로 엮은 편곡을 비롯해 베토벤 피아노 소나타 8번 ‘비창’ 2악장까지, 악기로 연주되던 익숙한 선율이 다섯 사람의 목소리를 만나 새로운 색채를 입는다. 여기에 메이트리의 오리지널 곡 ‘Stay on My Mind’와 팝 가수 에이바 맥스(Ava Max)의 ‘Kings & Queens’도 준비했다. 클래식과 영화음악, 자작곡과 팝을 아우르는 네 곡을 통해 아카펠라가 지닌 폭넓은 표현력을 들려줄 예정이다.
+크리스마스와 한 해의 끝자락이 가까워지는 12월, 바쁜 일상 속에서 잠시 걸음을 늦추고 음악에 귀 기울여 보는 건 어떨까. 다섯 사람의 목소리가 어우러져 전하는 온기와 감동이 겨울 아침을 포근하게 감싸며, 청취자들에게 작은 쉼표 같은 시간이 되어줄 것이다.
+바리톤 정경이 DJ를 맡고 있는 EBS FM <정경의 클래식 클래식>은 매일 오전 10시부터 12시까지, EBS FM(수도권 기준 104.5MHz), EBS 인터넷 라디오 ‘반디’, 스마트폰 애플리케이션 ‘반디’를 통해 들을 수 있다.
+끝. (관련 사진 별첨)
+/kor/images/respond/sub/icon_file.jpg -->
+첨부파일
+[261222] 정경의 클래식 클래식 - 아카펠라 그룹 메이트리 출연 (12월 23일 (수) 오전 10시, EBS FM).hwp
+[261222] 정경의 클래식 클래식 - 아카펠라 그룹 메이트리 출연.jpg이전글
+김겨울, 박상영 등 대한민국 대표 북셀럽들이 직접 고른 인생 ‘최애 소설’은? 'EBS 선정 21세기 최고의 한국소설 50'다음글
+[덩이랑 쾡이랑 인물 한국사] '허준' 편 (12월 21일 ~ 2027년 1월 1일 평일 저녁 6시 30분, EBS1)
+목록
+
 ## EBS 지식채널e — 12/23 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005737919
 - 보도자료 제목: [지식채널e] 12월 21일~12월 23일 주요 방송 (월~수 밤 12시 40분, EBS1)
@@ -817,35 +860,6 @@ EBS '크리스마스 특집영화 - 작은 아씨들' 12
 첨부파일
 [261219] 지식채널e 12월 21일~12월 23일 주요 방송 (월~수 밤 12시 40분, EBS1).hwp
 [261
-
-## EBS 위대한 수업, 그레이트 마인즈 — 12/23 방송
-- 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005734793
-- 보도자료 제목: [위대한 수업, 그레이트 마인즈] 세드릭 빌라니 ‘AI시대의 수학’
-
-EBS <위대한 수업, 그레이트 마인즈>
-세드릭 빌라니 ‘AI시대의 수학’
-- 2010년 필즈상 수상자 세드릭 빌라니, AI시대 수학의 미래를 말하다
-- “AI는 하나의 수학적 함수일 뿐” 필즈상 수상자가 밝히는 인공지능의 본질
-- 증명까지 해내는 AI, 수학의 황금기를 열 것인가 수학자의 자리를 위협할 것인가
-- 정리를 증명하는 기계와 의미를 탐구하는 인간, AI시대에도 수학자가 필요한 이유
-*방송일시 : 2026년 12월 23일 ~ 12월 29일 평일 밤 11시 45분, EBS1
-"AI 안에는 생각하는 무언가가 없습니다.
-그저 수학적 함수가 있을 뿐이죠!"
-AI가 글을 쓰고 그림을 그리는 시대, 이제 AI는 수학의 증명까지 만들어 내기 시작했다. AI는 국제수학올림피아드에서 금메달에 준하는 성과를 냈고, 오랫동안 풀리지 않던 수학적 추측을 해결하는 데에도 활용되고 있다. 수학이 인간 지성의 정점으로 여겨져 온 만큼 이 변화는 더욱 큰 관심을 끈다. 그렇다면 AI가 정리를 쏟아내는 시대에도 수학자는 필요할까? 그리고 수학이란 대체 무엇일까?
-EBS <위대한 수업, 그레이트 마인즈>를 찾은 세드릭 빌라니는 이 질문에 답하기 위해 수학의 본질부터 되짚는다. 2010년 필즈상을 받은 빌라니는 기체와 플라스마를 설명하는 방정식을 연구해 온 수리물리학자다. 파리 앙리 푸앵카레 연구소 소장과 프랑스 하원의원을 지내며 과학과 AI 정책에도 목소리를 내 온, 프랑스 수학계를 대표하는 얼굴이기도 하다.
-빌라니는 다른 학문과 달리 수학에서는 한번 증명된 것은 영원히 변하지 않는다고 말한다. 컴퓨터로 수많은 사례를 확인한 리만 가설도 엄밀한 증명 없이는 정리로 인정받을 수 없는 이유다. 그리고 그는 오늘날 모두가 이야기하는 AI 역시 결국 수학으로 이뤄져 있다고 강조한다. 파스칼의 계산기에서 튜링과 섀넌을 거쳐 대규모 언어 모델에 이르기까지, AI는 수십억 개의 매개변수를 가진 하나의 수학적 함수일 뿐 그 안에는 생각하거나 스스로 질문하는 무언가가 없다는 것이다.
-하지만 컴퓨터는 수학을 바꿔 왔다. 가우스의 계산은 새로운 이론으로 이어졌고, 1976년 ‘4색 정리’는 컴퓨터의 도움으로 증명됐다. 이제는 AI가 직접 증명을 만들어 내는 단계에 이르렀다. 빌라니는 AI가 바꿀 수학의 미래를 세 가지 시나리오로 그린다. 수학자의 능력을 키우는 ‘부스트’, 수학이 만개하는 ‘붐’, 그리고 정리의 가치와 수학자가 하는 일의 의미가 사라지는 ‘둠’이다.
-그렇다면 수학자는 어떤 사람일까. 빌라니는 수학자가 정리를 증명하는 기계가 아니라 수학적 개념 속에서 의미를 찾는 사람이라고 말한다. 하원의원을 지낸 뒤 12년 만에 연구로 돌아온 경험, 고등학생 시절 6개월 동안 붙들고 있던 문제를 개학 전날 밤 풀어냈던 기억을 통해 답을 바로 얻지 않고 스스로 고민하는 과정이 왜 중요한지 들려준다. 알고리즘이 5천 쪽짜리 증명을 내놓는 시대에도 ‘왜 그런가’를 묻는 일은 여전히 인간의 몫이라는 것이다.
-수학의 본질에서 AI 시대 수학자의 의미까지 짚어보는 <위대한 수업, 그레이트 마인즈> ‘세드릭 빌라니의 ‘AI시대의 수학’‘(5강)은 12월 23일부터 29일까지 평일 밤 11시 45분에 EBS 1TV에서 방송되며 EBS 홈페이지에서 다시 볼 수 있다.
-*관련 사진은 EBS 기관 홈페이지(about.ebs.co.kr)-사이버홍보실-하이라이트, 해당 방송 날짜에 있습니다.
-끝. (붙임. 세드릭 빌라니의 ‘AI시대의 수학’ 커리큘럼)
-/kor/images/respond/sub/icon_file.jpg -->
-첨부파일
-[261218] EBS &#039;위대한 수업, 그레이트 마인즈&#039; 세드릭 빌라니 ‘AI시대의 수학’ (12월 23일~21월 29일 평일 밤 11시 45분, EBS1).hwp
-[261218] EBS &#039;위대한 수업, 그레이트 마인즈&#039; 세드릭 빌라니.zip이전글
-[극한직업] 중국 황산을 지키는 사람들과 훠투이 장인들 (12월 19일 밤 9시 5분, EBS1)다음글
-[AI 드라마-부활수업] '이상 편' (12월 20일 밤 11시, EBS1)
-목록
 
 ---
 수집 실패: MBC 목록: timed out

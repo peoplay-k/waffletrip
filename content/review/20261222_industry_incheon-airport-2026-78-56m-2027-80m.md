@@ -7,7 +7,8 @@ kind: 해설
 title: 인천공항, 올해 국제선 여객 7856만 명 전망…내년 첫 8000만 명 시대
 source_name: ''
 source_url: ''
-summary: 인천공항 올해 국제선 여객이 7856만 명으로 개항 후 최다가 될 전망이다. 국제선 여객 기준 세계 2위로 올라선다. 내년엔 8299만 명으로 처음 8000만 명을 넘을 것으로 내다봤다.
+summary: 인천공항 올해 국제선 여객이 7856만 명으로 개항 후 최다가 될 전망이다. 국제선 여객 기준 세계 2위로 올라선다. 내년엔 8299만
+  명으로 처음 8000만 명을 넘을 것으로 내다봤다.
 sources:
 - http://www.kdfnews.com/news/articleView.html?idxno=192589
 - https://www.hankookilbo.com/news/article/A2026122013560003788
@@ -15,10 +16,11 @@ sources:
 - https://www.theicn.co.kr/news/articleView.html?idxno=12332
 - https://www.fnnews.com/news/202612211824597220
 - https://www.incheonnews.com/news/articleView.html?idxno=444695
-status: approved
+status: published
 photo: /img/ai/20261222_industry_incheon-airport-2026-78-56m-2027-80m.webp
+published_id: c-c3faeb8f32a0b4a8bd5550b045259762af7ddb39
+published_on: '2026-12-22'
 ---
-
 인천국제공항의 올해 국제선 여객이 개항 이후 가장 많을 전망이다.
 내년에는 처음으로 연간 8000만 명을 넘어선다.
 

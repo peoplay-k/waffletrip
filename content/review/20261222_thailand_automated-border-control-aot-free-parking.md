@@ -7,15 +7,17 @@ kind: 해설
 title: 태국 수완나품·돈므앙·푸껫 자동출입국 심사대 운영…새해엔 5개 공항 주차 무료
 source_name: ''
 source_url: ''
-summary: 태국관광청이 3개 국제공항 자동출입국 심사대 이용 규정을 내놨다. 33개 국가·지역의 무비자 방문객 가운데 생체정보를 등록한 사람이 대상이다. 태국공항공사는 새해 연휴 5개 공항 주차를 무료로 한다.
+summary: 태국관광청이 3개 국제공항 자동출입국 심사대 이용 규정을 내놨다. 33개 국가·지역의 무비자 방문객 가운데 생체정보를 등록한 사람이
+  대상이다. 태국공항공사는 새해 연휴 5개 공항 주차를 무료로 한다.
 sources:
 - https://www.tatnews.org/2026/12/thailands-automated-border-control-available-at-three-international-airports-for-eligible-travellers-from-33-countries-and-territories/
 - https://thethaiger.com/hot-news/tourism/tat-sets-rules-for-automated-immigration-gates-at-3-thai-airports
 - https://thethaiger.com/news/world/aviation/aot-free-parking-5-airports-new-year-2027
-status: approved
+status: published
 photo: /img/ai/20261222_thailand_automated-border-control-aot-free-parking.webp
+published_id: c-c6575e3154a43cad783b845277bd6c2abea9a3b5
+published_on: '2026-12-22'
 ---
-
 새해 연휴 태국 공항 이용에 관한 안내가 두 가지 나왔다.
 입국 심사 줄을 줄일 자동출입국 심사대, 그리고 공항 무료 주차다.
 

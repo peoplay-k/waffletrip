@@ -7,15 +7,17 @@ kind: 해설
 title: 오아후 노스쇼어 해변·사구 관리계획 나왔다…샤크스 코브~선셋 포인트 2.3마일
 source_name: ''
 source_url: ''
-summary: 하와이대 시그랜트가 오아후 노스쇼어 해안 2.3마일 구간의 해변·사구 관리계획을 내놨다. 파이프라인과 선셋 해변은 10년 동안 모래를 잃었다. 겨울 큰 파도와 킹 타이드로 침식 우려가 커지는 시기다.
+summary: 하와이대 시그랜트가 오아후 노스쇼어 해안 2.3마일 구간의 해변·사구 관리계획을 내놨다. 파이프라인과 선셋 해변은 10년 동안 모래를
+  잃었다. 겨울 큰 파도와 킹 타이드로 침식 우려가 커지는 시기다.
 sources:
 - https://mauinow.com/2026/12/20/sea-grant-releases-beach-and-dune-management-plan-for-o%ca%bbahus-north-shore/
 - https://beatofhawaii.com/a-beach-near-pipeline-gained-102000-cubic-yards-of-sand/?adt_ei=*|EMAIL|*&utm_source=rss&utm_medium=rss&utm_campaign=a-beach-near-pipeline-gained-102000-cubic-yards-of-sand
 - https://www.khon2.com/local-news/hawaiis-beaches-at-risk-as-king-tides-winter-surf-and-erosion-threaten-north-shore/
-status: approved
+status: published
 photo: /img/ai/20261222_hawaii_north-shore-beach-dune-plan-pipeline-sand.webp
+published_id: c-5ffc12b03c9edebdaa4a36d59fb0e33bcaf29e7b
+published_on: '2026-12-22'
 ---
-
 겨울 서핑 명소 오아후 노스쇼어의 해변을 지키는 계획이 나왔다.
 
 ## 2.3마일 구간 관리계획

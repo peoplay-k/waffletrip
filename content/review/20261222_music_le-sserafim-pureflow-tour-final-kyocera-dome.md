@@ -8,16 +8,18 @@ kind: 해설
 title: 르세라핌, 오사카 교세라돔서 두 번째 월드투어 '퓨어플로우' 마무리…32만 명 동원
 source_name: ''
 source_url: ''
-summary: 르세라핌이 19~20일 오사카 교세라돔 공연으로 두 번째 월드투어를 마쳤다. 지난 7월 인천에서 출발해 24개 도시에서 35회 공연했다. 5개월 동안 모은 관객은 32만 명이다.
+summary: 르세라핌이 19~20일 오사카 교세라돔 공연으로 두 번째 월드투어를 마쳤다. 지난 7월 인천에서 출발해 24개 도시에서 35회 공연했다.
+  5개월 동안 모은 관객은 32만 명이다.
 sources:
 - https://ent.sbs.co.kr/news/article.do?article_id=E10010326230
 - http://www.k-trendynews.com/news/articleView.html?idxno=208122
 - https://www.mhns.co.kr/news/articleView.html?idxno=773360
 - https://www.ppss.kr/news/articleView.html?idxno=325725
-status: approved
+status: published
 photo: /img/ai/20261222_music_le-sserafim-pureflow-tour-final-kyocera-dome.webp
+published_id: c-9f1f3dabd4db6a2ab71ab02076df098f4be1bd8b
+published_on: '2026-12-22'
 ---
-
 그룹 르세라핌이 두 번째 월드투어를 일본 오사카에서 마무리했다.
 5개월 동안 24개 도시를 돌며 관객 32만 명을 모았다.
 

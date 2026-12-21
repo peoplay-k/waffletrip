@@ -7,14 +7,16 @@ kind: 해설
 title: 전주관광재단 '독서입덕구역' 이틀간 700여 명…참여자 60%는 전주 밖에서 왔다
 source_name: ''
 source_url: ''
-summary: 전주관광재단이 18~19일 동문헌책도서관에서 책과 여행을 묶은 '독서입덕구역'을 운영했다. 이틀 동안 연인원 700여 명이 참여했다. 참여자의 60.5%가 전주 밖에 사는 사람이었다.
+summary: 전주관광재단이 18~19일 동문헌책도서관에서 책과 여행을 묶은 '독서입덕구역'을 운영했다. 이틀 동안 연인원 700여 명이 참여했다.
+  참여자의 60.5%가 전주 밖에 사는 사람이었다.
 sources:
 - https://www.domin.co.kr/news/articleView.html?idxno=1579568
 - http://www.todayan.com/news/articleView.html?idxno=640892
-status: approved
+status: published
 photo: /img/ai/20261222_korea_jeonju-reading-zone-dongmun-library-travel.webp
+published_id: c-f1746286be81293e4334b07d64d21e6100cbb0fa
+published_on: '2026-12-22'
 ---
-
 도서관이 전주 여행의 목적지가 될 수 있을까.
 전주관광재단이 그 가능성을 시험했다.
 

@@ -7,15 +7,17 @@ kind: 해설
 title: 하노이~하이퐁 열차 새해 연휴 6회 증편…하노이~동당 철도는 시속 160㎞ 신선 추진
 source_name: ''
 source_url: ''
-summary: 베트남 철도 당국이 1월 1~3일 하노이~하이퐁 노선에 여객열차를 6회 더 운행한다. 건설부는 하노이~동당 철도 예비 타당성 조사 보고서를 검토하고 있다. 새 노선은 설계 속도 시속 160㎞ 전철로 연구 중이다.
+summary: 베트남 철도 당국이 1월 1~3일 하노이~하이퐁 노선에 여객열차를 6회 더 운행한다. 건설부는 하노이~동당 철도 예비 타당성 조사
+  보고서를 검토하고 있다. 새 노선은 설계 속도 시속 160㎞ 전철로 연구 중이다.
 sources:
 - https://www.vietnam.vn/ko/duong-sat-tang-cuong-6-luot-tau-ha-noi-hai-phong-dip-tet-duong-lich
 - https://www.vietnam.vn/ko/nghien-cuu-dau-tu-duong-sat-ha-noi-dong-dang-truoc-nam-2030
 - https://www.vietnam.vn/ko/xay-moi-tuyen-duong-sat-ha-noi-dong-dang-toc-do-thiet-ke-160km-h
-status: approved
+status: published
 photo: /img/ai/20261222_vietnam_hanoi-haiphong-new-year-trains-dong-dang-line.webp
+published_id: c-94bfc387aca37f4b32fa4cbdb71784acc3373b1c
+published_on: '2026-12-22'
 ---
-
 베트남 북부 철도에 단기·장기 소식이 함께 나왔다.
 새해 연휴 하노이~하이퐁 열차 증편, 그리고 하노이~동당 신선 계획이다.
 

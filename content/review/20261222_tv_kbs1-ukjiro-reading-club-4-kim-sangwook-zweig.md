@@ -8,13 +8,15 @@ kind: 해설
 title: KBS1 '억지로 독서 클럽' 4기, 물리학자 김상욱이 고른 츠바이크 에세이
 source_name: ''
 source_url: ''
-summary: KBS1 '억지로 독서 클럽' 4기가 22일 저녁 7시 40분 방송된다. 물리학자 김상욱이 '책주인'으로 나와 츠바이크의 에세이를 골랐다. 정상훈은 대학로에서 4기 회원 모집에 나선다.
+summary: KBS1 '억지로 독서 클럽' 4기가 22일 저녁 7시 40분 방송된다. 물리학자 김상욱이 '책주인'으로 나와 츠바이크의 에세이를
+  골랐다. 정상훈은 대학로에서 4기 회원 모집에 나선다.
 sources:
 - https://program.kbs.co.kr/1tv/culture/ukjiro_reading
-status: approved
+status: published
 photo: /img/ai/20261222_tv_kbs1-ukjiro-reading-club-4-kim-sangwook-zweig.webp
+published_id: c-48c4e8aabf67bb5c1349599bb4feccc0fc5faabf
+published_on: '2026-12-22'
 ---
-
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 억지로 독서 클럽 | 회차 · 4기
 > 방송 · 2026년 12월 22일(화) 저녁 7시 40분
