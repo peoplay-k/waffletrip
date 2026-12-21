@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '다큐프라임 한지' 3부 '길', 첨단 소재로 세계 시장 향하는 한지"
+title: EBS '다큐프라임 한지' 3부 '길', 첨단 소재로 세계 시장 향하는 한지
 source_name: ''
 source_url: ''
-summary: EBS가 22일 밤 10시 50분 '다큐프라임 한지' 3부작의 마지막 편 '길'을 방송한다. 한지 진동판 스피커와 X선 촬영 기술 등 첨단 분야 활용을 따라간다. 전주시 '한지장 후계자 육성' 30개월 과정도 다룬다.
+summary: EBS가 22일 밤 10시 50분 '다큐프라임 한지' 3부작의 마지막 편 '길'을 방송한다. 한지 진동판 스피커와 X선 촬영 기술
+  등 첨단 분야 활용을 따라간다. 전주시 '한지장 후계자 육성' 30개월 과정도 다룬다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005738377
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005738377
+status: published
+published_id: c-6d47d461172463843979e36a415807724eb5a01e
+published_on: '2026-12-22'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 다큐프라임 한지 | 회차 · 3부 '길'
 > 방송 · 2026년 12월 22일(화) 밤 10시 50분

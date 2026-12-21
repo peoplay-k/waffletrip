@@ -29,31 +29,31 @@
 ## 베트남
 
 ### 2030년까지 하노이-동당 철도 노선 투자에 대한 연구.
-- 매체 2곳 · Vietnam.vn · vietnam.vn  ← 여러 곳이 썼다
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
   - vietnam.vn: 건설부는 하노이-동당 철도 사업의 예비 타당성 조사 보고서를 검토 중이며, 이를 바탕으로 2027년 투자 정책 승인을 위해 관련 당국에 제출할 예정입니다.
     https://www.vietnam.vn/ko/nghien-cuu-dau-tu-duong-sat-ha-noi-dong-dang-truoc-nam-2030
-  - Vietnam.vn: 
-    https://news.google.com/rss/articles/CBMilAFBVV95cUxPSng3VDdjdzkxRWxCRzdVbmxoMEJLSVJjTGFNWlF5S0I4VkdXX1Q5OEpLSjYzekFjZGhrRXpKY2Q3UmxCaHh4TTYxSksyY3VVM1dhUWlkZ0ZwWjhhbVJlWTEwZXlUWjRVajJBaTlTVTA3N2VvN2ZBaVIyQ2pCY3NadnJWNTZEb25aN2t4WFZoMTFzOG9X?oc=5
+  - vietnam.vn: ANTD.VN - 새로 건설되는 하노이-동당 철도 노선은 1,435mm 궤간, 전철화, 설계 속도 160km/h, 그리고 200km/h까지 속도를 높일 수 있는 비상 계획 기준에 따라 연구되고 있습니다.
+    https://www.vietnam.vn/ko/xay-moi-tuyen-duong-sat-ha-noi-dong-dang-toc-do-thiet-ke-160km-h
 
-### 알마 리조트 깜란, 2027년 설 연휴 가족 체험 프로그램 운영… 2월 5일부터 9일까지
-- 매체 1곳 · TTL뉴스
-  - TTL뉴스: 베트남 나트랑 인근 바이다이 해변에 자리한 알마 리조트 깜란이 2027년 설 연휴를 겨냥해 현지 전통 명절 문화를 접목한 가족 체험 프로그램을 내놓는다. 음력 새해를 쇠는 한국과 베트남의 공통점을 살려 겨울 추위를 피한 해변 휴양과 이국적인 명절 체험을 동시에 제공하겠다는 기획이다.
-    http://www.ttlnews.com/news/articleView.html?idxno=3174545
+### 연말을 앞두고 베트남 항공사들이 대거 신규 국제 노선을 개설하는데, 항공권 가격은 어떻게 될까요?
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: (단찌신문) - 최근 며칠 동안 많은 베트남 항공사들이 동시에 새로운 국제 노선을 개설했습니다. 특히 일부 중국행 항공편은 같은 날 국내선 항공편보다 저렴한 가격으로 판매되고 있습니다.
+    https://www.vietnam.vn/ko/cuoi-nam-hang-khong-viet-o-at-mo-moi-chang-bay-quoc-te-gia-ve-ra-sao
 
 ### 다낭시는 관광객의 안전을 강화하기 위해 디지털 기술을 도입하고 있습니다.
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: VHO - 12월 21일, 다낭시 과학기술협회연합은 다른 단체들과 협력하여 "다낭시 관광객의 조기경보, 구조지원 및 안전 확보를 위한 디지털 기술 활용"이라는 주제로 과학 세미나를 개최했습니다. 이번 세미나는 스마트하고 안전하며 지속가능한 관광 경영에 과학, 기술 및 디지털 혁신을 적용
     https://www.vietnam.vn/ko/da-nang-ung-dung-cong-nghe-so-nang-cao-an-toan-cho-du-khach
 
+### 달랏에서는 꽃 축제 개막일 밤에 15분간 저고도 불꽃놀이가 펼쳐질 예정입니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 람동성은 12월 20일 저녁 람비엔 광장에서 열리는 제11회 달랏 꽃 축제 개막식에서 약 15분간 저고도 불꽃놀이를 선보일 예정입니다.
+    https://www.vietnam.vn/ko/da-lat-ban-phao-hoa-tam-thap-15-phut-trong-dem-khai-mac-festival-hoa
+
 ### 다낭은 2027년까지 2150만 명의 관광객을 유치하는 것을 목표로 하고 있습니다.
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: DNVN - 다낭시 문화체육관광국은 12월 21일 2027년 관광 진흥 및 소통 계획을 발표하여, 연초부터 홍보 활동과 시장 개발을 체계적이고 적극적으로 추진하고 2,150만 명의 관광객 유치를 목표로 한다고 밝혔다.
     https://www.vietnam.vn/ko/da-nang-dat-muc-tieu-don-21-5-trieu-luot-khach-nam-2027
-
-### 다낭은 '관광 산업의 오스카상'이라 불리는 상을 13개나 수상하는 영예를 안았습니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: DNVN - 다낭 관광진흥센터는 12월 21일, 월드 트래블 어워드 2026에서 다낭의 브랜드, 관광 명소, 숙박 시설이 13개 부문에서 수상의 영예를 안았다고 발표했습니다. 이 상은 흔히 "세계 관광 산업의 오스카상"으로 불립니다.
-    https://www.vietnam.vn/ko/da-nang-duoc-vinh-danh-voi-13-giai-oscar-nganh-du-lich
 
 ## 코타키나발루
 
@@ -97,6 +97,24 @@
 
 ## 일본
 
+### 일본인 관광객 400만 시대 눈앞…日 인기 아이돌 앞세워 한국여행 열기 잇는다
+- 매체 3곳 · 서울신문 · 재외동포신문 · 투어코리아  ← 여러 곳이 썼다
+  - 투어코리아: [투어코리아=유경훈 기자] 일본인 방한 관광객 400만명 시대를 앞두고 한국관광공사가 일본 Z세대의 패션·뷰티 롤모델로 꼽히는 인기 아이돌과 손잡고 한국여행 열기를 이어간다. K-컬처에 대한 관심을 K-뷰티와 웰니스 관광 수요로 연결해 젊은 여성 관광객의 발길을 이끌겠다는 전략이다.
+    https://www.tournews21.com/news/articleView.html?idxno=150883
+  - 서울신문: 일본 8인조 여성 아이돌 큐티스트리트가 한국 여행 서포터로 임명됐다. 관광공사는 21일부터 일본 소비자를 겨냥한 한국 여행 캠페인을 시작하고, 유튜브 영상 2편과 인스타그램 콘텐츠 4편을 공개했다.
+    https://www.seoul.co.kr/news/life/travel-news/2026/12/21/20261221500068
+  - 재외동포신문: 한국관광공사가 일본 Z세대의 워너비 아이돌을 앞세워 일본인 관광객 유치에 나선다. K-팝과 K-뷰티에 대한 관심을 실제 한국여행 수요로 연결해 역대 최대 규모로 성장한 일본인 방한시장의 열기를 이어간다는 전략이다.
+    https://www.dongponews.net/news/articleView.html?idxno=62429
+
+### ‘일본 관광객 잡는다’ 고성군, 후쿠오카서 관광 세일즈 나서
+- 매체 3곳 · 경남도민일보 · 경남매일 · 미디어팜  ← 여러 곳이 썼다
+  - 미디어팜: (재)고성문화관광재단(이사장 하학열)이 일본 후쿠오카에서 해외 현장 마케팅에 나서 경남고성공룡세계엑스포와 고성군 주요 관광자원을 알렸다. 고성군은 12월 15일부터 17일까지 2박 3일 동안 일본 후쿠오카에서 열린 '도시군 합동 후쿠오카 경남관광로드쇼'에 참가했다고 밝혔다.
+    http://www.mediafarm.kr/news/articleView.html?idxno=14895
+  - 경남도민일보: 고성문화관광재단(대표이사 김홍식)은 일본 관광객 유치를 위한 현지 활동을 벌였다. 재단은 지난 15일부터 2박 3일 동안 일본 후쿠오카에서 열린 ‘경남도와 시군 합
+    https://www.idomin.com/news/articleView.html?idxno=2022721
+  - 경남매일: (재)고성문화관광재단이 일본 후쿠오카에서 해외 현장 마케팅에 나서 경남고성공룡세계엑스포와 고성군 주요 관광자원을 알렸다. 재단은 지난 15일부터 17일까지 2박 3일 동안 일본 후쿠오카에서 열린 '도시군 합동 후쿠오카 경남관광로드쇼'에 참가했다고 21일 밝혔다.
+    https://www.gnmaeil.com/news/articleView.html?idxno=601428
+
 ### 부산~도쿄 하네다 하늘길 열렸다…"日 수도권 관광객 유치"
 - 매체 2곳 · 뉴시스 · 트래블데일리  ← 여러 곳이 썼다
   - 뉴시스: [부산=뉴시스]진민현 기자 = 부산과 일본 도쿄 하네다공항을 잇는 직항노선이 신규 취항하면서 부산 관광업계의 일본 수도권 관광객 유치 확대에 대한 기대감이 커지고 있다
@@ -104,33 +122,19 @@
   - 트래블데일리: 부산시와 부산관광공사는 지난 19일 트리니티항공의 일본 도쿄 하네다~김해 노선 신규 취항을 기념해 김해국제공항에서 일본인 관광객 대상 환대행사를 개최했다. 그동안 부산과 도쿄를 잇는 직항 노선은 나리타공항에 한정돼 있었으나 이번 하네다 노선 신규 취항으로 일본 수도권 관광객의 부산 접근
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73099
 
+### 여기어때, 엔저 겨냥 오카야마 프로모션…숙소 최대 6만4,000원 할인
+- 매체 2곳 · 공감신문 · 브레이크뉴스  ← 여러 곳이 썼다
+  - 공감신문: [공감신문] 허은영 기자=대한민국 종합 여행·여가 플랫폼 여기어때(대표 정명훈)가 지속되는 엔저로 일본 여행 수요가 늘어나는 가운데 소도시 여행 큐레이션을 강화한다. 일본 오카야마현과 손잡고 항공권과 숙소 등 현지 여행 비용 부담을 낮춘 제휴 프로모션을 선보인다고 21일 밝혔다.
+    https://www.gokorea.kr/news/articleView.html?idxno=889928
+  - 브레이크뉴스: 
+    http://www.breaknews.com/1262543
+
 ### 고성문화관광재단 첫 해외 마케팅 후쿠오카서 공룡 관광 알려
 - 매체 2곳 · 이뉴스투데이 · 중도일보  ← 여러 곳이 썼다
   - 중도일보: 경남 고성문화관광재단은 15일부터 17일까지 일본 후쿠오카 현지를 찾아 경남고성공룡세계엑스포와 고성 관광지를 홍보했다고 21일 밝혔다. 재단은 경남도와 경남관광재단이 꾸린 도내 9..
     http://m.joongdo.co.kr/view.php?key=20261221010007347
   - 이뉴스투데이: [이뉴스투데이 경남취재본부 김문숙 기자]고성문화관광재단이 일본 후쿠오카에서 첫 해외 현장 마케팅을 펼쳤다. 재단은 15일부터 17일까지 2박 3일 동안 후쿠오카에서 열린 '도시군 합동 후쿠오카 경남관광로드쇼'에 참가해 경남고성공룡세계엑스포와 고성군 주요 관광자원을 알렸다.
     http://www.enewstoday.co.kr/news/articleView.html?idxno=2506828
-
-### 한국관광공사, ‘큐티스트리트’ 서포터 임명…일본 젊은 층 겨냥 방한 캠페인
-- 매체 2곳 · 열린뉴스통신 · 파이낸셜뉴스  ← 여러 곳이 썼다
-  - 열린뉴스통신: (서울=열린뉴스통신) 박소연 기자 = 연말을 기점으로 일본인 관광객이 가파르게 늘어나자, 한국관광공사가 현지 젊은 여성층을 겨냥한 새로운 홍보 카드에 꺼내 들었다.
-    https://www.onews.tv/news/articleView.html?idxno=294402
-  - 파이낸셜뉴스: 문화체육관광부와 한국관광공사는 일본인 방한 관광객 400만명 시대 개막을 앞두고 K뷰티와 웰니스를 테마로 한국여행 홍보 캠페인을 전개한다고 21일 밝혔다.
-    https://www.fnnews.com/news/202612210932005574
-
-### ‘일본 관광객 잡는다’ 고성군, 후쿠오카서 관광 세일즈 나서
-- 매체 2곳 · 경남도민일보 · 미디어팜  ← 여러 곳이 썼다
-  - 미디어팜: (재)고성문화관광재단(이사장 하학열)이 일본 후쿠오카에서 해외 현장 마케팅에 나서 경남고성공룡세계엑스포와 고성군 주요 관광자원을 알렸다. 고성군은 12월 15일부터 17일까지 2박 3일 동안 일본 후쿠오카에서 열린 '도시군 합동 후쿠오카 경남관광로드쇼'에 참가했다고 밝혔다.
-    http://www.mediafarm.kr/news/articleView.html?idxno=14895
-  - 경남도민일보: 고성문화관광재단(대표이사 김홍식)은 일본 관광객 유치를 위한 현지 활동을 벌였다. 재단은 지난 15일부터 2박 3일 동안 일본 후쿠오카에서 열린 ‘경남도와 시군 합
-    https://www.idomin.com/news/articleView.html?idxno=2022721
-
-### 마이리얼트립 "올해 항공·숙박·투어 예약 1위 모두 일본"
-- 매체 2곳 · 뉴스탭 · 아시아경제  ← 여러 곳이 썼다
-  - 아시아경제: 올해 해외여행 항공권과 숙박, 투어&amp;액티비티 예약 1위를 모두 일본 도시가 차지한 것으로 나타났다.
-    https://www.asiae.co.kr/article/2026122109523128282
-  - 뉴스탭: 마이리얼트립이 올해 1~11월 해외여행 상품 예약을 집계한 결과 항공권 1위는 후쿠오카, 숙박과 투어·액티비티 1위는 오사카였다. 일본이 각 부문 1위를 차지한
-    https://www.newstap.co.kr/news/articleView.html?idxno=340709
 
 ## 태국
 
@@ -144,6 +148,11 @@
   - 오마이포토: 7일간의 태국 여행 경로. 카오야이국립공원, 아유타야 유적지, 칸차나부리지역, 방콕 시내
     https://m.ohmynews.com/NWS_Web/Mobile/img_pg.aspx?CNTN_CD=IE003712483
 
+### 태국은 외국인 관광객에게 450바트의 관광세를 부과합니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: ANTD.VN - 태국 내각은 12월 5일, 관광 개발 자금 마련 및 관광객 보험 제공을 목적으로 외국인 관광객에게 450바트(약 13달러)의 관광세를 부과하는 방안을 승인했습니다.
+    https://www.vietnam.vn/ko/thai-lan-thu-phi-du-lich-450-baht-doi-voi-khach-nuoc-ngoai
+
 ### “새해맞이는 방콕에서”…1.4㎞ 불꽃쇼에 세계가 주목하는 차오프라야강
 - 매체 1곳 · 트래블바이크뉴스
   - 트래블바이크뉴스: [트래블바이크뉴스=김효설 기자] 태국 방콕이 세계적인 새해맞이 관광 명소로 도약하기 위한 연말 관광객 유치에 나선다. 방콕을 가로지르는 차오프라야강을 무대로 1.4㎞에 달하는 대규모 불꽃쇼와 국내외 아티스트 200여 명이 참여하는 공연이 펼쳐진다.
@@ -151,10 +160,12 @@
 
 ### Aman Nai Lert Bangkok – Hotel Review
 - 매체 1곳 · CN Traveller  ← 여러 곳이 썼다
+  - CN Traveller: This is our first-hand review of Aman Nai Lert Bangkok, including top tips for making the most of the hotel, and insights on the rooms, restaurants and bars, as
+    https://www.cntraveller.com/hotels/bangkok/aman-nai-lert-bangkok-thailand
+  - CN Traveller: Stylish without being snobbish; chic without being dull – this super-central Bangkok belle has it all.
+    https://www.cntraveller.com/hotels/bangkok/andaz-one-bangkok
   - CN Traveller: 
-    https://news.google.com/rss/articles/CBMifkFVX3lxTE5IWFE1Sk5MYzIyQ0w3Tld6VWJhYjd0VjVZbkxWam9HcFVMRlZPX3NaRnNXMWFpU1NDb2ZOc1lncUp5SHg5NWJVOVVEWEpZZVY3Ukp4WWUyNE9DdzhDVk0tY2REclNPd1E1X2hXbG11bEdCWlBUcmFOWVRzLXNOUQ?oc=5
-  - CN Traveller: 
-    https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZejFlRlpNZXJ5NGZ3TU1yNUVKZC1DcG5CXzYyZWtINXNuWFllQzNsSEVIZjNxUTNMazNmaUJmQ2ttY1htRkIyVm1VSl95R1pDeDBYclA5akh6Wmw0OXZMN3AwcEhxOWhFMHAxSg?oc=5
+    https://news.google.com/rss/articles/CBMickFVX3lxTE9NVEY5VmFXR3JiaEpsejd4YmFQNGJ2RzVNbHFucHpuM0oyUUtmYzE3Y0E5c1lnWEctay02cWI2ZTRGc1A4TmxoUGljZzAtaEFEdU1hYV8wYzN3c1NJWnB3cVNzSFhSUVROS0lQX2ViaW12UQ?oc=5
 
 ## 대만
 
@@ -193,6 +204,13 @@
   - LG헬로비전: 부산 관광업계가 겨울 비수기를 앞두고 내년 1분기 경기를 어둡게 내다봤지만, 외국인 관광객에 대한 기대는 여전히 높았습니다. 부산관광공사가 지역 관광업계 관계자 425명을 조사한 결과, 내년 1분기 외국인 관광객 경기전망지수는 139.5로 분야 가운데 가장 높았습니다.
     https://news.lghellovision.net/news/articleView.html?idxno=566809
 
+### 부산역에 관광기념품 통합매장 ‘부산슈퍼’ 문 열어
+- 매체 2곳 · 동아일보 · 아이뉴스24  ← 여러 곳이 썼다
+  - 아이뉴스24: 지역 대표 상품 한곳에&hellip;통합 브랜드 출범 온라인 구매&middot;역 수령&hellip;쇼핑 편의 강화 부산광역시를 찾은 관광객들이 지역 특색을 담은 기념품을 보다 쉽게 구매할 수 있는 공간이 부산역에 들어섰다.
+    http://www.inews24.com/view/9990273
+  - 동아일보: 부산의 특색을 담은 관광기념품을 한자리에서 구매할 수 있는 판매시설이 부산역에 문을 열었다. 부산시는 21일 부산 동구 부산역 유라시아플랫폼에 관광기념품 판매시설인 ‘부산슈퍼’를 개소했다고 밝혔다.
+    https://www.donga.com/news/Society/article/all/20261221/135242048/2
+
 ### 전주관광재단, 책으로 떠나는 전주 여행 ‘독서입덕구역’ 호응
 - 매체 2곳 · 전북도민일보 · 투데이안  ← 여러 곳이 썼다
   - 전북도민일보: 전주관광재단(대표이사 용선중)이 지난 18~19일 동문헌책도서관에서 운영한 ‘독서입덕구역’이 시민과 관광객들의 호응 속에 성황리 마무리됐다. ‘전주를 읽고, 듣고, 쓰는 여행’을 주제로 열린 이번 행사는 전주의 특화 관광자원인 도서관을 활용해 관광객에게 새로운 여행 경험을 제공하고 동문
@@ -206,13 +224,6 @@
     https://www.newsis.com/view/NISX20261221_0003917960
   - 아시아경제: 서해의 붉은 노을과 광활한 갯벌, 갈대숲이 어우러진 부안 줄포만이 국가생태관광지역으로 지정됐다.
     https://www.asiae.co.kr/article/2026122117120949173
-
-### 부산 관광업계 “내년 1분기 내국인은 주춤, 외국인 수요는 탄탄”
-- 매체 2곳 · 경향신문 · 서울경제  ← 여러 곳이 썼다
-  - 서울경제: 부산 관광업계가 내년 1분기 겨울 비수기를 앞두고 내국인 관광객 감소와 수익성 악화를 우려하면서도, 외국인 관광객 수요는 꾸준히 이어질 것으로 내다봤다. 부산관광공사가 지역 관광업계 관계자 425명을 대상으로 실시해 21일 발표한 ‘2026년 4분기 부산 관광업계 경기
-    https://www.sedaily.com/article/20129056
-  - 경향신문: 사상 최초 외국인 관광객 500만 명 달성을 앞둔 부산 관광업계가 내년 1분기 겨울 비수기를 앞두고 내국인 수요 감소와 수익성 악화를 우려하고 있는 것으로 조사됐다.
-    https://www.khan.co.kr/article/202612211539001/amp
 
 ## 여행업계
 
@@ -233,8 +244,17 @@
     http://www.ttlnews.com/news/articleView.html?idxno=3174188
   - 트래블데일리: 모두투어가 ‘2027년 경영 선포식’을 개최하고 ‘사업 체질 개선으로 질적·양적 동반 성장’을 내년도 경영방침으로 선포했다. 행사에는 우종웅 회장과 우준열 사장을 비롯한 주요 경영진과 자회사 대표 등이 참석해 2026년 사업 성과를 돌아보고, 2027년 핵심 경영 전략과 중장기 성장 방
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73111
-  - 한국정경신문: 
-    https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZeFdOWTM2QjZxLXBKbms0bE5sdFI0UW9DOWFnRUl2SzZ2SzVsUjRhTXQzaXRwV2xkYXpzLVdvYkN6cGtnYjdnYVc2TGtsVmlRdEE?oc=5
+  - 한국정경신문: [한국정경신문=최현준 기자] 모두투어가 여행 수요 회복세에 맞춰 사업 체질 개선으로 수익성을 높일 방침이다. 모두투어는 서울 중구 본사에서 ‘2027년 경영 선포식’을 열고 내년도 경영방침을 ‘사업 체질 개선으로 질적·양적 동반 성장’으로 확정했다고 21일 밝혔다.
+    https://kpenews.com/View.aspx?No=4368296
+
+### 예산 대흥슬로시티, 무장애 관광 우수관광지 선정…관광복지 성과 인정
+- 매체 3곳 · 뉴스티앤티 · 로컬투데이 · 중도일보  ← 여러 곳이 썼다
+  - 중도일보: 예산군 대흥슬로시티가 한국관광공사가 선정한 무장애 관광 모니터링 우수관광지에 이름을 올렸다. 장애인과 고령자 등 관광약자의 이동 편의와 안전한 여행 환경을 중시하는 관광정책이 성과.
+    https://m.joongdo.co.kr/view.php?key=20261221010007036
+  - 로컬투데이: [로컬투데이=류재민 기자] 예산군 대흥슬로시티가 한국관광공사 관광 분야 수상으로 지역관광 경쟁력을 입증했다. 21일 예산군에 따르면 지난 18일 서울 웨스틴 조선
+    https://www.localtoday.co.kr/news/articleView.html?idxno=418974
+  - 뉴스티앤티: 예산군 대흥슬로시티가 한국관광공사의 무장애 관광 모니터링 우수관광지에 선정되며 관광약자를 배려한 관광환경 조성 노력을 인정받았다. 21일 예산군에 따르면 대흥슬로시
+    https://www.newstnt.com/news/articleView.html?idxno=735245
 
 ### 교보문고, 여행 전문서점 '오디세이:K' 첫선
 - 매체 3곳 · 뉴스핌 · 파이낸셜뉴스 · 한국경제  ← 여러 곳이 썼다
@@ -244,15 +264,6 @@
     https://www.fnnews.com/news/202612211012110785
   - 뉴스핌: [서울=뉴스핌] 조한웅 기자 = 교보문고가 지난 18일 서울 종로구 내수동에 여행서점 '오디세이:K(ODYSSEY:K)'를 열었다. 오디세이:K는 교보문고의 큐레이션 역량을 여행 분야에 적용한 서비스다.
     https://www.newspim.com/news/view/20261221000753
-
-### 예산 대흥슬로시티, 무장애 관광 우수관광지 선정…관광복지 성과 인정
-- 매체 3곳 · 뉴스티앤티 · 로컬투데이 · 중도일보  ← 여러 곳이 썼다
-  - 중도일보: 예산군 대흥슬로시티가 한국관광공사가 선정한 무장애 관광 모니터링 우수관광지에 이름을 올렸다. 장애인과 고령자 등 관광약자의 이동 편의와 안전한 여행 환경을 중시하는 관광정책이 성과.
-    https://m.joongdo.co.kr/view.php?key=20261221010007036
-  - 로컬투데이: [로컬투데이=류재민 기자] 예산군 대흥슬로시티가 한국관광공사 관광 분야 수상으로 지역관광 경쟁력을 입증했다. 21일 예산군에 따르면 지난 18일 서울 웨스틴 조선
-    https://www.localtoday.co.kr/news/articleView.html?idxno=418974
-  - 뉴스티앤티: 
-    https://news.google.com/rss/articles/CBMiakFVX3lxTE5RVkdhMXNVclJMZjJxZko1WlhHbXlrOVBJZjZtZXl0VHF5OEkxdUJ1LVU0SUxIOVZHQkpNZTlVdEdNR2dHLU9XR1RRbUViQmZLX3JTVzV1ZElXdDlsbUxjRndmbDR4Rld1dnc?oc=5
 
 ### 호텔신라 주차장 '빈 땅'으로 봐…法 "세금 3219만원 취소"
 - 매체 3곳 · 노컷뉴스 · 뉴시스 · 연합뉴스  ← 여러 곳이 썼다
@@ -271,6 +282,15 @@
     https://www.hankyung.com/article/2026121761697
   - 국민일보: 통합 대한항공이 출범한 17일 서울 강서구 대한항공 본사에서 임원 및 부서장들이 통합 첫 출근하는 대한항공 직원들을 환영하고 있다. 대한항공이 6년 1개월간의 아시아나항공 인수·합병 절차를 마무리하고 오늘 통합 대한항공으로 새 출발한다.
     https://www.kmib.co.kr/article/20261217500124
+
+### 걸그룹 엔믹스와 이스타항공 신규 리버리 1호기
+- 매체 3곳 · 서울경제 · 아시아경제 · 이데일리  ← 여러 곳이 썼다
+  - 서울경제: 15일 서울 강서구 서울김포비즈니스항공센터 격납고에서 이스타항공의 신규 리버리 1호기가 공개된 가운데 걸그룹 엔믹스와 승무원들이 새로운 유니폼을 입고 기념촬영을 하고 있다.
+    https://www.sedaily.com/article/20126915
+  - 아시아경제: 15일 서울 강서구 김포공항 격납고에서 진행된 이스타항공 신규 리버리 1호기 공개 행사에서 승무원들이 포즈를 .
+    https://www.asiae.co.kr/article/2026121517283393429
+  - 이데일리: 걸그룹 엔믹스가 15일 서울 강서구 김포공항 격납고에서 진행된 이스타항공 신규 리버리 1호기 공개 행사에서 기념촬영을 하고 있다. 걸그룹 엔믹스가 15일 서울 강서구 김포공항 격납고에서 진행된 이스타항공 신규 리버리 1호기 공개 행사에서 기념촬영을 하고 있다.
+    https://www.edaily.co.kr/News/Read?newsId=03647366645678848&mediaCodeNo=257
 
 ### 하나투어, 고객 평가로 뽑은 올해의 여행상품은?…29개 선정·시상
 - 매체 2곳 · 투어코리아 · 트래블데일리  ← 여러 곳이 썼다
@@ -293,20 +313,20 @@
   - 트래블데일리: 롯데관광개발은 비즈니스 클래스 항공과 크루즈 여행을 결합한 ‘알래스카 크루즈 패키지’를 선보인다. 이번 상품은 인천에서 시애틀까지 알래스카 항공 비즈니스 클래스를 이용해 이동한 후, 현지에서 크루즈에 탑승해 7박을 보내며 알래스카의 주요 자연 명소와 기항지를 둘러보는 8박 10일 일정이
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73101
 
-### 구암서원·칠성야시장 등 '북구7성'…대구 북구 대표 관광명소 선정
-- 매체 2곳 · TTL뉴스 · 뉴스1  ← 여러 곳이 썼다
-  - 뉴스1: 
-    https://www.news1.kr/local/daegu-gyeongbuk/6394213
-  - TTL뉴스: 대구 북구청은 대표 관광자원인 ‘대구 북구 관광 길잡이, 북구7성’을 최종 선정했다. 북구7성에 선정된 곳은 서리지 수변생태공원, 구암동고분군·팔거산성, 운암지 수변공원, 금호강 하중도, 침산정, 구암서원, 칠성야시장 등 7곳이다.
-    http://www.ttlnews.com/news/articleView.html?idxno=3174386
-
-## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 28건)
+## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 29건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
 
-- [2026-12-21·여행업계] 서울 밖에서 더 가파른 성장세…데이터로 본 방한 외국인 여행객 변화상
-  https://news.google.com/rss/articles/CBMickFVX3lxTE9fVEs2Wl9DV2hSdDV4VjY2SDZoS09fcG5RWElTaDdrX0c3Um03WGJ2SElMdmVIYURBdzg2Uk1lQlpIOW9lZ3NxU2x0YW5IQll1bFYxMnJIY2FUWHNET2tmYUlvelIxdWtQVmJ6cm1sZU9Rdw?oc=5
+- [2026-12-22·여행업계] “공고 전에 채용한 직원도 지원받나요” 2027 KATA 인바운드 지원사업 미리보기
+  일자리 지원 사업 공고 전에 채용한 직원도 인건비를 지원받을 수 있을까? 다른 정부 일자리 지원사업과 중복 수급은 가능할까?
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500962
+- [2026-12-22·여행업계] 서울 밖에서 더 가파른 성장세…데이터로 본 방한 외국인 여행객 변화상
+  올해 글로벌 온라인 여행사(OTA) 트립닷컴의 방한 여행상품 판매가 증가한 가운데 서울 외 지역의 성장세가 두드러졌다. 숙박과 관광·체험 상품은 물론 렌터카 수요
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500971
+- [2026-12-22·여행업계] 일정표만 넣으면 1분 만에 팀 전용 예약 사이트 완성
+  맞춤여행·인센티브여행 일정표를 입력하면 팀별 전용 예약 웹사이트를 자동으로 만들어주는 AI 솔루션이 공개를 앞두고 있다. 여행업 업무자동화 SaaS 플랫폼 ‘큐잉(Q-ing)’을 운영하는 요비서가 맞춤여행 전용 웹사이트 자동 생성 서비스 ‘큐링크(Q-Link)’를 내년 1월 선보인다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=500965
 - [2026-12-21·여행업계] 환율 1,500원 뚫고 기름값 고공행진…고비용에 출렁인 여행산업
   5월이 되자 여행업계는 숫자와 체감이 정반대로 움직이는 기묘한 상황을 맞았다. 1분기 성적표는 화려했지만 현장은 비상경영 중이었다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500926
@@ -447,12 +467,6 @@
 - ✅ [2026-12-11·여행업계] 기금사업예산 두 배 확보한 KATA, 65억 원 어디에 쓰나?
   한국여행업협회(KATA)가 2027년도 문화체육관광부 기금보조사업 예산 65억 원을 확보했다. 올해보다 두 배 늘어난 규모로, 기존 여행업 기반조성 사업에 더해 일자리 지원과 지방관광 활성화, 해외시장 개척 등 신규 사업을 추진한다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500902
-- [2026-12-11·여행업계] 크리스마스이브엔 혼자 온 여행자끼리 모인다 [주간 여행산업 동향]
-  여행사 부문중국 무비자 연장 맞춰 상반기 선점노랑풍선이 중국의 무비자 입국 정책 연장에 맞춰 2027년 상반기 출발 상품을 대상으로 얼리버드 기획전을 진행한다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500909
-- ✅ [2026-12-11·여행업계] 관광특구 두 종류로 나눈다…지역관광 판도 바뀔까
-  관광특구를 지역거점과 글로벌 관광특구로 구분하고, 지방공항을 중심으로 여러 지역을 연결하는 초광역 관광권을 육성하는 방안이 추진된다. 외래관광객의 수도권 집중을 완화하고 지역관광을 활성화하기 위한 제도 개편이다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500900
 
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
@@ -515,7 +529,7 @@
     https://www.khanews.com/news/articleView.html?idxno=254467
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 33개 확인, 사진 줄 3개)
+(자유 이용 사진: 이름 후보 33개 확인, 사진 줄 2개)
 
 ### 🔥 화제(매체 37곳) [movie] '어벤져스: 둠스데이'·'듄: 파트 3' 주말 관객 94%…극장 매출 전주 4.2배 [12월 18~20일 주말 영화 박스오피스]
 - 매체 3곳 · ER 이코노믹리뷰 · 국제신문 · 톱스타뉴스  ← 여러 곳이 썼다
@@ -556,10 +570,24 @@
   - 브레이크뉴스: 
     http://www.breaknews.com/1262290
 
+### 🔥 화제(매체 5곳) [drama] 쿠팡플레이, 연말·새해 라인업 공개…‘해리 포터’ 국내 독점·‘가족계획2’·‘신의 구슬’까지
+- 매체 2곳 · 지피코리아 · 톱스타뉴스  ← 여러 곳이 썼다
+  - 톱스타뉴스: 쿠팡플레이가 12월과 연말연시를 맞아 ‘스마일 클리닉’·‘저스트 메이크업2’·‘가족계획2’와 사극 ‘신의 구슬’, 12월 25일 국내 독점 공개되는 HBO 오리지널 시리즈 ‘해리 포터’ 등 대작 라인업과 콘서트·스포츠 생중계를 선보인다.
+    https://www.topstarnews.net/news/articleView.html?idxno=16305916
+  - 지피코리아: 쿠팡플레이가 연말을 맞아 오리지널 시리즈와 예능, 글로벌 독점작부터 콘서트와 스포츠 중계까지 다양한 콘텐츠를 선보인다. 예능 라인업에서는 시트콤 ‘스마일 클리닉’과 서바이벌 ‘저스트 메이크업’ 시즌2가 공개 중이다.
+    https://www.gpkorea.com/news/articleView.html?idxno=149841
+
 ### 🔥 화제(매체 4곳) [movie] '둠스데이', 개봉 첫 주 1.3조 원 수익 기록…"역대 최고 북미 오프닝" [투데이픽]
 - 매체 1곳 · 파이낸셜포스트
   - 파이낸셜포스트: 영화 '어벤져스: 둠스데이'가 역대 최고 북미 오프닝 성적을 갈아치웠다. 북미 영화 흥행 통계사이트 박스오피스 모조에 따르면 지난 18일(이하 현지시간) 개봉한 '
     https://www.financialpost.co.kr/news/articleView.html?idxno=307957
+
+### 🔥 화제(매체 3곳) [movie] [영상] 김민호-남태우, 원년 멤버로 영화 개봉까지…'신병' IP 인기 비결은?(신병 더 무비)
+- 매체 2곳 · iMBC 연예 · 스타뉴스  ← 여러 곳이 썼다
+  - iMBC 연예: 배우 김민호, 남태우가 '신병' 시리즈의 원년 멤버로 '신병' IP 인기에 관해 답했다. 12월 21일 오후 서울 용산구 한강대로 CGV 용산아이파크몰에서 영화 '신병 더 무비: 군병원에 귀신이 산다' 언론시사회가 열렸다.
+    https://enews.imbc.com/News/RetrieveNewsInfo/528860
+  - 스타뉴스: '신병 더 무비, 관객들에게 충성! ' - 사진 19장.
+    https://www.starnewskorea.com/media/photo/202612211625145402
 
 ### 🔥 화제(매체 3곳) [startrip] '냉장고를 부탁해' 페이커·아이유 동반 출연...내년 1월 3일 첫 방송
 - 매체 2곳 · 문화뉴스 · 연합뉴스  ← 여러 곳이 썼다
@@ -569,21 +597,8 @@
   - 연합뉴스: (서울=연합뉴스) 장진리 기자 = 리그 오브 레전드(LoL) 프로게이머 '페이커' 이상혁과 가수 아이유가 예능으로 만난다.
     https://www.yna.co.kr/view/AKR20261221069300005
 
-### 🔥 화제(매체 3곳) [startrip] ‘놀면 뭐하니’ 로이킴, 95 서울가요제 대상 영예…김민석 금상·미나미 인기상
-- 매체 2곳 · iMBC 연예 · 제민일보  ← 여러 곳이 썼다
-- 사진(자유 이용, 로이킴): `![로이킴 · 사진 dispatchsns · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/1/13/180531_%EB%A1%9C%EC%9D%B4%ED%82%B4.jpg)`
-  - 제민일보: 가수 로이킴이 MBC 예능 ‘놀면 뭐하니? ’의 ‘95 서울가요제’에서 대상의 영예를 안았다.
-    https://www.jemin.com/news/articleView.html?idxno=853310
-  - iMBC 연예: 
-    https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXX3lfXy1acjhRTmF6R0lCbm1jSlJxM2ZQcDQwVlVKYko2UEQ5U19YUTRaRWlGMHVGMHhTMnBkTEJpQVgxc3VZYnBzZVlRZUltZEVfd1lEcnZHT3FFWWtkRQ?oc=5
-
-### [movie] [영상] 김민호-남태우, 원년 멤버로 영화 개봉까지…'신병' IP 인기 비결은?(신병 더 무비)
-- 매체 1곳 · iMBC 연예
-  - iMBC 연예: 배우 김민호, 남태우가 '신병' 시리즈의 원년 멤버로 '신병' IP 인기에 관해 답했다. 12월 21일 오후 서울 용산구 한강대로 CGV 용산아이파크몰에서 영화 '신병 더 무비: 군병원에 귀신이 산다' 언론시사회가 열렸다.
-    https://enews.imbc.com/News/RetrieveNewsInfo/528860
-
 ---
-거리 111건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 112건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -592,65 +607,65 @@
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
 (검색어 34개 · 고른 영상 15개)
 
+## Stray Kids “Irreplaceable" M/V Teaser
+- 채널 JYP Entertainment · 조회수 1,079,652회 · 6일 전
+- `@youtube VZpDviIBfdE` · https://www.youtube.com/watch?v=VZpDviIBfdE
+
 ## [2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)
-- 채널 JYP Entertainment · 조회수 831,790회 · 6일 전
+- 채널 JYP Entertainment · 조회수 835,467회 · 6일 전
 - `@youtube 3BC0rZOa7ck` · https://www.youtube.com/watch?v=3BC0rZOa7ck
 
 ## [41화 선공개] 네가 왜 거기서 나와 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 601,063회 · 1일 전
+- 채널 KBS Drama · 조회수 602,996회 · 1일 전
 - `@youtube pdBLecBOyPE` · https://www.youtube.com/watch?v=pdBLecBOyPE
 
 ## 오랜만에 예능 프로그램에서 섭외를 받고 녹화를 하러 왔는데... 쟁쟁한 출연자들 사이에서 긴장한 선근 씨. 표정관리가 안 된다. [인간극장] KBS 261216 방송
-- 채널 KBS 교양 · 조회수 449,622회 · 5일 전
+- 채널 KBS 교양 · 조회수 451,282회 · 5일 전
 - `@youtube CzHtJ68c4ds` · https://www.youtube.com/watch?v=CzHtJ68c4ds
 
-## ＂무진이 엄마야＂진경의 정체를 알게 된 류승수 [사랑이 온다] | KBS 261220 방송
-- 채널 KBS Drama · 조회수 403,868회 · 1일 전
-- `@youtube oGz2zZ5HnMU` · https://www.youtube.com/watch?v=oGz2zZ5HnMU
-
 ## [기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0
-- 채널 tvN DRAMA · 조회수 368,916회 · 1일 전
+- 채널 tvN DRAMA · 조회수 430,173회 · 1일 전
 - `@youtube wsoCZC_kvz8` · https://www.youtube.com/watch?v=wsoCZC_kvz8
 
-## [전지적 참견 시점 430회 예고] 두 아이의 엄마 강소라의 이중생활👼 & 리센느를 만난 성공한 덕후 김성규💖, MBC 261226 방송
-- 채널 MBCentertainment · 조회수 310,077회 · 2일 전
-- `@youtube 4DmXKQEWqVc` · https://www.youtube.com/watch?v=4DmXKQEWqVc
-
 ## [12월 22일 예고] ‘GOOD 파트너’ 장나라×김혜윤, 크리스마스 앞두고 틈 친구들에게 닥친 위기🔥
-- 채널 SBS Entertainment · 조회수 299,317회 · 6일 전
+- 채널 SBS Entertainment · 조회수 300,224회 · 6일 전
 - `@youtube bRUKWJVzlUs` · https://www.youtube.com/watch?v=bRUKWJVzlUs
 
 ## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 296,828회 · 4일 전
+- 채널 KBS Drama · 조회수 298,332회 · 4일 전
 - `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
 
-## ＂한 번만 살려주세요＂진경에게 부탁하는 안희연 [사랑이 온다] | KBS 261219 방송
-- 채널 KBS Drama · 조회수 224,590회 · 2일 전
-- `@youtube BPERDmyE-qk` · https://www.youtube.com/watch?v=BPERDmyE-qk
-
-## [달려라 김선근] (7/15) [인간극장/Screening Humanity] | KBS 261216 방송
-- 채널 KBS HUMAN : 뭉클티비 · 조회수 211,016회 · 5일 전
-- `@youtube QRiHqQYodgI` · https://www.youtube.com/watch?v=QRiHqQYodgI
-
-## [달려라 김선근] (3/15) [인간극장/Screening Humanity] | KBS 261214 방송
-- 채널 KBS HUMAN : 뭉클티비 · 조회수 203,189회 · 7일 전
-- `@youtube kjcxJH5yJ0g` · https://www.youtube.com/watch?v=kjcxJH5yJ0g
+## 5년 만에 돌아온 선박. 바닥 열었다가 경악한 청소 아주머니｜8일 만에 초대형 선박 새 걸로 만들기｜극한직업｜#골라듄다큐
+- 채널 EBSDocumentary (EBS 다큐) · 조회수 205,273회 · 2일 전
+- `@youtube xrNt5ed_qfA` · https://www.youtube.com/watch?v=xrNt5ed_qfA
 
 ## ［41회 예고］나만 빠져주면 되는 건가 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 191,842회 · 2일 전
+- 채널 KBS Drama · 조회수 192,700회 · 2일 전
 - `@youtube z5Vzr6ECwsA` · https://www.youtube.com/watch?v=z5Vzr6ECwsA
 
 ## ［42회 예고］너희들이 하면 로맨스고 내가 하면 불륜이냐 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 160,037회 · 1일 전
+- 채널 KBS Drama · 조회수 164,856회 · 1일 전
 - `@youtube psLn51cKvTI` · https://www.youtube.com/watch?v=psLn51cKvTI
 
 ## [가족관계증명서 105회 예고] ＂엄청난 선물을 들고 올 거니까＂, MBC 261221 방송
-- 채널 MBCdrama · 조회수 129,968회 · 3일 전
+- 채널 MBCdrama · 조회수 130,731회 · 3일 전
 - `@youtube 4bBAVr7zIXc` · https://www.youtube.com/watch?v=4bBAVr7zIXc
 
-## [80화 예고] 사람 정리는 이렇게 하는 거야 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 127,157회 · 6일 전
-- `@youtube kzitzS161hM` · https://www.youtube.com/watch?v=kzitzS161hM
+## [81화 예고] 내가 고작 할 수 있는 게 이런 거 밖에는 없어 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 116,195회 · 5일 전
+- `@youtube 48DPfVUOpJE` · https://www.youtube.com/watch?v=48DPfVUOpJE
+
+## [12화 예고] 신라가 너희를 이길 수도 있는 것 아니겠는가 [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 98,050회 · 2일 전
+- `@youtube o-tXR-FlfIU` · https://www.youtube.com/watch?v=o-tXR-FlfIU
+
+## 신의 구슬 7회 예고편 - 지금부터 포로가 된 전우를 구하러 명주로 간다
+- 채널 JTBC Drama · 조회수 86,789회 · 1일 전
+- `@youtube GPTxzY3Ytv0` · https://www.youtube.com/watch?v=GPTxzY3Ytv0
+
+## [가족관계증명서 103회 예고] ＂이용당한 거라고요＂, MBC 261217 방송
+- 채널 MBCdrama · 조회수 81,517회 · 5일 전
+- `@youtube GpGHwaJojnQ` · https://www.youtube.com/watch?v=GpGHwaJojnQ
 
 
 

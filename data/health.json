@@ -576,11 +576,10 @@
     },
     {
       "date": "2026-12-22",
-      "collected": 4266,
-      "published": 185,
-      "ours": 3,
+      "collected": 4255,
+      "published": 299,
+      "ours": 7,
       "failed_sources": [
-        "gn_ent_ott",
         "guam_pdn",
         "guam_post",
         "kr_hotelavia",
