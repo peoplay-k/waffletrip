@@ -19,6 +19,7 @@ sources:
 status: published
 published_id: c-dec8c13c14df5e41f7487442d291763f89d1cebd
 published_on: '2026-12-23'
+photo: /img/ai/20261223_japan_aerok-cheongju-kumamoto-first-flight.webp
 ---
 청주에서 일본 구마모토로 가는 정기노선이 열렸다.
 에어로케이는 22일 첫 비행을 마치고 주 3회 운항에 들어갔다.

@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-09561eed7fd30779bd7b3f669d667a812cbe1dd5
 published_on: '2026-12-23'
+photo: /img/ai/20261223_industry_noranpoongsun-ny-semi-package-honeymoon.webp
 ---
 노랑풍선이 뉴욕을 무대로 한 신혼여행 상품 '로맨틱 뉴욕 세미팩 허니문 7일'을 출시했다. 자유여행에 전용 차량 투어와 전문 사진 촬영을 더한 구성이다.
 

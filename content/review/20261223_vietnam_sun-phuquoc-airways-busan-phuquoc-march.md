@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-32c435cbfba479b4847580911e07d9b1dd0519e2
 published_on: '2026-12-23'
+photo: /img/ai/20261223_vietnam_sun-phuquoc-airways-busan-phuquoc-march.webp
 ---
 베트남 썬푸꾸옥항공이 부산과 푸꾸옥을 잇는 신규 직항 노선의 항공권 판매에 들어갔다. 노선은 내년 3월 말 문을 열고 매일 왕복 1회 운항한다.
 

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-b8c15e5fc4b399e512ad47ebcfbc29cd2a35f724
 published_on: '2026-12-22'
+photo: /img/ai/20261222_stage_national-symphony-2027-season-opening.webp
 ---
 국립심포니오케스트라가 새 시즌의 문을 연다. 2027년 1월 20일 수요일 오후 7시 30분, 예술의전당 콘서트홀에서 '2027 시즌 오프닝 콘서트'를 연다.
 

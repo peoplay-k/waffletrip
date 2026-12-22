@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-bed1dcb5d0b5c6ff1ef024594d2ee02f30814239
 published_on: '2026-12-23'
+photo: /img/ai/20261223_industry_hotelscombined-kayak-2027-trend-flow.webp
 ---
 호텔스컴바인과 카약이 2027년 여행 트렌드를 내놨다.
 이름은 'F.L.O.W'다.

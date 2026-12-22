@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-9ac3818bc371ef817dbd9c2b47952cd6f61c07e8
 published_on: '2026-12-22'
+photo: /img/ai/20261222_taiwan_hualien-moovo-ebike-yearend-tourism.webp
 ---
 대만 동부 해안의 화롄현이 공공 전기자전거를 앞세운 친환경 관광에 힘을 싣는다. 연말 축제도 이 흐름에 맞춰 연다.
 

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-06be3a9d02694737218dfc15e936f84ae7388bb9
 published_on: '2026-12-23'
+photo: /img/ai/20261223_industry_shilla-duty-free-changi-cosmetics-2030.webp
 ---
 신라면세점이 싱가포르 창이공항 화장품·향수 면세사업을 2030년 3월까지 이어간다. 창이공항그룹(CAG)과 운영 계약을 2년 연장했다.
 

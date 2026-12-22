@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-ea1b261ac8fd8b9e351e6ffef103ea86911dcb4e
 published_on: '2026-12-23'
+photo: /img/ai/20261223_tv_kbs1-human-theater-gyeongseong-garden-part3.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 회차 · 경성 씨네 꿈꾸는 정원 3부

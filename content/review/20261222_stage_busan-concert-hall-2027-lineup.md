@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-497ec183145c8e000f504c9aa29a775be35a604f
 published_on: '2026-12-22'
+photo: /img/ai/20261222_stage_busan-concert-hall-2027-lineup.webp
 ---
 부산콘서트홀의 2027년 무대가 윤곽을 드러냈다. 클래식부산은 21일 내년 기획공연 라인업을 발표했다.
 
