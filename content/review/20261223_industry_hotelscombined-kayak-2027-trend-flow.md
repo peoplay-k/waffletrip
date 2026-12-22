@@ -7,12 +7,15 @@ kind: 보도자료
 title: 호텔스컴바인·카약, 2027 여행 트렌드 'F.L.O.W' 발표…한국인 짧게, 외국인 길게
 source_name: ''
 source_url: ''
-summary: 호텔스컴바인과 카약이 2027년 여행 트렌드 'F.L.O.W'를 발표했다. 한국인은 짧고 잦은 해외여행, 외국인은 장기 방한이 특징이다. 검색 데이터에서 일본과 남유럽 관심이 커졌다.
+summary: 호텔스컴바인과 카약이 2027년 여행 트렌드 'F.L.O.W'를 발표했다. 한국인은 짧고 잦은 해외여행, 외국인은 장기 방한이 특징이다.
+  검색 데이터에서 일본과 남유럽 관심이 커졌다.
 sources:
-  - http://www.ttlnews.com/news/articleView.html?idxno=3174156
-  - https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22684
-  - https://www.newsian.co.kr/news/articleView.html?idxno=103545
-status: approved
+- http://www.ttlnews.com/news/articleView.html?idxno=3174156
+- https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22684
+- https://www.newsian.co.kr/news/articleView.html?idxno=103545
+status: published
+published_id: c-bed1dcb5d0b5c6ff1ef024594d2ee02f30814239
+published_on: '2026-12-23'
 ---
 호텔스컴바인과 카약이 2027년 여행 트렌드를 내놨다.
 이름은 'F.L.O.W'다.

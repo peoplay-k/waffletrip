@@ -7,15 +7,18 @@ kind: 해설
 title: 에어로케이, 청주~구마모토 정기노선 취항…주 3회, 11번째 일본 노선
 source_name: ''
 source_url: ''
-summary: 에어로케이가 22일 청주~구마모토 정기노선 첫 운항에 들어갔다. 월·수·금 주 3회, 180석 A320-200이 투입된다. 청주공항의 11번째 일본 노선이다.
+summary: 에어로케이가 22일 청주~구마모토 정기노선 첫 운항에 들어갔다. 월·수·금 주 3회, 180석 A320-200이 투입된다. 청주공항의
+  11번째 일본 노선이다.
 sources:
-  - http://www.cbnews.kr/news/articleView.html?idxno=247637
-  - https://www.wide-news.kr/14717
-  - https://www.megaccnews.com/news/articleView.html?idxno=26530
-  - https://www.seoul.co.kr/news/society/2026/12/22/20261222500153
-  - https://www.khan.co.kr/article/202612221424001
-  - https://www.goodmorningcc.com/news/articleView.html?idxno=458177
-status: approved
+- http://www.cbnews.kr/news/articleView.html?idxno=247637
+- https://www.wide-news.kr/14717
+- https://www.megaccnews.com/news/articleView.html?idxno=26530
+- https://www.seoul.co.kr/news/society/2026/12/22/20261222500153
+- https://www.khan.co.kr/article/202612221424001
+- https://www.goodmorningcc.com/news/articleView.html?idxno=458177
+status: published
+published_id: c-dec8c13c14df5e41f7487442d291763f89d1cebd
+published_on: '2026-12-23'
 ---
 청주에서 일본 구마모토로 가는 정기노선이 열렸다.
 에어로케이는 22일 첫 비행을 마치고 주 3회 운항에 들어갔다.
