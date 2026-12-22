@@ -4,16 +4,19 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "노랑풍선, '로맨틱 뉴욕 세미팩 허니문 7일' 출시…스냅 촬영 결합"
+title: 노랑풍선, '로맨틱 뉴욕 세미팩 허니문 7일' 출시…스냅 촬영 결합
 source_name: ''
 source_url: ''
-summary: 노랑풍선이 도시 관광과 사진 촬영을 결합한 '로맨틱 뉴욕 세미팩 허니문 7일'을 내놓았다. 유나이티드항공 인천~뉴욕 직항에 맨해튼 첼시 호텔 5박을 포함한다. 휴양지 중심 신혼여행을 넓히는 상품이다.
+summary: 노랑풍선이 도시 관광과 사진 촬영을 결합한 '로맨틱 뉴욕 세미팩 허니문 7일'을 내놓았다. 유나이티드항공 인천~뉴욕 직항에 맨해튼
+  첼시 호텔 5박을 포함한다. 휴양지 중심 신혼여행을 넓히는 상품이다.
 sources:
-  - https://www.newspim.com/news/view/20261222000158
-  - https://www.pinpointnews.co.kr/news/articleView.html?idxno=516631
-  - http://www.kdfnews.com/news/articleView.html?idxno=192630
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=73116
-status: approved
+- https://www.newspim.com/news/view/20261222000158
+- https://www.pinpointnews.co.kr/news/articleView.html?idxno=516631
+- http://www.kdfnews.com/news/articleView.html?idxno=192630
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=73116
+status: published
+published_id: c-09561eed7fd30779bd7b3f669d667a812cbe1dd5
+published_on: '2026-12-23'
 ---
 노랑풍선이 뉴욕을 무대로 한 신혼여행 상품 '로맨틱 뉴욕 세미팩 허니문 7일'을 출시했다. 자유여행에 전용 차량 투어와 전문 사진 촬영을 더한 구성이다.
 

@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'서장훈의 이웃집 백만장자' 누적 판매 1억 병 국내 최초 참치액 개발자 이재한 출연"
+title: '''서장훈의 이웃집 백만장자'' 누적 판매 1억 병 국내 최초 참치액 개발자 이재한 출연'
 source_name: ''
 source_url: ''
-summary: EBS '서장훈의 이웃집 백만장자'가 23일 밤 9시 55분 국내 최초 참치액 개발자 이재한 편을 방송한다. 누적 판매 1억 병을 넘긴 이야기를 다룬다. 10억 원어치 참치가 쌓인 보관 창고도 공개된다.
+summary: EBS '서장훈의 이웃집 백만장자'가 23일 밤 9시 55분 국내 최초 참치액 개발자 이재한 편을 방송한다. 누적 판매 1억 병을
+  넘긴 이야기를 다룬다. 10억 원어치 참치가 쌓인 보관 창고도 공개된다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005747168
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005747168
+status: published
+published_id: c-51a1338bee6e60550814599a29788fed2c82fe68
+published_on: '2026-12-23'
 ---
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 서장훈의 이웃집 백만장자 | 회차 · 참치액 개발자 이재한 편

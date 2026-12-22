@@ -4,15 +4,18 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "신라면세점, 싱가포르 창이공항 화장품·향수 면세사업 2년 연장"
+title: 신라면세점, 싱가포르 창이공항 화장품·향수 면세사업 2년 연장
 source_name: ''
 source_url: ''
-summary: 신라면세점이 싱가포르 창이공항그룹과 화장품·향수 면세사업 운영 계약을 2년 연장했다. 2028년 4월부터 2030년 3월까지 4개 터미널에서 매장 22곳을 운영한다. 면적은 약 7,700㎡다.
+summary: 신라면세점이 싱가포르 창이공항그룹과 화장품·향수 면세사업 운영 계약을 2년 연장했다. 2028년 4월부터 2030년 3월까지 4개
+  터미널에서 매장 22곳을 운영한다. 면적은 약 7,700㎡다.
 sources:
-  - http://www.kdfnews.com/news/articleView.html?idxno=192609
-  - https://www.asiae.co.kr/article/2026122208311605758
-  - https://www.newspim.com/news/view/20261222000155
-status: approved
+- http://www.kdfnews.com/news/articleView.html?idxno=192609
+- https://www.asiae.co.kr/article/2026122208311605758
+- https://www.newspim.com/news/view/20261222000155
+status: published
+published_id: c-06be3a9d02694737218dfc15e936f84ae7388bb9
+published_on: '2026-12-23'
 ---
 신라면세점이 싱가포르 창이공항 화장품·향수 면세사업을 2030년 3월까지 이어간다. 창이공항그룹(CAG)과 운영 계약을 2년 연장했다.
 

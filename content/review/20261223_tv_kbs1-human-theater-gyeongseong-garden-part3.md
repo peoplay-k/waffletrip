@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'인간극장' 경성 씨네 꿈꾸는 정원 3부, 동화 구연 꼬마 손님과 영월 김장"
+title: '''인간극장'' 경성 씨네 꿈꾸는 정원 3부, 동화 구연 꼬마 손님과 영월 김장'
 source_name: ''
 source_url: ''
-summary: KBS1 '인간극장' '경성 씨네 꿈꾸는 정원'이 23일 오전 7시 50분 3부를 방송한다. 농원에 찾아온 꼬마 손님과 영월의 김장철 가족 모임이 담긴다. 방송은 25일까지 이어진다.
+summary: KBS1 '인간극장' '경성 씨네 꿈꾸는 정원'이 23일 오전 7시 50분 3부를 방송한다. 농원에 찾아온 꼬마 손님과 영월의 김장철
+  가족 모임이 담긴다. 방송은 25일까지 이어진다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/human
-status: approved
+- https://program.kbs.co.kr/1tv/culture/human
+status: published
+published_id: c-ea1b261ac8fd8b9e351e6ffef103ea86911dcb4e
+published_on: '2026-12-23'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 회차 · 경성 씨네 꿈꾸는 정원 3부
