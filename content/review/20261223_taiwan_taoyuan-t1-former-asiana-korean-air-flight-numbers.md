@@ -14,10 +14,11 @@ sources:
 - https://www.newsis.com/view/NISX20261217_0003913562
 - http://www.ggilbo.com/news/articleView.html?idxno=1199787
 - https://www.chosun.com/economy/industry-company/2026/12/17/RTR36TIZZ5GEZBJETTZ54I7LY4/
-status: approved
+status: published
 photo: /img/ai/20261223_taiwan_taoyuan-t1-former-asiana-korean-air-flight-numbers.webp
+published_id: c-ba1854fa2bb79c6f8978e5eba5f378a686eb587f
+published_on: '2026-12-23'
 ---
-
 타이베이를 오가는 한국 노선 이용법이 달라졌다.
 17일 통합 대한항공이 출범하면서다.
 아시아나항공 'OZ' 편명은 16일 밤 마지막 운항으로 막을 내렸다.

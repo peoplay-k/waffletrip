@@ -15,10 +15,11 @@ sources:
 - https://www.jnilbo.com/news/articleView.html?idxno=90000096050
 - https://enews.imbc.com/News/RetrieveNewsInfo/528033
 - https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJOTlFaE9TMVpCU2Y4cEI2X25GYnZwMXFoUTh0MjNhdlR1MzN3THdGUnZVM0JoTWpGaDNnV3FYNnd4SVhqMEt1RFd3OXdrbVdzYmE5WnBoLVU5eVNxMHFqVFNCME4wZW1f0gFuQVVfeXFMTWFhaW9Rd1czRC1uYWdheDI2QzEza0lqaWgzWURDUXlXYWw1VUdmWFpsbjRCWHB6MUk5b1BSOEhTcTZxaGVjYWtrTDdxVWc0bDRLWElUbEtETUowZmdvOGFPX3FIZUd3NEJaVDNDc2c?oc=5
-status: approved
+status: published
 photo: /img/ai/20261223_drama_disneyplus-2027-korean-lineup-11.webp
+published_id: c-5695c2e3378a045f3adddd9eae10f65a6abd2640
+published_on: '2026-12-23'
 ---
-
 디즈니+가 내년 한국 오리지널 라인업을 내놨다.
 디즈니+는 22일 2027년에 공개할 한국 콘텐츠 11편을 발표했다.
 드라마가 6편, 예능이 5편이다.

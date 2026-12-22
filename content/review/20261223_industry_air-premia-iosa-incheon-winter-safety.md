@@ -7,17 +7,19 @@ kind: 해설
 title: 연말 성수기 앞 항공 안전 점검…에어프레미아 IOSA 재인증, 인천공항 합동 점검
 source_name: ''
 source_url: ''
-summary: 에어프레미아가 국제항공운송협회의 안전평가 IOSA를 다시 통과했다. 2024년 12월 첫 인증 뒤 2년 만이다. 인천공항공사는 20여 개 항공·조업사와 겨울 성수기 안전 점검에 나섰다.
+summary: 에어프레미아가 국제항공운송협회의 안전평가 IOSA를 다시 통과했다. 2024년 12월 첫 인증 뒤 2년 만이다. 인천공항공사는 20여
+  개 항공·조업사와 겨울 성수기 안전 점검에 나섰다.
 sources:
 - https://www.pinpointnews.co.kr/news/articleView.html?idxno=516606
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73113
 - https://www.asiae.co.kr/article/2026122208485454613
 - https://www.tournews21.com/news/articleView.html?idxno=151009
 - https://www.yna.co.kr/view/RPR20261222006400353
-status: approved
+status: published
 photo: /img/ai/20261223_industry_air-premia-iosa-incheon-winter-safety.webp
+published_id: c-e31a75620bac46d11af8aa8674acd6f96f9c0c3c
+published_on: '2026-12-23'
 ---
-
 연말연시 여행 성수기를 앞두고 항공 안전 점검이 잇따른다.
 항공사는 국제 안전평가를 다시 받았고, 공항은 지상 현장 점검에 나섰다.
 

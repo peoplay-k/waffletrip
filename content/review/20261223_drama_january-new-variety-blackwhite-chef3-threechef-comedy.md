@@ -8,17 +8,19 @@ kind: 해설
 title: 1월 새 예능 연달아…'흑백요리사3' 5일, '희극왕 오디세이' 10일, '쓰리셰프' 11일
 source_name: ''
 source_url: ''
-summary: 넷플릭스 '흑백요리사' 시즌3가 1월 5일 공개된다. MBC '희극왕 오디세이'는 10일 첫 방송한다. SBS '쓰리셰프'는 11일 시청자를 만난다.
+summary: 넷플릭스 '흑백요리사' 시즌3가 1월 5일 공개된다. MBC '희극왕 오디세이'는 10일 첫 방송한다. SBS '쓰리셰프'는 11일
+  시청자를 만난다.
 sources:
 - https://www.newsflix.co.kr/news/articleView.html?idxno=33697
 - https://www.stardailynews.co.kr/news/articleView.html?idxno=604887
 - https://news.tf.co.kr/read/entertain/2404220.htm
 - https://www.yna.co.kr/view/AKR20261222082700005
 - https://www.frame-less.co.kr/news/articleView.html?idxno=6638
-status: approved
+status: published
 photo: /img/ai/20261223_drama_january-new-variety-blackwhite-chef3-threechef-comedy.webp
+published_id: c-fd8719d8d8d08f8cbd4970ff48153c7a316d2749
+published_on: '2026-12-23'
 ---
-
 새해 첫 달, 새 예능이 일주일 사이에 잇따라 나온다.
 요리 서바이벌 두 편과 코미디 예능 한 편이다.
 
@@ -33,7 +35,7 @@ photo: /img/ai/20261223_drama_january-new-variety-blackwhite-chef3-threechef-com
 
 ## MBC '희극왕 오디세이'
 
-MBC는 22일 새 예능 '희극왕 오디세이'가 1월 10일 첫 방송한다고 밝혔다.
+새 예능 '희극왕 오디세이'가 1월 10일 첫 방송한다.
 코미디언 곽범, 김원훈, 이선민이 출연한다.
 세 사람이 초심으로 돌아가 희극인으로서 자신을 마주하는 예능이다.
 MBC는 티저 포스터도 함께 공개했다.

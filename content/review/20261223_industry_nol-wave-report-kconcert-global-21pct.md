@@ -7,14 +7,16 @@ kind: 보도자료
 title: NOL '2026 웨이브 리포트' 발간…콘서트 예매 외국인 비중 2년 새 10%→21%
 source_name: ''
 source_url: ''
-summary: 놀유니버스의 NOL이 '2026 NOL 웨이브 리포트'를 냈다. 콘서트 예매자 가운데 외국인 비중은 21%까지 올랐다. 외국인용 공연·숙박 결합상품 매출은 3.37배로 늘었다.
+summary: 놀유니버스의 NOL이 '2026 NOL 웨이브 리포트'를 냈다. 콘서트 예매자 가운데 외국인 비중은 21%까지 올랐다. 외국인용 공연·숙박
+  결합상품 매출은 3.37배로 늘었다.
 sources:
 - https://www.tournews21.com/news/articleView.html?idxno=150917
 - http://www.kdfnews.com/news/articleView.html?idxno=192556
-status: approved
+status: published
 photo: /img/ai/20261223_industry_nol-wave-report-kconcert-global-21pct.webp
+published_id: c-867e9e3afac6b989c2119e0ce5ff30e53a94d93c
+published_on: '2026-12-23'
 ---
-
 K-공연이 외국인 관광객을 한국으로 부르는 콘텐츠로 커지고 있다.
 놀유니버스가 운영하는 NOL은 21일 '2026 NOL 웨이브 리포트'를 냈다고 밝혔다.
 

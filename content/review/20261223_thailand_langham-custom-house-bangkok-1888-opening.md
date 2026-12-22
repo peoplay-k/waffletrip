@@ -7,7 +7,8 @@ kind: 해설
 title: 랭엄, 방콕 1888년 옛 세관 건물에 호텔 열어…태국 첫 진출
 source_name: ''
 source_url: ''
-summary: 랭엄호스피탈리티그룹이 방콕에 '더 랭엄, 커스텀 하우스'를 열었다. 1888년 지은 짜오프라야강변 옛 세관 건물을 고쳤다. 객실은 75개이고 20일 첫 손님을 받았다.
+summary: 랭엄호스피탈리티그룹이 방콕에 '더 랭엄, 커스텀 하우스'를 열었다. 1888년 지은 짜오프라야강변 옛 세관 건물을 고쳤다. 객실은
+  75개이고 20일 첫 손님을 받았다.
 sources:
 - https://www.hospitalityandcateringnews.com/2026/12/langham-hospitality-group-debuts-in-thailand-with-opening-of-historic-bangkok-hotel/
 - https://larevuedeshotels.com/en/langham-custom-house-bangkok-hotel-1888-customs-house
@@ -16,10 +17,11 @@ sources:
 - https://luxferity.com/brand/armani/news/armani-hotel-ten-bangkok-southeast-asia
 - https://news.google.com/rss/articles/CBMisAFBVV95cUxOZmI4LTNWa2VIYnBUQ3QyMkZOZF9yUG9JblFOd19qSzRiUUE3Y0Z4YW9fbWJBQ3FyX182UnI3ODdfdGZlaTNTVHdUTG1XUVJJVV96cXJrRHQ2S283c1ZNVk0yeDNSVWhZWWJneE5adHlKU1JXc0JXb3ctb3ZBRENfSXpIc1B6Vlp2dXFta2tYeHM4SXZvWVBoTzlQb0VsRm5wZ2lwaDFJcDlFRXctaXFsaA?oc=5
 - https://news.google.com/rss/articles/CBMimAFBVV95cUxORzhYOVh3c3ItODVBZUVtNXFpT0hlS2V3NERXRnVPZ0xSaDgzdkhHc3RxTmc5WGRZTGluS0Y2c0ZycXlpMzhCbFBIT2lTakVhWXAwc0xFMHc0QW82dFJhQzJEV05PdFFSVTlxT05nTmMxVnBoS1JMTWJ6Y2RqZkNDQjNqcjhQcXdzX3RRVXloWUw5LXlOQng1bg?oc=5
-status: approved
+status: published
 photo: /img/ai/20261223_thailand_langham-custom-house-bangkok-1888-opening.webp
+published_id: c-a4209dfa8103d5b470c90f797a5afac51cc7922f
+published_on: '2026-12-23'
 ---
-
 랭엄호스피탈리티그룹이 태국에 첫 호텔을 냈다.
 방콕의 '더 랭엄, 커스텀 하우스'다.
 

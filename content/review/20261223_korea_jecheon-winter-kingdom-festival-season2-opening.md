@@ -7,7 +7,8 @@ kind: 해설
 title: 제천 '겨울왕국 페스티벌 시즌2' 23일 개막…39일간 매일 네 차례 눈
 source_name: ''
 source_url: ''
-summary: 제천 '겨울왕국 페스티벌 시즌2'가 23일 개막해 39일간 열린다. 원도심에는 매일 네 차례 정해진 시간에 눈이 내린다. '시티패스'를 들고 가면 음식점·숙박업소 혜택을 받는다.
+summary: 제천 '겨울왕국 페스티벌 시즌2'가 23일 개막해 39일간 열린다. 원도심에는 매일 네 차례 정해진 시간에 눈이 내린다. '시티패스'를
+  들고 가면 음식점·숙박업소 혜택을 받는다.
 sources:
 - https://www.cbdaily.co.kr/news/article.html?no=65183
 - https://wowtoday.co.kr/View.aspx?No=4370615
@@ -16,10 +17,11 @@ sources:
 - https://www.inews365.com/news/article.html?no=949037
 - https://www.ggilbo.com/news/articleView.html?idxno=1201064
 - https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yV3psTG5SaGdwV0hiWVBrM3BDMFppckdXMTlTbGc5OFJqZlVFVFlwYjVWS2VXcmh2VXd5cG83eVF3czN5cV9GNUYzNWw?oc=5
-status: approved
+status: published
 photo: /img/ai/20261223_korea_jecheon-winter-kingdom-festival-season2-opening.webp
+published_id: c-266d5703c3d77d9ee75baef05ceb08cbb6084fd8
+published_on: '2026-12-23'
 ---
-
 충북 제천 도심이 겨울 축제장으로 바뀐다.
 '제천 겨울왕국 페스티벌 시즌2'가 23일 막을 올린다.
 축제는 2027년 1월 30일까지 39일간 이어진다.

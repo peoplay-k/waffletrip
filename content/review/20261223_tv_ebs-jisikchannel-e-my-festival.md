@@ -8,13 +8,15 @@ kind: 보도자료
 title: EBS '지식채널e' '여기, 나의 페스티벌'…낯선 이들과 함께 느끼는 '집단적 열광'
 source_name: ''
 source_url: ''
-summary: EBS1 '지식채널e'가 23일 밤 12시 40분 '여기, 나의 페스티벌'을 방송한다. 낯선 사람들과 함께할 때 생기는 '집단적 열광'을 다룬다. 21일부터 이어진 3편 기획의 마지막 편이다.
+summary: EBS1 '지식채널e'가 23일 밤 12시 40분 '여기, 나의 페스티벌'을 방송한다. 낯선 사람들과 함께할 때 생기는 '집단적 열광'을
+  다룬다. 21일부터 이어진 3편 기획의 마지막 편이다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005737919
-status: approved
+status: published
 photo: /img/ai/20261223_tv_ebs-jisikchannel-e-my-festival.webp
+published_id: c-f28ebd3cbfde93b09f8d63f32776753da8883e5c
+published_on: '2026-12-23'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 지식채널e | 편 · '여기, 나의 페스티벌'
 > 방송 · 2026년 12월 23일(수) 밤 12시 40분

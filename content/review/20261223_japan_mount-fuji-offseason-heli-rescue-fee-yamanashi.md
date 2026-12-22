@@ -7,16 +7,18 @@ kind: 해설
 title: 야마나시현, 비시즌 후지산 헬기 구조에 5분당 1만3000엔 청구
 source_name: ''
 source_url: ''
-summary: 야마나시현이 비시즌 후지산 등반객의 헬기 구조에 비용을 물린다. 구조 헬기가 5분 날 때마다 1만3000엔 넘게 청구한다. 시즈오카현도 비시즌 무단 등반 제재에 나섰다.
+summary: 야마나시현이 비시즌 후지산 등반객의 헬기 구조에 비용을 물린다. 구조 헬기가 5분 날 때마다 1만3000엔 넘게 청구한다. 시즈오카현도
+  비시즌 무단 등반 제재에 나섰다.
 sources:
 - https://japantoday.com/category/national/stranded-mount-fuji-climbers-face-hefty-helicopter-rescue-fees
 - https://e.vnexpress.net/news/travel/places/japan-to-charge-64-per-5-minutes-for-mount-fuji-helicopter-rescues-5159036.html
 - https://www.asiae.co.kr/article/2026120908313242834
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73095
-status: approved
+status: published
 photo: /img/ai/20261223_japan_mount-fuji-offseason-heli-rescue-fee-yamanashi.webp
+published_id: c-272e528cfe73f9449ff47ff407a69c6969d6df70
+published_on: '2026-12-23'
 ---
-
 겨울 후지산에 오르려는 등반객에게 비용 경고가 나왔다.
 야마나시현은 비시즌에 산에 올랐다가 헬기 구조를 받는 사람에게 비용을 청구한다고 밝혔다.
 
