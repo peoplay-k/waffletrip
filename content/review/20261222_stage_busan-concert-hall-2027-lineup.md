@@ -5,17 +5,19 @@ category: stage
 region: ''
 section: news
 kind: 보도자료
-title: "클래식부산, 2027년 부산콘서트홀 기획공연 공개…푸치니 '토스카'"
+title: 클래식부산, 2027년 부산콘서트홀 기획공연 공개…푸치니 '토스카'
 source_name: ''
 source_url: ''
-summary: 클래식부산이 21일 2027년 부산콘서트홀 기획공연 라인업을 발표했다. 베토벤 서거 200주년 피아노 리사이틀과 푸치니 '토스카'가 포함됐다. 피아니스트 김선욱·손열음, 오르가니스트 뱅상 뒤부아 등이 무대에 선다.
+summary: 클래식부산이 21일 2027년 부산콘서트홀 기획공연 라인업을 발표했다. 베토벤 서거 200주년 피아노 리사이틀과 푸치니 '토스카'가
+  포함됐다. 피아니스트 김선욱·손열음, 오르가니스트 뱅상 뒤부아 등이 무대에 선다.
 sources:
-  - https://www.newspim.com/news/view/20261221000030
-  - https://www.nc.press/news/articleView.html?idxno=633745
-  - https://www.mhj21.com/news/articleView.html?idxno=255405
-status: approved
+- https://www.newspim.com/news/view/20261221000030
+- https://www.nc.press/news/articleView.html?idxno=633745
+- https://www.mhj21.com/news/articleView.html?idxno=255405
+status: published
+published_id: c-497ec183145c8e000f504c9aa29a775be35a604f
+published_on: '2026-12-22'
 ---
-
 부산콘서트홀의 2027년 무대가 윤곽을 드러냈다. 클래식부산은 21일 내년 기획공연 라인업을 발표했다.
 
 베토벤 서거 200주년을 기념하는 피아노 리사이틀과 푸치니의 '토스카'가 부산 관객을 찾는다. 피아니스트 김선욱과 손열음, 오르가니스트 뱅상 뒤부아, 테너 백석종 등도 무대에 오른다.

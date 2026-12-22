@@ -13,9 +13,9 @@
         "제주",
         "괌"
       ],
-      "count": 16,
+      "count": 17,
       "photos": [
-        "assets/photos/vietnam/PEO_3330.webp",
+        "assets/photos/vietnam/n_PEO_6585_ff8ec7.webp",
         "assets/photos/jeju/DSC01484.webp"
       ]
     }
@@ -102,7 +102,7 @@
     "region": "vietnam",
     "count": 3,
     "narration": "베트남 소식입니다.",
-    "photo": "assets/photos/vietnam/n_PEO_7109_f136ec.webp"
+    "photo": "assets/photos/vietnam/n_PEO_6574_a57e72.webp"
   },
   {
     "kind": "story",
@@ -112,7 +112,7 @@
     "summary": "베트남 철도 당국이 1월 1~3일 하노이~하이퐁 노선에 여객열차를 6회 더 운행한다. 건설부는 하노이~동당 철도 예비 타당성 조사 보고서를 검토하고 있다. 새 노선은 설계 속도 시속 160㎞ 전철로 연구 중이다",
     "outlet": "",
     "narration": "베트남 철도 당국이 1월 1~3일 하노이~하이퐁 노선에 여객열차를 6회 더 운행한다. 건설부는 하노이~동당 철도 예비 타당성 조사 보고서를 검토하고 있다.",
-    "photo": "assets/photos/vietnam/n_PEO_0005_0a1de2.webp"
+    "photo": "assets/photos/vietnam/n_PEO_0010_fcfbb9.webp"
   },
   {
     "kind": "story",
@@ -122,7 +122,7 @@
     "summary": "미슐랭 가이드가 푸꾸옥 방문 때 꼭 먹을 음식으로 '청어 샐러드'를 꼽았다. 푸꾸옥은 2027년 최고의 미식 여행지 14곳에도 올랐다. 동남아시아에서는 푸꾸옥이 유일하다",
     "outlet": "",
     "narration": "미슐랭 가이드가 푸꾸옥 방문 때 꼭 먹을 음식으로 '청어 샐러드'를 꼽았다. 푸꾸옥은 2027년 최고의 미식 여행지 14곳에도 올랐다.",
-    "photo": "assets/photos/vietnam/n_PEO_0203_26fc42.webp"
+    "photo": "assets/photos/vietnam/n_PEO_2833_171db2.webp"
   },
   {
     "kind": "story",
@@ -132,7 +132,7 @@
     "summary": "제11회 '달랏 꽃 축제'가 20일 람비엔 광장에서 막을 올린다. 개막일 오후부터 광장 주변은 차량 통행이 막힌다. 람동성은 '디지털 관광 지도'를 시범 운영한다",
     "outlet": "",
     "narration": "제11회 '달랏 꽃 축제'가 20일 람비엔 광장에서 막을 올린다. 개막일 오후부터 광장 주변은 차량 통행이 막힌다.",
-    "photo": "assets/photos/vietnam/PEO_3322.webp"
+    "photo": "assets/photos/vietnam/n_PEO_1949_b28eee.webp"
   },
   {
     "kind": "section",
@@ -172,13 +172,22 @@
     "kind": "section",
     "name": "대만",
     "region": "taiwan",
-    "count": 1,
+    "count": 2,
     "narration": "대만 소식입니다."
   },
   {
     "kind": "story",
     "n": 1,
-    "total": 1,
+    "total": 2,
+    "headline": "대만 화롄현, 공공 전기자전거 'MOOVO' 개통…연말 관광행사 연계",
+    "summary": "대만 화롄현 정부가 공유 자전거 플랫폼 'MOOVO'와 공공 전기보조 자전거를 개통했다. 지난 10월 말의 일이다. 현 정부는 이를 연말 축제와 묶어 친환경 관광으로 알린다",
+    "outlet": "",
+    "narration": "대만 화롄현 정부가 공유 자전거 플랫폼 'MOOVO'와 공공 전기보조 자전거를 개통했다. 지난 10월 말의 일이다."
+  },
+  {
+    "kind": "story",
+    "n": 2,
+    "total": 2,
     "headline": "2027 대만 등불 축제, 2월 20일 먀오리현서 개막…3월 7일까지",
     "summary": "'2027 대만 등불 축제'가 2월 20일부터 3월 7일까지 열린다. 개최지는 대만 북서부 먀오리현이다. 타이베이에서 고속철도로 약 1시간 거리다",
     "outlet": "",
@@ -224,7 +233,7 @@
     "region": "guam",
     "count": 3,
     "narration": "괌 소식입니다.",
-    "photo": "assets/photos/guam/i_love_guam_sign.webp"
+    "photo": "assets/photos/guam/PEO_3179.webp"
   },
   {
     "kind": "story",
@@ -244,7 +253,7 @@
     "summary": "노랑풍선이 괌정부관광청과 동계 '괌 골프 패키지'를 내놓았다. PIC 괌은 부력보조복 브랜드 썸쓰와 공동 마케팅에 들어갔다. 일부 리조트는 20대 손님이 늘며 객실과 시설을 바꿨다",
     "outlet": "",
     "narration": "노랑풍선이 괌정부관광청과 동계 '괌 골프 패키지'를 내놓았다. PIC 괌은 부력보조복 브랜드 썸쓰와 공동 마케팅에 들어갔다.",
-    "photo": "assets/photos/guam/n_PEO_7010_73842a.webp"
+    "photo": "assets/photos/guam/n_PEO_7284_591d52.webp"
   },
   {
     "kind": "story",
@@ -254,7 +263,7 @@
     "summary": "노랑풍선이 괌정부관광청과 함께 골프·휴양 결합 상품 '괌 골프 패키지'를 16일 선보였다. 소노펠리체 CC 괌 망길라오와 괌 컨트리클럽 오브 더 퍼시픽 골프장을 이용한다. 동계시즌 골프 여행 수요를 겨냥했다",
     "outlet": "",
     "narration": "노랑풍선이 괌정부관광청과 함께 골프·휴양 결합 상품 '괌 골프 패키지'를 16일 선보였다. 소노펠리체 CC 괌 망길라오와 괌 컨트리클럽 오브 더 퍼시픽 골프장을 이용한다.",
-    "photo": "assets/photos/guam/n_PEO_6120_7d80c3.webp"
+    "photo": "assets/photos/guam/n_PEO_7270_5ca950.webp"
   },
   {
     "kind": "title",

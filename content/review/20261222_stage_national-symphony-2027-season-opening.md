@@ -5,16 +5,18 @@ category: stage
 region: ''
 section: news
 kind: 보도자료
-title: "국립심포니, '2027 시즌 오프닝 콘서트' 1월 20일 예술의전당서 개최"
+title: 국립심포니, '2027 시즌 오프닝 콘서트' 1월 20일 예술의전당서 개최
 source_name: ''
 source_url: ''
-summary: 국립심포니오케스트라가 2027년 1월 20일 오후 7시 30분 예술의전당 콘서트홀에서 시즌 오프닝 콘서트를 연다. 음악감독 로베르토 아바도와 함께하는 두 번째 시즌이다. 시즌 주제는 '영감'이다.
+summary: 국립심포니오케스트라가 2027년 1월 20일 오후 7시 30분 예술의전당 콘서트홀에서 시즌 오프닝 콘서트를 연다. 음악감독 로베르토
+  아바도와 함께하는 두 번째 시즌이다. 시즌 주제는 '영감'이다.
 sources:
-  - https://www.newswire.co.kr/newsRead.php?no=1050042
-  - https://www.sctoday.co.kr/news/articleView.html?idxno=49306
-status: approved
+- https://www.newswire.co.kr/newsRead.php?no=1050042
+- https://www.sctoday.co.kr/news/articleView.html?idxno=49306
+status: published
+published_id: c-b8c15e5fc4b399e512ad47ebcfbc29cd2a35f724
+published_on: '2026-12-22'
 ---
-
 국립심포니오케스트라가 새 시즌의 문을 연다. 2027년 1월 20일 수요일 오후 7시 30분, 예술의전당 콘서트홀에서 '2027 시즌 오프닝 콘서트'를 연다.
 
 음악감독 로베르토 아바도와 함께하는 두 번째 시즌이다. 시즌 주제는 '영감(Inspiration)'으로 잡았다.
