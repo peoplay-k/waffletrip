@@ -8,7 +8,8 @@ kind: 해설
 title: 넷플릭스 '크로스 2' 25일 공개…황정민·염정아 부부, 빼앗긴 문화재 되찾기 작전
 source_name: ''
 source_url: ''
-summary: 넷플릭스 영화 '크로스 2'가 25일 공개된다. 황정민·염정아가 다시 부부로 호흡을 맞춘다. 빼앗긴 우리 문화재의 유출을 막는 오락 액션 영화다.
+summary: 넷플릭스 영화 '크로스 2'가 25일 공개된다. 황정민·염정아가 다시 부부로 호흡을 맞춘다. 빼앗긴 우리 문화재의 유출을 막는 오락
+  액션 영화다.
 sources:
 - https://www.youtube.com/watch?v=GUfahi4TUhQ
 - https://www.youtube.com/watch?v=a1vf357DTs8
@@ -17,9 +18,10 @@ sources:
 - https://star.ytn.co.kr/_sn/0117_202612231421013372
 - https://enews.imbc.com/News/ViewAmp/528877
 - https://news.jtbc.co.kr/article/NB12334183
-status: approved
+status: published
+published_id: c-396134416bc7e6d3a13236267e2e755ac66d9084
+published_on: '2026-12-24'
 ---
-
 넷플릭스 영화 '크로스 2'가 크리스마스인 25일 공개된다.
 황정민과 염정아가 부부로 나온 액션 코미디 '크로스'의 속편이다.
 

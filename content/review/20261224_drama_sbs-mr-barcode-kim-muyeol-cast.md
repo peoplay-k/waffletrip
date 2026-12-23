@@ -12,9 +12,10 @@ summary: SBS 새 금토드라마 '미스터 바코드' 출연진이 정해졌다
 sources:
 - https://www.newspim.com/news/view/20261223000248
 - https://ent.sbs.co.kr/news/article.do?article_id=E10010326467
-status: approved
+status: published
+published_id: c-de30f326bcbbf9068337b4eb3846423661db93ea
+published_on: '2026-12-24'
 ---
-
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 미스터 바코드(금토드라마)
 > 방송 · 2027년 하반기

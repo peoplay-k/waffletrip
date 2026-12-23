@@ -7,7 +7,8 @@ kind: 해설
 title: 정부, 공공기관 174곳 2차 지방 이전 발표…여행·교통 기관 9곳 포함
 source_name: ''
 source_url: ''
-summary: 정부가 23일 '제2차 공공기관 지방이전 계획'을 발표했다. 이전 대상 174곳 가운데 여행·교통 관련 기관이 9곳이다. 한국공항공사는 청주로, GKL은 부산으로 옮긴다.
+summary: 정부가 23일 '제2차 공공기관 지방이전 계획'을 발표했다. 이전 대상 174곳 가운데 여행·교통 관련 기관이 9곳이다. 한국공항공사는
+  청주로, GKL은 부산으로 옮긴다.
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500983
 - https://www.tournews21.com/news/articleView.html?idxno=151036
@@ -18,10 +19,11 @@ sources:
 - https://www.tournews21.com/news/articleView.html?idxno=151082
 - https://biz.heraldcorp.com/article/10978204
 - https://www.tournews21.com/news/articleView.html?idxno=151076
-status: approved
+status: published
 photo: /img/ai/20261224_industry_public-agency-relocation-2nd-travel-9.webp
+published_id: c-c1167041c2a90d4055f6a206d7ee18782bcaba6c
+published_on: '2026-12-24'
 ---
-
 수도권 공공기관 174곳이 지방으로 옮겨 간다.
 여행·교통 분야 기관 9곳도 이전 대상에 들었다.
 

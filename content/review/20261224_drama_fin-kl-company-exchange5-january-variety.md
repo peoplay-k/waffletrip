@@ -8,7 +8,8 @@ kind: 해설
 title: 핑클 '핑클컴퍼니' 1월 15일, '환승연애5' 27일…새해 예능 잇따라
 source_name: ''
 source_url: ''
-summary: 핑클이 22년 만의 완전체 컴백 과정을 KBS2 '핑클컴퍼니'로 공개한다. 첫 방송은 1월 15일 오후 8시 30분이다. 티빙 '환승연애5'는 1월 27일 오후 6시 공개된다.
+summary: 핑클이 22년 만의 완전체 컴백 과정을 KBS2 '핑클컴퍼니'로 공개한다. 첫 방송은 1월 15일 오후 8시 30분이다. 티빙 '환승연애5'는
+  1월 27일 오후 6시 공개된다.
 sources:
 - https://www.mhns.co.kr/news/articleView.html?idxno=773604
 - https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746179
@@ -19,10 +20,11 @@ sources:
 - https://www.yna.co.kr/view/AKR20261223038500005
 - https://www.hankookilbo.com/news/article/A2026122308280004967
 - https://news.tf.co.kr/read/entertain/2404576.htm
-status: approved
+status: published
 photo: /img/ai/20261224_drama_fin-kl-company-exchange5-january-variety.webp
+published_id: c-7c1e44b6a6aab370e0fd0a7f3e4d9e7d72b8a1eb
+published_on: '2026-12-24'
 ---
-
 > **방송 정보**
 > KBS2 · 핑클컴퍼니 | 첫 방송 · 2027년 1월 15일 오후 8시 30분
 > 티빙 · 환승연애5 | 첫 공개 · 2027년 1월 27일 오후 6시

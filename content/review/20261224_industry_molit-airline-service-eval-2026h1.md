@@ -7,7 +7,8 @@ kind: 해설
 title: 국토부 상반기 항공사 서비스 평가…국적사 국제선 운항 신뢰성 C++에서 A로
 source_name: ''
 source_url: ''
-summary: 국토교통부가 항공사 55곳의 상반기 서비스 평가 결과를 내놨다. 국적사 국제선 운항 신뢰성 평균은 C++에서 A로 올랐다. '매우 우수' 국적사는 1곳에서 7곳으로 늘었다.
+summary: 국토교통부가 항공사 55곳의 상반기 서비스 평가 결과를 내놨다. 국적사 국제선 운항 신뢰성 평균은 C++에서 A로 올랐다. '매우
+  우수' 국적사는 1곳에서 7곳으로 늘었다.
 sources:
 - https://www.hani.co.kr/arti/economy/economy_general/1293299.html
 - http://www.kdfnews.com/news/articleView.html?idxno=192705
@@ -17,10 +18,11 @@ sources:
 - https://www.yna.co.kr/view/AKR20261223033400003
 - https://www.newsis.com/view/NISX20261223_0003920497
 - https://www.jbnews.com/news/articleView.html?idxno=1518871
-status: approved
+status: published
 photo: /img/ai/20261224_industry_molit-airline-service-eval-2026h1.webp
+published_id: c-22c052992597c91afe36dbd6dd9609aab5f614aa
+published_on: '2026-12-24'
 ---
-
 국적 항공사의 국제선 정시 운항이 지난해보다 크게 나아졌다.
 반면 외국 항공사의 이용자 보호 등급은 뒷걸음쳤다.
 

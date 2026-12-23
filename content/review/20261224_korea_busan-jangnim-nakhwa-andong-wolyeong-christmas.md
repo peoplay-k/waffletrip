@@ -7,17 +7,19 @@ kind: 해설
 title: 성탄 전야 부산 장림포구 '부네치아 낙낙데이'…안동 월영가람길은 겨울빛 경관
 source_name: ''
 source_url: ''
-summary: 부산 장림포구에서 24일 '제2회 부네치아 낙낙데이'가 열린다. 낙화놀이와 5000개의 불꽃이 성탄 전야를 밝힌다. 안동 월영가람길은 월영열차와 와룡빛터널을 중심으로 크리스마스 경관을 꾸몄다.
+summary: 부산 장림포구에서 24일 '제2회 부네치아 낙낙데이'가 열린다. 낙화놀이와 5000개의 불꽃이 성탄 전야를 밝힌다. 안동 월영가람길은
+  월영열차와 와룡빛터널을 중심으로 크리스마스 경관을 꾸몄다.
 sources:
 - https://www.yna.co.kr/view/AKR20261222024500051
 - https://www.mhj21.com/news/articleView.html?idxno=255423
 - https://www.newswhoplus.com/news/articleView.html?idxno=77883
 - https://www.reporternside.com/news/articleView.html?idxno=442035
 - https://www.eroun.net/news/articleView.html?idxno=99946
-status: approved
+status: published
 photo: /img/ai/20261224_korea_busan-jangnim-nakhwa-andong-wolyeong-christmas.webp
+published_id: c-45e83305d105af90d3ace98b8d180ec81c21de45
+published_on: '2026-12-24'
 ---
-
 크리스마스이브 밤을 밝힐 축제와 야경이 부산과 안동에서 손님을 맞는다.
 부산 장림포구에서는 낙화놀이가 열린다.
 안동 월영가람길은 겨울빛 경관으로 단장했다.

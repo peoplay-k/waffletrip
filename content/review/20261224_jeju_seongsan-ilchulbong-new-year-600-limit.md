@@ -7,14 +7,16 @@ kind: 해설
 title: 성산일출봉 새해 첫 해, 정상은 600명만…사전 신청제
 source_name: ''
 source_url: ''
-summary: 2027년 새해 첫날 성산일출봉 정상 인원이 600명으로 제한된다. 사전 신청은 22일 오후 1시에 시작됐다. '제34회 성산일출축제'는 31일부터 이틀간 열린다.
+summary: 2027년 새해 첫날 성산일출봉 정상 인원이 600명으로 제한된다. 사전 신청은 22일 오후 1시에 시작됐다. '제34회 성산일출축제'는
+  31일부터 이틀간 열린다.
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=509547
 - https://m.segye.com/ampView/20261223503088
-status: approved
+status: published
 photo: /img/ai/20261224_jeju_seongsan-ilchulbong-new-year-600-limit.webp
+published_id: c-7e8749ed44a0f2ff5315932ae25f1893b63e492f
+published_on: '2026-12-24'
 ---
-
 제주 성산일출봉 정상에서 새해 첫 해를 보려면 미리 신청해야 한다.
 새해 첫날 정상에 오를 수 있는 인원이 600명으로 정해졌다.
 같은 때 성산일출봉 일대에서는 '제34회 성산일출축제'가 열린다.

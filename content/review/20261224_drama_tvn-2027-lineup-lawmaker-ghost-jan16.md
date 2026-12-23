@@ -8,7 +8,8 @@ kind: 해설
 title: tvN 2027 라인업 공개…김윤석·김선호 '의원님이 보우하사' 1월 16일 첫 방송
 source_name: ''
 source_url: ''
-summary: tvN이 2027년 드라마·예능 라인업을 공개했다. 김윤석·김선호의 '의원님이 보우하사'가 1월 16일 첫 방송된다. 전도연·차승원 신작과 '언더커버 셰프' 등 예능도 잇따른다.
+summary: tvN이 2027년 드라마·예능 라인업을 공개했다. 김윤석·김선호의 '의원님이 보우하사'가 1월 16일 첫 방송된다. 전도연·차승원
+  신작과 '언더커버 셰프' 등 예능도 잇따른다.
 sources:
 - https://www.youtube.com/watch?v=7ALif5f6TD4
 - https://www.youtube.com/watch?v=wsoCZC_kvz8
@@ -17,10 +18,11 @@ sources:
 - https://www.joynews24.com/view/9991265
 - https://www.mhns.co.kr/news/articleView.html?idxno=773428
 - https://www.bntnews.co.kr/article/view/bnt202612230068
-status: approved
+status: published
 photo: /img/ai/20261224_drama_tvn-2027-lineup-lawmaker-ghost-jan16.webp
+published_id: c-9f7619fa8a6b4e4b1e5a9aeff30033ce3b3748f4
+published_on: '2026-12-24'
 ---
-
 tvN이 2027년 드라마·예능 라인업을 23일 공개했다.
 신작 드라마와 인기 예능의 새 시즌이 함께 담겼다.
 

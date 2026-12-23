@@ -7,16 +7,18 @@ kind: 해설
 title: 태국발 인천행 7시간 지연 대한항공, 법원 "승객 1인당 20만원 배상"
 source_name: ''
 source_url: ''
-summary: 태국발 인천행 대한항공편이 7시간 가까이 지연된 데 대해 법원이 배상 판결을 내렸다. 승객 61명에게 1인당 20만원과 지연이자를 주라는 1심 판단이다. 지연 사유는 부기장의 건강 이상이었다.
+summary: 태국발 인천행 대한항공편이 7시간 가까이 지연된 데 대해 법원이 배상 판결을 내렸다. 승객 61명에게 1인당 20만원과 지연이자를
+  주라는 1심 판단이다. 지연 사유는 부기장의 건강 이상이었다.
 sources:
 - https://www.newsis.com/view/NISX20261223_0003921405
 - http://www.kdfnews.com/news/articleView.html?idxno=192717
 - https://www.dt.co.kr/article/12102278
 - https://www.mk.co.kr/news/society/12241707
-status: approved
+status: published
 photo: /img/ai/20261224_thailand_korean-air-7h-delay-ruling-200k.webp
+published_id: c-16c4f33b3621e491d504962218a23c894c9f1794
+published_on: '2026-12-24'
 ---
-
 태국을 떠나 인천으로 오던 대한항공편이 7시간 가까이 늦었다.
 승객들이 항공사를 상대로 소송을 냈고, 1심에서 일부 이겼다.
 법원은 승객 1인당 20만원을 배상하라고 했다.

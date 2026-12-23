@@ -7,17 +7,19 @@ kind: 해설
 title: 필리핀 단체관광객, 마닐라~양양 전세기로 강원 겨울여행…스키·남이섬 체류형 상품
 source_name: ''
 source_url: ''
-summary: 필리핀 단체관광객이 마닐라~양양 동계 전세기로 강원 겨울여행에 나섰다. 강원도와 강원관광재단은 18일 양양국제공항에서 환대행사를 열었다. 관광객들은 4박5일 가운데 이틀 밤을 강원에서 보낸다.
+summary: 필리핀 단체관광객이 마닐라~양양 동계 전세기로 강원 겨울여행에 나섰다. 강원도와 강원관광재단은 18일 양양국제공항에서 환대행사를 열었다.
+  관광객들은 4박5일 가운데 이틀 밤을 강원에서 보낸다.
 sources:
 - https://www.yna.co.kr/view/AKR20261222052700062
 - https://www.hnlife.kr/news/articleView.html?idxno=353208
 - https://www.cnbnews.com/news/articleView.html?idxno=1029742
 - https://www.newsis.com/view/NISX20261222_0003919350
 - https://www.newsis.com/view/NISX20261222_0003918504
-status: approved
+status: published
 photo: /img/ai/20261224_korea_gangwon-manila-yangyang-winter-charter.webp
+published_id: c-6fde6d71b01451a73debe4be5e76b545c4667028
+published_on: '2026-12-24'
 ---
-
 필리핀 단체관광객이 전세기를 타고 강원으로 겨울여행을 왔다.
 마닐라와 양양을 잇는 동계 전세기다.
 스키와 눈썰매, 남이섬을 묶은 체류형 상품으로 움직인다.
