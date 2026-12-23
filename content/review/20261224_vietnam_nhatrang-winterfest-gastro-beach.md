@@ -4,13 +4,16 @@ channel: travel
 region: vietnam
 section: news
 kind: 해설
-title: "나트랑, 24일부터 첫 대규모 겨울 축제 '윈터페스트 가스트로 비치'"
+title: 나트랑, 24일부터 첫 대규모 겨울 축제 '윈터페스트 가스트로 비치'
 source_name: ''
 source_url: ''
-summary: 나트랑시가 24일부터 2027년 1월 1일까지 쩐푸 거리 뚜에띤 공원에서 겨울 축제를 연다. 나트랑에서 처음 열리는 대규모 겨울 축제다. 시민과 관광객 모두 무료로 입장한다.
+summary: 나트랑시가 24일부터 2027년 1월 1일까지 쩐푸 거리 뚜에띤 공원에서 겨울 축제를 연다. 나트랑에서 처음 열리는 대규모 겨울 축제다.
+  시민과 관광객 모두 무료로 입장한다.
 sources:
-  - https://www.vietnam.vn/ko/nha-trang-lan-dau-co-le-hoi-mua-dong
-status: approved
+- https://www.vietnam.vn/ko/nha-trang-lan-dau-co-le-hoi-mua-dong
+status: published
+published_id: c-8e199751e2de8c6877968683b32871c19c29fa32
+published_on: '2026-12-24'
 ---
 베트남 나트랑에서 처음으로 대규모 겨울 축제가 열린다. 축제 이름은 '윈터페스트 가스트로 비치'이고, 24일부터 2027년 1월 1일까지 이어진다.
 

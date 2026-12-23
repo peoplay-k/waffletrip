@@ -4,14 +4,17 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "하나투어, 항공권 검색 개편…최대 3개 도시 요금 한눈에 비교"
+title: 하나투어, 항공권 검색 개편…최대 3개 도시 요금 한눈에 비교
 source_name: ''
 source_url: ''
-summary: 하나투어가 공식 홈페이지의 항공권 검색 기능을 개편했다. 여러 도시의 항공권 가격을 한 화면에서 비교하고 최근 가격 변동 추이도 볼 수 있다. 개별 자유여행객 이용이 해마다 늘어난 데 따른 조치다.
+summary: 하나투어가 공식 홈페이지의 항공권 검색 기능을 개편했다. 여러 도시의 항공권 가격을 한 화면에서 비교하고 최근 가격 변동 추이도 볼
+  수 있다. 개별 자유여행객 이용이 해마다 늘어난 데 따른 조치다.
 sources:
-  - https://www.travie.com/news/articleView.html?idxno=56366
-  - https://www.tournews21.com/news/articleView.html?idxno=151051
-status: approved
+- https://www.travie.com/news/articleView.html?idxno=56366
+- https://www.tournews21.com/news/articleView.html?idxno=151051
+status: published
+published_id: c-59e2ecd4c820bf213cf59837e1abe61b94dbfc8b
+published_on: '2026-12-24'
 ---
 하나투어가 공식 홈페이지의 항공권 검색 기능을 개편했다. 최대 세 도시의 요금을 한 화면에서 비교할 수 있고, 최근 가격 변동 추이도 함께 볼 수 있다.
 

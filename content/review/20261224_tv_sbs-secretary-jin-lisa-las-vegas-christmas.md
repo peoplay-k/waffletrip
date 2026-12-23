@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'비서진' 리사 편 티저 공개, 라스베이거스에서 크리스마스 무대"
+title: '''비서진'' 리사 편 티저 공개, 라스베이거스에서 크리스마스 무대'
 source_name: ''
 source_url: ''
-summary: SBS '무엇이든 해줄지니 비서진'이 25일 밤 11시 10분 블랙핑크 리사 편을 방송한다. 이서진과 김광규가 미국 라스베이거스에서 리사의 일정을 돕는다. 티저에는 크리스마스 무대와 리사의 속이야기 예고가 담겼다.
+summary: SBS '무엇이든 해줄지니 비서진'이 25일 밤 11시 10분 블랙핑크 리사 편을 방송한다. 이서진과 김광규가 미국 라스베이거스에서
+  리사의 일정을 돕는다. 티저에는 크리스마스 무대와 리사의 속이야기 예고가 담겼다.
 sources:
-  - https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9558
-status: approved
+- https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9558
+status: published
+published_id: c-e99820ed649f7a9acbde0d2dc2d07d3e94ef516d
+published_on: '2026-12-24'
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 무엇이든 해줄지니 비서진 | 회차 · 'my 스타' 리사 편

@@ -15,7 +15,7 @@
       ],
       "count": 17,
       "photos": [
-        "assets/photos/vietnam/PEO_3317.webp",
+        "assets/photos/vietnam/n_PEO_2833_171db2.webp",
         "assets/photos/jeju/DSC01484.webp"
       ]
     }
@@ -102,36 +102,36 @@
     "region": "vietnam",
     "count": 3,
     "narration": "베트남 소식입니다.",
-    "photo": "assets/photos/vietnam/PEO_3319.webp"
+    "photo": "assets/photos/vietnam/n_PEO_6570_3563b8.webp"
   },
   {
     "kind": "story",
     "n": 1,
     "total": 3,
-    "headline": "다낭, 한국인 관광객 2년 연속 감소에 관광전략 수정",
-    "summary": "다낭이 한국인 관광객용 전략을 손본다. 한국인 방문객이 2년 연속 줄어든 데 따른 조치다. 물가 상승과 일본·중국의 경쟁이 배경으로 꼽힌다",
+    "headline": "나트랑, 24일부터 첫 대규모 겨울 축제 '윈터페스트 가스트로 비치'",
+    "summary": "나트랑시가 24일부터 2027년 1월 1일까지 쩐푸 거리 뚜에띤 공원에서 겨울 축제를 연다. 나트랑에서 처음 열리는 대규모 겨울 축제다. 시민과 관광객 모두 무료로 입장한다",
     "outlet": "",
-    "narration": "다낭이 한국인 관광객용 전략을 손본다. 한국인 방문객이 2년 연속 줄어든 데 따른 조치다.",
-    "photo": "assets/photos/vietnam/PEO_3327.webp"
+    "narration": "나트랑시가 24일부터 2027년 1월 1일까지 쩐푸 거리 뚜에띤 공원에서 겨울 축제를 연다. 나트랑에서 처음 열리는 대규모 겨울 축제다.",
+    "photo": "assets/photos/vietnam/PEO_3318.webp"
   },
   {
     "kind": "story",
     "n": 2,
     "total": 3,
-    "headline": "썬푸꾸옥항공, 부산~푸꾸옥 직항 내년 3월 취항…항공권 판매 시작",
-    "summary": "베트남 썬푸꾸옥항공이 부산~푸꾸옥 신규 직항 항공권 판매를 시작했다. 내년 3월 말 취항하며 매일 왕복 1회 운항한다. 푸꾸옥은 2027년 APEC 정상회의 개최지다",
+    "headline": "다낭, 한국인 관광객 2년 연속 감소에 관광전략 수정",
+    "summary": "다낭이 한국인 관광객용 전략을 손본다. 한국인 방문객이 2년 연속 줄어든 데 따른 조치다. 물가 상승과 일본·중국의 경쟁이 배경으로 꼽힌다",
     "outlet": "",
-    "narration": "베트남 썬푸꾸옥항공이 부산~푸꾸옥 신규 직항 항공권 판매를 시작했다. 내년 3월 말 취항하며 매일 왕복 1회 운항한다.",
-    "photo": "assets/photos/vietnam/n_PEO_0018_260e6c.webp"
+    "narration": "다낭이 한국인 관광객용 전략을 손본다. 한국인 방문객이 2년 연속 줄어든 데 따른 조치다.",
+    "photo": "assets/photos/vietnam/n_PEO_1949_b28eee.webp"
   },
   {
     "kind": "story",
     "n": 3,
     "total": 3,
-    "headline": "하노이~하이퐁 열차 새해 연휴 6회 증편…하노이~동당 철도는 시속 160㎞ 신선 추진",
-    "summary": "베트남 철도 당국이 1월 1~3일 하노이~하이퐁 노선에 여객열차를 6회 더 운행한다. 건설부는 하노이~동당 철도 예비 타당성 조사 보고서를 검토하고 있다. 새 노선은 설계 속도 시속 160㎞ 전철로 연구 중이다",
+    "headline": "썬푸꾸옥항공, 부산~푸꾸옥 직항 내년 3월 취항…항공권 판매 시작",
+    "summary": "베트남 썬푸꾸옥항공이 부산~푸꾸옥 신규 직항 항공권 판매를 시작했다. 내년 3월 말 취항하며 매일 왕복 1회 운항한다. 푸꾸옥은 2027년 APEC 정상회의 개최지다",
     "outlet": "",
-    "narration": "베트남 철도 당국이 1월 1~3일 하노이~하이퐁 노선에 여객열차를 6회 더 운행한다. 건설부는 하노이~동당 철도 예비 타당성 조사 보고서를 검토하고 있다.",
+    "narration": "베트남 썬푸꾸옥항공이 부산~푸꾸옥 신규 직항 항공권 판매를 시작했다. 내년 3월 말 취항하며 매일 왕복 1회 운항한다.",
     "photo": "assets/photos/vietnam/n_PEO_0005_0a1de2.webp"
   },
   {
@@ -242,7 +242,7 @@
     "region": "guam",
     "count": 2,
     "narration": "괌 소식입니다.",
-    "photo": "assets/photos/guam/n_KakaoTalk_20250522_072526043_1f09d5.webp"
+    "photo": "assets/photos/guam/KakaoTalk_20250421_083202906.webp"
   },
   {
     "kind": "story",
@@ -262,7 +262,7 @@
     "summary": "노랑풍선이 괌정부관광청과 동계 '괌 골프 패키지'를 내놓았다. PIC 괌은 부력보조복 브랜드 썸쓰와 공동 마케팅에 들어갔다. 일부 리조트는 20대 손님이 늘며 객실과 시설을 바꿨다",
     "outlet": "",
     "narration": "노랑풍선이 괌정부관광청과 동계 '괌 골프 패키지'를 내놓았다. PIC 괌은 부력보조복 브랜드 썸쓰와 공동 마케팅에 들어갔다.",
-    "photo": "assets/photos/guam/n_IMG_3022_2ff937.webp"
+    "photo": "assets/photos/guam/n_PEO_7286_80f381.webp"
   },
   {
     "kind": "title",

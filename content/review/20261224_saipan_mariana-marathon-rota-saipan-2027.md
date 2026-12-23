@@ -4,16 +4,19 @@ channel: travel
 region: saipan
 section: news
 kind: 해설
-title: "마리아나관광청, 2027년 1월 로타·2월 사이판 마라톤 참가자 모집"
+title: 마리아나관광청, 2027년 1월 로타·2월 사이판 마라톤 참가자 모집
 source_name: ''
 source_url: ''
-summary: 마리아나관광청 한국사무소가 2027년 초 로타 마라톤과 사이판 마라톤 참가자를 모집한다. 사이판 마라톤은 2027년 2월 20일 열린다. 두 대회 모두 12월 31일까지 신청하면 얼리버드 요금이 적용된다.
+summary: 마리아나관광청 한국사무소가 2027년 초 로타 마라톤과 사이판 마라톤 참가자를 모집한다. 사이판 마라톤은 2027년 2월 20일 열린다.
+  두 대회 모두 12월 31일까지 신청하면 얼리버드 요금이 적용된다.
 sources:
-  - http://www.ttlnews.com/news/articleView.html?idxno=3175136
-  - https://www.traveldaily.co.kr/news/articleView.html?idxno=73139
-  - https://www.tournews21.com/news/articleView.html?idxno=151057
-  - https://www.erounews.kr/news/articleView.html?idxno=5946
-status: approved
+- http://www.ttlnews.com/news/articleView.html?idxno=3175136
+- https://www.traveldaily.co.kr/news/articleView.html?idxno=73139
+- https://www.tournews21.com/news/articleView.html?idxno=151057
+- https://www.erounews.kr/news/articleView.html?idxno=5946
+status: published
+published_id: c-7cd583a4d0fc72f136806ce18b411abb61d63933
+published_on: '2026-12-24'
 ---
 마리아나관광청 한국사무소가 2027년 초 열리는 로타 마라톤과 사이판 마라톤의 참가자 모집에 들어갔다. 두 대회는 한 해의 첫 두 달에 걸쳐 이어서 열리며, 12월 31일까지 신청하면 얼리버드 요금이 적용된다.
 

@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'백세부자' 곰보배추 귀농 부부, 하루 500만 원 매출에서 빚 10억 원까지"
+title: '''백세부자'' 곰보배추 귀농 부부, 하루 500만 원 매출에서 빚 10억 원까지'
 source_name: ''
 source_url: ''
-summary: EBS1 '백세부자'가 24일 저녁 7시 45분 귀농 20년 차 부부의 노후 고민을 다룬다. 한때 하루 500만 원어치 주문이 들어오던 곰보배추 농장이다. 머니트레이너와 전문가들이 부부의 재정과 대화를 진단한다.
+summary: EBS1 '백세부자'가 24일 저녁 7시 45분 귀농 20년 차 부부의 노후 고민을 다룬다. 한때 하루 500만 원어치 주문이 들어오던
+  곰보배추 농장이다. 머니트레이너와 전문가들이 부부의 재정과 대화를 진단한다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005743934
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005743934
+status: published
+published_id: c-93e7ee847e0ba7ea8a61527ddace078ad3744e20
+published_on: '2026-12-24'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 백세부자 | 회차 · 곰보배추 부부의 불안한 귀농일기
