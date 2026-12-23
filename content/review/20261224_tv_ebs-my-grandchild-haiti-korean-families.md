@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'왔다! 내 손주' 한국 할머니와 미국 사돈댁의 만남, 아이티 춤과 떡볶이"
+title: '''왔다! 내 손주'' 한국 할머니와 미국 사돈댁의 만남, 아이티 춤과 떡볶이'
 source_name: ''
 source_url: ''
-summary: EBS1 '왔다! 내 손주'가 24일 밤 9시 55분 한국 할머니와 미국 사돈댁 이야기를 방송한다. 여섯 살과 다섯 살 형제를 돌보는 하루가 담긴다. 5년 만에 만난 사돈 가족 열두 명이 한자리에 모인다.
+summary: EBS1 '왔다! 내 손주'가 24일 밤 9시 55분 한국 할머니와 미국 사돈댁 이야기를 방송한다. 여섯 살과 다섯 살 형제를 돌보는
+  하루가 담긴다. 5년 만에 만난 사돈 가족 열두 명이 한자리에 모인다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005747307
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005747307
+status: published
+published_id: c-802d1fd8cfea806aa161edef6c6d614dfee17bee
+published_on: '2026-12-24'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 왔다! 내 손주 | 회차 · '흥부자 전성시대! 한·미 두 가문의 위대한 만남'

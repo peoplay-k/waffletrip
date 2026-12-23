@@ -5,15 +5,18 @@ category: stage
 region: ''
 section: news
 kind: 해설
-title: "신한은행 신한갤러리, 신진작가 4인 기획전 '데드 레터 오피스' 개최"
+title: 신한은행 신한갤러리, 신진작가 4인 기획전 '데드 레터 오피스' 개최
 source_name: ''
 source_url: ''
-summary: 신한은행이 22일부터 내년 1월 27일까지 서울 역삼동 신한갤러리에서 '데드 레터 오피스'를 연다. 신진작가 4인의 회화·영상·설치 30여 점이 나온다. 올해 신한갤러리의 두 번째 기획전이다.
+summary: 신한은행이 22일부터 내년 1월 27일까지 서울 역삼동 신한갤러리에서 '데드 레터 오피스'를 연다. 신진작가 4인의 회화·영상·설치
+  30여 점이 나온다. 올해 신한갤러리의 두 번째 기획전이다.
 sources:
-  - https://www.m-i.kr/news/articleView.html?idxno=2033977
-  - https://www.newsworker.co.kr/news/articleView.html?idxno=521072
-  - https://www.nanumy.co.kr/news/articleView.html?idxno=4012602
-status: approved
+- https://www.m-i.kr/news/articleView.html?idxno=2033977
+- https://www.newsworker.co.kr/news/articleView.html?idxno=521072
+- https://www.nanumy.co.kr/news/articleView.html?idxno=4012602
+status: published
+published_id: c-ddfa1d50710cdff1d4885fa9567f0f836105d521
+published_on: '2026-12-24'
 ---
 신한은행이 신진작가 4인의 기획전 '데드 레터 오피스(Dead Letter Office)'를 연다.
 신진작가 네 사람이 각자의 방식으로 풀어내는 전시라 작품 형식이 한 가지에 머물지 않는다.

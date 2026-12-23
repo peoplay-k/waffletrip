@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'인간극장' 경성 씨네 꿈꾸는 정원 4부, 아버지 산소 찾은 가족"
+title: '''인간극장'' 경성 씨네 꿈꾸는 정원 4부, 아버지 산소 찾은 가족'
 source_name: ''
 source_url: ''
-summary: KBS1 '인간극장'이 24일 오전 7시 50분 '경성 씨네 꿈꾸는 정원' 4부를 방송한다. 아버지 산소를 찾은 가족과 예비 시댁에 인사하는 맏딸이 나온다. 이 회차는 21일부터 25일까지 닷새 연속 방송되는 연작의 네 번째 이야기다.
+summary: KBS1 '인간극장'이 24일 오전 7시 50분 '경성 씨네 꿈꾸는 정원' 4부를 방송한다. 아버지 산소를 찾은 가족과 예비 시댁에
+  인사하는 맏딸이 나온다. 이 회차는 21일부터 25일까지 닷새 연속 방송되는 연작의 네 번째 이야기다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/human
-status: approved
+- https://program.kbs.co.kr/1tv/culture/human
+status: published
+published_id: c-beef93a63418e45c300fce8031730aeb27c95295
+published_on: '2026-12-24'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 회차 · '경성 씨네 꿈꾸는 정원' 4부
