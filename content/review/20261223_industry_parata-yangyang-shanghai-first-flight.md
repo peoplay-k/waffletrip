@@ -4,17 +4,19 @@ channel: travel
 region: industry
 section: flight
 kind: 해설
-title: "파라타항공, 양양~상하이 정기편 취항…국제선 3년 7개월 만에 재개"
+title: 파라타항공, 양양~상하이 정기편 취항…국제선 3년 7개월 만에 재개
 source_name: ''
 source_url: ''
 summary: 파라타항공이 21일 양양~상하이 정기편을 띄웠다. 양양공항 국제선 정기편은 3년 7개월 만이다. 첫날 양양발 탑승률은 88.5%였다.
 sources:
-  - https://www.newspim.com/news/view/20261222000675
-  - https://biz.heraldcorp.com/article/10976809
-  - https://www.sentv.co.kr/article/view/sentv202612220041
-  - https://www.kwnews.co.kr/article/20261221502035
-  - https://www.gnnettv.co.kr/news/articleView.html?idxno=5903
-status: approved
+- https://www.newspim.com/news/view/20261222000675
+- https://biz.heraldcorp.com/article/10976809
+- https://www.sentv.co.kr/article/view/sentv202612220041
+- https://www.kwnews.co.kr/article/20261221502035
+- https://www.gnnettv.co.kr/news/articleView.html?idxno=5903
+status: published
+published_id: c-284d14064aa1908f5fc6c8e2c6ca5af561135e01
+published_on: '2026-12-23'
 ---
 파라타항공이 21일 양양과 상하이를 잇는 정기편을 띄웠다. 양양국제공항에 국제선 정기편이 다시 뜬 것은 3년 7개월 만이다.
 

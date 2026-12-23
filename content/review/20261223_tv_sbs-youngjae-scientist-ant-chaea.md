@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'영재발굴단 더 사이언티스트' 4회, 최초의 '개미 영재' 유채아"
+title: '''영재발굴단 더 사이언티스트'' 4회, 최초의 ''개미 영재'' 유채아'
 source_name: ''
 source_url: ''
-summary: SBS '영재발굴단 더 사이언티스트'가 23일 밤 10시 10분 4회를 방송한다. 7인의 과학 영재 가운데 마지막 주인공 유채아가 나온다. 영재발굴단 최초의 개미 영재다.
+summary: SBS '영재발굴단 더 사이언티스트'가 23일 밤 10시 10분 4회를 방송한다. 7인의 과학 영재 가운데 마지막 주인공 유채아가
+  나온다. 영재발굴단 최초의 개미 영재다.
 sources:
-  - https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9566
-status: approved
+- https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9566
+status: published
+published_id: c-52326b0188645c129fca4f944e747ac06a93d61f
+published_on: '2026-12-23'
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 영재발굴단 더 사이언티스트 | 회차 · 4회

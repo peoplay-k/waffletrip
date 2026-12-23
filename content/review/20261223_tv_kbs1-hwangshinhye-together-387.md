@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'황신혜의 같이 삽시다' 387회, 80대 어르신과 떠난 '효도 관광'"
+title: '''황신혜의 같이 삽시다'' 387회, 80대 어르신과 떠난 ''효도 관광'''
 source_name: ''
 source_url: ''
-summary: KBS1 '황신혜의 같이 삽시다'가 23일 밤 7시 40분 387회를 방송한다. 싱글즈가 마을 80대 어르신들과 효도 관광에 나선다. 노래 맞히기 게임과 노후 이야기도 이어진다.
+summary: KBS1 '황신혜의 같이 삽시다'가 23일 밤 7시 40분 387회를 방송한다. 싱글즈가 마을 80대 어르신들과 효도 관광에 나선다.
+  노래 맞히기 게임과 노후 이야기도 이어진다.
 sources:
-  - https://program.kbs.co.kr/1tv/enter/livetogether
-status: approved
+- https://program.kbs.co.kr/1tv/enter/livetogether
+status: published
+published_id: c-4d0b7abad483bd044b98a986921a54c8055d2745
+published_on: '2026-12-23'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 황신혜의 같이 삽시다 | 회차 · 387회
