@@ -4,15 +4,18 @@ channel: travel
 region: vietnam
 section: news
 kind: 해설
-title: "다낭, 한국인 관광객 2년 연속 감소에 관광전략 수정"
+title: 다낭, 한국인 관광객 2년 연속 감소에 관광전략 수정
 source_name: ''
 source_url: ''
-summary: 다낭이 한국인 관광객용 전략을 손본다. 한국인 방문객이 2년 연속 줄어든 데 따른 조치다. 물가 상승과 일본·중국의 경쟁이 배경으로 꼽힌다.
+summary: 다낭이 한국인 관광객용 전략을 손본다. 한국인 방문객이 2년 연속 줄어든 데 따른 조치다. 물가 상승과 일본·중국의 경쟁이 배경으로
+  꼽힌다.
 sources:
-  - https://www.insidevina.com/news/articleView.html?idxno=44815
-  - https://nownews.seoul.co.kr/news/newsView.php?id=20261222601015
-  - https://www.koreatimes.com/article/11636464
-status: approved
+- https://www.insidevina.com/news/articleView.html?idxno=44815
+- https://nownews.seoul.co.kr/news/newsView.php?id=20261222601015
+- https://www.koreatimes.com/article/11636464
+status: published
+published_id: c-3430d44f1aeb5158ab9d899049725f1df57b9935
+published_on: '2026-12-23'
 ---
 베트남 다낭이 한국인 관광객을 다시 불러모으기 위해 나섰다. 다낭을 찾는 외국인 가운데 가장 많던 한국인 방문객이 2년 연속 줄어든 데 따른 것이다.
 

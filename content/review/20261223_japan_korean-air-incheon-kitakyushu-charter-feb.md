@@ -9,8 +9,10 @@ source_name: ''
 source_url: ''
 summary: 대한항공이 일본 지방 노선을 넓힌다. 내년 2월 1일부터 인천~기타큐슈에 전세기를 매일 띄운다. 운항은 3월 27일까지 이어진다.
 sources:
-  - https://www.newspim.com/news/view/20261223000394
-status: approved
+- https://www.newspim.com/news/view/20261223000394
+status: published
+published_id: c-56ed8feb0761fc36e71c79351287fc4a243319d0
+published_on: '2026-12-23'
 ---
 대한항공이 일본 지방 도시를 잇는 노선을 늘린다. 내년 2월 1일부터 3월 27일까지 인천~기타큐슈 노선에 정기성 전세기를 매일 투입한다.
 

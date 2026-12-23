@@ -5,14 +5,17 @@ category: stage
 region: ''
 section: news
 kind: 보도자료
-title: "경산시립박물관 '삽살개 특별전', 개막 20일 만에 1만 명"
+title: 경산시립박물관 '삽살개 특별전', 개막 20일 만에 1만 명
 source_name: ''
 source_url: ''
-summary: 경산시립박물관 삽살개 특별전이 인기를 끈다. 개막 20일 만에 누적 관람객 1만 명을 넘었다. 가족 단위 관람객의 발길이 이어지고 있다.
+summary: 경산시립박물관 삽살개 특별전이 인기를 끈다. 개막 20일 만에 누적 관람객 1만 명을 넘었다. 가족 단위 관람객의 발길이 이어지고
+  있다.
 sources:
-  - https://daily.hankooki.com/news/articleView.html?idxno=1438198
-  - https://www.mhns.co.kr/news/articleView.html?idxno=773515
-status: approved
+- https://daily.hankooki.com/news/articleView.html?idxno=1438198
+- https://www.mhns.co.kr/news/articleView.html?idxno=773515
+status: published
+published_id: c-63bdbd24eba0bd47e18b35f27f14ee1f21991241
+published_on: '2026-12-23'
 ---
 경산시립박물관의 삽살개 특별전이 개막 20일 만에 누적 관람객 1만 명을 넘어섰다.
 

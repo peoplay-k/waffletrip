@@ -5,15 +5,17 @@ category: stage
 region: ''
 section: news
 kind: 해설
-title: "프랑스 국립 오케스트라, 내년 4월 28일 내한"
+title: 프랑스 국립 오케스트라, 내년 4월 28일 내한
 source_name: ''
 source_url: ''
 summary: 프랑스 국립 오케스트라가 내년 4월 내한한다. 28일 예술의전당 콘서트홀에서 공연한다. 베를리오즈와 생상스로 채운 무대다.
 sources:
-  - https://www.segye.com/newsView/20261222505380
-  - https://www.yna.co.kr/view/AKR20261221062800005
-  - https://www.yonhapnewstv.co.kr/news/AKR202612211142411TD
-status: approved
+- https://www.segye.com/newsView/20261222505380
+- https://www.yna.co.kr/view/AKR20261221062800005
+- https://www.yonhapnewstv.co.kr/news/AKR202612211142411TD
+status: published
+published_id: c-3544bb56651d36d72a3b6a55bc17354d02c3df89
+published_on: '2026-12-23'
 ---
 프랑스 국립 오케스트라가 내년 4월 한국을 다시 찾는다. 28일 서울 예술의전당 콘서트홀에서 베를리오즈와 생상스로만 채운 무대를 연다.
 
