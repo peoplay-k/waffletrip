@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-56ed8feb0761fc36e71c79351287fc4a243319d0
 published_on: '2026-12-23'
+photo: /img/ai/20261223_japan_korean-air-incheon-kitakyushu-charter-feb.webp
 ---
 대한항공이 일본 지방 도시를 잇는 노선을 늘린다. 내년 2월 1일부터 3월 27일까지 인천~기타큐슈 노선에 정기성 전세기를 매일 투입한다.
 

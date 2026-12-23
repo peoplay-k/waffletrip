@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-63bdbd24eba0bd47e18b35f27f14ee1f21991241
 published_on: '2026-12-23'
+photo: /img/ai/20261223_stage_gyeongsan-museum-sapsal-dog-exhibit-10k.webp
 ---
 경산시립박물관의 삽살개 특별전이 개막 20일 만에 누적 관람객 1만 명을 넘어섰다.
 

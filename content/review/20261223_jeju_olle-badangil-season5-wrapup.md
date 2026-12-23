@@ -13,6 +13,7 @@ sources:
 status: published
 published_id: c-c283b298e00ab779b2763013cf56f5f3fc996fbe
 published_on: '2026-12-23'
+photo: /img/ai/20261223_jeju_olle-badangil-season5-wrapup.webp
 ---
 (사)제주올레가 제주 해안을 가꾸는 환경 캠페인을 마쳤다. 한국관광공사 제주지사의 후원과 파트너기업 ㈜간세의 협업으로 진행한 '바당길 깨끗하길' 시즌5다.
 

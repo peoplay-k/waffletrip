@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-8e199751e2de8c6877968683b32871c19c29fa32
 published_on: '2026-12-24'
+photo: /img/ai/20261224_vietnam_nhatrang-winterfest-gastro-beach.webp
 ---
 베트남 나트랑에서 처음으로 대규모 겨울 축제가 열린다. 축제 이름은 '윈터페스트 가스트로 비치'이고, 24일부터 2027년 1월 1일까지 이어진다.
 

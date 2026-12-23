@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-ddfa1d50710cdff1d4885fa9567f0f836105d521
 published_on: '2026-12-24'
+photo: /img/ai/20261224_stage_shinhan-gallery-dead-letter-office.webp
 ---
 신한은행이 신진작가 4인의 기획전 '데드 레터 오피스(Dead Letter Office)'를 연다.
 신진작가 네 사람이 각자의 방식으로 풀어내는 전시라 작품 형식이 한 가지에 머물지 않는다.

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-802d1fd8cfea806aa161edef6c6d614dfee17bee
 published_on: '2026-12-24'
+photo: /img/ai/20261224_tv_ebs-my-grandchild-haiti-korean-families.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 왔다! 내 손주 | 회차 · '흥부자 전성시대! 한·미 두 가문의 위대한 만남'

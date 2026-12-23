@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-3544bb56651d36d72a3b6a55bc17354d02c3df89
 published_on: '2026-12-23'
+photo: /img/ai/20261223_stage_france-national-orchestra-korea-tour-april.webp
 ---
 프랑스 국립 오케스트라가 내년 4월 한국을 다시 찾는다. 28일 서울 예술의전당 콘서트홀에서 베를리오즈와 생상스로만 채운 무대를 연다.
 

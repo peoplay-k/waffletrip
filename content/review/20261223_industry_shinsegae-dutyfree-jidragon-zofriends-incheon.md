@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-ac073f2e71ac7a093b35a8c19d30a5b2fc865358
 published_on: '2026-12-23'
+photo: /img/ai/20261223_industry_shinsegae-dutyfree-jidragon-zofriends-incheon.webp
 ---
 신세계면세점이 지드래곤과 함께 만든 캐릭터를 인천공항으로 들여온다. IPX와 공동 제작한 지식재산권(IP) '조앤프렌즈(ZO&FRIENDS)'의 전용 공간을 마련했다.
 

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-3430d44f1aeb5158ab9d899049725f1df57b9935
 published_on: '2026-12-23'
+photo: /img/ai/20261223_vietnam_danang-korean-tourist-decline-strategy.webp
 ---
 베트남 다낭이 한국인 관광객을 다시 불러모으기 위해 나섰다. 다낭을 찾는 외국인 가운데 가장 많던 한국인 방문객이 2년 연속 줄어든 데 따른 것이다.
 

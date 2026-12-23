@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-beef93a63418e45c300fce8031730aeb27c95295
 published_on: '2026-12-24'
+photo: /img/ai/20261224_tv_kbs1-human-theater-gyeongseong-garden-part4.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 회차 · '경성 씨네 꿈꾸는 정원' 4부

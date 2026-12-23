@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-4d0b7abad483bd044b98a986921a54c8055d2745
 published_on: '2026-12-23'
+photo: /img/ai/20261223_tv_kbs1-hwangshinhye-together-387.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 황신혜의 같이 삽시다 | 회차 · 387회

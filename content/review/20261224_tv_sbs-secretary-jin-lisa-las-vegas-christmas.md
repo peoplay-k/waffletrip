@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-e99820ed649f7a9acbde0d2dc2d07d3e94ef516d
 published_on: '2026-12-24'
+photo: /img/ai/20261224_tv_sbs-secretary-jin-lisa-las-vegas-christmas.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 무엇이든 해줄지니 비서진 | 회차 · 'my 스타' 리사 편

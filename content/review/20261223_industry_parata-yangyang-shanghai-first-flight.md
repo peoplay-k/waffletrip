@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-284d14064aa1908f5fc6c8e2c6ca5af561135e01
 published_on: '2026-12-23'
+photo: /img/ai/20261223_industry_parata-yangyang-shanghai-first-flight.webp
 ---
 파라타항공이 21일 양양과 상하이를 잇는 정기편을 띄웠다. 양양국제공항에 국제선 정기편이 다시 뜬 것은 3년 7개월 만이다.
 

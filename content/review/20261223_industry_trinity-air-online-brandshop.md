@@ -14,6 +14,7 @@ sources:
 status: published
 published_id: c-e4ca0b1377bc7b3aee54d801355b268414ed77ac
 published_on: '2026-12-23'
+photo: /img/ai/20261223_industry_trinity-air-online-brandshop.webp
 ---
 트리니티항공이 기내에서만 팔던 브랜드 굿즈를 누구나 살 수 있게 했다. 21일 온라인 스토어 '트리니티 브랜드샵(TRINITY Brandshop)'을 열었다.
 

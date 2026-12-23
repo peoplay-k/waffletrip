@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-93e7ee847e0ba7ea8a61527ddace078ad3744e20
 published_on: '2026-12-24'
+photo: /img/ai/20261224_tv_ebs-100se-buja-gombobaechu-farm-couple.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 백세부자 | 회차 · 곰보배추 부부의 불안한 귀농일기

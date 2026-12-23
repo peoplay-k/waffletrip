@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-52326b0188645c129fca4f944e747ac06a93d61f
 published_on: '2026-12-23'
+photo: /img/ai/20261223_tv_sbs-youngjae-scientist-ant-chaea.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 영재발굴단 더 사이언티스트 | 회차 · 4회

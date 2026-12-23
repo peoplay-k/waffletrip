@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-ecafbfc6658e27fa16126ee515e628d200c27c36
 published_on: '2026-12-23'
+photo: /img/ai/20261223_industry_korea-grand-sale-2027-opens.webp
 ---
 외국인 관광객을 위한 쇼핑관광축제 '2027 코리아그랜드세일'이 23일 문을 열었다. 항공·숙박·쇼핑·식음료 할인이 내년 2월 13일까지 53일간 이어진다.
 
