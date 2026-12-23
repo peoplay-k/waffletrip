@@ -43,3 +43,10 @@ def test_empty_text_passes():
 def test_consumer_price_is_not_blocked():
     """공개해도 되는 소비자가까지 막으면 예산 기사를 못 쓴다."""
     assert find_violations("1박 실제 결제가는 180,000원이었다") == []
+
+
+def test_grand_piano_is_not_land_fee():
+    from src.guards.privacy_guard import find_violations
+    assert find_violations("거실에 그랜드 피아노가 놓였다") == []
+    assert find_violations("뉴질랜드 피오르 여행") == []
+    assert find_violations("현지 랜드 피는 1인 3만 원") == [("거래단가", "랜드 피")]

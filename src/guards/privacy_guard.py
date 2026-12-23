@@ -44,7 +44,9 @@ def find_violations(text: str) -> list[tuple[str, str]]:
     for name, pattern in PII_PATTERNS:
         for m in re.finditer(pattern, scrubbed):
             hits.append((name, m.group(0)[:40]))
-    lowered = scrubbed.lower()
+    # '그랜드 피아노'·'아일랜드 피크닉' 같은 낱말 속 '랜드 피'는 랜드피(지상비)가 아니다(2026-12-24 오탐).
+    lowered = re.sub(r"[가-힣]랜드\s?피(?=아노|크닉|날레|자|트니스|드백|규어|쳐|부츠)", "", scrubbed.lower())
+    lowered = re.sub(r"(그|브|아일|잉글|핀|폴|네덜|뉴질|올)랜드\s?피", "", lowered)
     for term in TRADE_TERMS:
         if term.lower() in lowered:
             hits.append(("거래단가", term))
