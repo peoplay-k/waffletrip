@@ -7,16 +7,18 @@ kind: 해설
 title: 다낭시, 관광객용 2층 오픈탑 버스 3개 노선 추가…버스망 개편
 source_name: ''
 source_url: ''
-summary: 다낭시 인민위원회가 관광객용 2층 오픈탑 버스 노선 3개를 추가했다. 시외버스 노선 일부는 관광객 전용 노선으로 바뀐다. 다낭 버스망은 시내 34개·관광 전용 4개·시외 2개 등 40개 노선이다.
+summary: 다낭시 인민위원회가 관광객용 2층 오픈탑 버스 노선 3개를 추가했다. 시외버스 노선 일부는 관광객 전용 노선으로 바뀐다. 다낭 버스망은
+  시내 34개·관광 전용 4개·시외 2개 등 40개 노선이다.
 sources:
 - https://www.vietnam.vn/ko/da-nang-bo-sung-3-tuyen-xe-buyt-2-tang-thoang-noc-phuc-vu-khach-du-lich
 - https://www.vietnam.vn/ko/da-nang-chuyen-tuyen-xe-buyt-noi-tinh-sang-tuyen-buyt-chuyen-biet-phuc-vu-khach-du-lich
 - https://www.vietnam.vn/ko/da-nang-cong-bo-dieu-chinh-mang-luoi-xe-buyt-nham-mo-rong-ket-noi-do-thi
 - https://en.vietnamplus.vn/da-nang-bustles-with-festive-atmosphere-as-new-year-2027-approaches-post357723.vnp
-status: approved
+status: published
 photo: /img/ai/20261224_vietnam_danang-open-top-bus-tourist-routes.webp
+published_id: c-01b0eaaac02f369aba7db37527622b0f0875c070
+published_on: '2026-12-24'
 ---
-
 다낭시가 관광객을 위한 버스 노선을 늘린다.
 지붕이 열린 2층 버스 노선 3개를 대중교통망에 넣었다.
 시외버스 노선 일부는 관광객 전용으로 바꾼다.

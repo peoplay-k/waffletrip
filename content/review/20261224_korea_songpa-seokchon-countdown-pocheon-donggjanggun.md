@@ -7,15 +7,17 @@ kind: 해설
 title: 송파 석촌호수 새해 카운트다운…포천 '백운계곡 동장군 축제' 24일 개막
 source_name: ''
 source_url: ''
-summary: 서울 송파구가 31일 밤 석촌호수에서 새해 카운트다운을 연다. 공연과 불꽃쇼, 레이저쇼가 함께 열린다. 포천 '백운계곡 동장군 축제'는 24일 개막해 내년 2월 9일까지 이어진다.
+summary: 서울 송파구가 31일 밤 석촌호수에서 새해 카운트다운을 연다. 공연과 불꽃쇼, 레이저쇼가 함께 열린다. 포천 '백운계곡 동장군 축제'는
+  24일 개막해 내년 2월 9일까지 이어진다.
 sources:
 - https://www.yna.co.kr/view/AKR20261224015500004
 - https://www.yna.co.kr/view/AKR20261223133800060
 - https://www.newsis.com/view/NISX20261223_0003921420
-status: approved
+status: published
 photo: /img/ai/20261224_korea_songpa-seokchon-countdown-pocheon-donggjanggun.webp
+published_id: c-f3f4694a8f59f021a71d1881889d86f64f1cefed
+published_on: '2026-12-24'
 ---
-
 수도권에서 연말연시를 보낼 행사 두 곳이 일정을 내놨다.
 서울 석촌호수에서는 새해 카운트다운이 열린다.
 경기 포천 백운계곡에서는 겨울축제가 막을 올린다.

@@ -7,16 +7,18 @@ kind: 해설
 title: 노랑풍선·한진트래블, 중동·동남아 상품 교차 판매…한진트래블은 대리점에 전세기 계획 공유
 source_name: ''
 source_url: ''
-summary: 노랑풍선과 한진트래블이 서로의 여행상품을 팔아 주는 협력에 나선다. 한진트래블의 이집트·요르단 등 중동 장거리 상품이 대상이다. 한진트래블은 대리점 51명에게 내년 전세기 계획도 알렸다.
+summary: 노랑풍선과 한진트래블이 서로의 여행상품을 팔아 주는 협력에 나선다. 한진트래블의 이집트·요르단 등 중동 장거리 상품이 대상이다. 한진트래블은
+  대리점 51명에게 내년 전세기 계획도 알렸다.
 sources:
 - https://www.newspim.com/news/view/20261224000124
 - https://www.pinpointnews.co.kr/news/articleView.html?idxno=517511
 - http://www.ttlnews.com/news/articleView.html?idxno=3175409
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73138
-status: approved
+status: published
 photo: /img/ai/20261224_industry_yellowballoon-hanjin-travel-cross-sales.webp
+published_id: c-3cb8df8442ec107cf96d3513e1b67e06162334d8
+published_on: '2026-12-24'
 ---
-
 노랑풍선과 한진트래블이 서로의 여행상품을 팔아 주는 협력에 나선다.
 각자 강한 지역의 상품을 상대 판매 채널에 내놓는 방식이다.
 

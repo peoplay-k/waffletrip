@@ -7,7 +7,8 @@ kind: 해설
 title: 1~11월 방한 외국인 2115만 명, 21.4% 증가…야간관광 예약도 26.9% 늘어
 source_name: ''
 source_url: ''
-summary: 올해 11월까지 방한 외국인 관광객은 2115만 명이다. 지난해 같은 기간보다 21.4% 늘었다. 관광 분야 카드 결제액은 20조 원에 육박했다.
+summary: 올해 11월까지 방한 외국인 관광객은 2115만 명이다. 지난해 같은 기간보다 21.4% 늘었다. 관광 분야 카드 결제액은 20조
+  원에 육박했다.
 sources:
 - https://www.newspim.com/news/view/20261224000045
 - https://www.fnnews.com/news/202612240334149134
@@ -15,10 +16,11 @@ sources:
 - https://www.kizmom.com/news/articleView.html?idxno=114865
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73102
 - https://www.newsis.com/view/NISX20261221_0003917048
-status: approved
+status: published
 photo: /img/ai/20261224_industry_inbound-2115m-nov-night-tour.webp
+published_id: c-82998a9204bc4d7776dac2aa0f7579aa110ea743
+published_on: '2026-12-24'
 ---
-
 올해 한국을 찾은 외국인 관광객이 11월까지 2115만 명에 이르렀다.
 쇼핑·숙박 등에 쓴 카드 결제액도 20조 원 가까이 쌓였다.
 

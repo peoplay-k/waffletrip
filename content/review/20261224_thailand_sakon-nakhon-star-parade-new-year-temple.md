@@ -7,15 +7,17 @@ kind: 해설
 title: 태국관광청, 사콘나콘 '크리스마스 별 행렬'…새해엔 사원 독경·새벽 공덕 쌓기
 source_name: ''
 source_url: ''
-summary: 태국 사콘나콘 '크리스마스 별 행렬'이 18~25일 열린다. 태국관광청은 이 행사를 '시그니처 타일랜드 이벤트'로 소개했다. 새해에는 사원 독경과 새벽 공덕 쌓기, 전국 카운트다운을 소개했다.
+summary: 태국 사콘나콘 '크리스마스 별 행렬'이 18~25일 열린다. 태국관광청은 이 행사를 '시그니처 타일랜드 이벤트'로 소개했다. 새해에는
+  사원 독경과 새벽 공덕 쌓기, 전국 카운트다운을 소개했다.
 sources:
 - https://www.tatnews.org/2026/12/sakon-nakhon-christmas-star-parade-returns-as-a-signature-thailand-event/
 - https://www.tatnews.org/2026/12/across-the-year-the-thai-way/
 - https://www.tatnews.org/2026/12/thailand-countdown-2027-lights-up-cities-and-coastlines-nationwide/
-status: approved
+status: published
 photo: /img/ai/20261224_thailand_sakon-nakhon-star-parade-new-year-temple.webp
+published_id: c-ed72f400b9d6f5cc26640b2a3c541506d8a152c1
+published_on: '2026-12-24'
 ---
-
 태국관광청이 연말연시 행사를 잇따라 알렸다.
 21일과 22일 낸 공식 소식이다.
 북동부 사콘나콘에서는 성탄 별 행렬이 열린다.

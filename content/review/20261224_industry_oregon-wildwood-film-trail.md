@@ -7,15 +7,17 @@ kind: 해설
 title: 오리건관광청, 애니메이션 '와일드우드' 1월 6일 개봉 맞춰 영화 촬영지 여행 코스 소개
 source_name: ''
 source_url: ''
-summary: 오리건관광청 한국사무소가 영화 촬영지를 잇는 여행 코스를 내놨다. 내년 1월 6일 국내 개봉하는 '와일드우드'에 맞춘 것이다. '구니스'·'트와일라잇' 촬영지도 코스에 들었다.
+summary: 오리건관광청 한국사무소가 영화 촬영지를 잇는 여행 코스를 내놨다. 내년 1월 6일 국내 개봉하는 '와일드우드'에 맞춘 것이다. '구니스'·'트와일라잇'
+  촬영지도 코스에 들었다.
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73133
 - http://www.ttlnews.com/news/articleView.html?idxno=3175161
 - https://www.discoverynews.kr/news/articleView.html?idxno=1110647
-status: approved
+status: published
 photo: /img/ai/20261224_industry_oregon-wildwood-film-trail.webp
+published_id: c-29cc81816075824689d4dfa7f599017166f0272a
+published_on: '2026-12-24'
 ---
-
 미국 오리건주가 영화 속 장면을 따라 걷는 여행을 내세웠다.
 애니메이션 '와일드우드(Wildwood)'의 국내 개봉에 맞춘 홍보다.
 

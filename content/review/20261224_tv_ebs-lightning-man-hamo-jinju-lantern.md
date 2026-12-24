@@ -8,13 +8,15 @@ kind: 보도자료
 title: 번개맨과 진주 수달 '하모'의 만남…애니메이션 '하모! 하모! 유등축제의 기적' 24일 첫 공개
 source_name: ''
 source_url: ''
-summary: EBS와 진주시가 만든 애니메이션 '하모! 하모! 유등축제의 기적'이 24일 오후 5시 공개된다. 진주 수달 캐릭터 '하모'와 번개맨이 함께 나온다. 모두 5편으로 31일 3~5화가 이어진다.
+summary: EBS와 진주시가 만든 애니메이션 '하모! 하모! 유등축제의 기적'이 24일 오후 5시 공개된다. 진주 수달 캐릭터 '하모'와 번개맨이
+  함께 나온다. 모두 5편으로 31일 3~5화가 이어진다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005751147
-status: approved
+status: published
 photo: /img/ai/20261224_tv_ebs-lightning-man-hamo-jinju-lantern.webp
+published_id: c-854ae045e3e7c9363a9f1793d425bdfcb2ab2d0a
+published_on: '2026-12-24'
 ---
-
 > **방송 정보**
 > 채널 · 유튜브 'EBS 키즈' | 프로그램 · 하모! 하모! 유등축제의 기적 | 회차 · 1~2화(전 5편)
 > 공개 · 2026년 12월 24일(목) 오후 5시

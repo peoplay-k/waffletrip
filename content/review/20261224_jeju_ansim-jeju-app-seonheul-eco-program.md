@@ -7,15 +7,17 @@ kind: 해설
 title: 제주도, '안심제주앱' 기능 강화…선흘1리는 '우수 생태관광프로그램' 인증
 source_name: ''
 source_url: ''
-summary: 제주도가 안전정보 앱 '안심제주앱' 이용 활성화에 나섰다. 내 위치 기준으로 한파쉼터·대피소·비상벨 위치를 알려준다. 조천읍 선흘1리 프로그램은 '우수 생태관광프로그램'으로 인증됐다.
+summary: 제주도가 안전정보 앱 '안심제주앱' 이용 활성화에 나섰다. 내 위치 기준으로 한파쉼터·대피소·비상벨 위치를 알려준다. 조천읍 선흘1리
+  프로그램은 '우수 생태관광프로그램'으로 인증됐다.
 sources:
 - https://www.khan.co.kr/article/202612221050001
 - https://www.kmib.co.kr/article/20261222500906
 - http://www.jejunews.com/news/articleView.html?idxno=2229586
-status: approved
+status: published
 photo: /img/ai/20261224_jeju_ansim-jeju-app-seonheul-eco-program.webp
+published_id: c-88decd76cf53ef1913160ac91efd2203725b0e1e
+published_on: '2026-12-24'
 ---
-
 제주 겨울 여행에 쓸 만한 소식 두 가지가 나왔다.
 도가 안전정보 앱 기능을 강화했다.
 선흘1리 생태관광 프로그램은 정부 인증을 받았다.

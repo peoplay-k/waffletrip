@@ -7,15 +7,17 @@ kind: 해설
 title: 괌, 하갓냐 만·이파오 해변 두 곳서 새해 자정 불꽃…유나이티드 성탄 선물 4년째
 source_name: ''
 source_url: ''
-summary: 괌이 하갓냐 만과 이파오 해변 두 곳에서 무료 자정 불꽃으로 2027년을 맞는다. 호텔 행사와 한국 여행이 걸린 사진 공모전도 열린다. 유나이티드항공 괌 조종사들은 4년째 성탄 선물 525개를 나른다.
+summary: 괌이 하갓냐 만과 이파오 해변 두 곳에서 무료 자정 불꽃으로 2027년을 맞는다. 호텔 행사와 한국 여행이 걸린 사진 공모전도 열린다.
+  유나이티드항공 괌 조종사들은 4년째 성탄 선물 525개를 나른다.
 sources:
 - https://karlobag.eu/en/travel/guam-welcomes-2027-with-two-midnight-fireworks-displays-at-hagatna-bay-and-ypao-n9nou/
 - https://www.postguam.com/lifestyle/local/11-years-in-the-making-filipino-community-of-guam-dedicates-36-benches-at-ypao-beach/article_2ffba706-e84a-4fec-8ca5-a3a51e425974.html
 - https://www.guampdn.com/lifestyle/united-airlines-christmas-in-the-islands-tradition-continues-for-the-4th-year/article_3f068839-a9b1-4e78-967e-416dff19d9b1.html
-status: approved
+status: published
 photo: /img/ai/20261224_guam_new-year-fireworks-hagatna-ypao-united-gifts.webp
+published_id: c-d80b8af6e02495352747f44ce6e1b1b973c03a1d
+published_on: '2026-12-24'
 ---
-
 괌이 두 곳에서 새해 불꽃을 쏜다.
 하갓냐 만과 이파오 해변이다.
 섬 곳곳에서는 성탄 선물 나눔도 이어진다.

@@ -8,16 +8,18 @@ kind: 해설
 title: 스트레이 키즈 'SKZ-REPLAY 2026 Pt.2' 아이튠즈 1위…리노는 1월 19일 첫 솔로 앨범
 source_name: ''
 source_url: ''
-summary: 스트레이 키즈가 21곡짜리 디지털 앨범으로 월드와이드 아이튠즈 1위에 올랐다. 'Irreplaceable' 뮤직비디오 조회수는 3100만 회를 넘었다. 멤버 리노는 1월 19일 첫 솔로 앨범 'KNOW'를 낸다.
+summary: 스트레이 키즈가 21곡짜리 디지털 앨범으로 월드와이드 아이튠즈 1위에 올랐다. 'Irreplaceable' 뮤직비디오 조회수는 3100만
+  회를 넘었다. 멤버 리노는 1월 19일 첫 솔로 앨범 'KNOW'를 낸다.
 sources:
 - https://www.joynews24.com/view/2039068
 - https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xeWNaeHlENmk5YkRyd2dxX0JSSkJjSnVxVjFnZm9pMVBuYXl0d0MxWTJ3bGJlNjhBWHM1SUFleHRFNUhDTGFacHdLWHFmcFNOTEJVQnlSZDU3YUFrRzJ4MGxucFZFQQ?oc=5
 - https://www.mhns.co.kr/news/articleView.html?idxno=773607
 - https://www.youtube.com/watch?v=yiCVIT5q3Uw
-status: approved
+status: published
 photo: /img/ai/20261224_music_stray-kids-skz-replay-pt2-lee-know-solo.webp
+published_id: c-c4ec7bc1274e86bee5a5cbaef70f0a30ae10686a
+published_on: '2026-12-24'
 ---
-
 그룹 스트레이 키즈가 연말 디지털 앨범으로 세계 아이튠즈 차트 정상에 올랐다.
 멤버 리노는 새해 첫 솔로 앨범을 낸다.
 

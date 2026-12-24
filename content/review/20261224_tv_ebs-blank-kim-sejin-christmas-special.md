@@ -8,13 +8,15 @@ kind: 보도자료
 title: EBS '블랭크' 크리스마스 특집, '로봇다리' 김세진과 실용사격 챔피언 홍재원 대화
 source_name: ''
 source_url: ''
-summary: EBS 인터뷰 콘텐츠 '블랭크'가 25일 오후 5시 크리스마스 특집 김세진 편을 공개한다. 일곱 번 전학 끝에 학교를 떠난 김세진의 이야기다. 실용사격 첫 주니어 세계 챔피언 홍재원이 마주 앉는다.
+summary: EBS 인터뷰 콘텐츠 '블랭크'가 25일 오후 5시 크리스마스 특집 김세진 편을 공개한다. 일곱 번 전학 끝에 학교를 떠난 김세진의
+  이야기다. 실용사격 첫 주니어 세계 챔피언 홍재원이 마주 앉는다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005751480
-status: approved
+status: published
 photo: /img/ai/20261224_tv_ebs-blank-kim-sejin-christmas-special.webp
+published_id: c-fdcc40bed69ae4be0091f0af3d6aacb7a0fbc3c5
+published_on: '2026-12-24'
 ---
-
 > **방송 정보**
 > 채널 · 유튜브 'EBSCulture' · 유스캠퍼스 | 프로그램 · 블랭크(BLANK) | 회차 · 크리스마스 특집 '로봇다리' 김세진 편
 > 공개 · 2026년 12월 25일(금) 오후 5시
