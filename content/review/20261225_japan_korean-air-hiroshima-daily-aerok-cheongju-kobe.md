@@ -7,7 +7,8 @@ kind: 해설
 title: 대한항공 인천~히로시마 매일 운항 시작…에어로케이는 청주~고베 주 4회 재개
 source_name: ''
 source_url: ''
-summary: 대한항공이 23일 인천~히로시마 노선에 취항했다. 주 7회 매일 오간다. 에어로케이는 24일부터 3월 27일까지 청주~고베를 주 4회 운항한다.
+summary: 대한항공이 23일 인천~히로시마 노선에 취항했다. 주 7회 매일 오간다. 에어로케이는 24일부터 3월 27일까지 청주~고베를 주 4회
+  운항한다.
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73140
 - https://news.jkn.co.kr/post/1194442
@@ -17,10 +18,11 @@ sources:
 - https://www.newspim.com/news/view/20261224000921
 - https://www.jbnews.com/news/articleView.html?idxno=1518906
 - https://www.kcilbo.com/articles/2026122481082
-status: approved
+status: published
 photo: /img/ai/20261107_japan_aerok-cheongju-kobe-4weekly.webp
+published_id: c-683af6ef328e547c1c3b2e601918afe063187de2
+published_on: '2026-12-25'
 ---
-
 연말 일본 지방 도시로 가는 하늘길이 두 갈래 더 열렸다.
 대한항공은 인천~히로시마 노선을 새로 띄웠다.
 에어로케이는 청주~고베 노선 운항을 다시 시작했다.

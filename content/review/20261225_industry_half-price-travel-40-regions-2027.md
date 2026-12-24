@@ -7,16 +7,18 @@ kind: 해설
 title: 정부 '반값여행' 내년 40곳으로 확대…전남광주는 광역 최초 '365 반값여행'
 source_name: ''
 source_url: ''
-summary: 정부가 내년 '반값여행' 지원 지역을 25곳에서 40곳으로 늘린다. 지원 인원도 30만 명에서 40만 명으로 확대한다. 전남광주시는 광역지자체 최초로 경비 50% 이상을 지역화폐로 돌려준다.
+summary: 정부가 내년 '반값여행' 지원 지역을 25곳에서 40곳으로 늘린다. 지원 인원도 30만 명에서 40만 명으로 확대한다. 전남광주시는
+  광역지자체 최초로 경비 50% 이상을 지역화폐로 돌려준다.
 sources:
 - https://www.vegannews.co.kr/news/article.html?no=429377
 - https://www.munhwa.com/article/11640785
 - https://news.kbs.co.kr/news/view.do?ncd=8746677
 - https://www.g-enews.com/article/Society/2026/12/202612240850321720ae620e86_1
-status: approved
+status: published
 photo: /img/ai/20261114_korea_half-price-travel-gangjin-geoje-goseong.webp
+published_id: c-995291b249139f8acebabfffa896cbbc27f92943
+published_on: '2026-12-25'
 ---
-
 여행 경비의 절반을 돌려주는 '반값여행'이 내년에 더 넓어진다.
 정부 지원 지역이 늘고, 광역 단위 사업도 처음 나온다.
 

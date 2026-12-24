@@ -7,15 +7,17 @@ kind: 해설
 title: 하노이~라오까이 사파 관광열차, 클룩과 협약…흐엉 사원 케이블카는 요금 동결 요청
 source_name: ''
 source_url: ''
-summary: 클룩과 '차파-통킨 헤리티지 익스프레스'가 2027년까지 협력 협약을 맺었다. 하노이~라오까이 노선은 2027년 업그레이드가 추진된다. 흐엉 사원 케이블카는 16% 넘는 인상안에 동결 요청이 나왔다.
+summary: 클룩과 '차파-통킨 헤리티지 익스프레스'가 2027년까지 협력 협약을 맺었다. 하노이~라오까이 노선은 2027년 업그레이드가 추진된다.
+  흐엉 사원 케이블카는 16% 넘는 인상안에 동결 요청이 나왔다.
 sources:
 - https://www.vietnam.vn/ko/klook-hop-tac-chapa-tonkin-thuc-day-du-lich-duong-sat-ha-noi-lao-cai
 - https://www.vietnam.vn/ko/khach-quoc-te-do-ve-sa-pa-ve-tau-du-lich-ha-noi-lao-cai-tang-hon-10-lan
 - https://www.vietnam.vn/ko/ha-noi-de-nghi-giu-nguyen-gia-ve-cap-treo-chua-huong-mua-le-hoi-2027
-status: approved
+status: published
 photo: /img/ai/20261013_vietnam_saigon_nhatrang_train.webp
+published_id: c-87e026f5a87565fc69dd7ec340fe29dd3f2973f6
+published_on: '2026-12-25'
 ---
-
 하노이에서 사파로 가는 관광열차 표를 사는 길이 넓어진다.
 여행 플랫폼 클룩이 열차 운영사와 협약을 맺었다.
 하노이 근교 흐엉 사원에서는 케이블카 요금을 두고 동결 요청이 나왔다.

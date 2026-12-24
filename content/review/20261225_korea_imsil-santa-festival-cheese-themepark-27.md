@@ -7,16 +7,18 @@ kind: 해설
 title: 임실 산타축제, 25일부터 사흘간 치즈테마파크서…6개 테마 28개 프로그램
 source_name: ''
 source_url: ''
-summary: '''2026 임실 산타축제''가 25일부터 27일까지 임실치즈테마파크에서 열린다. 6개 테마, 28개 프로그램으로 꾸며진다. 담양 산타축제는 25일까지라 두 축제가 겹치는 날은 성탄절 하루다.'
+summary: '''2026 임실 산타축제''가 25일부터 27일까지 임실치즈테마파크에서 열린다. 6개 테마, 28개 프로그램으로 꾸며진다. 담양
+  산타축제는 25일까지라 두 축제가 겹치는 날은 성탄절 하루다.'
 sources:
 - http://www.ttlnews.com/news/articleView.html?idxno=3175151
 - https://www.vegannews.co.kr/mobile/article.html?no=429367
 - https://www.newscj.com/news/articleView.html?idxno=3460491
 - https://www.greened.kr/news/articleView.html?idxno=358652
-status: approved
+status: published
 photo: /img/ai/20261209_korea_damyang-santa-festival-dec24.webp
+published_id: c-5e8e6e6bde727fdf6e088d18a8d0d3dd23a90cdc
+published_on: '2026-12-25'
 ---
-
 성탄절에 맞춰 전북 임실에서 산타축제가 막을 올린다.
 연휴 사흘 내내 이어진다.
 전남 담양 산타축제는 성탄절에 막을 내린다.

@@ -8,15 +8,17 @@ kind: 해설
 title: 소지섭, '김부장'으로 에이판 스타 어워즈 대상…작품상은 '100일의 거짓말'
 source_name: ''
 source_url: ''
-summary: 배우 소지섭이 '2026 다날 에이판 스타 어워즈' 대상을 받았다. SBS 드라마 '김부장'으로 받은 상이다. '김부장'은 5개 부문을 휩쓸어 최다 수상작이 됐다.
+summary: 배우 소지섭이 '2026 다날 에이판 스타 어워즈' 대상을 받았다. SBS 드라마 '김부장'으로 받은 상이다. '김부장'은 5개 부문을
+  휩쓸어 최다 수상작이 됐다.
 sources:
 - https://ent.sbs.co.kr/news/article.do?article_id=E10010326623
 - https://ent.sbs.co.kr/news/article.do?article_id=E10010326632
 - https://www.joynews24.com/view/9991639
 - https://m.imbc.com/enews/view/529122
-status: approved
+status: published
+published_id: c-a109d780138d603c05bc20519f9ce1eb97bed62d
+published_on: '2026-12-25'
 ---
-
 배우 소지섭이 올해 에이판 스타 어워즈의 대상을 차지했다.
 수상작은 SBS 드라마 '김부장'이다.
 

@@ -7,16 +7,18 @@ kind: 해설
 title: 외교부, 니제르 전역·부르키나파소 일부 여행금지…캄보디아는 경보 일부 하향
 source_name: ''
 source_url: ''
-summary: 외교부가 23일 0시부로 니제르 전역에 '여행금지'를 적용했다. 부르키나파소 일부 지역도 함께 묶였다. 캄보디아 여행경보는 일부 지역에서 낮아졌다.
+summary: 외교부가 23일 0시부로 니제르 전역에 '여행금지'를 적용했다. 부르키나파소 일부 지역도 함께 묶였다. 캄보디아 여행경보는 일부 지역에서
+  낮아졌다.
 sources:
 - https://mobile.newsis.com/view_amp.html?ar_id=NISX20261223_0003920204
 - https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296603
 - https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzWmN0YTdqazJpa2RmYTRzQkl0c3J1c2FOTVBiYmE0LVQta3VRV3J4a0V2bU5QSnMxaEp1ZXBwMXRtNi1zQVdfNzlIZ0k2ZDB6eWF5Z0o3ZVlDaGPSAWBBVV95cUxOcXFLUHZLWUxkQ2N0aFNQTmNVRERaTVYza09CR1hPR2Zzd2dRb3pUUDFkcUp6dXd2RWRaUURLOU1CakgtcldZU3hJSTYxYzZrMkU0MHhpUUM3cEhlb3EzdTg?oc=5
 - https://news.google.com/rss/articles/CBMiYkFVX3lxTE52SmtYWDA3N3RjTnVsRWpFTlBiWDZlWnpJcjE2VXQ3TlJuZTJqSkRmSmJOcG5MY3BZSzlBX1NjVkotaHBLLXpOLTVVZUk3SWlXLThRX3BiVk5UQTlIV1FWQTVR?oc=5
-status: approved
+status: published
 photo: /img/ai/20261019_industry_value_over_grade_travel.webp
+published_id: c-055a3c47ed6842c07aecc1b337b1516ffd92a415
+published_on: '2026-12-25'
 ---
-
 외교부가 아프리카 두 나라에 여행금지를 새로 걸었다.
 니제르는 전역, 부르키나파소는 일부 지역이다.
 캄보디아는 반대로 경보가 일부 낮아졌다.

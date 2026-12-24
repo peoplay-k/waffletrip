@@ -7,14 +7,16 @@ kind: 해설
 title: 서귀포향토오일시장, 문화관광형 시장 선정…새별오름 옆엔 농어촌휴양단지 추진
 source_name: ''
 source_url: ''
-summary: 서귀포향토오일시장이 '문화관광형 전통시장 육성사업'에 선정됐다. 2029년까지 3년간 총 20억 원이 들어간다. 새별오름 인근엔 360억 원 규모 휴양단지 승인 신청이 들어왔다.
+summary: 서귀포향토오일시장이 '문화관광형 전통시장 육성사업'에 선정됐다. 2029년까지 3년간 총 20억 원이 들어간다. 새별오름 인근엔 360억
+  원 규모 휴양단지 승인 신청이 들어왔다.
 sources:
 - https://www.jejusori.net/news/articleView.html?idxno=509657
 - https://www.jejusori.net/news/articleView.html?idxno=509614
-status: approved
+status: published
 photo: /img/ai/20261107_jeju_seogwipo-theater-cultural-space.webp
+published_id: c-830948013b16f2c72493bc1f907f33c0fc957a96
+published_on: '2026-12-25'
 ---
-
 제주 서귀포와 애월에서 관광 기반을 넓히는 소식이 나왔다.
 서귀포향토오일시장은 정부의 문화관광형 시장 지원 대상이 됐다.
 새별오름 인근에는 농어촌관광휴양단지 조성이 추진된다.

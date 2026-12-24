@@ -8,16 +8,18 @@ kind: 해설
 title: 김희애·노상현 JTBC '골드디거' 2차 티저 공개…1월 23일 첫 방송
 source_name: ''
 source_url: ''
-summary: JTBC 새 토일드라마 '골드디거'가 2차 티저를 공개했다. 김희애·노상현·김지은·차학연·박수오가 출연한다. 첫 방송은 2027년 1월 23일 밤 10시 40분이다.
+summary: JTBC 새 토일드라마 '골드디거'가 2차 티저를 공개했다. 김희애·노상현·김지은·차학연·박수오가 출연한다. 첫 방송은 2027년
+  1월 23일 밤 10시 40분이다.
 sources:
 - https://www.youtube.com/watch?v=4_tZFqXChYk
 - https://enews.imbc.com/News/RetrieveNewsInfo/528750
 - http://breaknews.com/1262129
 - https://news.jkn.co.kr/post/1185969
-status: approved
+status: published
 photo: /img/ai/20261127_drama_jtbc-gods-bead-coupang-simulcast.webp
+published_id: c-003e664385019a6482775eae84dcd5fdc19b02cf
+published_on: '2026-12-25'
 ---
-
 > **방송 정보**
 > 채널 · JTBC | 프로그램 · 골드디거(토일드라마)
 > 첫 방송 · 2027년 1월 23일(토) 밤 10시 40분

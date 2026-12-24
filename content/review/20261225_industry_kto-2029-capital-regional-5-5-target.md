@@ -7,7 +7,8 @@ kind: 해설
 title: 한국관광공사, 2029년까지 외래객 수도권·지역 방문 비중 '5대5' 목표
 source_name: ''
 source_url: ''
-summary: 한국관광공사가 외래객 수도권·지역 방문 비중을 바꾼다. 지금 7대 3 수준을 2029년까지 5대 5로 맞춘다. 올해 방한객은 사상 최대 2290만 명으로 전망됐다.
+summary: 한국관광공사가 외래객 수도권·지역 방문 비중을 바꾼다. 지금 7대 3 수준을 2029년까지 5대 5로 맞춘다. 올해 방한객은 사상
+  최대 2290만 명으로 전망됐다.
 sources:
 - https://www.yna.co.kr/view/AKR20261224032500030
 - http://www.ttlnews.com/news/articleView.html?idxno=3175655
@@ -16,10 +17,11 @@ sources:
 - https://www.kado.net/news/articleView.html?idxno=2093750
 - https://www.asiatoday.co.kr/kn/view.php?key=20261224010010314
 - https://www.tournews21.com/news/articleView.html?idxno=151139
-status: approved
+status: published
 photo: /img/ai/20261017_industry_kto_booster.webp
+published_id: c-cac73ce643f4fa0287684a01b670ad5e4d37209a
+published_on: '2026-12-25'
 ---
-
 한국관광공사가 외국인 관광객을 지역으로 돌리는 데 내년 사업의 무게를 싣는다.
 수도권과 지역의 방문 비중을 3년 안에 반반으로 맞추는 것이 목표다.
 

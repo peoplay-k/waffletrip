@@ -8,17 +8,19 @@ kind: 해설
 title: 제로베이스원, 내년 2월 서울서 월드투어 'INTO THE V' 시작…10개 도시
 source_name: ''
 source_url: ''
-summary: 제로베이스원이 새 월드투어 'INTO THE V'에 나선다. 내년 2월 5~7일 고려대 화정체육관에서 막을 올린다. 서울·도쿄·뉴욕 등 10개 도시를 돈다.
+summary: 제로베이스원이 새 월드투어 'INTO THE V'에 나선다. 내년 2월 5~7일 고려대 화정체육관에서 막을 올린다. 서울·도쿄·뉴욕
+  등 10개 도시를 돈다.
 sources:
 - https://www.yna.co.kr/view/AKR20261223146300005
 - https://ent.sbs.co.kr/news/article.do?article_id=E10010326570
 - https://www.starnewskorea.com/music/2026/12/23/2026122315232112729
 - https://www.joynews24.com/view/9991947
 - https://news.jtbc.co.kr/article/NB12334699
-status: approved
+status: published
 photo: /img/ai/20261102_startrip_onew-concert-seoul-world-tour.webp
+published_id: c-6c565ce558cee2c0ae566a136101be27d5b70e1a
+published_on: '2026-12-25'
 ---
-
 그룹 제로베이스원이 새해 첫 월드투어를 연다.
 서울을 출발해 도쿄, 뉴욕 등 10개 도시를 찾는다.
 
