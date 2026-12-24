@@ -4,16 +4,19 @@ channel: travel
 region: korea
 section: news
 kind: 보도자료
-title: "남해관광문화재단, 성탄절 정상 운영…새해 첫날 일출 맞춰 오전 6시 개장"
+title: 남해관광문화재단, 성탄절 정상 운영…새해 첫날 일출 맞춰 오전 6시 개장
 source_name: ''
 source_url: ''
-summary: 남해관광문화재단이 25일 성탄절에도 관광시설 3곳을 오전 9시부터 오후 6시까지 연다. 새해 첫날에는 물미해안전망대와 설리스카이워크를 오전 6시에 연다. 독일마을 기념품점에서는 연말 할인 행사도 이어진다.
+summary: 남해관광문화재단이 25일 성탄절에도 관광시설 3곳을 오전 9시부터 오후 6시까지 연다. 새해 첫날에는 물미해안전망대와 설리스카이워크를
+  오전 6시에 연다. 독일마을 기념품점에서는 연말 할인 행사도 이어진다.
 sources:
-  - https://www.newspim.com/news/view/20261223000554
-  - https://www.metroseoul.co.kr/article/20261223501136
-  - https://www.jeonmae.co.kr/news/articleView.html?idxno=1325682
-  - https://www.viva100.com/article/20261223500129
-status: approved
+- https://www.newspim.com/news/view/20261223000554
+- https://www.metroseoul.co.kr/article/20261223501136
+- https://www.jeonmae.co.kr/news/articleView.html?idxno=1325682
+- https://www.viva100.com/article/20261223500129
+status: published
+published_id: c-cf6f12392ec60a23c3378e8031a6c71eb7769b9c
+published_on: '2026-12-25'
 ---
 경남 남해관광문화재단이 성탄절에도 관광시설을 쉬지 않고 연다. 새해 첫날에는 일출을 보려는 관광객을 위해 일부 시설의 문을 일찍 연다.
 

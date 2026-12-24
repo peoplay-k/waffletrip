@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '취미는 과학' 크리스마스 특집, 마술사 이은결과 '믿음이 만들어지는 과정' 탐구"
+title: EBS '취미는 과학' 크리스마스 특집, 마술사 이은결과 '믿음이 만들어지는 과정' 탐구
 source_name: ''
 source_url: ''
-summary: EBS1 '취미는 과학'이 25일 밤 10시 50분 크리스마스 특집을 방송한다. 일루셔니스트 이은결이 마술 연출의 세 가지 방법을 소개한다. 과학자들과 함께 사람이 눈앞의 일을 믿게 되는 이유를 따진다.
+summary: EBS1 '취미는 과학'이 25일 밤 10시 50분 크리스마스 특집을 방송한다. 일루셔니스트 이은결이 마술 연출의 세 가지 방법을
+  소개한다. 과학자들과 함께 사람이 눈앞의 일을 믿게 되는 이유를 따진다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005751102
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005751102
+status: published
+published_id: c-4212d4daf3710a1e8afad344abb9befd02f26225
+published_on: '2026-12-25'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학 | 주제 · 마술, 믿음은 어떻게 만들어지나

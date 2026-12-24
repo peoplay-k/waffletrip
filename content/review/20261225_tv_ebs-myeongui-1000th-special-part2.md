@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '명의' 1000회 특집 2부 '생명으로 이어진 시간', 18년 만의 재회"
+title: EBS '명의' 1000회 특집 2부 '생명으로 이어진 시간', 18년 만의 재회
 source_name: ''
 source_url: ''
-summary: EBS1 '명의'가 25일 밤 9시 55분 1000회 특집 2부를 방송한다. 명의와 환자가 함께 써 내려간 시간을 되짚는다. 신생아였던 아이와 의료진의 18년 만의 만남이 담긴다.
+summary: EBS1 '명의'가 25일 밤 9시 55분 1000회 특집 2부를 방송한다. 명의와 환자가 함께 써 내려간 시간을 되짚는다. 신생아였던
+  아이와 의료진의 18년 만의 만남이 담긴다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005747306
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005747306
+status: published
+published_id: c-b16e0b9dc3b8f9140fe59429ba5d1c5cecd08cb6
+published_on: '2026-12-25'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 명의 | 회차 · 특집 1000회의 기록 2부 '생명으로 이어진 시간'
