@@ -5,6 +5,16 @@
 
 ## 괌
 
+### 휴양 넘어 쉼과 재충전…올겨울 다시 만나는 '괌'
+- 매체 1곳 · 뉴스저널리즘
+  - 뉴스저널리즘: 대표적인 가족 휴양지로 꼽히는 괌이 스포츠와 웰니스, 문화, 미식 등으로 관광 콘텐츠를 확대하고 있다. 해변과 리조트에서 즐기는 휴양은 물론 자연 속에서 몸과 마음을 재충전할 수 있는 여행지로 새로운 매력을 더하고 있다.
+    https://www.ngetnews.com/news/articleView.html?idxno=557428
+
+### “비자 걱정 없이 4시간 만에” 5060이 괌·하와이 대신 찾는 하이난 싼야
+- 매체 1곳 · 여행레저신문
+  - 여행레저신문: 괌·하와이 대신 5060이 주목하는 중국 하이난 싼야 여행. 2028년 말까지 30일 무비자 연장, 아룡만 해변, 남산사, 빈랑곡, 야룽완 전망대와 결제·교통 실전 팁까지 정리했다.
+    https://thetravelnews.co.kr/2026/12/hainan-sanya-winter-resort-visa-free-guide/
+
 ### ‘46세’ S.E.S. 바다, 괌 해변서 화이트 비키니 자태…탄탄한 몸매 눈길
 - 매체 1곳 · 한국연예스포츠신문
   - 한국연예스포츠신문: 그룹 S.E.S. 출신 가수 바다가 괌에서 보내는 여유로운 휴가를 공개하며 건강미 넘치는 매력을 선보였다.
@@ -19,16 +29,6 @@
 - 매체 1곳 · 파이낸셜뉴스
   - 파이낸셜뉴스: 해외 휴양지에서 관광이나 쇼핑보다 호텔에 머물며 온전한 휴식을 즐기려는 여행객들이 늘면서 리조트업계의 프리미엄 서비스 경쟁도 한층 치열해지고 있다.
     https://www.fnnews.com/news/202612221509285471
-
-### [특집] '눈' 보다 에메랄드 바다로 맞는 12월… 건기에 접어든 '괌' 연말여행
-- 매체 1곳 · 디스커버리뉴스(DISCOVERYNEWS)
-  - 디스커버리뉴스(DISCOVERYNEWS): [디스커버리뉴스=정기환 기자] 한반도에 영하권의 추위와 찬 바람이 몰아치는 12월, 북서태평양에 자리한 괌은 정반대의 계절적 리듬을 탄다. 한국에서 비행기로 약 4시간 남짓이면 닿는 괌은 연중 고온다습한 해양성 기후를 띠지만, 한국의 겨울과 맞물리는 12월부터 이듬해 상반기까지는 강수량
-    https://www.discoverynews.kr/news/articleView.html?idxno=1110694
-
-### 노랑풍선, 괌정부관광청과 겨울철 골프 여행 상품 공동 기획
-- 매체 1곳 · 로이슈
-  - 로이슈: 노랑풍선이 괌정부관광청과 협력해 골프와 휴양을 결합한 겨울철 괌 여행 상품을 선보인다. 이번 상품은 괌의 망길라오 골프클럽과 컨트리클럽 오브 더 퍼시픽(CCP)에서 라운딩을 하고 힐튼 괌 리조트 앤 스파에 머무는 일정으로 구성됐다.
-    https://www.lawissue.co.kr/view.php?ud=202612161300188113204ead0791_12
 
 ## 사이판
 
@@ -65,6 +65,13 @@
   - 조선일보: 한신 타이거즈의 모리시타 쇼타가 팀 우승 포상 여행을 포기하고 도쿄에서 개인 훈련에 집중하고 있다. 이는 동료 사토 테루아키의 메이저리그 초대형 계약에 자극받은 것으로 보이며, 향후 포스팅 시스템을 통한 메이저리그 진출을 목표로 기량 향상을 꾀하고 있다.
     https://www.chosun.com/sports/world-baseball/2026/12/23/G4ZDONRTHEYDGYRXGE3WCNJUMU/
 
+### Alaska, Hawaiian Airlines pilots reject proposed joint contract
+- 매체 2곳 · Hawaii News Now · The Business Journals  ← 여러 곳이 썼다
+  - Hawaii News Now: Pilots at Alaska and Hawaiian Airlines have rejected a proposed joint contract, their union said. The airlines say they plan to reconvene with the union.
+    https://www.hawaiinewsnow.com/2026/12/23/alaska-hawaiian-airlines-pilots-reject-proposed-joint-contract/
+  - The Business Journals: 
+    https://news.google.com/rss/articles/CBMinwFBVV95cUxOTWpGcTVVTG44LVQxTVlzQ0xnWDZ5bXVMNUJmRml4SzlhLVVwdUpDS0pLbTREZkE4MXVSOGRlOF9TUHdEWTJMRGJQYjduM0ZfZ1dkdmJ1bU4zNW1wdFhLZDN1WVFNT3ZBdksxdGVLWkJIcjJVN29aM21vTmZabFdvbU5GUzdvZWphSmlDRVlQaHUxdUdwSExGWUtHVU5lVFU?oc=5
+
 ### Where to find holiday food, free meals for Hawaiʻi families
 - 매체 1곳 · KHON2  ← 여러 곳이 썼다
   - KHON2: Community organizations and volunteers across Hawaiʻi are providing food assistance and holiday meals to support families during the Christmas season.
@@ -73,6 +80,13 @@
     https://www.khon2.com/local-news/hawaii-alaska-airlines-boise-honolulu-food/
 
 ## 베트남
+
+### 하노이시는 라오까이-하노이-하이퐁 철도 노선 건설을 위한 토지 정리 작업에 15조 8730억 VND 이상을 투자할 계획입니다.
+- 매체 2곳 · Vietnam.vn · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 라오까이-하노이-하이퐁 철도 노선, 특히 보데 지역을 통과하는 구간의 토지 정리 사업은 총 15조 8730억 VND 이상의 투자가 예상되며, 1,672가구와 1개 단체에 영향을 미칠 것입니다. 이 중 약 1,150가구는 이주가 필요합니다.
+    https://www.vietnam.vn/ko/ha-noi-du-kien-chi-hon-15-873-ty-dong-giai-phong-mat-bang-duong-sat-lao-cai-ha-noi-hai-phong
+  - Vietnam.vn: 
+    https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOXI1ekxrVlZIUmdNa3l4YlRHVV96UFJkRDRXUFRCY1RaeGpybDkwX3JaZDhMbXo0S2hZYldrcE9jTXRnbmVCMUJrSXF5TUVoeF9GVXA3dTBraHp1NGQ5TGRwbEQ5Y2FQU193N2pLaTkyY2xXZ01mSVVtQjBRYVhDanduckZOSU1DaThaeDhnMFgyVEJseTBUWnlnT3FPcm9YSVh0QUxlWHdITVU?oc=5
 
 ### “돌아와요 한국인” 베트남 다낭, 줄어든 韓여행객에 관광전략 전면 수정
 - 매체 2곳 · 인사이드비나 · 충청메시지  ← 여러 곳이 썼다
@@ -100,11 +114,6 @@
   - 트래블데일리: 베트남항공이 ‘여행업계의 오스카상’으로 불리는 ‘2026 월드 트래블 어워즈(World Travel Awards, WTA)’에서 2관왕을 포함해 총 6개 부문을 수상하며 세계적인 서비스 경쟁력을 다시 한번 입증했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73129
 
-### 베트남·캄보디아 등 뎅기열 환자 급증···연말 해외여행 ‘모기 주의보’
-- 매체 1곳 · 경향신문
-  - 경향신문: 최근 중남미와 동남아시아 등에서 모기를 매개로 전파되는 감염병인 뎅기열 환자가 급증하고 있어 방역당국이 해외 여행 시 주의사항과 예방수칙을 안내했다. 올해 캄보디아에서는 13만7649명의 뎅기열 환자가 발생해 지난해 같은 기간보다 132% 증가했다.
-    https://www.khan.co.kr/article/202612241126001
-
 ## 코타키나발루
 
 ### ECRL adds 16 extra train services to meet holiday travel demand
@@ -115,6 +124,22 @@
     https://www.nst.com.my/news/nation/2026/12/1605089/extra-ecrl-train-langkawi-ferry-services-meet-year-end-rush
 
 ## 제주
+
+### "관광만 연구하는 곳 아닌데"…문화관광연구원, 제주 이전에 반발
+- 매체 3곳 · 노컷뉴스 · 뉴스1 · 한국경제  ← 여러 곳이 썼다
+  - 뉴스1: 
+    https://www.news1.kr/industry/hotel-tourism/6398258
+  - 한국경제: 
+    https://www.hankyung.com/article/202612240666i
+  - 노컷뉴스: 2차 지방이전 대상 174곳 가운데 유일하게 제주에 배정된 한국문화관광연구원이 "정책연구는 홀로 할 수 있는 것이 아니"라며 반발했다.
+    https://m.nocutnews.co.kr/news/amp/6627017
+
+### 제주 MICE업계, G20 정상회의 유치 총력
+- 매체 2곳 · 제주의소리 · 트래블데일리  ← 여러 곳이 썼다
+  - 트래블데일리: 제주 MICE업계가 G20 정상회의 제주 유치에 힘을 모으고 2027년 국제행사 유치 확대와 지속가능한 MICE 산업 발전을 위한 협력을 강화한다. 제주특별자치도와 제주관광공사는 지난 21일 제주웰컴센터에서 ‘제주 그린 MICE 얼라이언스’ 하반기 정기회의를 개최했다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=73115
+  - 제주의소리: 제주관광공사(사장 문성종)는 23일 제주웰컴센터에서 열린 ‘제주특별자치도 국내여행안내사협회 2026년 정기총회’에서 2028 G20 정상회의 제주 유치 기념행사를 열었다. 국내여행안내사는 관광객과 가장 가까운 곳에서 소통하며 제주의 자연과 역사, 문화를 알리는 관광 전문인력이다.
+    https://www.jejusori.net/news/articleView.html?idxno=509656
 
 ### [제주경제소식] '세계 섬 축제' 미식 체험 수익금 전액 기부
 - 매체 2곳 · 뉴스1 · 제주의소리  ← 여러 곳이 썼다
@@ -128,20 +153,10 @@
   - 여행신문: 수도권에 몰린 공공기관을 분산하는 2차 지방 이전에 여행·교통 관련 기관 9곳이 포함됐다. 정부는 12월 23일 ‘제2차 공공기관 지방이전 계획’을 발표했다.
     https://www.traveltimes.co.kr/news/articleView.html?idxno=500983
 
-### 제주 MICE업계, G20 정상회의 유치 총력
-- 매체 1곳 · 트래블데일리
-  - 트래블데일리: 제주 MICE업계가 G20 정상회의 제주 유치에 힘을 모으고 2027년 국제행사 유치 확대와 지속가능한 MICE 산업 발전을 위한 협력을 강화한다. 제주특별자치도와 제주관광공사는 지난 21일 제주웰컴센터에서 ‘제주 그린 MICE 얼라이언스’ 하반기 정기회의를 개최했다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=73115
-
-### AI 관광 서비스 확산…제주·서울 맞춤형 여행 일정 제공
-- 매체 1곳 · 포쓰저널
-  - 포쓰저널: 국내외 지방자치단체와 관광기관들이 인공지능(AI)과 빅데이터를 활용한 맞춤형 여행 일정 설계와 관광 수요 분산 서비스를 확대하고 있다. 24일 관광업계에 따르면 제주관광공사가 올해 10월 8일 정식 출시한 ‘AI 제주 여행 플래너’는 11월 15일까지 누적 이용자 4862명, 여행 일정
-    https://www.4th.kr/news/articleView.html?idxno=2124859
-
-### 제주 새별오름 옆에 360억 농어촌휴양단지 추진
-- 매체 1곳 · 제주의소리
-  - 제주의소리: 제주 새별오름 인근에 도내 8번째 농어촌관광휴양단지 조성 사업이 추진된다. 24일 제주특별자치도에 따르면 주식회사 마르어드벤처(대표 강민석)가 ‘애월읍 봉성리 농어촌관광휴양단지’ 개발사업시행 승인을 신청했다.
-    https://www.jejusori.net/news/articleView.html?idxno=509614
+### [내일 날씨] 찬 공기 남하에 충청·전라·제주 눈…밤 시간당 최대 5cm
+- 매체 1곳 · 문화뉴스
+  - 문화뉴스: (더쎈뉴스 / The CEN News 이수현 기자) 성탄절인 25일 오후부터 찬 공기가 남하하면서 충청권과 전라권, 제주도를 중심으로 강한 눈이 내릴 전망이다. 해안에는 강풍도 예상된다.
+    https://www.mhns.co.kr/news/articleView.html?idxno=773767
 
 ## 일본
 
@@ -167,6 +182,17 @@
   - 경충일보: 에어로케이항공(대표이사 강병호)이 청주~구마모토 노선 신규 취항을 기념해 구마모토 현지에서 환영 행사를 열고 본격적인 노선 알리기에 나섰다. 특히 구마모.
     https://www.kcilbo.com/articles/2026122362221
 
+### 워커힐 호텔, 일본항공과 ‘한·일 관광・비즈니스 교류 활성화’ 맞손
+- 매체 4곳 · 바끄로뉴스 · 비욘드포스트 · 중앙일보 · 한국증권  ← 여러 곳이 썼다
+  - 한국증권: [한국증권신문_한상설 기자]워커힐 호텔(이하 워커힐)은 23일 일본항공(Japan Airlines, 이하 JAL)과 일본 도쿄 시나가와구에 위치한 JAL 본사에서 &lsquo;한&middot;일 관광 및 비즈니스 교류 활성화&rsquo; 업무협약식을 체결했다고 밝혔다.
+    http://www.ksdaily.co.kr/news/articleView.html?idxno=111941
+  - 비욘드포스트: 워커힐 호텔(대표 현몽주)이 일본항공(Japan Airlines·JAL)과 협력해 한·일 관광객 유치 및 비즈니스 교류 확대에 나선다. 이번 협력은 SK네트웍스와 일본항공이 체결한 업무협약(MOU)을 기반으로 양사의 호텔·항공 인프라를 연계한 관광사업 활성화에 초점을 맞췄다.
+    https://www.beyondpost.co.kr/view.php?ud=20261223162032554146a9e4dd7f_30
+  - 바끄로뉴스: 워커힐 호텔(대표 현몽주, 이하 워커힐)이 일본항공(Japan Airlines, 이하 JAL)과 손잡고 한·일 관광 및 비즈니스 교류 확대에 나선다. 이번 업무협약(MOU)은 SK네트웍스와 JAL 간 체결된 것으로, SK네트웍스의 호텔 사업을 담당하는 워커힐과 JAL 간 관광 분야 협력
+    https://www.baccro.com/news/articleView.html?idxno=68368
+  - 중앙일보: 워커힐 호텔(대표 현몽주)이 일본항공(JAL)과 한·일 관광 및 비즈니스 교류 확대에 나선다. 이번 업무협약(MOU)은 SK네트웍스와 일본항공 간 체결된 것으로 SK네트웍스의 호텔 사업을 담당하는 워커힐과 일본항공 간 관광 분야 협력을 주요 내용으로 한다.
+    https://www.joongang.co.kr/article/25490626
+
 ### 워커힐, 일본항공 JAL과 관광 협력…한·일 교류 확대
 - 매체 3곳 · 뉴시스 · 숙박매거진 · 일요주간  ← 여러 곳이 썼다
   - 일요주간: 워커힐·일본항공 MOU...호텔 콘텐츠에 여행상품 기획력 결합 방한 상품 판매 확대·일본 현지 홍보 강화. ..멤버십 공동 프로모션 추진
@@ -184,15 +210,6 @@
     https://www.kukinews.com/article/view/kuk202612230009
   - 고성미래신문: (재)고성문화관광재단이 일본 후쿠오카에서 해외 현장 마케팅에 나서 경남고성공룡세계엑스포와 고성군 주요 관광자원을 알렸다. 재단은 지난 15일부터 17일까지 일본 후
     https://www.gofnews.com/news/articleView.html?idxno=34783
-
-### 워커힐 호텔, 일본항공과 ‘한·일 관광・비즈니스 교류 활성화’ 맞손
-- 매체 3곳 · 바끄로뉴스 · 비욘드포스트 · 한국증권  ← 여러 곳이 썼다
-  - 한국증권: [한국증권신문_한상설 기자]워커힐 호텔(이하 워커힐)은 23일 일본항공(Japan Airlines, 이하 JAL)과 일본 도쿄 시나가와구에 위치한 JAL 본사에서 &lsquo;한&middot;일 관광 및 비즈니스 교류 활성화&rsquo; 업무협약식을 체결했다고 밝혔다.
-    http://www.ksdaily.co.kr/news/articleView.html?idxno=111941
-  - 비욘드포스트: 워커힐 호텔(대표 현몽주)이 일본항공(Japan Airlines·JAL)과 협력해 한·일 관광객 유치 및 비즈니스 교류 확대에 나선다. 이번 협력은 SK네트웍스와 일본항공이 체결한 업무협약(MOU)을 기반으로 양사의 호텔·항공 인프라를 연계한 관광사업 활성화에 초점을 맞췄다.
-    https://www.beyondpost.co.kr/view.php?ud=20261223162032554146a9e4dd7f_30
-  - 바끄로뉴스: 워커힐 호텔(대표 현몽주, 이하 워커힐)이 일본항공(Japan Airlines, 이하 JAL)과 손잡고 한·일 관광 및 비즈니스 교류 확대에 나선다. 이번 업무협약(MOU)은 SK네트웍스와 JAL 간 체결된 것으로, SK네트웍스의 호텔 사업을 담당하는 워커힐과 JAL 간 관광 분야 협력
-    https://www.baccro.com/news/articleView.html?idxno=68368
 
 ## 태국
 
@@ -240,6 +257,28 @@
 
 ## 국내
 
+### 남해관광문화재단, 주요 관광시설 크리스마스·새해 정상 운영
+- 매체 5곳 · 뉴스파고 · 뉴스핌 · 메트로신문 · 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’ · 투데이서경  ← 여러 곳이 썼다
+  - 뉴스핌: [남해=뉴스핌] 최민두 기자 = "경남 남해에서 연말연시 바다 풍경과 독일마을 쇼핑을 함께 즐겨보자" 남해관광문화재단은 크리스마스와 새해를 맞아 주요 관광시설을 정상 운영하고 독일마을 기념품점에서 연말 할인 행사를 진행한다고 23일 밝혔다. 경남 남해군 설리 스
+    https://www.newspim.com/news/view/20261223000554
+  - 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’: 경남 남해관광문화재단은 크리스마스와 새해를 맞아 지역을 방문하는 관광객들에게 다양한 즐길 거리를 제공하기 위해 주요 관광시설을 정상 운영하고 연말 특별 할인행사를 진행한다고 23일 밝혔다. 재단이 운영하는 물미해안전망대와 독일마을 기념품점, 설리스카이워크 등 관광시설 3곳은 오는 25일
+    https://www.jeonmae.co.kr/news/articleView.html?idxno=1325682
+  - 뉴스파고: 설리스카이워크 ©뉴스파고 남해물미해안전망대와설리스카이워크가2027년새해첫일출을감상하려는관광객들을위해오전6시부터문을연다. 남해관광문
+    http://www.newspago.com/125798
+  - 메트로신문: 경남 남해관광문화재단은 성탄절인 오는 25일 물미해안전망대와 독일마을 기념품점, 설리스카이워크를 오전 9시부터 오후 6시까지 정상 운영한다고 23일 밝혔다. 새해 첫날인 내년 1월 1일에는 물미해안전망대와 설리스카이워크의 개장 시간을 오전 6시로 앞당긴다.
+    https://www.metroseoul.co.kr/article/20261223501136
+
+### 풍성한 공연과 체험…전주시 노송광장서 31일 '2026 제야축제'
+- 매체 4곳 · 뉴시스 · 연합뉴스 · 전북제일신문 · 투데이안  ← 여러 곳이 썼다
+  - 연합뉴스: (전주=연합뉴스) 김동철 기자 = 전북 전주시는 오는 31일 오후 9시 시청 앞 노송광장에서 '2026 전주제야축제'를 연다고 24일 밝혔다.
+    https://www.yna.co.kr/view/AKR20261224058000055
+  - 뉴시스: [전주=뉴시스] 김민수 기자 = 전북 전주시가 한 해를 마무리하고 새해를 맞이하는 특별한 제야축제를 마련한다. 시는 오는 31일 오후 9시 전주시청 앞 노송광장에서 '특별한 우리, 별처럼 빛나는 전주'를 주제로 '2026 전주제야축제'를 개최한다고 24일 밝혔다.
+    https://www.newsis.com/view/NISX20261224_0003922623
+  - 투데이안: -오후 9시부터 전통·현대 어우러진 공연과 미디어파사드 진행-시민 참여 프로그램·푸드트럭 운영…도로 통제 및 추위대피소 마련[투데이안] 전주시가 오는 31일 전주시청 앞 노송광장에서 ‘2026 전주제야축제’를 열고 시민들과 함께 한 해를 마무리하며 희망찬 2027년을 맞이한다.
+    http://www.todayan.com/news/articleView.html?idxno=641324
+  - 전북제일신문: 전주시가 오는 31일 시청 앞 노송광장에서 제야축제를 열고 미디어파사드와 불꽃놀이를 통해 시민들과 함께 2027년 새해를 맞는다. 전주시는 이날 오후 9시 노송광장
+    https://www.jbjnews.com/news/articleView.html?idxno=335346
+
 ### 이번 겨울, ‘깡촌캉스2’ 촬영지 따라 보령 여행 어때요?
 - 매체 4곳 · 뉴스21일간 · 뉴스홈(newshome) · 에이티엔뉴스 · 충청뉴스  ← 여러 곳이 썼다
   - 뉴스21일간: 유튜브 예능 ‘깡촌캉스2’ 보령편이 인기를 끌면서, 방송에 나온 여행지에 대한 관심도 높아지고 있다. 이번 겨울, 방송 속 여행지를 따라 보령으로 떠나 보는 건 어떨까.
@@ -262,26 +301,6 @@
   - 숙박매거진: 부산관광공사(이하 공사)는 연탄 3,000장을 겨울철 난방에 어려움을 겪는 이웃에게 후원했다고 23일 밝혔다. 연탄 나눔은 지난 21일 부산 동구 범일5동 일대에서 부산연탄은행을 통해 이뤄졌다.
     http://www.sukbakmagazine.com/news/articleView.html?idxno=70428
 
-### 남해관광문화재단, 주요 관광시설 크리스마스·새해 정상 운영
-- 매체 4곳 · 뉴스파고 · 뉴스핌 · 메트로신문 · 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’  ← 여러 곳이 썼다
-  - 뉴스핌: [남해=뉴스핌] 최민두 기자 = "경남 남해에서 연말연시 바다 풍경과 독일마을 쇼핑을 함께 즐겨보자" 남해관광문화재단은 크리스마스와 새해를 맞아 주요 관광시설을 정상 운영하고 독일마을 기념품점에서 연말 할인 행사를 진행한다고 23일 밝혔다. 경남 남해군 설리 스
-    https://www.newspim.com/news/view/20261223000554
-  - 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’: 경남 남해관광문화재단은 크리스마스와 새해를 맞아 지역을 방문하는 관광객들에게 다양한 즐길 거리를 제공하기 위해 주요 관광시설을 정상 운영하고 연말 특별 할인행사를 진행한다고 23일 밝혔다. 재단이 운영하는 물미해안전망대와 독일마을 기념품점, 설리스카이워크 등 관광시설 3곳은 오는 25일
-    https://www.jeonmae.co.kr/news/articleView.html?idxno=1325682
-  - 뉴스파고: 설리스카이워크 ©뉴스파고 남해물미해안전망대와설리스카이워크가2027년새해첫일출을감상하려는관광객들을위해오전6시부터문을연다. 남해관광문
-    http://www.newspago.com/125798
-  - 메트로신문: 경남 남해관광문화재단은 성탄절인 오는 25일 물미해안전망대와 독일마을 기념품점, 설리스카이워크를 오전 9시부터 오후 6시까지 정상 운영한다고 23일 밝혔다. 새해 첫날인 내년 1월 1일에는 물미해안전망대와 설리스카이워크의 개장 시간을 오전 6시로 앞당긴다.
-    https://www.metroseoul.co.kr/article/20261223501136
-
-### 풍성한 공연과 체험…전주시 노송광장서 31일 '2026 제야축제'
-- 매체 3곳 · 뉴시스 · 연합뉴스 · 투데이안  ← 여러 곳이 썼다
-  - 연합뉴스: (전주=연합뉴스) 김동철 기자 = 전북 전주시는 오는 31일 오후 9시 시청 앞 노송광장에서 '2026 전주제야축제'를 연다고 24일 밝혔다.
-    https://www.yna.co.kr/view/AKR20261224058000055
-  - 뉴시스: [전주=뉴시스] 김민수 기자 = 전북 전주시가 한 해를 마무리하고 새해를 맞이하는 특별한 제야축제를 마련한다. 시는 오는 31일 오후 9시 전주시청 앞 노송광장에서 '특별한 우리, 별처럼 빛나는 전주'를 주제로 '2026 전주제야축제'를 개최한다고 24일 밝혔다.
-    https://www.newsis.com/view/NISX20261224_0003922623
-  - 투데이안: -오후 9시부터 전통·현대 어우러진 공연과 미디어파사드 진행-시민 참여 프로그램·푸드트럭 운영…도로 통제 및 추위대피소 마련[투데이안] 전주시가 오는 31일 전주시청 앞 노송광장에서 ‘2026 전주제야축제’를 열고 시민들과 함께 한 해를 마무리하며 희망찬 2027년을 맞이한다.
-    http://www.todayan.com/news/articleView.html?idxno=641324
-
 ### 거제시, 23일부터 6일간 ‘거제 삶겹로드 축제’ 개최
 - 매체 2곳 · 경남일보 · 스페셜타임스  ← 여러 곳이 썼다
   - 경남일보: 
@@ -294,7 +313,7 @@
 ## 여행업계
 
 ### 아시아나항공 조종사
-- 매체 5곳 · KBS 뉴스 · SBS 뉴스 · 노컷뉴스 · 뉴스1 · 세계일보  ← 여러 곳이 썼다
+- 매체 6곳 · KBS 뉴스 · SBS 뉴스 · 노컷뉴스 · 뉴스1 · 세계일보 · 팝콘뉴스  ← 여러 곳이 썼다
   - SBS 뉴스: 대한민국 뉴스의 기준, 중심을 지키는 저널리즘 SBS 뉴스 - 시청자의 눈높이에 맞는, 더욱 품격 있는 뉴스를 제공합니다.
     https://m.news.sbs.co.kr/app/shorts.do?tag=%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5%20%EC%A1%B0%EC%A2%85%EC%82%AC
   - 노컷뉴스: 
@@ -303,6 +322,17 @@
     https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ST1JYTzk1RHVid0RreDQ5TnhyU2t6eHlkUXNKaUFxS01XVDloSVBEWnZpWnlPOFotU1BTR0ZIcE8wUXJ2Z01OOEw1OEZ2VFEtR3poN1Y0U1prdUVRdHpBYUl0UWw?oc=5
   - 세계일보: 
     https://m.segye.com/ampView/20261217505003
+
+### [포토뉴스]한국관광공사 원주 독거노인 후원물품 전달
+- 매체 5곳 · S저널 · TTL뉴스 · 강원일보 · 뉴스투데이 · 디스커버리뉴스(DISCOVERYNEWS)  ← 여러 곳이 썼다
+  - 강원일보: 한국관광공사 임직원들은 23일 명륜종합사회복지관(관장:박현숙)에 독거노인들의 따뜻한 겨울나기를 돕기 위한 300만원 상당의 전기포트를 후원했다.
+    https://www.kwnews.co.kr/article/20261223501244
+  - 디스커버리뉴스(DISCOVERYNEWS): [디스커버리뉴스=정기환 기자] 한국관광공사(사장 박성혁) 노사가 성탄절을 앞둔 23일 강원 원주 지역의 취약계층 어르신과 아동을 대상으로 겨울나기 물품과 선물을 전달했다. 이날 오전 공사 임직원들은 전기요, 담요, 전기포트, 겨울 의류 등 한파 대비에 필요한 방한용품을 직접 포장해 원주
+    https://www.discoverynews.kr/news/articleView.html?idxno=1110722
+  - TTL뉴스: 한국관광공사 노사가 원주 지역 취약계층 어르신과 아동에게 방한용품과 성탄 선물을 전달했다. 임직원이 물품을 직접 포장하고 보육원을 찾아 아이들을 만나는 방식으로 나눔을 실천했다.
+    http://www.ttlnews.com/news/articleView.html?idxno=3175357
+  - 뉴스투데이: [뉴스투데이=장지우 기자] 전기요, 담요, 전기포트, 겨울 의류. 한국관광공사 임직원들이 한파를 견디는 데 필요한 방한용품을 직접 포장해 지역 이웃에게 보냈다.
+    https://www.news2day.co.kr/article/20261223500266
 
 ### 에어부산, 국제선 전 노선 연말 특가 ‘2026 FINAL CALL’ 진행
 - 매체 4곳 · 기독일보 · 머니투데이 · 서울경제 · 트래블데일리  ← 여러 곳이 썼다
@@ -337,16 +367,16 @@
   - 트래블데일리: 모두투어는 지난 22일 서울 강남구 노보텔 앰배서더 서울 강남에서 열린 ‘제28회 대한민국브랜드대상’ 시상식에서 우수상(산업통상부 장관상)을 수상했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73131
 
-### [포토뉴스]한국관광공사 원주 독거노인 후원물품 전달
-- 매체 4곳 · TTL뉴스 · 강원일보 · 뉴스투데이 · 디스커버리뉴스(DISCOVERYNEWS)  ← 여러 곳이 썼다
-  - 강원일보: 한국관광공사 임직원들은 23일 명륜종합사회복지관(관장:박현숙)에 독거노인들의 따뜻한 겨울나기를 돕기 위한 300만원 상당의 전기포트를 후원했다.
-    https://www.kwnews.co.kr/article/20261223501244
-  - 디스커버리뉴스(DISCOVERYNEWS): [디스커버리뉴스=정기환 기자] 한국관광공사(사장 박성혁) 노사가 성탄절을 앞둔 23일 강원 원주 지역의 취약계층 어르신과 아동을 대상으로 겨울나기 물품과 선물을 전달했다. 이날 오전 공사 임직원들은 전기요, 담요, 전기포트, 겨울 의류 등 한파 대비에 필요한 방한용품을 직접 포장해 원주
-    https://www.discoverynews.kr/news/articleView.html?idxno=1110722
-  - TTL뉴스: 한국관광공사 노사가 원주 지역 취약계층 어르신과 아동에게 방한용품과 성탄 선물을 전달했다. 임직원이 물품을 직접 포장하고 보육원을 찾아 아이들을 만나는 방식으로 나눔을 실천했다.
-    http://www.ttlnews.com/news/articleView.html?idxno=3175357
-  - 뉴스투데이: [뉴스투데이=장지우 기자] 전기요, 담요, 전기포트, 겨울 의류. 한국관광공사 임직원들이 한파를 견디는 데 필요한 방한용품을 직접 포장해 지역 이웃에게 보냈다.
-    https://www.news2day.co.kr/article/20261223500266
+### SK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진
+- 매체 4곳 · 뉴스핌 · 연합뉴스 · 조선일보 · 한국경제  ← 여러 곳이 썼다
+  - 조선일보: SK하이닉스가 서울 강남구 역삼동 옛 르메르디앙호텔 부지를 인수해 업무용 사옥 건립을 추진합니다. 기존에 계획된 고급 주거 및 호텔 복합 시설은 개발 방향이 변경될 예정이며, SK하이닉스는 서울시와 협의를 통해 업무 시설 중심의 신규 개발 계획을 수립할 전망입니다.
+    https://www.chosun.com/economy/tech_it/2026/12/23/AAZFGLGBFFA7JOTYJ53PNMHF3U/
+  - 뉴스핌: [서울=뉴스핌] 심재민 기자 = SK하이닉스가 서울 강남구 옛 르메르디앙호텔 부지에 대한 매매계약을 체결하고 신사옥 건립에 나선다. 24일 부동산 투자업계에 따르면 SK하이닉스는 전날 옛 르메르디앙호텔 부지에 대한 매매계약을 체결했다.
+    https://www.newspim.com/news/view/20261224000072
+  - 연합뉴스: (서울=연합뉴스) 송정은 기자 = SK하이닉스가 업무 거점 확보를 위해 서울 강남구 옛 르메르디앙호텔 부지를 매입해 신사옥을 짓는다.
+    https://www.yna.co.kr/view/AKR20261224094600003
+  - 한국경제: 
+    https://www.hankyung.com/article/2026122414291
 
 ### 신세계면세점, 지드래곤 캐릭터 ‘조앤프렌즈’ 인천공항으로 확대
 - 매체 4곳 · 뉴스락 · 중앙이코노미뉴스 · 핀포인트뉴스 · 한국면세뉴스  ← 여러 곳이 썼다
@@ -358,6 +388,15 @@
     https://news.google.com/rss/articles/CBMickFVX3lxTFBDTnVoRVNBVERpeDBKejdkTjN4UDN4MnJMb3psTWQwajVvaTJHandybm05ZGctVDVOeDhGcEdEWERidGg3SWdDTV8tMFRyekMwRXhTaWR5QzZHWG5iSmk5anVrcEZmOU9FSEs0LS1qYXNnQQ?oc=5
   - 뉴스락: [뉴스락] 신세계면세점이 명동점에서 판매하던 캐릭터 ‘조앤프렌즈’ 상품을 인천국제공항 제1터미널에서도 선보인다. 서울 시내 면세점에서 확인한 K팝 팬들의 구매 수요를 공항 매장으로 이어간다는 계획이다.
     http://www.newslock.co.kr/news/articleView.html?idxno=143335
+
+### 굿바이 아시아나, 38년 ‘색동 날개’ 역사 속으로···항공기 230대 ‘통합 대한항공’ 뜬다
+- 매체 3곳 · 경향신문 · 조선비즈 · 헤럴드경제  ← 여러 곳이 썼다
+  - 경향신문: 
+    https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuWFhlczFvclZBTVc5VklEejdjc3JqdmU0eWxtMUZSZ2lEWjZ6ZUhOQ1RQby1XR2JfejA3YWFENUJFQjk3dFR6dUhhYi1RXzh1cUhTR1NoaGRrd9IBX0FVX3lxTE5DMnFNYWhTRnFfOEZMV1RqbWtEZTlSeTZRak5kMlo4eHhOckdsbnZJQmVJaWVXckZ2ejJpNVVseHVPdEprbExENmVuUjZ2MC02SzZRSS01TjhIUjRxM1ZN?oc=5
+  - 조선비즈: 항공기 230대 통합 대한항공 출항 표값 오를까 아시아나 마일리지는 10년간 유지 18조원 넘는 빚 해소가 최대 과제
+    https://biz.chosun.com/stock/stock_general/2026/12/21/GIZWGMRQGFRDSZDGMY3GGMJYHA/
+  - 헤럴드경제: [헤럴드경제=장연주 기자] 2026년 12월17일 대한민국 항공산업의 새 역사가 시작됐다. 38년 간 하늘을 수놓은 ‘아름다운 사람들’ 아시아나항공이 사라지고 ‘통합 대한항
+    https://biz.heraldcorp.com/article/10980068
 
 ### 크리스마스 연휴에 붐비는 인천공항
 - 매체 2곳 · 뉴시스 · 서울경제  ← 여러 곳이 썼다
@@ -376,20 +415,6 @@
     https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TU3Q3UlFmQ3c3bGFpUkFqeDd1c0hCWGk1VEJ1SWlYZGctSGlNWTNwTk1uaTdhaXNpR1cxZzZSa1pIYVZGSXphYTVMXzMtWnh4dVZlZTVOU21LQWvSAWBBVV95cUxNcDNrMEtQcE5aeDNELWdMYmJVUFFNMERJX2Fmd0RMWHVsbHdEb215aDRUMFpfeWRVcDFWWmxxOFlTX3NKNE5OVDZFbXVheXlhdGh0N2l1TUYxOFBMVHNfY2c?oc=5
   - 문화일보: 크리스마스를 하루 앞둔 24일 인천국제공항 제1여객터미널 내 항공사 탑승 수속 창구 앞에 여행객들이 빼곡하게 줄지어 서 있다.
     https://www.munhwa.com/article/11641101
-
-### 웍스피어, 송미선 前하나투어 대표 신임 대표이사 내정
-- 매체 2곳 · 여행신문 · 와우테일  ← 여러 곳이 썼다
-  - 와우테일: 
-    https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrRkNGNjc1Z2I3aFZ3dnlmSE5kNFBEUXdpX3NhN1VzckZFQmg3TUp6LTNUWHJCSzB1M2YwVXRjWXNibmd1T3dTX1RDM1FlZlk?oc=5
-  - 여행신문: 송미선 전 하나투어 대표가 HR테크 플랫폼 기업 웍스피어(옛 잡코리아)의 신임 대표이사로 내정됐다. 공식 취임일은 2027년 1월 4일이다.
-    https://www.traveltimes.co.kr/news/articleView.html?idxno=500997
-
-### 로마 첫 진출 2028년 ‘아만 로마’ 개관
-- 매체 2곳 · TTL뉴스 · 트래블데일리  ← 여러 곳이 썼다
-  - 트래블데일리: 세계적인 럭셔리 호스피탈리티 및 라이프스타일 브랜드 아만(Aman)은 이탈리아 로마에 브랜드의 첫 번째 호텔인 아만 로마(Aman Rome)를 선보일 예정이라고 밝혔다.
-    https://www.traveldaily.co.kr/news/articleView.html?idxno=73134
-  - TTL뉴스: 아만이 19세기 역사적 건축물을 복원해 정원과 시그니처 스파, 글로벌 아만 클럽을 갖춘 도심형 호텔 ‘아만 로마’를 선보인다. 로마 첫 진출이자 아만 베니스, 아만 로사 알피나에 이은 이탈리아 세 번째 목적지다.
-    http://www.ttlnews.com/news/articleView.html?idxno=3175076
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 31건)
 
@@ -601,6 +626,11 @@
   - 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’: 인천경제자유구역청은 아트센터인천의 2027년 기획공연 라인업을 공개했다고 23일 밝혔다. 아트센터인천은 세계 정상급 음악가와 오케스트라의 초청을 확대하고 차별화한 단독 공연을 선보여 세계적 수준의 클래식 전문 공연장으로서의 위상을 강화한다.
     https://www.jeonmae.co.kr/news/articleView.html?idxno=1325846
 
+### [stage] [뮤지컬] 뮤지컬 ‘오페라의 유령’ 귀환…40주년 특별 공연 개막
+- 매체 1곳 · 애드뉴스인천
+  - 애드뉴스인천: 세계적인 뮤지컬 명작 ‘오페라의 유령’이 글로벌 초연 40주년과 한국 초연 25주년을 맞아 다시 국내 무대에 올랐다. 작품을 대표하는 명곡과 대규모 무대 연출은
+    https://www.addnewsin.com/news/articleView.html?idxno=65024
+
 ### [stage] 경산시립박물관 '삽살개 특별전', 개막 20일 만에 1만명 돌파
 - 매체 1곳 · 데일리한국
   - 데일리한국: [경산(경북)=데일리한국 권상훈 기자] 경산시립박물관의 삽살개 특별전이 개막 20일 만에 누적 관람객 1만명을 넘어섰다. 경산시는 지난달 30일 개막한 특별전 '복슬복슬, 시간을 건너 삽살개의 오랜 이야기'에 가족 단위 관람객 등 다양한 연령층의 발길이 이어지고 있다고 23일 밝혔다.
@@ -611,17 +641,17 @@
   - 우먼스토리뉴스: 사랑을 고백하는 편지와 운명 앞에 놓인 연인들, 동화 속 환상적인 세계까지. 문학이 품은 이야기가 오케스트라의 선율을 타고 새로운 감동으로 다가온다.
     http://www.woman-story.co.kr/news/articleView.html?idxno=14485
 
-### [stage] 한국적 색채 입힌 발레 ‘호두까기 인형’
-- 매체 3곳 · 광주타임즈 · 글로벌이코노믹 · 휴먼에이드포스트
-  - 광주타임즈: 
-    https://news.google.com/rss/articles/CBMiakFVX3lxTE80cHZhRjZheG00MUZrQkRoaFZ5RzVRYXYxNHpVVkRwbU1rdmNsRUtFdFp4aU9UZDhrVmtfUzQwM1A0MTRsdkdGSDhxZ0ZlbXUxaENTMTdlcE9QS3hEUllIQVV0SzdUT0Etd3c?oc=5
-  - 글로벌이코노믹: 
-    https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM2NoVDl6cHpVNlB3WnRHeElNeEtLb1pLbzJaZnFlazlvSGxnX2tPdUp2ZkRhOVdQTmpyclN4NmVpNDlEeVI4cXZfeHk4YXRjYldnSzUxSGN6c0YxZ1VleUV3Q1ljcmlBZDBGNkFWeVphWE1WTEp2MGRtbFozQkNsOGllUHVnbUxSWjNB?oc=5
-  - 휴먼에이드포스트: [휴먼에이드포스트] 국립발레단의 차이콥스키 &#39;호두까기 인형&#39; 공연을 지난 17일 서울 서초구 남부순환로 예술의전당 오페라극장에서 관람했다. 이번의 공연 출연진은 &lsquo;마리&rsquo;역의 박슬기, &lsquo;호두까기 왕자&rsquo;역의 허서명, &lsquo;드로
-    http://www.humanaidpost.com/news/articleView.html?idxno=28130
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 29개 확인, 사진 줄 2개)
+(자유 이용 사진: 이름 후보 32개 확인, 사진 줄 1개)
+
+### 🔥 화제(매체 11곳) [movie] CGV 아트하우스, 올해 독립·예술영화 320여 편 개봉
+- 매체 3곳 · 뉴스핌 · 문화저널21 · 팍스경제TV  ← 여러 곳이 썼다
+  - 문화저널21: CGV 아트하우스가 올해 국내외 독립·예술영화 320여 편을 개봉한 가운데 관객의 절반을 2030세대가 차지한 것으로 나타났다. 24일 CGV에 따르면 이달 진행한
+    https://www.mhj21.com/news/articleView.html?idxno=255510
+  - 팍스경제TV: CGV 아트하우스가 올해 국내외 독립&middot;예술영화 320여편을 개봉한 가운데 20&middot;30대 관객이 전체의 절반을 차지했습니다. 1인 관람객 비중은 일반 상영관의 약 25%에 비해 크게 높은 80% 이상으로 나타났습니다.
+    http://www.paxetv.com/news/articleView.html?idxno=290273
+  - 뉴스핌: [서울=뉴스핌] 정태이 기자 = CGV 아트하우스가 올해 국내외 독립·예술영화 320여편을 선보인 가운데 2030세대와 1인 관람객의 비중이 두드러졌다. 24일 CGV에 따르면 올해 아트하우스 관객 가운데 2030세대가 절반가량을 차지했다.
+    https://www.newspim.com/news/view/20261224000881
 
 ### 🔥 화제(매체 11곳) [startrip] 배우 윤경호 ‘핑계고’ 대상 수상 소감 끝내지 않았다…“2절은 내일”
 - 매체 2곳 · JTBC 뉴스 · 헤럴드경제 미주판  ← 여러 곳이 썼다
@@ -656,6 +686,15 @@
   - 문화뉴스: ‘무한도전’ 멤버들이 아랍에미리트 두바이에서 러닝과 예능을 결합한 새로운 도전에 나선다. MBC에브리원은 이날 러닝 예능 프로그램 ‘무한도전 런 인 두바이’를 첫 방송한다.
     https://www.mhns.co.kr/news/articleView.html?idxno=773721
 
+### 🔥 화제(매체 5곳) [startrip] 스트레이 키즈 리노, 입대 전 첫 솔로 앨범 발매...내년 1월 19일 'KNOW' 공개
+- 매체 3곳 · SBS연예뉴스 · 문화뉴스 · 스타뉴스  ← 여러 곳이 썼다
+  - 문화뉴스: 그룹 스트레이 키즈(Stray Kids) 리노가 병역 의무 이행을 앞두고 첫 솔로 앨범을 선보인다. 소속사 JYP엔터테인먼트는 리노가 오는 2027년 1월 19일 첫 스페셜 솔로 앨범 '노'(KNOW)를 발매한다고 밝혔다.
+    https://www.mhns.co.kr/news/articleView.html?idxno=773607
+  - SBS연예뉴스: 그룹 스트레이 키즈 리노가 첫 스페셜 솔로 앨범 '노'(KNOW)로 솔로 활동에 나선다. 소속사 JYP엔터테인먼트는 리노가 다음 달 19일 이 앨범을 발표한다고 오늘(23일) 밝혔다.
+    https://m.ent.sbs.co.kr/m/article.do?article_id=E10010326513
+  - 스타뉴스: 그룹 스트레이 키즈(Stray Kids) 리노의 첫 스페셜 솔로 앨범 트레일러가 유튜브 트렌딩 월드와이드 1위를 기록했다.
+    https://www.starnewskorea.com/music/2026/12/24/2026122415191228129
+
 ### 🔥 화제(매체 5곳) [drama] [방송소식] 티빙 '환승연애5' 내달 27일 첫 공개
 - 매체 4곳 · 더쎈뉴스(The CEN News) · 더팩트 · 연합뉴스 · 한국일보  ← 여러 곳이 썼다
   - 연합뉴스: (서울=연합뉴스) 조윤희 기자 = ▲ 티빙 '환승연애5', 내달 27일 공개 = 티빙은 연애 리얼리티 '환승연애5'를 다음 달 27일 오후 6시. ..
@@ -667,9 +706,17 @@
   - 더팩트: 시즌4, 16주 연속 유료가입기여자수 1위 기록 레전드 장면 담은 컴백 예고 영상 공개 환승연애가 다섯 번째 시즌으로 돌아온다. 티빙 제작진은 23일 오리지널 연애 리얼리티 …
     https://news.tf.co.kr/read/entertain/2404576.htm
 
+### 🔥 화제(매체 4곳) [startrip] [포토] '김부장' 소지섭, 2026 APAN 대상
+- 매체 2곳 · MBC · SBS연예뉴스  ← 여러 곳이 썼다
+  - MBC: TV 보다 더 큰 세상, iMBC
+    https://m.imbc.com/enews/view/529122
+  - SBS연예뉴스: 배우 소지섭이 SBS 드라마 '김부장'으로 '2026 Danal APAN STAR AWARDS(2026 다날 에이판 스타 어워즈)' 대상을 받았다. 51K(피프티원케이) 소속인 소지섭은 지난 23일 서울 상명아트센터 계당홀에서 열린 제12회 시상식에서 대상의 영예를 안으며 대한민국 대표
+    https://ent.sbs.co.kr/news/article.do?article_id=E10010326623
+  - SBS연예뉴스: 배우 소지섭이 SBS 드라마 '김부장'의 활약에 힘입어 대상 수상의 영예를 안았다. 지난 23일 서울 상명아트센터 계당홀에서 개최된 제12회 '2026 Danal APAN STAR AWARDS(2026 다날 에이판 스타 어워즈)'에서 소지섭은 SBS 드라마 '김부장'으로 대상을 수상했다
+    https://ent.sbs.co.kr/news/article.do?article_id=E10010326632
+
 ### 🔥 화제(매체 4곳) [startrip] 김무열, '미스터 바코드' 출연 확정…전직 암살요원 변신
 - 매체 2곳 · SBS연예뉴스 · 뉴스핌  ← 여러 곳이 썼다
-- 사진(자유 이용, 김무열): `![김무열 · 사진 K-POPit 티비텐 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/f/fc/Kim_Mu-yeol_in_June_2026.png)`
   - 뉴스핌: [서울=뉴스핌] 최문선 기자 = 배우 김무열이 SBS 새 금토드라마 '미스터 바코드'의 주연으로 발탁됐다. SBS 새 금토드라마 '미스터 바코드'는 13년 만에 나타난 친딸 때문에 강제 은퇴당한 지상 최강의 국가 비밀첩보암살요원 '윤정국'이 편의점 아저씨가 된 후 취미로
     https://www.newspim.com/news/view/20261223000248
   - SBS연예뉴스: 배우 김무열, 이선빈, 허성태, 장률이 내년 하반기 방영될 드라마 '미스터 바코드'로 뭉친다. SBS 새 금토드라마 '미스터 바코드'(극본 신경일, 연출 오송희)는 13년 만에 나타난 친딸 때문에 강제 은퇴한 지상 최강의 국가 비밀첩보암살요원이 편의점 아저씨가 되어, 취미로 밤거리의 빌
@@ -682,29 +729,8 @@
   - 지디넷코리아: 티빙은 한효주와 공명이 주연을 맡은 MBC 새 금토드라마 ‘너의 그라운드’를 해외 OTT 내 티빙 브랜드관에서 독점 공개한다고 21일 밝혔다. 일본 디즈니+를 비롯해 아시아태평양 18개 국가 및 지역의 HBO맥스, 중동과 북아프리카 24개 국가 및 지역의 MBC 샤히드에서 선보인다.
     https://zdnet.co.kr/view/?no=20261221095425
 
-### 🔥 화제(매체 3곳) [drama] 스튜디오슬램, '흑백요리사3'·'흑백 가수' 등 2027 라인업 공개
-- 매체 2곳 · 뉴스컬처 · 스타투데이  ← 여러 곳이 썼다
-  - 뉴스컬처: [뉴스컬처 박동선 기자] SLL의 레이블 스튜디오슬램이 뷰티와 요리, 음악, 추리를 아우르는 2027년 예능 라인업을 꾸리며 새해 행보에 나선다. 24일 스튜디오슬
-    https://www.nc.press/news/articleView.html?idxno=633911
-  - 스타투데이: 
-    https://www.mk.co.kr/news/hot-issues/12242112
-
-### 🔥 화제(매체 3곳) [startrip] [포토] '김부장' 소지섭, 2026 APAN 대상
-- 매체 2곳 · MBC · SBS연예뉴스  ← 여러 곳이 썼다
-  - MBC: TV 보다 더 큰 세상, iMBC
-    https://m.imbc.com/enews/view/529122
-  - SBS연예뉴스: 배우 소지섭이 SBS 드라마 '김부장'으로 '2026 Danal APAN STAR AWARDS(2026 다날 에이판 스타 어워즈)' 대상을 받았다. 51K(피프티원케이) 소속인 소지섭은 지난 23일 서울 상명아트센터 계당홀에서 열린 제12회 시상식에서 대상의 영예를 안으며 대한민국 대표
-    https://ent.sbs.co.kr/news/article.do?article_id=E10010326623
-
-### 🔥 화제(매체 3곳) [movie] CGV 아트하우스, 올해 독립·예술영화 320여 편 개봉
-- 매체 2곳 · 문화저널21 · 팍스경제TV  ← 여러 곳이 썼다
-  - 문화저널21: CGV 아트하우스가 올해 국내외 독립·예술영화 320여 편을 개봉한 가운데 관객의 절반을 2030세대가 차지한 것으로 나타났다. 24일 CGV에 따르면 이달 진행한
-    https://www.mhj21.com/news/articleView.html?idxno=255510
-  - 팍스경제TV: CGV 아트하우스가 올해 국내외 독립&middot;예술영화 320여편을 개봉한 가운데 20&middot;30대 관객이 전체의 절반을 차지했습니다. 1인 관람객 비중은 일반 상영관의 약 25%에 비해 크게 높은 80% 이상으로 나타났습니다.
-    http://www.paxetv.com/news/articleView.html?idxno=290273
-
 ---
-거리 120건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 121건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -714,64 +740,79 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## Stray Kids "Irreplaceable" M/V
-- 채널 JYP Entertainment · 조회수 31,448,841회 · 6일 전
+- 채널 JYP Entertainment · 조회수 31,505,580회 · 7일 전
 - `@youtube yiCVIT5q3Uw` · https://www.youtube.com/watch?v=yiCVIT5q3Uw
+  Stray Kids(스트레이 키즈) "Irreplaceable" M/V Listen to "SKZ-REPLAY 2026 Pt.2" NOW!💽 http://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 Stray Kids "SKZ-REPLAY 2026 Pt.2" iTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic Spotify: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/Spotify Stray Kids Official YouTube: https://www.youtube.com/c/StrayKids Stray Kids Official Twitter: https://twitter.com/Stray_Kids Stray Kids Official Instagram: https://www.instagram.com/realstraykids/ Stray Kids 
 
-## [41화 선공개] 네가 왜 거기서 나와 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 612,118회 · 4일 전
-- `@youtube pdBLecBOyPE` · https://www.youtube.com/watch?v=pdBLecBOyPE
-
-## [4K] 차인표 "윤경호, 신인 배우인 줄"...진심 발언에 초토화된 현장ㅋㅋ😂 | Cha In-pyo '크로스 2' 제작발표회
-- 채널 iMBC연예 · 조회수 542,159회 · 1일 전
-- `@youtube GUfahi4TUhQ` · https://www.youtube.com/watch?v=GUfahi4TUhQ
-
-## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 304,774회 · 6일 전
-- `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
-
-## [1차 티저] ‘구마사제’ 이준혁, 입시 지옥 파고든 악령에게서 아이들 구하기 위한 영혼 건 사투💥ㅣ‘각성’ 1/15[금] 오후 9시 50분 SBS 첫 방송
-- 채널 SBS 스브스 Drama · 조회수 272,293회 · 6일 전
-- `@youtube tfzCibhB5Zo` · https://www.youtube.com/watch?v=tfzCibhB5Zo
+## [기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0
+- 채널 tvN DRAMA · 조회수 762,506회 · 3일 전
+- `@youtube wsoCZC_kvz8` · https://www.youtube.com/watch?v=wsoCZC_kvz8
+  티빙에서 스트리밍 : https://tving.onelink.me/xHqC/30a78d6f 귀신이 되어 과거로 회귀한 ‘정치 만렙’ 국회의원 구영진과 하필 그 귀신과 엮인 ‘정치 알못’ 9급 공무원 차재림이 서로를 보우하며 운명을 개척하는 영혼 동맹 프로젝트 tvN 〈의원님이 보우하사〉 1/16 [토] 밤 9:10 첫 방송 #tvN #의원님이보우하사 #MyGhostlyRunningMate #김윤석 #김선호 #즐거움엔20tvN #스트리밍은TVING #티빙에서스트리밍
 
 ## tvN 2027 드라마 라인업｜새로운 선을 넘을 #즐거움엔tvN
-- 채널 tvN DRAMA · 조회수 236,813회 · 1일 전
+- 채널 tvN DRAMA · 조회수 359,173회 · 1일 전
 - `@youtube 7ALif5f6TD4` · https://www.youtube.com/watch?v=7ALif5f6TD4
+  티빙에서 스트리밍 : https://tving.onelink.me/xHqC/30a78d6f 20년의 시간을 출발선으로, 새로운 선을 넘을 tvN! 2027년에도 즐거움엔 tvN #tvN #즐거움엔20tvN #tvN드라마 #은퇴요원관리팀 #의원님이보우하사 #위대한방옥숙 #운명을보는회사원 #얼라이크 #해오름달열이레 #여고생왕후 #하트비트 #수성궁밀회록 #내가죽기로결심한것은 #주한이국대사관 #태연한거짓말 #이섭의연애 #언내추럴 #고래별 #티빙에서스트리밍
+
+## [1차 티저] ‘구마사제’ 이준혁, 입시 지옥 파고든 악령에게서 아이들 구하기 위한 영혼 건 사투💥ㅣ‘각성’ 1/15[금] 오후 9시 50분 SBS 첫 방송
+- 채널 SBS 스브스 Drama · 조회수 272,679회 · 6일 전
+- `@youtube tfzCibhB5Zo` · https://www.youtube.com/watch?v=tfzCibhB5Zo
+  드라마 | 각성 1회 본방송 | 1월 15일 금요일 밤 9시 50분 첫방송 #각성 #이준혁 #오예주 Copyright Ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지
 
 ## ［42회 예고］너희들이 하면 로맨스고 내가 하면 불륜이냐 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 214,331회 · 3일 전
+- 채널 KBS Drama · 조회수 221,630회 · 3일 전
 - `@youtube psLn51cKvTI` · https://www.youtube.com/watch?v=psLn51cKvTI
+  한결(윤하빈)은 누구와 함께 살고 싶은지 스스로 결정해 보겠다며 무진(하석진)을 찾아가고, 한결의 마음을 알 수 없는 무진은 애써 태연한 척하면서도 결이를 잃을지 모른다는 두려움을 감추지 못하는데... 한편, 옥선(진경)과의 관계를 정리하려는 석중(류승수)은 윤희(윤유선)에게 뜻밖의 부탁을 하고, 갑자기 사라진 석중 때문에 옥선의 마음은 점점 복잡해지는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://www.kbs.
 
 ## ［41회 예고］나만 빠져주면 되는 건가 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 200,190회 · 4일 전
+- 채널 KBS Drama · 조회수 200,654회 · 4일 전
 - `@youtube z5Vzr6ECwsA` · https://www.youtube.com/watch?v=z5Vzr6ECwsA
-
-## 새 식구가 된 박병은, 이 삼촌 좀 수상하다.  [가족계획 시즌2] 3-4화 예고편
-- 채널 쿠팡플레이 Coupang Play · 조회수 143,202회 · 2일 전
-- `@youtube TF3YlXRO-ZY` · https://www.youtube.com/watch?v=TF3YlXRO-ZY
-
-## [가족관계증명서 105회 예고] ＂엄청난 선물을 들고 올 거니까＂, MBC 261221 방송
-- 채널 MBCdrama · 조회수 135,865회 · 5일 전
-- `@youtube 4bBAVr7zIXc` · https://www.youtube.com/watch?v=4bBAVr7zIXc
-
-## 신의 구슬 7회 예고편 - 지금부터 포로가 된 전우를 구하러 명주로 간다
-- 채널 JTBC Drama · 조회수 131,935회 · 3일 전
-- `@youtube GPTxzY3Ytv0` · https://www.youtube.com/watch?v=GPTxzY3Ytv0
+  한결(윤하빈)은 다시 규림(안희연)의 품으로 돌아오지만, 어느새 친아빠 현범(양대혁)을 자연스럽게 ‘아빠’라 부른다. 그런 한결을 지켜보는 규림과 무진(하석진)은 각자 복잡한 마음을 감추려 애쓰는데... 한편, 옥선(진경)과의 만남을 앞둔 석중(류승수)은 뜻밖의 사실을 알게 되면서 예상치 못한 행동에 나서는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://w
 
 ## [85화 예고] 고은설이, 진짜 내 딸... [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 121,327회 · 1일 전
+- 채널 KBS Drama · 조회수 148,390회 · 1일 전
 - `@youtube BBReVodLdyc` · https://www.youtube.com/watch?v=BBReVodLdyc
+  [85화 예고] 고은설이, 진짜 내 딸... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [욕망의 덫] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/yokmang/pc/index.html ＃장서희 ＃전혜원 ＃욕망의덫 살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극 욕망의 덫, A Trap Called Desire 장서희, 전혜원, 설정환, 주새벽, 윤해영, 유태웅 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
-## [83화 예고] 알아서 꺼질래, 아니면... [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 109,568회 · 2일 전
-- `@youtube gyO4dFvh8UI` · https://www.youtube.com/watch?v=gyO4dFvh8UI
+## 신의 구슬 7회 예고편 - 지금부터 포로가 된 전우를 구하러 명주로 간다
+- 채널 JTBC Drama · 조회수 136,646회 · 3일 전
+- `@youtube GPTxzY3Ytv0` · https://www.youtube.com/watch?v=GPTxzY3Ytv0
+  신의 구슬 7회 예고편 - 지금부터 포로가 된 전우를 구하러 명주로 간다 평화로운 아침을 맞이하는 호송대에게 한 무리의 병력이 다가오고, 그들과의 묘한 대치 속에서 백결(안보현)과 최구(이성민)는 마을을 위기에서 구해낸다. 하지만 예상치 못한 배신으로 몽골군의 습격을 받게 되면서 호송대원 중 한 명이 포로로 붙잡히게 된다. 한편, 왕희(수현)는 호송대가 살아있다는 확신을 갖게 되고, 백차승(정진영)의 도움을 받아 자신이 직접 육지로 떠나서 호송대를 찾기로 결심하는데… JTBC 토일드라마 〈신의 구슬〉 12월 26일(토) 밤 10시 40분 방송 #신의구슬 #JTBC토일드라마 #안보현 #이성민 #수현 #하윤경 #윤균상
 
-## [가족관계증명서 106회 예고] ＂사채요..?＂, MBC 261222 방송
-- 채널 MBCdrama · 조회수 108,136회 · 2일 전
-- `@youtube BOq74B5sSkQ` · https://www.youtube.com/watch?v=BOq74B5sSkQ
+## [가족관계증명서 105회 예고] ＂엄청난 선물을 들고 올 거니까＂, MBC 261221 방송
+- 채널 MBCdrama · 조회수 136,569회 · 5일 전
+- `@youtube 4bBAVr7zIXc` · https://www.youtube.com/watch?v=4bBAVr7zIXc
+  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
 
 ## [MV] Gwyn Dorado _ Goose's Dream (Kor ver.)(거위의 꿈)
-- 채널 1theK (원더케이) · 조회수 104,206회 · 1일 전
+- 채널 1theK (원더케이) · 조회수 115,185회 · 2일 전
 - `@youtube t3ob_lqe0-c` · https://www.youtube.com/watch?v=t3ob_lqe0-c
+  [MV] Gwyn Dorado _ Goose's Dream (Kor ver.)(거위의 꿈) K-POP Wonderland, 1theK K-POP의 모든 즐거움을 1theK(원더케이)에서 만나보세요! :) Welcome to the official YouTube channel of K-POP Wonderland, 1theK "1theK Live" Subscribe 👉 https://www.youtube.com/@1theKLive [Notice] 1theK YouTube is also an official channel for the MV, and music shows will count the views from this channel too. [공지] 1theK YouTube는 MV를 유통하는 공식 채널로, 1theK에 업로드된 MV 조회수 또한 음악방송 순위에 반영됩니다. #NEWRELEASE#MV#1theK#원더케이 🗸Check out 1theK’s official channel
+
+## [83화 예고] 알아서 꺼질래, 아니면... [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 110,260회 · 2일 전
+- `@youtube gyO4dFvh8UI` · https://www.youtube.com/watch?v=gyO4dFvh8UI
+  [83화 예고] 알아서 꺼질래, 아니면... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [욕망의 덫] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/yokmang/pc/index.html ＃장서희 ＃전혜원 ＃욕망의덫 살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극 욕망의 덫, A Trap Called Desire 장서희, 전혜원, 설정환, 주새벽, 윤해영, 유태웅 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
+
+## [가족관계증명서 106회 예고] ＂사채요..?＂, MBC 261222 방송
+- 채널 MBCdrama · 조회수 108,412회 · 2일 전
+- `@youtube BOq74B5sSkQ` · https://www.youtube.com/watch?v=BOq74B5sSkQ
+  #박세영 #한고은 #가족관계증명서 ★★★More clips are available★★★ iMBC https://program.imbc.com/FamilyRegister ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함) 금지
+
+## [12화 예고] 신라가 너희를 이길 수도 있는 것 아니겠는가 [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 104,445회 · 4일 전
+- `@youtube o-tXR-FlfIU` · https://www.youtube.com/watch?v=o-tXR-FlfIU
+  [12화 예고] 신라가 너희를 이길 수도 있는 것 아니겠는가 Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [문무] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/munmu/ ＃이현욱 ＃장혁 ＃문무 600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마 문무, Sword & Silence 이현욱, 장혁, 김강우, 박성웅, 정웅인 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
+
+## [84화 예고] 어떤 마음이 들어야 사람까지 죽일까요? [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 95,868회 · 1일 전
+- `@youtube gXtVyhMZiDQ` · https://www.youtube.com/watch?v=gXtVyhMZiDQ
+  은설은 희정의 핸드폰을 되찾기 위해 은밀히 준비에 나서고, 석진은 마침내 미란 앞에 본색을 드러낸다. 한편, 정선이 이사장으로 복귀하자 미란은 석진을 향한 분노 속에 모종의 결심을 하는데… Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [욕망의 덫] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/yokmang/pc/index.html ＃장서희 ＃전혜원 ＃욕망의덫 살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극 욕망의 덫, A Trap Called Desire 장서희, 전혜원, 설정환, 주새벽, 윤해영, 유태웅 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https:/
+
+## [13화 예고] 김춘추 죽을 준비가 되었는가? [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 88,794회 · 3일 전
+- `@youtube 15qKzsKID2c` · https://www.youtube.com/watch?v=15qKzsKID2c
+  진골들의 계략 속에서 춘추는 백성들의 보호를 받으며 암살 위기에서 벗어난다. 한편, 의자왕은 사택지적에게 반기를 들며 권력을 장악하는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [문무] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/munmu/ ＃이현욱 ＃장혁 ＃문무 600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마 문무, Sword & Silence 이현욱, 장혁, 김강우, 박성웅, 정웅인 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
 
 
@@ -793,43 +834,6 @@
 - 사진(자유 이용, 출연자 설정환): `![설정환 · 사진 NewsInStar · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/%EC%84%A4%EC%A0%95%ED%99%98_%EB%B0%B0%EC%9A%B0.jpg)`
 
 85회 해라가 석진과의 파혼을 선언하자 집안이 술렁이고, 미란은 그 틈에 다음 수를 준비한다. 한편, 마침내 은설은 희정의 핸드폰을 손에 넣고 삭제된 내용을 복구에 나선다. 그사이 영훈은 정선의 가방 속에서 무언가를 발견하는데…
-
-## MBC 실화탐사대 — 12/24 21:00 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37072
-- 보도자료 제목: [실화탐사대] 달리는 산타 버스와 끝나지 않는 민원
-
-MBC [실화탐사대] 달리는 산타 버스와 끝나지 않는 민원
-- 방송 : 오늘(24일) 목요일 밤 9시
-■ 첫 번째 실화 : 달리는 산타 버스와 끝나지 않는 민원
-도로 위에 산타클로스가 나타났다. 화려한 장식으로 꾸며진 버스 안에서 산타 복장을 한 기사가 승객들에게 선물을 건네는 이른바 ‘산타 버스’가 운행을 시작했다. 지난 10년간 운행하며 시민들에게 특별한 추억을 선사해 온 산타 버스는 이제 전국 곳곳에서 겨울철 명물로 자리 잡았다. 그런데 지난해 부산시에서는 ‘시민들의 안전이 우려된다’는 민원이 제기돼 산타 버스의 운행을 중단하라는 공문이 내려와 산타 버스를 철거하는 사태가 벌어졌다. 그 이후 누군가 전국의 산타 버스 운행을 중단하라는 민원을 지속적으로 제기하기 시작했다는데, 산타 버스에는 무슨 일이 있었던 걸까?
-▶ 산타 버스가 위험하다?
-제보자들은 산타 버스를 멈춰 세우려는 사람으로 한 사람을 지목했다. 그들이 주목하고 있는 인물은 박윤석(가명) 씨로, 그가 자신의 SNS에 ‘자신이 전국 산타 버스에 지속적으로 민원을 제기하고 있다’고 밝혔기 떄문이다. 작년부터 일관되게 SNS에 ‘산타 버스 운행을 멈춰야 한다’ 고 주장한 박 씨(가명)는 산타 버스는 물론, 버스 기사와 회사 등으로 민원의 범위를 넓혀갔다. 박 씨(가명)가 사람들의 사랑을 받던 산타 버스를 멈추려는 이유는 뭘까?
-▶ 제작진에게 걸려 온 뜻밖의 전화
-<실화탐사대>가 박 씨(가명)에 관한 제보를 받던 중 뜻밖의 전화 한 통이 걸려 왔다. 전화를 걸어온 사람은 다름 아닌 ‘자신이 민원을 제기했다’ 고 밝힌 박 씨(가명) 본인이었다. ‘자신이 사람을 죽였냐?’면서 억울함을 토로한 박 씨(가명)는 직접 제작진에게 인터뷰를 요청했다. 헌법에 보장된 권리를 행사할 뿐이라는 박 씨(가명)는 산타 버스에 대한 민원을 계속 접수하겠다는 입장을 밝혔는데... 과연 그의 민원은 어디까지 정당한 권리로 볼 수 있을까?
-■ 두 번째 실화 : 1.5평의 기적... 산타를 찾아서
-크리스마스는 물론 한여름에도 산타를 기다리는 사람들이 있다? 그 소문을 듣고 찾아간 곳은 서울의 한 쪽방촌. 빨간 산타 모자를 쓰고 나타나 집집마다 먹을거리를 챙겨주고 간다는 한 남자. 그런데 정작 그가 어디서 무슨 일을 하는 사람인지 정확하게 아는 사람은 없었다. 주민들의 이야기를 단서로 산타를 찾아 나선 <실화탐사대> 제작진. 과연 사람들이 말하는 산타는 누구일까?
-▶ 산타를 기다리는 이유
-쪽방촌 주민들의 소개를 통해 서울 상암동의 작은 구둣방을 찾은 제작진. 그곳에서 드디어 쪽방촌의 산타, 김병록 씨를 만날 수 있었다. 구두를 수선하며 30년간 어려운 이웃들에게 나눔을 실천해 온 그는 ‘구둣방 산타’로 불리고 있었다. 그는 이웃들에게 친근하게 다가가기 위해 산타 모자를 쓰기 시작했다고 한다. 하지만 그의 활동을 비아냥거리는 사람들도 있었다는데...
-▶ 구둣방 산타가 꿈꾸는 세상
-김병록 씨는 자신보다 이웃을 먼저 살펴 온 공로를 인정받아 각종 표창, 상 등을 받았다. 그는 상금으로 받은 1억 원도 자신을 위해 사용하지 않았다. 대신 ‘산타빵은행’이라는 빵 나눔 공간을 열어, 끼니를 걱정하는 이웃들에게 매주 빵을 나눠주고 있다. 그의 진심이 통했을까? 어느새 그와 함께 나눔을 실천하는 산타들도 하나둘 늘어났다. 자신의 힘이 닿는 데까지 이웃을 위해 살겠다는 ‘구둣방 산타’ 김병록 씨. 1.5평짜리 작은 구둣방에서 그가 꿈꾸는 세상은 무엇일까?
-크리스마스이브인 오늘(24일) 밤 9시 방송하는 MBC <실화탐사대>에서는 산타 버스 운행 중단 사태와 이를 둘러싼 민원을 추적하고, 구둣방 산타가 전하는 나눔의 이야기를 만나본다.//
-
-## MBC 구해줘! 홈즈 — 12/24 22:00 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37063
-- 보도자료 제목: [구해줘! 홈즈]  주우재X솔비X조민규, ‘아티스트의 집’ 임장! ‘원조 꽃미남 피아니스트’ 윤한 집 大공개!
-- 사진(자유 이용, 출연자 솔비): `![솔비 · 사진 TV10 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/1/1d/Solbi_in_February_2026.png)`
-- 사진(자유 이용, 출연자 조민규): `![조민규 · 사진 무하wooriming_mucha · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/3/31/Jo_Mingyu_2019_2.jpg)`
-
-MBC [구해줘! 홈즈] 주우재X솔비X조민규, ‘아티스트의 집’ 임장! ‘원조 꽃미남 피아니스트’ 윤한 집 大공개! 그랜드 피아노 놓인 거실부터 음악이 일상인 아이들 방까지!
-MBC [구해줘! 홈즈] 침실 안에 아이들도 모르는 비밀의 방이?! 예술에 집중하기 위한 피아니스트의 특별한 공간 분리!
-MBC [구해줘! 홈즈] 1~3층은 갤러리, 윗층엔 3대가 산다?! 화가 가족의 청담동 갤러리 하우스 공개!
-24일(목) 방송되는 MBC ‘구해줘! 홈즈’(연출: 장효종, 김유진/이하 ‘홈즈’)에서는 ‘아티스트의 집’ 임장에 나선다.
-이날 방송에서는 다양한 분야에서 활동하는 아티스트들의 집을 찾아간다. 이번 임장에는 멀티 엔터테이너 주우재와 노래부터 미술, 문학까지 넘나드는 아티스트 솔비, 클래식과 대중음악을 아우르는 크로스오버 아티스트 포레스텔라 조민규가 함께한다. 예술가들의 개성과 취향이 담긴 집은 과연 어떤 모습일지 기대를 모은다.
-먼저 강남구 청담동에 자리한 3대가 함께 사는 갤러리 하우스가 소개된다. 1층부터 3층까지는 갤러리로 운영하고, 4층에는 화가인 딸 부부와 손녀딸이, 5층에는 화가인 어머니가 살고 있다. 집 곳곳에 작품들이 놓여 있어 마치 갤러리에 온 듯한 분위기를 자아낸다. 특히 5층 어머니의 집은 할머니의 공간이라는 생각이 들지 않을 만큼 감각적인 인테리어로 눈길을 끈다.
-다음으로 세 사람은 서초구 서래마을에 자리한 ‘꽃미남 피아니스트’ 윤한의 집으로 향한다. 거실에는 그랜드 피아노가 놓여 있고, 초대형 다이닝룸까지 갖춰져 있어 시선을 사로잡는다. 이를 본 주우재는 “인테리어 매거진에 나올 것 같다”며 감탄을 감추지 못한다. 윤한은 친한 동료들을 집에 초대해 거실에서 함께 연주를 즐긴다고 밝혀, 집에서도 이어지는 음악가의 일상을 전한다.
-특히 이 집은 아이들에게 방해받지 않고 온전히 예술에 집중할 수 있도록 부모와 아이들의 공간을 분리해 놀라움을 안긴다. 게다가 침실 안에는 아이들도 모르는 비밀의 방까지 숨어 있다고 해 호기심을 자극한다.
-한편, 윤한 부부의 공간뿐 아니라 아이들 방에도 다양한 악기들이 놓여 있어 눈길을 끈다. 어릴 때부터 자연스럽게 음악을 접할 수 있는 환경에 조민규는 어린 시절 어머니가 자신이 클래식을 하길 바라셨던 만큼, 집에서도 늘 음악과 함께했다고 전하며 공감을 표한다. 이어 솔비는 훗날 아이를 낳는다면 시키고 싶은 의외의 직업을 밝힌다. 과연 솔비가 꼽은 뜻밖의 직업은 무엇일지 관심이 쏠린다.
-MBC ‘구해줘! 홈즈’ 아티스트의 집 편은 오는 24일 목요일 밤 10시에 방송된다.
 
 ## EBS 지구 영웅 번개맨 — 12/24 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005751147
@@ -901,7 +905,10 @@ EBS <왔다! 내 손주> ‘흥부자 전성시대! 한♥미 두 가문의 위�
 ## SBS 비서진 — 12/25 23:10 방송
 - 출처: SBS 보도자료(예능) · https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9558
 - 보도자료 제목: [SBS 비서진] ‘my 스타’ 리사 편 티저 공개…이서진X김광규, 라스베이거스서 월드스타 밀착 수발
+- 유튜브 예고(공식 SBS Entertainment): `@youtube 9ABXdPubKXs` — [12월 25일 예고] ‘글로벌 팝아이콘’ 리사, 역대급 콘서트 수발에 긴장감 폭발🔥
 - 사진(자유 이용, 출연자 리사): `![리사 · 사진 LiSA_at_Anime_Expo_2012_(1).jpg: Michael Ocampo from United  · CC BY 2.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/d/dc/LiSA_at_Anime_Expo_2012_%281%29%28cropped%29.jpg)`
+- 사진(자유 이용, 출연자 이서진): `![이서진 · 사진 dispatchsns · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/7/7f/20180711_%EC%9D%B4%EC%84%9C%EC%A7%84.jpg)`
+- 사진(자유 이용, 출연자 김광규): `![김광규 · 사진 NewsInStar · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/a/a2/191216_%EA%B9%80%EA%B4%91%EA%B7%9C_%282%29.jpg)`
 
 ‘my 스타’ 리사 편 티저 공개…이서진X김광규, 라스베이거스서 월드스타 밀착 수발
 음악도 비트도 ‘매운맛’, 성격은 ‘러블리’? ‘비서진’ 무장해제시킨 리사의 반전 매력
@@ -1003,36 +1010,5 @@ EBS는 대한민국 대표 의학 다큐멘터리 <명의> 1000회를 맞아 ‘
 [왔다! 내 손주] 흥부자 전성시대! 한,미 두 가문의 위대한 만남 (12월 24일 밤 9시 55분 EBS1)다음글
 [서장훈의 이웃집 백만장자] '누적 판매 1억 병
 
-## MBC ? — 12/25 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37070
-- 보도자료 제목: K-드라마 70주년 MBC 특집 다큐멘터리 <드라마에 진심입니다> 내일(25일) 저녁 8시 40분 방송
-
-K-드라마 70주년 MBC 특집 다큐멘터리 <드라마에 진심입니다> 내일(25일) 저녁 8시 40분 방송
-- 방송 : 내일(25일) 금요일 저녁 8시 40분
-- 배우 김용림부터 유동근, 장혁, 유연석까지, 한국 드라마 주역들이 한자리에!
-- <여명의 눈동자> 최재성·채시라부터 노희경 작가, OST의 여왕 백지영까지
--‘믿고 보는 배우’ 손현주 내레이션, 목소리로 K-드라마 70년을 잇는다!
-- 생방송 드라마 등 희귀 영상부터 세계를 사로잡은 K-드라마까지...70년의 아카이브
-MBC 특집 다큐멘터리 <드라마에 진심입니다>가 내일(25일) 성탄절 오후 8시40분 방송된다.
-특집 다큐<드라마에 진심입니다>는 한국 드라마 탄생 70주년을 맞아 드라마를 만들고 사랑해 온 사람들의 이야기로, 배우 손현주가 내레이션을 맡는다. 방대한 아카이브를 통해 우리가 함께 써 내려온 70년의 역사를 돌아본다.
-▶ ‘생방송 드라마’...전화 거꾸로 받고, 문 대신 벽을 뚫고 나가도 ‘NG’는 없었다
-드라마가 시작되면 거리가 한산해지고, 주인공의 죽음에 온 국민이 눈물을 흘리던 시절이 있었다. 그리고 이제는 지구 반대편의 누군가가 우리와 함께 웃고 운다.
-올해로 70돌을 맞이한 한국 드라마, 그 시작은 미약했다. 1956년, 대한방송(HLKZ-TV)에서 단 두 대의 카메라를 이용해 생방송으로 송출된 우리나라 최초의 드라마 <용사(사형수)>.. 녹화도, 편집도, 다시 찍는 일도 허락되지 않던 시절이었다.
-“생방송 드라마라 배우들이 전화를 거꾸로 받질 않나, 문 대신 벽을 뚫고 나가질 않나… 그래도 NG란 있을 수 없었어요.” -배우 김용림 (최초의 일일연속극 <눈이 나리는데(1964)> 출연)
-드라마 ‘아씨’와 ‘여로’에 온 동네가 모여 웃고 울던 흑백 TV 연속극 시대부터, 혁명적이었던 컬러TV로의 전환을 거치며, 드라마는 시청률 60%를 넘나드는 전성기를 맞았다, 이후 전 세계가 동시에 한국 드라마를 즐기는 오늘에 이르기까지. 좀처럼 만나기 어려웠던 희귀 영상과 시대를 풍미한 명작들을 통해 한국 드라마의 가장 극적인 순간들을 만나본다.
-▶ “드라마 한 편이 제 인생을 바꿨죠” 한국 드라마의 주역들이 털어놓는 이야기
-“드라마는 꿈의 공장이며 세계 공통의 언어예요.” - 배우 최재성
-“<용의 눈물>로 제 인생이 바뀌었죠.” - 배우 유동근
-“진심이 없었다면, 그 숱한 밤을 어찌 샐 수 있었을까요.” - 배우 유연석
-한국 드라마의 역사를 직접 써 내려온 이들이 카메라 앞에 섰다. 연기 경력 65년의 배우 김용림은 한국 드라마 태동기에 대해 생생히 증언하고, 압도적인 카리스마로 ‘용의 눈물’ 등 정통 사극에서 열연한 배우 유동근은 대하드라마의 가치와 존재 이유를 전한다. 한국 드라마의 새 지평을 연 ‘여명의 눈동자’의 두 주인공 최재성, 채시라 배우와의 반가운 만남과 드라마 덕에 하루아침에 인생이 바뀌었다는 배우 차인표의 고백도 이어진다.
-청춘 스타에서 믿고 보는 배우로 거듭난 장혁, 유연석, 문정희 배우도 만나본다. 리얼리즘 드라마를 선도한 작가 노희경과 드라마 OST계의 보석 같은 존재, 가수 백지영은 드라마에 대한 아낌없는 진심을 털어놓는 등 화면 밖에서 비로소 들을 수 있는 명작의 탄생 비화와 드라마를 향한 이들의 진심이 공개돼 주목된다.
-▶ 우리의 인생, 드라마! 이제 세계의 안방을 찾다
-“저는 어릴 적부터 히어로물을 좋아했어요. 그래서 꿈에서나 벌어질 법한 기적 같은 일을 실감나게 보여주고 싶었어요.” - 장태유 PD / <뿌리 깊은 나무> <별에서 온 그대> 등 연출
-“저한테 드라마는 사람들과 얘기하는 창구예요.
-너도 아프냐, 나도 아프다. 그게 어떻게 보면 저한테는 희망이에요.”
-- 노희경 작가 / <괜찮아 사랑이야> <천천히 강렬하게> 등
-누군가는 ‘모래시계’ 를 통해 우리가 지나온 격동의 현대사를 마주했고, 누군가는 ‘질투’와 ‘느낌’에서 자신의 청춘을 발견했다. 외환위기로 고단했던 저녁에는 ‘그대 그리고 나’ 속 가족들의 이야기가 위로가 됐다.
-그리고 이제 한국 드라마는 국경 너머 누군가의 인생까지 바꾸고 있다. ‘불멸의 이순신’에 매료돼 17년 넘게 이순신 만화를 그리고 있는 미국인 만화가 온리 콤판도 그중 한 사람이다. ‘겨울연가’와 ‘대장금’을 거쳐 세계인의 일상이 된 K-드라마, 세계적 성공을 거둔 지금 과연 한국 드라마에 찾아온 변화는 무엇일까? 특집 다큐 <드라마에 진심입니다>는 MBC ‘라인의 법칙’과 KBS ‘문무’ 제작 현장을 찾아 급변하는 제작 환경 속에서 한국 드라마의 다음 70년을 묻는다.
-드라마가 우리의 인생을 담아온 70년. 그리고 드라마가 인생의 일부가 된 70년. 우리가 드라마를 즐겨왔던 시간 동안 드라마가 기록한 우리는 어떤 모습이었을까?
-K-드라마 70주년 MBC 특집 다큐멘터리 <드라마에 진심입니다>는 내일(25일) 성탄절 저녁 8시 40분에 방송된다.//
-
+---
+수집 실패: MBC 목록: timed out
