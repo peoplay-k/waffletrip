@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'인간극장' 경성 씨네 꿈꾸는 정원 5부, 온 가족이 편지로 마음을 잇는다"
+title: '''인간극장'' 경성 씨네 꿈꾸는 정원 5부, 온 가족이 편지로 마음을 잇는다'
 source_name: ''
 source_url: ''
-summary: KBS1 '인간극장'이 25일 오전 7시 50분 '경성 씨네 꿈꾸는 정원' 마지막 5부를 방송한다. 군 복무 중인 막내가 휴가를 나와 농원에 모인다. 21일부터 닷새간 이어진 연작이 이날 끝난다.
+summary: KBS1 '인간극장'이 25일 오전 7시 50분 '경성 씨네 꿈꾸는 정원' 마지막 5부를 방송한다. 군 복무 중인 막내가 휴가를 나와
+  농원에 모인다. 21일부터 닷새간 이어진 연작이 이날 끝난다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/human
-status: approved
+- https://program.kbs.co.kr/1tv/culture/human
+status: published
+published_id: c-8ce82aba2d4d15af9977d9725c468561e884ba01
+published_on: '2026-12-25'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 회차 · '경성 씨네 꿈꾸는 정원' 5부

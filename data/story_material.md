@@ -53,6 +53,22 @@
     https://www.vietnam.vn/ko/de-xuat-hon-15-870-ty-dong-giai-phong-mat-bang-duong-sat-lao-cai-ha-noi-hai-phong
   - vietnam.vn: ANTD.VN - 하노이 건설국은 총 예상 투자액이 15조 8730억 VND가 넘는 라오까이-하노이-하이퐁 철도 노선 중 보데 지역을 통과하는 구간에 대한 보상, 지원 및 재정착 사업을 하노이 인민위원회에 검토 및 승인해 줄 것을 제안했습니다.
     https://www.vietnam.vn/ko/ha-noi-du-kien-chi-gan-16-000-ty-dong-giai-phong-mat-bang-du-an-duong-sat-lao-cai-ha-noi-hai-phong
+  - vietnam.vn: 하노이 인민위원회는 최근 턴키 계약 방식으로 5개 도시철도 노선(1호선, 2호선, 8호선, 10호선, 14호선) 건설 사업 시행 계획을 승인했습니다. 토지 매입, 사업 관리 및 관련 작업에 필요한 예비 예산은 37조 4천10억 VND에 달합니다.
+    https://www.vietnam.vn/ko/ha-noi-du-kien-dau-tu-hon-37-400-ty-dong-cho-5-tuyen-metro
+
+### 호치민시에서 불꽃놀이를 보기 위해 5성급 호텔 객실을 빌리는 것은 주로 외국인 관광객들이 하는 일입니다.
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 2027년 새해 연휴 기간 동안 호치민시의 많은 5성급 호텔에서는 강 전망과 불꽃놀이를 감상할 수 있는 객실의 객실 점유율이 거의 만실에 ​​달했으며, 외국인 투숙객이 압도적으로 많았습니다.
+    https://www.vietnam.vn/ko/thue-khach-san-5-sao-xem-phao-hoa-o-tp-hcm-phan-lon-la-khach-ngoai
+  - vietnam.vn: 2027년 새해 연휴 기간 동안 호치민시의 많은 5성급 호텔에서는 강 전망과 불꽃놀이를 감상할 수 있는 객실의 객실 점유율이 거의 만실에 ​​달했으며, 외국인 투숙객이 압도적으로 많았습니다.
+    https://www.vietnam.vn/ko/ai-thue-khach-san-5-sao-xem-phao-hoa-o-tp-hcm
+
+### VietPhoenixAir가 하노이-까마우 노선을 취항합니다.
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: (DTTC) - 까마우 공항이 확장 및 업그레이드 공사를 마치고 운영을 재개한 바로 첫날, 비엣피닉스항공은 수도 까마우와 베트남 최남단 지역을 연결하는 직항편을 공식 취항했습니다.
+    https://www.vietnam.vn/ko/vietphoenixair-khai-truong-duong-bay-ha-noi-ca-mau
+  - vietnam.vn: 까마우 공항이 확장 및 업그레이드 공사를 마치고 운영을 재개한 바로 첫날, 비엣피닉스항공은 수도 까마우와 베트남 최남단 지역을 연결하는 직항편을 공식 취항했습니다.
+    https://www.vietnam.vn/ko/hang-hang-khong-cua-chu-tich-do-vinh-quang-khai-truong-duong-bay-ha-noi-ca-mau-don-them-airbus-a321
 
 ### 하노이 지하철이 2027년 음력 설 연휴 열차 운행 시간표를 발표했습니다.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
@@ -65,16 +81,6 @@
 - 매체 1곳 · 트래블데일리
   - 트래블데일리: 베트남항공이 ‘여행업계의 오스카상’으로 불리는 ‘2026 월드 트래블 어워즈(World Travel Awards, WTA)’에서 2관왕을 포함해 총 6개 부문을 수상하며 세계적인 서비스 경쟁력을 다시 한번 입증했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73129
-
-### 하노이시는 턴키 계약을 통해 5개의 도시철도 노선을 개통할 준비를 하고 있다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 하노이시는 토지 매입, 사업 관리 및 관련 작업에 필요한 초기 자본금이 37조 4천억 VND를 초과하는 5개 도시철도 노선(1호선, 2호선, 8호선, 10호선, 14호선)의 투자 및 건설 준비를 가속화하고 있습니다.
-    https://www.vietnam.vn/ko/ha-noi-chuan-bi-trien-khai-5-tuyen-duong-sat-do-thi-theo-hop-dong-chia-khoa-trao-tay
-
-### 베트남·캄보디아 등 뎅기열 환자 급증···연말 해외여행 ‘모기 주의보’
-- 매체 1곳 · 경향신문
-  - 경향신문: 최근 중남미와 동남아시아 등에서 모기를 매개로 전파되는 감염병인 뎅기열 환자가 급증하고 있어 방역당국이 해외 여행 시 주의사항과 예방수칙을 안내했다. 올해 캄보디아에서는 13만7649명의 뎅기열 환자가 발생해 지난해 같은 기간보다 132% 증가했다.
-    https://www.khan.co.kr/article/202612241126001
 
 ## 제주
 
@@ -133,6 +139,13 @@
   - 경충일보: 사진은 고베공항 출국장 모습(사진=에어로케이) 에어로케이항공(대표 강병호)이 24일부터 청주~고베 노선의 동계 기간 운항을 시작했다고 밝혔다. 청주~오사카.
     https://www.kcilbo.com/articles/2026122481082
 
+### 대한항공, 2027년 2월 1일~3월 27일 인천~기타큐슈 정기성 전세기 매일 운항
+- 매체 2곳 · TTL뉴스 · 재경일보  ← 여러 곳이 썼다
+  - TTL뉴스: 대한항공이 인천~기타큐슈 노선에 매일 정기성 전세기를 띄워 일본 규슈 지역 하늘길 선택지를 넓힌다. 기존 규슈 취항지와 묶은 다구간 여행이 가능해지며, 2027년 하계 시즌 운항도 함께 추진한다.
+    http://www.ttlnews.com/news/articleView.html?idxno=3175089
+  - 재경일보: 
+    https://news.jkn.co.kr/post/1194442
+
 ### 워커힐, 일본항공과 MOU…일본서 워커힐 포함 한국 여행상품 판매 확대
 - 매체 2곳 · 디지틀조선일보 · 중앙일보  ← 여러 곳이 썼다
   - 디지틀조선일보: 워커힐 호텔이 일본항공(JAL)과 손잡고 일본인 관광객 유치에 나선다. JAL은 워커힐을 포함한 한국 여행상품을 늘려 일본 현지에서 판매하고, ..
@@ -147,14 +160,17 @@
   - 뉴스투데이: [뉴스투데이=이예주 기자] 대한항공이 인천~히로시마 노선에 신규 취항하며 일본 노선 경쟁력 강화에 나섰다. 대한항공은 23일 인천국제공항 제2여객터미널에서 인천~히로시마 노선 신규 취항 기념행사를 열었다고 밝혔다.
     https://www.news2day.co.kr/article/20261223500194
 
-### 박성웅·김지석·정진운 ‘로드맨’, 하우스텐보스 거점 일본 바이크 여행기 25일 공개
-- 매체 2곳 · 매일경제 · 한국경제  ← 여러 곳이 썼다
-  - 한국경제: 박성웅·김지석·정진운 ‘로드맨’, 하우스텐보스 거점 일본 바이크 여행기 25일 공개, 김성혜 기자, 경제
-    https://www.hankyung.com/article/202612238565O
-  - 매일경제: 박성웅, 김지석, 정진운이 채널A 여행 예능 ‘로드맨’을 통해 일본 나가사키현 사세보로 바이크 여행을 떠난다. 지난 18일 첫선을 보인 ‘로드맨’은 바이크를 타고 여행지 곳곳을 둘러보며 지역의 다양한 매력을 소개하는 프로그램이다.
-    https://www.mk.co.kr/news/entertain/12241355
-
 ## 태국
+
+### [D-BIZ 글로벌 뉴스] AWC·IHG, 치앙마이 최초 '살아있는 박물관' 호텔 확장… '란나 헤리티지 하우스' 개관
+- 매체 1곳 · 데일리비즈온
+  - 데일리비즈온: [태국,치앙마이=데일리비즈온] 태국의 통합 라이프스타일 부동산 그룹 에셋 월드 코퍼레이션(AWC)과 글로벌 호텔 기업 IHG 호텔 & 리조트(IHG)가 치앙마이의
+    https://www.dailybizon.com/news/articleView.html?idxno=73076
+
+### 해외 언론 보도: 푸껫과 발리는 푸꾸옥을 경계해야 한다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 해외 관광객 수가 51% 이상 증가하고 관광 수입도 전국 평균의 거의 네 배에 달하는 41.8%의 성장률을 기록하며 푸꾸옥은 호황을 누리는 한 해를 마무리하고 있습니다. 홍콩의 사우스 차이나 모닝 포스트(SCMP)는 푸꾸옥에 대한 대규모 투자가 결실을 맺기 시작했으며, 푸껫과 발리라는 
+    https://www.vietnam.vn/ko/bao-quoc-te-phuket-va-bali-nen-de-chung-phu-quoc
 
 ### 베트남의 세 곳은 태국 관광객들이 가장 선호하는 여행지입니다.
 - 매체 1곳 · vietnam.vn
@@ -170,18 +186,6 @@
 - 매체 1곳 · SBS 뉴스
   - SBS 뉴스: 블룸버그 통신 등에 따르면 태국 내각은 최근 아누틴 찬위라꾼 총리가 주재한 회의에서 자국을 찾는 외국인 관광객에게 입국세 450밧을 부과하는 방안을 승인했습니다.
     https://news.sbs.co.kr/news/endPage.do?news_id=N1008897526
-
-### 푸켓·니스 대표 메뉴 한자리에…한화리조트, 거제 벨버디어에 뷔페 '다이브' 오픈
-- 매체 1곳 · SBS Biz
-  - SBS Biz: 
-    https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PTjZib1hycTEyel9qNzRnMTdBQzJPaFpwcDN4ZldTZjV5QXV4WnNOVlBzWk1LRlRCcmMxSHd0NnpvTmlnMXRRTEp0a09jaVVqTWRN0gFYQVVfeXFMTlNpdmx2N0NUTDlVSVk3bndPTHpSeUJkTW5Ebkx5WkVnN1lmMTFnUnBLQXNSRk51dXJBc1h4cG90RE15dXhEMFdhYmRaWWs1UTFscWRmaVlLQQ?oc=5
-
-### Non-B visa vs work permit: what expats need to work legally in Thailand
-- 매체 1곳 · The Thaiger  ← 여러 곳이 썼다
-  - The Thaiger: A Thai Non-Immigrant B visa lets a foreigner enter Thailand for a job, but it does not allow them to start work.
-    https://thethaiger.com/news/national/thailand-non-b-visa-work-permit-explained
-  - The Thaiger: Expats in Thailand cannot rely on a Non-Immigrant B visa alone to livestream for pay, with the Department of Employment saying a work permit must be issued befo
-    https://thethaiger.com/news/national/foreign-influencers-need-thailand-work-permit-to-livestream
 
 ## 대만
 
@@ -202,17 +206,6 @@
 
 ## 국내
 
-### 이번 겨울, ‘깡촌캉스2’ 촬영지 따라 보령 여행 어때요?
-- 매체 5곳 · 뉴스21일간 · 뉴스티앤티 · 뉴스홈(newshome) · 에이티엔뉴스 · 충청뉴스  ← 여러 곳이 썼다
-  - 뉴스21일간: 유튜브 예능 ‘깡촌캉스2’ 보령편이 인기를 끌면서, 방송에 나온 여행지에 대한 관심도 높아지고 있다. 이번 겨울, 방송 속 여행지를 따라 보령으로 떠나 보는 건 어떨까.
-    http://www.krnews21.co.kr/news/364228
-  - 에이티엔뉴스: (충남=에이티엔뉴스) 박성민기자= 유튜브 여행 예능 ‘깡촌캉스2’ 보령편이 인기를 끌면서 충남 보령의 자연경관과 역사·문화유산, 지역 먹거리가 주목받고 있다. 유재
-    https://www.atnnews.co.kr/news/articleView.html?idxno=112520
-  - 충청뉴스: [충청뉴스 보령 = 조홍기 기자] 유재석이 출연하는 유튜브 여행 예능을 통해 충남 보령이 주목받고 있다. 유재석, 이동욱, 남창희, 이상이가 출연하는 ‘깡촌캉스2’는 여행 예능 프로그램이다.
-    https://www.ccnnews.co.kr/news/articleView.html?idxno=420010
-  - 뉴스홈(newshome): 유튜브 여행 예능 ‘깡촌캉스2’ 보령편이 공개 한 달 만에 누적 조회수 3천400만 회를 넘어서며 인기를 끌고 있다. 방송에 소개된 보령의 명소들이 관심을 모으면서 겨울철 촬영지를 따라가는 여행 코스도 주목받고 있다.
-    https://www.news-home.co.kr/news/articleView.html?idxno=83171
-
 ### 담양 산타축제, 메타세쿼이아랜드서 크리스마스 낭만 선사 '팡파르'
 - 매체 4곳 · 녹색경제신문 · 미디어이슈 · 연합뉴스 · 전남인터넷신문  ← 여러 곳이 썼다
   - 녹색경제신문: [녹색경제신문 = 김형석 기자] 크리스마스 연휴를 맞아 전남광주 담양군이 공연과 체험, 야간경관이 어우러진 겨울 축제장으로 변신한다. 지역 대표 관광자원인 메타세쿼이아랜드를 무대로 음악 공연과 특별 이벤트를 마련하고, 방문객의 소비가 골목상권으로 이어지도록 상품권 환급 행사도 함께 운영
@@ -223,6 +216,17 @@
     http://www.mediaissue.net/3676057
   - 전남인터넷신문: [전남인터넷신문/안애영 기자]담양의 겨울을 크리스마스 분위기로 채울 제8회 담양 산타축제가 24일 메타세쿼이아랜드 일원에서 개막했다. 담양군은 이날 오후.
     http://www.jnnews.co.kr/news/view.php?idx=437686
+
+### 이번 겨울, ‘깡촌캉스2’ 촬영지 따라 보령 여행 어때요?
+- 매체 5곳 · 뉴스21일간 · 뉴스티앤티 · 뉴스홈(newshome) · 에이티엔뉴스 · 충청뉴스  ← 여러 곳이 썼다
+  - 뉴스21일간: 유튜브 예능 ‘깡촌캉스2’ 보령편이 인기를 끌면서, 방송에 나온 여행지에 대한 관심도 높아지고 있다. 이번 겨울, 방송 속 여행지를 따라 보령으로 떠나 보는 건 어떨까.
+    http://www.krnews21.co.kr/news/364228
+  - 에이티엔뉴스: (충남=에이티엔뉴스) 박성민기자= 유튜브 여행 예능 ‘깡촌캉스2’ 보령편이 인기를 끌면서 충남 보령의 자연경관과 역사·문화유산, 지역 먹거리가 주목받고 있다. 유재
+    https://www.atnnews.co.kr/news/articleView.html?idxno=112520
+  - 충청뉴스: [충청뉴스 보령 = 조홍기 기자] 유재석이 출연하는 유튜브 여행 예능을 통해 충남 보령이 주목받고 있다. 유재석, 이동욱, 남창희, 이상이가 출연하는 ‘깡촌캉스2’는 여행 예능 프로그램이다.
+    https://www.ccnnews.co.kr/news/articleView.html?idxno=420010
+  - 뉴스홈(newshome): 유튜브 여행 예능 ‘깡촌캉스2’ 보령편이 공개 한 달 만에 누적 조회수 3천400만 회를 넘어서며 인기를 끌고 있다. 방송에 소개된 보령의 명소들이 관심을 모으면서 겨울철 촬영지를 따라가는 여행 코스도 주목받고 있다.
+    https://www.news-home.co.kr/news/articleView.html?idxno=83171
 
 ### 풍성한 공연과 체험…전주시 노송광장서 31일 '2026 제야축제'
 - 매체 4곳 · 뉴시스 · 연합뉴스 · 전북제일신문 · 투데이안  ← 여러 곳이 썼다
@@ -235,6 +239,15 @@
   - 전북제일신문: 전주시가 오는 31일 시청 앞 노송광장에서 제야축제를 열고 미디어파사드와 불꽃놀이를 통해 시민들과 함께 2027년 새해를 맞는다. 전주시는 이날 오후 9시 노송광장
     https://www.jbjnews.com/news/articleView.html?idxno=335346
 
+### 국내여행안내사도 2028 G20 제주 유치 동참…관광업계 협력 강화
+- 매체 3곳 · 숙박매거진 · 일간제주 · 제주의소리  ← 여러 곳이 썼다
+  - 숙박매거진: 제주관광공사가 국내여행안내사들과 2028 G20(주요 20개국) 정상회의의 제주 유치에 뜻을 모았다. 공사는 지난 23일 제주웰컴센터에서 열린 ‘제주특별자치도 국내여행안내사협회 2026년 정기총회’에 참여해 유치 공감대를 넓히고 관광업계 간 협력을 다졌다고 24일 밝혔다.
+    http://www.sukbakmagazine.com/news/articleView.html?idxno=70429
+  - 제주의소리: 제주관광공사(사장 문성종)는 23일 제주웰컴센터에서 열린 ‘제주특별자치도 국내여행안내사협회 2026년 정기총회’에서 2028 G20 정상회의 제주 유치 기념행사를
+    https://www.jejusori.net/news/articleView.html?idxno=509656
+  - 일간제주: 2028 G20 정상회의 제주 유치를 위한 관광업계의 움직임이 확산되고 있다. 도내 마이스(MICE) 업계에 이어 관광 현장의 최일선에서 활약하는 국내여행안내사들도 2028 G20 정상회의 제주 유치에 힘을 보탰다.
+    https://www.ilganjeju.com/news/articleView.html?idxno=153349
+
 ### 포항 해병대문화 축제, 재방문 의향 94.9%…9만여 방문객 사로잡았다
 - 매체 2곳 · 스페셜타임스 · 이로운넷  ← 여러 곳이 썼다
   - 이로운넷: 이로운넷 = 강진구 기자 포항시는 23일 시청에서 ‘2026 포항 해병대문화 축제 평가보고회’를 개최하고 축제 운영 성과와 향후 발전 방향을 논의했다고 밝혔다. 이날 보고회에는 이상현 관광컨벤션도시추진본부장과 지역구 시의원, 해병대 제1사단, 해병대전우회 경북연합회, (사)포항시해병대전
@@ -243,13 +256,6 @@
     https://www.specialtimes.co.kr/news/articleView.html?idxno=502000
   - 스페셜타임스: 여수향일암일출제가 2026년 12월 31일 ~ 2027년 1월 1일 향일암 일출공원 및 대한불교조계종 향일암 일원에서 열린다. 행사장 주소는 전남광주통합특별시 여수시 돌산읍 향일암로 60 향일암 일출공원 및 대한불교조계종 향일암 일원이다.
     https://www.specialtimes.co.kr/news/articleView.html?idxno=501999
-
-### [포토] 담양산타축제 앞두고 관계기관 합동 안전점검 실시
-- 매체 2곳 · 여론조사에 강한 신문- 천지일보 · 파이낸스투데이  ← 여러 곳이 썼다
-  - 파이낸스투데이: 사진설명: 제8회 담양산타축제 개막을 하루 앞둔 지난 23일 전남 담양군 메타세쿼이아랜드 일원에서 담양소방서 관계자들이 축제장 안전관리 실태를 점검하고 있다. 이번 점검은 소방·경찰·행정·전기·전력 등 관계기관이 함께 참여한 가운데 진행됐으며, 소방시설의 관리 상태와 관람객 대피 동선,
-    https://www.fntoday.co.kr/news/articleView.html?idxno=411460
-  - 여론조사에 강한 신문- 천지일보: [천지일보 담양=이미애 기자] 24일 담양 메타세쿼이아랜드에서 열린 제8회 담양산타축제 개막식에 앞서 국립목포대학교 담양캠퍼스 공연음악과의 식전공연이 펼쳐지고 있다. 축제장 주무대 앞을 가득 채운 관광객들이 공연을 감상하며 성탄 전야를 즐기고 있다.
-    https://www.newscj.com/news/articleView.html?idxno=3460553
 
 ## 여행업계
 
@@ -334,12 +340,12 @@
   - 강원도민일보: -양양 등 지방공항+해외지사 연계 외래 관광객 적극 유치-새해 조직개편 지역관광콘텐츠본부 신설…홍보·유치 강화한국관광공사는 지역 중심의 방한 관광객을 집중 유치하
     https://www.kado.net/news/articleView.html?idxno=2093750
 
-### [포토]박성혁 한국관광공사 사장 기자간담회 개최
-- 매체 2곳 · 이투데이 · 투어코리아  ← 여러 곳이 썼다
-  - 투어코리아: [투어코리아=유경훈 기자 ] 박성혁 한국관광공사 사장이 오늘(24일) 오전 서울 중구 코리아나호텔에서 기자간담회를 갖고, 올해 주요 성과와 내년도 사업방향을 설명하고 있다.
-    https://www.tournews21.com/news/articleView.html?idxno=151123
-  - 이투데이: 2029년까지 수도권·지역 방문 비중 5대5 추진지방공항 연계 항공노선 발굴·관광콘텐츠 육성AI 여행비서 도입·통합 디지털마케팅 허브 구축▲박성혁 한
-    https://www.etoday.co.kr/news/view/2665120
+### 테닛, ‘2026 관광벤처의 날’ 한국관광공사 사장상 수상
+- 매체 2곳 · 뉴데일리 · 숙박매거진  ← 여러 곳이 썼다
+  - 숙박매거진: 주식회사 테닛이 12월 17일 한국관광공사가 개최한 ‘2026 관광벤처의 날’에서 한국관광공사 사장상을 받았다. 관광혁신바우처 지원사업에 참여하며 국내 관광기업의 인공지능 전환(AX), 디지털 전환(DX)을 도운 성과를 인정받았다.
+    http://www.sukbakmagazine.com/news/articleView.html?idxno=70421
+  - 뉴데일리: 반려동물 동반 숙박 플랫폼 페텔이 자체 호텔 브랜드와 숙박시설 운영 기술을 기반으로 사업 영역을 넓히고 있는 가운데 지역관광 활성화 성과를 인정받아 한국관광공사 사장상도 수상했다. 페텔은 문화체육관광부와 한국관광공사가 주관하는 '2026 관광벤처의 날'에서 지역센터 발굴기업 부문 우수 
+    https://pk.newdaily.co.kr/site/data/html/2026/12/24/2026122450157.html
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 31건)
 
@@ -498,6 +504,11 @@
 
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
+### [stage] 신한은행, 신진작가 4인 기획전 연다…작품 30여점 선봬
+- 매체 1곳 · 비즈월드
+  - 비즈월드: [비즈월드] 신한은행이 신진작가 육성 프로그램 출신 작가들의 성장 과정과 작품 세계를 살펴볼 수 있는 전시회를 마련했다. 신한은행은 내년 1월 27일까지 서울 강남구 역삼동 신한갤러리에서 올해 두 번째 기획전 ‘데드 레터 오피스(Dead Letter Office)’를 연다고 밝혔다.
+    http://www.bizwnews.com/news/articleView.html?idxno=156201
+
 ### [stage] 삼성 TV 플러스, ‘호두까기 인형’·‘난타’ 30개국 독점 공개
 - 매체 2곳 · 이데일리 · 퍼블릭타임스
   - 이데일리: 삼성전자가 광고 기반 무료 스트리밍 서비스 ‘삼성 TV 플러스’를 통해 서울발레시어터의 발레 공연 ‘호두까기 인형’과 한국의 넌버벌 공연 ‘난타’를 전 세계 30개국에 독점 공개한다. 드라마와 예능, K팝을 중심으로 해외 시청자를 모아 온 삼성 TV 플러스가 한국 공.
@@ -548,11 +559,6 @@
 - 매체 1곳 · 세계일보
   - 세계일보: 정현정 작가는 오는 12월 30일부터 내년 1월 3일까지 서울 북촌의 갤러리 마롱(GALLERY MARRON)에서 개인전 ‘관념의 형태: Mass of Abstract : Serene Striving’을 개최한다. 작가 측에 따르면 메르세데스 벤츠가 정현정 작가의 작품 2점을 소장하고 
     https://www.segye.com/newsView/20261223516302?OutUrl=google
-
-### [stage] 하남역사박물관, 조선시대 회화 병풍 특별전 개최
-- 매체 1곳 · 웹이코노미
-  - 웹이코노미: 하남역사박물관이 12월 23일부터 조선시대 회화 병풍을 주제로 한 특별전을 연다. 이번 전시에서는 진경산수와 동식물 등 다양한 주제의 그림 병풍이 선보인다.
-    https://www.webeconomy.co.kr/news/articleView.html?idxno=2429182
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 27개 확인, 사진 줄 1개)
@@ -643,64 +649,79 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## Stray Kids "Irreplaceable" M/V
-- 채널 JYP Entertainment · 조회수 31,584,633회 · 7일 전
+- 채널 JYP Entertainment · 조회수 31,688,212회 · 7일 전
 - `@youtube yiCVIT5q3Uw` · https://www.youtube.com/watch?v=yiCVIT5q3Uw
-
-## [기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0
-- 채널 tvN DRAMA · 조회수 768,843회 · 3일 전
-- `@youtube wsoCZC_kvz8` · https://www.youtube.com/watch?v=wsoCZC_kvz8
+  Stray Kids(스트레이 키즈) "Irreplaceable" M/V Listen to "SKZ-REPLAY 2026 Pt.2" NOW!💽 http://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 Stray Kids "SKZ-REPLAY 2026 Pt.2" iTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic Spotify: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/Spotify Stray Kids Official YouTube: https://www.youtube.com/c/StrayKids Stray Kids Official Twitter: https://twitter.com/Stray_Kids Stray Kids Official Instagram: https://www.instagram.com/realstraykids/ Stray Kids 
 
 ## Hearts2Hearts - 으르렁 (Growl) (원곡 : EXO)🎵
-- 채널 SBS Entertainment · 조회수 743,439회 · 0일 전
+- 채널 SBS Entertainment · 조회수 1,097,454회 · 1일 전
 - `@youtube 4zV5sVNJVfw` · https://www.youtube.com/watch?v=4zV5sVNJVfw
+  #가요대전 #Hearts2Hearts #하츠투하츠 Copyright ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지
 
-## [41화 선공개] 네가 왜 거기서 나와 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 615,041회 · 4일 전
-- `@youtube pdBLecBOyPE` · https://www.youtube.com/watch?v=pdBLecBOyPE
+## [기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0
+- 채널 tvN DRAMA · 조회수 774,296회 · 3일 전
+- `@youtube wsoCZC_kvz8` · https://www.youtube.com/watch?v=wsoCZC_kvz8
+  티빙에서 스트리밍 : https://tving.onelink.me/xHqC/30a78d6f 귀신이 되어 과거로 회귀한 ‘정치 만렙’ 국회의원 구영진과 하필 그 귀신과 엮인 ‘정치 알못’ 9급 공무원 차재림이 서로를 보우하며 운명을 개척하는 영혼 동맹 프로젝트 tvN 〈의원님이 보우하사〉 1/16 [토] 밤 9:10 첫 방송 #tvN #의원님이보우하사 #MyGhostlyRunningMate #김윤석 #김선호 #즐거움엔20tvN #스트리밍은TVING #티빙에서스트리밍
 
 ## tvN 2027 드라마 라인업｜새로운 선을 넘을 #즐거움엔tvN
-- 채널 tvN DRAMA · 조회수 481,625회 · 1일 전
+- 채널 tvN DRAMA · 조회수 620,187회 · 1일 전
 - `@youtube 7ALif5f6TD4` · https://www.youtube.com/watch?v=7ALif5f6TD4
+  티빙에서 스트리밍 : https://tving.onelink.me/xHqC/30a78d6f 20년의 시간을 출발선으로, 새로운 선을 넘을 tvN! 2027년에도 즐거움엔 tvN #tvN #즐거움엔20tvN #tvN드라마 #은퇴요원관리팀 #의원님이보우하사 #위대한방옥숙 #운명을보는회사원 #얼라이크 #해오름달열이레 #여고생왕후 #하트비트 #수성궁밀회록 #내가죽기로결심한것은 #주한이국대사관 #태연한거짓말 #이섭의연애 #언내추럴 #고래별 #티빙에서스트리밍
 
 ## Hearts2Hearts - INTRO + RUDE!🎵
-- 채널 SBS Entertainment · 조회수 403,229회 · 0일 전
+- 채널 SBS Entertainment · 조회수 566,403회 · 0일 전
 - `@youtube 7dLswLELF1Q` · https://www.youtube.com/watch?v=7dLswLELF1Q
-
-## [2차 티저] 세상이 나를 향해 손가락질하는 게 보여 | 〈골드디거〉 1/23(토) 밤 10시 40분 첫 방송
-- 채널 JTBC Drama · 조회수 245,663회 · 1일 전
-- `@youtube 4_tZFqXChYk` · https://www.youtube.com/watch?v=4_tZFqXChYk
-
-## ［42회 예고］너희들이 하면 로맨스고 내가 하면 불륜이냐 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 233,425회 · 4일 전
-- `@youtube psLn51cKvTI` · https://www.youtube.com/watch?v=psLn51cKvTI
+  #가요대전 #Hearts2Hearts #하츠투하츠 Copyright ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지
 
 ## IVE(아이브) - INTRO + Girls Girls Girls + BRIDGE +  Looks Can Kill🎵
-- 채널 SBS Entertainment · 조회수 228,862회 · 0일 전
+- 채널 SBS Entertainment · 조회수 390,376회 · 0일 전
 - `@youtube jdzkWrOFe-E` · https://www.youtube.com/watch?v=jdzkWrOFe-E
+  #가요대전 #IVE #아이브 Copyright ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지
+
+## [2차 티저] 세상이 나를 향해 손가락질하는 게 보여 | 〈골드디거〉 1/23(토) 밤 10시 40분 첫 방송
+- 채널 JTBC Drama · 조회수 300,770회 · 1일 전
+- `@youtube 4_tZFqXChYk` · https://www.youtube.com/watch?v=4_tZFqXChYk
+  [2차 티저] 세상이 나를 향해 손가락질하는 게 보여 JTBC 토일드라마 〈골드디거〉 1월 23일 토요일 밤 10시 40분 첫 방송 #골드디거 #JTBC토일드라마 #김희애 #노상현 #김지은 #차학연 #박수오
+
+## ［42회 예고］너희들이 하면 로맨스고 내가 하면 불륜이냐 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 237,373회 · 4일 전
+- `@youtube psLn51cKvTI` · https://www.youtube.com/watch?v=psLn51cKvTI
+  한결(윤하빈)은 누구와 함께 살고 싶은지 스스로 결정해 보겠다며 무진(하석진)을 찾아가고, 한결의 마음을 알 수 없는 무진은 애써 태연한 척하면서도 결이를 잃을지 모른다는 두려움을 감추지 못하는데... 한편, 옥선(진경)과의 관계를 정리하려는 석중(류승수)은 윤희(윤유선)에게 뜻밖의 부탁을 하고, 갑자기 사라진 석중 때문에 옥선의 마음은 점점 복잡해지는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://www.kbs.
+
+## Hearts2Hearts - 으르렁 (Growl) (원곡:EXO) (2013) #2026SBS가요대전
+- 채널 SBS Entertainment · 조회수 224,202회 · 0일 전
+- `@youtube 5yrpAZPdEZo` · https://www.youtube.com/watch?v=5yrpAZPdEZo
+  #2026SBS가요대전 #하츠투하츠 #hearts2hearts 예 능 | 2026 SBS 가요대전 30th 녹 화 | 12월 24일 [목] ~ 12월 25일 [금] 일산 킨텍스 본방송 | 12월 24일 [목] 오후 4시 30분, 12월 25일 [금] 오후 5시 30분 ━━━━━━━━━━━━━━━━━━━━━━━━━━ 📌 추천 콘텐츠 보러가기! 스브스엔터: / @sbsenter.official 스브스드라마: / @sbsdrama.official SBS Story: / @sbsstory.official 달리: / @sbs_dali 우와비: / sbswowvideo 애니멀봐: / @sbsanimal 빽드: / @bbackd 빽능: / @bbackent 📌 공식 홈페이지: https://www.sbs.co.kr/ ━━━━━━━━━━━━━━━━━━━━━━━━━━ Copyright Ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지
 
 ## ［41회 예고］나만 빠져주면 되는 건가 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 201,396회 · 5일 전
+- 채널 KBS Drama · 조회수 201,845회 · 5일 전
 - `@youtube z5Vzr6ECwsA` · https://www.youtube.com/watch?v=z5Vzr6ECwsA
+  한결(윤하빈)은 다시 규림(안희연)의 품으로 돌아오지만, 어느새 친아빠 현범(양대혁)을 자연스럽게 ‘아빠’라 부른다. 그런 한결을 지켜보는 규림과 무진(하석진)은 각자 복잡한 마음을 감추려 애쓰는데... 한편, 옥선(진경)과의 만남을 앞둔 석중(류승수)은 뜻밖의 사실을 알게 되면서 예상치 못한 행동에 나서는데... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [사랑이 온다] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/loveonthemenu/pc/index.html ＃하석진 ＃안희연 ＃사랑이온다 깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마 사랑이 온다, Love on the Menu 하석진, 안희연, 박유나, 배정남 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://w
 
 ## [85화 예고] 고은설이, 진짜 내 딸... [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 176,698회 · 1일 전
+- 채널 KBS Drama · 조회수 182,710회 · 1일 전
 - `@youtube BBReVodLdyc` · https://www.youtube.com/watch?v=BBReVodLdyc
+  [85화 예고] 고은설이, 진짜 내 딸... Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [욕망의 덫] 공식 홈페이지 : https://program.kbs.co.kr/2tv/drama/yokmang/pc/index.html ＃장서희 ＃전혜원 ＃욕망의덫 살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극 욕망의 덫, A Trap Called Desire 장서희, 전혜원, 설정환, 주새벽, 윤해영, 유태웅 ▶ Homepage : https://www.kbs.co.kr/ ▶ Wavve : https://www.wavve.com/ ▶ Youtube : https://www.youtube.com/KBSdrama ▶ Facebook : https://www.facebook.com/KBSdrama/
 
-## 신의 구슬 7회 예고편 - 지금부터 포로가 된 전우를 구하러 명주로 간다
-- 채널 JTBC Drama · 조회수 142,305회 · 4일 전
-- `@youtube GPTxzY3Ytv0` · https://www.youtube.com/watch?v=GPTxzY3Ytv0
+## [4K] '대상 수상' 윤경호, 시청자들에 감사의 큰절까지…!🙇🏻 끝나지 않는 수상소감ㅋㅋㅋ♥️ | Yoon Kyung-ho '크로스 2' 제작발표회
+- 채널 iMBC연예 · 조회수 167,303회 · 2일 전
+- `@youtube a1vf357DTs8` · https://www.youtube.com/watch?v=a1vf357DTs8
+  ---------------------------------------------------------------------------- #윤경호 #YoonKyungho #크로스2 #iMBC연예뉴스 비즈니스 광고 문의 : imbcenews@imbc.co.kr ★iMBC 연예뉴스 공식 홈페이지 ☞ iMBC연예 : http://enews.imbc.com ★구독! 좋아요! iMBC연예뉴스 영상 취재 ☞ https://www.youtube.com/@imbc_news ★ 연예가 핫소식 iMBC 연예 트위터 ☞ https://x.com/imbcenews
 
-## [가족관계증명서 105회 예고] ＂엄청난 선물을 들고 올 거니까＂, MBC 261221 방송
-- 채널 MBCdrama · 조회수 140,422회 · 6일 전
-- `@youtube 4bBAVr7zIXc` · https://www.youtube.com/watch?v=4bBAVr7zIXc
+## [운명적 동행 티저] 정치 9단 10년차 귀신의 구애👻 김윤석x김선호 환장의 티키타카 커밍쑨! #의원님이보우하사 EP.0
+- 채널 tvN DRAMA · 조회수 165,747회 · 1일 전
+- `@youtube esaf-s-DLOk` · https://www.youtube.com/watch?v=esaf-s-DLOk
+  티빙에서 스트리밍 : https://tving.onelink.me/xHqC/30a78d6f 귀신이 되어 과거로 회귀한 ‘정치 만렙’ 국회의원 구영진과 하필 그 귀신과 엮인 ‘정치 알못’ 9급 공무원 차재림이 서로를 보우하며 운명을 개척하는 영혼 동맹 프로젝트 tvN 〈의원님이 보우하사〉 1/16 [토] 밤 9:10 첫 방송 #tvN #의원님이보우하사 #MyGhostlyRunningMate #김윤석 #김선호 #즐거움엔20tvN #스트리밍은TVING #티빙에서스트리밍
 
-## [MV] Gwyn Dorado _ Goose's Dream (Kor ver.)(거위의 꿈)
-- 채널 1theK (원더케이) · 조회수 127,602회 · 2일 전
-- `@youtube t3ob_lqe0-c` · https://www.youtube.com/watch?v=t3ob_lqe0-c
+## RESCENE(리센느) - LOVE ATTACK + With (Holiday Ver.)🎵
+- 채널 SBS Entertainment · 조회수 160,964회 · 1일 전
+- `@youtube Y_QL6dGJqK8` · https://www.youtube.com/watch?v=Y_QL6dGJqK8
+  #가요대전 #RESCENE #리센느 Copyright ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지
 
-## [83화 예고] 알아서 꺼질래, 아니면... [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 111,530회 · 3일 전
-- `@youtube gyO4dFvh8UI` · https://www.youtube.com/watch?v=gyO4dFvh8UI
+## 유노윤호(U-KNOW)×지훈&경민(TWS) - Rising Sun (순수)🎵
+- 채널 SBS Entertainment · 조회수 147,764회 · 0일 전
+- `@youtube J-lsVW_5CS4` · https://www.youtube.com/watch?v=J-lsVW_5CS4
+  #가요대전 #유노윤호 #지훈 Copyright ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지
 
 
 
@@ -741,7 +762,9 @@
 ## SBS 비서진 — 12/25 23:10 방송
 - 출처: SBS 보도자료(예능) · https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9558
 - 보도자료 제목: [SBS 비서진] ‘my 스타’ 리사 편 티저 공개…이서진X김광규, 라스베이거스서 월드스타 밀착 수발
+- 유튜브 예고(공식 SBS Entertainment): `@youtube 9ABXdPubKXs` — [12월 25일 예고] ‘글로벌 팝아이콘’ 리사, 역대급 콘서트 수발에 긴장감 폭발🔥
 - 사진(자유 이용, 출연자 리사): `![리사 · 사진 LiSA_at_Anime_Expo_2012_(1).jpg: Michael Ocampo from United  · CC BY 2.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/d/dc/LiSA_at_Anime_Expo_2012_%281%29%28cropped%29.jpg)`
+- 사진(자유 이용, 출연자 이서진): `![이서진 · 사진 dispatchsns · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/7/7f/20180711_%EC%9D%B4%EC%84%9C%EC%A7%84.jpg)`
 - 사진(자유 이용, 출연자 김광규): `![김광규 · 사진 NewsInStar · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/a/a2/191216_%EA%B9%80%EA%B4%91%EA%B7%9C_%282%29.jpg)`
 
 ‘my 스타’ 리사 편 티저 공개…이서진X김광규, 라스베이거스서 월드스타 밀착 수발
@@ -844,67 +867,6 @@ EBS는 대한민국 대표 의학 다큐멘터리 <명의> 1000회를 맞아 ‘
 [왔다! 내 손주] 흥부자 전성시대! 한,미 두 가문의 위대한 만남 (12월 24일 밤 9시 55분 EBS1)다음글
 [서장훈의 이웃집 백만장자] '누적 판매 1억 병
 
-## MBC ? — 12/25 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37070
-- 보도자료 제목: K-드라마 70주년 MBC 특집 다큐멘터리 <드라마에 진심입니다> 내일(25일) 저녁 8시 40분 방송
-
-K-드라마 70주년 MBC 특집 다큐멘터리 <드라마에 진심입니다> 내일(25일) 저녁 8시 40분 방송
-- 방송 : 내일(25일) 금요일 저녁 8시 40분
-- 배우 김용림부터 유동근, 장혁, 유연석까지, 한국 드라마 주역들이 한자리에!
-- <여명의 눈동자> 최재성·채시라부터 노희경 작가, OST의 여왕 백지영까지
--‘믿고 보는 배우’ 손현주 내레이션, 목소리로 K-드라마 70년을 잇는다!
-- 생방송 드라마 등 희귀 영상부터 세계를 사로잡은 K-드라마까지...70년의 아카이브
-MBC 특집 다큐멘터리 <드라마에 진심입니다>가 내일(25일) 성탄절 오후 8시40분 방송된다.
-특집 다큐<드라마에 진심입니다>는 한국 드라마 탄생 70주년을 맞아 드라마를 만들고 사랑해 온 사람들의 이야기로, 배우 손현주가 내레이션을 맡는다. 방대한 아카이브를 통해 우리가 함께 써 내려온 70년의 역사를 돌아본다.
-▶ ‘생방송 드라마’...전화 거꾸로 받고, 문 대신 벽을 뚫고 나가도 ‘NG’는 없었다
-드라마가 시작되면 거리가 한산해지고, 주인공의 죽음에 온 국민이 눈물을 흘리던 시절이 있었다. 그리고 이제는 지구 반대편의 누군가가 우리와 함께 웃고 운다.
-올해로 70돌을 맞이한 한국 드라마, 그 시작은 미약했다. 1956년, 대한방송(HLKZ-TV)에서 단 두 대의 카메라를 이용해 생방송으로 송출된 우리나라 최초의 드라마 <용사(사형수)>.. 녹화도, 편집도, 다시 찍는 일도 허락되지 않던 시절이었다.
-“생방송 드라마라 배우들이 전화를 거꾸로 받질 않나, 문 대신 벽을 뚫고 나가질 않나… 그래도 NG란 있을 수 없었어요.” -배우 김용림 (최초의 일일연속극 <눈이 나리는데(1964)> 출연)
-드라마 ‘아씨’와 ‘여로’에 온 동네가 모여 웃고 울던 흑백 TV 연속극 시대부터, 혁명적이었던 컬러TV로의 전환을 거치며, 드라마는 시청률 60%를 넘나드는 전성기를 맞았다, 이후 전 세계가 동시에 한국 드라마를 즐기는 오늘에 이르기까지. 좀처럼 만나기 어려웠던 희귀 영상과 시대를 풍미한 명작들을 통해 한국 드라마의 가장 극적인 순간들을 만나본다.
-▶ “드라마 한 편이 제 인생을 바꿨죠” 한국 드라마의 주역들이 털어놓는 이야기
-“드라마는 꿈의 공장이며 세계 공통의 언어예요.” - 배우 최재성
-“<용의 눈물>로 제 인생이 바뀌었죠.” - 배우 유동근
-“진심이 없었다면, 그 숱한 밤을 어찌 샐 수 있었을까요.” - 배우 유연석
-한국 드라마의 역사를 직접 써 내려온 이들이 카메라 앞에 섰다. 연기 경력 65년의 배우 김용림은 한국 드라마 태동기에 대해 생생히 증언하고, 압도적인 카리스마로 ‘용의 눈물’ 등 정통 사극에서 열연한 배우 유동근은 대하드라마의 가치와 존재 이유를 전한다. 한국 드라마의 새 지평을 연 ‘여명의 눈동자’의 두 주인공 최재성, 채시라 배우와의 반가운 만남과 드라마 덕에 하루아침에 인생이 바뀌었다는 배우 차인표의 고백도 이어진다.
-청춘 스타에서 믿고 보는 배우로 거듭난 장혁, 유연석, 문정희 배우도 만나본다. 리얼리즘 드라마를 선도한 작가 노희경과 드라마 OST계의 보석 같은 존재, 가수 백지영은 드라마에 대한 아낌없는 진심을 털어놓는 등 화면 밖에서 비로소 들을 수 있는 명작의 탄생 비화와 드라마를 향한 이들의 진심이 공개돼 주목된다.
-▶ 우리의 인생, 드라마! 이제 세계의 안방을 찾다
-“저는 어릴 적부터 히어로물을 좋아했어요. 그래서 꿈에서나 벌어질 법한 기적 같은 일을 실감나게 보여주고 싶었어요.” - 장태유 PD / <뿌리 깊은 나무> <별에서 온 그대> 등 연출
-“저한테 드라마는 사람들과 얘기하는 창구예요.
-너도 아프냐, 나도 아프다. 그게 어떻게 보면 저한테는 희망이에요.”
-- 노희경 작가 / <괜찮아 사랑이야> <천천히 강렬하게> 등
-누군가는 ‘모래시계’ 를 통해 우리가 지나온 격동의 현대사를 마주했고, 누군가는 ‘질투’와 ‘느낌’에서 자신의 청춘을 발견했다. 외환위기로 고단했던 저녁에는 ‘그대 그리고 나’ 속 가족들의 이야기가 위로가 됐다.
-그리고 이제 한국 드라마는 국경 너머 누군가의 인생까지 바꾸고 있다. ‘불멸의 이순신’에 매료돼 17년 넘게 이순신 만화를 그리고 있는 미국인 만화가 온리 콤판도 그중 한 사람이다. ‘겨울연가’와 ‘대장금’을 거쳐 세계인의 일상이 된 K-드라마, 세계적 성공을 거둔 지금 과연 한국 드라마에 찾아온 변화는 무엇일까? 특집 다큐 <드라마에 진심입니다>는 MBC ‘라인의 법칙’과 KBS ‘문무’ 제작 현장을 찾아 급변하는 제작 환경 속에서 한국 드라마의 다음 70년을 묻는다.
-드라마가 우리의 인생을 담아온 70년. 그리고 드라마가 인생의 일부가 된 70년. 우리가 드라마를 즐겨왔던 시간 동안 드라마가 기록한 우리는 어떤 모습이었을까?
-K-드라마 70주년 MBC 특집 다큐멘터리 <드라마에 진심입니다>는 내일(25일) 성탄절 저녁 8시 40분에 방송된다.//
-
-## MBC 인생도 각본이 필요해 — 12/26 08:10 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37065
-- 보도자료 제목: [인생도 각본이 필요해] <여왕의 꽃> 선우용여도 놓지 못한 피부 탄력 고민은?
-
-* 방송 : 12월 26일(토) 오전 8시 10분
-MBC <인생도 각본이 필요해>(진행: 송일국, 박지민)가 일곱 번째 이야기로 2015년 화제작 <여왕의 꽃>을 만나 중년의 피부 노화와 탄력 관리법을 알아본다. 배동성의 아내인 요리연구가 전진주가 특별 게스트로 함께한다.
-<여왕의 꽃>은 가난에서 벗어나 성공을 거머쥐려는 레나 정(김성령)과, 아들을 그룹 후계자로 만들려는 마희라(김미숙)의 대립을 그린 작품이다. 출생의 비밀이 얽힌 파격적인 전개로 최고 시청률 22.4%를 기록했다.
-<여왕의 꽃> 배우들의 실제 탄력 관리법은 저마다 다르다. 내년 60세를 앞둔 김성령은 18년간 하루도 빼놓지 않은 운동으로 탄력을 지켜 왔다. 올해 81세인 선우용여는 평생 피부과 시술을 한 번도 받지 않았다고 밝혀 출연진을 놀라게 한다.
-흥미로운 점은 실제 선우용여와 그가 연기한 방은아가 정반대라는 것이다. 시술 없이 고운 피부를 지켜 온 선우용여와 달리, 극 중 방은아는 칠순에도 보톡스를 맞는다. 집에서는 얼굴이 빨개지도록 두드리며 탄력 관리에 매달린다. 젊음을 놓지 못하는 방은아의 모습은 웃음을 주면서도 현실 중년들의 공감을 자아낸다.
-하지만 전문가들은 두드리기만 해서는 잠깐 혈색이 돌 뿐, 처진 피부 속 구조까지 되돌리기는 어렵다고 말한다. 피부과 손지희 전문의는 탄력의 열쇠로 '콜라겐'을 꼽는다. 콜라겐은 피부 진피층의 약 90%를 차지하며 몸 곳곳을 받치는 '탄력 그물망' 역할을 한다. 20대 이후 해마다 약 1%씩 줄고, 여성은 완경 후 5년 안에 약 30% 급감하는 것으로 알려져 있다. 차고 건조한 바람에 수분을 잃기 쉬운 겨울에는 콜라겐 관리가 더욱 중요하다.
-올해 58세인 전진주는 시술 없이 집에서 실천하는 '동안 루틴'을 소개한다. 꼼꼼한 클렌징부터 세안 후 챙기는 ‘동결건조 콜라겐'까지, 그의 관리 비법은 방송에서 공개된다.
-MBC <인생도 각본이 필요해> 시즌2 7회는 12월 26일 토요일 오전 8시 10분에 방송된다.
-
-## MBC 놀면 뭐하니? — 12/26 18:30 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37060
-- 보도자료 제목: [놀면 뭐하니?] 2054 시청률 3주 연속 예능 1위! ’95 MBC 서울가요제 마무리
-
-MBC [놀면 뭐하니?] 2054 시청률 3주 연속 예능 1위! ’95 MBC 서울가요제 마무리
-MBC [놀면 뭐하니?] 도훈x유노윤호 ‘듀스’ 무대 ‘최고의 1분’! 분당 최고 시청률 7.8%
-MBC [놀면 뭐하니?] 이번 주(26일) ’95 MBC 서울가요제 비하인드 방송
-방송 : 매주 토요일 오후 6시 30분
-MBC ‘놀면 뭐하니?’가 2026년 12월 3주 주간 2054 시청률 예능 프로그램 1위를 차지했다.
-시청률 조사 회사 닐슨코리아에 따르면, 지난 19일(토) 방송된 MBC ‘놀면 뭐하니?’(연출 김진용 김기호 안지선 박은진 김연홍/작가 노민선)의 가구 시청률은 수도권 6.5%, 전국 6.0%를 기록했다. 미디어 소비 환경 변화를 반영한 채널 경쟁력 핵심지표 2054 시청률은 4.1%를 기록, 세 부문 모두 토요일 예능 1위에 오르며 지난주에 이어 연속 시청률 3관왕을 달성했다. 특히 12월 3주 주간 2054 시청률에서는 모든 예능 프로그램 중 1위를 기록하며 3주 연속 정상을 지켰다.
-‘최고의 1분’은 전설의 힙합 듀오 듀스를 소환한 도훈과 유노윤호의 ‘나를 돌아봐’ 무대로, 분당 최고 시청률이 7.8%까지 치솟았다. (닐슨코리아 수도권 기준)
-지난 방송에서는 ’95 MBC 서울가요제 2부 무대와 시상식이 공개됐다. 가요계 르네상스 시대라 불리는 90년대 명곡들의 대향연, 참가자들의 도전과 변신이 이어진 무대, 90년대 감성을 살린 MC 유재석과 김희선의 진행까지, ’95 서울가요제는 특별한 음악 축제를 완성하며 감동과 여운을 남겼다.
-영예의 대상은 강산에의 ‘넌 할 수 있어’로 위로를 전한 로이킴에게 돌아갔다. 로이킴은 ‘장발 록커’로 변신해 그 시절 강산에에 빙의한 무대를 펼치며, 경연 강자의 면모를 보여줬다. 금상은 김민석, 은상은 도훈&유노윤호와 정은지, 동상은 이소라와 거미, 최고인기스타상은 미나미, 미소상은 정일영이 수상했다.
-한편, 이번 주 26일(토) 방송에서는 ’95 서울가요제 참가자들과 함께하는 뒤풀이가 그려지며, 어떤 비하인드를 들려줄지 관심을 집중시키고 있다. MBC ‘놀면 뭐하니?’는 매주 토요일 오후 6시 30분 방송된다.
-
 ## EBS 세상에 나쁜 개는 없다 — 12/26 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005751103
 - 보도자료 제목: [세상에 나쁜 개는 없다] 산골마을 여왕들의 왕좌 쟁탈전 (12월 26일 밤 10시, EBS1)
@@ -932,3 +894,5 @@ MBC ‘놀면 뭐하니?’가 2026년 12월 3주 주간 2054 시청률 예능 �
 [취미는 과학] 마술, 믿음은 어떻게 만들어지나 (12월 25일 밤 10시 50분, EBS1)
 목록
 
+---
+수집 실패: MBC 목록: timed out
