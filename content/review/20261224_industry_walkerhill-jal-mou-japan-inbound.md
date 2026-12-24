@@ -7,16 +7,19 @@ kind: 해설
 title: 워커힐, 일본항공과 관광 협약…일본서 워커힐 묶은 한국 여행상품 판매 확대
 source_name: ''
 source_url: ''
-summary: "워커힐 호텔이 23일 일본항공(JAL)과 한·일 관광·비즈니스 교류 협약을 맺었다. JAL은 워커힐을 넣은 한국 여행상품을 일본에서 더 판다. 두 회사는 현지 홍보와 멤버십 공동 프로모션도 함께한다."
+summary: 워커힐 호텔이 23일 일본항공(JAL)과 한·일 관광·비즈니스 교류 협약을 맺었다. JAL은 워커힐을 넣은 한국 여행상품을 일본에서
+  더 판다. 두 회사는 현지 홍보와 멤버십 공동 프로모션도 함께한다.
 sources:
-  - http://www.ksdaily.co.kr/news/articleView.html?idxno=111941
-  - https://www.beyondpost.co.kr/view.php?ud=20261223162032554146a9e4dd7f_30
-  - https://www.ilyoweekly.co.kr/news/newsview.php?ncode=1065592334233847
-  - https://digitalchosun.dizzo.com/site/data/html_dir/2026/12/23/2026122380129.html
-  - https://www.newsis.com/view/NISX20261224_0003922112
-  - http://www.sukbakmagazine.com/news/articleView.html?idxno=70424
-status: approved
+- http://www.ksdaily.co.kr/news/articleView.html?idxno=111941
+- https://www.beyondpost.co.kr/view.php?ud=20261223162032554146a9e4dd7f_30
+- https://www.ilyoweekly.co.kr/news/newsview.php?ncode=1065592334233847
+- https://digitalchosun.dizzo.com/site/data/html_dir/2026/12/23/2026122380129.html
+- https://www.newsis.com/view/NISX20261224_0003922112
+- http://www.sukbakmagazine.com/news/articleView.html?idxno=70424
+status: published
 photo: /img/ai/20261224_industry_walkerhill-jal-mou-japan-inbound.webp
+published_id: c-5d4b67597430c0a9b25e8307facaa722563cf50e
+published_on: '2026-12-24'
 ---
 워커힐 호텔앤리조트가 일본항공(JAL)과 손잡고 일본인 관광객 유치에 나선다.
 호텔 콘텐츠와 항공사의 상품 기획·판매망을 묶어 방한 여행상품을 늘리는 것이 핵심이다.

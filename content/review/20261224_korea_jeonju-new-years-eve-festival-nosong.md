@@ -4,18 +4,21 @@ channel: travel
 region: korea
 section: news
 kind: 보도자료
-title: "전주시, 31일 노송광장서 '2026 전주제야축제'…불꽃놀이로 새해 맞이"
+title: 전주시, 31일 노송광장서 '2026 전주제야축제'…불꽃놀이로 새해 맞이
 source_name: ''
 source_url: ''
-summary: "전주시가 31일 오후 9시부터 시청 앞 노송광장에서 '2026 전주제야축제'를 연다. 공연과 미디어파사드, 푸드트럭이 이어지고 자정엔 불꽃놀이가 오른다. 행사는 1월 1일 0시 10분에 끝난다."
+summary: 전주시가 31일 오후 9시부터 시청 앞 노송광장에서 '2026 전주제야축제'를 연다. 공연과 미디어파사드, 푸드트럭이 이어지고 자정엔
+  불꽃놀이가 오른다. 행사는 1월 1일 0시 10분에 끝난다.
 sources:
-  - https://www.yna.co.kr/view/AKR20261224058000055
-  - https://www.newsis.com/view/NISX20261224_0003922623
-  - https://www.thefairnews.co.kr/news/articleView.html?idxno=98787
-  - http://www.todayan.com/news/articleView.html?idxno=641324
-  - https://www.specialtimes.co.kr/news/articleView.html?idxno=502000
-status: approved
+- https://www.yna.co.kr/view/AKR20261224058000055
+- https://www.newsis.com/view/NISX20261224_0003922623
+- https://www.thefairnews.co.kr/news/articleView.html?idxno=98787
+- http://www.todayan.com/news/articleView.html?idxno=641324
+- https://www.specialtimes.co.kr/news/articleView.html?idxno=502000
+status: published
 photo: /img/ai/20261224_korea_jeonju-new-years-eve-festival-nosong.webp
+published_id: c-247592ea8fc394321f1e0df18bb4553e2ceee40c
+published_on: '2026-12-24'
 ---
 전주시가 시청 앞 노송광장에서 한 해를 보내고 2027년을 맞는 제야축제를 연다.
 공연과 미디어파사드로 밤을 채우고, 새해 첫 순간은 불꽃놀이로 연다.
