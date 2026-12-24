@@ -7,14 +7,16 @@ kind: 해설
 title: 제주 '해녀마을 스테이' 올해 2700여 명 참여…매출 약 1억3000만 원
 source_name: ''
 source_url: ''
-summary: 제주 '해녀마을 스테이'에 올해 관광객 2700여 명이 참여했다. 11월 말까지 매출은 약 1억3000만 원이다. 세화·김녕·금능 3개 마을에서 운영한다.
+summary: 제주 '해녀마을 스테이'에 올해 관광객 2700여 명이 참여했다. 11월 말까지 매출은 약 1억3000만 원이다. 세화·김녕·금능
+  3개 마을에서 운영한다.
 sources:
 - https://www.newsis.com/view/NISX20261223_0003920664
 - https://www.jejusori.net/news/articleView.html?idxno=509597
-status: approved
+status: published
 photo: /img/ai/20261224_jeju_haenyeo-village-stay-2700-visitors.webp
+published_id: c-8aea9677252ecc7b42242ac0133a1df96aca9818
+published_on: '2026-12-24'
 ---
-
 제주도는 23일 '해녀마을 스테이' 운영 결과를 밝혔다. 해녀가 사는 마을에서 그 일상을 겪어 보는 관광 상품이다.
 
 제주관광공사와 함께 운영한다. 올해 11월 말까지 관광객 2700여 명이 참여했다.

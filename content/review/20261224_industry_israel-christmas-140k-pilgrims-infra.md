@@ -7,17 +7,19 @@ kind: 해설
 title: 이스라엘관광부, 성탄 순례객 14만 명 예상…15개 지역 관광 인프라에 6856만 셰켈
 source_name: ''
 source_url: ''
-summary: 이스라엘관광부는 성탄 기간 순례객 약 14만 명이 찾을 것으로 내다봤다. 예루살렘·나사렛 등지에서 성탄 축제가 열린다. 북부·중부 15개 지역 관광시설엔 6856만 셰켈(약 274억 원)을 들인다.
+summary: 이스라엘관광부는 성탄 기간 순례객 약 14만 명이 찾을 것으로 내다봤다. 예루살렘·나사렛 등지에서 성탄 축제가 열린다. 북부·중부
+  15개 지역 관광시설엔 6856만 셰켈(약 274억 원)을 들인다.
 sources:
 - http://www.ttlnews.com/news/articleView.html?idxno=3175362
 - https://biz.heraldcorp.com/article/10978863
 - http://www.ttlnews.com/news/articleView.html?idxno=3174155
 - https://www.news1.kr/industry/hotel-tourism/6393132
 - https://www.tournews21.com/news/articleView.html?idxno=150996
-status: approved
+status: published
 photo: /img/ai/20261224_industry_israel-christmas-140k-pilgrims-infra.webp
+published_id: c-81bdf773d8ea2e384d91c5d913d7f0406303e2a7
+published_on: '2026-12-24'
 ---
-
 이스라엘이 성탄절을 맞아 순례객 맞이에 나섰다.
 성탄 축제를 열고, 성지로 가는 길과 편의시설도 손본다.
 

@@ -8,13 +8,15 @@ kind: 보도자료
 title: MBC '실화탐사대' 성탄 전야, 멈춰 선 산타 버스와 1.5평 구둣방 산타
 source_name: ''
 source_url: ''
-summary: MBC '실화탐사대'가 24일 밤 9시 크리스마스이브 방송을 한다. 10년 달려 온 '산타 버스'를 둘러싼 민원을 따라간다. 30년 나눔을 이어 온 '구둣방 산타'도 만난다.
+summary: MBC '실화탐사대'가 24일 밤 9시 크리스마스이브 방송을 한다. 10년 달려 온 '산타 버스'를 둘러싼 민원을 따라간다. 30년
+  나눔을 이어 온 '구둣방 산타'도 만난다.
 sources:
 - https://with.mbc.co.kr/pr/press/view.html?idx=37072
-status: approved
+status: published
 photo: /img/ai/20261224_tv_mbc-silhwa-santa-bus-shoe-repair-santa.webp
+published_id: c-e0bc75808e42b005d75c515a55381c85e14bc591
+published_on: '2026-12-24'
 ---
-
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 실화탐사대 | 회차 · '달리는 산타 버스와 끝나지 않는 민원' 편
 > 방송 · 2026년 12월 24일(목) 밤 9시

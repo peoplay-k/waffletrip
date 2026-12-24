@@ -7,15 +7,17 @@ kind: 해설
 title: 제주 '전기차로 그린 드라이브' 1700명 참여…만족 98.8%, 대여료는 과제
 source_name: ''
 source_url: ''
-summary: 제주 '전기차로 Green Drive' 캠페인에 관광객 1700명이 참여했다. 만족도 조사에서 98.8%가 만족한다고 답했다. 93.2%는 다음에도 전기차 렌터카를 타겠다고 했다.
+summary: 제주 '전기차로 Green Drive' 캠페인에 관광객 1700명이 참여했다. 만족도 조사에서 98.8%가 만족한다고 답했다. 93.2%는
+  다음에도 전기차 렌터카를 타겠다고 했다.
 sources:
 - https://www.seoul.co.kr/news/society/enviroment/2026/12/22/20261222500014
 - https://www.news1.kr/local/jeju/6393972
 - https://www.jejusori.net/news/articleView.html?idxno=509512
-status: approved
+status: published
 photo: /img/ai/20261224_jeju_ev-rentcar-green-drive-survey.webp
+published_id: c-c0fc644f0253fc6de1cf6afba8b11fecfa8d0dc5
+published_on: '2026-12-24'
 ---
-
 제주도와 제주관광공사가 올해 '전기차로 Green Drive' 캠페인을 벌였다. 제주에서 전기차 렌터카를 타 보자는 캠페인이다.
 
 관광객 1700명이 참여했다. 관광공사는 21일 참여자 만족도 조사 결과를 내놨다.

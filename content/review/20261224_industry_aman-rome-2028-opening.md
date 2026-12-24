@@ -7,14 +7,16 @@ kind: 해설
 title: 아만, 2028년 로마 첫 호텔 '아만 로마' 개관 목표…이탈리아 세 번째
 source_name: ''
 source_url: ''
-summary: 럭셔리 호텔 브랜드 아만이 로마에 첫 호텔 '아만 로마'를 연다. 개관 목표는 2028년이다. 아만 베니스·아만 로사 알피나에 이은 이탈리아 세 번째 목적지다.
+summary: 럭셔리 호텔 브랜드 아만이 로마에 첫 호텔 '아만 로마'를 연다. 개관 목표는 2028년이다. 아만 베니스·아만 로사 알피나에 이은
+  이탈리아 세 번째 목적지다.
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73134
 - http://www.ttlnews.com/news/articleView.html?idxno=3175076
-status: approved
+status: published
 photo: /img/ai/20261224_industry_aman-rome-2028-opening.webp
+published_id: c-0ccea191c0e71fdcb87d83761c2fb22633598240
+published_on: '2026-12-24'
 ---
-
 럭셔리 호텔 브랜드 아만이 이탈리아 로마에 처음 진출한다.
 19세기 역사적 건축물을 복원해 도심형 호텔로 꾸민다.
 

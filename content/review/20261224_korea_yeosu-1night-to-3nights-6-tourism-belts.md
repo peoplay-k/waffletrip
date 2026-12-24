@@ -7,16 +7,18 @@ kind: 해설
 title: 여수시 "스치는 1박에서 머무는 3박으로"…6대 관광벨트로 체류형 전환
 source_name: ''
 source_url: ''
-summary: 여수시가 2027년 관광정책 목표를 '머무는 3박'으로 정했다. 박람회장·이순신광장 등 6개 권역을 특화 관광벨트로 묶는다. 내년 문화·관광 예산 158억8000만 원을 반영했다.
+summary: 여수시가 2027년 관광정책 목표를 '머무는 3박'으로 정했다. 박람회장·이순신광장 등 6개 권역을 특화 관광벨트로 묶는다. 내년
+  문화·관광 예산 158억8000만 원을 반영했다.
 sources:
 - https://www.newsis.com/view/NISX20261223_0003920954
 - http://www.newsggam.com/news/articleView.html?idxno=157033
 - https://www.thefairnews.co.kr/news/articleView.html?idxno=98643
 - https://www.viva100.com/article/20261223500935
-status: approved
+status: published
 photo: /img/ai/20261224_korea_yeosu-1night-to-3nights-6-tourism-belts.webp
+published_id: c-d8da78c25b7f87ee88023084be7f3cc723ceaed4
+published_on: '2026-12-24'
 ---
-
 전남 여수시가 관광정책의 방향을 바꾼다. 23일 2027년 관광정책을 발표했다.
 
 목표는 '스치는 1박에서 머무는 3박'이다. 서영학 여수시장이 직접 내건 구호다.

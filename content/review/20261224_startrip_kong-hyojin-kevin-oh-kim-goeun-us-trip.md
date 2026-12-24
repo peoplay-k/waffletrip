@@ -8,14 +8,16 @@ kind: 해설
 title: 공효진·케빈오, 김고은과 미국 여행…뉴욕·스키장·산장 근황 공개
 source_name: ''
 source_url: ''
-summary: 배우 공효진이 남편 케빈오, 배우 김고은과 함께한 미국 여행 근황을 공개했다. 세 사람은 뉴욕을 함께 여행했다. 스키장과 통째로 빌린 산장에서 보낸 연말도 개인 SNS에 올렸다.
+summary: 배우 공효진이 남편 케빈오, 배우 김고은과 함께한 미국 여행 근황을 공개했다. 세 사람은 뉴욕을 함께 여행했다. 스키장과 통째로 빌린
+  산장에서 보낸 연말도 개인 SNS에 올렸다.
 sources:
 - https://www.chosun.com/entertainments/broadcast/2026/12/23/GVSDEZTEMQ2TEYJVMMYGGOJVHA/
 - https://www.news1.kr/entertain/celebrity-topic/6394014
-status: approved
+status: published
 photo: /img/ai/20261224_startrip_kong-hyojin-kevin-oh-kim-goeun-us-trip.webp
+published_id: c-56da5eb5d5f293cc732d4060f7723593889ae3a4
+published_on: '2026-12-24'
 ---
-
 배우 공효진이 남편 케빈오, 동료 배우 김고은과 함께한 미국 여행 근황을 전했다.
 세 사람은 뉴욕을 함께 여행했고, 스키장에서 연말을 보냈다.
 
