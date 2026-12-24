@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-48638e3942258abfff547f5830715ef913701383
 published_on: '2026-12-24'
+photo: /img/ai/20261224_industry_airbusan-final-call-intl-promo.webp
 ---
 에어부산이 23일부터 29일까지 7일간 국제선 전 노선을 대상으로 연말 프로모션 '2026 FINAL CALL'을 연다. 한 해를 마무리하는 시기에 겨울철 해외여행 수요를 잡겠다는 취지다.
 

@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-8ce82aba2d4d15af9977d9725c468561e884ba01
 published_on: '2026-12-25'
+photo: /img/ai/20261222_tv_kbs1-human-theater-gyeongseong-garden.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 회차 · '경성 씨네 꿈꾸는 정원' 5부

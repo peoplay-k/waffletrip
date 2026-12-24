@@ -14,6 +14,7 @@
     python3 tools/ai_photo.py content/review/<기사>.md <내려받은 이미지>
     python3 tools/ai_photo.py --missing 20261220     # 그날 사진 없는 기사 목록
     python3 tools/ai_photo.py --queue <기사> <이미지 주소>   # 받기는 발행 작업에 맡긴다
+    python3 tools/ai_photo.py --reuse-missing 20261225  # 크레딧이 없을 때 기존 AI 이미지 재사용
     python3 tools/ai_photo.py --fetch                # 대기열을 받아 굽는다(발행 작업)
 
 예약 에이전트의 작업 컨테이너는 이미지 서버(cloudfront)에 닿지 않는다. 그래서 기사 앞머리
@@ -137,6 +138,72 @@ def fetch_queue(client=None) -> int:
     return done
 
 
+# ── 크레딧이 떨어졌을 때: 이미 구운 AI 이미지 가운데 가장 가까운 것을 다시 쓴다(2026-12-25) ──
+# 사장님 원칙은 "무조건 사진". Higgsfield 크레딧이 바닥나 새로 못 만들면, 사진 없이 내보내지 않고
+# 지난 기사용으로 만든 장면 이미지(사람·글자 없는 장소 사진)에서 주제가 가장 가까운 것을 붙인다.
+_STOP = {"the", "and", "of", "in", "to", "a", "new", "year", "2026", "2027", "korea", "industry",
+         "tv", "ent", "movie", "drama", "music", "stage", "startrip"}
+
+
+def _tokens(name: str) -> set[str]:
+    words = re.split(r"[_\-]+", name.lower())
+    return {w for w in words[1:] if len(w) > 2 and not w.isdigit() and w not in _STOP}
+
+
+def _photo_use_counts() -> dict[str, int]:
+    counts: dict[str, int] = {}
+    for md in glob.glob(os.path.join("content", "review", "*.md")):
+        m = re.search(r"^photo:\s*(\S+)", open(md, encoding="utf-8").read().split("\n---", 1)[0], re.M)
+        if m:
+            counts[m.group(1)] = counts.get(m.group(1), 0) + 1
+    return counts
+
+
+# 주제 말이 하나도 겹치지 않을 때 쓰는, 눈으로 확인한 갈래별 장면(사람·글자 없음).
+# 이름만 보고 고르면 '박스오피스' 기사에 해변 사진이 붙는다(2026-12-25 실측).
+CURATED = {
+    "movie": ["20260925_ent_chuseok_boxoffice", "20261222_movie_avengers-doomsday-boxoffice-dune3-weekend",
+              "20261220_movie_avengers-doomsday-2m-dune3-400k", "20261122_movie_assassins-north-america-17-cities"],
+    "music": ["20261024_ent_sbs-gayodaejun-lineup", "20261222_music_le-sserafim-pureflow-tour-final-kyocera-dome"],
+    "stage": ["20261221_stage_cheongju-philharmonic-2027-new-year-concert", "20261222_stage_busan-concert-hall-2027-lineup"],
+    "drama": ["20261223_drama_disneyplus-2027-korean-lineup-11", "20261224_drama_fin-kl-company-exchange5-january-variety"],
+}
+
+
+def reuse_for(md_path: str, out_dir: str = OUT_DIR) -> str | None:
+    """기사 이름과 가장 많이 겹치는 구운 이미지의 /img/ai 주소. 같은 지역(이름 둘째 마디)이면 가산점,
+    이미 여러 번 쓴 이미지는 감점. 겹치는 말이 하나도 없으면 같은 지역에서 가장 적게 쓴 것."""
+    name = os.path.splitext(os.path.basename(md_path))[0]
+    want = _tokens(name)
+    region = name.split("_")[1] if "_" in name else ""
+    used = _photo_use_counts()
+    pool = [c for c in CURATED.get(region, []) if os.path.exists(os.path.join(out_dir, c + ".webp"))]
+    if pool and not any(want & _tokens(os.path.splitext(os.path.basename(f))[0])
+                        for f in glob.glob(os.path.join(out_dir, "*.webp"))
+                        if os.path.splitext(os.path.basename(f))[0] != name):
+        return min((f"/img/ai/{c}.webp" for c in pool), key=lambda w: used.get(w, 0))
+    best, best_score = None, None
+    for f in sorted(glob.glob(os.path.join(out_dir, "*.webp"))):
+        cand = os.path.splitext(os.path.basename(f))[0]
+        if cand == name:
+            continue
+        web = f"/img/ai/{cand}.webp"
+        score = 3 * len(want & _tokens(cand)) + (2 if cand.split("_")[1:2] == [region] else 0) - used.get(web, 0)
+        if best_score is None or score > best_score:
+            best, best_score = web, score
+    return best
+
+
+def fill_missing(day: str) -> list[tuple[str, str]]:
+    done = []
+    for md in missing(day):
+        web = reuse_for(md)
+        if web:
+            set_photo(md, web)
+            done.append((md, web))
+    return done
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("article", nargs="?")
@@ -144,7 +211,12 @@ def main(argv=None) -> int:
     ap.add_argument("--missing")
     ap.add_argument("--queue", action="store_true")
     ap.add_argument("--fetch", action="store_true")
+    ap.add_argument("--reuse-missing", metavar="DAY", help="크레딧이 없을 때: 그날 사진 없는 기사에 가장 가까운 기존 AI 이미지를 붙인다")
     a = ap.parse_args(argv)
+    if a.reuse_missing:
+        for md, web in fill_missing(a.reuse_missing):
+            print(md, "→", web)
+        return 0
     if a.fetch:
         fetch_queue()
         return 0

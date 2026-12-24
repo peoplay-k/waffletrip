@@ -73,3 +73,27 @@ def test_missing_ai_file_is_not_shown(tmp_path):
     (tmp_path / "yes.webp").write_bytes(b"x")
     assert ai_images.exists("/img/ai/yes.webp", source=str(tmp_path))
     assert not ai_images.exists("/img/guam/yes.webp", source=str(tmp_path))
+
+
+def test_reuse_picks_closest_existing_image(tmp_path, monkeypatch):
+    from tools import ai_photo
+    out = tmp_path / "ai"; out.mkdir()
+    for n in ["20261201_japan_osaka-castle-night", "20261202_guam_beach-sunset", "20261203_japan_tokyo-tower"]:
+        (out / f"{n}.webp").write_bytes(b"x")
+    monkeypatch.setattr(ai_photo, "_photo_use_counts", lambda: {})
+    assert ai_photo.reuse_for("content/review/20261225_japan_osaka-castle-lights.md", str(out)) \
+        == "/img/ai/20261201_japan_osaka-castle-night.webp"
+    # 겹치는 말이 없으면 같은 지역
+    assert ai_photo.reuse_for("content/review/20261225_guam_new-route.md", str(out)) \
+        == "/img/ai/20261202_guam_beach-sunset.webp"
+
+
+def test_reuse_uses_curated_pool_when_no_topic_match(tmp_path, monkeypatch):
+    from tools import ai_photo
+    out = tmp_path / "ai"; out.mkdir()
+    for n in ["20261102_movie_cute-plush-no1", "20260925_ent_chuseok_boxoffice"]:
+        (out / f"{n}.webp").write_bytes(b"x")
+    monkeypatch.setattr(ai_photo, "_photo_use_counts", lambda: {})
+    monkeypatch.setattr(ai_photo, "CURATED", {"movie": ["20260925_ent_chuseok_boxoffice"]})
+    assert ai_photo.reuse_for("content/review/20261225_movie_arthouse-records.md", str(out)) \
+        == "/img/ai/20260925_ent_chuseok_boxoffice.webp"

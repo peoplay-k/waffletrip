@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-4212d4daf3710a1e8afad344abb9befd02f26225
 published_on: '2026-12-25'
+photo: /img/ai/20261221_stage_cheongju-philharmonic-2027-new-year-concert.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학 | 주제 · 마술, 믿음은 어떻게 만들어지나

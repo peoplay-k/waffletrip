@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-cf6f12392ec60a23c3378e8031a6c71eb7769b9c
 published_on: '2026-12-25'
+photo: /img/ai/20261208_korea_new-year-sunrise-gangwon-train-namhae-sangju.webp
 ---
 경남 남해관광문화재단이 성탄절에도 관광시설을 쉬지 않고 연다. 새해 첫날에는 일출을 보려는 관광객을 위해 일부 시설의 문을 일찍 연다.
 

@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-6b3c275b1c87726f2114244cd552aeba85bbe16a
 published_on: '2026-12-24'
+photo: /img/ai/20260925_ent_chuseok_boxoffice.webp
 ---
 CGV 아트하우스가 올해 국내외 독립·예술영화 320여 편을 극장에 걸었다. 관객의 절반은 20·30대였고, 혼자 극장을 찾은 비율도 눈에 띄게 높았다.
 

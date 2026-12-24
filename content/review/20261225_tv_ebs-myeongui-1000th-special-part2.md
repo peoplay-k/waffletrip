@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-b16e0b9dc3b8f9140fe59429ba5d1c5cecd08cb6
 published_on: '2026-12-25'
+photo: /img/ai/20261217_tv_ebs-myeongui-1000th-special-part1.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 명의 | 회차 · 특집 1000회의 기록 2부 '생명으로 이어진 시간'
