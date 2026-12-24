@@ -93,15 +93,15 @@
   - 트래블데일리: 베트남항공이 ‘여행업계의 오스카상’으로 불리는 ‘2026 월드 트래블 어워즈(World Travel Awards, WTA)’에서 2관왕을 포함해 총 6개 부문을 수상하며 세계적인 서비스 경쟁력을 다시 한번 입증했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73129
 
+### 달랏의 쑤언후엉 지역에는 약 400만 명의 관광객이 방문했습니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 관광정책국(TPO) - 람동성 달랏시의 쑤언후엉 동은 올해 396만 명의 관광객과 휴가객을 맞이할 것으로 예상되며, 이는 지난해보다 11% 증가한 수치입니다.
+    https://www.vietnam.vn/ko/gan-4-trieu-luot-khach-di-du-lich-phuong-xuan-huong-da-lat
+
 ### 중부 및 중부 고원 지역의 전통 비단 직물은 달랏에서 관광객들을 매료시킵니다.
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: 베트남 중서부 소수민족의 전통 의상과 독특한 비단 제품은 제11회 달랏 꽃 축제에 많은 현지인과 관광객을 끌어모았으며, 이들은 축제를 관람하고 배우고 쇼핑하기 위해 방문했습니다.
     https://www.vietnam.vn/ko/tho-cam-mien-trung-tay-nguyen-hut-hon-du-khach-da-lat
-
-### 하노이시는 하동과 노이바이 공항을 연결하는 버스 노선 운행을 중단했습니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 하노이시 건설국은 2027년 1월 17일부터 비보조금 버스 노선 68번(옌응이아 버스터미널 - 노이바이 공항)의 운행을 중단한다고 발표했습니다. 관련 부서는 승객들에게 사전에 이 사실을 알리고, 교통 수요를 모니터링하여 적절한 대중교통 대책을 마련해 줄 것을 요청합니다.
-    https://www.vietnam.vn/ko/ha-noi-dung-khai-thac-tuyen-buyt-ket-noi-ha-dong-voi-san-bay-noi-bai
 
 ## 코타키나발루
 
@@ -165,6 +165,15 @@
   - 경충일보: 에어로케이항공(대표이사 강병호)이 청주~구마모토 노선 신규 취항을 기념해 구마모토 현지에서 환영 행사를 열고 본격적인 노선 알리기에 나섰다. 특히 구마모.
     https://www.kcilbo.com/articles/2026122362221
 
+### [양산소식] 양산시, 후쿠오카서 관광마케팅 外
+- 매체 3곳 · 뉴스미터 · 브릿지경제 · 스마트비즈  ← 여러 곳이 썼다
+  - 브릿지경제: ◇ 후쿠오카서 관광마케팅… 부산 연계 당일치기 코스 제안 양산시는 경상남도와 도내 9개 시군이 함께한 도·시군 합동 해외 현장마케팅에 참여해 지난 15일부터 16일까지 일본 후쿠오카에서 양산의 관광 자원을 알렸다. 주요 방한관광 시장인 일본에서 경남관광의 인지도를 높이
+    https://www.viva100.com/article/20261223501011
+  - 스마트비즈: | 스마트비즈 = 정선 기자 | 양산시가 부산과 인접한 지리적 이점과 차별화된 관광자원을 앞세워 일본 관광객 유치에 나섰다. 양산시는 지난 15일부터 16일까지 일
+    https://www.smartbizn.com/news/articleView.html?idxno=163391
+  - 뉴스미터: 양산시가 일본 후쿠오카에서 현지 여행업계와 소비자들에게 부산에서 당일치기로 다녀올 수 있는 여행지로 양산을 소개했다. 양산시는 지난 15일과 16일 이틀간 경상남도 및 도내 9개 시군과 함께 ‘도·시군 합동 해외 현장마케팅’에 참여했다고 밝혔다.
+    https://newsmeter.co.kr/article/1007497
+
 ### 워커힐, 일본항공 JAL과 관광 협력…한·일 교류 확대
 - 매체 2곳 · 뉴시스 · 일요주간  ← 여러 곳이 썼다
   - 일요주간: 워커힐·일본항공 MOU...호텔 콘텐츠에 여행상품 기획력 결합 방한 상품 판매 확대·일본 현지 홍보 강화. ..멤버십 공동 프로모션 추진
@@ -178,13 +187,6 @@
     https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZ1RfNFA3cXdwbGRySVlNNklSVmtXc01lUzA5S0ZnZ1F2QVpodFJQWTlKTmFTTlE5RE1uOTdwZ2Jvc0xzSnRKUTE1UVFVdndSUG5FUFVENTJmWkNSYlBZ?oc=5
   - 디지틀조선W: 일본 교토 아라시야마의 호텔 ‘MUNI KYOTO’가 객실에서 딸기 애프터눈 티를 즐기는 24시간 숙박 상품을 선보였다. 2027년 1월 9일부터 3월 15일까지
     https://www.digitalchosunw.co.kr/news/articleView.html?idxno=2542
-
-### [양산소식] 양산시, 후쿠오카서 관광마케팅 外
-- 매체 2곳 · 브릿지경제 · 스마트비즈  ← 여러 곳이 썼다
-  - 브릿지경제: ◇ 후쿠오카서 관광마케팅… 부산 연계 당일치기 코스 제안 양산시는 경상남도와 도내 9개 시군이 함께한 도·시군 합동 해외 현장마케팅에 참여해 지난 15일부터 16일까지 일본 후쿠오카에서 양산의 관광 자원을 알렸다. 주요 방한관광 시장인 일본에서 경남관광의 인지도를 높이
-    https://www.viva100.com/article/20261223501011
-  - 스마트비즈: | 스마트비즈 = 정선 기자 | 양산시가 부산과 인접한 지리적 이점과 차별화된 관광자원을 앞세워 일본 관광객 유치에 나섰다. 양산시는 지난 15일부터 16일까지 일
-    https://www.smartbizn.com/news/articleView.html?idxno=163391
 
 ## 태국
 
@@ -263,12 +265,12 @@
   - 충청매일: 충남 (재)공주문화관광재단은 아트센터고마 컨벤션홀에서 열린 ‘2027년도 공주문화관광재단 사업설명회’를 가졌다고 23일 밝혔다. 지역 문화예술·관광 관계자와 예술인, 시민들의 높은 관심 속에 내년도 재단의 전반적인 사업 방향과 주요 변경 사항을 한자리에서 공유했다.
     https://www.ccdn.co.kr/news/articleView.html?idxno=1119535
 
-### 포항 해병대문화 축제, 9만 명 방문…재방문 의향 94.9%
-- 매체 2곳 · NSP통신 · 이로운넷  ← 여러 곳이 썼다
-  - NSP통신: 포항 해병대문화 축제가 해병대 특유의 체험형 콘텐츠와 가족 단위 프로그램을 통해 높은 방문객 만족도를 기록한 것으로 나타났다. 포항시는 23일 시청 대회의실에서 이상현 관광컨벤션도시추진본부장 주재로 ‘2026 포항 해병대문화 축제 평가보고회’를 개최하고 올해 축제의 주요 성과와 개선 과
-    https://www.nspna.com/news/?mode=view&newsid=842167
-  - 이로운넷: 이로운넷 = 강진구 기자 포항시는 23일 시청에서 ‘2026 포항 해병대문화 축제 평가보고회’를 개최하고 축제 운영 성과와 향후 발전 방향을 논의했다고 밝혔다. 이날 보고회에는 이상현 관광컨벤션도시추진본부장과 지역구 시의원, 해병대 제1사단, 해병대전우회 경북연합회, (사)포항시해병대전
-    https://www.eroun.net/news/articleView.html?idxno=100324
+### 이번 겨울, ‘깡촌캉스2’ 촬영지 따라 보령 여행 어때요?
+- 매체 2곳 · 뉴스21일간 · 에이티엔뉴스  ← 여러 곳이 썼다
+  - 뉴스21일간: 유튜브 예능 ‘깡촌캉스2’ 보령편이 인기를 끌면서, 방송에 나온 여행지에 대한 관심도 높아지고 있다. 이번 겨울, 방송 속 여행지를 따라 보령으로 떠나 보는 건 어떨까.
+    http://www.krnews21.co.kr/news/364228
+  - 에이티엔뉴스: (충남=에이티엔뉴스) 박성민기자= 유튜브 여행 예능 ‘깡촌캉스2’ 보령편이 인기를 끌면서 충남 보령의 자연경관과 역사·문화유산, 지역 먹거리가 주목받고 있다. 유재
+    https://www.atnnews.co.kr/news/articleView.html?idxno=112520
 
 ## 여행업계
 
@@ -678,65 +680,65 @@
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
 (검색어 34개 · 고른 영상 15개)
 
+## Stray Kids "Irreplaceable" M/V
+- 채널 JYP Entertainment · 조회수 31,387,093회 · 6일 전
+- `@youtube yiCVIT5q3Uw` · https://www.youtube.com/watch?v=yiCVIT5q3Uw
+
 ## [기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0
-- 채널 tvN DRAMA · 조회수 749,619회 · 3일 전
+- 채널 tvN DRAMA · 조회수 750,186회 · 3일 전
 - `@youtube wsoCZC_kvz8` · https://www.youtube.com/watch?v=wsoCZC_kvz8
 
+## [41화 선공개] 네가 왜 거기서 나와 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 611,340회 · 4일 전
+- `@youtube pdBLecBOyPE` · https://www.youtube.com/watch?v=pdBLecBOyPE
+
 ## [4K] 차인표 "윤경호, 신인 배우인 줄"...진심 발언에 초토화된 현장ㅋㅋ😂 | Cha In-pyo '크로스 2' 제작발표회
-- 채널 iMBC연예 · 조회수 487,179회 · 1일 전
+- 채널 iMBC연예 · 조회수 492,155회 · 1일 전
 - `@youtube GUfahi4TUhQ` · https://www.youtube.com/watch?v=GUfahi4TUhQ
 
-## [전지적 참견 시점 430회 예고] 두 아이의 엄마 강소라의 이중생활👼 & 리센느를 만난 성공한 덕후 김성규💖, MBC 261226 방송
-- 채널 MBCentertainment · 조회수 481,104회 · 4일 전
-- `@youtube 4DmXKQEWqVc` · https://www.youtube.com/watch?v=4DmXKQEWqVc
+## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 304,427회 · 6일 전
+- `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
 
 ## [1차 티저] ‘구마사제’ 이준혁, 입시 지옥 파고든 악령에게서 아이들 구하기 위한 영혼 건 사투💥ㅣ‘각성’ 1/15[금] 오후 9시 50분 SBS 첫 방송
-- 채널 SBS 스브스 Drama · 조회수 271,944회 · 5일 전
+- 채널 SBS 스브스 Drama · 조회수 271,944회 · 6일 전
 - `@youtube tfzCibhB5Zo` · https://www.youtube.com/watch?v=tfzCibhB5Zo
 
 ## ［42회 예고］너희들이 하면 로맨스고 내가 하면 불륜이냐 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 208,545회 · 3일 전
+- 채널 KBS Drama · 조회수 209,130회 · 3일 전
 - `@youtube psLn51cKvTI` · https://www.youtube.com/watch?v=psLn51cKvTI
 
+## ［41회 예고］나만 빠져주면 되는 건가 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 199,779회 · 4일 전
+- `@youtube z5Vzr6ECwsA` · https://www.youtube.com/watch?v=z5Vzr6ECwsA
+
 ## tvN 2027 드라마 라인업｜새로운 선을 넘을 #즐거움엔tvN
-- 채널 tvN DRAMA · 조회수 187,713회 · 1일 전
+- 채널 tvN DRAMA · 조회수 191,292회 · 1일 전
 - `@youtube 7ALif5f6TD4` · https://www.youtube.com/watch?v=7ALif5f6TD4
 
-## 새 식구가 된 박병은, 이 삼촌 좀 수상하다.  [가족계획 시즌2] 3-4화 예고편
-- 채널 쿠팡플레이 Coupang Play · 조회수 138,096회 · 2일 전
-- `@youtube TF3YlXRO-ZY` · https://www.youtube.com/watch?v=TF3YlXRO-ZY
-
 ## [4K] '대상 수상' 윤경호, 시청자들에 감사의 큰절까지…!🙇🏻 끝나지 않는 수상소감ㅋㅋㅋ♥️ | Yoon Kyung-ho '크로스 2' 제작발표회
-- 채널 iMBC연예 · 조회수 136,470회 · 1일 전
+- 채널 iMBC연예 · 조회수 137,825회 · 1일 전
 - `@youtube a1vf357DTs8` · https://www.youtube.com/watch?v=a1vf357DTs8
 
+## [가족관계증명서 105회 예고] ＂엄청난 선물을 들고 올 거니까＂, MBC 261221 방송
+- 채널 MBCdrama · 조회수 135,691회 · 5일 전
+- `@youtube 4bBAVr7zIXc` · https://www.youtube.com/watch?v=4bBAVr7zIXc
+
 ## 신의 구슬 7회 예고편 - 지금부터 포로가 된 전우를 구하러 명주로 간다
-- 채널 JTBC Drama · 조회수 128,235회 · 3일 전
+- 채널 JTBC Drama · 조회수 128,593회 · 3일 전
 - `@youtube GPTxzY3Ytv0` · https://www.youtube.com/watch?v=GPTxzY3Ytv0
+
+## [83화 예고] 알아서 꺼질래, 아니면... [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 108,475회 · 2일 전
+- `@youtube gyO4dFvh8UI` · https://www.youtube.com/watch?v=gyO4dFvh8UI
 
 ## [가족관계증명서 106회 예고] ＂사채요..?＂, MBC 261222 방송
 - 채널 MBCdrama · 조회수 107,719회 · 2일 전
 - `@youtube BOq74B5sSkQ` · https://www.youtube.com/watch?v=BOq74B5sSkQ
 
-## [가족관계증명서] ＂이제 시작이네＂ 복수를 준비하는 박세영, MBC 261222 방송
-- 채널 MBCdrama · 조회수 104,343회 · 1일 전
-- `@youtube 92yPbCpVrLE` · https://www.youtube.com/watch?v=92yPbCpVrLE
-
 ## [12화 예고] 신라가 너희를 이길 수도 있는 것 아니겠는가 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 102,835회 · 4일 전
+- 채널 KBS Drama · 조회수 102,992회 · 4일 전
 - `@youtube o-tXR-FlfIU` · https://www.youtube.com/watch?v=o-tXR-FlfIU
-
-## [MV] M.C the MAX(엠씨더맥스) _ Winter(겨울나기)
-- 채널 1theK (원더케이) · 조회수 101,285회 · 2일 전
-- `@youtube LknNx_xgXJE` · https://www.youtube.com/watch?v=LknNx_xgXJE
-
-## [MV] Gwyn Dorado _ Goose's Dream (Kor ver.)(거위의 꿈)
-- 채널 1theK (원더케이) · 조회수 95,226회 · 1일 전
-- `@youtube t3ob_lqe0-c` · https://www.youtube.com/watch?v=t3ob_lqe0-c
-
-## [가족관계증명서 107회 예고] ＂반드시 무너뜨리자＂, MBC 261223 방송
-- 채널 MBCdrama · 조회수 85,591회 · 1일 전
-- `@youtube Y3jYAwKGLhY` · https://www.youtube.com/watch?v=Y3jYAwKGLhY
 
 
 
@@ -771,6 +773,23 @@
 - 사진(자유 이용, 출연자 설정환): `![설정환 · 사진 NewsInStar · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/%EC%84%A4%EC%A0%95%ED%99%98_%EB%B0%B0%EC%9A%B0.jpg)`
 
 85회 해라가 석진과의 파혼을 선언하자 집안이 술렁이고, 미란은 그 틈에 다음 수를 준비한다. 한편, 마침내 은설은 희정의 핸드폰을 손에 넣고 삭제된 내용을 복구에 나선다. 그사이 영훈은 정선의 가방 속에서 무언가를 발견하는데…
+
+## MBC 구해줘! 홈즈 — 12/24 22:00 방송
+- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37063
+- 보도자료 제목: [구해줘! 홈즈]  주우재X솔비X조민규, ‘아티스트의 집’ 임장! ‘원조 꽃미남 피아니스트’ 윤한 집 大공개!
+- 사진(자유 이용, 출연자 솔비): `![솔비 · 사진 TV10 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/1/1d/Solbi_in_February_2026.png)`
+- 사진(자유 이용, 출연자 조민규): `![조민규 · 사진 무하wooriming_mucha · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/3/31/Jo_Mingyu_2019_2.jpg)`
+
+MBC [구해줘! 홈즈] 주우재X솔비X조민규, ‘아티스트의 집’ 임장! ‘원조 꽃미남 피아니스트’ 윤한 집 大공개! 그랜드 피아노 놓인 거실부터 음악이 일상인 아이들 방까지!
+MBC [구해줘! 홈즈] 침실 안에 아이들도 모르는 비밀의 방이?! 예술에 집중하기 위한 피아니스트의 특별한 공간 분리!
+MBC [구해줘! 홈즈] 1~3층은 갤러리, 윗층엔 3대가 산다?! 화가 가족의 청담동 갤러리 하우스 공개!
+24일(목) 방송되는 MBC ‘구해줘! 홈즈’(연출: 장효종, 김유진/이하 ‘홈즈’)에서는 ‘아티스트의 집’ 임장에 나선다.
+이날 방송에서는 다양한 분야에서 활동하는 아티스트들의 집을 찾아간다. 이번 임장에는 멀티 엔터테이너 주우재와 노래부터 미술, 문학까지 넘나드는 아티스트 솔비, 클래식과 대중음악을 아우르는 크로스오버 아티스트 포레스텔라 조민규가 함께한다. 예술가들의 개성과 취향이 담긴 집은 과연 어떤 모습일지 기대를 모은다.
+먼저 강남구 청담동에 자리한 3대가 함께 사는 갤러리 하우스가 소개된다. 1층부터 3층까지는 갤러리로 운영하고, 4층에는 화가인 딸 부부와 손녀딸이, 5층에는 화가인 어머니가 살고 있다. 집 곳곳에 작품들이 놓여 있어 마치 갤러리에 온 듯한 분위기를 자아낸다. 특히 5층 어머니의 집은 할머니의 공간이라는 생각이 들지 않을 만큼 감각적인 인테리어로 눈길을 끈다.
+다음으로 세 사람은 서초구 서래마을에 자리한 ‘꽃미남 피아니스트’ 윤한의 집으로 향한다. 거실에는 그랜드 피아노가 놓여 있고, 초대형 다이닝룸까지 갖춰져 있어 시선을 사로잡는다. 이를 본 주우재는 “인테리어 매거진에 나올 것 같다”며 감탄을 감추지 못한다. 윤한은 친한 동료들을 집에 초대해 거실에서 함께 연주를 즐긴다고 밝혀, 집에서도 이어지는 음악가의 일상을 전한다.
+특히 이 집은 아이들에게 방해받지 않고 온전히 예술에 집중할 수 있도록 부모와 아이들의 공간을 분리해 놀라움을 안긴다. 게다가 침실 안에는 아이들도 모르는 비밀의 방까지 숨어 있다고 해 호기심을 자극한다.
+한편, 윤한 부부의 공간뿐 아니라 아이들 방에도 다양한 악기들이 놓여 있어 눈길을 끈다. 어릴 때부터 자연스럽게 음악을 접할 수 있는 환경에 조민규는 어린 시절 어머니가 자신이 클래식을 하길 바라셨던 만큼, 집에서도 늘 음악과 함께했다고 전하며 공감을 표한다. 이어 솔비는 훗날 아이를 낳는다면 시키고 싶은 의외의 직업을 밝힌다. 과연 솔비가 꼽은 뜻밖의 직업은 무엇일지 관심이 쏠린다.
+MBC ‘구해줘! 홈즈’ 아티스트의 집 편은 오는 24일 목요일 밤 10시에 방송된다.
 
 ## EBS 지구 영웅 번개맨 — 12/24 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005751147
@@ -933,5 +952,3 @@ EBS는 대한민국 대표 의학 다큐멘터리 <명의> 1000회를 맞아 ‘
 [왔다! 내 손주] 흥부자 전성시대! 한,미 두 가문의 위대한 만남 (12월 24일 밤 9시 55분 EBS1)다음글
 [서장훈의 이웃집 백만장자] '누적 판매 1억 병
 
----
-수집 실패: MBC 목록: timed out
