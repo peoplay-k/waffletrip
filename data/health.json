@@ -572,11 +572,15 @@
     },
     {
       "date": "2026-12-24",
-      "collected": 4382,
-      "published": 536,
+      "collected": 4238,
+      "published": 611,
       "ours": 42,
       "failed_sources": [
-        "guam_pdn",
+        "gn_bangkok",
+        "gn_ent_ott",
+        "gn_ent_top",
+        "gn_korea",
+        "gn_korea_gyeongbuk",
         "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
