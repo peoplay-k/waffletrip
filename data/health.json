@@ -572,14 +572,16 @@
     },
     {
       "date": "2026-12-24",
-      "collected": 4472,
-      "published": 352,
-      "ours": 20,
+      "collected": 4425,
+      "published": 366,
+      "ours": 21,
       "failed_sources": [
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
-        "thailand_bangkokpost_travel"
+        "saipan_tribune",
+        "thailand_bangkokpost_travel",
+        "thailand_tatnews"
       ]
     }
   ]

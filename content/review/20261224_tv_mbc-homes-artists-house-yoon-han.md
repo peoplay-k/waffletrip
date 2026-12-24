@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'구해줘! 홈즈' 아티스트의 집 임장, 피아니스트 윤한 집 공개"
+title: '''구해줘! 홈즈'' 아티스트의 집 임장, 피아니스트 윤한 집 공개'
 source_name: ''
 source_url: ''
-summary: MBC '구해줘! 홈즈'가 24일 밤 10시 '아티스트의 집' 편을 방송한다. 청담동 갤러리 하우스와 서래마을 피아니스트 윤한의 집을 찾아간다. 주우재·솔비·조민규가 임장에 나선다.
+summary: MBC '구해줘! 홈즈'가 24일 밤 10시 '아티스트의 집' 편을 방송한다. 청담동 갤러리 하우스와 서래마을 피아니스트 윤한의 집을
+  찾아간다. 주우재·솔비·조민규가 임장에 나선다.
 sources:
-  - https://with.mbc.co.kr/pr/press/view.html?idx=37063
-status: approved
+- https://with.mbc.co.kr/pr/press/view.html?idx=37063
+status: published
+published_id: c-08d3355312f8cc5f04d6b5d4406f51c24d2bb93e
+published_on: '2026-12-24'
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 구해줘! 홈즈 | 회차 · '아티스트의 집' 편

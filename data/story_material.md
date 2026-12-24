@@ -637,6 +637,13 @@
   - SBS연예뉴스: 배우 김무열, 이선빈, 허성태, 장률이 내년 하반기 방영될 드라마 '미스터 바코드'로 뭉친다. SBS 새 금토드라마 '미스터 바코드'(극본 신경일, 연출 오송희)는 13년 만에 나타난 친딸 때문에 강제 은퇴한 지상 최강의 국가 비밀첩보암살요원이 편의점 아저씨가 되어, 취미로 밤거리의 빌
     https://ent.sbs.co.kr/news/article.do?article_id=E10010326467
 
+### 🔥 화제(매체 4곳) [drama] 너의 그라운드, 크리스마스 첫 방송
+- 매체 2곳 · bnt뉴스 · 지디넷코리아  ← 여러 곳이 썼다
+  - bnt뉴스: 
+    https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YS2JDM1Q4ZnRKNHpJeTNGV2RFNzdXSnROZkozeVplTEJxc0t0RjdKOU5HVkpESFJ3akNsOGRyUmVKUkpGME02VDBlMnM0d0hhNUFWV3JvZkMtNGIwR1phd3JsVWI?oc=5
+  - 지디넷코리아: 티빙은 한효주와 공명이 주연을 맡은 MBC 새 금토드라마 ‘너의 그라운드’를 해외 OTT 내 티빙 브랜드관에서 독점 공개한다고 21일 밝혔다. 일본 디즈니+를 비롯해 아시아태평양 18개 국가 및 지역의 HBO맥스, 중동과 북아프리카 24개 국가 및 지역의 MBC 샤히드에서 선보인다.
+    https://zdnet.co.kr/view/?no=20261221095425
+
 ### 🔥 화제(매체 3곳) [movie] 크리스마스 대표 영화 '러브 액츄얼리' 오늘(23일) 극장 재개봉
 - 매체 2곳 · 맥스무비닷컴 · 이투데이  ← 여러 곳이 썼다
   - 이투데이: ▲영화 '러브 액츄얼리' 크리스마스 씰 포스터. (사진제공=㈜콘텐츠판다)로맨틱 코미디 영화 '러브 액츄얼리'가 크리스마스를 앞두고 다시 극장가를 찾
@@ -665,11 +672,6 @@
   - 스타뉴스: 이강인(25·아틀레티코 마드리드)과 김혜리(36·수원FC 위민)가 2026년 한국 축구를 빛낸 최고의 선수로 선정됐다. 대한축구협회(KFA)는 22일 오후 서울월드컵경기장 1층 리셉션홀에서 '2026 KFA 어워즈'를 열고 올 한 해 한국 축구를 빛낸 수상자들을 발표했다.
     https://www.starnewskorea.com/sports/2026/12/22/2026122212354760061
 
-### [drama] 쿠팡플레이, '해리 포터와 마법사의 돌' 1~2화 공개 시간(+몇 부작?)
-- 매체 1곳 · 금강일보
-  - 금강일보: 영화로 먼저 만났던 호그와트가 25년 만에 드라마로 돌아온다. HBO 오리지널 시리즈 '해리 포터와 마법사의 돌'이 오는 크리스마스 당일(25일) 공개된다.
-    https://www.ggilbo.com/news/articleView.html?idxno=1200408
-
 ---
 거리 119건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
@@ -681,31 +683,27 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## Stray Kids "Irreplaceable" M/V
-- 채널 JYP Entertainment · 조회수 31,387,093회 · 6일 전
+- 채널 JYP Entertainment · 조회수 31,391,766회 · 6일 전
 - `@youtube yiCVIT5q3Uw` · https://www.youtube.com/watch?v=yiCVIT5q3Uw
 
-## [기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0
-- 채널 tvN DRAMA · 조회수 750,186회 · 3일 전
-- `@youtube wsoCZC_kvz8` · https://www.youtube.com/watch?v=wsoCZC_kvz8
-
 ## [41화 선공개] 네가 왜 거기서 나와 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 611,340회 · 4일 전
+- 채널 KBS Drama · 조회수 611,374회 · 4일 전
 - `@youtube pdBLecBOyPE` · https://www.youtube.com/watch?v=pdBLecBOyPE
 
 ## [4K] 차인표 "윤경호, 신인 배우인 줄"...진심 발언에 초토화된 현장ㅋㅋ😂 | Cha In-pyo '크로스 2' 제작발표회
-- 채널 iMBC연예 · 조회수 492,155회 · 1일 전
+- 채널 iMBC연예 · 조회수 496,175회 · 1일 전
 - `@youtube GUfahi4TUhQ` · https://www.youtube.com/watch?v=GUfahi4TUhQ
 
 ## [82화 예고] 청마의 딸은 강해라가 아니라 나 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 304,427회 · 6일 전
+- 채널 KBS Drama · 조회수 304,444회 · 6일 전
 - `@youtube ClgcjJTOshM` · https://www.youtube.com/watch?v=ClgcjJTOshM
 
 ## [1차 티저] ‘구마사제’ 이준혁, 입시 지옥 파고든 악령에게서 아이들 구하기 위한 영혼 건 사투💥ㅣ‘각성’ 1/15[금] 오후 9시 50분 SBS 첫 방송
-- 채널 SBS 스브스 Drama · 조회수 271,944회 · 6일 전
+- 채널 SBS 스브스 Drama · 조회수 271,951회 · 6일 전
 - `@youtube tfzCibhB5Zo` · https://www.youtube.com/watch?v=tfzCibhB5Zo
 
 ## ［42회 예고］너희들이 하면 로맨스고 내가 하면 불륜이냐 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 209,130회 · 3일 전
+- 채널 KBS Drama · 조회수 209,443회 · 3일 전
 - `@youtube psLn51cKvTI` · https://www.youtube.com/watch?v=psLn51cKvTI
 
 ## ［41회 예고］나만 빠져주면 되는 건가 [사랑이 온다] | KBS 방송
@@ -713,23 +711,19 @@
 - `@youtube z5Vzr6ECwsA` · https://www.youtube.com/watch?v=z5Vzr6ECwsA
 
 ## tvN 2027 드라마 라인업｜새로운 선을 넘을 #즐거움엔tvN
-- 채널 tvN DRAMA · 조회수 191,292회 · 1일 전
+- 채널 tvN DRAMA · 조회수 193,310회 · 1일 전
 - `@youtube 7ALif5f6TD4` · https://www.youtube.com/watch?v=7ALif5f6TD4
-
-## [4K] '대상 수상' 윤경호, 시청자들에 감사의 큰절까지…!🙇🏻 끝나지 않는 수상소감ㅋㅋㅋ♥️ | Yoon Kyung-ho '크로스 2' 제작발표회
-- 채널 iMBC연예 · 조회수 137,825회 · 1일 전
-- `@youtube a1vf357DTs8` · https://www.youtube.com/watch?v=a1vf357DTs8
 
 ## [가족관계증명서 105회 예고] ＂엄청난 선물을 들고 올 거니까＂, MBC 261221 방송
 - 채널 MBCdrama · 조회수 135,691회 · 5일 전
 - `@youtube 4bBAVr7zIXc` · https://www.youtube.com/watch?v=4bBAVr7zIXc
 
 ## 신의 구슬 7회 예고편 - 지금부터 포로가 된 전우를 구하러 명주로 간다
-- 채널 JTBC Drama · 조회수 128,593회 · 3일 전
+- 채널 JTBC Drama · 조회수 128,807회 · 3일 전
 - `@youtube GPTxzY3Ytv0` · https://www.youtube.com/watch?v=GPTxzY3Ytv0
 
 ## [83화 예고] 알아서 꺼질래, 아니면... [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 108,475회 · 2일 전
+- 채널 KBS Drama · 조회수 108,528회 · 2일 전
 - `@youtube gyO4dFvh8UI` · https://www.youtube.com/watch?v=gyO4dFvh8UI
 
 ## [가족관계증명서 106회 예고] ＂사채요..?＂, MBC 261222 방송
@@ -739,6 +733,14 @@
 ## [12화 예고] 신라가 너희를 이길 수도 있는 것 아니겠는가 [문무] | KBS 방송
 - 채널 KBS Drama · 조회수 102,992회 · 4일 전
 - `@youtube o-tXR-FlfIU` · https://www.youtube.com/watch?v=o-tXR-FlfIU
+
+## [MV] Gwyn Dorado _ Goose's Dream (Kor ver.)(거위의 꿈)
+- 채널 1theK (원더케이) · 조회수 96,629회 · 1일 전
+- `@youtube t3ob_lqe0-c` · https://www.youtube.com/watch?v=t3ob_lqe0-c
+
+## "연예인 특혜 아니냐" 이지혜, 결국 딸 'SBS 연예대상' 특별 무대 철회 [투데이 '픽'/iMBC연예뉴스]
+- 채널 iMBC연예 · 조회수 96,607회 · 1일 전
+- `@youtube nneCofN6TfY` · https://www.youtube.com/watch?v=nneCofN6TfY
 
 
 
@@ -773,23 +775,6 @@
 - 사진(자유 이용, 출연자 설정환): `![설정환 · 사진 NewsInStar · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/%EC%84%A4%EC%A0%95%ED%99%98_%EB%B0%B0%EC%9A%B0.jpg)`
 
 85회 해라가 석진과의 파혼을 선언하자 집안이 술렁이고, 미란은 그 틈에 다음 수를 준비한다. 한편, 마침내 은설은 희정의 핸드폰을 손에 넣고 삭제된 내용을 복구에 나선다. 그사이 영훈은 정선의 가방 속에서 무언가를 발견하는데…
-
-## MBC 구해줘! 홈즈 — 12/24 22:00 방송
-- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37063
-- 보도자료 제목: [구해줘! 홈즈]  주우재X솔비X조민규, ‘아티스트의 집’ 임장! ‘원조 꽃미남 피아니스트’ 윤한 집 大공개!
-- 사진(자유 이용, 출연자 솔비): `![솔비 · 사진 TV10 · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/1/1d/Solbi_in_February_2026.png)`
-- 사진(자유 이용, 출연자 조민규): `![조민규 · 사진 무하wooriming_mucha · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/3/31/Jo_Mingyu_2019_2.jpg)`
-
-MBC [구해줘! 홈즈] 주우재X솔비X조민규, ‘아티스트의 집’ 임장! ‘원조 꽃미남 피아니스트’ 윤한 집 大공개! 그랜드 피아노 놓인 거실부터 음악이 일상인 아이들 방까지!
-MBC [구해줘! 홈즈] 침실 안에 아이들도 모르는 비밀의 방이?! 예술에 집중하기 위한 피아니스트의 특별한 공간 분리!
-MBC [구해줘! 홈즈] 1~3층은 갤러리, 윗층엔 3대가 산다?! 화가 가족의 청담동 갤러리 하우스 공개!
-24일(목) 방송되는 MBC ‘구해줘! 홈즈’(연출: 장효종, 김유진/이하 ‘홈즈’)에서는 ‘아티스트의 집’ 임장에 나선다.
-이날 방송에서는 다양한 분야에서 활동하는 아티스트들의 집을 찾아간다. 이번 임장에는 멀티 엔터테이너 주우재와 노래부터 미술, 문학까지 넘나드는 아티스트 솔비, 클래식과 대중음악을 아우르는 크로스오버 아티스트 포레스텔라 조민규가 함께한다. 예술가들의 개성과 취향이 담긴 집은 과연 어떤 모습일지 기대를 모은다.
-먼저 강남구 청담동에 자리한 3대가 함께 사는 갤러리 하우스가 소개된다. 1층부터 3층까지는 갤러리로 운영하고, 4층에는 화가인 딸 부부와 손녀딸이, 5층에는 화가인 어머니가 살고 있다. 집 곳곳에 작품들이 놓여 있어 마치 갤러리에 온 듯한 분위기를 자아낸다. 특히 5층 어머니의 집은 할머니의 공간이라는 생각이 들지 않을 만큼 감각적인 인테리어로 눈길을 끈다.
-다음으로 세 사람은 서초구 서래마을에 자리한 ‘꽃미남 피아니스트’ 윤한의 집으로 향한다. 거실에는 그랜드 피아노가 놓여 있고, 초대형 다이닝룸까지 갖춰져 있어 시선을 사로잡는다. 이를 본 주우재는 “인테리어 매거진에 나올 것 같다”며 감탄을 감추지 못한다. 윤한은 친한 동료들을 집에 초대해 거실에서 함께 연주를 즐긴다고 밝혀, 집에서도 이어지는 음악가의 일상을 전한다.
-특히 이 집은 아이들에게 방해받지 않고 온전히 예술에 집중할 수 있도록 부모와 아이들의 공간을 분리해 놀라움을 안긴다. 게다가 침실 안에는 아이들도 모르는 비밀의 방까지 숨어 있다고 해 호기심을 자극한다.
-한편, 윤한 부부의 공간뿐 아니라 아이들 방에도 다양한 악기들이 놓여 있어 눈길을 끈다. 어릴 때부터 자연스럽게 음악을 접할 수 있는 환경에 조민규는 어린 시절 어머니가 자신이 클래식을 하길 바라셨던 만큼, 집에서도 늘 음악과 함께했다고 전하며 공감을 표한다. 이어 솔비는 훗날 아이를 낳는다면 시키고 싶은 의외의 직업을 밝힌다. 과연 솔비가 꼽은 뜻밖의 직업은 무엇일지 관심이 쏠린다.
-MBC ‘구해줘! 홈즈’ 아티스트의 집 편은 오는 24일 목요일 밤 10시에 방송된다.
 
 ## EBS 지구 영웅 번개맨 — 12/24 방송
 - 출처: EBS 보도자료 · https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005751147
@@ -952,3 +937,5 @@ EBS는 대한민국 대표 의학 다큐멘터리 <명의> 1000회를 맞아 ‘
 [왔다! 내 손주] 흥부자 전성시대! 한,미 두 가문의 위대한 만남 (12월 24일 밤 9시 55분 EBS1)다음글
 [서장훈의 이웃집 백만장자] '누적 판매 1억 병
 
+---
+수집 실패: MBC 목록: timed out
