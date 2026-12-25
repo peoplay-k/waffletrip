@@ -5,14 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS1 '동행' 589회, 히말라야에서 온 씨름 형제의 겨울 훈련"
+title: KBS1 '동행' 589회, 히말라야에서 온 씨름 형제의 겨울 훈련
 source_name: ''
 source_url: ''
-summary: "KBS1 '동행'이 26일 저녁 6시 589회 '히말라야에서 온 씨름 형제'를 방송한다. 네팔에서 온 열두 살 요한이와 열한 살 율이가 천하장사를 꿈꾼다. 581회 출연 가족의 후기도 이어진다."
+summary: KBS1 '동행'이 26일 저녁 6시 589회 '히말라야에서 온 씨름 형제'를 방송한다. 네팔에서 온 열두 살 요한이와 열한 살 율이가
+  천하장사를 꿈꾼다. 581회 출연 가족의 후기도 이어진다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/accompany
-status: approved
+- https://program.kbs.co.kr/1tv/culture/accompany
+status: published
 photo: /img/ai/20261125_tv_kbs1-hwangshinhye-living-together-383.webp
+published_id: c-e44c03035d02a6ecfe9e0d3a05b35b1ccd767d6a
+published_on: '2026-12-26'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 동행 | 회차 · 제589화 '히말라야에서 온 씨름 형제'

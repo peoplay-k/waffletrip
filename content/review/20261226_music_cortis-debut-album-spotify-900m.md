@@ -5,14 +5,17 @@ category: music
 region: ''
 section: news
 kind: 해설
-title: "코르티스 데뷔 앨범, 스포티파이 누적 9억 회 재생 돌파"
+title: 코르티스 데뷔 앨범, 스포티파이 누적 9억 회 재생 돌파
 source_name: ''
 source_url: ''
-summary: "코르티스의 미니 1집 'COLOR OUTSIDE THE LINES'가 스포티파이 누적 재생 9억 회를 넘었다. 12월 22일 자 차트 기준 약 9억 153만 회다. 미니 2집 'GREENGREEN'은 미국 빌보드 200에 다시 올랐다."
+summary: 코르티스의 미니 1집 'COLOR OUTSIDE THE LINES'가 스포티파이 누적 재생 9억 회를 넘었다. 12월 22일 자 차트
+  기준 약 9억 153만 회다. 미니 2집 'GREENGREEN'은 미국 빌보드 200에 다시 올랐다.
 sources:
-  - https://enews.imbc.com/News/RetrieveNewsInfo/529310
-  - https://www.starnewskorea.com/music/2026/12/23/2026122308561485350
-status: approved
+- https://enews.imbc.com/News/RetrieveNewsInfo/529310
+- https://www.starnewskorea.com/music/2026/12/23/2026122308561485350
+status: published
+published_id: c-0c4b78672e356605ab814fd01fd30db33e5732ed
+published_on: '2026-12-26'
 ---
 그룹 코르티스의 데뷔 앨범이 스포티파이에서 누적 재생 9억 회를 넘었다. 마틴, 제임스, 주훈, 성현, 건호 다섯 명이 낸 첫 미니앨범이다.
 

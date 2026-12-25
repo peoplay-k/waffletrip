@@ -4,15 +4,18 @@ channel: travel
 region: vietnam
 section: flight
 kind: 해설
-title: "비엣피닉스항공, 하노이-까마우 직항 취항…까마우 공항 재개 첫날"
+title: 비엣피닉스항공, 하노이-까마우 직항 취항…까마우 공항 재개 첫날
 source_name: ''
 source_url: ''
-summary: "비엣피닉스항공이 하노이와 까마우를 잇는 직항 노선을 공식 취항했다. 까마우 공항이 확장·개선 공사를 마치고 운영을 재개한 첫날이다. 같은 날 에어버스 A321 항공기도 추가로 들여왔다."
+summary: 비엣피닉스항공이 하노이와 까마우를 잇는 직항 노선을 공식 취항했다. 까마우 공항이 확장·개선 공사를 마치고 운영을 재개한 첫날이다.
+  같은 날 에어버스 A321 항공기도 추가로 들여왔다.
 sources:
-  - https://www.vietnam.vn/ko/vietphoenixair-khai-truong-duong-bay-ha-noi-ca-mau
-  - https://www.vietnam.vn/ko/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-don-them-airbus-a321
-status: approved
+- https://www.vietnam.vn/ko/vietphoenixair-khai-truong-duong-bay-ha-noi-ca-mau
+- https://www.vietnam.vn/ko/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-don-them-airbus-a321
+status: published
 photo: /img/ai/20261214_vietnam_hanoi-hcmc-4th-busiest-domestic-route.webp
+published_id: c-26a3da51b92e6e86110718a2f08491198d2c2e8b
+published_on: '2026-12-26'
 ---
 베트남 비엣피닉스항공이 수도 하노이와 최남단 까마우를 잇는 직항 노선을 열었다. 까마우 공항이 공사를 마치고 다시 문을 연 바로 그날이다.
 

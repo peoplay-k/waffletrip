@@ -5,14 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS1 '동네 한 바퀴' 400화, 세 선현의 고장 경북 영천을 걷는다"
+title: KBS1 '동네 한 바퀴' 400화, 세 선현의 고장 경북 영천을 걷는다
 source_name: ''
 source_url: ''
-summary: "KBS1 '동네 한 바퀴'가 26일 저녁 7시 10분 400화 영천 편을 방송한다. 정몽주·박인로·최무선의 자취가 남은 고장을 걷는다. 철마를 만든 사람과 딸기 농부 같은 이웃도 만난다."
+summary: KBS1 '동네 한 바퀴'가 26일 저녁 7시 10분 400화 영천 편을 방송한다. 정몽주·박인로·최무선의 자취가 남은 고장을 걷는다.
+  철마를 만든 사람과 딸기 농부 같은 이웃도 만난다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/town2
-status: approved
+- https://program.kbs.co.kr/1tv/culture/town2
+status: published
 photo: /img/ai/20261201_tv_kbs1-forced-reading-club-ep1.webp
+published_id: c-a57c0d9c0f717a44af5c60c108e614e822405823
+published_on: '2026-12-26'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 동네 한 바퀴 | 회차 · 제400화 '세 개의 별을 품다'

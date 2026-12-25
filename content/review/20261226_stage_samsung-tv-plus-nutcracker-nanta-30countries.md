@@ -5,16 +5,19 @@ category: stage
 region: ''
 section: news
 kind: 보도자료
-title: "삼성 TV 플러스, 서울발레시어터 '호두까기 인형' 30개국 독점 공개"
+title: 삼성 TV 플러스, 서울발레시어터 '호두까기 인형' 30개국 독점 공개
 source_name: ''
 source_url: ''
-summary: "삼성전자가 무료 스트리밍 '삼성 TV 플러스'로 서울발레시어터의 '호두까기 인형'을 26일 30개국에 독점 공개한다. 내년 1월에는 넌버벌 공연 '난타'도 같은 서비스에 오른다. 드라마와 K팝 중심이던 채널이 공연 예술로 콘텐츠를 넓힌다."
+summary: 삼성전자가 무료 스트리밍 '삼성 TV 플러스'로 서울발레시어터의 '호두까기 인형'을 26일 30개국에 독점 공개한다. 내년 1월에는
+  넌버벌 공연 '난타'도 같은 서비스에 오른다. 드라마와 K팝 중심이던 채널이 공연 예술로 콘텐츠를 넓힌다.
 sources:
-  - https://www.reviewtimes.co.kr/news/articleView.html?idxno=13831
-  - https://www.fnnews.com/news/202612241808531591
-  - https://www.edaily.co.kr/News/Read?newsId=02765046645681800&mediaCodeNo=257
-status: approved
+- https://www.reviewtimes.co.kr/news/articleView.html?idxno=13831
+- https://www.fnnews.com/news/202612241808531591
+- https://www.edaily.co.kr/News/Read?newsId=02765046645681800&mediaCodeNo=257
+status: published
 photo: /img/ai/20261112_stage_seoul-ballet-theatre-nutcracker-jeju-arts-center.webp
+published_id: c-5061874cf206a501d5f03bacbd32a5ebffd79594
+published_on: '2026-12-26'
 ---
 삼성전자가 광고 기반 무료 스트리밍(FAST) 서비스 '삼성 TV 플러스'에서 한국 공연을 세계 시청자에게 선보인다. 26일 서울발레시어터의 '호두까기 인형'을 전 세계 30개국에 독점 공개한다.
 
