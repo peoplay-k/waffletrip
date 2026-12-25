@@ -8,7 +8,8 @@ kind: 해설
 title: 30일 한국영화 두 편 개봉…수지·이진욱 '실조찬'과 '신병 더 무비'
 source_name: ''
 source_url: ''
-summary: '''실조찬''과 ''신병 더 무비: 군병원에 귀신이 산다''가 30일 나란히 개봉한다. ''실조찬''은 수지가 처음 기획에 참여한 영화다. ''신병 더 무비''는 개봉 전 한국영화 예매율 1위에 올랐다.'
+summary: '''실조찬''과 ''신병 더 무비: 군병원에 귀신이 산다''가 30일 나란히 개봉한다. ''실조찬''은 수지가 처음 기획에 참여한
+  영화다. ''신병 더 무비''는 개봉 전 한국영화 예매율 1위에 올랐다.'
 sources:
 - https://www.topstarnews.net/news/articleView.html?idxno=16307068
 - https://enews.imbc.com/News/RetrieveNewsInfo/528933
@@ -16,9 +17,10 @@ sources:
 - https://enews.imbc.com/News/RetrieveNewsInfo/528860
 - https://ent.sbs.co.kr/news/article.do?article_id=E10010326245
 - https://news.google.com/rss/articles/CBMibkFVX3lxTE82ekd1MmM5ell0Y0VBY0swR3pCXzB6NXk2SlpRbVhQSVlLM083clh5WjRuTVhyaWRTQ1hPNXpyMVZPZE1jYmtpMUVocy1EaXdlUzIzb29wY3VrWDR1QmRrODh6WG5GRG9NN2JRVkJR?oc=5
-status: approved
+status: published
+published_id: c-5de7752e3dfb9e688c4ce86bb5f942afc5dfb0fd
+published_on: '2026-12-26'
 ---
-
 연말 극장가에 한국영화 두 편이 같은 날 걸린다. '실연당한 사람들을 위한 일곱 시 조찬모임'(이하 '실조찬')과 '신병 더 무비: 군병원에 귀신이 산다'가 30일 개봉한다.
 
 ![이진욱 · 사진 dramax iHQ · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/4/4e/%EB%93%9C%EB%9D%BC%EB%A7%A5%EC%8A%A4_%EA%B5%BF%EB%B0%94%EC%9D%B4%EB%AF%B8%EC%8A%A4%ED%84%B0%EB%B8%94%EB%9E%99_ID_-_%EC%9D%B4%EC%A7%84%EC%9A%B1.jpg)

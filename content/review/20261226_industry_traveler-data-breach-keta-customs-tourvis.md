@@ -7,16 +7,18 @@ kind: 해설
 title: K-ETA 이어 관세청·투어비스까지…여행자 개인정보 유출 잇따라
 source_name: ''
 source_url: ''
-summary: 법무부 전자여행허가 누리집에서 외국인 약 1만2000명의 정보가 유출됐다. 관세청 휴대품 신고시스템도 해킹돼 약 86만 명분 노출이 추정된다. 여행 플랫폼 투어비스에서도 고객 정보가 새 나갔다.
+summary: 법무부 전자여행허가 누리집에서 외국인 약 1만2000명의 정보가 유출됐다. 관세청 휴대품 신고시스템도 해킹돼 약 86만 명분 노출이
+  추정된다. 여행 플랫폼 투어비스에서도 고객 정보가 새 나갔다.
 sources:
 - https://www.khan.co.kr/article/202612142018001
 - https://www.hankookilbo.com/news/article/amp/A2026121420390000264
 - https://www.ppss.kr/news/articleView.html?idxno=328657
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500980
-status: approved
+status: published
 photo: /img/ai/20261114_thailand_thai-airways-passenger-data-breach.webp
+published_id: c-d048548fb8ba90a67231ffcdf1e57ca5860b7213
+published_on: '2026-12-26'
 ---
-
 여행자 개인정보를 다루는 시스템이 잇따라 뚫리고 있다. 이달 들어 정부 출입국 시스템과 세관 신고시스템, 민간 여행 플랫폼에서 차례로 유출 사고가 확인됐다.
 
 입국 허가부터 세관 신고, 항공권 예약까지 여행의 전 과정이 공격 대상이 된 셈이다.

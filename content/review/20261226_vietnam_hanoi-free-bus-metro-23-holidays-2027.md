@@ -7,15 +7,17 @@ kind: 해설
 title: 하노이, 2027년 공휴일·설 연휴 23일 버스·도시철도 무료…버스 노선도 조정
 source_name: ''
 source_url: ''
-summary: 하노이시가 2027년 공휴일과 설 연휴 23일 동안 대중교통 요금을 받지 않는다. 보조금 버스 전 노선과 도시철도 2개 노선이 대상이다. 25일부터 5번·39번 버스 종점은 옌소 버스터미널로 바뀌었다.
+summary: 하노이시가 2027년 공휴일과 설 연휴 23일 동안 대중교통 요금을 받지 않는다. 보조금 버스 전 노선과 도시철도 2개 노선이 대상이다.
+  25일부터 5번·39번 버스 종점은 옌소 버스터미널로 바뀌었다.
 sources:
 - https://www.vietnam.vn/ko/ha-noi-mien-ve-xe-buyt-tau-dien-trong-23-ngay-le-tet-nam-2027
 - https://www.vietnam.vn/ko/ha-noi-dieu-chinh-lo-trinh-3-tuyen-xe-buyt-hanh-khach-can-chu-y
 - https://www.vietnam.vn/ko/ha-noi-tang-cuong-xe-buyt-dien-dieu-chinh-lo-trinh-3-tuyen-buyt
-status: approved
+status: published
 photo: /img/ai/20261127_vietnam_hanoi-metro-bonds-yooshin-design.webp
+published_id: c-7651bc931eb69977f8b7b55fec97b5f07a0035d9
+published_on: '2026-12-26'
 ---
-
 하노이 대중교통이 내년 명절마다 무료가 된다.
 하노이시는 2027년 공휴일과 설(음력 춘절) 연휴 23일 동안 요금을 면제할 예정이다.
 시민과 관광객 모두 대상이다.

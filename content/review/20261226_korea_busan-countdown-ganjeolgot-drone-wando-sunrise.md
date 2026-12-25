@@ -7,16 +7,18 @@ kind: 해설
 title: 광안리 '카운트다운 부산'·간절곶 드론 1800대 명화·완도 명사십리 해맞이
 source_name: ''
 source_url: ''
-summary: 부산 수영구가 31일 광안리해수욕장에서 '2027 카운트다운 부산'을 연다. 울산 간절곶에선 새해 첫날 드론 1800대가 세계 명화를 그린다. 완도는 1월 1일 오전 6시 30분 신지 명사십리에서 해맞이 행사를 연다.
+summary: 부산 수영구가 31일 광안리해수욕장에서 '2027 카운트다운 부산'을 연다. 울산 간절곶에선 새해 첫날 드론 1800대가 세계 명화를
+  그린다. 완도는 1월 1일 오전 6시 30분 신지 명사십리에서 해맞이 행사를 연다.
 sources:
 - https://wowtoday.co.kr/View.aspx?No=4370629
 - https://www.specialtimes.co.kr/news/articleView.html?idxno=502377
 - https://www.yna.co.kr/view/AKR20261224091200057
 - https://www.tournews21.com/news/articleView.html?idxno=151170
-status: approved
+status: published
 photo: /img/ai/20261101_korea_busan-bukhang-bukangi-ecotour.webp
+published_id: c-24c9cccf5e4f8b2ff9965c503beb07b608129f7d
+published_on: '2026-12-26'
 ---
-
 부산 광안리해수욕장이 올해 마지막 밤의 무대가 된다.
 부산 수영구는 31일 광안리해수욕장 일원에서 '2027 카운트다운 부산'을 연다고 밝혔다.
 부산의 대표 연말 축제다.

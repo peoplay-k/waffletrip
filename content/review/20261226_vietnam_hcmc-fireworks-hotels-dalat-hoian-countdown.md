@@ -7,17 +7,19 @@ kind: 해설
 title: 호찌민 불꽃 명당 호텔 거의 만실…달랏·호이안도 31일 밤 새해맞이
 source_name: ''
 source_url: ''
-summary: 호찌민 5성급 호텔의 불꽃 조망 객실이 새해 연휴를 앞두고 거의 찼다. 테이블당 최소 2000만 동인 불꽃 명당 레스토랑도 일찌감치 마감됐다. 달랏은 31일 꽃 축제 폐막과 카운트다운을, 호이안은 문화예술 행사를 연다.
+summary: 호찌민 5성급 호텔의 불꽃 조망 객실이 새해 연휴를 앞두고 거의 찼다. 테이블당 최소 2000만 동인 불꽃 명당 레스토랑도 일찌감치
+  마감됐다. 달랏은 31일 꽃 축제 폐막과 카운트다운을, 호이안은 문화예술 행사를 연다.
 sources:
 - https://www.vietnam.vn/ko/thue-khach-san-5-sao-xem-phao-hoa-o-tp-hcm-phan-lon-la-khach-ngoai
 - https://www.vietnam.vn/ko/gia-bua-toi-view-trieu-do-xem-phao-hoa-tp-hcm
 - https://www.vietnam.vn/ko/phong-phu-tiec-giang-sinh-countdown-tai-trung-tam-tphcm
 - https://www.vietnam.vn/ko/festival-hoa-da-lat-2026-bien-doi-dien-mao-san-khau-san-sang-chao-nam-moi-2027
 - https://www.vietnam.vn/ko/pho-co-lang-nghe-hoi-an-ron-rang-don-nam-moi-2027
-status: approved
+status: published
 photo: /img/ai/20261025_vietnam_hoian-quiet-season.webp
+published_id: c-312ad5c29df0158571e417935fcf2a9a83dc8cba
+published_on: '2026-12-26'
 ---
-
 호찌민의 새해맞이 명당은 이미 주인이 정해졌다.
 2027년 새해 연휴 기간 호찌민 5성급 호텔 상당수가 거의 만실이다.
 강 전망과 불꽃놀이를 볼 수 있는 객실이다.

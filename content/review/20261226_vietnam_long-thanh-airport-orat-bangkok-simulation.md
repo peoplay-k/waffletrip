@@ -7,16 +7,18 @@ kind: 해설
 title: 롱탄 국제공항, 실제 항공기로 '방콕발' 모의 운항…승객 역할 200명 투입
 source_name: ''
 source_url: ''
-summary: 베트남공항공사가 25일 롱탄 국제공항에서 실제 항공기로 모의 운항을 했다. 방콕발 국제선을 가정해 승객 역할 200명과 모의 수하물 200개를 썼다. 호찌민시는 46km가 넘는 투티엠-롱탄 철도 노선 계획도 승인했다.
+summary: 베트남공항공사가 25일 롱탄 국제공항에서 실제 항공기로 모의 운항을 했다. 방콕발 국제선을 가정해 승객 역할 200명과 모의 수하물
+  200개를 썼다. 호찌민시는 46km가 넘는 투티엠-롱탄 철도 노선 계획도 승인했다.
 sources:
 - https://www.vietnam.vn/ko/sang-nay-san-bay-long-thanh-to-chuc-chuyen-bay-orat-bang-tau-bay-thuc-te-voi-hanh-trinh-gia-dinh-bangkok-long-thanh
 - https://www.vietnam.vn/ko/san-bay-long-thanh-to-chuc-chuyen-bay-thuc-hanh-orat-mo-phong-chang-quoc-te-bangkok
 - https://ko.laodong.vn/xa-hoi/tphcm-chap-thuan-phuong-an-tuyen-duong-sat-thu-thiem-long-thanh-dai-hon-46-km-1822114.ldo
 - https://news.google.com/rss/articles/CBMicEFVX3lxTFA5QmhiWk8zd0JSMXpxcHp3WG9WN0xNbzZmOXVvcDRta1lOM0RxYTNha1FFX1ZKTktTNGd3ZWxRb3ZXcm45UnFhM1o0ZXNkXzFCTXE5THVyc0hEZ0taNGlrOGd4bUZBRjVBMTJHbHFkT1Y?oc=5
-status: approved
+status: published
 photo: /img/ai/20261120_vietnam_long-thanh-airport-34-airlines-delay.webp
+published_id: c-b3020cf5707b0aaa05eedec6bee5c5cbc3f380c6
+published_on: '2026-12-26'
 ---
-
 베트남 동나이성 롱탄 국제공항이 실전 연습에 들어갔다.
 베트남공항공사(ACV)는 25일 아침 롱탄 국제공항에서 실제 항공기로 ORAT 비행을 했다.
 ORAT는 운영 준비와 공항 이전을 점검하는 프로그램이다.

@@ -7,17 +7,19 @@ kind: 해설
 title: 성탄절 제주 강풍·대설에 항공편 결항…제주도 비상 1단계 가동
 source_name: ''
 source_url: ''
-summary: 25일 제주 전역에 강풍이 불어 항공편이 한때 모두 결항됐다. 대설·강풍·한파·풍랑 특보가 겹치자 제주도는 비상 1단계를 가동했다. 전라 서해안엔 최대 30cm 이상 눈이 예보됐다.
+summary: 25일 제주 전역에 강풍이 불어 항공편이 한때 모두 결항됐다. 대설·강풍·한파·풍랑 특보가 겹치자 제주도는 비상 1단계를 가동했다.
+  전라 서해안엔 최대 30cm 이상 눈이 예보됐다.
 sources:
 - https://www.khan.co.kr/article/202612251725001
 - https://biz.heraldcorp.com/article/10980404
 - https://www.jejusori.net/news/articleView.html?idxno=509674
 - https://www.ppss.kr/news/articleView.html?idxno=328647
 - https://www.mhns.co.kr/news/articleView.html?idxno=773786
-status: approved
+status: published
 photo: /img/ai/20261129_jeju_gale-64-flights-cancelled.webp
+published_id: c-d73de6216b91f1841cb54b2b6556caaa49bfe6d1
+published_on: '2026-12-26'
 ---
-
 성탄절 제주 하늘길이 막혔다.
 25일 제주 전 지역에 강풍이 불었다.
 다른 지역을 오가는 항공편 운항에 차질이 생겼다.

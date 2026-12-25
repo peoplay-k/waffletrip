@@ -8,13 +8,15 @@ kind: 보도자료
 title: EBS 다큐 '우리의 도전은 멈추지 않아!', 로봇 대회에 나선 고교생 12명
 source_name: ''
 source_url: ''
-summary: 'EBS1이 26일 오후 3시 다큐 ''우리의 도전은 멈추지 않아! : 2026 로보틱스 챌린지''를 방송한다. 일반계 고교생 12명이 두 팀으로 로봇 대회에 도전한다. 올해 대회 주제는 ''보건 위기''다.'
+summary: 'EBS1이 26일 오후 3시 다큐 ''우리의 도전은 멈추지 않아! : 2026 로보틱스 챌린지''를 방송한다. 일반계 고교생 12명이
+  두 팀으로 로봇 대회에 도전한다. 올해 대회 주제는 ''보건 위기''다.'
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005754182
-status: approved
+status: published
 photo: /img/ai/20261020_tv_ebs-ai-jeffdean.webp
+published_id: c-64d652369d5e5370c95ec0b25d18bfe2aeb88e53
+published_on: '2026-12-26'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 우리의 도전은 멈추지 않아! : 2026 로보틱스 챌린지 | 형식 · 다큐멘터리
 > 방송 · 2026년 12월 26일(토) 오후 3시

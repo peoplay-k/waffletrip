@@ -7,16 +7,18 @@ kind: 해설
 title: 질병청, 연말 해외여행객에 뎅기열 주의…올해 국내 환자 148명, 34.5% 늘어
 source_name: ''
 source_url: ''
-summary: 질병관리청이 연말 해외여행객에게 뎅기열 예방수칙을 당부했다. 올해 국내 환자는 19일 기준 148명으로 34.5% 늘었다. 캄보디아 현지 환자는 132% 증가했다.
+summary: 질병관리청이 연말 해외여행객에게 뎅기열 예방수칙을 당부했다. 올해 국내 환자는 19일 기준 148명으로 34.5% 늘었다. 캄보디아
+  현지 환자는 132% 증가했다.
 sources:
 - https://www.newsis.com/view/NISX20261224_0003922501
 - https://www.khan.co.kr/article/202612241126001
 - https://www.hankyung.com/article/202612240225i
 - https://go.seoul.co.kr/news/prnewsView.php?id=463887
-status: approved
+status: published
 photo: /img/ai/20261212_hawaii_oahu-dengue-case-wind-advisory.webp
+published_id: c-d8b80bc0f6b050e3dfc5661e29133e270a49e467
+published_on: '2026-12-26'
 ---
-
 연말 해외여행을 앞두고 뎅기열 경고가 나왔다. 중남미와 동남아시아에서 환자가 빠르게 늘고 있어서다.
 
 질병관리청은 24일 유행국가에 머무는 재외국민과 해외여행객에게 예방수칙을 지켜 달라고 당부했다. 뎅기열은 모기가 옮기는 감염병이다.

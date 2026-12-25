@@ -7,7 +7,8 @@ kind: 해설
 title: 제7차 공항개발계획안에 인천 반발…'여객 수요 재검증·5단계 확장' 요구
 source_name: ''
 source_url: ''
-summary: 제7차 공항개발 종합계획안을 두고 인천 지역 반발이 커졌다. 인천공항발전협의회는 계획안의 전면 재검토를 촉구했다. 쟁점은 여객 수요 전망과 5단계 확장 시기다.
+summary: 제7차 공항개발 종합계획안을 두고 인천 지역 반발이 커졌다. 인천공항발전협의회는 계획안의 전면 재검토를 촉구했다. 쟁점은 여객 수요
+  전망과 5단계 확장 시기다.
 sources:
 - https://www.kyeongin.com/article/1777148
 - https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045115
@@ -15,10 +16,11 @@ sources:
 - https://www.viva100.com/article/20261224500085
 - https://www.incheonilbo.com/news/articleView.html?idxno=1339935
 - https://news.google.com/rss/articles/CBMiW0FVX3lxTE1weDUzNm5aQ21Uc3g0c3BNQzVyUHhIOEJmTmpVSHVBY0tRWFhMN1B4RzljNS1BTnBqRENvLXh4SkhNb01kQ3laa3RlbEFPMG5HZWJPTFhPb24wV1k?oc=5
-status: approved
+status: published
 photo: /img/ai/20261130_industry_7th-airport-plan-hearing-dec7.webp
+published_id: c-2cda6607009d6cd2ceca424bea268eae59cf353a
+published_on: '2026-12-26'
 ---
-
 정부의 새 공항개발 계획을 두고 인천 지역이 반발하고 있다. 인천공항의 장래 여객 수요를 낮춰 잡고, 확장 사업의 시기도 못 박지 않았다는 이유다.
 
 국토교통부는 7일 2026~2030년 '제7차 공항개발 종합계획안'을 공개했다. 정부는 이 계획을 연내 고시할 예정이다.
