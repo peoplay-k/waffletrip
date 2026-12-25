@@ -7,17 +7,19 @@ kind: 해설
 title: 통영중앙시장·군산 대야시장, 2027년 문화관광형시장 육성사업 선정
 source_name: ''
 source_url: ''
-summary: 통영중앙전통시장과 군산 대야전통시장이 2027년 문화관광형시장 육성사업에 뽑혔다. 중소벤처기업부 공모를 통과했고 3년간 국비 등을 받는다. 통영은 최대 20억 원, 군산은 6억 원 규모다.
+summary: 통영중앙전통시장과 군산 대야전통시장이 2027년 문화관광형시장 육성사업에 뽑혔다. 중소벤처기업부 공모를 통과했고 3년간 국비 등을
+  받는다. 통영은 최대 20억 원, 군산은 6억 원 규모다.
 sources:
-  - https://www.newsis.com/view/NISX20261225_0003923977
-  - https://www.viva100.com/article/20261225500070
-  - https://www.hansannews.com/news/articleView.html?idxno=108871
-  - https://news.mtn.co.kr/article/2026122417383657319
-  - http://www.jlmaeil.com/default/index_view_page.php?part_idx=184&idx=309759
-status: approved
+- https://www.newsis.com/view/NISX20261225_0003923977
+- https://www.viva100.com/article/20261225500070
+- https://www.hansannews.com/news/articleView.html?idxno=108871
+- https://news.mtn.co.kr/article/2026122417383657319
+- http://www.jlmaeil.com/default/index_view_page.php?part_idx=184&idx=309759
+status: published
 photo: /img/ai/20261208_korea_boryeong-culture-tourism-foundation-jan.webp
+published_id: c-ab285c82f7bbc5932f81aee0c94e7d018b3b13e7
+published_on: '2026-12-26'
 ---
-
 경남 통영과 전북 군산의 전통시장이 관광형 시장으로 탈바꿈한다. 중소벤처기업부의 2027년 문화관광형시장 육성사업에 두 곳이 나란히 선정됐다.
 
 통영시는 24일 통영중앙전통시장이 중기부 주관 '2027년도 전통시장 및 상점가 활성화 지원사업' 공모에서 문화관광형시장 육성사업에 최종 선정됐다고 밝혔다. 3년간 최대 20억 원을 지원받는다. 정점식 의원실은 이 가운데 국비 10억 원을 확보했다고 설명했다.

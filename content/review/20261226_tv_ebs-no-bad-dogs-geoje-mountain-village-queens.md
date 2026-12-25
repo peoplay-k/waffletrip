@@ -5,16 +5,18 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '세상에 나쁜 개는 없다' 거제 산골마을, 열네 마리 견공의 왕좌 쟁탈전"
+title: EBS '세상에 나쁜 개는 없다' 거제 산골마을, 열네 마리 견공의 왕좌 쟁탈전
 source_name: ''
 source_url: ''
-summary: EBS1 '세상에 나쁜 개는 없다'가 26일 밤 10시 거제도 산골마을 편을 방송한다. 두 집 사이에 개들만 아는 경계선이 생겼다. 설쌤이 열네 마리의 관계를 풀러 간다.
+summary: EBS1 '세상에 나쁜 개는 없다'가 26일 밤 10시 거제도 산골마을 편을 방송한다. 두 집 사이에 개들만 아는 경계선이 생겼다.
+  설쌤이 열네 마리의 관계를 풀러 간다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005751103
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005751103
+status: published
 photo: /img/ai/20261114_tv_ebs-no-bad-dogs-survivors.webp
+published_id: c-755951ea124f84e686174245906f0dfc72b2a2b0
+published_on: '2026-12-26'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세상에 나쁜 개는 없다 | 주제 · 산골마을 여왕들의 왕좌 쟁탈전
 > 방송 · 2026년 12월 26일(토) 밤 10시

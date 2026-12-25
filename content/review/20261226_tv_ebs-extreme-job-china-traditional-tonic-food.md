@@ -5,16 +5,18 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '극한직업' 중국 전통 보양식, 3,000명 식당의 거위구이부터 170년 통돼지찜까지"
+title: EBS '극한직업' 중국 전통 보양식, 3,000명 식당의 거위구이부터 170년 통돼지찜까지
 source_name: ''
 source_url: ''
-summary: EBS1 '극한직업'이 26일 밤 9시 5분 중국 전통 보양식 편을 방송한다. 광둥성 거위구이와 통돼지찜, 산둥성 항아리 닭찜을 만든다. 전통을 지키는 사람들의 현장을 찾아간다.
+summary: EBS1 '극한직업'이 26일 밤 9시 5분 중국 전통 보양식 편을 방송한다. 광둥성 거위구이와 통돼지찜, 산둥성 항아리 닭찜을 만든다.
+  전통을 지키는 사람들의 현장을 찾아간다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005754184
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005754184
+status: published
 photo: /img/ai/20261128_tv_ebs-extreme-job-yearend.webp
+published_id: c-d762108af68c248966821fa0ce5abe6a367604e7
+published_on: '2026-12-26'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 극한직업 | 주제 · 중국의 전통 보양식
 > 방송 · 2026년 12월 26일(토) 밤 9시 5분

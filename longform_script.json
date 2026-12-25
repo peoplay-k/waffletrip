@@ -3,7 +3,7 @@
     "kind": "title",
     "narration": "안녕하세요, 피플로드입니다. 이번 주 여행 뉴스를 정리해 드립니다.",
     "headline": "이번 주 여행 뉴스",
-    "sub": "2026년 12월 25일 · 피플로드",
+    "sub": "2026년 12월 26일 · 피플로드",
     "cover": {
       "regions": [
         "일본",
@@ -13,9 +13,9 @@
         "제주",
         "괌"
       ],
-      "count": 17,
+      "count": 16,
       "photos": [
-        "assets/photos/vietnam/PEO_3317.webp",
+        "assets/photos/vietnam/PEO_3319.webp",
         "assets/photos/jeju/DSC01484.webp"
       ]
     }
@@ -25,7 +25,7 @@
     "rows": [
       [
         "일본",
-        "100 JPY = 약 827원"
+        "100 JPY = 약 825원"
       ],
       [
         "베트남",
@@ -41,15 +41,15 @@
       ],
       [
         "괌",
-        "1 USD = 약 1,339원"
+        "1 USD = 약 1,335원"
       ],
       [
         "사이판",
-        "1 USD = 약 1,339원"
+        "1 USD = 약 1,335원"
       ],
       [
         "하와이",
-        "1 USD = 약 1,339원"
+        "1 USD = 약 1,335원"
       ],
       [
         "코타키나발루",
@@ -57,10 +57,10 @@
       ],
       [
         "라오스",
-        "100 LAK = 약 5.9원"
+        "100 LAK = 약 6.0원"
       ]
     ],
-    "narration": "먼저 오늘의 환율입니다. 일본은 100 JPY = 약 827원, 베트남은 100 VND = 약 5.1원, 태국은 1 THB = 약 39.3원. 환율과 날씨는 저희가 매일 직접 만드는 값입니다."
+    "narration": "먼저 오늘의 환율입니다. 일본은 100 JPY = 약 825원, 베트남은 100 VND = 약 5.1원, 태국은 1 THB = 약 39.3원. 환율과 날씨는 저희가 매일 직접 만드는 값입니다."
   },
   {
     "kind": "section",
@@ -102,7 +102,7 @@
     "region": "vietnam",
     "count": 3,
     "narration": "베트남 소식입니다.",
-    "photo": "assets/photos/vietnam/n_PEO_6574_a57e72.webp"
+    "photo": "assets/photos/vietnam/PEO_3327.webp"
   },
   {
     "kind": "story",
@@ -112,7 +112,7 @@
     "summary": "클룩과 '차파-통킨 헤리티지 익스프레스'가 2027년까지 협력 협약을 맺었다. 하노이~라오까이 노선은 2027년 업그레이드가 추진된다. 흐엉 사원 케이블카는 16% 넘는 인상안에 동결 요청이 나왔다",
     "outlet": "",
     "narration": "클룩과 '차파-통킨 헤리티지 익스프레스'가 2027년까지 협력 협약을 맺었다. 하노이~라오까이 노선은 2027년 업그레이드가 추진된다.",
-    "photo": "assets/photos/vietnam/PEO_3318.webp"
+    "photo": "assets/photos/vietnam/n_PEO_2572_76cbff.webp"
   },
   {
     "kind": "story",
@@ -122,7 +122,7 @@
     "summary": "다낭시 인민위원회가 관광객용 2층 오픈탑 버스 노선 3개를 추가했다. 시외버스 노선 일부는 관광객 전용 노선으로 바뀐다. 다낭 버스망은 시내 34개·관광 전용 4개·시외 2개 등 40개 노선이다",
     "outlet": "",
     "narration": "다낭시 인민위원회가 관광객용 2층 오픈탑 버스 노선 3개를 추가했다. 시외버스 노선 일부는 관광객 전용 노선으로 바뀐다.",
-    "photo": "assets/photos/vietnam/n_PEO_0018_260e6c.webp"
+    "photo": "assets/photos/vietnam/n_PEO_0010_fcfbb9.webp"
   },
   {
     "kind": "story",
@@ -231,39 +231,29 @@
     "kind": "section",
     "name": "괌",
     "region": "guam",
-    "count": 3,
+    "count": 2,
     "narration": "괌 소식입니다.",
-    "photo": "assets/photos/guam/n_PEO_9104_9648da.webp"
+    "photo": "assets/photos/guam/n_PEO_0563_f669b3.webp"
   },
   {
     "kind": "story",
     "n": 1,
-    "total": 3,
+    "total": 2,
     "headline": "괌, 하갓냐 만·이파오 해변 두 곳서 새해 자정 불꽃…유나이티드 성탄 선물 4년째",
     "summary": "괌이 하갓냐 만과 이파오 해변 두 곳에서 무료 자정 불꽃으로 2027년을 맞는다. 호텔 행사와 한국 여행이 걸린 사진 공모전도 열린다. 유나이티드항공 괌 조종사들은 4년째 성탄 선물 525개를 나른다",
     "outlet": "",
     "narration": "괌이 하갓냐 만과 이파오 해변 두 곳에서 무료 자정 불꽃으로 2027년을 맞는다. 호텔 행사와 한국 여행이 걸린 사진 공모전도 열린다.",
-    "photo": "assets/photos/guam/n__MG_1698_67137a.webp"
+    "photo": "assets/photos/guam/n_IMG_2919_453d82.webp"
   },
   {
     "kind": "story",
     "n": 2,
-    "total": 3,
+    "total": 2,
     "headline": "괌공항, 임시 상업시설 운영안 승인…유나이티드는 괌 노선에 무료 스타링크 와이파이",
     "summary": "괌국제공항공사가 '임시 상업시설 운영 프로그램'을 승인했다. 유나이티드항공은 괌 기반 '맥스 8' 기재에 스타링크 와이파이를 달았다. 괌 정부는 크리스마스이브와 12월 31일을 공휴일로 정했다",
     "outlet": "",
     "narration": "괌국제공항공사가 '임시 상업시설 운영 프로그램'을 승인했다. 유나이티드항공은 괌 기반 '맥스 8' 기재에 스타링크 와이파이를 달았다.",
     "photo": "assets/photos/guam/n_PEO_0448_08632b.webp"
-  },
-  {
-    "kind": "story",
-    "n": 3,
-    "total": 3,
-    "headline": "괌, 겨울 골프 패키지에 부력보조복 협업까지…리조트도 성인 취향으로",
-    "summary": "노랑풍선이 괌정부관광청과 동계 '괌 골프 패키지'를 내놓았다. PIC 괌은 부력보조복 브랜드 썸쓰와 공동 마케팅에 들어갔다. 일부 리조트는 20대 손님이 늘며 객실과 시설을 바꿨다",
-    "outlet": "",
-    "narration": "노랑풍선이 괌정부관광청과 동계 '괌 골프 패키지'를 내놓았다. PIC 괌은 부력보조복 브랜드 썸쓰와 공동 마케팅에 들어갔다.",
-    "photo": "assets/photos/guam/n_IMG_3016_5fcbc9.webp"
   },
   {
     "kind": "title",
