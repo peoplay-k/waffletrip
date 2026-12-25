@@ -4,18 +4,20 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "'2027 코리아그랜드세일' 개막…내년 2월 13일까지 53일, 1800여 기업 참여"
+title: '''2027 코리아그랜드세일'' 개막…내년 2월 13일까지 53일, 1800여 기업 참여'
 source_name: ''
 source_url: ''
-summary: "문화체육관광부가 '2027 코리아그랜드세일'을 23일 열었다. 2월 13일까지 53일간 1800여 개 기업이 할인권 35만 장을 푼다. 방한 외국인 2000만 명 시대의 첫 겨울 쇼핑관광축제다."
+summary: 문화체육관광부가 '2027 코리아그랜드세일'을 23일 열었다. 2월 13일까지 53일간 1800여 개 기업이 할인권 35만 장을 푼다.
+  방한 외국인 2000만 명 시대의 첫 겨울 쇼핑관광축제다.
 sources:
 - https://www.ytn.co.kr/_ln/0106_202612231405447085
 - https://www.newspim.com/news/view/20261223000172
 - https://www.asiatoday.co.kr/kn/view.php?key=20261223010009702
 - https://www.fnnews.com/news/202612230301146816
 - https://www.welfarenews.net/news/articleView.html?idxno=213753
-status: approved
+status: duplicate
 photo: /img/ai/20261223_industry_korea-grand-sale-2027-opens.webp
+duplicate_of: 20261223_industry_korea-grand-sale-2027-opens.md
 ---
 문화체육관광부가 외국인 관광객 대상 쇼핑관광축제 '2027 코리아그랜드세일'을 열었다.
 23일 시작해 내년 2월 13일까지 53일간 이어진다.

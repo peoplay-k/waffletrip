@@ -15,7 +15,7 @@
       ],
       "count": 17,
       "photos": [
-        "assets/photos/vietnam/PEO_3322.webp",
+        "assets/photos/vietnam/PEO_3317.webp",
         "assets/photos/jeju/DSC01484.webp"
       ]
     }
@@ -102,7 +102,7 @@
     "region": "vietnam",
     "count": 3,
     "narration": "베트남 소식입니다.",
-    "photo": "assets/photos/vietnam/PEO_3330.webp"
+    "photo": "assets/photos/vietnam/n_PEO_6574_a57e72.webp"
   },
   {
     "kind": "story",
@@ -112,7 +112,7 @@
     "summary": "클룩과 '차파-통킨 헤리티지 익스프레스'가 2027년까지 협력 협약을 맺었다. 하노이~라오까이 노선은 2027년 업그레이드가 추진된다. 흐엉 사원 케이블카는 16% 넘는 인상안에 동결 요청이 나왔다",
     "outlet": "",
     "narration": "클룩과 '차파-통킨 헤리티지 익스프레스'가 2027년까지 협력 협약을 맺었다. 하노이~라오까이 노선은 2027년 업그레이드가 추진된다.",
-    "photo": "assets/photos/vietnam/n_PEO_6585_ff8ec7.webp"
+    "photo": "assets/photos/vietnam/PEO_3318.webp"
   },
   {
     "kind": "story",
@@ -122,7 +122,7 @@
     "summary": "다낭시 인민위원회가 관광객용 2층 오픈탑 버스 노선 3개를 추가했다. 시외버스 노선 일부는 관광객 전용 노선으로 바뀐다. 다낭 버스망은 시내 34개·관광 전용 4개·시외 2개 등 40개 노선이다",
     "outlet": "",
     "narration": "다낭시 인민위원회가 관광객용 2층 오픈탑 버스 노선 3개를 추가했다. 시외버스 노선 일부는 관광객 전용 노선으로 바뀐다.",
-    "photo": "assets/photos/vietnam/n_PEO_0010_fcfbb9.webp"
+    "photo": "assets/photos/vietnam/n_PEO_0018_260e6c.webp"
   },
   {
     "kind": "story",
@@ -204,6 +204,15 @@
     "kind": "story",
     "n": 1,
     "total": 3,
+    "headline": "제주관광공사, 국내여행안내사협회 총회서 2028 G20 정상회의 제주 유치 기념행사",
+    "summary": "제주관광공사가 23일 국내여행안내사협회 정기총회에서 2028 G20 정상회의 제주 유치 기념행사를 열었다. 앞서 21일에는 제주 MICE업계가 같은 목표로 정기회의를 가졌다. 제주 관광업계의 유치 움직임이 현장 인력까지 번지고 있다",
+    "outlet": "",
+    "narration": "제주관광공사가 23일 국내여행안내사협회 정기총회에서 2028 G20 정상회의 제주 유치 기념행사를 열었다. 앞서 21일에는 제주 MICE업계가 같은 목표로 정기회의를 가졌다."
+  },
+  {
+    "kind": "story",
+    "n": 2,
+    "total": 3,
     "headline": "서귀포향토오일시장, 문화관광형 시장 선정…새별오름 옆엔 농어촌휴양단지 추진",
     "summary": "서귀포향토오일시장이 '문화관광형 전통시장 육성사업'에 선정됐다. 2029년까지 3년간 총 20억 원이 들어간다. 새별오름 인근엔 360억 원 규모 휴양단지 승인 신청이 들어왔다",
     "outlet": "",
@@ -211,7 +220,7 @@
   },
   {
     "kind": "story",
-    "n": 2,
+    "n": 3,
     "total": 3,
     "headline": "제주 '전기차로 그린 드라이브' 1700명 참여…만족 98.8%, 대여료는 과제",
     "summary": "제주 '전기차로 Green Drive' 캠페인에 관광객 1700명이 참여했다. 만족도 조사에서 98.8%가 만족한다고 답했다. 93.2%는 다음에도 전기차 렌터카를 타겠다고 했다",
@@ -219,21 +228,12 @@
     "narration": "제주 '전기차로 Green Drive' 캠페인에 관광객 1700명이 참여했다. 만족도 조사에서 98.8%가 만족한다고 답했다."
   },
   {
-    "kind": "story",
-    "n": 3,
-    "total": 3,
-    "headline": "제주 '해녀마을 스테이' 올해 2700여 명 참여…매출 약 1억3000만 원",
-    "summary": "제주 '해녀마을 스테이'에 올해 관광객 2700여 명이 참여했다. 11월 말까지 매출은 약 1억3000만 원이다. 세화·김녕·금능 3개 마을에서 운영한다",
-    "outlet": "",
-    "narration": "제주 '해녀마을 스테이'에 올해 관광객 2700여 명이 참여했다. 11월 말까지 매출은 약 1억3000만 원이다."
-  },
-  {
     "kind": "section",
     "name": "괌",
     "region": "guam",
     "count": 3,
     "narration": "괌 소식입니다.",
-    "photo": "assets/photos/guam/n_IMG_2930_d81d2f.webp"
+    "photo": "assets/photos/guam/n_PEO_9104_9648da.webp"
   },
   {
     "kind": "story",
@@ -243,7 +243,7 @@
     "summary": "괌이 하갓냐 만과 이파오 해변 두 곳에서 무료 자정 불꽃으로 2027년을 맞는다. 호텔 행사와 한국 여행이 걸린 사진 공모전도 열린다. 유나이티드항공 괌 조종사들은 4년째 성탄 선물 525개를 나른다",
     "outlet": "",
     "narration": "괌이 하갓냐 만과 이파오 해변 두 곳에서 무료 자정 불꽃으로 2027년을 맞는다. 호텔 행사와 한국 여행이 걸린 사진 공모전도 열린다.",
-    "photo": "assets/photos/guam/n_PEO_8940_f645d0.webp"
+    "photo": "assets/photos/guam/n__MG_1698_67137a.webp"
   },
   {
     "kind": "story",
@@ -263,7 +263,7 @@
     "summary": "노랑풍선이 괌정부관광청과 동계 '괌 골프 패키지'를 내놓았다. PIC 괌은 부력보조복 브랜드 썸쓰와 공동 마케팅에 들어갔다. 일부 리조트는 20대 손님이 늘며 객실과 시설을 바꿨다",
     "outlet": "",
     "narration": "노랑풍선이 괌정부관광청과 동계 '괌 골프 패키지'를 내놓았다. PIC 괌은 부력보조복 브랜드 썸쓰와 공동 마케팅에 들어갔다.",
-    "photo": "assets/photos/guam/n_PEO_7286_80f381.webp"
+    "photo": "assets/photos/guam/n_IMG_3016_5fcbc9.webp"
   },
   {
     "kind": "title",

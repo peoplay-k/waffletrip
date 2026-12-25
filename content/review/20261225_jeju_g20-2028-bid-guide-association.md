@@ -4,17 +4,20 @@ channel: travel
 region: jeju
 section: news
 kind: 보도자료
-title: "제주관광공사, 국내여행안내사협회 총회서 2028 G20 정상회의 제주 유치 기념행사"
+title: 제주관광공사, 국내여행안내사협회 총회서 2028 G20 정상회의 제주 유치 기념행사
 source_name: ''
 source_url: ''
-summary: "제주관광공사가 23일 국내여행안내사협회 정기총회에서 2028 G20 정상회의 제주 유치 기념행사를 열었다. 앞서 21일에는 제주 MICE업계가 같은 목표로 정기회의를 가졌다. 제주 관광업계의 유치 움직임이 현장 인력까지 번지고 있다."
+summary: 제주관광공사가 23일 국내여행안내사협회 정기총회에서 2028 G20 정상회의 제주 유치 기념행사를 열었다. 앞서 21일에는 제주 MICE업계가
+  같은 목표로 정기회의를 가졌다. 제주 관광업계의 유치 움직임이 현장 인력까지 번지고 있다.
 sources:
 - https://www.sukbakmagazine.com/news/articleView.html?idxno=70429
 - https://www.jejusori.net/news/articleView.html?idxno=509656
 - https://newsmeter.co.kr/article/1008063
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73115
-status: approved
+status: published
 photo: /img/ai/20261207_jeju_sound-bunker-guide.webp
+published_id: c-9af59a8c44e0ad29603fde73103fd4a98145ba14
+published_on: '2026-12-25'
 ---
 제주관광공사가 2028 G20 정상회의 제주 유치를 위해 관광 현장의 안내 인력과 손을 잡았다.
 지난 23일 제주웰컴센터에서 열린 '제주특별자치도 국내여행안내사협회 2026년 정기총회'에서 유치 기념행사를 열었다.

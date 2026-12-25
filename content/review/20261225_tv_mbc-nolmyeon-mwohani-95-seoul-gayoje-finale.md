@@ -5,14 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "MBC '놀면 뭐하니?' 3주 연속 2054 예능 1위…26일 '95 서울가요제 뒤풀이"
+title: MBC '놀면 뭐하니?' 3주 연속 2054 예능 1위…26일 '95 서울가요제 뒤풀이
 source_name: ''
 source_url: ''
-summary: "MBC '놀면 뭐하니?'가 12월 3주 주간 2054 시청률 예능 1위를 3주 연속 지켰다. 도훈과 유노윤호의 '나를 돌아봐' 무대는 분당 최고 7.8%를 찍었다. 26일 방송은 '95 서울가요제 뒤풀이를 그린다."
+summary: MBC '놀면 뭐하니?'가 12월 3주 주간 2054 시청률 예능 1위를 3주 연속 지켰다. 도훈과 유노윤호의 '나를 돌아봐' 무대는
+  분당 최고 7.8%를 찍었다. 26일 방송은 '95 서울가요제 뒤풀이를 그린다.
 sources:
 - https://with.mbc.co.kr/pr/press/view.html?idx=37060
-status: approved
+status: published
 photo: /img/ai/20261125_tv_mbc-homes-seoul-four-streams.webp
+published_id: c-c3cb00826cec064a2a85567d64c503dfa34c04c8
+published_on: '2026-12-25'
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 놀면 뭐하니? | 회차 · '95 MBC 서울가요제 비하인드

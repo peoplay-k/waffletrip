@@ -42,6 +42,15 @@
     https://www.hawaiinewsnow.com/2026/12/24/first-alert-forecast-mellow-trade-wind-weather-now/
   - Hawaii News Now: Moderate easterly trade winds are expected to strengthen into the breezy range on Christmas Day and continue through the holiday weekend.
     https://www.hawaiinewsnow.com/2026/12/24/first-alert-forecast-stronger-winds-heading-christmas-weekend/
+  - Hawaii News Now: The trend is toward a more breezy trade wind weather pattern this weekend. You will notice an uptick on Christmas Day, and really notice the increased winds on 
+    https://www.hawaiinewsnow.com/2026/12/25/first-alert-forecast-big-waves-breezy-weather-holiday-weekend/
+
+### Alaska Airlines cuts two Hawaii routes from San Jose airport
+- 매체 1곳 · The Business Journals  ← 여러 곳이 썼다
+  - The Business Journals: 
+    https://www.bizjournals.com/sanjose/news/2026/12/23/alaska-airlines-san-jose-hawaii-route-cuts.html
+  - The Business Journals: 
+    https://www.bizjournals.com/pacific/news/2026/12/23/alaska-airlines-cuts-five-nonstop-hawaii-routes.html
 
 ## 베트남
 
@@ -111,6 +120,13 @@
   - 노컷뉴스: 2차 지방이전 대상 174곳 가운데 유일하게 제주에 배정된 한국문화관광연구원이 "정책연구는 홀로 할 수 있는 것이 아니"라며 반발했다.
     https://m.nocutnews.co.kr/news/amp/6627017
 
+### 이장·통장·부녀회·청년회까지 “공공기관 제주 이전 결과 분노”
+- 매체 2곳 · 제주의소리 · 제주일보  ← 여러 곳이 썼다
+  - 제주의소리: 제2차 공공기관 지방 이전에서 처참한 결과를 받은 제주에서 반발 목소리가 거세지고 있다. 제주도내 자생단체들은 24일 오전 10시 제주도의회 도민카페에서 합동 기자회견을 열어 “국가균형 성장 원칙에 역행하는 결정에 강한 유감을 표한다”며 목소리를 높였다.
+    https://www.jejusori.net/news/articleView.html?idxno=509617
+  - 제주일보: 말의 고장 제주도가 한국마사회를 유치하지 못했다. 세계에서 가장 붐비는 항공노선(제주~김포)을 운항 중인 제주에 한국공항공사는 오지 않는다.
+    http://www.jejunews.com/news/articleView.html?idxno=2229693
+
 ### [내일 날씨] 찬 공기 남하에 충청·전라·제주 눈…밤 시간당 최대 5cm
 - 매체 1곳 · 문화뉴스  ← 여러 곳이 썼다
   - 문화뉴스: (더쎈뉴스 / The CEN News 이수현 기자) 성탄절인 25일 오후부터 찬 공기가 남하하면서 충청권과 전라권, 제주도를 중심으로 강한 눈이 내릴 전망이다. 해안에는 강풍도 예상된다.
@@ -122,11 +138,6 @@
 - 매체 1곳 · 여행신문
   - 여행신문: 수도권에 몰린 공공기관을 분산하는 2차 지방 이전에 여행·교통 관련 기관 9곳이 포함됐다. 정부는 12월 23일 ‘제2차 공공기관 지방이전 계획’을 발표했다.
     https://www.traveltimes.co.kr/news/articleView.html?idxno=500983
-
-### 정춘생 의원 "공공기관 이전 패싱...초당적으로 대응하자"
-- 매체 1곳 · 제주일보
-  - 제주일보: 제주 출신 정춘생 국회의원(조국혁신당·비례대표)이 2차 공공기관 이전 ‘제주 홀대’와 관련 제주도정과 정치권의 초당적 공동 대응을 제안했다. 정 의원은 지난 24일 제주도의회 도민카페에서 김상균 제주도당위원장, 김혜지 제주도의원(비례대표) 등과 함께 기자회견을 열고 정부의 공공기관 제주
-    http://www.jejunews.com/news/articleView.html?idxno=2229691
 
 ## 일본
 
@@ -173,6 +184,16 @@
 
 ## 태국
 
+### 관광 수입이 41% 이상 증가하면서 푸꾸옥은 푸껫, 발리와 함께 국제 언론에 언급되고 있습니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: VHO - 해외 방문객 수가 51% 이상 증가하고 관광 수입이 전국 평균의 거의 네 배에 달하는 41.8% 상승하면서 푸꾸옥은 호황을 누리는 한 해를 마무리하고 있습니다. 홍콩의 사우스 차이나 모닝 포스트(SCMP)는 푸꾸옥에 대한 대규모 투자가 결실을 맺기 시작했으며, 푸껫과 발리라는
+    https://www.vietnam.vn/ko/tang-truong-doanh-thu-du-lich-hon-41-phu-quoc-khien-bao-quoc-te-nhac-ten-ben-canh-phuket-va-bali
+
+### 오늘 아침 롱탄 공항은 실제 항공기를 이용하여 방콕에서 롱탄까지의 모의 노선으로 ORAT 비행을 실시했습니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: (동나이) - 오늘 아침 12월 25일, 베트남공항공사(ACV)는 운영 준비 및 공항 이동(ORAT) 프로그램의 일환으로 롱탄 국제공항에서 ORAT 비행을 실시했습니다.
+    https://www.vietnam.vn/ko/sang-nay-san-bay-long-thanh-to-chuc-chuyen-bay-orat-bang-tau-bay-thuc-te-voi-hanh-trinh-gia-dinh-bangkok-long-thanh
+
 ### 호치민시에서 까마우행 항공권 가격이 태국 방콕행 항공권보다 더 비싼 경우가 있습니다.
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: TPO - 울창한 숲, 섬, 그리고 독특한 문화적 가치를 지닌 까마우는 관광 개발에 유리한 조건을 많이 갖추고 있습니다. 그러나 전문가들은 까마우가 관광객 유치 및 지출 증대를 위해 이러한 자원을 경쟁력 있는 상품으로 전환해야 한다고 지적합니다.
@@ -187,16 +208,6 @@
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: 태국 관광객들이 가장 선호하는 해외 여행지 10곳 중 3곳이 베트남에 있습니다.
     https://www.vietnam.vn/ko/ba-diem-den-o-viet-nam-vao-top-yeu-thich-nhat-cua-du-khach-thai-lan
-
-### 전체동향 - [태국] 2026년 7월 주재국 문화체육관광한류 동향보고
-- 매체 1곳 · 문화체육관광부 한국문화원
-  - 문화체육관광부 한국문화원: 전 세계 35개 재외한국문화원(Korean Cultural Center)을 통해 한국문화의 매력을 알리고 해외에 다양한 교류 활동과 아름다운 한국문화를 만나볼 수 있습니다.
-    https://www.korean-culture.org/kocc/view.do?seq=1055958&langCode=lang001&menuName=&menucode=menu0150&menuType=Kocis_Board_Ovr_Ctr&ctrcode=&page=1&pageSize=10&photoPageSize=6&totalCount=0&searchType=menu0150&searchText=&searchCondition=1
-
-### "외국인 관광객 줄어드는데"…태국, 입국세 1만 8천 원 부과 방침
-- 매체 1곳 · SBS 뉴스
-  - SBS 뉴스: 블룸버그 통신 등에 따르면 태국 내각은 최근 아누틴 찬위라꾼 총리가 주재한 회의에서 자국을 찾는 외국인 관광객에게 입국세 450밧을 부과하는 방안을 승인했습니다.
-    https://news.sbs.co.kr/news/endPage.do?news_id=N1008897526
 
 ## 대만
 
@@ -250,23 +261,23 @@
   - 전북제일신문: 전주시가 오는 31일 시청 앞 노송광장에서 제야축제를 열고 미디어파사드와 불꽃놀이를 통해 시민들과 함께 2027년 새해를 맞는다. 전주시는 이날 오후 9시 노송광장
     https://www.jbjnews.com/news/articleView.html?idxno=335346
 
-### 국내여행안내사도 2028 G20 제주 유치 동참…관광업계 협력 강화
-- 매체 3곳 · 숙박매거진 · 일간제주 · 제주의소리  ← 여러 곳이 썼다
-  - 숙박매거진: 제주관광공사가 국내여행안내사들과 2028 G20(주요 20개국) 정상회의의 제주 유치에 뜻을 모았다. 공사는 지난 23일 제주웰컴센터에서 열린 ‘제주특별자치도 국내여행안내사협회 2026년 정기총회’에 참여해 유치 공감대를 넓히고 관광업계 간 협력을 다졌다고 24일 밝혔다.
-    http://www.sukbakmagazine.com/news/articleView.html?idxno=70429
-  - 제주의소리: 제주관광공사(사장 문성종)는 23일 제주웰컴센터에서 열린 ‘제주특별자치도 국내여행안내사협회 2026년 정기총회’에서 2028 G20 정상회의 제주 유치 기념행사를
-    https://www.jejusori.net/news/articleView.html?idxno=509656
-  - 일간제주: 2028 G20 정상회의 제주 유치를 위한 관광업계의 움직임이 확산되고 있다. 도내 마이스(MICE) 업계에 이어 관광 현장의 최일선에서 활약하는 국내여행안내사들도 2028 G20 정상회의 제주 유치에 힘을 보탰다.
-    https://www.ilganjeju.com/news/articleView.html?idxno=153349
+### 통영중앙시장, 문화관광형시장 선정…국비 10억 원 확보
+- 매체 3곳 · 시사전북닷컴 · 통영광장 · 한산신문  ← 여러 곳이 썼다
+  - 통영광장: 통영의 대표 전통시장인 중앙전통시장이 문화와 관광, 체험이 어우러진 특화시장으로 거듭난다. 소비 위축과 집중호우 피해로 어려움을 겪고 있는 전통시장 상권에도 새로
+    https://www.tyib.kr/news/articleView.html?idxno=12967
+  - 시사전북닷컴: 
+    https://www.sisajb.com/default/index_view_page.php?idx=88590
+  - 한산신문: 국민의힘 정점식 의원(경남 통영시·고성군)은 24일 통영중앙전통시장(이하 중앙시장)이 중소벤처기업부의 ‘2027년 전통시장 및 상점가 활성화 지원사업’ 중 문화관광형시장 육성사업에 선정됐다고 밝혔다.
+    https://www.hansannews.com/news/articleView.html?idxno=108871
 
-### 포항 해병대문화 축제, 재방문 의향 94.9%…9만여 방문객 사로잡았다
-- 매체 2곳 · 스페셜타임스 · 이로운넷  ← 여러 곳이 썼다
-  - 이로운넷: 이로운넷 = 강진구 기자 포항시는 23일 시청에서 ‘2026 포항 해병대문화 축제 평가보고회’를 개최하고 축제 운영 성과와 향후 발전 방향을 논의했다고 밝혔다. 이날 보고회에는 이상현 관광컨벤션도시추진본부장과 지역구 시의원, 해병대 제1사단, 해병대전우회 경북연합회, (사)포항시해병대전
-    https://www.eroun.net/news/articleView.html?idxno=100324
-  - 스페셜타임스: 전주제야축제가 2026년 12월 31일 ~ 2027년 1월 1일 전주시청 앞 노송광장에서 열린다. 행사장 주소는 전북특별자치도 전주시 완산구 노송광장로 10 (서노송동) 전주시청 앞 노송광장이다.
-    https://www.specialtimes.co.kr/news/articleView.html?idxno=502000
-  - 스페셜타임스: 여수향일암일출제가 2026년 12월 31일 ~ 2027년 1월 1일 향일암 일출공원 및 대한불교조계종 향일암 일원에서 열린다. 행사장 주소는 전남광주통합특별시 여수시 돌산읍 향일암로 60 향일암 일출공원 및 대한불교조계종 향일암 일원이다.
-    https://www.specialtimes.co.kr/news/articleView.html?idxno=501999
+### 군산 대야전통시장, 문화관광형시장 육성사업 선정
+- 매체 3곳 · MTN NEWS · 브릿지경제 · 전라매일인터넷신문  ← 여러 곳이 썼다
+  - MTN NEWS: 군산시 대야전통시장이 중소벤처기업부의 ‘2027년 문화관광형시장 육성사업’ 공모에 최종 선정됐다. 이에 따라 2027년부터 2029년까지 3년간 국비와 시비 등 6억 원을 지원받아 문화·관광 특화사업을 추진한다.
+    https://news.mtn.co.kr/article/2026122417383657319
+  - 브릿지경제: 통영중앙전통시장이 2027년 문화관광형시장 육성사업에 선정돼 3년간 최대 20억원의 지원을 받으며 대한민국 대표 관광형 전통시장으로 도약할 준비를 마쳤다. 통영중앙전통시장은 지난 24일 중소벤처기업부가 주관하는 ‘2027년도 전통시장 및 상점가 활성화 지원사업’ 공모에
+    https://www.viva100.com/article/20261225500070
+  - 전라매일인터넷신문: 군산 대야전통시장이 지역의 역사와 문화, 먹거리 등을 결합한 관광형 전통시장으로 거듭난다. 군산시는 중소벤처기업부의 2027년 문화관광형시장 육성사업 공모에 대야전통시장이 최종 선정됐다고 24일 밝혔다.
+    http://www.jlmaeil.com/default/index_view_page.php?part_idx=184&idx=309759
 
 ## 여행업계
 
@@ -339,26 +350,26 @@
   - TTL뉴스: 아만이 19세기 역사적 건축물을 복원해 정원과 시그니처 스파, 글로벌 아만 클럽을 갖춘 도심형 호텔 ‘아만 로마’를 선보인다. 로마 첫 진출이자 아만 베니스, 아만 로사 알피나에 이은 이탈리아 세 번째 목적지다.
     http://www.ttlnews.com/news/articleView.html?idxno=3175076
 
+### [AI프리뷰] 25일 KOVO 부산 OK저축은행-대한항공전, 홈 4연승 도전하는 OK저축은행
+- 매체 1곳 · 뉴스핌  ← 여러 곳이 썼다
+  - 뉴스핌: *AI를 활용해 해당 경기를 예상, 분석한 내용입니다. 상단의 'AI MY 뉴스' 로그인을 통해 뉴스핌의 차세대 AI 콘텐츠 서비스를 활용해보기 바랍니다.
+    https://www.newspim.com/news/view/20261224001026
+  - 뉴스핌: [서울=뉴스핌] 유다연 기자=대한항공이 25일 부산 강서체육관에서 열린 HK흥국금융 2026~2027 V리그 남자부 OK저축은행과의 경기에서 3-1로 이겼다. 사진은 독자 이해를 돕기 위해 생성형 AI로 제작한 경기 기록 분석표 (명령어 : 25일 부산 OK저축은행-대
+    https://www.newspim.com/news/view/20261225000109
+
+### 교원투어 여행이지, 내년 '몽골 울란바토르 마라톤 참가' 패키지 출시
+- 매체 2곳 · 뉴스핌 · 뉴시스  ← 여러 곳이 썼다
+  - 뉴스핌: [서울=뉴스핌] 정탁윤 기자 = 교원투어 여행이지는 몽골 울란바토르 국제마라톤 참가와 현지 관광을 결합한 런트립 상품을 선보인다고 24일 밝혔다. '몽골 울란바토르 마라톤 4일'은 내년 5월 22일 몽골 수흐바타르 광장에서 열리는 '울란바토르 국제마라톤 2027
+    https://www.newspim.com/news/view/20261224000187
+  - 뉴시스: [서울=뉴시스]송연주 기자 = 러닝과 여행을 동시에 즐기는 런트립에 대한 높은 수요를 반영한 여행 상품이 나왔다. 런트립은 달리기를 뜻하는 '런(Run)'과 여행을 뜻하는 '트립(Trip)'의 합성어로, 러닝을 목적으로 떠나거나 여행지에서 달리기를 즐기는 여행 방식이다.
+    https://www.newsis.com/view/NISX20261224_0003922487
+
 ### 모두투어, 中 여행 수요 확대에 '노쇼핑' 안착 … 판매·서비스 강화
 - 매체 2곳 · 뉴데일리 · 주간한국  ← 여러 곳이 썼다
   - 뉴데일리: 모두투어가 중국 패키지 전 상품에 도입한 '노쇼핑' 정책 안착에 속도를 낸다. 동계 성수기를 앞두고 중국 여행 수요가 확대되는 가운데 국내 판매 채널부터 현지 서비스까지 관리 체계를 강화해 시장 경쟁력을 높인다는 전략이다.
     https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450038.html
   - 주간한국: [주간한국 송정인 기자] 모두투어가 중국 패키지여행 상품의 '노쇼핑' 정책을 안착시키기 위해 판매 채널과 현지 서비스 관리 강화에 나선다고 24일 밝혔다. 모두투어는 전국 주요 대리점을 대상으로 상품 설명회를 개최, 중국 주요 여행지 현장 점검과 가이드 서비스 교육을 추진한다.
     https://weekly.hankooki.com/news/articleView.html?idxno=7200528
-
-### 관광공사, 2029년까지 방한객 수도권·지역 방문 비중 5대5 목표
-- 매체 2곳 · 강원도민일보 · 연합뉴스  ← 여러 곳이 썼다
-  - 연합뉴스: (서울=연합뉴스) 구정모 기자 = 한국관광공사가 현재 7대 3 수준인 외국인 관광객의 수도권과 지역 방문 비중을 2029년까지 5대 5로 개선하. ..
-    https://www.yna.co.kr/view/AKR20261224032500030
-  - 강원도민일보: -양양 등 지방공항+해외지사 연계 외래 관광객 적극 유치-새해 조직개편 지역관광콘텐츠본부 신설…홍보·유치 강화한국관광공사는 지역 중심의 방한 관광객을 집중 유치하
-    https://www.kado.net/news/articleView.html?idxno=2093750
-
-### 테닛, ‘2026 관광벤처의 날’ 한국관광공사 사장상 수상
-- 매체 2곳 · 뉴데일리 · 숙박매거진  ← 여러 곳이 썼다
-  - 숙박매거진: 주식회사 테닛이 12월 17일 한국관광공사가 개최한 ‘2026 관광벤처의 날’에서 한국관광공사 사장상을 받았다. 관광혁신바우처 지원사업에 참여하며 국내 관광기업의 인공지능 전환(AX), 디지털 전환(DX)을 도운 성과를 인정받았다.
-    http://www.sukbakmagazine.com/news/articleView.html?idxno=70421
-  - 뉴데일리: 반려동물 동반 숙박 플랫폼 페텔이 자체 호텔 브랜드와 숙박시설 운영 기술을 기반으로 사업 영역을 넓히고 있는 가운데 지역관광 활성화 성과를 인정받아 한국관광공사 사장상도 수상했다. 페텔은 문화체육관광부와 한국관광공사가 주관하는 '2026 관광벤처의 날'에서 지역센터 발굴기업 부문 우수 
-    https://pk.newdaily.co.kr/site/data/html/2026/12/24/2026122450157.html
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 31건)
 
@@ -576,7 +587,7 @@
     https://www.segye.com/newsView/20261223516302?OutUrl=google
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 25개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 28개 확인, 사진 줄 1개)
 
 ### 🔥 화제(매체 20곳) [movie] CGV 아트하우스, 올해 독립·예술영화 320여 편 개봉
 - 매체 4곳 · JTBC 뉴스 · 뉴스핌 · 문화저널21 · 팍스경제TV  ← 여러 곳이 썼다
@@ -602,6 +613,13 @@
     https://www.yna.co.kr/view/AKR20261224034000005
   - 문화뉴스: ‘무한도전’ 멤버들이 아랍에미리트 두바이에서 러닝과 예능을 결합한 새로운 도전에 나선다. MBC에브리원은 이날 러닝 예능 프로그램 ‘무한도전 런 인 두바이’를 첫 방송한다.
     https://www.mhns.co.kr/news/articleView.html?idxno=773721
+
+### 🔥 화제(매체 4곳) [startrip] 연말 캐럴·시즌송 약세…음원 차트 10위권 진입곡 없어
+- 매체 2곳 · KBS 뉴스 · 연합뉴스  ← 여러 곳이 썼다
+  - KBS 뉴스: 크리스마스가 다가오면 음원 차트 상위권을 차지했던 캐럴과 시즌송이 올해는 약세를 보이고 있습니다. 음.
+    https://news.kbs.co.kr/news/view.do?ncd=8748368
+  - 연합뉴스: (서울=연합뉴스) 김선우 기자 = 크리스마스가 다가오면 어김없이 음원 차트 상위권을 휩쓸던 캐럴의 기세가 올해는 지난해에 못 미치는 분위기다.
+    https://www.yna.co.kr/view/AKR20261224145700005
 
 ### 🔥 화제(매체 4곳) [startrip] [포토] '김부장' 소지섭, 2026 APAN 대상
 - 매체 2곳 · MBC · SBS연예뉴스  ← 여러 곳이 썼다
@@ -646,15 +664,8 @@
   - EPN엔피나우: [EPN엔피나우 고나리 기자] 그룹 아이브(IVE)가 2027년 7월 일본 도쿄 국립경기장에서 단독 공연을 열고 해외 가수 최단기간 입성 기록을 세울 예정이다. 스타쉽엔터테인먼트는 아이브가 내년 7월 3일과 4일 이틀에 걸쳐 도쿄 국립경기장(MUFG 스타디움) 무대에 오른다고 24일 밝
     https://www.enpnow.com/news/articleView.html?idxno=110539
 
-### 🔥 화제(매체 3곳) [drama] 스튜디오슬램, '흑백요리사3'·'흑백 가수' 등 2027 라인업 공개
-- 매체 2곳 · 뉴스컬처 · 스타투데이  ← 여러 곳이 썼다
-  - 뉴스컬처: [뉴스컬처 박동선 기자] SLL의 레이블 스튜디오슬램이 뷰티와 요리, 음악, 추리를 아우르는 2027년 예능 라인업을 꾸리며 새해 행보에 나선다. 24일 스튜디오슬
-    https://www.nc.press/news/articleView.html?idxno=633911
-  - 스타투데이: 
-    https://www.mk.co.kr/news/hot-issues/12242112
-
 ---
-거리 115건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 116건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -663,65 +674,65 @@
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
 (검색어 34개 · 고른 영상 15개)
 
-## Stray Kids "Irreplaceable" M/V
-- 채널 JYP Entertainment · 조회수 31,753,921회 · 7일 전
-- `@youtube yiCVIT5q3Uw` · https://www.youtube.com/watch?v=yiCVIT5q3Uw
-
-## Hearts2Hearts - 으르렁 (Growl) (원곡 : EXO)🎵
-- 채널 SBS Entertainment · 조회수 1,220,208회 · 1일 전
-- `@youtube 4zV5sVNJVfw` · https://www.youtube.com/watch?v=4zV5sVNJVfw
-
-## RESCENE(리센느) - Perfect Man (원곡 : 신화)🎵
-- 채널 SBS Entertainment · 조회수 1,139,107회 · 1일 전
-- `@youtube AC5Rc-SK18g` · https://www.youtube.com/watch?v=AC5Rc-SK18g
-
-## [기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0
-- 채널 tvN DRAMA · 조회수 777,917회 · 4일 전
-- `@youtube wsoCZC_kvz8` · https://www.youtube.com/watch?v=wsoCZC_kvz8
-
 ## tvN 2027 드라마 라인업｜새로운 선을 넘을 #즐거움엔tvN
-- 채널 tvN DRAMA · 조회수 691,149회 · 1일 전
+- 채널 tvN DRAMA · 조회수 876,034회 · 2일 전
 - `@youtube 7ALif5f6TD4` · https://www.youtube.com/watch?v=7ALif5f6TD4
 
-## [41화 선공개] 네가 왜 거기서 나와 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 615,556회 · 5일 전
-- `@youtube pdBLecBOyPE` · https://www.youtube.com/watch?v=pdBLecBOyPE
+## [기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0
+- 채널 tvN DRAMA · 조회수 783,279회 · 4일 전
+- `@youtube wsoCZC_kvz8` · https://www.youtube.com/watch?v=wsoCZC_kvz8
 
-## Hearts2Hearts - INTRO + RUDE!🎵
-- 채널 SBS Entertainment · 조회수 612,384회 · 1일 전
-- `@youtube 7dLswLELF1Q` · https://www.youtube.com/watch?v=7dLswLELF1Q
-
-## IVE(아이브) - INTRO + Girls Girls Girls + BRIDGE +  Looks Can Kill🎵
-- 채널 SBS Entertainment · 조회수 437,133회 · 1일 전
-- `@youtube jdzkWrOFe-E` · https://www.youtube.com/watch?v=jdzkWrOFe-E
-
-## Hearts2Hearts - 으르렁 (Growl) (원곡:EXO) (2013) #2026SBS가요대전
-- 채널 SBS Entertainment · 조회수 259,669회 · 1일 전
-- `@youtube 5yrpAZPdEZo` · https://www.youtube.com/watch?v=5yrpAZPdEZo
+## [2차 티저] 세상이 나를 향해 손가락질하는 게 보여 | 〈골드디거〉 1/23(토) 밤 10시 40분 첫 방송
+- 채널 JTBC Drama · 조회수 364,174회 · 2일 전
+- `@youtube 4_tZFqXChYk` · https://www.youtube.com/watch?v=4_tZFqXChYk
 
 ## ［42회 예고］너희들이 하면 로맨스고 내가 하면 불륜이냐 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 240,543회 · 4일 전
+- 채널 KBS Drama · 조회수 247,711회 · 4일 전
 - `@youtube psLn51cKvTI` · https://www.youtube.com/watch?v=psLn51cKvTI
 
 ## ［41회 예고］나만 빠져주면 되는 건가 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 202,326회 · 5일 전
+- 채널 KBS Drama · 조회수 203,248회 · 5일 전
 - `@youtube z5Vzr6ECwsA` · https://www.youtube.com/watch?v=z5Vzr6ECwsA
 
-## RESCENE(리센느) - LOVE ATTACK + With (Holiday Ver.)🎵
-- 채널 SBS Entertainment · 조회수 194,803회 · 1일 전
-- `@youtube Y_QL6dGJqK8` · https://www.youtube.com/watch?v=Y_QL6dGJqK8
-
 ## [85화 예고] 고은설이, 진짜 내 딸... [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 185,691회 · 1일 전
+- 채널 KBS Drama · 조회수 189,369회 · 1일 전
 - `@youtube BBReVodLdyc` · https://www.youtube.com/watch?v=BBReVodLdyc
 
-## 유노윤호(U-KNOW)×지훈&경민(TWS) - Rising Sun (순수)🎵
-- 채널 SBS Entertainment · 조회수 171,966회 · 1일 전
-- `@youtube J-lsVW_5CS4` · https://www.youtube.com/watch?v=J-lsVW_5CS4
+## [운명적 동행 티저] 정치 9단 10년차 귀신의 구애👻 김윤석x김선호 환장의 티키타카 커밍쑨! #의원님이보우하사 EP.0
+- 채널 tvN DRAMA · 조회수 173,178회 · 2일 전
+- `@youtube esaf-s-DLOk` · https://www.youtube.com/watch?v=esaf-s-DLOk
 
-## NCT 127 - Blingy + Piñata + Fact Check (불가사의; 不可思議)🎵
-- 채널 SBS Entertainment · 조회수 171,882회 · 1일 전
-- `@youtube eXpAHrYMUPo` · https://www.youtube.com/watch?v=eXpAHrYMUPo
+## [MV] Gwyn Dorado _ Goose's Dream (Kor ver.)(거위의 꿈)
+- 채널 1theK (원더케이) · 조회수 154,537회 · 3일 전
+- `@youtube t3ob_lqe0-c` · https://www.youtube.com/watch?v=t3ob_lqe0-c
+
+## 신의 구슬 7회 예고편 - 지금부터 포로가 된 전우를 구하러 명주로 간다
+- 채널 JTBC Drama · 조회수 151,984회 · 4일 전
+- `@youtube GPTxzY3Ytv0` · https://www.youtube.com/watch?v=GPTxzY3Ytv0
+
+## [가족관계증명서 105회 예고] ＂엄청난 선물을 들고 올 거니까＂, MBC 261221 방송
+- 채널 MBCdrama · 조회수 141,717회 · 6일 전
+- `@youtube 4bBAVr7zIXc` · https://www.youtube.com/watch?v=4bBAVr7zIXc
+
+## [83화 예고] 알아서 꺼질래, 아니면... [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 112,632회 · 3일 전
+- `@youtube gyO4dFvh8UI` · https://www.youtube.com/watch?v=gyO4dFvh8UI
+
+## [가족관계증명서 106회 예고] ＂사채요..?＂, MBC 261222 방송
+- 채널 MBCdrama · 조회수 109,600회 · 3일 전
+- `@youtube BOq74B5sSkQ` · https://www.youtube.com/watch?v=BOq74B5sSkQ
+
+## [86화 예고] 당신 정말 제대로 미쳤어 [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 102,193회 · 1일 전
+- `@youtube mMdZtcoRGYY` · https://www.youtube.com/watch?v=mMdZtcoRGYY
+
+## [가족관계증명서 108회 예고] ＂영상 떴어!＂, MBC 261224 방송
+- 채널 MBCdrama · 조회수 101,887회 · 1일 전
+- `@youtube t8PY9CrIYMQ` · https://www.youtube.com/watch?v=t8PY9CrIYMQ
+
+## [13화 예고] 김춘추 죽을 준비가 되었는가? [문무] | KBS 방송
+- 채널 KBS Drama · 조회수 99,709회 · 4일 전
+- `@youtube 15qKzsKID2c` · https://www.youtube.com/watch?v=15qKzsKID2c
 
 
 

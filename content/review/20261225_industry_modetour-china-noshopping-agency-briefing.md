@@ -4,17 +4,20 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "모두투어, 중국 패키지 '노쇼핑' 정착 나서…대리점 설명회·현지 점검·가이드 교육"
+title: 모두투어, 중국 패키지 '노쇼핑' 정착 나서…대리점 설명회·현지 점검·가이드 교육
 source_name: ''
 source_url: ''
-summary: "모두투어가 중국 패키지 전 상품의 '노쇼핑' 정책을 안착시키려 24일 후속 조치를 밝혔다. 전국 대리점 설명회와 현지 점검, 가이드 교육을 함께 진행한다. 동계 성수기 중국 수요가 늘어난 흐름에 맞췄다."
+summary: 모두투어가 중국 패키지 전 상품의 '노쇼핑' 정책을 안착시키려 24일 후속 조치를 밝혔다. 전국 대리점 설명회와 현지 점검, 가이드
+  교육을 함께 진행한다. 동계 성수기 중국 수요가 늘어난 흐름에 맞췄다.
 sources:
 - https://www.inthenews.co.kr/news/article.html?no=96366
 - https://weekly.hankooki.com/news/articleView.html?idxno=7200528
 - https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450038.html
 - http://www.ttlnews.com/news/articleView.html?idxno=3175468
-status: approved
+status: published
 photo: /img/ai/20261119_industry_korea-china-fta-travel-agency-23regions.webp
+published_id: c-1000fb2ce267f94e9cfe7fb3f9b6a416f6c3884f
+published_on: '2026-12-25'
 ---
 모두투어가 중국 패키지여행 전 상품에 적용한 '노쇼핑' 정책을 현장에 안착시키기 위한 후속 조치에 들어간다.
 전국 대리점 설명회와 현지 점검, 가이드 교육을 함께 추진한다.

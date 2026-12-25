@@ -5,14 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "MBC 'K-드라마 70주년' 특집 다큐 '드라마에 진심입니다', 성탄절 저녁 8시 40분"
+title: MBC 'K-드라마 70주년' 특집 다큐 '드라마에 진심입니다', 성탄절 저녁 8시 40분
 source_name: ''
 source_url: ''
-summary: "MBC가 K-드라마 70주년 특집 다큐 '드라마에 진심입니다'를 25일 저녁 8시 40분에 방송한다. 손현주가 내레이션을 맡았다. 1956년 생방송 드라마부터 세계로 나간 K-드라마까지 70년을 훑는다."
+summary: MBC가 K-드라마 70주년 특집 다큐 '드라마에 진심입니다'를 25일 저녁 8시 40분에 방송한다. 손현주가 내레이션을 맡았다.
+  1956년 생방송 드라마부터 세계로 나간 K-드라마까지 70년을 훑는다.
 sources:
 - https://with.mbc.co.kr/pr/press/view.html?idx=37070
-status: approved
+status: published
 photo: /img/ai/20261023_tv_mbc-insaeng-naejo.webp
+published_id: c-bbc81e101dab245acf61495a9ab704764a3d2134
+published_on: '2026-12-25'
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · K-드라마 70주년 특집 다큐멘터리 '드라마에 진심입니다'
