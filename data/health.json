@@ -567,10 +567,11 @@
     },
     {
       "date": "2026-12-26",
-      "collected": 4053,
-      "published": 199,
+      "collected": 4009,
+      "published": 276,
       "ours": 21,
       "failed_sources": [
+        "guam_pdn",
         "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",

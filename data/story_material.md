@@ -44,15 +44,24 @@
   - vietnam.vn: 까마우 공항이 확장 및 업그레이드 공사를 마치고 운영을 재개한 바로 첫날, 비엣피닉스항공은 수도 까마우와 베트남 최남단 지역을 연결하는 직항편을 공식 취항했습니다.
     https://www.vietnam.vn/ko/hang-hang-khong-cua-chu-tich-do-vinh-quang-khai-truong-duong-bay-ha-noi-ca-mau-don-them-airbus-a321
 
-### 호치민시는 2027년 1월 4일에 3개 지하철 노선의 동시 착공을 계획하고 있다.
+### 푸꾸옥 관광은 눈부신 성장을 경험하며 국제적 위상을 높이고 있습니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 호치민시는 2027년 1월 4일에 탄손낫 공항과 푸후를 연결하는 노선을 포함한 3개 지하철 노선의 동시 착공을 계획하고 있습니다. 현재 이 프로젝트들의 진행 상황은 어떻습니까?
-    https://www.vietnam.vn/ko/tp-hcm-du-kien-khoi-cong-cung-luc-3-tuyen-metro-vao-ngay-4-1-2027
+  - vietnam.vn: 푸꾸옥은 2026년 첫 11개월 동안 총 관광 수입이 55조 VND를 넘어섰고, 이는 전년 동기 대비 41.8% 증가한 수치로, 아시아 주요 리조트 관광지들과 어깨를 나란히 하는 매력과 경쟁력을 입증하고 있습니다.
+    https://www.vietnam.vn/ko/du-lich-phu-quoc-tang-truong-vuot-troi-nang-tam-vi-the-quoc-te
 
-### 하노이시는 2027년 23개 공휴일에 버스와 트램 무료 운행을 제공할 예정입니다.
+### 달랏시 깜리동은 여러 사회경제적 개발 목표를 달성했습니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 하노이시는 2027년 23개의 공휴일과 설날(음력 춘절) 기간 동안 시민과 관광객을 대상으로 모든 보조금 지원 버스 노선과 두 개의 도시 철도 노선의 요금을 면제할 예정입니다.
-    https://www.vietnam.vn/ko/ha-noi-mien-ve-xe-buyt-tau-dien-trong-23-ngay-le-tet-nam-2027
+  - vietnam.vn: 다양한 사회경제적 관리 및 개발 솔루션을 통해 2026년 달랏시 깜리구는 11.92%의 경제 성장률을 달성하고 예산 수입은 예상치를 10% 초과하여 관광, 서비스 및 농업 분야에서 지역의 강점을 지속적으로 활용할 수 있는 기반을 마련했습니다.
+    https://www.vietnam.vn/ko/phuong-cam-ly-a-lat-hoan-thanh-nhieu-chi-tieu-phat-trien-kinh-te-xa-hoi
+
+## 코타키나발루
+
+### Flooding forecast in Kuantan from Saturday
+- 매체 1곳 · New Straits Times  ← 여러 곳이 썼다
+  - New Straits Times: KUANTAN: The National Flood Forecasting and Warning Centre of the Department of Irrigation and Drainage has forecast possible flooding in Kuantan from Saturday 
+    https://www.nst.com.my/news/regional/2026/12/1605778/flooding-forecast-kuantan-saturday
+  - New Straits Times: KUANTAN: Forty-two villagers from 11 families in Kampung Tanah Putih Baru here were forced to evacuate their homes following a sudden rise in river water levels
+    https://www.nst.com.my/news/regional/2026/12/1606271/floods-force-42-villagers-their-homes-kuantan
 
 ## 제주
 
@@ -63,25 +72,25 @@
   - 문화뉴스: (더쎈뉴스 / The CEN News 이수현 기자) 26일 찬 공기가 내려오면서 전국이 춥고, 충남과 전라권, 제주도를 중심으로 많은 눈이 예상된다. 이날 충남남부서해안에는 2cm~7cm, 많은 곳은 10cm 이상 눈이 쌓일 전망이다.
     https://www.mhns.co.kr/news/articleView.html?idxno=773802
 
-### [오늘 날씨] 제주도동부앞바다 풍랑주의보…25일 오전 7시 발효
-- 매체 1곳 · ㅍㅍㅅㅅ PPSS
-  - ㅍㅍㅅㅅ PPSS: (PPSS 박은숙 기자) 제주도동부앞바다에 25일 오전 7시를 기해 풍랑주의보가 발효된다. 기상청은 이날 오전 4시 30분 제주도앞바다 가운데 동부앞바다에 풍랑주의
-    https://www.ppss.kr/news/articleView.html?idxno=328647
+### 제주 산지 최대 17㎝ 눈 쌓여…항공·여객선 운항도 차질
+- 매체 1곳 · 파이낸셜뉴스
+  - 파이낸셜뉴스: 제주 산지에 대설경보가 내려지면서 한라산 주요 탐방로와 산간도로의 차량 통행이 전면 통제됐다.
+    https://www.fnnews.com/news/202612261040227634
 
-### 제주, 공공기관 이전 '빈손'...온 섬이 '부글부글'
-- 매체 1곳 · 제주일보
-  - 제주일보: 말의 고장 제주도가 한국마사회를 유치하지 못했다. 세계에서 가장 붐비는 항공노선(제주~김포)을 운항 중인 제주에 한국공항공사는 오지 않는다.
-    http://www.jejunews.com/news/articleView.html?idxno=2229693
+### 여름엔 물놀이, 겨울엔 성탄 장터… 제주 해변과 골목상권 잇는 '2만원 영수증'
+- 매체 1곳 · 파이낸셜뉴스
+  - 파이낸셜뉴스: 올여름 70만여명이 찾은 제주시 함덕해수욕장에 겨울에는 크리스마스 장터가 섰다.
+    https://www.fnnews.com/news/202612260939209434
 
-### 정춘생 의원 "공공기관 이전 패싱...초당적으로 대응하자"
-- 매체 1곳 · 제주일보
-  - 제주일보: 제주 출신 정춘생 국회의원(조국혁신당·비례대표)이 2차 공공기관 이전 ‘제주 홀대’와 관련 제주도정과 정치권의 초당적 공동 대응을 제안했다. 정 의원은 지난 24일 제주도의회 도민카페에서 김상균 제주도당위원장, 김혜지 제주도의원(비례대표) 등과 함께 기자회견을 열고 정부의 공공기관 제주
-    http://www.jejunews.com/news/articleView.html?idxno=2229691
+### 제설차 추돌·눈길 차량 고립‥제주 무더기 결항
+- 매체 1곳 · MBC 뉴스
+  - MBC 뉴스: 전남광주 지역 등 남부 지역에 많은 눈이 내린 가운데, 제설차가 쓰러지거나 차량들이 눈에 고립되는 등 밤사이 사건사고가 잇따랐습니다. 김지성 기자가 전해드립니다.
+    https://imnews.imbc.com/replay/2026/nwtoday/article/10003253_37012.html
 
-### 항공기 131대 결항·지연…악천후 제주 곳곳 '생채기'
+### ‘제주 전역이 꽁꽁’ 도로 통제-하늘·바닷길 차질
 - 매체 1곳 · 제주의소리
-  - 제주의소리: 제주에 대설과 강풍, 한파, 풍랑특보(예비 포함)까지 발효된 가운데, 곳곳에서 생채기가 나고 있다. 제주 소방당국에 따르면 25일 오후 4시 기준 악천후로 인해 총 8건의 피해 신고가 접수됐다.
-    https://www.jejusori.net/news/articleView.html?idxno=509674
+  - 제주의소리: 강추위와 함께 강풍과 많은 눈이 제주를 덮치면서 주요 산간도로가 통제되고 하늘길과 바닷길 이용에도 차질이 빚어지고 있다. 26일 제주지방기상청에 따르면 오전 6시20분 기준 산지와 서귀포시에는 한파주의보가 내려졌다.
+    https://www.jejusori.net/news/articleView.html?idxno=509675
 
 ## 일본
 
@@ -91,6 +100,11 @@
     https://www.news2day.co.kr/article/20261223500194
   - 재경일보: 
     https://news.jkn.co.kr/post/1194442
+
+### 도쿄메트로 역번호 알파벳으로 환승 노선 찾기
+- 매체 1곳 · 비건뉴스
+  - 비건뉴스: 도쿄메트로 역번호의 알파벳은 노선을, 뒤에 붙은 숫자는 해당 노선의 역을 나타낸다. 환승역에서 여러 역번호가 보이면 타려는 노선의 알파벳과 색상을 확인하면 된다.
+    https://www.vegannews.co.kr/news/article.html?no=430589
 
 ### 마이리얼트립, 일본 에히메현 겨울여행 프로모션
 - 매체 1곳 · 와우투데이
@@ -106,11 +120,6 @@
 - 매체 1곳 · 포인트경제
   - 포인트경제: ▲ 日 도쿄 출근길 열차 탈선…5명 부상, 지하철 운행 차질일본 도쿄에서 출근 시간대에 열차가 탈선해 승객 5명이 다치고 일부 철도와 지하철 노선의 운행이 중단됐다. 24일 NHK에 따르면 지난 23일 오전 8시 40분께 도쿄 스미다구에 있는 게이세이전철 오시아게역을 출발한 8량 편성의
     https://www.pointe.co.kr/news/articleView.html?idxno=89750
-
-### 트립닷컴, 독도 표기 논란 이어 일본어 관광정보 차단... “책임 회피” 비판
-- 매체 1곳 · 경북매일
-  - 경북매일: 글로벌 온라인 여행 플랫폼 트립닷컴이 독도 관련 관광지의 일본어 표기 오류 논란에 이어 일본어 페이지에서 관련 관광 정보 제공 자체를 제한하면서 ‘책임 회피’라는 비판이 일고 있다. 서경덕 성신여대 교수는 24일 자신의 사회관계망서비스(SNS) 페이스북을 통해 트립닷컴
-    https://www.kbmaeil.com/article/20261224500217
 
 ## 태국
 
@@ -149,7 +158,7 @@
 ## 국내
 
 ### 담양 산타축제 개막…25일까지 크리스마스 낭만 가득
-- 매체 7곳 · 대로미디어 · 미디어이슈 · 서울뉴스통신 · 연합뉴스 · 일등방송 · 전남인터넷신문 · 전남일보|진일보  ← 여러 곳이 썼다
+- 매체 8곳 · 대로미디어 · 미디어이슈 · 서울뉴스통신 · 연합뉴스 · 일등방송 · 전남인터넷신문 · 전남일보|진일보 · 투어코리아  ← 여러 곳이 썼다
   - 연합뉴스: (담양=연합뉴스) 박철홍 기자 = 전남광주통합특별시 담양군의 대표 겨울 축제인 '제8회 산타축제'가 24일 메타세쿼이아랜드 일원에서 개막했다.
     https://www.yna.co.kr/view/AKR20261224164300054
   - 미디어이슈: 
@@ -181,19 +190,21 @@
   - 여론조사에 강한 신문- 천지일보: [천지일보 담양=이미애 기자] 성탄절을 하루 앞둔 24일 오후 담양 메타세쿼이아랜드에서 열린 제8회 담양산타축제에서 이규현 의원과 이병기 담양경찰서장 등 지역 기관·단체 관계자들이 산타 복장을 하고 관람객들에게 손을 흔들며 주무대로 향하고 있다. 야간 조명이 메타세쿼이아길을 밝힌 가운
     https://www.newscj.com/news/articleView.html?idxno=3460565
 
-### [축제] 카운트다운 부산
-- 매체 2곳 · 스페셜타임스 · 와우투데이  ← 여러 곳이 썼다
-  - 스페셜타임스: 카운트다운 부산이 2026년 12월 31일 ~ 2027년 1월 1일 광안리해수욕장 일원에서 열린다. 행사장 주소는 부산광역시 수영구 광안해변로 219 (광안동) 광안리해수욕장 일원이다.
-    https://www.specialtimes.co.kr/news/articleView.html?idxno=502377
-  - 와우투데이: 부산 광안리해수욕장에서 광안대교의 야경을 배경으로 음악 공연과 드론 라이트쇼, 레이저쇼가 어우러진 대규모 새해맞이 축제가 펼쳐진다. 부산 수영구는 오는 31일 광안리해수욕장 일원에서 부산의 대표 연말 축제인 ‘2027 카운트다운 부산’을 개최한다고 밝혔다.
-    https://wowtoday.co.kr/View.aspx?No=4370629
+### “성탄절엔 담양으로” 내일까지 산타축제
+- 매체 2곳 · KBS 뉴스 · 뉴시스  ← 여러 곳이 썼다
+  - KBS 뉴스: 
+    https://news.kbs.co.kr/news/view.do?ncd=8747987
+  - 뉴시스: 
+    https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSNGM5eXM2UGRERVFXVGhFR0taS1RWSE5Vc1lFREV5dXhZdEdDV0VoVXpRWkp0ZS1Dcm40aWRMaTN4OFkxNUFHWGUyVGlTVDZXTWlnSFhwTGtIcF9mM01OaNIBeEFVX3lxTE56Yy1vUlZqRU9ydEs1M0pDeW42YW1QSUFOQ3pjMk90YXI2YnA2LWd1c2JWZWRYdTBhZXBuTWpURFNKbHNIeHR2a0pQR1Q1Q3Z0MFUwU0JfTTQ4WFhwdTFKVlpVcXdOMkdZRUMyWGpLakN2UFVSc1VlTQ?oc=5
+  - KBS 뉴스: 어제(24일) 개막한 제8회 담양산타축제가 담양 메타세쿼이아랜드에서 개막해 오늘까지 이어집니다. 담양행.
+    https://news.kbs.co.kr/news/view.do?ncd=8748417
 
-### 경북문화관광공사, 경주 무료급식소에 후원 및 한끼나눔 봉사
-- 매체 2곳 · 메트로신문 · 인터넷조은뉴스  ← 여러 곳이 썼다
-  - 인터넷조은뉴스: [(경주)조은뉴스=박삼진 기자] 경북문화관광공사가 연말을 맞아 경주지역 어르신들에게 따뜻한 식사를 제공하며 지역사회 나눔을 실천했다. 경북문화관광공사는 24일 경주시 동천동에 있는 무료급식소 ‘이웃집’에서 지역 어르신들을 위한 ‘따뜻한 한끼나눔’ 봉사활동을 펼쳤다고 밝혔다.
-    https://www.egn.kr/news/articleView.html?idxno=211643
-  - 메트로신문: 경북문화관광공사는 24일 경주시 동천동 소재 무료급식소 '이웃집'에서 지역 내 소외 어르신들을 위한 '따뜻한 한끼나눔' 봉사활동을 실시했다. 공사는 이날 급식소에 경주페이 100만 원을 후원했다.
-    https://www.metroseoul.co.kr/article/20261224500463
+### 눈꽃과 함께한 제8회 담양 산타축제, 성황리 막 내려
+- 매체 2곳 · 뉴스파이어 · 더리더스  ← 여러 곳이 썼다
+  - 뉴스파이어: [뉴스파이어] 지난 24일과 25일 메타세쿼이아랜드 일원에서 열린 ‘제8회 담양 산타축제’가 가족, 연인, 친구와 함께 담양을 찾은 관람객들에게 크리스마스의 특별
+    https://www.newsfire.co.kr/news/articleView.html?idxno=2045115
+  - 더리더스: [더리더스] 기현호 기자 /담양군이 24일과 25일 메타세쿼이아랜드 일원에서 개최한 ‘제8회 담양 산타축제’를 성황리에 마쳤다고 밝혔다. 이번 축제는 ‘담양행(行)
+    https://www.theleader.co.kr/news/articleView.html?idxno=14237
 
 ## 여행업계
 
@@ -204,50 +215,52 @@
   - 뉴스핌: [서울=뉴스핌] 유다연 기자=대한항공이 25일 부산 강서체육관에서 열린 HK흥국금융 2026~2027 V리그 남자부 OK저축은행과의 경기에서 3-1로 이겼다. 사진은 독자 이해를 돕기 위해 생성형 AI로 제작한 경기 기록 분석표 (명령어 : 25일 부산 OK저축은행-대
     https://www.newspim.com/news/view/20261225000109
 
-### 대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑
+### 항공안전을 위한 다짐
+- 매체 1곳 · 뉴시스  ← 여러 곳이 썼다
+  - 뉴시스: [서울=뉴시스] 김선웅 기자 = 정채교(앞줄 세번째부터) 국토교통부 항공정책실장과 우기홍 대한항공 대표이사 부회장 및 항공종사자들이 23일 서울 강서구 코엑스 마곡에서 제2회 항공안전의 날(12월 29일)을 앞두고 열린 항공안전 다짐대회에서 안전실천을 다짐하는 퍼포먼스를 하고 있다
+    https://mobile.newsis.com/view_amp.html?ar_id=NISI20261223_0021578168
+  - 뉴시스: [서울=뉴시스] 김선웅 기자 = 정채교(앞줄 왼쪽부터) 국토교통부 항공정책실장과 우기홍 대한항공 대표이사 부회장 및 항공종사자들이 23일 서울 강서구 코엑스 마곡에서 제2회 항공안전의 날(12월 29일)을 앞두고 열린 항공안전 다짐대회에서 안전실천을 다짐하는 퍼포먼스를 하고 있다
+    https://mobile.newsis.com/view_amp.html?ar_id=NISI20261223_0021578163
+
+### [주말판] 겨울을 벗어나 여름으로···2027 호주 여행 재발견
+- 매체 1곳 · 트래블데일리
+  - 트래블데일리: 2027년 설 연휴에는 한겨울의 추위를 벗어나 여름의 호주로 떠나보는 것은 어떨까. 설 연휴에 연차를 더해 여유로운 가족 여행을 계획하고 아이들의 겨울방학을 특별하게 만들어 보는 것도 좋겠다.
+    https://www.traveldaily.co.kr/news/articleView.html?idxno=73142
+
+### "숙박 예약 취소하니 환불액 0원"…아고다 수수료 고지 논란
 - 매체 1곳 · 연합뉴스
-  - 연합뉴스: (서울=연합뉴스) 장하나 기자 = 통합 대한항공 출범으로 항공업계 지형이 달라지면서 소비자의 체감도 점차 가시화되고 있다.
-    https://www.yna.co.kr/amp/view/AKR20261224171500003
+  - 연합뉴스: (서울=연합뉴스) 구정모 기자 = 온라인 여행 플랫폼 아고다가 숙박 상품의 예약 취소 과정에서 소비자에게 실제 부담할 취소수수료를 충분히 안내하. ..
+    https://www.yna.co.kr/view/AKR20261224156400030
 
-### 호텔로 바꾸고 오피스로 고치는 건물들의 생존법[0과 1로 보는 부동산세상]
-- 매체 1곳 · 이데일리
-  - 이데일리: 건물은 한 번 지으면 끝나는 상품이 아니다. 호텔로 지은 건물이 오피스가 되고, 오피스로 사용하던 공간이 또 다른 용도를 찾는다.
-    https://www.edaily.co.kr/News/Read?newsId=01121766645682456&mediaCodeNo=257
-
-### 버스 타러 한 층 내려가 5분 이동…인천공항 2터미널 버스 불편
+### 한동훈, 김민석 친형 '美 공작설'에 "한강에 美 항공모함이라도 왔나"
 - 매체 1곳 · 뉴시스
-  - 뉴시스: [서울=뉴시스] 변해정 기자 = 인천국제공항 제2여객터미널을 버스로 이용하는 국민의 불편이 이어지고 있어 노선 이전을 통한 탑승 방법 이원화를 검토해 볼 필요가 있다는 국책연구기관의 제언이 나왔다. 한국교통연구원은 최근 '이용자 선호도 기반 인천국제공항 버스탑승체계 개선방안 연구' 보고
-    https://www.newsis.com/view/NISX20261224_0003922821
+  - 뉴시스: [서울=뉴시스]하지현 기자 = 한동훈 무소속 의원은 26일 김민석 더불어민주당 대표의 친형인 김민웅 촛불행동 상임대표가 대학가의 조희대 대법원장 탄핵소추 규탄 움직임을 두고 미국 배후설을 주장한 데 대해 "한강에 미국 항공모함이라도 와 있나"라고 반문했다.
+    https://www.newsis.com/view/NISX20261226_0003924285
 
-### 성탄절 겨울 폭풍에 항공 대란…홍수·산사태까지
-- 매체 1곳 · SBS 뉴스
-  - SBS 뉴스: 미국에서는 이번 성탄 연휴, 겨울 폭풍과 폭우로 피해가 이어지고 있습니다. 21만여 가구에 전기 공급이 끊겼고, 미국 내 항공편 1만여 편이 취소되거나 지연되면서 연휴 이동객들 발이 묶였습니다.
-    https://news.sbs.co.kr/news/endPage.do?news_id=N1008910128
+### 김주애의 크리스마스? 모피 장식 코트 입고 스키장 질주…김정은, 삼지연 스키휴양지 준공식 참석
+- 매체 1곳 · 문화일보
+  - 문화일보: 김정은 북한 국무위원장이 크리스마스 전날인 지난 24일 백두산 인근 삼지연시 북포태산지구에 들어선 스키관광단지 준공식에 참석했다고 조선중앙통신이 26일 보도했다. 통신에 따르면, 김 위원장은 준공식 참가자들과 함께 휴양지 시설을 둘러보며 “당 건설정책의 축도이자 사회주
+    https://www.munhwa.com/article/11641331
 
-### [기자수첩] 대한항공 영토 확장, 설 자리 좁아지는 LCC
-- 매체 1곳 · 이비엔(EBN)뉴스센터
-  - 이비엔(EBN)뉴스센터: 대한항공이 아시아나항공과 통합 이후 일본 소도시 노선으로 눈을 돌리고 있다. 오이타와 히로시마에 이어 내년 2월에는 기타큐슈에도 항공기를 띄운다.
-    https://www.ebn.co.kr/news/articleView.html?idxno=1735155
+### 스키타고 겨울온천 즐기고…北, 관광으로 민생 성과 선전 [북*마크]
+- 매체 1곳 · 세계일보
+  - 세계일보: 북한이 연말을 맞아 해안관광지와 산악관광지, 근로자휴양소, 승마클럽 등 각지의 관광·휴양시설에서 여가를 즐기는 주민들의 모습을 잇달아 소개하고 있다. 관광 인프라 확충을 주민들의 문화·여가생활 향상으로 연결해 민생 성과를 부각하려는 의도로 풀이된다.
+    https://m.segye.com/view/20261225503496
 
-### ‘영국 국민 화가’ 터너의 600억 로마 풍경화 … 로스차일드 상속녀의 신혼여행도 중단시켰다
-- 매체 1곳 · 매일경제
-  - 매일경제: ⑯ 윌리엄 터너 ‘로마, 아벤티노 언덕에서 본 풍경’
-    https://www.mk.co.kr/news/culture/12242925
+### 운임 올리고 저가 항공권 신설한 대한항공…소비자 실제 부담은
+- 매체 1곳 · 녹색경제신문
+  - 녹색경제신문: 아시아나항공과의 통합을 앞두고 미국 주요 노선의 항공료를 인상했던 대한항공이 통합 이후 기존 최저 운임보다 평균 29.3% 저렴한 운임을 신설했다.
+    https://www.greened.kr/news/articleView.html?idxno=358677
 
-### 美 성탄연휴 덮친 폭풍…항공 대란에 폭설·홍수·정전 피해
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: (뉴욕=연합뉴스) 김연숙 특파원 = 성탄 연휴를 맞은 미국 전역에 겨울 폭풍과 폭우, 한파가 이어지면서 항공편 취소·지연과 홍수, 정전 등 피해. ..
-    https://www.yna.co.kr/view/AKR20261226001800072
+### "미국 왕복 항공권 최대 60만원 싸진다"…대한항공 무슨 일
+- 매체 1곳 · 이데일리
+  - 이데일리: 대한항공이 아시아나항공과의 통합 출범에 맞춰 미주 7개 노선에 기존 최저 운임보다 평균 29.3% 낮은 운임을 신설했다. 항공사 통합의 편익을 승객의 선택권을 넓히는 데 재투자한다는 취지다.
+    https://www.edaily.co.kr/News/Read?newsId=01220166645682456&mediaCodeNo=257
 
-### 정원 여행은 누군가의 인생을 만나는 일[김선미의 시크릿가든]
-- 매체 1곳 · 동아일보
-  - 동아일보: 한 해를 마무리하는 12월, 남도의 정원들을 찾아 나섰다. 대나무를 사진에 담아 온 사진작가, 한국적인 창작 정원을 꿈꿔온 정원가, 반세기 넘게 꿀벌과 살아온 양봉 전문가.
-    https://www.donga.com/news/Culture/article/all/20261225/135267859/2
-
-### 문화체육관광부는 2027년도 과제 이행 계획을 발표하고 제10회 도(州) 체육교육대회 결과를 정리했습니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 최신 공식 뉴스이며, 정확한 정보입니다.
-    https://www.vietnam.vn/ko/so-van-hoa-the-thao-va-du-lich-trien-khai-nhiem-vu-nam-2027-tong-ket-dai-hoi-the-duc-the-thao-tinh-lan-thu-x
+### 싼 항공권 늘리고 출발시간 나누고…통합 대한항공, 운임·노선 재편
+- 매체 1곳 · 조세일보
+  - 조세일보: ��&hellip;���� �����װ� ��� ��� ����� ������ �װ��� ����. ����=�����װ� �������� �����װ� ��� ���� �װ��� ���ݰ� ���� ������ ��ȭ�� ��Ÿ���鼭 �Һ��ڵ��� ü���ϴ� �װ����� ȯ�浵
+    https://m.joseilbo.com/news/view.htm?newsid=582624&class2=&class=3
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 30건)
 
@@ -443,23 +456,23 @@
   - 미디어제주: [미디어제주 = 고유빈 기자] 제주 어린이들이 국립발레단과 함께한 발레 무대가 지역사회를 위한 나눔으로 이어졌다. 제주아트센터는 23일 국립발레단과 공동 기획한 ‘
     https://www.mediajeju.com/news/articleView.html?idxno=368082
 
-### [stage] 2년 만에 한국 찾는 프랑스 국립 오케스트라… 어디서 만날 수 있을까?
-- 매체 1곳 · 금강일보
-  - 금강일보: 프랑스 국립 오케스트라가 내년 4월 서울 예술의전당 등에서 2년 만에 내한 공연을 연다. 프랑스 국립 오케스트라는 지난 1934년 창단된 악단으로, 정통 프랑스 레퍼토리는 물론 20세기 프랑스 현대음악 초연 등 다양한 공연을 선보여 왔다.
-    http://www.ggilbo.com/news/articleView.html?idxno=1200903
+### [stage] 대니 구·박소영 한 무대에…구로문화재단 신년음악회
+- 매체 1곳 · 뉴시스
+  - 뉴시스: [서울=뉴시스] 최희정 기자 = 구로문화재단이 창립 20주년을 맞아 오는 1월 16일 오후 5시 구로아트밸리 예술극장에서 '2027 신년음악회'를 연다. 2007년 설립된 재단의 스무 번째 해를 여는 이번 공연은 지역민이 가까운 곳에서 수준 높은 클래식을 접할 수 있도록 기획됐다.
+    https://www.newsis.com/view/NISX20261224_0003923135
 
-### [stage] ‘오페라의 유령’ 티켓 오픈 5전 5승…마지막 예매 오픈일, 통합 1위 | 12월 24일 공연 예매순위
-- 매체 1곳 · ER 이코노믹리뷰
-  - ER 이코노믹리뷰: 뮤지컬 ‘오페라의 유령 40주년 스페셜 시즌’이 다섯 차례 티켓 오픈 당일 모두 뮤지컬 예매순위 1위를 기록했다. 12월 24일 마지막 티켓 예매 오픈 당일 장르 통합 1위에 올랐다.
-    https://www.econovill.com/news/articleView.html?idxno=762260
+### [stage] 한예종 발레 영재 67명 출격…'백조의 호수' 등 선보인다
+- 매체 1곳 · 뉴시스
+  - 뉴시스: [서울=뉴시스] 최희정 기자 = 한국예술종합학교 부설 한국예술영재교육원이 오는 29일부터 31일까지 사흘간 서울 서초구 한예종 서초캠퍼스 이강숙홀에서 제17회 무용분야 정기공연 '꿈의 순간 13(Moment of Dream XIII)'을 연다.
+    https://www.newsis.com/view/NISX20261224_0003923236
 
-### [stage] 단돈 2만원에 즐기는 70인조 오케스트라…"클래식 문턱 낮췄죠"
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: (서울=연합뉴스) 권지현 기자 = "단돈 2만원에 최고의 콘서트 가이드의 해설을 들으며 70인조 오케스트라 공연을 감상할 수 있는 기회죠. "
-    https://www.yna.co.kr/view/AKR20261225030400005
+### [stage] [지금, 무대] 문학이 선율로 피어나는 밤
+- 매체 1곳 · 관광레저신문
+  - 관광레저신문: 푸시킨의 운문소설과 셰익스피어의 비극이 오케스트라의 선율로 펼쳐진다. 문학에서 출발한 오페라와 관현악, 발레 음악이 한 무대에 오른다.
+    https://www.tlnews.co.kr/news/articleView.html?idxno=15601
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 34개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 33개 확인, 사진 줄 2개)
 
 ### 🔥 화제(매체 17곳) [movie] [주간 박스오피스] ‘어벤져스: 둠스데이’ 278만 관객 돌파…연말 극장가 강타
 - 매체 1곳 · 강릉뉴스
@@ -470,6 +483,11 @@
 - 매체 1곳 · ER 이코노믹리뷰
   - ER 이코노믹리뷰: ‘어벤져스: 둠스데이’가 크리스마스인 12월 25일 개봉 10일 만에 400만 관객을 돌파했다. ‘듄: 파트 3’는 누적 매출 100억원을 넘어섰다.
     https://www.econovill.com/news/articleView.html?idxno=762275
+
+### 🔥 화제(매체 10곳) [movie] ‘어벤져스: 둠스데이’ 400만 고지 점령…성탄절 하루 52만 명 몰렸다
+- 매체 1곳 · 제민일보
+  - 제민일보: 마블의 대형 블록버스터 ‘어벤져스: 둠스데이’가 국내 관객 400만 명을 확보하며 연말 영화시장의 흥행 강자로 자리매김했다. 성탄절 특수를 발판으로 관객 동원에 속도를 내면서 올해 외국 영화 흥행 순위에서도 상위권에 진입했다.
+    http://www.jemin.com/news/articleView.html?idxno=855283
 
 ### 🔥 화제(매체 9곳) [startrip] ‘핑계고’ 대상 윤경호, 수상 소감도 남다르네… 2절까지 예고
 - 매체 1곳 · 금강일보
@@ -491,6 +509,7 @@
 
 ### 🔥 화제(매체 4곳) [startrip] 코르티스 데뷔 앨범, 스포티파이 9억 스트리밍 돌파
 - 매체 2곳 · YTN · iMBC 연예  ← 여러 곳이 썼다
+- 사진(자유 이용, 코르티스): `![코르티스 · 사진 TenAsia · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/Cortis_Keonho_at_TikTok_Awards_Korea.jpg)`
   - iMBC 연예: 그룹 코르티스의 미니 1집이 9억 스트리밍을 기록했다. 코르티스(마틴, 제임스, 주훈, 성현, 건호)의 데뷔 앨범 ‘COLOR OUTSIDE THE LINES’는 12월 22일 자 글로벌 오디오·음원 스트리밍 플랫폼 스포티파이 차트 기준 누적 재생 수 9억 회(약 9억 153만 회)를 
     https://enews.imbc.com/News/RetrieveNewsInfo/529310
   - YTN: 
@@ -503,23 +522,18 @@
   - 연합뉴스: (서울=연합뉴스) 김선우 기자 = 크리스마스가 다가오면 어김없이 음원 차트 상위권을 휩쓸던 캐럴의 기세가 올해는 지난해에 못 미치는 분위기다.
     https://www.yna.co.kr/view/AKR20261224145700005
 
+### 🔥 화제(매체 3곳) [movie] '신병', 공포 영화로 돌아왔다… '신병 더 무비' 30일 개봉
+- 매체 1곳 · 금강일보
+  - 금강일보: 드라마 '신병'의 장병들이 생활관을 벗어나 군 병원으로 향한다. 이번에 마주할 상대는 선임도 간부도 아닌 병원에 떠도는 귀신 이야기다.
+    https://www.ggilbo.com/news/articleView.html?idxno=1200949
+
 ### 🔥 화제(매체 3곳) [drama] tvN, 20년의 성취를 새로운 출발선으로! 2027년 또 한 번 즐거움의 경계를 넘다! 콘텐츠 트렌드 이끌 2027 tvN 드라마·예능 라인업 대공개!
 - 매체 1곳 · CJ ENM
   - CJ ENM: 
     https://news.google.com/rss/articles/CBMikAVBVV95cUxQY3ZrWWFaWkJLTWU1bTVnT2liWXo4RHF6WU9ILVJPOEhWTElSQUc1ckxwY0tEeEhtV3NzRUQ3VXg5MG8tSzBISnB4T2pRRXBrVUowOHdGeW5nRUtyMll2WEtKN2ZQdEg0NmU0YW9zdUtqZ1c4WnlzaVE5ZWtZNmc3NHpJSXNMVktGNVJJQ1pEand0d21uY0RjaEJYR1NhOTFMVVBqeGVSWXJ1RlJ1MlJRMzZJVHNudldjQ19Ka296U2tOTzFOQWN4U0NRaDBrRTY1bW83Z0NzRjNDOUwxZmZyd3pUOHlISUhjOE9QMk1wT2drNXlCUTdHYUdWQy1pYWZmRE5zVWFYaFpVNVpSSjJGazhzd2lPdm5BSG5IX0ktaVpuY05GNDdlNTV5MFJGdk1wVXRjM1pUODJUeGM3OWcwVnlyeUgzRVV3RDlfejkxMmlDRzMyMzVZcW5VMXJaYTVfM0IzMFlKRFcxMVZQMmVLTUFHSmx6Q3ppUTZ6SnpuQmJFVXhmUHJpNzlsMnQ5VHhKdDV6V0dSc2RYamhVMFN6aDEtbGxkM3dndnV1RnIzdVNtOGQwOUxBTUhUd2FNa2RQQWtxRkgyelhVbVZVZnBLUnZvLUFSNm1QU3BQVld2M1dadU93cWdVcXR5ZWNqWEZhWkNHT184cVFHZHI1OEdES3lFY0I3b2lIVl9Hcm1BNmZBNmV1TzRpRE5kbEZ0Z3RQMmpGRGNweUNGX2tTc3hJMkVuZURJRnpKZ2dTRHkxbUVrYkppX1lwc0YtSC1LZk1uM3JfTWxNTnlKRklhYW9xbmR5UzNQVzRvQXZYb3YtSmZ3LXFIZFNXVFFoQmlrck1sQUhBb2I5Sk9vQVlWUEtfaA?oc=5
 
-### 🔥 화제(매체 3곳) [startrip] 르세라핌, 오사카 돔 무대서 두 번째 월드투어 마무리…24개 도시 32만 관객
-- 매체 1곳 · 한국미디어창업뉴스
-  - 한국미디어창업뉴스: [한국미디어창업뉴스 = 이루리 기자] 걸그룹 르세라핌이 일본 오사카의 대형 돔 공연장에서 두 번째 월드투어를 끝마쳤다. 소속사 쏘스뮤직은 21일, 르세라핌이 지난 19일과 20일 교세라돔 오사카에서 투어 ‘PUREFLOW’의 마지막 공연을 치렀다고 밝혔다.
-    http://www.kmedia-news.com/news/articleView.html?idxno=14237
-
-### 🔥 화제(매체 3곳) [movie] 영화 ‘어벤져스: 둠스데이’, 개봉 첫 주말 할리우드 역대 최고 기록 경신...로버트 다우니 주니어, 크리스 에반스 등 출연
-- 매체 1곳 · 한국강사신문
-  - 한국강사신문: [한국강사신문 한상형 기자] 마블 영화의 새로운 기대작 '어벤져스: 둠스데이'가 개봉 첫 주말 북미에서 약 4,910억원의 흥행 수입을 기록하며 할리우드 박스오피스 역사를 새롭게 썼다. 같은 날 개봉한 '듄: 파트3' 역시 1,000억원이 넘는 매출을 올리면서 연말 극장가에 대작 영화 
-    https://www.lecturernews.com/news/articleView.html?idxno=215736
-
 ---
-거리 108건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 109건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -529,64 +543,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## oftheblue(오브더블루) "풍선인간(Aerotherapy)"_Imagined_Artwork_Final
-- 채널 JYP Entertainment · 조회수 3,756,318회 · 4일 전
+- 채널 JYP Entertainment · 조회수 3,860,204회 · 4일 전
 - `@youtube 0SIaCaf6MDQ` · https://www.youtube.com/watch?v=0SIaCaf6MDQ
 
 ## tvN 2027 드라마 라인업｜새로운 선을 넘을 #즐거움엔tvN
-- 채널 tvN DRAMA · 조회수 1,159,320회 · 2일 전
+- 채널 tvN DRAMA · 조회수 1,240,108회 · 2일 전
 - `@youtube 7ALif5f6TD4` · https://www.youtube.com/watch?v=7ALif5f6TD4
 
+## 💌슈돌 최초 공개💌 하루에게 쌍둥이 동생이 생겼습니다💙 세 아이의 아빠가 된 심형탁 그리고 하루와 함께 한 힙량리에서의 하루까지! | 슈퍼맨이 돌아왔다 KBS 261223 방송
+- 채널 KBS 슈퍼맨이 돌아왔다 · 조회수 1,045,122회 · 2일 전
+- `@youtube idy-swOSer4` · https://www.youtube.com/watch?v=idy-swOSer4
+
 ## [기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0
-- 채널 tvN DRAMA · 조회수 789,669회 · 5일 전
+- 채널 tvN DRAMA · 조회수 790,514회 · 5일 전
 - `@youtube wsoCZC_kvz8` · https://www.youtube.com/watch?v=wsoCZC_kvz8
 
+## [2차 티저] 세상이 나를 향해 손가락질하는 게 보여 | 〈골드디거〉 1/23(토) 밤 10시 40분 첫 방송
+- 채널 JTBC Drama · 조회수 451,828회 · 3일 전
+- `@youtube 4_tZFqXChYk` · https://www.youtube.com/watch?v=4_tZFqXChYk
+
 ## ［42회 예고］너희들이 하면 로맨스고 내가 하면 불륜이냐 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 285,862회 · 5일 전
+- 채널 KBS Drama · 조회수 294,864회 · 5일 전
 - `@youtube psLn51cKvTI` · https://www.youtube.com/watch?v=psLn51cKvTI
 
+## 🎄🎅 성탄절 기획 도전! 꿈의 무대~ 전국 신부님 목사님 노래자랑🎤 [아침마당] KBS 261223 방송
+- 채널 KBS 교양 · 조회수 249,093회 · 3일 전
+- `@youtube faQCT-kJNeI` · https://www.youtube.com/watch?v=faQCT-kJNeI
+
 ## ［41회 예고］나만 빠져주면 되는 건가 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 205,728회 · 6일 전
+- 채널 KBS Drama · 조회수 206,090회 · 6일 전
 - `@youtube z5Vzr6ECwsA` · https://www.youtube.com/watch?v=z5Vzr6ECwsA
 
 ## [85화 예고] 고은설이, 진짜 내 딸... [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 192,296회 · 2일 전
+- 채널 KBS Drama · 조회수 192,565회 · 2일 전
 - `@youtube BBReVodLdyc` · https://www.youtube.com/watch?v=BBReVodLdyc
 
 ## [MV] Gwyn Dorado _ Goose's Dream (Kor ver.)(거위의 꿈)
-- 채널 1theK (원더케이) · 조회수 177,443회 · 3일 전
+- 채널 1theK (원더케이) · 조회수 181,672회 · 3일 전
 - `@youtube t3ob_lqe0-c` · https://www.youtube.com/watch?v=t3ob_lqe0-c
 
+## [운명적 동행 티저] 정치 9단 10년차 귀신의 구애👻 김윤석x김선호 환장의 티키타카 커밍쑨! #의원님이보우하사 EP.0
+- 채널 tvN DRAMA · 조회수 176,272회 · 3일 전
+- `@youtube esaf-s-DLOk` · https://www.youtube.com/watch?v=esaf-s-DLOk
+
 ## 신의 구슬 7회 예고편 - 지금부터 포로가 된 전우를 구하러 명주로 간다
-- 채널 JTBC Drama · 조회수 162,169회 · 5일 전
+- 채널 JTBC Drama · 조회수 164,116회 · 5일 전
 - `@youtube GPTxzY3Ytv0` · https://www.youtube.com/watch?v=GPTxzY3Ytv0
 
 ## [가족관계증명서 105회 예고] ＂엄청난 선물을 들고 올 거니까＂, MBC 261221 방송
-- 채널 MBCdrama · 조회수 142,851회 · 7일 전
+- 채널 MBCdrama · 조회수 142,897회 · 7일 전
 - `@youtube 4bBAVr7zIXc` · https://www.youtube.com/watch?v=4bBAVr7zIXc
 
+## 💙미방분 포함💙 슈돌 산타가 주는 미리 메리크리스마스 선물🎁 비주얼로 한 번, 귀여움으로 두 번 승부보는 레아X하루 조합이 나타났다! | 슈퍼맨이 돌아왔다 KBS 261223 방송
+- 채널 KBS 슈퍼맨이 돌아왔다 · 조회수 131,508회 · 1일 전
+- `@youtube 3JMB2WaZ6eY` · https://www.youtube.com/watch?v=3JMB2WaZ6eY
+
 ## [86화 예고] 당신 정말 제대로 미쳤어 [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 126,578회 · 1일 전
+- 채널 KBS Drama · 조회수 127,756회 · 1일 전
 - `@youtube mMdZtcoRGYY` · https://www.youtube.com/watch?v=mMdZtcoRGYY
-
-## [13화 예고] 김춘추 죽을 준비가 되었는가? [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 114,210회 · 5일 전
-- `@youtube 15qKzsKID2c` · https://www.youtube.com/watch?v=15qKzsKID2c
-
-## [83화 예고] 알아서 꺼질래, 아니면... [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 113,753회 · 4일 전
-- `@youtube gyO4dFvh8UI` · https://www.youtube.com/watch?v=gyO4dFvh8UI
-
-## [12화 예고] 신라가 너희를 이길 수도 있는 것 아니겠는가 [문무] | KBS 방송
-- 채널 KBS Drama · 조회수 111,587회 · 6일 전
-- `@youtube o-tXR-FlfIU` · https://www.youtube.com/watch?v=o-tXR-FlfIU
-
-## [가족관계증명서 106회 예고] ＂사채요..?＂, MBC 261222 방송
-- 채널 MBCdrama · 조회수 109,893회 · 4일 전
-- `@youtube BOq74B5sSkQ` · https://www.youtube.com/watch?v=BOq74B5sSkQ
-
-## [최종화 예고] 남겨진 증거, 그리고 마침내 울린 마지막 시그널📻 #두번째시그널
-- 채널 tvN DRAMA · 조회수 105,837회 · 3일 전
-- `@youtube vEfEBPCQ3So` · https://www.youtube.com/watch?v=vEfEBPCQ3So
 
 
 
@@ -638,7 +652,7 @@ MBC ‘놀면 뭐하니?’가 2026년 12월 3주 주간 2054 시청률 예능 �
 ## KBS2 주말드라마 사랑이 온다 · 42회 — 12/26 20:00 방송
 - 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/loveonthemenu
 - 보도자료 제목: [주말드라마 사랑이 온다] 12월 26일 예고편 / 20:00 방송
-- 유튜브 예고(공식 KBS Drama): `@youtube psLn51cKvTI` — ［42회 예고］너희들이 하면 로맨스고 내가 하면 불륜이냐 [사랑이 온다] | KBS 방송
+- 유튜브 예고(공식 KBS Drama): `@youtube QQAi-r2AEH4` — [42화 선공개] 화끈하게 직진합시다! [사랑이 온다] | KBS 방송
 - 사진(자유 이용, 출연자 하석진): `![하석진 · 사진 디스패치 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/0/0b/190604_%ED%95%98%EC%84%9D%EC%A7%84.jpg)`
 - 사진(자유 이용, 출연자 안희연): `![안희연 · 사진 Cheer on LE · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/d/db/180802_2018_%EC%BD%94%EB%A6%AC%EC%95%84_%EB%AE%A4%EC%A7%81_%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%28KMF%29_%EA%B3%A0%EC%B2%99%EB%8F%94_EXID_%ED%95%98%EB%8B%88_%EC%A7%81%EC%B0%8D_%281%29.jpg)`
 - 사진(자유 이용, 출연자 박유나): `![박유나 · 사진 WIP엔터테인먼트 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/7/73/Parkyoona2019.png)`
@@ -756,6 +770,20 @@ Robotics for good Youth challenge 사우스 코리아 ITU의 공식 파트너 �
 진주 수달 캐릭터 '하모', EBS 번개맨과 만났다. '하모! 하모! 유등축제의 기적' 12월 24일 첫 공개다음글
 [취미는 과학] 마술, 믿음은 어떻게 만들어지나 (12월 25일 밤 10시 50분, EBS1)
 목록
+
+## MBC 2027 쇼! 음악중심 in JAPAN — 12/26 방송
+- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37074
+- 보도자료 제목: [2027 쇼! 음악중심 in JAPAN], 오늘(26일) 정오 1차 선예매 오픈! 글로벌 K팝 축제 본격 카운트다운!
+
+MBC ‘2027 쇼! 음악중심 in JAPAN’, 오늘(26일) 정오 1차 선예매 오픈! 글로벌 K팝 축제 본격 카운트다운!
+MBC ‘2027 쇼! 음악중심 in JAPAN’, 베루나 돔에서 펼쳐질 글로벌 K-POP 페스티벌
+오늘(26일) 정오부터 내년 1월 3일(일)까지 티켓보드(ticket board)에서 1차 선예매 접수!
+MBC ‘2027 쇼! 음악중심 in JAPAN’, 내년 3월 13일·14일 양일 베루나 돔 개최
+MBC ‘2027 쇼! 음악중심 in JAPAN’이 오늘(26일) 1차 선예매(추첨) 접수를 시작하며 글로벌 K팝 축제를 향한 본격적인 예열에 돌입한다.
+지난 2024년과 2025년 일본 베루나 돔에서 성공적으로 개최된 MBC ‘쇼! 음악중심 in JAPAN’은 최정상 K팝 아티스트들과 전 세계 팬들이 함께하는 초대형 글로벌 음악 축제로 자리매김했다. 2년 만에 다시 베루나 돔으로 돌아오는 만큼 한층 업그레이드된 무대와 다채로운 볼거리로 글로벌 K팝 팬들을 사로잡을 전망이다.
+앞서 공개된 1차 라인업에는 A2O LITE(에이투오라이트), A2O SOUL(에이투오소울), ALPHA DRIVE ONE(알파드라이브원), AND2BLE(앤더블), CORTIS(코르티스), NCT JNJM(엔시티 제노제민), NEXZ(넥스지), NiziU(니쥬), NMIXX(엔믹스), oftheblue(오브더블루), TUIDE(튜이드), TWS(투어스), WayV(웨이션브이), 나연(TWICE), 아일릿(ILLIT), 에반(EVAN), 유노윤호가 이름을 올렸다. 여기에 K팝을 대표하는 두 아티스트 유노윤호와 나연(TWICE)이 양일간 MC로 호흡을 맞추며 축제의 열기를 더한다.
+글로벌 K팝 시장에서 두각을 나타내고 있는 슈퍼 루키부터 독보적인 존재감을 자랑하는 최정상 아티스트들까지 출격을 예고한 가운데, 오직 ‘2027 쇼! 음악중심 in JAPAN’에서만 만나볼 수 있는 특별한 무대에도 기대가 모인다. 화려한 1차 라인업에 이어 새롭게 합류할 아티스트는 누가 될지 또한 글로벌 K팝 팬들의 궁금증을 자극하고 있다.
+한편, 오는 2027년 3월 13일(토)부터 14일(일)까지 양일간 일본 사이타마현 베루나 돔에서 개최되는 MBC ‘2027 쇼! 음악중심 in JAPAN’의 공식 1차 선예매(추첨) 접수는 오늘(26일) 정오부터 내년 1월 3일(일) 밤 11시 59분까지 티켓보드(ticket board)를 통해 진행된다. 추가 라인업 및 공연 관련 세부 정보는 공식 홈페이지와 SNS를 통해 순차적으로 공개된다.
 
 ## MBC 다큐프라임 — 12/27 07:40 방송
 - 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37076
