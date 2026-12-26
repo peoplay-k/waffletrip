@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'AI 드라마 부활수업' 벤저민 프랭클린 편, 27일 밤 11시 EBS1 방송"
+title: '''AI 드라마 부활수업'' 벤저민 프랭클린 편, 27일 밤 11시 EBS1 방송'
 source_name: ''
 source_url: ''
-summary: EBS1 'AI 드라마 - 부활수업'이 27일 밤 11시 벤저민 프랭클린 편을 내보낸다. 1784년 파리의 말년 프랭클린이 카메라 앞에서 시간을 이야기한다. 대사는 자서전과 편지를 바탕으로 짰고 서울대 김은형 교수가 내용을 자문했다.
+summary: EBS1 'AI 드라마 - 부활수업'이 27일 밤 11시 벤저민 프랭클린 편을 내보낸다. 1784년 파리의 말년 프랭클린이 카메라
+  앞에서 시간을 이야기한다. 대사는 자서전과 편지를 바탕으로 짰고 서울대 김은형 교수가 내용을 자문했다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005750718
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005750718
+status: published
+published_id: c-afbb6bf4d22a628d2df41f87aa2eda3a4957f7f0
+published_on: '2026-12-27'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · AI 드라마 - 부활수업 | 편 · 벤저민 프랭클린

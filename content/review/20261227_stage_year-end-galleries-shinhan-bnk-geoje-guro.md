@@ -5,17 +5,19 @@ category: stage
 region: ''
 section: news
 kind: 해설
-title: "연말연시 전시·공연 소식, 신한갤러리 신진작가전부터 구로 신년음악회까지"
+title: 연말연시 전시·공연 소식, 신한갤러리 신진작가전부터 구로 신년음악회까지
 source_name: ''
 source_url: ''
-summary: 신한은행은 내년 1월 27일까지 신한갤러리에서 신진작가 4인전 '데드 레터 오피스'를 연다. 경남은행은 본점 갤러리에서 배상희 개인전을 열고 작품 35점을 건다. 거제에서는 1월 1일부터 인도 작가 개인전이, 구로에서는 1월 16일 신년음악회가 열린다.
+summary: 신한은행은 내년 1월 27일까지 신한갤러리에서 신진작가 4인전 '데드 레터 오피스'를 연다. 경남은행은 본점 갤러리에서 배상희 개인전을
+  열고 작품 35점을 건다. 거제에서는 1월 1일부터 인도 작가 개인전이, 구로에서는 1월 16일 신년음악회가 열린다.
 sources:
-  - https://www.nanumy.co.kr/news/articleView.html?idxno=4012602
-  - https://www.press9.kr/news/articleView.html?idxno=90744
-  - https://www.naewoeilbo.com/news/articleView.html?idxno=2484295
-  - https://www.gjnewsplaza.com/news/articleView.html?idxno=33694
-  - https://www.newsis.com/view/NISX20261224_0003923135
-status: approved
+- https://www.nanumy.co.kr/news/articleView.html?idxno=4012602
+- https://www.press9.kr/news/articleView.html?idxno=90744
+- https://www.naewoeilbo.com/news/articleView.html?idxno=2484295
+- https://www.gjnewsplaza.com/news/articleView.html?idxno=33694
+- https://www.newsis.com/view/NISX20261224_0003923135
+status: duplicate
+duplicate_of: 20261224_stage_shinhan-gallery-dead-letter-office.md
 ---
 연말연시를 앞두고 은행 갤러리와 지역 문화재단이 잇따라 전시와 공연을 연다. 서울 역삼동, 경남, 거제, 구로에서 열리는 네 건을 정리했다.
 
