@@ -4,18 +4,21 @@ channel: travel
 region: vietnam
 section: data
 kind: 해설
-title: "칸화성, 올해 관광객 2,370만 명 넘어…푸꾸옥은 APEC 맞아 MICE 정조준"
+title: 칸화성, 올해 관광객 2,370만 명 넘어…푸꾸옥은 APEC 맞아 MICE 정조준
 source_name: ''
 source_url: ''
-summary: "칸화성은 올해 관광객이 2,370만 명을 넘어 전년보다 44.8% 늘 것으로 내다봤다. 푸꾸옥은 2027년 APEC을 계기로 국제 MICE 도시를 노린다. 호치민시는 내년 1월 4일 지하철 3개 노선을 동시에 착공할 계획이다."
+summary: 칸화성은 올해 관광객이 2,370만 명을 넘어 전년보다 44.8% 늘 것으로 내다봤다. 푸꾸옥은 2027년 APEC을 계기로 국제
+  MICE 도시를 노린다. 호치민시는 내년 1월 4일 지하철 3개 노선을 동시에 착공할 계획이다.
 sources:
-  - https://www.vietnam.vn/ko/khanh-hoa-uoc-don-hon-23-7-trieu-luot-khach-du-lich-trong-nam-2026
-  - https://www.vietnam.vn/ko/du-lich-khanh-hoa-thu-hon-80-257-ti-dong-trong-nam-2026
-  - https://www.vietnam.vn/ko/an-giang-day-manh-xuc-tien-nang-tam-phu-quoc-thanh-diem-den-mice-quoc-te-tu-co-hoi-apec-2027
-  - https://www.vietnam.vn/ko/xay-dung-thuong-duc-thanh-diem-den-du-lich-hap-dan-cua-da-nang
-  - https://www.vietnam.vn/ko/tp-hcm-du-kien-khoi-cong-cung-luc-3-tuyen-metro-vao-ngay-4-1-2027
-status: approved
+- https://www.vietnam.vn/ko/khanh-hoa-uoc-don-hon-23-7-trieu-luot-khach-du-lich-trong-nam-2026
+- https://www.vietnam.vn/ko/du-lich-khanh-hoa-thu-hon-80-257-ti-dong-trong-nam-2026
+- https://www.vietnam.vn/ko/an-giang-day-manh-xuc-tien-nang-tam-phu-quoc-thanh-diem-den-mice-quoc-te-tu-co-hoi-apec-2027
+- https://www.vietnam.vn/ko/xay-dung-thuong-duc-thanh-diem-den-du-lich-hap-dan-cua-da-nang
+- https://www.vietnam.vn/ko/tp-hcm-du-kien-khoi-cong-cung-luc-3-tuyen-metro-vao-ngay-4-1-2027
+status: published
 photo: /img/ai/20261118_vietnam_phuquoc-tourism-revenue-63tn-dong.webp
+published_id: c-8b6929651583b47a2bd54daa4c39b056cbcc2f7e
+published_on: '2026-12-27'
 ---
 베트남 칸화성이 올해 관광객 2,370만 명 이상을 맞을 것으로 전망했다. 전년과 비교하면 44.8% 많고, 연초 세운 목표도 넘어선다.
 

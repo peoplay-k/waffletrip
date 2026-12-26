@@ -5,14 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS 다큐프라임 '지구의 밤' 1부 '밤의 수호자들', 별빛으로 읽는 인간의 꿈"
+title: EBS 다큐프라임 '지구의 밤' 1부 '밤의 수호자들', 별빛으로 읽는 인간의 꿈
 source_name: ''
 source_url: ''
-summary: "EBS 다큐프라임 '지구의 밤' 1부가 28일 밤 9시 55분 방송된다. 튀르키예와 미국 사막, 가거도와 경북 영양의 밤하늘을 담았다. 김해영 감독의 영상에 이정모 전 관장이 과학 해설을 더했다."
+summary: EBS 다큐프라임 '지구의 밤' 1부가 28일 밤 9시 55분 방송된다. 튀르키예와 미국 사막, 가거도와 경북 영양의 밤하늘을 담았다.
+  김해영 감독의 영상에 이정모 전 관장이 과학 해설을 더했다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005750714
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005750714
+status: published
 photo: /img/ai/20261109_tv_ebs-docuprime-thought-extinction-2.webp
+published_id: c-5389b55dee96ff183c473a44c9fea8573ad8d8e9
+published_on: '2026-12-27'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 다큐프라임 지구의 밤 : 흑야, 백야, 극야 | 회차 · 1부 '밤의 수호자들'

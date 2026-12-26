@@ -5,14 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS1 '이슈 픽 쌤과 함께' 310회, 롤러코스터 한국 경제 2027년 전망"
+title: KBS1 '이슈 픽 쌤과 함께' 310회, 롤러코스터 한국 경제 2027년 전망
 source_name: ''
 source_url: ''
-summary: "KBS1 '이슈 픽 쌤과 함께'가 27일 저녁 7시 10분 310회를 방송한다. 연세대 최상엽 교수와 올해 경제를 돌아보고 내년을 내다본다. 수출 1조 달러와 코스피 급락이 함께 나온 이유를 짚는다."
+summary: KBS1 '이슈 픽 쌤과 함께'가 27일 저녁 7시 10분 310회를 방송한다. 연세대 최상엽 교수와 올해 경제를 돌아보고 내년을
+  내다본다. 수출 1조 달러와 코스피 급락이 함께 나온 이유를 짚는다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/ssam
-status: approved
+- https://program.kbs.co.kr/1tv/culture/ssam
+status: published
 photo: /img/ai/20261018_tv_ssam_300.webp
+published_id: c-953a82cf1ed796e749f427e816e3abba4334fdd9
+published_on: '2026-12-27'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 이슈 픽 쌤과 함께 | 회차 · 310회
