@@ -18,6 +18,7 @@ sources:
 - https://www.newsis.com/view/NISX20261224_0003923135
 status: duplicate
 duplicate_of: 20261224_stage_shinhan-gallery-dead-letter-office.md
+photo: /img/ai/20261208_stage_daegu-opera-house-year-end-gala-dec18.webp
 ---
 연말연시를 앞두고 은행 갤러리와 지역 문화재단이 잇따라 전시와 공연을 연다. 서울 역삼동, 경남, 거제, 구로에서 열리는 네 건을 정리했다.
 

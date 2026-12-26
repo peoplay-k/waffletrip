@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-afbb6bf4d22a628d2df41f87aa2eda3a4957f7f0
 published_on: '2026-12-27'
+photo: /img/ai/20261213_tv_ebs-resurrection-class-oscar-wilde.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · AI 드라마 - 부활수업 | 편 · 벤저민 프랭클린
