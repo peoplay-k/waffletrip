@@ -7,7 +7,8 @@ kind: 해설
 title: 일본 폭설에 항공편 200편 넘게 결항…신치토세공항 한때 도착편 중단
 source_name: ''
 source_url: ''
-summary: 일본 북부 폭설로 26일 항공편 200편 넘게 결항됐다. 홋카이도 신치토세공항은 한때 도착편을 받지 않았다. 연말 귀성·휴가 인파가 몰린 날 생긴 일이다.
+summary: 일본 북부 폭설로 26일 항공편 200편 넘게 결항됐다. 홋카이도 신치토세공항은 한때 도착편을 받지 않았다. 연말 귀성·휴가 인파가
+  몰린 날 생긴 일이다.
 sources:
 - https://japantoday.com/category/national/snow-disrupts-japan-air-travel-over-200-flights-scrapped
 - https://english.kyodonews.net/articles/-/95673
@@ -15,10 +16,11 @@ sources:
 - https://kr.investing.com/news/stock-market-news/article-2219121
 - https://japantoday.com/category/national/year-end-rush-of-hometown-vacation-travelers-in-full-swing-in-japan
 - https://www.nst.com.my/world/world/2026/12/1606766/heavy-snow-hits-sea-japan-coast-more-snowfall-expected
-status: approved
+status: published
 photo: /img/ai/20261220_japan_hokkaido-quake-advisory-kanto-snow.webp
+published_id: c-1655ac4d89eb5671625a735b89f67c61a9cfd7fe
+published_on: '2026-12-27'
 ---
-
 일본에 폭설이 내려 하늘길이 막혔다.
 26일 하루에만 항공편 200편 넘게 결항됐다.
 당국은 북부 지역에 폭설 경보를 냈다.

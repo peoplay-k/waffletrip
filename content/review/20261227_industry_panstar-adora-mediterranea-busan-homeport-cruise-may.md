@@ -7,7 +7,8 @@ kind: 해설
 title: 팬스타, 내년 5월 부산 모항 전세크루즈에 8만6000t급 '아도라 메디테라니아호'
 source_name: ''
 source_url: ''
-summary: 팬스타엔터프라이즈가 내년 5월 부산 모항 전세크루즈를 띄운다. 8만6000t급 '아도라 메디테라니아호'를 새로 투입한다. 롯데관광개발도 크루즈 전세선 사업을 키운다.
+summary: 팬스타엔터프라이즈가 내년 5월 부산 모항 전세크루즈를 띄운다. 8만6000t급 '아도라 메디테라니아호'를 새로 투입한다. 롯데관광개발도
+  크루즈 전세선 사업을 키운다.
 sources:
 - https://www.sedaily.com/article/20130676
 - https://www.fnnews.com/news/202612241025533367
@@ -15,10 +16,11 @@ sources:
 - https://www.asiae.co.kr/article/2026122412434334927
 - https://stock.mk.co.kr/news/view/1223395
 - https://biz.chosun.com/distribution/food/2026/12/24/JBWHWLUBUFDJBECOV6T3MRDUIE/
-status: approved
+status: published
 photo: /img/ai/20261201_industry_hanatour-busan-cruise-may2027.webp
+published_id: c-54df98d2c664b6aaa6cd76e4473e3208a407582d
+published_on: '2026-12-27'
 ---
-
 부산항에서 바로 타고 내리는 크루즈에 새 배가 들어온다. 팬스타엔터프라이즈가 내년 5월 8만6000t급 '아도라 메디테라니아호'로 부산 모항 전세크루즈를 운항한다.
 
 ## 코스타 세레나호 이어 새 선박 투입

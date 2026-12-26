@@ -7,16 +7,18 @@ kind: 해설
 title: 태국 수완나품공항, 연말연시 230만 명 예상…관광세 450바트는 재검토
 source_name: ''
 source_url: ''
-summary: 방콕 수완나품공항은 연말연시 이용객이 230만 명을 넘을 것으로 내다봤다. 12월 25일부터 1월 4일까지 1만 2,695편이 뜨고 내린다. 태국 정부는 육로·해상 입국자 관광세 450바트를 재검토하고 있다.
+summary: 방콕 수완나품공항은 연말연시 이용객이 230만 명을 넘을 것으로 내다봤다. 12월 25일부터 1월 4일까지 1만 2,695편이 뜨고
+  내린다. 태국 정부는 육로·해상 입국자 관광세 450바트를 재검토하고 있다.
 sources:
 - https://www.nationthailand.com/news/tourism/40075033
 - https://www.nationthailand.com/news/general/40075096
 - https://www.pattayamail.com/latestnews/news/krabi-beaches-packed-for-christmas-with-hotel-bookings-full-through-new-year-575994
 - https://www.nationthailand.com/news/general/40075087
-status: approved
+status: published
 photo: /img/ai/20261108_thailand_koh-chang-island-fee-debate.webp
+published_id: c-b6dcd78fe241b402ea8a2507eb36faf090c4a8e8
+published_on: '2026-12-27'
 ---
-
 태국의 연말연시 이동이 본격화했다.
 방콕 공항과 버스터미널, 남부 해변이 붐빈다.
 

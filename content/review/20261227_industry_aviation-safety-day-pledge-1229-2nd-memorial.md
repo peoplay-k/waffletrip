@@ -7,7 +7,8 @@ kind: 해설
 title: 12·29 참사 2주기 앞두고 항공안전 다짐대회…유족·시민은 광주서 추모대회
 source_name: ''
 source_url: ''
-summary: 국토교통부가 23일 '제2회 항공안전의 날' 다짐대회를 열었다. 정부와 항공업계는 안전인력 확충과 안전투자 확대를 다짐했다. 유가족과 시민들은 26일 희생자 179명을 추모했다.
+summary: 국토교통부가 23일 '제2회 항공안전의 날' 다짐대회를 열었다. 정부와 항공업계는 안전인력 확충과 안전투자 확대를 다짐했다. 유가족과
+  시민들은 26일 희생자 179명을 추모했다.
 sources:
 - https://www.newsis.com/view/NISX20261221_0003917809
 - https://www.newspim.com/news/view/20261221000831
@@ -17,10 +18,11 @@ sources:
 - https://www.hani.co.kr/arti/area/honam/1293675.html
 - https://www.newsis.com/view/NISX20261226_0003924438
 - https://www.khan.co.kr/article/202612202134005
-status: approved
+status: published
 photo: /img/ai/20261102_industry_koreanair-asiana-safety-day.webp
+published_id: c-af3707fd280cf471bf7a962ec91c8e0b872bae30
+published_on: '2026-12-27'
 ---
-
 12·29 여객기 참사 2주기를 앞두고 정부와 항공업계가 안전 강화를 다짐했다. 유가족과 시민들은 광주 도심에서 희생자를 추모하며 진상 규명을 촉구했다.
 
 ## 두 번째 '항공안전의 날' 다짐대회

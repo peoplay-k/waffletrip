@@ -7,7 +7,8 @@ kind: 해설
 title: 제주 산지 대설경보에 한라산 통제…결항 잇따르다 27일 차츰 운항 재개
 source_name: ''
 source_url: ''
-summary: 제주 산지에 대설경보가 내려져 한라산 탐방로가 통제됐다. 26일 아침 제주공항에선 59편이 결항됐다. 27일부터 운항이 차츰 재개되고 있다.
+summary: 제주 산지에 대설경보가 내려져 한라산 탐방로가 통제됐다. 26일 아침 제주공항에선 59편이 결항됐다. 27일부터 운항이 차츰 재개되고
+  있다.
 sources:
 - https://www.fnnews.com/news/202612261040227634
 - https://www.seoul.co.kr/news/society/accident/2026/12/26/20261226500007
@@ -15,10 +16,11 @@ sources:
 - https://www.jejusori.net/news/articleView.html?idxno=509679
 - https://news.kbs.co.kr/news/view.do?ncd=8748776
 - https://www.taiwannews.com.tw/news/6493305
-status: approved
+status: published
 photo: /img/ai/20261202_jeju_airport-intl-flights-64pct-china.webp
+published_id: c-5be000dd01341ba7caa9b80474360980dd2f765e
+published_on: '2026-12-27'
 ---
-
 성탄절 강풍에 이어 폭설이 제주를 덮쳤다.
 하늘길과 바닷길, 산간도로가 한꺼번에 막혔다.
 27일부터는 항공편이 차츰 다시 뜨고 있다.

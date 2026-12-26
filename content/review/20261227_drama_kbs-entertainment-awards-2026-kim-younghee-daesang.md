@@ -8,7 +8,8 @@ kind: 해설
 title: 김영희, '말자쇼'로 2026 KBS 연예대상 대상…박서진·김종민 '올해의 예능인상'
 source_name: ''
 source_url: ''
-summary: 김영희가 '2026 KBS 연예대상'에서 대상을 받았다. '말자쇼'를 시작한 지 1년 만이다. 박서진과 김종민은 '올해의 예능인상'을 받았다.
+summary: 김영희가 '2026 KBS 연예대상'에서 대상을 받았다. '말자쇼'를 시작한 지 1년 만이다. 박서진과 김종민은 '올해의 예능인상'을
+  받았다.
 sources:
 - https://www.youtube.com/watch?v=LtC7GRjJ0QY
 - https://enews.imbc.com/News/RetrieveNewsInfo/529498
@@ -19,10 +20,11 @@ sources:
 - https://www.mk.co.kr/news/broadcasting-service/12243418
 - https://www.starnewskorea.com/star/2026/12/26/2026122622132215813
 - https://www.youtube.com/watch?v=cBNg6ZrdNrE
-status: approved
+status: published
 photo: /img/ai/20261221_drama_pinggyego-4th-awards-song-hyekyo-rookie.webp
+published_id: c-08a10dc0b3d29db36d3a9a0cf9ec0f29c9931f1a
+published_on: '2026-12-27'
 ---
-
 개그우먼 김영희가 올해 KBS 연예대상의 주인공이 됐다.
 '말자쇼'를 선보인 지 1년 만에 받은 대상이다.
 

@@ -7,16 +7,18 @@ kind: 해설
 title: 횡성 첫 겨울축제 10만 명 돌파…평창올림픽 경기장은 사계절 관광자원으로
 source_name: ''
 source_url: ''
-summary: 횡성이 처음 연 겨울 야간축제에 10만 명이 넘게 찾았다. 성탄 연휴 이틀 동안에만 6만 명이 몰렸다. 강원도는 평창올림픽 경기장을 사계절 관광지로 바꾸는 방안을 추진한다.
+summary: 횡성이 처음 연 겨울 야간축제에 10만 명이 넘게 찾았다. 성탄 연휴 이틀 동안에만 6만 명이 몰렸다. 강원도는 평창올림픽 경기장을
+  사계절 관광지로 바꾸는 방안을 추진한다.
 sources:
 - https://www.fnnews.com/news/202612261430182927
 - https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748911
 - https://www.news1.kr/local/kangwon/6393746
 - https://m.nocutnews.co.kr/news/6626811?page=1
-status: approved
+status: published
 photo: /img/ai/20261122_korea_gangneung-christmas-winter-festival-6th.webp
+published_id: c-ab638d96a55cb25e0538277b1783015fcb567744
+published_on: '2026-12-27'
 ---
-
 강원 지역이 겨울 비수기를 넘을 관광거리를 늘리고 있다.
 횡성은 첫 겨울축제로 사람을 모았다.
 평창은 올림픽 경기장을 관광지로 돌린다.

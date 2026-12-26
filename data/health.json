@@ -567,16 +567,17 @@
     },
     {
       "date": "2026-12-27",
-      "collected": 3912,
-      "published": 176,
-      "ours": 4,
+      "collected": 3899,
+      "published": 214,
+      "ours": 14,
       "failed_sources": [
         "guam_pdn",
         "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
-        "thailand_bangkokpost_travel"
+        "thailand_bangkokpost_travel",
+        "thailand_tatnews"
       ]
     }
   ]

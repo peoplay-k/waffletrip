@@ -7,16 +7,18 @@ kind: 해설
 title: 베트남 2027년 설 연휴 호찌민발 항공권 매진 잇따라…중부 노선 좌석 7만 3천 석 추가
 source_name: ''
 source_url: ''
-summary: 베트남 2027년 설 연휴 항공권이 빠르게 팔리고 있다. 호찌민 출발 노선은 대부분 매진됐다. 호찌민~빈·탄화 두 노선에는 7만 3,000석 넘게 추가된다.
+summary: 베트남 2027년 설 연휴 항공권이 빠르게 팔리고 있다. 호찌민 출발 노선은 대부분 매진됐다. 호찌민~빈·탄화 두 노선에는 7만 3,000석
+  넘게 추가된다.
 sources:
 - https://www.vietnam.vn/ko/ve-may-bay-tet-2027-dang-can-dan-nhieu-duong-bay-tu-tphcm-da-kin-cho
 - https://www.vietnam.vn/ko/tang-hang-chuc-nghin-ghe-tren-cac-duong-bay-tu-tp-ho-chi-minh-ve-mien-trung-dip-tet
 - https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ1lVLVpQVjhlRHYtR2xEckh3b29vc2NpVjBLN1hRZGp5RnVJUjNvR09JcDJ5TWswV25qdi1tazFtbmJ2dEJ3djVKQWk0Rk1EQzI4TlhNLW9Kd0dpbUlEaVF2Ny1NcDRKZmh5UlRURHdnV0x3dFhBckhTeVVVQk1xQVdGTEdsY2dsWXFlWk5oT3FDZ1FtdFlhYjFWZjM4RXNuR3E5U1ZmTjgydkJ5QlE?oc=5
 - https://ko.laodong.vn/xa-hoi/dien-bien-chap-nhan-bu-lo-de-duy-tri-duong-bay-thang-tu-tp-ho-chi-minh-1822508.ldo
-status: approved
+status: published
 photo: /img/ai/20261219_vietnam_tet-2027-vna-90k-seats-hcmc-sold-out.webp
+published_id: c-9f4711834d9d1a8be3e8524199c4b5b59f9d368d
+published_on: '2026-12-27'
 ---
-
 베트남 최대 명절인 설(뗏)을 앞두고 항공권 전쟁이 시작됐다.
 호찌민 출발 노선부터 좌석이 동났다.
 

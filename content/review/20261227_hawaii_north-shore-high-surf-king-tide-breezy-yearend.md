@@ -7,16 +7,18 @@ kind: 해설
 title: 하와이 북쪽 해안에 높은 파도·킹타이드…연말까지 강한 무역풍
 source_name: ''
 source_url: ''
-summary: 하와이 북쪽 해안 대부분에 높은 파도 경보가 내려졌다. 평소보다 높은 조수, 킹타이드로 해안 저지대가 잠길 수 있다. 연말까지 무역풍이 세게 불지만 다음 주는 대체로 맑다.
+summary: 하와이 북쪽 해안 대부분에 높은 파도 경보가 내려졌다. 평소보다 높은 조수, 킹타이드로 해안 저지대가 잠길 수 있다. 연말까지 무역풍이
+  세게 불지만 다음 주는 대체로 맑다.
 sources:
 - https://www.hawaiinewsnow.com/2026/12/25/warning-level-surf-minor-coastal-flooding-through-christmas-day/
 - https://www.khon2.com/local-news/king-tide-harbors-north-shore-erosion/
 - https://www.hawaiinewsnow.com/2026/12/26/first-alert-forecast-breezy-trade-winds-passing-showers-very-large-surf-rest-2026/
 - https://www.hawaiinewsnow.com/2026/12/26/first-alert-forecast-big-dangerous-waves-breezy-trades-sunshine/
-status: approved
+status: published
 photo: /img/ai/20261217_hawaii_dengue-13th-case-high-surf-wind.webp
+published_id: c-c64755406b54ce2a6212ee88d97056e23b644bf3
+published_on: '2026-12-27'
 ---
-
 연말 하와이 바다가 거칠다.
 북쪽 해안에는 큰 파도가 밀려들고 있다.
 조수도 평소보다 높다.
