@@ -7,11 +7,14 @@ kind: 해설
 title: 미국 국립공원, 내년 1월 단체관광객 입장료 면제 폐지…미서부 패키지 인상 불가피
 source_name: ''
 source_url: ''
-summary: 미국 국립공원이 2027년 1월 1일부터 단체여행객의 비거주자 추가 입장료 면제를 없앤다. 여행업계는 미서부 패키지 가격이 최대 50만 원 오를 수 있다고 본다. 내년 미주 단체 상품은 가격 재산정이 불가피하다.
+summary: 미국 국립공원이 2027년 1월 1일부터 단체여행객의 비거주자 추가 입장료 면제를 없앤다. 여행업계는 미서부 패키지 가격이 최대 50만
+  원 오를 수 있다고 본다. 내년 미주 단체 상품은 가격 재산정이 불가피하다.
 sources:
-  - https://www.traveltimes.co.kr/news/articleView.html?idxno=500919
-status: approved
+- https://www.traveltimes.co.kr/news/articleView.html?idxno=500919
+status: published
 photo: /img/ai/20261111_industry_korea-china-visa-waiver-expiry.webp
+published_id: c-d8c60ba1b5f7bf9236f365919d85b57c29dc65ba
+published_on: '2026-12-26'
 ---
 미국 국립공원 입장료 정책이 바뀌면서 미서부 패키지 상품 가격이 오를 전망이다. 2027년 1월 1일부터 단체여행객이 국립공원 연간 패스를 쓸 때 받던 비거주자 추가 입장료 면제가 사라진다.
 

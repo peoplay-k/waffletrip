@@ -5,16 +5,19 @@ category: movie
 region: ''
 section: news
 kind: 해설
-title: "'어벤져스: 둠스데이' 개봉 10일 만에 400만 관객 돌파…성탄절 하루 52만 명"
+title: '''어벤져스: 둠스데이'' 개봉 10일 만에 400만 관객 돌파…성탄절 하루 52만 명'
 source_name: ''
 source_url: ''
-summary: "'어벤져스: 둠스데이'가 12월 25일 개봉 10일 만에 누적 관객 400만 명을 넘었다. 성탄절 하루에만 약 52만 명이 극장을 찾았다. '듄: 파트 3'은 누적 매출 100억 원을 돌파했다."
+summary: '''어벤져스: 둠스데이''가 12월 25일 개봉 10일 만에 누적 관객 400만 명을 넘었다. 성탄절 하루에만 약 52만 명이 극장을
+  찾았다. ''듄: 파트 3''은 누적 매출 100억 원을 돌파했다.'
 sources:
-  - https://www.econovill.com/news/articleView.html?idxno=762275
-  - http://www.jemin.com/news/articleView.html?idxno=855283
-  - https://www.nc.press/news/articleView.html?idxno=633898
-status: approved
+- https://www.econovill.com/news/articleView.html?idxno=762275
+- http://www.jemin.com/news/articleView.html?idxno=855283
+- https://www.nc.press/news/articleView.html?idxno=633898
+status: published
 photo: /img/ai/20261208_movie_avengers-doomsday-seoul-press-dec16.webp
+published_id: c-08e2303b1f82df12772a3f384b5cb45c6b7bea34
+published_on: '2026-12-26'
 ---
 마블 영화 '어벤져스: 둠스데이'가 개봉 10일 만에 국내 누적 관객 400만 명을 넘어섰다. 크리스마스인 12월 25일 기록이다.
 

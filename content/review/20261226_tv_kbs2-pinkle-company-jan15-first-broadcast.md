@@ -5,16 +5,18 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS2 '핑클컴퍼니' 내년 1월 15일 첫 방송…핑클 22년 만의 완전체 컴백 과정"
+title: KBS2 '핑클컴퍼니' 내년 1월 15일 첫 방송…핑클 22년 만의 완전체 컴백 과정
 source_name: ''
 source_url: ''
-summary: KBS 2TV가 핑클의 완전체 컴백 과정을 담은 4부작 '핑클컴퍼니'를 2027년 1월 15일 오후 8시 30분에 첫 방송한다. 이효리, 옥주현, 이진, 성유리가 22년 만에 다시 뭉친다. KBS는 이 프로그램을 새해 첫 신규 예능으로 내세운다.
+summary: KBS 2TV가 핑클의 완전체 컴백 과정을 담은 4부작 '핑클컴퍼니'를 2027년 1월 15일 오후 8시 30분에 첫 방송한다. 이효리,
+  옥주현, 이진, 성유리가 22년 만에 다시 뭉친다. KBS는 이 프로그램을 새해 첫 신규 예능으로 내세운다.
 sources:
-  - https://www.edaily.co.kr/news/read?newsid=04031126645681472&mediaCodeNo=257
-  - https://www.khan.co.kr/article/202612231102001
-  - https://www.cbci.co.kr/news/articleView.html?idxno=639209
-status: approved
+- https://www.edaily.co.kr/news/read?newsid=04031126645681472&mediaCodeNo=257
+- https://www.khan.co.kr/article/202612231102001
+- https://www.cbci.co.kr/news/articleView.html?idxno=639209
+status: duplicate
 photo: /img/ai/20261028_tv_kbs2-yokmang-deot-46.webp
+duplicate_of: 20261224_drama_fin-kl-company-exchange5-january-variety.md
 ---
 KBS 2TV가 핑클의 컴백 과정을 담은 예능 '핑클컴퍼니'를 2027년 1월 15일 처음 내보낸다. 방송 시간은 오후 8시 30분이다.
 

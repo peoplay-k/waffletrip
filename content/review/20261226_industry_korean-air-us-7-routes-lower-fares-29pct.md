@@ -7,12 +7,15 @@ kind: 해설
 title: 통합 대한항공, 미주 7개 노선에 평균 29.3% 낮은 운임 신설
 source_name: ''
 source_url: ''
-summary: 통합 대한항공이 미주 7개 노선에 기존 최저 운임보다 평균 29.3% 낮은 운임을 새로 만들었다. 왕복 기준 최대 60만 원 싸지는 구간이 생긴다. 통합 전 미국 노선 운임을 올렸던 터라 실제 체감 부담은 따져 볼 대목이다.
+summary: 통합 대한항공이 미주 7개 노선에 기존 최저 운임보다 평균 29.3% 낮은 운임을 새로 만들었다. 왕복 기준 최대 60만 원 싸지는
+  구간이 생긴다. 통합 전 미국 노선 운임을 올렸던 터라 실제 체감 부담은 따져 볼 대목이다.
 sources:
-  - https://www.edaily.co.kr/News/Read?newsId=01220166645682456&mediaCodeNo=257
-  - https://www.greened.kr/news/articleView.html?idxno=358677
-status: approved
+- https://www.edaily.co.kr/News/Read?newsId=01220166645682456&mediaCodeNo=257
+- https://www.greened.kr/news/articleView.html?idxno=358677
+status: published
 photo: /img/ai/20261112_industry_korean-air-ncsi-4th-year.webp
+published_id: c-9578377c792c3fbf3793a5845d88eb36c76ca244
+published_on: '2026-12-26'
 ---
 대한항공이 아시아나항공과의 통합 출범에 맞춰 미주 7개 노선에 새 운임을 만들었다. 기존 최저 운임보다 평균 29.3% 낮은 가격대다.
 

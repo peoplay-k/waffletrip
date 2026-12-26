@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS2 '사랑이 온다' 42회, 한결이 함께 살 사람을 스스로 정하겠다고 나선다"
+title: KBS2 '사랑이 온다' 42회, 한결이 함께 살 사람을 스스로 정하겠다고 나선다
 source_name: ''
 source_url: ''
-summary: KBS2 주말드라마 '사랑이 온다' 42회가 26일 밤 8시 방송된다. 한결이 누구와 살지 직접 정하겠다며 무진을 찾아간다. 석중은 옥선과의 관계를 정리하려 한다.
+summary: KBS2 주말드라마 '사랑이 온다' 42회가 26일 밤 8시 방송된다. 한결이 누구와 살지 직접 정하겠다며 무진을 찾아간다. 석중은
+  옥선과의 관계를 정리하려 한다.
 sources:
-  - https://program.kbs.co.kr/2tv/drama/loveonthemenu
-status: approved
+- https://program.kbs.co.kr/2tv/drama/loveonthemenu
+status: published
+published_id: c-89b503e1a6bbdcf9a5401a430140210eaa625d1f
+published_on: '2026-12-26'
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 주말드라마 사랑이 온다 | 회차 · 42회
