@@ -4,15 +4,18 @@ channel: travel
 region: japan
 section: news
 kind: 해설
-title: "일본 관광지 '이중가격제' 확산, 교토 버스 시민 200엔·외지인 360엔 추진"
+title: 일본 관광지 '이중가격제' 확산, 교토 버스 시민 200엔·외지인 360엔 추진
 source_name: ''
 source_url: ''
-summary: 일본 관광지에서 주민과 외지인의 요금을 달리 받는 이중가격제가 번지고 있다. 교토시는 버스 요금을 시민 200엔, 외지인 360엔으로 나누는 안을 추진한다. 성곽 입장료와 주차장도 차등을 두는 곳이 나오고 있다.
+summary: 일본 관광지에서 주민과 외지인의 요금을 달리 받는 이중가격제가 번지고 있다. 교토시는 버스 요금을 시민 200엔, 외지인 360엔으로
+  나누는 안을 추진한다. 성곽 입장료와 주차장도 차등을 두는 곳이 나오고 있다.
 sources:
-  - https://www.hankyung.com/article/2026122735697
-  - https://www.hankyung.com/article/202612240395g
-status: approved
+- https://www.hankyung.com/article/2026122735697
+- https://www.hankyung.com/article/202612240395g
+status: published
 photo: /img/ai/20261209_japan_kyoto-bus-dual-fare-ordinance.webp
+published_id: c-ef1b6898b2b4ff4dde7f1f6ea287cc4e2ec6b589
+published_on: '2026-12-27'
 ---
 일본 관광지에서 주민과 외지인에게 서로 다른 요금을 받는 이중가격제가 번지고 있다. 교토시는 버스 요금을 시민 200엔, 외지인 360엔으로 나누는 방안을 추진 중이다.
 
