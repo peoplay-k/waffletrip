@@ -5,16 +5,18 @@ category: movie
 region: ''
 section: news
 kind: 해설
-title: "'어벤져스: 둠스데이', 개봉 11일째 1위 지키며 누적 436만 명"
+title: '''어벤져스: 둠스데이'', 개봉 11일째 1위 지키며 누적 436만 명'
 source_name: ''
 source_url: ''
-summary: "'어벤져스: 둠스데이'가 개봉 11일 연속 박스오피스 1위를 지켰다. 누적 관객은 436만 명이다. 성탄절 하루에만 약 52만 명이 극장을 찾았다."
+summary: '''어벤져스: 둠스데이''가 개봉 11일 연속 박스오피스 1위를 지켰다. 누적 관객은 436만 명이다. 성탄절 하루에만 약 52만
+  명이 극장을 찾았다.'
 sources:
-  - https://www.econovill.com/news/articleView.html?idxno=762304
-  - https://www.econovill.com/news/articleView.html?idxno=762275
-  - http://www.jemin.com/news/articleView.html?idxno=855283
-status: approved
+- https://www.econovill.com/news/articleView.html?idxno=762304
+- https://www.econovill.com/news/articleView.html?idxno=762275
+- http://www.jemin.com/news/articleView.html?idxno=855283
+status: duplicate
 photo: /img/ai/20261212_movie_avengers-doomsday-presale-940k.webp
+duplicate_of: 20261226_movie_avengers-doomsday-4m-christmas-520k.md
 ---
 마블의 '어벤져스: 둠스데이'가 개봉 11일째에도 박스오피스 1위를 지켰다. 26일 집계 기준 누적 관객은 436만 명이다. 연말 극장가의 흥행 강자 자리를 굳혔다.
 

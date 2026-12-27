@@ -5,14 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '한국기행' '겨울, 이 맛에 산다', 강원 눈밭에서 신안 새우잡이까지"
+title: EBS '한국기행' '겨울, 이 맛에 산다', 강원 눈밭에서 신안 새우잡이까지
 source_name: ''
 source_url: ''
-summary: EBS1 '한국기행'이 28일부터 1월 1일까지 평일 밤 9시 35분 '겨울, 이 맛에 산다'를 방송한다. 첫 회는 배우 안홍진 씨와 강원 눈 여행을 간다. 남원 초가집, 여수 소율마을, 신안 수치도가 이어진다.
+summary: EBS1 '한국기행'이 28일부터 1월 1일까지 평일 밤 9시 35분 '겨울, 이 맛에 산다'를 방송한다. 첫 회는 배우 안홍진 씨와
+  강원 눈 여행을 간다. 남원 초가집, 여수 소율마을, 신안 수치도가 이어진다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005754980
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005754980
+status: published
 photo: /img/ai/20261130_tv_ebs-korea-travel-winter-3sec.webp
+published_id: c-8400f72f532b3ca74e9f630bc25a1538b088323d
+published_on: '2026-12-28'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 한국기행 | 기획 · '겨울, 이 맛에 산다'

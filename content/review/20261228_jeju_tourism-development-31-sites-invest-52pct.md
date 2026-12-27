@@ -4,15 +4,18 @@ channel: travel
 region: jeju
 section: data
 kind: 해설
-title: "제주 관광개발사업장 31곳, 투자계획 17조 7천억 중 52.3% 집행"
+title: 제주 관광개발사업장 31곳, 투자계획 17조 7천억 중 52.3% 집행
 source_name: ''
 source_url: ''
-summary: 제주 대규모 관광개발사업장 31곳의 투자계획은 17조 7,679억 원이다. 이 가운데 9조 2,846억 원이 집행돼 투자이행률은 52.3%다. 도민 고용은 6,518명으로 453명 늘었다.
+summary: 제주 대규모 관광개발사업장 31곳의 투자계획은 17조 7,679억 원이다. 이 가운데 9조 2,846억 원이 집행돼 투자이행률은 52.3%다.
+  도민 고용은 6,518명으로 453명 늘었다.
 sources:
-  - https://www.fnnews.com/news/202612271359452307
-  - https://www.yna.co.kr/view/AKR20261224072700056
-status: approved
+- https://www.fnnews.com/news/202612271359452307
+- https://www.yna.co.kr/view/AKR20261224072700056
+status: published
 photo: /img/ai/20260921_jeju_tourism_investment_gap.webp
+published_id: c-9c985527bed910029015096942470c564b61787b
+published_on: '2026-12-28'
 ---
 제주 대규모 관광개발사업장 31곳의 투자계획은 모두 17조 7,679억 원이다. 이 가운데 실제 집행된 금액은 9조 2,846억 원으로, 투자이행률은 52.3%에 머물렀다. 계획의 절반을 조금 넘긴 수준이다.
 

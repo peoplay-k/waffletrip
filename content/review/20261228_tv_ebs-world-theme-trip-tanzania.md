@@ -5,14 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '세계테마기행' '아! 아프리카', 킬리만자로에서 잔지바르까지 탄자니아 4부작"
+title: EBS '세계테마기행' '아! 아프리카', 킬리만자로에서 잔지바르까지 탄자니아 4부작
 source_name: ''
 source_url: ''
-summary: EBS1 '세계테마기행'이 28일부터 31일까지 저녁 8시 40분 탄자니아 편을 방송한다. 1부는 킬리만자로 마랑구 루트 등반이다. 여행 작가 박성호 씨가 큐레이터를 맡았다.
+summary: EBS1 '세계테마기행'이 28일부터 31일까지 저녁 8시 40분 탄자니아 편을 방송한다. 1부는 킬리만자로 마랑구 루트 등반이다.
+  여행 작가 박성호 씨가 큐레이터를 맡았다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005754982
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005754982
+status: published
 photo: /img/ai/20261108_tv_ebs-world-theme-trip-china-strange-homes.webp
+published_id: c-0a48943d97eeab7c18b48b10d201ed3d30a5b8e2
+published_on: '2026-12-28'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세계테마기행 | 기획 · '아! 아프리카'

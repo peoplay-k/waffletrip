@@ -4,18 +4,21 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "국토부 상반기 항공사 서비스평가, 파라타항공 국제선 신뢰성 A+"
+title: 국토부 상반기 항공사 서비스평가, 파라타항공 국제선 신뢰성 A+
 source_name: ''
 source_url: ''
-summary: 국토교통부의 2026년 상반기 항공사 서비스평가에서 파라타항공이 국제선 운항 신뢰성 A+를 받았다. 국내선은 A등급이다. 대한항공과 에어부산도 국내선·국제선 모두 A등급을 받았다.
+summary: 국토교통부의 2026년 상반기 항공사 서비스평가에서 파라타항공이 국제선 운항 신뢰성 A+를 받았다. 국내선은 A등급이다. 대한항공과
+  에어부산도 국내선·국제선 모두 A등급을 받았다.
 sources:
-  - https://biz.heraldcorp.com/article/10980898
-  - https://www.metroseoul.co.kr/article/20261227500333
-  - https://www.dailian.co.kr/news/view/1732354/%ED%8C%8C%EB%9D%BC%ED%83%80%ED%95%AD%EA%B3%B5-%EA%B5%AD%ED%86%A0%EB%B6%80-%ED%95%AD%EA%B3%B5%EC%82%AC-%EC%84%9C%EB%B9%84%EC%8A%A4%ED%8F%89%EA%B0%80-2026
-  - https://biz.heraldcorp.com/article/10977885
-  - https://www.shinailbo.co.kr/news/articleView.html?idxno=5099617
-status: approved
+- https://biz.heraldcorp.com/article/10980898
+- https://www.metroseoul.co.kr/article/20261227500333
+- https://www.dailian.co.kr/news/view/1732354/%ED%8C%8C%EB%9D%BC%ED%83%80%ED%95%AD%EA%B3%B5-%EA%B5%AD%ED%86%A0%EB%B6%80-%ED%95%AD%EA%B3%B5%EC%82%AC-%EC%84%9C%EB%B9%84%EC%8A%A4%ED%8F%89%EA%B0%80-2026
+- https://biz.heraldcorp.com/article/10977885
+- https://www.shinailbo.co.kr/news/articleView.html?idxno=5099617
+status: published
 photo: /img/ai/20261224_industry_molit-airline-service-eval-2026h1.webp
+published_id: c-6c745f0673c03f93a66ea80d807f1605aafabe58
+published_on: '2026-12-28'
 ---
 파라타항공이 국토교통부의 '2026년 상반기 항공사 서비스평가'에서 국제선 운항 신뢰성 A+ 등급을 받았다. 국내선은 A등급이다. 국제선 취항 1년여 만의 성적이다.
 

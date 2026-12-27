@@ -4,17 +4,20 @@ channel: travel
 region: japan
 section: news
 kind: 보도자료
-title: "경남도, 도쿄 신주쿠서 '2026 경남 관광교류의 날' 열어"
+title: 경남도, 도쿄 신주쿠서 '2026 경남 관광교류의 날' 열어
 source_name: ''
 source_url: ''
-summary: 경남도가 26일 도쿄 신주쿠에서 '2026 경남 관광교류의 날'을 열었다. 일본 여행업계 관계자와 전문가 40여 명이 참석했다. 일본인 맞춤형 관광상품 아이디어를 모았다.
+summary: 경남도가 26일 도쿄 신주쿠에서 '2026 경남 관광교류의 날'을 열었다. 일본 여행업계 관계자와 전문가 40여 명이 참석했다. 일본인
+  맞춤형 관광상품 아이디어를 모았다.
 sources:
-  - https://www.newsis.com/view/NISX20261227_0003924724
-  - http://www.gndomin.com/news/articleView.html?idxno=502603
-  - http://www.newsiesports.com/news/articleView.html?idxno=50077
-  - https://www.viva100.com/article/20261227500251
-status: approved
+- https://www.newsis.com/view/NISX20261227_0003924724
+- http://www.gndomin.com/news/articleView.html?idxno=502603
+- http://www.newsiesports.com/news/articleView.html?idxno=50077
+- https://www.viva100.com/article/20261227500251
+status: published
 photo: /img/ai/20261111_japan_gangwon-nagoya-k-tourism-business-day.webp
+published_id: c-3e5c44a24fe470538cb327d63c1cce546c6aff8d
+published_on: '2026-12-28'
 ---
 경남도가 일본 관광 전문가들과 손잡고 일본인 관광객을 겨냥한 맞춤형 상품 개발에 나섰다. 경남도는 26일 도쿄 신주쿠의 한 호텔에서 '2026 경남 관광교류의 날' 행사를 열었다고 27일 밝혔다.
 
