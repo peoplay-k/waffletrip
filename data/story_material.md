@@ -509,7 +509,7 @@
     https://www.nnewss.com/news/articleView.html?idxno=9899
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 36개 확인, 사진 줄 4개)
+(자유 이용 사진: 이름 후보 36개 확인, 사진 줄 2개)
 
 ### 🔥 화제(매체 23곳) [movie] ‘어벤져스: 둠스데이’ 400만명 돌파…‘듄: 파트 3’ 100억원 돌파 [12월 25일 영화 박스오피스]
 - 매체 1곳 · ER 이코노믹리뷰  ← 여러 곳이 썼다
@@ -548,7 +548,6 @@
 
 ### 🔥 화제(매체 5곳) [startrip] 코르티스 데뷔 앨범 9억 스트리밍...'레드레드' 뮤직비디오 1억뷰
 - 매체 2곳 · YTN · 스타뉴스  ← 여러 곳이 썼다
-- 사진(자유 이용, 코르티스): `![코르티스 · 사진 TenAsia · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/Cortis_Keonho_at_TikTok_Awards_Korea.jpg)`
   - YTN: 
     https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fVzlkeHRmSlpWQUIwV3Q3M1VzWmtDZ0ZaellWQW91VWtoeXdfcURSWHkzeVhRQkN3bk0yZEkzbWdZa3VuRk90cmN1QW4wcHBRUnRnQ1VnWEpsd0N6WlE?oc=5
   - 스타뉴스: 
@@ -556,7 +555,6 @@
 
 ### 🔥 화제(매체 3곳) [startrip] '천만 감독' 장항준 "연예계 성공 증표, '유재석 소고기' 받고.." 폭소 만발 수상 소감 [2026 KBS 연예대상]
 - 매체 1곳 · 스타뉴스
-- 사진(자유 이용, 장항준): `![장항준 · 사진 한국문화예술위원회(ARKO) · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/f/f7/%28%EC%A0%84%EC%B2%B4%29_%EC%95%84%EB%A5%B4%EC%BD%94_%EC%98%88%EC%88%A0-%EC%9D%B8%EB%AC%B8%EC%BD%98%EC%84%9C%ED%8A%B8_%EC%98%A4%EB%8A%98_%EC%9E%A5%ED%95%AD%EC%A4%80%28140515%29_24m57s.png)`
   - 스타뉴스: '2026 KBS 연예대상'에서 '국민 MC' 유재석의 '해피투게더'가 베스트 팀워크상을 수상했다. 26일 오후 서울 영등포구 여의도 KBS홀에선 '40주년 2026 KBS 연예대상'(이하 '2026 KBS 연예대상') 시상식이 열렸다.
     https://www.starnewskorea.com/star/2026/12/26/2026122622132215813
 
@@ -586,64 +584,64 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## oftheblue(오브더블루) "풍선인간(Aerotherapy)"_Imagined_Artwork_Final
-- 채널 JYP Entertainment · 조회수 4,952,086회 · 5일 전
+- 채널 JYP Entertainment · 조회수 4,957,262회 · 5일 전
 - `@youtube 0SIaCaf6MDQ` · https://www.youtube.com/watch?v=0SIaCaf6MDQ
 
 ## Lee Know "KNOW" Trailer
-- 채널 JYP Entertainment · 조회수 2,223,659회 · 4일 전
+- 채널 JYP Entertainment · 조회수 2,224,001회 · 4일 전
 - `@youtube m9c_FyYgxcQ` · https://www.youtube.com/watch?v=m9c_FyYgxcQ
 
 ## tvN 2027 드라마 라인업｜새로운 선을 넘을 #즐거움엔tvN
-- 채널 tvN DRAMA · 조회수 2,181,455회 · 4일 전
+- 채널 tvN DRAMA · 조회수 2,188,260회 · 4일 전
 - `@youtube 7ALif5f6TD4` · https://www.youtube.com/watch?v=7ALif5f6TD4
 
 ## 김영희, KBS 2026 연예대상 대상 수상🎉 [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 2,155,343회 · 1일 전
+- 채널 KBS Entertain · 조회수 2,165,289회 · 1일 전
 - `@youtube LtC7GRjJ0QY` · https://www.youtube.com/watch?v=LtC7GRjJ0QY
 
 ## 말자 할매에게 이런 경사가!!🏆40주년 맞은 KBS연예대상 대상 김영희👏🏻👏🏻👏🏻 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 1,372,783회 · 0일 전
+- 채널 KBS 한국방송 · 조회수 1,384,369회 · 0일 전
 - `@youtube YSgcpwn7AWM` · https://www.youtube.com/watch?v=YSgcpwn7AWM
 
 ## 💌슈돌 최초 공개💌 하루에게 쌍둥이 동생이 생겼습니다💙 세 아이의 아빠가 된 심형탁 그리고 하루와 함께 한 힙량리에서의 하루까지! | 슈퍼맨이 돌아왔다 KBS 261223 방송
-- 채널 KBS 슈퍼맨이 돌아왔다 · 조회수 1,136,103회 · 3일 전
+- 채널 KBS 슈퍼맨이 돌아왔다 · 조회수 1,136,247회 · 3일 전
 - `@youtube idy-swOSer4` · https://www.youtube.com/watch?v=idy-swOSer4
 
 ## [기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0
-- 채널 tvN DRAMA · 조회수 800,512회 · 6일 전
+- 채널 tvN DRAMA · 조회수 800,540회 · 6일 전
 - `@youtube wsoCZC_kvz8` · https://www.youtube.com/watch?v=wsoCZC_kvz8
 
 ## [2차 티저] 세상이 나를 향해 손가락질하는 게 보여 | 〈골드디거〉 1/23(토) 밤 10시 40분 첫 방송
-- 채널 JTBC Drama · 조회수 561,633회 · 4일 전
+- 채널 JTBC Drama · 조회수 561,958회 · 4일 전
 - `@youtube 4_tZFqXChYk` · https://www.youtube.com/watch?v=4_tZFqXChYk
 
 ## "저는 아무 것도 아니었어요ㅠ" ☺️ 모두를 코끝 찡하게 만든 정범균의 수상 소감 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 553,219회 · 0일 전
+- 채널 KBS 한국방송 · 조회수 557,440회 · 0일 전
 - `@youtube Zs9wlSTqvb8` · https://www.youtube.com/watch?v=Zs9wlSTqvb8
 
 ## RESCENE (리센느) - LOVE ATTACK + WITH [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 493,041회 · 1일 전
+- 채널 KBS Entertain · 조회수 494,577회 · 1일 전
 - `@youtube cBNg6ZrdNrE` · https://www.youtube.com/watch?v=cBNg6ZrdNrE
 
 ## 예능인들 고막 다 녹아버려…☺️ 연예대상도 단숨에 콘서트로 만들어버리는 성시경 #태양계 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 474,861회 · 1일 전
+- 채널 KBS 한국방송 · 조회수 477,997회 · 1일 전
 - `@youtube AAYQpg3XxIM` · https://www.youtube.com/watch?v=AAYQpg3XxIM
 
+## [43화 선공개] 고윤희 씨가 너희 어머니 셔? [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 420,654회 · 0일 전
+- `@youtube rSfS_UGJy64` · https://www.youtube.com/watch?v=rSfS_UGJy64
+
+## [42화 선공개] 화끈하게 직진합시다! [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 415,698회 · 1일 전
+- `@youtube QQAi-r2AEH4` · https://www.youtube.com/watch?v=QQAi-r2AEH4
+
 ## ［42회 예고］너희들이 하면 로맨스고 내가 하면 불륜이냐 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 351,247회 · 6일 전
+- 채널 KBS Drama · 조회수 351,302회 · 6일 전
 - `@youtube psLn51cKvTI` · https://www.youtube.com/watch?v=psLn51cKvTI
 
 ## 🔥스리랑카를 뒤흔든 박서진의 ＜강원도 아리랑＞🔥 [살림하는 남자들/House Husband 2] | KBS 261219 방송
-- 채널 KBS Entertain · 조회수 315,149회 · 7일 전
+- 채널 KBS Entertain · 조회수 315,176회 · 7일 전
 - `@youtube BD4gFOXp-yM` · https://www.youtube.com/watch?v=BD4gFOXp-yM
-
-## [8화 예고] 찾았다! 덕천의 새로운 A카드✨ 드디어 기회를 얻게 된 '타격천재' 채환이!?🥹 #기프트 EP.8
-- 채널 tvN DRAMA · 조회수 288,203회 · 1일 전
-- `@youtube 0qsqll6qubU` · https://www.youtube.com/watch?v=0qsqll6qubU
-
-## 신동엽·박서진, 올해의 예능인상 수상! [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 268,940회 · 1일 전
-- `@youtube CLrLiYIXOhw` · https://www.youtube.com/watch?v=CLrLiYIXOhw
 
 
 

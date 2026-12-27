@@ -2562,6 +2562,7 @@
     "0c24412b5a295cfc01fe2cc8f2c132a2de18bd51",
     "0c2441ac8aa446ec370ef8225bb9228503ea421f",
     "0c260de566c03c2d62c50769ec23670a0157b50c",
+    "0c26d965ed40592fcdf392d1d84fa715b288db3d",
     "0c2a5e5bbbb1fa0a399e4c7028344a77284431e5",
     "0c2c1e5b46eef2131794538b5ce8787bec04a091",
     "0c2e7a2aa491b15fc3314b2f1d121cf6a3db36bb",
@@ -14297,7 +14298,6 @@
     "446825bf9c347a1feddf84b074376f3166d0a965",
     "446ba1e36ba02ab8ccb83a52d0f2210f31d95474",
     "446c04e2ebd46d511ca80ef6693811671a451f84",
-    "446d0a80b0c1ad705c4c54ba4eda73dddc716f7a",
     "446dc93a71ba6fce9c51df05ba42864e4b3841d4",
     "446dde3e92871d498290becb1f4b2dc5c75966d9",
     "447026a7514aa0af6319a3ffb66f6710f3f302ff",
@@ -25842,6 +25842,7 @@
     "7bac9fcd22991e0916133418e233e5bd21cd59d4",
     "7bad8f88478447ba32b6f2d483b3ae48ce276e1d",
     "7bafb4dca9b6ffb352f6a887e93a1bc193385b2c",
+    "7bb05f343b06583b9584fed4b9653c219e6fadea",
     "7bb061ca9d4069821a8f43d011f6c50dca057f89",
     "7bb3a214c7da0679afba539168a20dddcbc27524",
     "7bb40628e9f108cc91c0c31fabd6945ca0983819",
@@ -27931,6 +27932,7 @@
     "86182e9a628a6170d07a5cfe13ff2e60453ee1a6",
     "8618dcd16c71db6e53d869e3016e3645cfc86e55",
     "86192098d3e1ffdb3604ed4b0a65175f3f30ae65",
+    "861c81776ef690edadc7ce3ead41fc6b2f3a6fce",
     "861d8aaf360d2bfdff039cf5dc71f58c1b4829cd",
     "861f6e5863da85fd39b15959423a797f103d8c3d",
     "861fe0faafaaa4b447d5d2ac505080879face04d",
@@ -32387,7 +32389,6 @@
     "9c44525c5df69a300a227604c1bb5f7f9d5c49ee",
     "9c446d6cf813cc96e867f085d45fd6cec821c169",
     "9c446e173e6f75cf12acbcb9cfe5757f84e49d91",
-    "9c45ae077b305873247200a1f68f599b34f6ac65",
     "9c466d140bb1304cca3721733888c0480d9875b1",
     "9c46ca5be9a25e6869df3a7c2b5ade5f994ae6d5",
     "9c477177386e3069fca83a2548db12543aa3bf38",
@@ -35795,6 +35796,7 @@
     "ac78c19bcfff4d9b915bea290a909917b82794db",
     "ac7962bc3a58f66f899bfa7f04a2b0c5654d189e",
     "ac79c69f9fd7ec023b8d54b864bf6393968f5f2d",
+    "ac7a8013eb9fd74a454bd74b1f9d7bc6d728b8d7",
     "ac7aa6f1c05be3839ee192e231d2e5ca4a9deb86",
     "ac7be26022767cde8e011fdea3438a1fb109c63c",
     "ac7fe0db96cc759eba1d6c8c27550d2f4113c7d8",
@@ -36925,6 +36927,7 @@
     "b1f5e5e92d97bb86e24c92a230b544e53fadb5b3",
     "b1f620744b55888a1c89e72ceb64c51a50411f98",
     "b1f6f84b31849cb85ac45f292e8a9e24f81ce466",
+    "b1f804c25552368e9920b9406315e22b56b4dd97",
     "b1fcec897267d63caa43de2e3833cbc49d2fe6ce",
     "b1fd9900da8ac574bf2b57ffd89e87ce816e0a09",
     "b1fdc6318c3f4cce0083150b1abf758a210667cd",
@@ -46063,6 +46066,7 @@
     "d55b3c43d102311d63c760335ce369e6108a78e3",
     "d55cf2c3b31d13cd13903e69c9b47e0ed63d31a2",
     "d55dc7494dc0706b8cfa0d0f4abd8b87b5f78261",
+    "d55f0ced09cd3f861a51f0a83ede4591a26e157a",
     "d5605704e57381eeca23d3f90e262a7a806253f1",
     "d5626c22db05a095fef1435f841640b1117f6058",
     "d562c94d27036e69f287c2a75d320058103e27f4",
@@ -52806,6 +52810,7 @@
     "f5bfb6af7173aea56a19130b6c3fede95edf594f",
     "f5c051d6f4d6bb72797963a65d23e70718dc366b",
     "f5c1053b27817e01505f28dbb7114a9472ba5532",
+    "f5c2ab2d1e197de492cf1745a050157c458ea9de",
     "f5c6313de3d776492a006c031fb86042f7f268f6",
     "f5c63a640dd85fca3d0f35b70bf715fe917c21cc",
     "f5c73c09a299b11b1ffe3f5fa2f5979b842071bf",
@@ -216537,6 +216542,13 @@
       "grade": "B"
     },
     {
+      "id": "0c26d965ed40592fcdf392d1d84fa715b288db3d",
+      "title": "[고양시] 비워낸 공간에 시를 채우다… 일산 ‘공간여백갤러리’, 2027년 1월 첫 기획전 개최",
+      "date": "2026-12-27",
+      "region": "",
+      "grade": "B"
+    },
+    {
       "id": "92f22b7153134e5aadb9ae83cf21ce599b49491b",
       "title": "강추위에 탄핵 집회·광안리 6만 인파까지…해맞이 명소 죽성 드라마세트장 통제 등 부산시·구군·경찰 분주",
       "date": "2026-12-27",
@@ -216548,6 +216560,13 @@
       "title": "허경환, 예비 신부 공개… 배우 닮은 미모에 서장훈 '깜짝'",
       "date": "2026-12-27",
       "region": "",
+      "grade": "B"
+    },
+    {
+      "id": "ac7a8013eb9fd74a454bd74b1f9d7bc6d728b8d7",
+      "title": "India's Kohli slams 'frightening' fans, urges privacy [WATCH]",
+      "date": "2026-12-27",
+      "region": "kota",
       "grade": "B"
     },
     {
@@ -216614,6 +216633,13 @@
       "grade": "B"
     },
     {
+      "id": "7bb05f343b06583b9584fed4b9653c219e6fadea",
+      "title": "제주별빛누리공원, 올해 최우수 공영관광지 선정",
+      "date": "2026-12-27",
+      "region": "jeju",
+      "grade": "B"
+    },
+    {
       "id": "0bb7b1db3c8ad4c2b7d20d0c8ea3638831cc36fd",
       "title": "200주기 헌사…내년 부산 공연장마다 베토벤 울린다",
       "date": "2026-12-27",
@@ -216656,6 +216682,13 @@
       "grade": "B"
     },
     {
+      "id": "f5c2ab2d1e197de492cf1745a050157c458ea9de",
+      "title": "“와…” ‘말자씨’ 트로피 들고 울었다…김영희, 첫 연예 대상",
+      "date": "2026-12-27",
+      "region": "",
+      "grade": "B"
+    },
+    {
       "id": "d6f7576068be96a54494de78e327ba28d1b7e9e3",
       "title": "대한항공 정시운항률 대형 항공사 32곳 중 16위",
       "date": "2026-12-27",
@@ -216691,6 +216724,13 @@
       "grade": "B"
     },
     {
+      "id": "d55f0ced09cd3f861a51f0a83ede4591a26e157a",
+      "title": "Over 50K lose power again in Washington as both coasts brace for storms",
+      "date": "2026-12-27",
+      "region": "guam",
+      "grade": "B"
+    },
+    {
       "id": "50b98f4c31431d789f0bb2afa33d2f65924804f8",
       "title": "새해 벽두 대형 콘서트 봇물…스키즈·마룬5 출격",
       "date": "2026-12-27",
@@ -216712,17 +216752,17 @@
       "grade": "B"
     },
     {
-      "id": "9c45ae077b305873247200a1f68f599b34f6ac65",
-      "title": "(12월 23일~2월 13일) 대규모 쇼핑관광축제 시작, ‘2027 코리아그랜드세일’🛍️ : 네이버 블로그",
+      "id": "b1f804c25552368e9920b9406315e22b56b4dd97",
+      "title": "Charfauros withdraws from attorney general-elect’s transition team after airport arrest",
       "date": "2026-12-27",
-      "region": "industry",
+      "region": "guam",
       "grade": "B"
     },
     {
-      "id": "446d0a80b0c1ad705c4c54ba4eda73dddc716f7a",
-      "title": "'디셈버' 김준수 \"창작 뮤지컬 힘은 관객에서 나온다\"",
+      "id": "861c81776ef690edadc7ce3ead41fc6b2f3a6fce",
+      "title": "OPINION Bevacqua: The symbolism of the sinahi",
       "date": "2026-12-27",
-      "region": "",
+      "region": "guam",
       "grade": "B"
     },
     {
