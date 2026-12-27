@@ -170,6 +170,10 @@ CURATED = {
 }
 
 
+# 다시 쓰지 않을 이미지(로고가 찍힌 것 등, 눈으로 확인해 뺀 것)
+BLOCKED = {"20261117_industry_koreanair-pilots-union-tentative-deal"}
+
+
 def reuse_for(md_path: str, out_dir: str = OUT_DIR) -> str | None:
     """기사 이름과 가장 많이 겹치는 구운 이미지의 /img/ai 주소. 같은 지역(이름 둘째 마디)이면 가산점,
     이미 여러 번 쓴 이미지는 감점. 겹치는 말이 하나도 없으면 같은 지역에서 가장 적게 쓴 것."""
@@ -185,7 +189,7 @@ def reuse_for(md_path: str, out_dir: str = OUT_DIR) -> str | None:
     best, best_score = None, None
     for f in sorted(glob.glob(os.path.join(out_dir, "*.webp"))):
         cand = os.path.splitext(os.path.basename(f))[0]
-        if cand == name:
+        if cand == name or cand in BLOCKED:
             continue
         web = f"/img/ai/{cand}.webp"
         score = 3 * len(want & _tokens(cand)) + (2 if cand.split("_")[1:2] == [region] else 0) - used.get(web, 0)
