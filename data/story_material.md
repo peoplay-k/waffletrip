@@ -3,6 +3,22 @@
 여러 매체가 같은 건을 쓴 것부터 놓았다. **문장을 옮기지 말고**
 사실만 가져다 우리 문장으로 쓴다. 인용한 매체는 본문에 밝힌다.
 
+## 괌
+
+### Over 50K lose power again in Washington as both coasts brace for storms
+- 매체 1곳 · Pacific Daily News  ← 여러 곳이 썼다
+  - Pacific Daily News: (The Center Square) – More than 50,000 Puget Sound Energy customers lost power Saturday after a second large storm in six days pelted western Washington.
+    https://www.guampdn.com/news/national/over-50k-lose-power-again-in-washington-as-both-coasts-brace-for-storms/article_f3390ba5-7369-52e6-bdab-f96a49319ef5.html
+  - Pacific Daily News: (The Center Square) – More than 50,000 Puget Sound Energy customers lost power Saturday after a second large storm in six days pelted western Washington.
+    https://www.guampdn.com/news/national/power-outages-ending-in-washington-as-both-coasts-brace-for-storms/article_f3390ba5-7369-52e6-bdab-f96a49319ef5.html
+
+## 사이판
+
+### 2027 첫 런트립 마리아나, 오는 2월 20일 사이판 마라톤 개최
+- 매체 1곳 · 이트레블뉴스
+  - 이트레블뉴스: [이트레블뉴스=이성훈 기자] 마리아나관광청 한국사무소가 2027년 2월 20일 사이판에서 스케쳐스 사이판 마라톤을 연다. 한국은 1월부터 2월까지 영하의
+    http://momonews.com/82503
+
 ## 하와이
 
 ### 비키니마저 벗어던졌다…'스피라넥 라이벌' 260만 골프 인플루언서의 파격적인 하와이 누드 화보
@@ -11,6 +27,13 @@
     https://www.chosun.com/sports/sports_general/2026/12/27/G5RTSYRXHE4GIYTDGI4WMYRWHA/
 
 ## 베트남
+
+### 하노이시는 2027년 새해 첫날 5곳에서 불꽃놀이를 선보일 예정입니다.
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 하노이는 2027년 새해 전야에 다섯 곳에서 불꽃놀이를 개최할 예정이며, 이 밖에도 다양한 문화, 예술, 관광 행사를 선보일 것입니다.
+    https://www.vietnam.vn/ko/ha-noi-ban-phao-hoa-tai-5-diem-dip-tet-duong-lich-2027
+  - vietnam.vn: 하노이시청(VHO)은 2027년 새해를 맞아 수도 시민들과 국내외 관광객들을 위해 다양한 문화, 예술, 관광 행사를 마련했습니다.
+    https://www.vietnam.vn/ko/ha-noi-ban-phao-hoa-tai-5-diem-to-chuc-loat-hoat-dong-chao-nam-moi-2027
 
 ### 다낭에서 2027년 새해를 기념하는 다양한 행사와 관광객을 위한 추천 여행 일정을 소개합니다.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
@@ -40,11 +63,6 @@
   - vietnam.vn: 하노이시 건설국의 발표에 따르면, 하노이시는 2027년 연휴와 설날(음력 춘절) 기간 동안 23일간 시민과 관광객에게 버스와 도시철도 요금을 면제할 예정입니다.
     https://www.vietnam.vn/ko/ha-noi-mien-phi-ve-xe-buyt-tau-dien-23-ngay-dip-le-tet-2027
 
-### 하노이시는 2027년 새해 첫날 5곳에서 불꽃놀이를 선보일 예정입니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 하노이는 2027년 새해 전야에 다섯 곳에서 불꽃놀이를 개최할 예정이며, 이 밖에도 다양한 문화, 예술, 관광 행사를 선보일 것입니다.
-    https://www.vietnam.vn/ko/ha-noi-ban-phao-hoa-tai-5-diem-dip-tet-duong-lich-2027
-
 ## 코타키나발루
 
 ### 133 flood victims housed at six relief centres in Terengganu
@@ -58,6 +76,13 @@
   - New Straits Times: KUANTAN: The number of flood victims evacuated in Kuantan rose to 341 people from 104 families as at 4pm today, compared with 293 people from 96 families at noo
     https://www.nst.com.my/news/regional/2026/12/1607264/341-flood-victims-evacuated-four-relief-centres-kuantan
 
+### Flooding limits access to Cherating ECRL station, passengers advised to use alternatives
+- 매체 1곳 · New Straits Times  ← 여러 곳이 썼다
+  - New Straits Times: KUANTAN: East Coast Rail Link (ECRL) train services are operating as usual despite flooding affecting the access road to the Cherating station.
+    https://www.nst.com.my/news/regional/2026/12/1607214/flooding-limits-access-cherating-ecrl-station-passengers-advised-use
+  - New Straits Times: KUANTAN: The East Coast Rail Link (ECRL) Cherating station has been temporarily closed to passengers after flooding disrupted access to the station.
+    https://www.nst.com.my/news/regional/2026/12/1607408/flooding-forces-temporary-closure-ecrl-cherating-station
+
 ### Floods forecast in Pekan, Rompin until Dec 28
 - 매체 1곳 · New Straits Times  ← 여러 곳이 썼다
   - New Straits Times: KUANTAN: Apart from Kuantan, flooding is also forecast in Pekan and Rompin, particularly in low-lying and flood-prone areas, from today until Dec 28.
@@ -66,6 +91,11 @@
     https://www.nst.com.my/news/regional/2026/12/1607268/floods-forecast-jerantut-maran-and-bera-until-tuesday
 
 ## 라오스
+
+### 라오스의 불교 유산과 문화적 정체성을 기념합니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: VHO - 2026년 탓잉항 축제가 12월 19일부터 24일까지 라오스 사반나켓 주 카이손 폼비한 시에서 엄숙하면서도 활기찬 분위기 속에 개최되어 많은 지역 주민과 국내외 관광객들이 방문했다.
+    https://www.vietnam.vn/ko/ton-vinh-di-san-phat-giao-va-ban-sac-van-hoa-lao
 
 ### [출발확정] [스마트초이스] 라오스 비엔티안/루앙프라방/방비엥 5일 노옵션 루앙프라방 품격 호텔 완전일주 버기카 카약킹 마사지2시간
 - 매체 1곳 · 판다랭크
@@ -115,6 +145,11 @@
   - 한국공공정책신문: 
     http://knpp.co.kr/news/637438
 
+### 여권번호·여행 일정까지 털렸다…日 ANA 계열사 2만4800명 정보 유출
+- 매체 1곳 · 문화일보
+  - 문화일보: 일본 대형 항공사인 전일본공수(ANA)의 계열사가 해킹을 당해 고객 약 2만4800명의 개인정보가 유출됐다. 이름과 연락처는 물론 여권번호와 항공권 번호, 여행 일정까지 유출된 것으로 확인됐다.
+    https://www.munhwa.com/article/11641511
+
 ### 日소도시 ‘하늘길’에 대한항공 합류… LCC 틈 파고든다
 - 매체 1곳 · 아시아투데이
   - 아시아투데이: 아시아나항공과의 통합으로 몸집을 키운 대한항공이 저비용항공사(LCC)들의 주력 시장인 단거리 노선에서도 영향력 확대에 나섰다. 대표적인 시장이 일본이다.
@@ -124,11 +159,6 @@
 - 매체 1곳 · 세계일보
   - 세계일보: 연말연초 해외여행 수요가 일본과 중국 등 근거리 지역에 집중되고 있다. 국제선 항공 예약에서 일본 비중이 절반에 육박한 가운데 중국 여행 수요도 빠르게 늘고 있으며, 일본에서는 후쿠오카 등 지방 도시를 찾는 관광객이 증가하는 모습이다.
     https://m.segye.com/view/20261227507504
-
-### 공항 열차·버스 멈추자 착륙까지 제한…폭설에 日 삿포로 여행객 교통 대란
-- 매체 1곳 · 세계일보
-  - 세계일보: 일본 열도에 동해 쪽을 중심으로 큰 눈이 내리면서 한국인의 인기 겨울 여행지인 홋카이도에서 항공기 결항과 열차 운행 중단이 잇따랐다. 삿포로시와 신치토세공항을 잇는 철도와 버스 운행이 멈추면서 공항 측이 도착 항공편 수용을 제한하는 일까지 빚어졌다.
-    https://www.segye.com/newsView/20261227504479
 
 ## 태국
 
@@ -159,7 +189,23 @@
   - The Thaiger: Thailand is in talks to extend the Tomorrowland festival to two full weeks, with the government estimating that a longer event could double its economic impact 
     https://thethaiger.com/news/national/thailand-tomorrowland-two-week-expansion
 
+## 대만
+
+### Sydney-Hobart yacht race starts amid stormy seas
+- 매체 1곳 · Taipei Times  ← 여러 곳이 썼다
+  - Taipei Times: 
+    https://www.taipeitimes.com/News/sport/archives/2026/12/27/2003870157
+  - Taipei Times: 
+    https://www.taipeitimes.com/News/sport/archives/2026/12/28/2003870203
+
 ## 국내
+
+### 정동진·경포 제친 속초해변… 새해 첫 여행지로 속초가 뜬다
+- 매체 2곳 · 강원신문 · 뉴스파이어  ← 여러 곳이 썼다
+  - 뉴스파이어: [뉴스파이어] 2027년 정미년, 새해 첫 태양을 어디에서 맞이할지 고민하고 있다면 속초를 주목해 보자. 탁 트인 동해의 수평선 너머로 솟아오르는 붉은 태양과 눈
+    https://www.newsfire.co.kr/news/articleView.html?idxno=2045268
+  - 강원신문: 2027년 정미년(丁未年), 새해의 첫 태양을 맞이하는 특별한 순간을 어디에서 시작할까. 수평선 너머 붉게 솟아오르는 동해의 일출, 하얀 눈으로 옷을 갈아입은 설악산의 겨울 풍경, 따뜻한 온천과 입맛을 사로잡는 동해안 먹거리까지.
+    https://www.gwnews.org/news/articleView.html?idxno=274028
 
 ### 전주 노송광장서 제야축제…시민과 함께 새해맞이
 - 매체 2곳 · 와우투데이 · 전북도민일보  ← 여러 곳이 썼다
@@ -188,13 +234,6 @@
     https://www.joongangenews.com/news/articleView.html?idxno=572382
   - 중앙이코노미뉴스: [중앙이코노미뉴스 이영선] 강원특별자치도 동해안에 자리한 강릉은 바다와 호수가 어우러진 자연경관과 조선시대 역사문화유산을 간직한 도시다. 해안 산책부터 전통 건축과
     https://www.joongangenews.com/news/articleView.html?idxno=572379
-
-### 속초시, 새해 사흘 연휴 해맞이 관광 특수 기대
-- 매체 2곳 · 신아일보 · 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’  ← 여러 곳이 썼다
-  - 신아일보: 강원 속초시가 2027년 새해 첫날부터 주말까지 이어지는 사흘간의 연휴를 맞아 해맞이 관광객 증가와 지역 상권 활성화를 기대하고 있다. 27일 한국천문연구원에 따르
-    https://www.shinailbo.co.kr/news/articleView.html?idxno=5099488
-  - 전국매일신문 - 전국의 생생한 뉴스를 ‘한눈에’: 2027년 정미년(丁未年) 새해를 앞두고 동해안 일출과 설악산의 겨울 풍경, 온천, 다채로운 먹거리를 한곳에서 즐길 수 있는 강원 속초시가 해맞이 관광지로 주목받고 있다. 속초의 해맞이 관광 인기는 관광 빅데이터 분석 결과에서도 확인됐다.
-    https://www.jeonmae.co.kr/news/articleView.html?idxno=1326250
 
 ## 여행업계
 
@@ -268,12 +307,12 @@
   - 트래블데일리: 한국관광공사가 지역관광 활성화를 중심으로 2027년 사업 추진 방향을 발표했다. 조직개편과 지방공항 중심의 광역 관광권 육성, 지역 특화 관광콘텐츠 발굴, AI 기반 통합 플랫폼 구축 등을 주요 사업으로 제시했지만 기존 사업과의 차별성 및 구체적인 실행 방안, 민간 여행업계의 참여 구조
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73151
 
-## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 29건)
+## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 28건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
 
-- [2026-12-28·여행업계] 한중 무비자 연장에 여행업계 불확실성 완화
+- ✅ [2026-12-28·여행업계] 한중 무비자 연장에 여행업계 불확실성 완화
   한국과 중국이 각각 상대국에 대한 무비자 조치를 연장하면서 여행업계가 내년도 상품 판매에 대한 불확실성을 덜었다. 아웃바운드는 항공 좌석 확보와 상품 확대에 나섰
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500981
 - [2026-12-24·여행업계] 송미선 전 하나투어 대표, 웍스피어 신임 대표로
@@ -442,6 +481,21 @@
   - 다나와 자동차: 
     https://auto.danawa.com/news/2491281?useOldData=y
 
+### [stage] 라이프치히 게반트하우스 오케스트라 내한공연
+- 매체 1곳 · 의학신문
+  - 의학신문: 게반트하우스가 전한 ‘장엄한 감동’ 전율[오재원·의정부을지대병원 소아청소년과 교수] 얼마 전 다녀간 드레스덴 슈타츠카펠레의 감동의 여운이 아직 남아있는데, 이번엔
+    https://www.bosa.co.kr/news/articleView.html?idxno=3019815
+
+### [stage] [컬처톡] '오페라의 유령', 박강현·이해원 새 에너지로 채운 40주년
+- 매체 1곳 · 뉴스핌
+  - 뉴스핌: [서울=뉴스핌] 양진영 기자 = 뮤지컬 '오페라의 유령'이 전 세계 초연 40주년을 맞아 특별한 시즌으로 연말 무대를 달군다. 최재림, 전동석 등 기존 캐스트에 박강현, 이해원, 최선호 등 뉴캐스트의 합류로 새로운 에너지를 채웠다.
+    https://www.newspim.com/news/view/20261224000743
+
+### [stage] 인천시립교향악단, ‘새해음악회’로 정미년 여는 무대…“베토벤의 운명 교향곡으로 희망 전달”
+- 매체 1곳 · 비즈월드
+  - 비즈월드: [비즈월드] 인천시립교향악단은 오는 2027년 1월 29일 인천문화예술회관 대공연장에서 제451회 정기연주회 ‘2027 새해음악회’를 한다고 28일 밝혔다. 이번 연주회는 정미년의 출발을 밝게 열어가고자 기획됐으며 창단 60주년을 넘어 새로운 도약에 나서는 인천시향의 첫 무대라고 한다.
+    http://www.bizwnews.com/news/articleView.html?idxno=156168
+
 ### [stage] 아트센터 화이트블럭, ‘생생화화: 교란의 조건’ 개최…8인 작가 신작 30여 점 선보여
 - 매체 1곳 · 나눔경제뉴스
   - 나눔경제뉴스: 익숙하게 받아들여 온 현실과 세계의 질서는 과연 얼마나 견고할까. 우리가 당연하다고 믿어온 인식과 판단에 질문을 던지는 현대미술 전시가 경기도 파주에서 열리고 있
@@ -462,21 +516,6 @@
   - 뉴시스: [서울=뉴시스] 조기용 기자 = SM엔터테인먼트 클래식·재즈 레이블 SM클래식스가 클래식 시장 내 활동을 넓힌다. 세계적인 소프라노 조수미와의 전속 레코딩 계약, 글로벌 공연 투어 등을 통해 활동 영역을 넓혔다.
     https://www.newsis.com/view/NISX20261227_0003924924
 
-### [stage] 시몽갤러리, 《흔적에서 변용으로》 5인 기획전 개최
-- 매체 1곳 · 뉴뉴스
-  - 뉴뉴스: 제주 시몽갤러리에서 동시대 예술의 다양한 표현 방식과 조형적 가능성을 살펴보는 5인 기획전 《흔적에서 변용으로》가 오는 12월 31일까지 열린다. 이번 전시는 미술
-    https://www.nnewss.com/news/articleView.html?idxno=9899
-
-### [stage] ‘졸전 캘린더’까지 챙긴다…학교 울타리 넘어선 졸업전시
-- 매체 1곳 · 전남일보|진일보
-  - 전남일보|진일보: “초대권 없이도 들어갈 수 있나요? ”, “관람하고 싶은데 해당 학교 학생들만 볼 수 있는 거겠죠?
-    https://www.jnilbo.com/news/articleView.html?idxno=90000099103
-
-### [stage] 파리 오페라 극장 80억원 손실
-- 매체 1곳 · 한국경제
-  - 한국경제: 파리 오페라 극장 80억원 손실, 장기파업에 2만7000명 피해
-    https://www.hankyung.com/article/2026122740491
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 36개 확인, 사진 줄 2개)
 
@@ -492,6 +531,13 @@
   - 머니투데이: 대상 수상자 김영희는 "내가 오늘 받을 거라는 생각은 못 했다. 많이 응원은 해주셨는데, 그래서 앞에 괜찮은 소감을 다 썼다.
     https://www.mt.co.kr/entertainment/2026/12/27/2026122707311326757
 
+### 🔥 화제(매체 7곳) [music] 김설현, '천천히 강렬하게' 민희로 차트인…멜론 핫100 전곡 진입
+- 매체 2곳 · 뉴스아이이에스(news ies) · 뉴시스  ← 여러 곳이 썼다
+  - 뉴시스: [서울=뉴시스]이재훈 기자 = 배우 김설현이 넷플릭스 시리즈 '천천히 강렬하게' 속 가수 민희로 부른 노래들이 음원차트에 올랐다.
+    https://www.newsis.com/view/NISX20261227_0003924619
+  - 뉴스아이이에스(news ies): 배우 김설현이 넷플릭스 시리즈 ‘천천히 강렬하게’에서 연기한 가수 민희의 노래가 음원차트에 진입하며 관심을 모으고 있다. 극 중 민희의 음악을 담은 앨범 ‘천천히 강렬하게(Soundtrack from Netflix Series)’는 지난 25일 발매됐다.
+    http://www.newsiesports.com/news/articleView.html?idxno=50093
+
 ### 🔥 화제(매체 5곳) [startrip] "대상 주기 싫음 말을 하지" 전현무, 이영표와 '베스트커플' 수상
 - 매체 1곳 · 머니투데이
 - 사진(자유 이용, 전현무): `![전현무 · 사진 디스패치 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/8/89/MBC_%27%EB%82%98_%ED%98%BC%EC%9E%90_%EC%82%B0%EB%8B%A4%27_%EA%B8%B0%EC%9E%90_%EA%B0%84%EB%8B%B4%ED%9A%8C_%EC%A0%84%ED%98%84%EB%AC%B4.jpg)`
@@ -505,11 +551,6 @@
     https://www.starnewskorea.com/star/2026/12/26/2026122622132215813
   - 스타뉴스: '40주년 맞은 KBS 연예대상' - 사진 43장. 성시경, 나연, 신동엽이 26일 서울 여의도 KBS 신관에서 진행된 '2026 KBS 연예대상' 레드카펫 행사에 참석해 포즈를 취하고 있다.
     https://www.starnewskorea.com/media/photo/202612262110527944
-
-### 🔥 화제(매체 3곳) [music] 김설현, '천천히 강렬하게' 민희로 차트인…멜론 핫100 전곡 진입
-- 매체 1곳 · 뉴시스
-  - 뉴시스: [서울=뉴시스]이재훈 기자 = 배우 김설현이 넷플릭스 시리즈 '천천히 강렬하게' 속 가수 민희로 부른 노래들이 음원차트에 올랐다.
-    https://www.newsis.com/view/NISX20261227_0003924619
 
 ### 🔥 화제(매체 3곳) [drama] '원펀맨: 시즌 3 파트 2'가 1월 9일 크런치롤, 디즈니+, 훌루, 넷플릭스에서 공개됩니다.
 - 매체 2곳 · Animation Magazine · Hypebeast.KR | 하입비스트  ← 여러 곳이 썼다
@@ -539,7 +580,7 @@
     https://www.yna.co.kr/view/AKR20261226050800005
 
 ---
-거리 109건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 114건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -549,64 +590,64 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## oftheblue(오브더블루) "풍선인간(Aerotherapy)"_Imagined_Artwork_Final
-- 채널 JYP Entertainment · 조회수 5,172,703회 · 6일 전
+- 채널 JYP Entertainment · 조회수 5,348,472회 · 6일 전
 - `@youtube 0SIaCaf6MDQ` · https://www.youtube.com/watch?v=0SIaCaf6MDQ
 
 ## 김영희, KBS 2026 연예대상 대상 수상🎉 [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 2,444,162회 · 1일 전
+- 채널 KBS Entertain · 조회수 2,545,600회 · 1일 전
 - `@youtube LtC7GRjJ0QY` · https://www.youtube.com/watch?v=LtC7GRjJ0QY
 
 ## tvN 2027 드라마 라인업｜새로운 선을 넘을 #즐거움엔tvN
-- 채널 tvN DRAMA · 조회수 2,382,322회 · 4일 전
+- 채널 tvN DRAMA · 조회수 2,453,562회 · 4일 전
 - `@youtube 7ALif5f6TD4` · https://www.youtube.com/watch?v=7ALif5f6TD4
 
 ## Lee Know "KNOW" Trailer
-- 채널 JYP Entertainment · 조회수 2,239,061회 · 5일 전
+- 채널 JYP Entertainment · 조회수 2,256,757회 · 5일 전
 - `@youtube m9c_FyYgxcQ` · https://www.youtube.com/watch?v=m9c_FyYgxcQ
 
 ## 말자 할매에게 이런 경사가!!🏆40주년 맞은 KBS연예대상 대상 김영희👏🏻👏🏻👏🏻 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 1,856,875회 · 1일 전
+- 채널 KBS 한국방송 · 조회수 2,000,322회 · 1일 전
 - `@youtube YSgcpwn7AWM` · https://www.youtube.com/watch?v=YSgcpwn7AWM
 
 ## [기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0
-- 채널 tvN DRAMA · 조회수 802,187회 · 6일 전
+- 채널 tvN DRAMA · 조회수 803,216회 · 6일 전
 - `@youtube wsoCZC_kvz8` · https://www.youtube.com/watch?v=wsoCZC_kvz8
 
 ## "저는 아무 것도 아니었어요ㅠ" ☺️ 모두를 코끝 찡하게 만든 정범균의 수상 소감 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 703,677회 · 1일 전
+- 채널 KBS 한국방송 · 조회수 757,983회 · 1일 전
 - `@youtube Zs9wlSTqvb8` · https://www.youtube.com/watch?v=Zs9wlSTqvb8
 
+## 민희 데뷔 임박🎤 민희X길여 본체가 풀어주는 비하인드,《천천히 강렬하게》파트2 같이 보기 📺 | 넷플릭스
+- 채널 Netflix Korea 넷플릭스 코리아 · 조회수 742,889회 · 7일 전
+- `@youtube rJaTEwE0IgM` · https://www.youtube.com/watch?v=rJaTEwE0IgM
+
 ## 예능인들 고막 다 녹아버려…☺️ 연예대상도 단숨에 콘서트로 만들어버리는 성시경 #태양계 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 592,221회 · 1일 전
+- 채널 KBS 한국방송 · 조회수 645,430회 · 1일 전
 - `@youtube AAYQpg3XxIM` · https://www.youtube.com/watch?v=AAYQpg3XxIM
 
 ## [2차 티저] 세상이 나를 향해 손가락질하는 게 보여 | 〈골드디거〉 1/23(토) 밤 10시 40분 첫 방송
-- 채널 JTBC Drama · 조회수 581,139회 · 4일 전
+- 채널 JTBC Drama · 조회수 596,758회 · 4일 전
 - `@youtube 4_tZFqXChYk` · https://www.youtube.com/watch?v=4_tZFqXChYk
 
+## RESCENE (리센느) - LOVE ATTACK + WITH [2026 KBS연예대상] | KBS 261226 방송
+- 채널 KBS Entertain · 조회수 585,854회 · 1일 전
+- `@youtube cBNg6ZrdNrE` · https://www.youtube.com/watch?v=cBNg6ZrdNrE
+
+## [42화 선공개] 화끈하게 직진합시다! [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 423,239회 · 1일 전
+- `@youtube QQAi-r2AEH4` · https://www.youtube.com/watch?v=QQAi-r2AEH4
+
 ## ［42회 예고］너희들이 하면 로맨스고 내가 하면 불륜이냐 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 354,498회 · 7일 전
+- 채널 KBS Drama · 조회수 355,158회 · 7일 전
 - `@youtube psLn51cKvTI` · https://www.youtube.com/watch?v=psLn51cKvTI
 
-## 난 여기서 다 밝히는 선택을 해버려 #런닝맨모음집 #유재석 #양세찬
-- 채널 SBS Entertainment · 조회수 339,518회 · 5일 전
-- `@youtube Pcl6lSIKWjI` · https://www.youtube.com/watch?v=Pcl6lSIKWjI
-
 ## [8화 예고] 찾았다! 덕천의 새로운 A카드✨ 드디어 기회를 얻게 된 '타격천재' 채환이!?🥹 #기프트 EP.8
-- 채널 tvN DRAMA · 조회수 329,424회 · 1일 전
+- 채널 tvN DRAMA · 조회수 338,161회 · 1일 전
 - `@youtube 0qsqll6qubU` · https://www.youtube.com/watch?v=0qsqll6qubU
 
 ## 40주년 특별판 ＜봉숭아 학당＞ [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 299,366회 · 1일 전
+- 채널 KBS Entertain · 조회수 322,869회 · 1일 전
 - `@youtube YmJ2ZB5zZq0` · https://www.youtube.com/watch?v=YmJ2ZB5zZq0
-
-## 신동엽·박서진, 올해의 예능인상 수상! [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 292,781회 · 1일 전
-- `@youtube CLrLiYIXOhw` · https://www.youtube.com/watch?v=CLrLiYIXOhw
-
-## KBS 2026 연예대상 대상 후보 7인 인터뷰 [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 280,140회 · 1일 전
-- `@youtube NAFxB1xHodY` · https://www.youtube.com/watch?v=NAFxB1xHodY
 
 
 
@@ -840,3 +881,5 @@ EBS는 한 해를 마무리하고 새로운 해를 맞이하는 시기에 지구
 그렇다면 대한민국에도 여전히 은하수를 만날 수 있는 곳이 있을까? 화려한 인공조명으로 가득한 도시를 떠나 서남쪽 먼바다의 섬 가거도와 2015년 아시아 최초의 국제밤하늘보호공원으로 지정된 경북 영양을 찾아간다. 도시에서는 좀처럼 볼 수 없는 찬란한 은하수와 자연의 어둠을 지키기 위해 노력하는 사람들을 통해 미래 세대에게 물려주어야 할 밤하늘의 가치를 되새긴다.
 밤하늘을 지킨다는 것은 단순히 아름다운 별빛을 보존하는 일이 아니다. 인간이 미지의 세계를 상상하고 새로운 꿈을 꿀 수 있는 공간을 지키는 일이기도 하다. 별을 통해 인간의 역사와 상상력, 자연의 소중함을 조명하는 EBS 다큐프라임 <지구의 밤 : 흑야, 백야, 극야> 1부 ‘밤의 수호자들’은 12월 28일(월) 밤 9시 55분에 EBS 1TV에서
 
+---
+수집 실패: MBC 목록: timed out

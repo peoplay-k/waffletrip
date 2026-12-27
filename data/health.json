@@ -568,10 +568,11 @@
     },
     {
       "date": "2026-12-28",
-      "collected": 3920,
-      "published": 109,
-      "ours": 5,
+      "collected": 3864,
+      "published": 182,
+      "ours": 9,
       "failed_sources": [
+        "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",

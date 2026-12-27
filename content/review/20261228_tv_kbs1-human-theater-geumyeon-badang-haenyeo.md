@@ -5,16 +5,18 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS1 '인간극장' '금연의 바당', 여든둘 상군 해녀와 남편의 5부작"
+title: KBS1 '인간극장' '금연의 바당', 여든둘 상군 해녀와 남편의 5부작
 source_name: ''
 source_url: ''
-summary: KBS1 '인간극장'이 28일부터 1월 1일까지 '금연의 바당'을 방송한다. 서귀포 삼달리에서 70여 년째 물질하는 82세 해녀 송금연 씨 부부를 만난다. 매일 오전 7시 50분에 방송한다.
+summary: KBS1 '인간극장'이 28일부터 1월 1일까지 '금연의 바당'을 방송한다. 서귀포 삼달리에서 70여 년째 물질하는 82세 해녀 송금연
+  씨 부부를 만난다. 매일 오전 7시 50분에 방송한다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/human
-status: approved
+- https://program.kbs.co.kr/1tv/culture/human
+status: published
 photo: /img/ai/20261203_tv_kbs1-human-theater-newlywed-diary.webp
+published_id: c-faaafc169b57514e3b21181fa3e01cc8ad58ed7a
+published_on: '2026-12-28'
 ---
-
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 기획 · '금연의 바당'
 > 방송 · 2026년 12월 28일(월)~2027년 1월 1일(금) 오전 7시 50분~8시 25분

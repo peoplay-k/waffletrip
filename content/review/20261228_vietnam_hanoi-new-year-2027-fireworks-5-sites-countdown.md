@@ -4,19 +4,21 @@ channel: travel
 region: vietnam
 section: news
 kind: 해설
-title: "하노이시, 2027 새해맞이 5곳 불꽃놀이·카운트다운 공연 마련"
+title: 하노이시, 2027 새해맞이 5곳 불꽃놀이·카운트다운 공연 마련
 source_name: ''
 source_url: ''
-summary: 하노이시가 새해 자정 시내 5곳에서 불꽃놀이를 연다. 호안끼엠 호수와 F1 트랙에서 카운트다운 행사가 열린다. 17곳의 유적지와 박물관은 무료로 개방한다.
+summary: 하노이시가 새해 자정 시내 5곳에서 불꽃놀이를 연다. 호안끼엠 호수와 F1 트랙에서 카운트다운 행사가 열린다. 17곳의 유적지와 박물관은
+  무료로 개방한다.
 sources:
-  - https://www.vietnam.vn/ko/ha-noi-don-2027-voi-10-diem-ban-phao-hoa-va-chuong-trinh-countdown-lon
-  - https://www.vietnam.vn/ko/ha-noi-ban-phao-hoa-tai-5-diem-dip-tet-duong-lich-2027
-  - https://www.vietnam.vn/ko/ha-noi-chao-nam-moi-2027
-  - https://www.vietnam.vn/ko/ha-noi-mien-phi-ve-xe-buyt-tau-dien-23-ngay-dip-le-tet-2027
-status: approved
+- https://www.vietnam.vn/ko/ha-noi-don-2027-voi-10-diem-ban-phao-hoa-va-chuong-trinh-countdown-lon
+- https://www.vietnam.vn/ko/ha-noi-ban-phao-hoa-tai-5-diem-dip-tet-duong-lich-2027
+- https://www.vietnam.vn/ko/ha-noi-chao-nam-moi-2027
+- https://www.vietnam.vn/ko/ha-noi-mien-phi-ve-xe-buyt-tau-dien-23-ngay-dip-le-tet-2027
+status: published
 photo: /img/ai/20260921_vietnam_shilla_hanoi.webp
+published_id: c-babc69cce376952607c8cb0727953fff5a623142
+published_on: '2026-12-28'
 ---
-
 하노이시가 2027년 새해를 맞는 자정에 시내 다섯 곳에서 동시에 불꽃놀이를 연다. 카운트다운 음악 행사와 예술 공연도 함께 마련해 시민과 관광객을 맞는다.
 
 하노이시는 수도 시민과 국내외 관광객을 위한 새해맞이 문화·예술·관광 행사 계획을 내놨다. 핵심은 2026년에서 2027년으로 넘어가는 순간을 알리는 불꽃놀이다. 불꽃은 자정에 다섯 곳에서 한꺼번에 오른다.
