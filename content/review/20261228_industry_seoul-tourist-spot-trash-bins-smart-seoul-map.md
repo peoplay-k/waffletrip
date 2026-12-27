@@ -7,15 +7,17 @@ kind: 해설
 title: 서울시, 1월부터 관광지 거리 쓰레기통 위치 '스마트서울맵'에 공개
 source_name: ''
 source_url: ''
-summary: 서울시가 1월 1일부터 주요 관광지 거리 쓰레기통 위치를 공개한다. 지도 서비스 '스마트서울맵'에서 찾을 수 있다. 쓰레기통 확충과 청소 인력 보강도 함께 추진한다.
+summary: 서울시가 1월 1일부터 주요 관광지 거리 쓰레기통 위치를 공개한다. 지도 서비스 '스마트서울맵'에서 찾을 수 있다. 쓰레기통 확충과
+  청소 인력 보강도 함께 추진한다.
 sources:
 - https://www.newspim.com/news/view/20261224000974
 - https://www.khan.co.kr/article/202612251115001
 - https://www.sedaily.com/article/20131071
-status: approved
+status: published
 photo: /img/ai/20261030_industry_creatrip-korea-revisit-rate.webp
+published_id: c-4401b87c53e87c04d369582dda1879e6b14488a3
+published_on: '2026-12-28'
 ---
-
 서울 관광지에서 쓰레기통을 찾느라 헤맬 일이 줄어든다.
 서울시가 새해부터 거리 쓰레기통 위치를 지도로 공개한다.
 

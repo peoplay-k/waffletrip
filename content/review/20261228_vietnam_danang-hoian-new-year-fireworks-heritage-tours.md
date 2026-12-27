@@ -7,15 +7,17 @@ kind: 해설
 title: 다낭 한강·호이안 호아이강서 새해 자정 동시 불꽃…호이안은 1일 새 관광상품
 source_name: ''
 source_url: ''
-summary: 다낭시가 2027년 새해 자정 두 곳에서 동시에 불꽃놀이를 연다. 한강의 응우옌반쪼이 다리와 호아이강의 안호이 조각공원이 무대다. 호이안은 1월 1일 테마 투어 두 가지와 디지털 관광 지도를 선보인다.
+summary: 다낭시가 2027년 새해 자정 두 곳에서 동시에 불꽃놀이를 연다. 한강의 응우옌반쪼이 다리와 호아이강의 안호이 조각공원이 무대다.
+  호이안은 1월 1일 테마 투어 두 가지와 디지털 관광 지도를 선보인다.
 sources:
 - https://www.vietnam.vn/ko/chao-nam-moi-2027-ban-phao-hoa-o-da-nang-hoi-an
 - https://www.vietnam.vn/ko/hoi-an-don-khach-dau-nam-2027-ra-mat-ba-san-pham-du-lich-di-san-moi
 - https://www.vietnam.vn/ko/loat-hoat-dong-don-nam-moi-2027-tai-da-nang-va-goi-y-lich-trinh-cho-du-khach
-status: approved
+status: published
 photo: /img/ai/20261123_vietnam_hue-danang-steam-train-50pct-heritage.webp
+published_id: c-c56c1330fe75765d45efdce1503b3450c41f1494
+published_on: '2026-12-28'
 ---
-
 다낭과 호이안에서 2027년 새해를 맞는 순간 불꽃이 동시에 오른다.
 
 ## 불꽃은 두 강에서 한꺼번에

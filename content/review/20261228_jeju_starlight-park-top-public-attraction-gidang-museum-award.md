@@ -7,15 +7,17 @@ kind: 해설
 title: 제주별빛누리공원, 공영관광지 31곳 평가서 최우수…서귀포 기당미술관은 장관상
 source_name: ''
 source_url: ''
-summary: 제주별빛누리공원이 제주도 공영관광지 운영평가에서 최우수 관광지로 뽑혔다. 제주도는 31곳을 평가해 7곳을 우수 관광지로 골랐다. 서귀포 공립 기당미술관은 '뮤지엄 이음' 우수기관으로 문체부 장관상을 받았다.
+summary: 제주별빛누리공원이 제주도 공영관광지 운영평가에서 최우수 관광지로 뽑혔다. 제주도는 31곳을 평가해 7곳을 우수 관광지로 골랐다. 서귀포
+  공립 기당미술관은 '뮤지엄 이음' 우수기관으로 문체부 장관상을 받았다.
 sources:
 - https://www.newsis.com/view/NISX20261226_0003924417
 - https://www.jemin.com/news/articleView.html?idxno=855484
 - https://www.samdailbo.com/news/articleView.html?idxno=300324
-status: approved
+status: published
 photo: /img/ai/20261205_jeju_seogwipo-starlight-walk-night-city-tour.webp
+published_id: c-c6816d2a9d61c4ff342c0b7504c66d391925a70a
+published_on: '2026-12-28'
 ---
-
 제주의 공공 관광시설 두 곳이 올해 평가에서 좋은 성적을 받았다.
 
 ## 별빛누리공원, 31곳 중 최우수

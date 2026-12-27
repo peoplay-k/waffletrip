@@ -8,7 +8,8 @@ kind: 해설
 title: 김설현, '천천히 강렬하게' 가수 민희로 음원차트 진입…수록곡 전곡 멜론 핫100
 source_name: ''
 source_url: ''
-summary: 배우 김설현이 극 중 가수 민희로 부른 노래들이 음원차트에 올랐다. 25일 나온 사운드트랙 앨범 수록곡이 멜론 핫100에 모두 들었다. 시리즈는 같은 날 22부작으로 완결됐다.
+summary: 배우 김설현이 극 중 가수 민희로 부른 노래들이 음원차트에 올랐다. 25일 나온 사운드트랙 앨범 수록곡이 멜론 핫100에 모두 들었다.
+  시리즈는 같은 날 22부작으로 완결됐다.
 sources:
 - https://www.newsis.com/view/NISX20261227_0003924619
 - http://www.newsiesports.com/news/articleView.html?idxno=50093
@@ -19,10 +20,11 @@ sources:
 - https://www.topstarnews.net/news/articleView.html?idxno=16308268
 - https://ent.sbs.co.kr/news/article.do?article_id=E10010326133
 - https://www.youtube.com/watch?v=rJaTEwE0IgM
-status: approved
+status: published
 photo: /img/ai/20261105_music_rescene-pulse-with-melon-no1.webp
+published_id: c-4a23b022096f407887b4f7245791f3671f81eecc
+published_on: '2026-12-28'
 ---
-
 배우 김설현이 넷플릭스 시리즈 '천천히 강렬하게'에서 연기한 가수 민희로 음원차트에 이름을 올렸다.
 드라마 속 노래가 실제 차트로 이어졌다.
 

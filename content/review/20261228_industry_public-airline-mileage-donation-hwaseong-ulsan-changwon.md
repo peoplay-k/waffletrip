@@ -7,17 +7,19 @@ kind: 해설
 title: 화성·울산·창원, 출장 항공마일리지로 생필품 사 이웃에 기부
 source_name: ''
 source_url: ''
-summary: 화성·울산·창원시 공무원들이 출장 항공마일리지로 생필품을 사 기부했다. 화성시는 7,882만 원, 창원시는 1,500만 원어치다. 울산시는 직원 110명이 모은 1,300만 원어치를 전달했다.
+summary: 화성·울산·창원시 공무원들이 출장 항공마일리지로 생필품을 사 기부했다. 화성시는 7,882만 원, 창원시는 1,500만 원어치다.
+  울산시는 직원 110명이 모은 1,300만 원어치를 전달했다.
 sources:
 - https://www.newsis.com/view/NISX20261224_0003922183
 - https://biz.heraldcorp.com/article/10979196
 - https://www.newsis.com/view/NISX20261224_0003922830
 - https://www.mk.co.kr/news/society/12242256
 - https://www.newsis.com/view/NISX20261227_0003924765
-status: approved
+status: published
 photo: /img/ai/20261119_industry_trinity-air-paypal-inbound-promo.webp
+published_id: c-0e5fada84f6867c0758b65ec5873d7246395edc1
+published_on: '2026-12-28'
 ---
-
 공무원이 출장길에 쌓은 항공마일리지가 연말 이웃 돕기로 이어졌다.
 경기 화성시와 울산시, 경남 창원시가 잇따라 공적 항공마일리지로 생필품을 사 기부했다.
 

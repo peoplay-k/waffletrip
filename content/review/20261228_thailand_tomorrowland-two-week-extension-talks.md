@@ -7,15 +7,17 @@ kind: 해설
 title: 태국, '투모로우랜드' 2주로 늘리는 협의…경제효과 100억 바트 기대
 source_name: ''
 source_url: ''
-summary: 태국이 음악 축제 '투모로우랜드'를 꼬박 2주로 늘리는 방안을 협의하고 있다. 정부는 기간을 늘리면 경제 효과가 약 100억 바트로 두 배가 될 것으로 본다. 투모로우랜드와 EDC는 파타야와 푸껫에서 5년간 축제를 열 계획이다.
+summary: 태국이 음악 축제 '투모로우랜드'를 꼬박 2주로 늘리는 방안을 협의하고 있다. 정부는 기간을 늘리면 경제 효과가 약 100억 바트로
+  두 배가 될 것으로 본다. 투모로우랜드와 EDC는 파타야와 푸껫에서 5년간 축제를 열 계획이다.
 sources:
 - https://www.nationthailand.com/news/tourism/40075103
 - https://thethaiger.com/news/national/thailand-tomorrowland-two-week-expansion
 - https://www.nationthailand.com/life/entertainment/40075063
-status: approved
+status: published
 photo: /img/ai/20261213_thailand_tomorrowland-pattaya-hotel-90.webp
+published_id: c-52ecbf6cb4a2e1c7ed4bdc82c9d5574ca0381753
+published_on: '2026-12-28'
 ---
-
 태국이 세계적인 전자음악 축제 '투모로우랜드'의 기간을 꼬박 2주로 늘리는 방안을 협의하고 있다.
 
 ## 기간 늘리면 효과 두 배

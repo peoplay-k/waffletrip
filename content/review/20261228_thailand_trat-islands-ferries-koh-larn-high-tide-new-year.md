@@ -7,15 +7,17 @@ kind: 해설
 title: 새해 연휴 태국 섬 뱃길 붐빈다…꼬창 배편 차고 꼬란은 만조 승하선 주의
 source_name: ''
 source_url: ''
-summary: 새해 연휴를 앞두고 태국 트랏주 섬으로 가는 배편이 빠르게 차고 있다. 파도가 거칠어 해양 당국은 안전 관리를 강화했다. 파타야시는 꼬란 섬 방문객에게 만조 때 배를 타고 내릴 때 조심하라고 당부했다.
+summary: 새해 연휴를 앞두고 태국 트랏주 섬으로 가는 배편이 빠르게 차고 있다. 파도가 거칠어 해양 당국은 안전 관리를 강화했다. 파타야시는
+  꼬란 섬 방문객에게 만조 때 배를 타고 내릴 때 조심하라고 당부했다.
 sources:
 - https://thethaiger.com/hot-news/tourism/trat-ferries-new-year-tourist-surge-rough-seas
 - https://www.pattayamail.com/latestnews/news/pattaya-warns-koh-larn-tourists-over-high-tides-at-piers-during-new-year-rush-576160
 - https://www.pattayamail.com/thailandnews/thailand-prepares-eight-airports-for-10-new-year-flight-increase-576215
-status: approved
+status: published
 photo: /img/ai/20261120_thailand_avani-koh-phangan-2027.webp
+published_id: c-b926d6219868eb28a64049b90551acb72ae1118b
+published_on: '2026-12-28'
 ---
-
 새해 연휴를 앞두고 태국 동부 섬으로 가는 뱃길이 붐빈다. 바다 사정은 좋지 않다.
 
 ## 꼬창·꼬꿋·꼬막 배편 빠르게 차

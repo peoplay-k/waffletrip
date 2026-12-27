@@ -7,16 +7,18 @@ kind: 해설
 title: 거제시, 글로벌 OTA 불러 외국인 체류형 상품 만든다…1000억 관광개발은 경남 계획에
 source_name: ''
 source_url: ''
-summary: 거제시가 글로벌 온라인 여행사와 상품 개발사를 불러 설명회와 팸투어를 열었다. 부산을 찾은 외국인 개별관광객을 거제로 잇는 2027년 체류형 상품이 목표다. 1000억 원 규모 거제 관광개발사업은 제8차 경남권 관광개발계획안에 담겼다.
+summary: 거제시가 글로벌 온라인 여행사와 상품 개발사를 불러 설명회와 팸투어를 열었다. 부산을 찾은 외국인 개별관광객을 거제로 잇는 2027년
+  체류형 상품이 목표다. 1000억 원 규모 거제 관광개발사업은 제8차 경남권 관광개발계획안에 담겼다.
 sources:
 - https://www.geojenews.co.kr/news/articleView.html?idxno=98512
 - https://www.saegeoje.com/news/articleView.html?idxno=312308
 - https://www.idomin.com/news/articleView.html?idxno=2023175
 - https://www.gibnews.kr/news/articleView.html?idxno=61905
-status: approved
+status: published
 photo: /img/ai/20261127_korea_geoje-south-resort-plan-approved.webp
+published_id: c-370e6b815491bd36c2bc8cfaa8fa35358aff3374
+published_on: '2026-12-28'
 ---
-
 경남 거제시가 부산을 찾는 외국인 관광객을 거제까지 끌어오는 상품 만들기에 나섰다.
 
 ## OTA와 함께 짜는 외국인 상품

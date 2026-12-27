@@ -7,15 +7,17 @@ kind: 해설
 title: 인천공항, 주차요금 개편 검토…T2 버스 탑승 개선 제안, 파주 5800번은 1월 1일 운행
 source_name: ''
 source_url: ''
-summary: 인천국제공항공사가 주차요금 인상과 친환경차 할인 축소를 검토한다. 한국교통연구원은 T2 버스 탑승 방식을 둘로 나누자고 제안했다. 앞서 신설이 발표된 파주 운정~인천공항 5800번은 1월 1일부터 달린다.
+summary: 인천국제공항공사가 주차요금 인상과 친환경차 할인 축소를 검토한다. 한국교통연구원은 T2 버스 탑승 방식을 둘로 나누자고 제안했다.
+  앞서 신설이 발표된 파주 운정~인천공항 5800번은 1월 1일부터 달린다.
 sources:
 - https://www.kyeonggi.com/article/20261222580095
 - https://www.speconomy.com/news/articleView.html?idxno=421309
 - https://www.newsis.com/view/NISX20261224_0003922821
-status: approved
+status: published
 photo: /img/ai/20261111_industry_osong-incheon-airport-bus-1120.webp
+published_id: c-a4e6101153bda59eab95f0004de36e3179512217
+published_on: '2026-12-28'
 ---
-
 인천공항을 오가는 길에 새해 변화가 잇따른다.
 경기 파주에서는 공항버스가 새로 생기고, 공항 안에서는 주차요금 체계 개편이 논의된다.
 

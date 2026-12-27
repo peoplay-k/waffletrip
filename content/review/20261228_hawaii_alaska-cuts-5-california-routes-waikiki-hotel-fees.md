@@ -7,16 +7,18 @@ kind: 해설
 title: 알래스카항공, 캘리포니아~하와이 직항 5개 노선 정리…와이키키 호텔 3곳은 1월 1일 일일 요금 인상
 source_name: ''
 source_url: ''
-summary: 알래스카항공이 캘리포니아와 하와이를 잇는 직항 5개 노선을 없앤다. 새너제이·새크라멘토·오클랜드발 노선이 빠지고 리후에는 두 도시와 연결이 끊긴다. 와이키키 호텔 3곳은 1월 1일 일일 요금을 올리지만 31일까지 예약하면 기존 요금이 적용된다.
+summary: 알래스카항공이 캘리포니아와 하와이를 잇는 직항 5개 노선을 없앤다. 새너제이·새크라멘토·오클랜드발 노선이 빠지고 리후에는 두 도시와
+  연결이 끊긴다. 와이키키 호텔 3곳은 1월 1일 일일 요금을 올리지만 31일까지 예약하면 기존 요금이 적용된다.
 sources:
 - https://simpleflying.com/alaska-airlines-drops-5-nonstop-6-hour-hawaii-routes/
 - https://www.bizjournals.com/pacific/news/2026/12/23/alaska-airlines-cuts-five-nonstop-hawaii-routes.html
 - https://www.bizjournals.com/sanjose/news/2026/12/23/alaska-airlines-san-jose-hawaii-route-cuts.html
 - https://deeparrival.com/news/waikiki-hotel-amenity-fee-january-1-2027-book-by-december-31/
-status: approved
+status: published
 photo: /img/ai/20261019_hawaii_waikiki_rental_parking.webp
+published_id: c-f08e515208139696179564a18a7f33654282807b
+published_on: '2026-12-28'
 ---
-
 미국 본토를 거쳐 하와이를 가거나 와이키키에 묵을 계획이라면 연초에 바뀌는 것이 두 가지 있다.
 
 ## 알래스카항공, 캘리포니아발 5개 노선 정리
