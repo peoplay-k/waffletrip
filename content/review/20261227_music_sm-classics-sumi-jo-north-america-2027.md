@@ -8,16 +8,18 @@ kind: 해설
 title: SM클래식스, 조수미와 손잡고 내년 북미 클래식 시장 진출
 source_name: ''
 source_url: ''
-summary: SM엔터테인먼트의 클래식·재즈 레이블 SM클래식스가 내년 북미 무대에 오른다. 올해 소프라노 조수미와 전속 레코딩 계약을 맺었다. 유럽과 아시아 공연에 이은 행보다.
+summary: SM엔터테인먼트의 클래식·재즈 레이블 SM클래식스가 내년 북미 무대에 오른다. 올해 소프라노 조수미와 전속 레코딩 계약을 맺었다.
+  유럽과 아시아 공연에 이은 행보다.
 sources:
 - https://www.sportsworldi.com/newsView/20261223506730
 - https://www.newsis.com/view/NISX20261227_0003924924
 - https://www.ddaily.co.kr/page/view/2026122309185063214
 - https://www.nc.press/news/articleView.html?idxno=633880
-status: approved
+status: published
 photo: /img/ai/20261222_stage_busan-concert-hall-2027-lineup.webp
+published_id: c-789c345399663299b9b80d9a8ab9027832758db8
+published_on: '2026-12-27'
 ---
-
 SM엔터테인먼트의 클래식·재즈 레이블 SM클래식스가 활동 무대를 넓힌다.
 그동안 이 레이블의 중심은 K팝 곡의 오케스트라 편곡이었다.
 K팝 오케스트라 편곡을 넘어 정통 클래식과 재즈로 사업을 키운다.

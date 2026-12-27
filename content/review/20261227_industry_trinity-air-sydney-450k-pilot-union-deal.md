@@ -7,7 +7,8 @@ kind: 해설
 title: 트리니티항공, 인천~시드니 누적 탑승객 45만 명…조종사 임단협도 타결
 source_name: ''
 source_url: ''
-summary: 트리니티항공 인천~시드니 노선 누적 탑승객이 45만 명을 넘었다. 2022년 12월 첫 취항 뒤 약 1500편을 띄웠다. 조종사 노조와 임단협도 타결해 연말연시 정상 운항한다.
+summary: 트리니티항공 인천~시드니 노선 누적 탑승객이 45만 명을 넘었다. 2022년 12월 첫 취항 뒤 약 1500편을 띄웠다. 조종사 노조와
+  임단협도 타결해 연말연시 정상 운항한다.
 sources:
 - https://www.newsis.com/view/NISX20261224_0003922345
 - https://www.hankyung.com/article/202612249557g
@@ -15,10 +16,11 @@ sources:
 - https://it.chosun.com/news/articleView.html?idxno=3000000004134
 - https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ST1JYTzk1RHVid0RreDQ5TnhyU2t6eHlkUXNKaUFxS01XVDloSVBEWnZpWnlPOFotU1BTR0ZIcE8wUXJ2Z01OOEw1OEZ2VFEtR3poN1Y0U1prdUVRdHpBYUl0UWw?oc=5
 - https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fZXNuYVBpVGs4T2EyZFVzUlFjQnpQc1ZFLTJLd3Foa255N09mSVp2VUZlYl9pOFFDT1RhcmF2N1dqYkUxalloRENtMHVMZzBjZnUzZ3hIVzltSG0tU2pQNNIBeEFVX3lxTE83b1l2M3RrYTltNnU0RVM4WDhzTE5fNHhqY0FkeHJOTExqY0FzQzBhV1Vpay1PQ01TQS1NY0o2d0Y5Q0ItWXJnRERXaVNpM01ZTjk3QUgzQ0JpNGRFNDFmNUh2dUdwbXM0WVBMdmhmYm9IcU9VcktwRg?oc=5
-status: approved
+status: published
 photo: /img/ai/20261224_industry_molit-airline-service-eval-2026h1.webp
+published_id: c-dd0a6272eb4808de63168fc13e0bd6b24b3e801d
+published_on: '2026-12-27'
 ---
-
 트리니티항공의 인천~호주 시드니 노선 누적 탑승객이 45만 명을 넘어섰다.
 조종사 노조와의 임금·단체협약도 타결됐다.
 연말연시 항공편은 차질 없이 뜬다.

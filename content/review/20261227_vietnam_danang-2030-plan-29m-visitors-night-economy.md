@@ -7,16 +7,18 @@ kind: 해설
 title: 다낭, 2030년 숙박 관광객 2900만 명 목표…야간경제·문화산업 앞세운다
 source_name: ''
 source_url: ''
-summary: 다낭시는 2030년까지 숙박 관광객 2900만 명을 유치하겠다는 계획을 내놨다. 이 가운데 1220만 명이 해외 관광객이다. 야간경제와 문화산업을 두 축으로 삼고, 호이안 바이마우 코코넛 숲 같은 새 상품도 내놓는다.
+summary: 다낭시는 2030년까지 숙박 관광객 2900만 명을 유치하겠다는 계획을 내놨다. 이 가운데 1220만 명이 해외 관광객이다. 야간경제와
+  문화산업을 두 축으로 삼고, 호이안 바이마우 코코넛 숲 같은 새 상품도 내놓는다.
 sources:
 - https://www.vietnam.vn/ko/da-nang-huong-toi-don-29-trieu-luot-khach-vao-nam-2030
 - https://www.vietnam.vn/ko/da-nang-chon-hai-mui-dot-pha-de-hut-khach-du-lich
 - https://www.vietnam.vn/ko/da-nang-phan-dau-don-29-trieu-luot-khach-tao-430-000-viec-lam-vao-nam-2030
 - https://www.vietnam.vn/ko/toi-da-nang-de-nghe-rung-dua-bay-mau-tu-ke-chuyen
-status: approved
+status: published
 photo: /img/ai/20260924_vietnam_danang_national_ambition.webp
+published_id: c-4f77ae3628d085347eaf5b757b6a53f4eeff8ebf
+published_on: '2026-12-27'
 ---
-
 다낭시가 2030년까지의 관광 청사진을 내놨다.
 다낭시 인민위원회는 12월 25일자 계획 제672호를 발표했다.
 관광을 핵심 경제 부문으로 키우자는 정치국 결의 제26호를 이행하는 계획이다.

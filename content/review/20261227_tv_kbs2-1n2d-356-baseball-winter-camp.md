@@ -8,13 +8,15 @@ kind: 보도자료
 title: '''1박 2일'' 356회, 현역 야구 스타 8명의 ''일박야구단 윈터캠프'' 첫 이야기'
 source_name: ''
 source_url: ''
-summary: KBS2 '1박 2일'이 27일 오후 6시 10분 356회를 방송한다. '일박야구단 윈터캠프' 첫 번째 이야기다. 나성범·황성빈 등 현역 야구 선수 8명이 예능에 도전한다.
+summary: KBS2 '1박 2일'이 27일 오후 6시 10분 356회를 방송한다. '일박야구단 윈터캠프' 첫 번째 이야기다. 나성범·황성빈 등
+  현역 야구 선수 8명이 예능에 도전한다.
 sources:
 - https://program.kbs.co.kr/2tv/enter/1n2d
-status: approved
+status: published
 photo: /img/ai/20261224_drama_fin-kl-company-exchange5-january-variety.webp
+published_id: c-9f736331e81a5a259b8d492acb19e428312d8d3e
+published_on: '2026-12-27'
 ---
-
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 1박 2일 | 회차 · 356회
 > 편 · 일박야구단 윈터캠프 첫 번째 이야기

@@ -7,15 +7,17 @@ kind: 해설
 title: 전주 관광객 1박 이상 내국인 67.3%·외국인 75.0%…한옥마을 밖으로 넓힌다
 source_name: ''
 source_url: ''
-summary: 전주관광재단의 2026 전주여행 실태조사에서 1박 이상 숙박 비율이 내국인 67.3%, 외국인 75.0%로 나타났다. 외국인 관광객의 만족도는 93.8%, 추천 의향은 94.8%였다. 전주시와 재단은 한옥마을에 몰린 수요를 남부시장과 덕진공원 등 도심 곳곳으로 넓힐 계획이다.
+summary: 전주관광재단의 2026 전주여행 실태조사에서 1박 이상 숙박 비율이 내국인 67.3%, 외국인 75.0%로 나타났다. 외국인 관광객의
+  만족도는 93.8%, 추천 의향은 94.8%였다. 전주시와 재단은 한옥마을에 몰린 수요를 남부시장과 덕진공원 등 도심 곳곳으로 넓힐 계획이다.
 sources:
 - https://www.domin.co.kr/news/articleView.html?idxno=1579972&sc_section_code=S1N9
 - http://www.jeonmin.co.kr/news/articleView.html?idxno=452944
 - https://www.jeollailbo.com/news/articleView.html?idxno=820884
-status: approved
+status: published
 photo: /img/ai/20261210_korea_jeonju-library-travel-2617.webp
+published_id: c-2a0afdd681ce33471c87a341da0fda7e71f5f873
+published_on: '2026-12-27'
 ---
-
 전주는 당일치기로 한옥마을만 둘러보고 가는 도시라는 인식이 있었다.
 올해 조사 결과는 그 인식과 다르게 나왔다.
 

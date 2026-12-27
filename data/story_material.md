@@ -47,15 +47,15 @@
   - vietnam.vn: 호치민시는 2027년 1월 4일부터 빈즈엉-쑤오이띠엔 노선, 투다우못-호치민시 노선, 그리고 탄손낫 공항에서 푸후까지 이어지는 6호선을 포함한 3개의 지하철 프로젝트 건설을 시작할 예정이다.
     https://www.vietnam.vn/ko/tp-hcm-dong-loat-khoi-cong-3-tuyen-metro-vao-ngay-4-1-2027
 
-### 전통 크메르 문화를 소개하고 빈롱 관광을 호치민시와 연계하여 홍보합니다.
+### 하노이는 10곳의 불꽃놀이 장소와 성대한 카운트다운 행사로 2027년을 맞이합니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 12월 27일 오전, 호치민시 통일궁(독립궁)에서 빈롱성 문화체육관광부는 크메르 전통문화 가치를 소개하고 2026년 빈롱성 관광시장을 홍보 및 연계하기 위한 행사를 개최했습니다.
-    https://www.vietnam.vn/ko/gioi-thieu-van-hoa-truyen-thong-khmer-va-xuc-tien-ket-noi-du-lich-vinh-long-tai-tp-ho-chi-minh
+  - vietnam.vn: TPO - 2027년 새해를 맞이하는 자정, 하노이시는 시내 5개 지역에서 동시에 불꽃놀이를 펼칠 예정입니다. 이와 함께 5개의 예술 프로그램, 활기 넘치는 카운트다운 음악 축제, 그리고 17개의 역사 유적지와 박물관 무료 입장 혜택도 제공됩니다.
+    https://www.vietnam.vn/ko/ha-noi-don-2027-voi-10-diem-ban-phao-hoa-va-chuong-trinh-countdown-lon
 
-### 파도가 2.5미터에 달하고 강풍이 불면서 하띠엔과 락자에서 푸꾸옥으로 가는 고속 페리 운항이 일시적으로 중단되었습니다.
+### 호이안은 2027년 초에 세 가지 새로운 문화유산 관광 상품을 선보이며 관광객들을 맞이할 예정입니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 끼엔장 해양 당국은 기상 악화로 인해 푸꾸옥과 안장성 일부 섬으로 향하는 고속 페리 운항을 일시적으로 중단한다고 발표했습니다.
-    https://www.vietnam.vn/ko/song-cao-2-5m-va-gio-lon-tam-ngung-chay-tau-cao-toc-tu-ha-tien-rach-gia-di-phu-quoc
+  - vietnam.vn: VHO - 2027년 1월 1일 아침, 고대 도시 호이안(다낭시)은 전통 문화 예술 체험과 함께 새해 첫 방문객을 맞이하고, 두 가지 테마 투어 프로그램과 호이안 관광 디지털 지도를 동시에 선보일 예정입니다.
+    https://www.vietnam.vn/ko/hoi-an-don-khach-dau-nam-2027-ra-mat-ba-san-pham-du-lich-di-san-moi
 
 ## 코타키나발루
 
@@ -139,15 +139,15 @@
   - 세계일보: 연말연초 해외여행 수요가 일본과 중국 등 근거리 지역에 집중되고 있다. 국제선 항공 예약에서 일본 비중이 절반에 육박한 가운데 중국 여행 수요도 빠르게 늘고 있으며, 일본에서는 후쿠오카 등 지방 도시를 찾는 관광객이 증가하는 모습이다.
     https://m.segye.com/view/20261227507504
 
-### 에어로케이항공, 청주~일본 고베 주 4회 운항
-- 매체 1곳 · 동양일보
-  - 동양일보: 청주공항 거점 항공사 에어로케이항공이 지난 24일 청주~ 일본 고베 노선의 동계 운항을 시작했다. 이 노선은 내년 3월 27일까지 매주 화·목·토·일요일 주 4회 운항한다.
-    https://www.dynews.co.kr/news/articleView.html?idxno=880124
-
 ### 경남도, 일본 도쿄 신주쿠서 '경남 관광교류의 날'
 - 매체 1곳 · 뉴시스
   - 뉴시스: [창원=뉴시스]홍정명 기자 = 경남도는 지난 26일 일본 도쿄 신주쿠 한 호텔에서 경남의 관광 매력을 알리기 위한 '2026 경남 관광교류의 날' 행사를 진행했다고 27일 밝혔다. 한국관광공사 도쿄지사, 한국농수산식품유통공사(aT) 등 유관기관을 비롯해 일본 여행사, 현지 관광상품 기획
     https://www.newsis.com/view/NISX20261227_0003924724
+
+### 왜 日여행에 열광하나…韓여행객 사상 첫 연간 1000만명 돌파
+- 매체 1곳 · 뉴시스
+  - 뉴시스: [서울=뉴시스]김드보라 인턴 기자 = 올해 일본을 방문한 한국인 여행객이 사상 처음 1000만명을 돌파한 배경에는 엔저에 따른 가격 경쟁력과 재방문객을 겨냥한 일본 지방 도시의 적극적인 관광객 유치 전략이 있다는 분석이 나왔다.
+    https://www.newsis.com/view/NISX20261227_0003924648
 
 ## 태국
 
@@ -232,19 +232,21 @@
   - 데일리안: 파라타항공은 국토교통부가 발표한 '2026년 상반기 항공사 서비스평가'에서 운항 신뢰성 부문 국제선 A+, 국내선 A등급을 획득했다고 27일 밝혔다. 국제선은 국적사 평균인 B++등급을 웃돌았으며 국내선은 평균과 동일한 등급을 받았다.
     https://www.dailian.co.kr/news/view/1732354/%ED%8C%8C%EB%9D%BC%ED%83%80%ED%95%AD%EA%B3%B5-%EA%B5%AD%ED%86%A0%EB%B6%80-%ED%95%AD%EA%B3%B5%EC%82%AC-%EC%84%9C%EB%B9%84%EC%8A%A4%ED%8F%89%EA%B0%80-2026
 
+### 제주항공 참사 2주기 앞두고 열린 시민추모대회
+- 매체 2곳 · 연합뉴스 · 한겨레  ← 여러 곳이 썼다
+  - 연합뉴스: (전남광주=연합뉴스) 12·29 제주항공 여객기 참사 2주기를 사흘 앞둔 26일 오후 전남광주 동구 금남로 5·18민주광장에서 희생자들을 추모하. ..
+    https://www.yna.co.kr/view/PYH20261226039200054
+  - 연합뉴스: (무안=연합뉴스) 민현기 기자 = 12·29 제주항공 여객기 참사 2주기를 이틀 앞둔 27일 무안국제공항에서 희생자들의 안식을 기원하고 유가족을. ..
+    https://www.yna.co.kr/view/AKR20261227050900054
+  - 한겨레: 12·29 무안공항 제주항공 여객기 참사 2주기를 사흘 앞둔 26일 전남광주에서 희생자 179명을 추모하고 진상규명을 촉구하는 행사가 열렸다. 12·29 무안공항 제주항공 여객기 참사 시민대책위원회와 유가족협의회는 이날 동구 5·18민주광장에서 시민추모대회(사진)를 열
+    https://www.hani.co.kr/arti/area/honam/1293861.html
+
 ### ‘영국 국민 화가’ 터너의 600억 로마 풍경화 … 로스차일드 상속녀의 신혼여행도 중단시켰다
 - 매체 1곳 · 매일경제  ← 여러 곳이 썼다
   - 매일경제: ⑯ 윌리엄 터너 ‘로마, 아벤티노 언덕에서 본 풍경’
     https://www.mk.co.kr/news/culture/12242925
   - 매일경제: ⑯ 윌리엄 터너 ‘로마, 아벤티노 언덕에서 본 풍경’
     https://www.mk.co.kr/news/culture/12243759
-
-### 제주항공 참사 2주기 앞두고 열린 시민추모대회
-- 매체 1곳 · 연합뉴스  ← 여러 곳이 썼다
-  - 연합뉴스: (전남광주=연합뉴스) 12·29 제주항공 여객기 참사 2주기를 사흘 앞둔 26일 오후 전남광주 동구 금남로 5·18민주광장에서 희생자들을 추모하. ..
-    https://www.yna.co.kr/view/PYH20261226039200054
-  - 연합뉴스: (무안=연합뉴스) 민현기 기자 = 12·29 제주항공 여객기 참사 2주기를 이틀 앞둔 27일 무안국제공항에서 희생자들의 안식을 기원하고 유가족을. ..
-    https://www.yna.co.kr/view/AKR20261227050900054
 
 ### 대한항공·에어부산, 국내·국제선 운항 신뢰성 모두 ‘매우 우수’
 - 매체 2곳 · 신아일보 · 헤럴드경제  ← 여러 곳이 썼다
@@ -486,6 +488,11 @@
   - 한국일보: 
     https://news.google.com/rss/articles/CBMibkFVX3lxTE1pb3NCX2tTNjVibjhPYWxkRzBxek1haWNpT2V2RlBSMWJ1V0JYMlNoNjVHRDdZZ1RuUnoxNEdhdlY4SzRTSDF1RFJNelgxWWwwX3huNlFzU1RteVNHU3k1QWJydkNnRExSYWVVcTZn0gFzQVVfeXFMTkZIMzc1MmhQMXQ4ZGxIOWVWWEV3M2k5S3U3MWRWa0k4dXNpTnlYd2ZUZkZfUnFBNXZ4MUl2bnR5d3B0N2RQbU5KUFlQdkJ1OTduanBfa2pENENrcWt1eWZlSTlBalVoRTY1aThsdnptOUp4RQ?oc=5
 
+### [stage] "나를 위한 연말 선물"…마흔살 '호두까기인형' 한파에도 객석 가득
+- 매체 1곳 · 연합뉴스
+  - 연합뉴스: (서울=연합뉴스) 권숙희 기자 = 27일 오후 매서운 한파와 흩날리는 눈발 속에서 서울 광화문 세종문화회관 대극장은 인산인해였다.
+    https://www.yna.co.kr/view/AKR20261227053200005
+
 ### [stage] 장한나, 예술의전당 오케스트라 중복 우려에 "음악가 활동 영역 확장"
 - 매체 1곳 · 연합뉴스
   - 연합뉴스: (서울=연합뉴스) 권지현 기자 = 장한나 예술의전당 사장이 내년 출범하는 전속 오케스트라가 다른 기관과 중복되는 사업이란 지적에 "기존 사업을 ...
@@ -501,13 +508,8 @@
   - 뉴뉴스: 제주 시몽갤러리에서 동시대 예술의 다양한 표현 방식과 조형적 가능성을 살펴보는 5인 기획전 《흔적에서 변용으로》가 오는 12월 31일까지 열린다. 이번 전시는 미술
     https://www.nnewss.com/news/articleView.html?idxno=9899
 
-### [stage] 파리 오페라 극장 80억원 손실
-- 매체 1곳 · 한국경제
-  - 한국경제: 파리 오페라 극장 80억원 손실, 장기파업에 2만7000명 피해
-    https://www.hankyung.com/article/2026122740491
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 37개 확인, 사진 줄 5개)
+(자유 이용 사진: 이름 후보 36개 확인, 사진 줄 4개)
 
 ### 🔥 화제(매체 23곳) [movie] ‘어벤져스: 둠스데이’ 400만명 돌파…‘듄: 파트 3’ 100억원 돌파 [12월 25일 영화 박스오피스]
 - 매체 1곳 · ER 이코노믹리뷰  ← 여러 곳이 썼다
@@ -538,6 +540,12 @@
   - 금강일보: 
     https://news.google.com/rss/articles/CBMiaEFVX3lxTE44a0ZLVElYMUd2eGYwV1kwOUZmbVRHZjNiTDd3dFBwV2ZQUWtXdTBkcDZTclRXT25PbjVtSXZiLTQ3NzJGUjl2SEN3NVpHWTktOFZEczZCSlVhX2RsS3VQdEQxRndUMHE2?oc=5
 
+### 🔥 화제(매체 5곳) [startrip] "대상 주기 싫음 말을 하지" 전현무, 이영표와 '베스트커플' 수상
+- 매체 1곳 · 머니투데이
+- 사진(자유 이용, 전현무): `![전현무 · 사진 디스패치 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/8/89/MBC_%27%EB%82%98_%ED%98%BC%EC%9E%90_%EC%82%B0%EB%8B%A4%27_%EA%B8%B0%EC%9E%90_%EA%B0%84%EB%8B%B4%ED%9A%8C_%EC%A0%84%ED%98%84%EB%AC%B4.jpg)`
+  - 머니투데이: 전현무가 베스트 커플상을 수상한 후 'KBS 연예대상'을 향해 뼈 있는 농담을 던졌다. 지난 26일 서울 여의도 KBS홀에서 '2026 KBS 연예대상' 개최됐다.
+    https://www.mt.co.kr/entertainment/2026/12/27/2026122708420132285
+
 ### 🔥 화제(매체 5곳) [startrip] 코르티스 데뷔 앨범 9억 스트리밍...'레드레드' 뮤직비디오 1억뷰
 - 매체 2곳 · YTN · 스타뉴스  ← 여러 곳이 썼다
 - 사진(자유 이용, 코르티스): `![코르티스 · 사진 TenAsia · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/9/95/Cortis_Keonho_at_TikTok_Awards_Korea.jpg)`
@@ -564,15 +572,8 @@
 
 ### 🔥 화제(매체 3곳) [drama] 이효리·옥주현·이진·성유리, 핑클 22년 만에 완전체 컴백…KBS `핑클컴퍼니` 1월 첫 방송
 - 매체 1곳 · 매일신문
-- 사진(자유 이용, 이효리): `![이효리 · 사진 Marie Claire Korea · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/b/b1/%28Marie_Claire_Korea%29_Feel_The_Soul_-_%EC%9D%B4%ED%9A%A8%EB%A6%AC_%284%29.jpg)`
-- 사진(자유 이용, 이진): `![이진 · 사진 acrofan.com · CC BY-SA 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/b/b7/Lee_Jin_from_acrofan.jpg)`
   - 매일신문: 핑클의 완전체 컴백 과정을 담은 음악 리얼리티 예능 '핑클컴. ..
     https://www.imaeil.com/page/view/2026122313360518133
-
-### [music] 설현, '천천히 강렬하게' 앨범 멜론 차트인..현실서도 '민희 열풍'
-- 매체 1곳 · 스타뉴스
-  - 스타뉴스: 배우 김설현이 연기로 불러일으킨 '민희앓이' 열풍을 음원차트까지 이어가고 있다.
-    https://www.starnewskorea.com/star/2026/12/27/2026122709535560711
 
 ---
 거리 112건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
@@ -585,64 +586,64 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## oftheblue(오브더블루) "풍선인간(Aerotherapy)"_Imagined_Artwork_Final
-- 채널 JYP Entertainment · 조회수 4,911,309회 · 5일 전
+- 채널 JYP Entertainment · 조회수 4,952,086회 · 5일 전
 - `@youtube 0SIaCaf6MDQ` · https://www.youtube.com/watch?v=0SIaCaf6MDQ
 
 ## Lee Know "KNOW" Trailer
-- 채널 JYP Entertainment · 조회수 2,219,649회 · 4일 전
+- 채널 JYP Entertainment · 조회수 2,223,659회 · 4일 전
 - `@youtube m9c_FyYgxcQ` · https://www.youtube.com/watch?v=m9c_FyYgxcQ
 
 ## tvN 2027 드라마 라인업｜새로운 선을 넘을 #즐거움엔tvN
-- 채널 tvN DRAMA · 조회수 2,121,689회 · 4일 전
+- 채널 tvN DRAMA · 조회수 2,181,455회 · 4일 전
 - `@youtube 7ALif5f6TD4` · https://www.youtube.com/watch?v=7ALif5f6TD4
 
 ## 김영희, KBS 2026 연예대상 대상 수상🎉 [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 1,967,621회 · 1일 전
+- 채널 KBS Entertain · 조회수 2,155,343회 · 1일 전
 - `@youtube LtC7GRjJ0QY` · https://www.youtube.com/watch?v=LtC7GRjJ0QY
 
-## 💌슈돌 최초 공개💌 하루에게 쌍둥이 동생이 생겼습니다💙 세 아이의 아빠가 된 심형탁 그리고 하루와 함께 한 힙량리에서의 하루까지! | 슈퍼맨이 돌아왔다 KBS 261223 방송
-- 채널 KBS 슈퍼맨이 돌아왔다 · 조회수 1,132,175회 · 3일 전
-- `@youtube idy-swOSer4` · https://www.youtube.com/watch?v=idy-swOSer4
-
 ## 말자 할매에게 이런 경사가!!🏆40주년 맞은 KBS연예대상 대상 김영희👏🏻👏🏻👏🏻 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 1,116,736회 · 0일 전
+- 채널 KBS 한국방송 · 조회수 1,372,783회 · 0일 전
 - `@youtube YSgcpwn7AWM` · https://www.youtube.com/watch?v=YSgcpwn7AWM
 
+## 💌슈돌 최초 공개💌 하루에게 쌍둥이 동생이 생겼습니다💙 세 아이의 아빠가 된 심형탁 그리고 하루와 함께 한 힙량리에서의 하루까지! | 슈퍼맨이 돌아왔다 KBS 261223 방송
+- 채널 KBS 슈퍼맨이 돌아왔다 · 조회수 1,136,103회 · 3일 전
+- `@youtube idy-swOSer4` · https://www.youtube.com/watch?v=idy-swOSer4
+
 ## [기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0
-- 채널 tvN DRAMA · 조회수 799,910회 · 6일 전
+- 채널 tvN DRAMA · 조회수 800,512회 · 6일 전
 - `@youtube wsoCZC_kvz8` · https://www.youtube.com/watch?v=wsoCZC_kvz8
 
 ## [2차 티저] 세상이 나를 향해 손가락질하는 게 보여 | 〈골드디거〉 1/23(토) 밤 10시 40분 첫 방송
-- 채널 JTBC Drama · 조회수 557,164회 · 4일 전
+- 채널 JTBC Drama · 조회수 561,633회 · 4일 전
 - `@youtube 4_tZFqXChYk` · https://www.youtube.com/watch?v=4_tZFqXChYk
 
 ## "저는 아무 것도 아니었어요ㅠ" ☺️ 모두를 코끝 찡하게 만든 정범균의 수상 소감 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 472,558회 · 0일 전
+- 채널 KBS 한국방송 · 조회수 553,219회 · 0일 전
 - `@youtube Zs9wlSTqvb8` · https://www.youtube.com/watch?v=Zs9wlSTqvb8
 
 ## RESCENE (리센느) - LOVE ATTACK + WITH [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 469,699회 · 1일 전
+- 채널 KBS Entertain · 조회수 493,041회 · 1일 전
 - `@youtube cBNg6ZrdNrE` · https://www.youtube.com/watch?v=cBNg6ZrdNrE
 
 ## 예능인들 고막 다 녹아버려…☺️ 연예대상도 단숨에 콘서트로 만들어버리는 성시경 #태양계 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 433,514회 · 1일 전
+- 채널 KBS 한국방송 · 조회수 474,861회 · 1일 전
 - `@youtube AAYQpg3XxIM` · https://www.youtube.com/watch?v=AAYQpg3XxIM
 
-## [42화 선공개] 화끈하게 직진합시다! [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 412,725회 · 1일 전
-- `@youtube QQAi-r2AEH4` · https://www.youtube.com/watch?v=QQAi-r2AEH4
-
 ## ［42회 예고］너희들이 하면 로맨스고 내가 하면 불륜이냐 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 349,279회 · 6일 전
+- 채널 KBS Drama · 조회수 351,247회 · 6일 전
 - `@youtube psLn51cKvTI` · https://www.youtube.com/watch?v=psLn51cKvTI
 
 ## 🔥스리랑카를 뒤흔든 박서진의 ＜강원도 아리랑＞🔥 [살림하는 남자들/House Husband 2] | KBS 261219 방송
-- 채널 KBS Entertain · 조회수 314,677회 · 7일 전
+- 채널 KBS Entertain · 조회수 315,149회 · 7일 전
 - `@youtube BD4gFOXp-yM` · https://www.youtube.com/watch?v=BD4gFOXp-yM
 
 ## [8화 예고] 찾았다! 덕천의 새로운 A카드✨ 드디어 기회를 얻게 된 '타격천재' 채환이!?🥹 #기프트 EP.8
-- 채널 tvN DRAMA · 조회수 269,130회 · 1일 전
+- 채널 tvN DRAMA · 조회수 288,203회 · 1일 전
 - `@youtube 0qsqll6qubU` · https://www.youtube.com/watch?v=0qsqll6qubU
+
+## 신동엽·박서진, 올해의 예능인상 수상! [2026 KBS연예대상] | KBS 261226 방송
+- 채널 KBS Entertain · 조회수 268,940회 · 1일 전
+- `@youtube CLrLiYIXOhw` · https://www.youtube.com/watch?v=CLrLiYIXOhw
 
 
 

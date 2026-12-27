@@ -7,16 +7,18 @@ kind: 해설
 title: 허리케인 뒤 카우아이 관광 살리기…하와이관광청 홍보, 리조트엔 무료 문화 강좌
 source_name: ''
 source_url: ''
-summary: 하와이관광청이 성탄절 미국프로풋볼 경기장에서 카우아이를 알렸다. 허리케인 이후 카우아이 관광업과 지역 상권을 돕는 캠페인의 하나다. 아웃리거 카우아이 비치 리조트는 투숙객에게 매주 9개의 무료 하와이 문화 강좌를 연다.
+summary: 하와이관광청이 성탄절 미국프로풋볼 경기장에서 카우아이를 알렸다. 허리케인 이후 카우아이 관광업과 지역 상권을 돕는 캠페인의 하나다.
+  아웃리거 카우아이 비치 리조트는 투숙객에게 매주 9개의 무료 하와이 문화 강좌를 연다.
 sources:
 - https://www.hawaiinewsnow.com/2026/12/27/hawaii-tourism-authority-promotes-kauai-seahawks-christmas-day-game/
 - https://kauainownews.com/2026/12/26/kaua%CA%BBi-resort-opens-hawaiian-cultural-center-with-free-programming-for-guests/
 - https://www.staradvertiser.com/2026/10/30/hawaii-news/hurricane-fallout-batters-kauai-tourism-weighs-on-statewide-visitor-numbers/
 - https://www.khon2.com/local-news/hawaii-hurricanes-recovery-thanksgiving/
-status: approved
+status: published
 photo: /img/ai/20260919_hawaii_kauai_reef_recovery.webp
+published_id: c-34218d4995911e5157cc080a3345dd35095700dd
+published_on: '2026-12-27'
 ---
-
 하와이관광청(HTA)이 카우아이 관광 회복에 힘을 싣고 있다.
 성탄절에 열린 시애틀 시호크스 경기에서 카우아이를 홍보했다.
 허리케인 이후 카우아이 관광업과 지역 상권을 돕는 캠페인의 하나다.
