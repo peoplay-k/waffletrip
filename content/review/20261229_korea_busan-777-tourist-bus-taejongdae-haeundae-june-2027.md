@@ -4,19 +4,21 @@ channel: travel
 region: korea
 section: news
 kind: 보도자료
-title: "부산시, 태종대~해운대 잇는 관광 특화 시내버스 '777번' 신설"
+title: 부산시, 태종대~해운대 잇는 관광 특화 시내버스 '777번' 신설
 source_name: ''
 source_url: ''
-summary: 부산시가 내년 6월 관광 특화 시내버스 '777번'을 처음 도입한다. 태종대에서 해운대까지 1550원에 이동한다. 관광지 연계 마을버스와 해외 신용카드 결제도 추진한다.
+summary: 부산시가 내년 6월 관광 특화 시내버스 '777번'을 처음 도입한다. 태종대에서 해운대까지 1550원에 이동한다. 관광지 연계 마을버스와
+  해외 신용카드 결제도 추진한다.
 sources:
-  - https://www.munhwa.com/article/11641587
-  - https://www.hankookilbo.com/news/article/A2026122810170003521
-  - https://news.skbroadband.com/news/articleView.html?idxno=247115
-  - http://www.surprisenews.kr/news/articleView.html?idxno=746973
-status: approved
+- https://www.munhwa.com/article/11641587
+- https://www.hankookilbo.com/news/article/A2026122810170003521
+- https://news.skbroadband.com/news/articleView.html?idxno=247115
+- http://www.surprisenews.kr/news/articleView.html?idxno=746973
+status: published
 photo: /img/ai/20261111_korea_busan-sea-tourist-taxi-trial.webp
+published_id: c-cc9bfed493613eb4790d4832bb4306c16f636327
+published_on: '2026-12-29'
 ---
-
 부산시가 대표 관광지를 한 노선으로 잇는 관광 특화 시내버스 '777번'을 내년 6월 처음 도입한다. 여행객은 시내버스 한 번으로 태종대에서 광안리, 해운대해수욕장까지 이동할 수 있다.
 
 부산시는 28일 외국인 관광객 500만 명 시대에 대비해 맞춤형 교통 인프라를 넓히겠다고 밝혔다. 777번은 부산에서 처음 만드는 관광 특화 노선이다. 태종대를 출발해 흰여울문화마을, 부산역, 광안리, 해운대를 지난다.

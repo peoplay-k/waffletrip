@@ -5,16 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'틈만나면,' 김원희·허경환 첫 출격, 2026년 마지막 방송"
+title: '''틈만나면,'' 김원희·허경환 첫 출격, 2026년 마지막 방송'
 source_name: ''
 source_url: ''
-summary: "SBS '틈만나면,'이 29일 밤 9시 올해 마지막 방송을 한다. 게스트는 김원희와 허경환이다. 두 사람이 여의도의 틈새 시간을 찾는다."
+summary: SBS '틈만나면,'이 29일 밤 9시 올해 마지막 방송을 한다. 게스트는 김원희와 허경환이다. 두 사람이 여의도의 틈새 시간을 찾는다.
 sources:
-  - https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9589
-status: approved
+- https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9589
+status: published
 photo: /img/ai/20261124_tv_sbs-teummanamyeon-rain-kim-jaewook.webp
+published_id: c-d38a41b5a1aad98395f41cf7c998851d0aaf2172
+published_on: '2026-12-29'
 ---
-
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 틈만나면,
 > 방송 · 2026년 12월 29일(화) 밤 9시

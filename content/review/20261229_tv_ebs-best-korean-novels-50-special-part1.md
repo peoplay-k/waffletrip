@@ -5,16 +5,18 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '21세기 최고의 한국소설 50' 특집 1부, 최애 소설 상영회"
+title: EBS '21세기 최고의 한국소설 50' 특집 1부, 최애 소설 상영회
 source_name: ''
 source_url: ''
-summary: EBS가 29일 밤 10시 50분 한국소설 특집 1부를 방송한다. 전문가 101명이 뽑은 50권 가운데 출연자들이 최애 소설을 고른다. 2부는 내년 1월 5일 이어진다.
+summary: EBS가 29일 밤 10시 50분 한국소설 특집 1부를 방송한다. 전문가 101명이 뽑은 50권 가운데 출연자들이 최애 소설을 고른다.
+  2부는 내년 1월 5일 이어진다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005754985
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005754985
+status: published
 photo: /img/ai/20261217_tv_ebs-myeongui-1000th-special-part1.webp
+published_id: c-23028bf56e08171ce322693e4daa2798a15c6d67
+published_on: '2026-12-29'
 ---
-
 > **방송 정보**
 > 채널 · EBS 1TV | 프로그램 · EBS 선정 21세기 최고의 한국소설 50 특집 1부
 > 방송 · 2026년 12월 29일(화) 밤 10시 50분
