@@ -7,14 +7,16 @@ kind: 해설
 title: 태국관광청, 방콕 왓아룬서도 새해 카운트다운…방센 해변선 무료 콘서트
 source_name: ''
 source_url: ''
-summary: 태국관광청이 새해 대표 카운트다운을 방콕 왓아룬과 아유타야 두 곳에서 연다. 왓아룬엔 프로젝션 매핑과 드론, 불꽃이 오른다. 방콕 근교 방센 해변에선 31일 오후 5시부터 무료 콘서트가 열린다.
+summary: 태국관광청이 새해 대표 카운트다운을 방콕 왓아룬과 아유타야 두 곳에서 연다. 왓아룬엔 프로젝션 매핑과 드론, 불꽃이 오른다. 방콕
+  근교 방센 해변에선 31일 오후 5시부터 무료 콘서트가 열린다.
 sources:
 - https://www.tatnews.org/2026/12/tat-announces-twin-flagship-new-year-countdowns-at-bangkoks-wat-arun-and-ayutthaya-historical-park/
 - https://thethaiger.com/guides/best-of/lifestyle/bang-saen-countdown-2027
-status: approved
+status: published
 photo: /img/ai/20261229_thailand_tat-wat-arun-countdown-bang-saen-free-concert.webp
+published_id: c-ba3716c6f6c67f1ba930dba04d9313c666add75c
+published_on: '2026-12-29'
 ---
-
 태국관광청(TAT)이 새해 대표 카운트다운 무대를 두 곳으로 정했다.
 방콕 왓아룬과 아유타야 역사공원이다.
 방콕 근교 방센 해변에서도 무료 새해 콘서트가 열린다.

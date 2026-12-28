@@ -7,15 +7,17 @@ kind: 해설
 title: 대만 가오슝시, 한국인 방문 40% 넘게 늘자 서울·부산 홍보…제천은 대만 시장 공략
 source_name: ''
 source_url: ''
-summary: 대만 가오슝시가 한국을 주요 관광시장으로 정했다. 한국인 방문이 40% 넘게 늘자 서울·부산 홍보와 교류를 넓힌다. 충북 제천시는 대만 인플루언서를 불러 겨울 관광을 알렸다.
+summary: 대만 가오슝시가 한국을 주요 관광시장으로 정했다. 한국인 방문이 40% 넘게 늘자 서울·부산 홍보와 교류를 넓힌다. 충북 제천시는
+  대만 인플루언서를 불러 겨울 관광을 알렸다.
 sources:
 - http://www.senews.kr/44291
 - https://m.joongdo.co.kr/view.php?key=20261228010009195
 - https://www.dominilbo.com/news/articleView.html?idxno=285611
-status: approved
+status: published
 photo: /img/ai/20261229_taiwan_kaohsiung-korea-visitors-40pct-jecheon-taiwan-promo.webp
+published_id: c-76cc1a0f1442cc8fae4ed893658ecc95ac4000bf
+published_on: '2026-12-29'
 ---
-
 대만과 한국 지방 도시들이 서로의 여행객을 겨냥해 움직이고 있다.
 대만 남부 가오슝시는 한국을 주요 관광시장으로 삼았다.
 충북 제천시는 대만 시장 문을 두드린다.

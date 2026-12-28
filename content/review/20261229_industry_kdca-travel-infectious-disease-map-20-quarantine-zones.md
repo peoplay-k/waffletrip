@@ -7,7 +7,8 @@ kind: 해설
 title: 질병청, 인기 여행지 10곳 감염병 지도 공개…내년부터 20개 지역 중점검역
 source_name: ''
 source_url: ''
-summary: 질병관리청이 우리 국민이 많이 찾는 10개 국가·지역의 감염병 정보를 공개했다. 일본은 치쿤구니야열, 필리핀은 콜레라를 조심해야 한다. 내년부터 에볼라·메르스 관련 20개 지역은 중점검역관리지역이 된다.
+summary: 질병관리청이 우리 국민이 많이 찾는 10개 국가·지역의 감염병 정보를 공개했다. 일본은 치쿤구니야열, 필리핀은 콜레라를 조심해야 한다.
+  내년부터 에볼라·메르스 관련 20개 지역은 중점검역관리지역이 된다.
 sources:
 - https://m.newsprime.co.kr/section_view.html?no=760990&menu=index
 - http://www.hansbiz.co.kr/news/articleView.html?idxno=898917
@@ -15,10 +16,11 @@ sources:
 - https://www.dailian.co.kr/news/view/1732554/%EC%97%B0%EB%A7%90%EC%97%B0%EC%8B%9C-%ED%95%B4%EC%99%B8%EC%97%AC%ED%96%89-%EC%95%9E%EB%92%80%EB%8B%A4%EB%A9%B4%EC%9D%B8%EA%B8%B0-%EC%97%AC%ED%96%89%EC%A7%80-2026
 - https://www.hani.co.kr/arti/society/health/1293935.html
 - https://imnews.imbc.com/news/2026/society/article/10003592_36918.html
-status: approved
+status: published
 photo: /img/ai/20261229_industry_kdca-travel-infectious-disease-map-20-quarantine-zones.webp
+published_id: c-a370c479ab5d48e042937b8da8f4088f39c139f5
+published_on: '2026-12-29'
 ---
-
 연말연시 해외여행객을 위한 감염병 지도가 나왔다.
 질병관리청이 우리 국민이 많이 찾는 10개 국가·지역의 감염병 정보를 공개했다.
 

@@ -8,13 +8,15 @@ kind: 보도자료
 title: '''건축탐구 집'' 나이 들어 살기 좋은 집, 100년 된 상하이 리룽 주택과 원로 화가의 집'
 source_name: ''
 source_url: ''
-summary: EBS1 '건축탐구 집'이 29일 밤 9시 55분 상하이의 노후 주택을 찾는다. 첫 집은 1935년 지은 리룽 주택을 약 35억 원에 사 고친 부부의 집이다. 두 번째 집은 고급주택단지 주젠탕에 사는 원로 화가 부부의 집이다.
+summary: EBS1 '건축탐구 집'이 29일 밤 9시 55분 상하이의 노후 주택을 찾는다. 첫 집은 1935년 지은 리룽 주택을 약 35억 원에
+  사 고친 부부의 집이다. 두 번째 집은 고급주택단지 주젠탕에 사는 원로 화가 부부의 집이다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005754984
-status: approved
+status: published
 photo: /img/ai/20261229_tv_ebs-architecture-shanghai-lilong-retirement-house.webp
+published_id: c-66eeaa8aa77e191ba507ea331c979e50dbc2da1e
+published_on: '2026-12-29'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 건축탐구 집 | 편 · 나이 들어 살기 좋은 집
 > 방송 · 2026년 12월 29일(화) 밤 9시 55분

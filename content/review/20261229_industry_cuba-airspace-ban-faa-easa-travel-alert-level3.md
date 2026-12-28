@@ -7,7 +7,8 @@ kind: 해설
 title: 미국·유럽 항공당국, 쿠바 영공 비행 금지…정부는 쿠바 전역 여행경보 3단계
 source_name: ''
 source_url: ''
-summary: 미국의 쿠바 공습 뒤 미국과 유럽 항공당국이 쿠바 영공 비행을 막았다. 유럽 권고는 1월 4일까지 1주일 유지된다. 정부는 쿠바 전역 여행경보를 3단계로 올렸다.
+summary: 미국의 쿠바 공습 뒤 미국과 유럽 항공당국이 쿠바 영공 비행을 막았다. 유럽 권고는 1월 4일까지 1주일 유지된다. 정부는 쿠바 전역
+  여행경보를 3단계로 올렸다.
 sources:
 - https://www.yna.co.kr/view/AKR20261228151000009
 - https://www.yna.co.kr/view/AKR20261228151051009
@@ -16,10 +17,11 @@ sources:
 - https://www.yna.co.kr/view/AKR20261228163900504
 - https://www.hankookilbo.com/news/article/A2026122823290005261
 - https://japantoday.com/category/world/travel-disruptions-deepen-in-the-caribbean-and-beyond-after-the-us-attacks-cuba
-status: approved
+status: published
 photo: /img/ai/20261229_industry_cuba-airspace-ban-faa-easa-travel-alert-level3.webp
+published_id: c-8cda7b081cc9e95e80dd5a9e49d8c58b0c0de8e4
+published_on: '2026-12-29'
 ---
-
 미국의 쿠바 공습으로 카리브해 하늘길이 막혔다.
 미국과 유럽 항공당국이 잇따라 쿠바 영공 비행을 금지하거나 피하라고 권고했다.
 

@@ -7,17 +7,19 @@ kind: 해설
 title: 서울관광재단·120다산콜재단, 관광·행정 안내 연계…부당요금·환불 상담도 공유
 source_name: ''
 source_url: ''
-summary: 서울관광재단과 120다산콜재단이 관광객 안내 서비스를 잇는다. 관광안내소와 120다산콜 어디에 물어도 관광·행정정보를 들을 수 있다. 부당요금과 환불 분쟁 상담 사례도 함께 관리한다.
+summary: 서울관광재단과 120다산콜재단이 관광객 안내 서비스를 잇는다. 관광안내소와 120다산콜 어디에 물어도 관광·행정정보를 들을 수 있다.
+  부당요금과 환불 분쟁 상담 사례도 함께 관리한다.
 sources:
 - https://www.seoulcity.co.kr/news/articleView.html?idxno=554098
 - https://m.go.seoul.co.kr/news/2026/12/28/20261228500199
 - https://www.ajunews.com/view/20261228084111639
 - http://www.enewstoday.co.kr/news/articleView.html?idxno=2508867
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500974
-status: approved
+status: published
 photo: /img/ai/20261229_industry_seoul-tourism-foundation-120-dasan-call-partnership.webp
+published_id: c-11e15431e7e3225c178ce34f2018ef20589cdbb6
+published_on: '2026-12-29'
 ---
-
 서울을 찾은 관광객이 어디에 물어도 같은 답을 듣게 된다.
 서울관광재단과 서울시 120다산콜재단이 안내 서비스를 하나로 잇는다.
 

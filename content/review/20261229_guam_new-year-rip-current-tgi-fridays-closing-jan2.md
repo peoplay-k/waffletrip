@@ -7,15 +7,17 @@ kind: 해설
 title: 괌, 새해 하늘 대체로 맑지만 해안 이안류 주의…TGI프라이데이스는 1월 2일 폐점
 source_name: ''
 source_url: ''
-summary: 괌은 구름 조금 낀 하늘 아래 새해를 맞을 전망이다. 다만 동쪽·서쪽 산호초 해안엔 이안류 위험이 높아졌다. 'TGI프라이데이스 괌'은 29년 영업을 마치고 1월 2일 문을 닫는다.
+summary: 괌은 구름 조금 낀 하늘 아래 새해를 맞을 전망이다. 다만 동쪽·서쪽 산호초 해안엔 이안류 위험이 높아졌다. 'TGI프라이데이스 괌'은
+  29년 영업을 마치고 1월 2일 문을 닫는다.
 sources:
 - https://www.guampdn.com/news/nws-dangerous-swimming-surfing-conditions-on-east-facing-reefs-through-tuesday/article_cb524c15-81e2-4207-ad40-68c14d16906b.html
 - https://www.postguam.com/news/local/fair-new-year-skies-but-risk-of-rip-currents-with-incoming-swell/article_9858756d-38b2-492d-9ba6-a175a2a43886.html
 - https://www.guampdn.com/news/tgi-fridays-guam-to-close-jan-2-after-29-years-city-hill-plans-new-tumon/article_b1cd716a-14f8-4be3-a75b-1c527263d028.html
-status: approved
+status: published
 photo: /img/ai/20261229_guam_new-year-rip-current-tgi-fridays-closing-jan2.webp
+published_id: c-0a8a12b7105f2320a1496c55ae59cd1523356434
+published_on: '2026-12-29'
 ---
-
 괌의 새해 첫날 하늘은 대체로 무난할 전망이다.
 구름이 조금 끼고 곳에 따라 소나기가 지나가는 정도다.
 바다는 사정이 다르다. 해안 곳곳에 이안류 위험이 커졌다.

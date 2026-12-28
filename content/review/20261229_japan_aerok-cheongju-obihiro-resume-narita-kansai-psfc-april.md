@@ -7,16 +7,18 @@ kind: 해설
 title: 에어로케이 청주~오비히로 1월 1일 재개…나리타·간사이는 4월 공항시설사용료 인상
 source_name: ''
 source_url: ''
-summary: 에어로케이가 1월 1일 청주~오비히로 노선 운항을 다시 시작한다. 8월 30일 운항을 멈춘 지 약 4개월 만이다. 나리타·간사이공항은 내년 4월 국제선 여객시설사용료를 올린다.
+summary: 에어로케이가 1월 1일 청주~오비히로 노선 운항을 다시 시작한다. 8월 30일 운항을 멈춘 지 약 4개월 만이다. 나리타·간사이공항은
+  내년 4월 국제선 여객시설사용료를 올린다.
 sources:
 - https://www.newspim.com/news/view/20261228000362
 - https://www.newspim.com/news/view/20261228000689
 - https://www.kcilbo.com/articles/2026122847895
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500996
-status: approved
+status: published
 photo: /img/ai/20261229_japan_aerok-cheongju-obihiro-resume-narita-kansai-psfc-april.webp
+published_id: c-c9c4d71006ca47a7022bd4aecbfded17c48d6141
+published_on: '2026-12-29'
 ---
-
 청주에서 홋카이도 동부로 가는 직항길이 새해 첫날 다시 열린다.
 에어로케이항공이 1월 1일부터 청주~오비히로 노선 운항을 재개한다.
 일본 주요 공항의 국제선 이용료는 잇따라 오른다.

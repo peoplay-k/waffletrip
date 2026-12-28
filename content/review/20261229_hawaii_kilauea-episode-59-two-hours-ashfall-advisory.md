@@ -7,16 +7,18 @@ kind: 해설
 title: 킬라우에아 59번째 분출 2시간 만에 멈춰…빅아일랜드 남부 화산재 주의보
 source_name: ''
 source_url: ''
-summary: 하와이 킬라우에아 화산 정상부의 59번째 분출이 2시간 만에 끝났다. 짧았지만 2년째 이어진 분출 가운데 용암 분출률이 가장 높았다. 빅아일랜드 남부·남동부엔 화산재 주의보가 내려졌다.
+summary: 하와이 킬라우에아 화산 정상부의 59번째 분출이 2시간 만에 끝났다. 짧았지만 2년째 이어진 분출 가운데 용암 분출률이 가장 높았다.
+  빅아일랜드 남부·남동부엔 화산재 주의보가 내려졌다.
 sources:
 - https://www.hawaiinewsnow.com/2026/12/28/episode-59-kilaueas-summit-eruption-begins/
 - https://mauinow.com/2026/12/28/ashfall-advisory-issued-following-episode-59-of-kilauea-eruption/
 - https://www.hawaiinewsnow.com/2026/12/28/first-alert-forecast-high-surf-warning-posted-rising-northwest-swell-breezy-winds-expected-persist-through-week/
 - https://www.hawaiinewsnow.com/2026/12/28/first-alert-forecast-high-surf-strong-winds-close-out-old-year/
-status: approved
+status: published
 photo: /img/ai/20261229_hawaii_kilauea-episode-59-two-hours-ashfall-advisory.webp
+published_id: c-c7105b7a1630813e465f066bde95e24d16886dd7
+published_on: '2026-12-29'
 ---
-
 하와이 빅아일랜드 킬라우에아 화산 정상부에서 59번째 분출이 일어났다.
 분출은 약 2시간 만에 멈췄다.
 시간은 짧았지만 세기는 셌다.

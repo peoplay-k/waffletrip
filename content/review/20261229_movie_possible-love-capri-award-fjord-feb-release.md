@@ -8,15 +8,17 @@ kind: 해설
 title: '''가능한 사랑'', 카프리영화제 최우수 국제영화상…칸 황금종려상 ''피오르''는 2월 개봉'
 source_name: ''
 source_url: ''
-summary: 이창동 감독의 '가능한 사랑'이 카프리 할리우드 국제영화제에서 상을 받았다. 부문은 최우수 국제영화상이다. 칸 황금종려상 수상작 '피오르'는 2027년 2월 국내 개봉한다.
+summary: 이창동 감독의 '가능한 사랑'이 카프리 할리우드 국제영화제에서 상을 받았다. 부문은 최우수 국제영화상이다. 칸 황금종려상 수상작 '피오르'는
+  2027년 2월 국내 개봉한다.
 sources:
 - https://www.yna.co.kr/view/AKR20261229002000109
 - https://ent.sbs.co.kr/news/article.do?article_id=E10010326856
 - https://www.marieclairekorea.com/culture/film/2026/12/fjord/
-status: approved
+status: published
 photo: /img/ai/20261229_movie_possible-love-capri-award-fjord-feb-release.webp
+published_id: c-9d110fb0db789bd9d5247cfe1d055655d7d46370
+published_on: '2026-12-29'
 ---
-
 이창동 감독의 '가능한 사랑'이 수상 행진을 이어 갔다.
 같은 시상 시즌의 경쟁작인 칸 황금종려상 수상작 '피오르'는 2월 국내 극장에 걸린다.
 

@@ -8,15 +8,17 @@ kind: 해설
 title: 악뮤, 성탄절 어린이병원 깜짝 공연·1억 원 기부…플라이 투 더 스카이는 공연 티켓 나눔
 source_name: ''
 source_url: ''
-summary: 악뮤가 성탄절에 전남대어린이병원 병동에서 깜짝 공연을 열었다. 소속사 '영감의 샘터'는 환아 치료비로 1억 원을 기부했다. 플라이 투 더 스카이는 부산 콘서트에 한부모·다문화가정을 초청한다.
+summary: 악뮤가 성탄절에 전남대어린이병원 병동에서 깜짝 공연을 열었다. 소속사 '영감의 샘터'는 환아 치료비로 1억 원을 기부했다. 플라이
+  투 더 스카이는 부산 콘서트에 한부모·다문화가정을 초청한다.
 sources:
 - https://www.hani.co.kr/arti/society/society_general/1294006.html
 - https://enews.imbc.com/News/RetrieveNewsInfo/529625
 - https://www.starnewskorea.com/music/2026/12/23/2026122311543142413
-status: approved
+status: published
 photo: /img/ai/20261229_music_akmu-childrens-hospital-flytothesky-ticket-donation.webp
+published_id: c-ce2b96ee9d60229f224d9c917dd09890a3c751ef
+published_on: '2026-12-29'
 ---
-
 연말 가요계에 나눔 소식이 이어졌다.
 악뮤는 어린이병원에서 깜짝 무대를 열었고, 플라이 투 더 스카이는 공연 티켓을 나눈다.
 
