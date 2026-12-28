@@ -5,20 +5,21 @@ category: tv
 region: ''
 section: news
 kind: 해설
-title: "'2026 KBS 연예대상', '말자쇼' 김영희 데뷔 후 첫 대상"
+title: '''2026 KBS 연예대상'', ''말자쇼'' 김영희 데뷔 후 첫 대상'
 source_name: ''
 source_url: ''
-summary: 코미디언 김영희가 '2026 KBS 연예대상'에서 '말자쇼'로 대상을 받았다. 데뷔 후 첫 대상이다. 박서진과 김종민은 '올해의 예능인상'을 받았다.
+summary: 코미디언 김영희가 '2026 KBS 연예대상'에서 '말자쇼'로 대상을 받았다. 데뷔 후 첫 대상이다. 박서진과 김종민은 '올해의 예능인상'을
+  받았다.
 sources:
-  - https://www.hani.co.kr/arti/culture/culture_general/1293802.html
-  - https://www.starnewskorea.com/star/2026/12/26/2026122622132215813
-  - https://www.joynews24.com/view/9992196
-  - https://www.starnewskorea.com/star/2026/12/27/2026122700213061777
-  - https://enews.imbc.com/News/RetrieveNewsInfo/529498
-status: approved
+- https://www.hani.co.kr/arti/culture/culture_general/1293802.html
+- https://www.starnewskorea.com/star/2026/12/26/2026122622132215813
+- https://www.joynews24.com/view/9992196
+- https://www.starnewskorea.com/star/2026/12/27/2026122700213061777
+- https://enews.imbc.com/News/RetrieveNewsInfo/529498
+status: duplicate
 photo: /img/ai/20261102_korea_donghae-dokkaebigol-grand-prize.webp
+duplicate_of: 20261227_drama_kbs-entertainment-awards-2026-kim-younghee-daesang.md
 ---
-
 코미디언 김영희가 'KBS 연예대상'에서 처음으로 대상 트로피를 들었다. 수상작은 론칭 1년을 맞은 '말자쇼'다.
 
 '40주년 2026 KBS 연예대상'은 26일 서울 여의도 KBS홀에서 생방송으로 열렸다. 신동엽, 트와이스 나연, 성시경이 진행을 맡았다. 김영희는 김종민, 김숙, 신동엽, 박서진, 전현무, 성시경과 대상 후보에 올랐다.

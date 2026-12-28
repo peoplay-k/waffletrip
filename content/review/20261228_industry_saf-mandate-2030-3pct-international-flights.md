@@ -4,18 +4,20 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "정부, 2030년부터 국내 출발 국제선에 지속가능항공유 3% 의무 혼합"
+title: 정부, 2030년부터 국내 출발 국제선에 지속가능항공유 3% 의무 혼합
 source_name: ''
 source_url: ''
-summary: 2030년부터 국내에서 출발하는 국제선 항공기는 지속가능항공유(SAF)를 3% 이상 섞어야 한다. 의무 혼합은 내년 1%로 시작해 단계적으로 높아진다. 업계 부담을 고려해 2028~2029년에는 1%를 유지한다.
+summary: 2030년부터 국내에서 출발하는 국제선 항공기는 지속가능항공유(SAF)를 3% 이상 섞어야 한다. 의무 혼합은 내년 1%로 시작해
+  단계적으로 높아진다. 업계 부담을 고려해 2028~2029년에는 1%를 유지한다.
 sources:
-  - https://www.yna.co.kr/view/AKR20261228052100003
-  - https://www.newsis.com/view/NISX20261228_0003925254
-  - https://marketin.edaily.co.kr/News/ReadE?newsId=02545286645683112
-status: approved
+- https://www.yna.co.kr/view/AKR20261228052100003
+- https://www.newsis.com/view/NISX20261228_0003925254
+- https://marketin.edaily.co.kr/News/ReadE?newsId=02545286645683112
+status: published
 photo: /img/ai/20261031_industry_kac-regional-airports-winter-flights.webp
+published_id: c-3b6c63a2ce0ddedac7a2a2b2d27bd0e8562db642
+published_on: '2026-12-28'
 ---
-
 정부가 국내에서 출발하는 국제선 항공편에 지속가능항공유(SAF) 혼합을 의무화한다. 혼합 비율은 2030년 3%로 올라간다.
 
 정부는 28일 2030년부터 국내 출발 국제선 항공기에 SAF를 3% 이상 섞도록 하겠다고 밝혔다. 내년 1% 혼합으로 시작해 단계적으로 비율을 높이는 방식이다.
