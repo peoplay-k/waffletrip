@@ -5,6 +5,11 @@
 
 ## 괌
 
+### [괌 여행] 옥빛에서 노을, 불빛까지…하루 세 번 색이 바뀌는 투몬만
+- 매체 1곳 · 뉴스트래블
+  - 뉴스트래블: [뉴스트래블=박주연 기자] 괌 투몬만은 시간대에 따라 다른 색을 보여준다. 한낮의 옥빛 바다에서 저녁노을, 호텔 불빛이 비치는 밤바다로 모습을 바꿨다.
+    https://www.newstravel.co.kr/news/article.html?no=28572
+
 ### [비즈 트립] 롯데호텔 괌 미식&키즈, 라세느 뷔페→키즈잉글리쉬 ③
 - 매체 1곳 · 비즈엔터
   - 비즈엔터: 중심가 접근성과 고요한 쉼의 공존…3대 가족 여행의 정답▲롯데호텔 괌(사진=문연배 기자)투몬 비치의 석양을 품은 롯데호텔 괌은 입지 조건부터 남다
@@ -15,12 +20,12 @@
   - 비즈엔터: 클럽라운지 '세미 인클루시브'의 정석…가족 여행객 사로잡은 디테일▲롯데호텔 괌(사진=문연배 기자)에메랄드빛 태평양을 품은 괌에서 수많은 글로벌
     https://enter.etoday.co.kr/news/view/307243
 
-### [괌 여행] 옥빛에서 노을, 불빛까지…하루 세 번 색이 바뀌는 투몬만
-- 매체 1곳 · 뉴스트래블
-  - 뉴스트래블: 
-    https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjanI5ZnZKeGZFVk1MeWRETTd2WHlvUmJQREd4VWRpTmU0ZFRQREVLV0ZNNnI1ZjM5bU1wYlk0TnNSMDNtNEJUam14S3pGZWJDSkZvb0JSYklwazdqWW13eVYtTjFudw?oc=5
-
 ## 사이판
+
+### 새해 첫 런트립은 마리아나로~
+- 매체 1곳 · 잡포스트(JOBPOST)
+  - 잡포스트(JOBPOST): [잡포스트] 서진수 기자= 새해 첫 레이스를 해외에서 달리고 싶다면, 마리아나를 주목하라. 마리아나관광청 한국사무소는 내년 2월 20일 사이판에서 ‘스케쳐스 사이판
+    https://www.job-post.co.kr/news/articleView.html?idxno=247913
 
 ### "한겨울 추위 피해 에메랄드빛 해변을 달리다"…마리아나 ‘런트립’
 - 매체 1곳 · 비즈월드
@@ -61,15 +66,26 @@
 ## 베트남
 
 ### 베트남항공은 2027년 설 연휴 기간 동안 호치민시-디엔비엔 노선 운항 횟수를 늘릴 예정입니다.
-- 매체 2곳 · Vietnam.vn · vietnam.vn  ← 여러 곳이 썼다
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
   - vietnam.vn: 디엔비엔성의 투자 유치 및 관광 개발, 특히 2027년 새해를 맞이하는 벚꽃 축제 기간 동안 이 지역을 지원하기 위해 국영 항공사인 베트남항공은 2027년 1월 1일부터 호치민시-디엔비엔 노선 운항 횟수를 늘리기로 결정했습니다.
     https://www.vietnam.vn/ko/vietnam-airlines-tang-chuyen-bay-chang-thanh-pho-ho-chi-minh-dien-bien-trong-dip-tet-duong-lich-2027
-  - Vietnam.vn: 
-    https://news.google.com/rss/articles/CBMirAFBVV95cUxNNklxUVBLOUhPa0N2Qkg3SjFlb21CaHpKbkh0cVpJYmw2QVdMcUxPM3VJOUx3RWNYeGhnSGNhcVFLQjdodEMwaWFWdW9PQkszMmpGTmY1eGRnc2lYWVJPcU5VajhBdU9Qczh6X2NBOFdUeDIxczNPOVZWWWpGTGVvT0ZIT1BYcFA5THktMW1rQWVweWVXUU83VnVWMHJFb0c2UEFKeVRqREdIaWtm?oc=5
-  - Vietnam.vn: 
-    https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcHgtblRGekQ1YXllNDdOb3pjVno2V2Q0UGllM2lnUlhKUnJ5MVdHVWxweVgxMjZ0UThCUHFTSjN1dGFQeVZ0WkR4NVdJSmhTdHB5cngtR0hwQTROdy1makFna0RoNklTLXZ5SUhMaXJWcFpLTmJILVNkUUNib1Z1aFJ0djgxaHRHb0lz?oc=5
-  - Vietnam.vn: 
-    https://news.google.com/rss/articles/CBMixAFBVV95cUxNdllTWGwzMWRFZTNFVlN2SEdValRmVjU5bVFUa1VtRUw0SVpySGFOX00tdVVBLWxjNTZaTmhmQ1JydDdVcElnUUktYjFoY1dCRzlZeW9MOXhOSzdJT2VnTS1GVzhhV1ktaEM4dFc2Ql84Y1hhcWtBX0pEazJ4U2xmaU5BRXBTTGpPQ1QyWjUwZ1hEeVJxazFCVjA3WEJFdWMzdlJ2cXNYbXJQZXdrZTlOYlpoa3NQVTFkRmtMTW1PSHRGSlI5?oc=5
+  - vietnam.vn: 베트남 국영 항공사인 베트남항공은 2027년 새해를 맞이하는 벚꽃 축제에 맞춰 2027년 1월 1일부터 호치민시-디엔비엔 노선 운항 횟수를 늘릴 예정이다.
+    https://www.vietnam.vn/ko/vietnam-airlines-tang-chuyen-bay-chang-tp-ho-chi-minh-dien-bien-dip-tet-duong-lich
+  - vietnam.vn: 베트남항공은 12월 28일, 다가오는 음력 설 연휴 성수기를 맞아 빈과 하이퐁을 남중부 지역, 중부 고원, 메콩 델타와 연결하는 4개의 새로운 국내 노선을 개설하여 약 200편의 항공편을 추가할 예정이라고 발표했습니다.
+    https://www.vietnam.vn/ko/vietnam-airlines-tiep-tuc-tang-gan-200-chuyen-bay-dip-tet
+  - vietnam.vn: 베트남항공은 2027년 설 연휴 성수기를 맞아 빈과 하이퐁을 남중부 지역, 중부 고원, 메콩 델타와 연결하는 4개의 신규 국내 노선을 개설하여 약 200편의 항공편을 추가할 예정입니다. 또한 설 연휴 기간 동안 호치민시-디엔비엔 노선 운항도 재개할 계획입니다.
+    https://www.vietnam.vn/ko/vietnam-airlines-tiep-tuc-tang-gan-200-chuyen-bay-dip-tet-noi-lai-chang-bay-tp-ho-chi-minh-dien-bien
+
+### 하노이는 2027년 새해를 맞이합니다:
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 하노이시는 2027년 새해를 맞아 수도 시민과 국내외 관광객을 위한 다양한 문화, 예술, 관광 행사를 마련했습니다. 주요 행사로는 호안끼엠 호수와 F1 레이스 트랙에서 펼쳐지는 두 차례의 화려한 카운트다운과 2026년에서 2027년으로 넘어가는 순간을 장식할 다섯 차례의 불꽃놀이가 있습
+    https://www.vietnam.vn/ko/ha-noi-chao-nam-moi-2027
+  - vietnam.vn: TPO - 2027년 새해를 맞이하는 자정, 하노이시는 시내 5개 지역에서 동시에 불꽃놀이를 펼칠 예정입니다. 이와 함께 5개의 예술 프로그램, 활기 넘치는 카운트다운 음악 축제, 그리고 17개의 역사 유적지와 박물관 무료 입장 혜택도 제공됩니다.
+    https://www.vietnam.vn/ko/ha-noi-don-2027-voi-10-diem-ban-phao-hoa-chuong-trinh-countdown
+  - vietnam.vn: VHO - 2026년 12월 30일부터 2027년 1월 1일 새벽까지, 다낭시 꽝푸동에 위치한 땀탄 해변 광장은 음식 가판대, 야외 영화 상영, 새해맞이 카운트다운 예술 프로그램 등 다양한 행사가 열리는 지역 주민과 관광객의 만남의 장소가 될 것입니다.
+    https://www.vietnam.vn/ko/da-nang-hen-don-nam-moi-2027-ben-bien-tam-thanh
+  - vietnam.vn: ANTD.VN - 하노이 시민과 관광객들은 2027년 새해 첫날에 하노이의 유명한 역사 유적지와 관광 명소 17곳을 무료로 방문할 수 있는 기회를 갖게 됩니다.
+    https://www.vietnam.vn/ko/don-nam-moi-2027-ha-noi-mo-cua-mien-phi-17-diem-di-tich
 
 ### 진에어, 24일부터 인천∼호찌민 취항…주 7회 운항
 - 매체 4곳 · TTL뉴스 · 뉴스핌 · 스트레이트뉴스 · 연합뉴스  ← 여러 곳이 썼다
@@ -82,15 +98,6 @@
   - TTL뉴스: 진에어가 인천국제공항 제2여객터미널에서 인천~호찌민(SGN) 신규 노선 운항을 시작했다. 12월 24일 첫 운항에 앞서 열린 취항식에는 주요 임직원이 참석해 운항·객실 승무원들에게 꽃다발을 전달하며 안전 운항을 다짐했다.
     http://www.ttlnews.com/news/articleView.html?idxno=3175998
 
-### 하노이는 2027년 새해를 맞이합니다:
-- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
-  - vietnam.vn: 하노이시는 2027년 새해를 맞아 수도 시민과 국내외 관광객을 위한 다양한 문화, 예술, 관광 행사를 마련했습니다. 주요 행사로는 호안끼엠 호수와 F1 레이스 트랙에서 펼쳐지는 두 차례의 화려한 카운트다운과 2026년에서 2027년으로 넘어가는 순간을 장식할 다섯 차례의 불꽃놀이가 있습
-    https://www.vietnam.vn/ko/ha-noi-chao-nam-moi-2027
-  - vietnam.vn: TPO - 2027년 새해를 맞이하는 자정, 하노이시는 시내 5개 지역에서 동시에 불꽃놀이를 펼칠 예정입니다. 이와 함께 5개의 예술 프로그램, 활기 넘치는 카운트다운 음악 축제, 그리고 17개의 역사 유적지와 박물관 무료 입장 혜택도 제공됩니다.
-    https://www.vietnam.vn/ko/ha-noi-don-2027-voi-10-diem-ban-phao-hoa-chuong-trinh-countdown
-  - vietnam.vn: VHO - 2026년 12월 30일부터 2027년 1월 1일 새벽까지, 다낭시 꽝푸동에 위치한 땀탄 해변 광장은 음식 가판대, 야외 영화 상영, 새해맞이 카운트다운 예술 프로그램 등 다양한 행사가 열리는 지역 주민과 관광객의 만남의 장소가 될 것입니다.
-    https://www.vietnam.vn/ko/da-nang-hen-don-nam-moi-2027-ben-bien-tam-thanh
-
 ### 하노이시는 2027년 새해 첫날 5곳에서 불꽃놀이를 선보일 예정입니다.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
   - vietnam.vn: 하노이는 2027년 새해 전야에 다섯 곳에서 불꽃놀이를 개최할 예정이며, 이 밖에도 다양한 문화, 예술, 관광 행사를 선보일 것입니다.
@@ -98,10 +105,10 @@
   - vietnam.vn: 하노이시청(VHO)은 2027년 새해를 맞아 수도 시민들과 국내외 관광객들을 위해 다양한 문화, 예술, 관광 행사를 마련했습니다.
     https://www.vietnam.vn/ko/ha-noi-ban-phao-hoa-tai-5-diem-to-chuc-loat-hoat-dong-chao-nam-moi-2027
 
-### 호찌민 취항에 스타링크 와이파이까지…진에어, ‘동계 하늘길’ 공략
-- 매체 1곳 · 한스경제
-  - 한스경제: | 서울=한스경제 이경진 기자 | 진에어는 지난 24일 인천국제공항 제2여객터미널에서 인천~호찌민(SGN) 신규 노선 취항식을 개최하고 운항에 돌입했다. 이번 취항으로 동계 성수기 동남아 여행 수요와 비즈니스 상용 수요에 적극 대응하며 베트남 주요 도시를 아우르는 노선망을 강화한다.
-    http://www.hansbiz.co.kr/news/articleView.html?idxno=898770
+### [달라진 해외여행 지도③] 달랏 3박 숙박비 26만원 절약…항공료 차이 1인당 13만원이 분기점
+- 매체 1곳 · 글로벌이코노믹
+  - 글로벌이코노믹: 연말에 두 사람이 3박 일정으로 일본 나고야와 베트남 달랏 여행을 놓고 고민한다면 항공권을 비교할 때 눈여겨볼 숫자는 1인당 약 13만1000원이다. 달랏행 왕복 항공권이 나고야행보다 이만큼 비싸면 달랏에서 두 사람이 사흘간 아끼는 숙박비가 모두 사라진다.
+    https://www.g-enews.com/article/World/2026/12/2026122818111980409a1f309431_1
 
 ## 코타키나발루
 
@@ -111,6 +118,11 @@
     https://www.job-post.co.kr/news/articleView.html?idxno=247927
 
 ## 라오스
+
+### 라오스를 귀족처럼 품격 있게 즐긴다
+- 매체 1곳 · 조선일보
+  - 조선일보: 비타투어가 내년 1월과 2월 라오스 비엔티엔과 루앙프라방을 중심으로 전 일정 5성급 호텔과 고속열차 1등석을 포함한 고품격 여행 상품을 출시함. 노쇼핑 및 노옵션 원칙으로 운영되며, 15명 소수 정예 인원으로 여유로운 힐링 일정을 제공함.
+    https://www.chosun.com/special/special_section/2026/12/29/3YQUYSAPVNHIPD5DIRFZAVQCBE/
 
 ### 라오스의 불교 유산과 문화적 정체성을 기념합니다.
 - 매체 1곳 · vietnam.vn
@@ -177,17 +189,22 @@
   - 트래비: 아리타 도자기를 이야기할 때 빠지지 않는 이름이 있다. 가키에몬(柿右衛門), 이마에몬(今右衛門), 겐에몬(源右衛門)이다.
     https://www.travie.com/news/articleView.html?idxno=56343
 
-### 일본항공 123편 참사 유족, 위로·경험 건네…29일 무안공항서 기억식
-- 매체 1곳 · 동아일보
-  - 동아일보: 1985년 일본항공(JAL) 123편 추락 사고로 남편을 잃은 가타기리 에쓰코 씨(片桐悦子·78·사진)가 28일 무안국제공항을 찾아 12·29 제주항공 여객기 참사 유족들을 위로했다. 참사 2주기인 29일에는 무안국제공항에서 유가족협의회가 마련한 기억식이 열린다.
-    https://www.donga.com/news/Society/article/all/20261228/135278953/1
+### 천황 머물던 '117년 역사' 일본 나라 호텔 중요문화재 지정
+- 매체 1곳 · Korearetro
+  - Korearetro: '일본 근대 호텔 건축의 걸작'이라 불리는 나라호텔 본관이 개관 117년 만에 일본 국가 중요문화재로 지정됐다. JR서일본호텔즈는 일본 나라현 나라시 다카바타케초에
+    https://www.korearetro.com/news/articleView.html?idxno=7132
 
 ## 태국
 
+### 재산 1조설' 리사, 한국·미국·태국에 집 있다더니..럭셔리 '요트' 여행
+- 매체 1곳 · 조선일보
+  - 조선일보: 블랙핑크 리사가 개인 SNS를 통해 멕시코 카보에서 요트 여행을 즐기는 일상을 공개함. 한국과 미국, 태국에 거주지를 둔 리사는 최근 방송에서 성북동 주택에 대한 애정을 드러낸 바 있으며, 화려한 패션 감각과 독보적인 분위기로 팬들의 주목을 받음.
+    https://www.chosun.com/entertainments/broadcast/2026/12/29/GQZWGMTGMQ4GMOJSG43GGYZWGQ/
+
 ### 지아라이성은 선푸꾸옥항공이 푸꾸옥, 푸껫, 플라이쿠를 연결하는 노선을 개설할 것을 제안했습니다.
-- 매체 1곳 · Vietnam.vn
-  - Vietnam.vn: 
-    https://news.google.com/rss/articles/CBMinwFBVV95cUxOT3BPVnh0OGtyandlYTVuXzZHU3NDeFRwTktTWVJCYjFfa3lZb05VbFd1Q2phb1FXa3FCZU50SE1CNWllVTg2akc1em5GUlp4S2E2QnE0ckQ0VllibWtfbHRtTWtaSVNseGdxa2c2MDV6a1R3RkFLZFhIWFlXaE5VWmNpWFQ3WFNQOXNVQWl4QmhpalBKOUdqWkpSMENTSVk?oc=5
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 지아 라이는 선 푸꾸옥 항공이 푸꾸옥과 푸깟, 푸꾸옥과 플라이쿠 간 노선을 조사하고 개설하는 한편, 푸깟 공항으로의 국제선 운항 가능성도 연구할 것을 제안했습니다.
+    https://www.vietnam.vn/ko/gia-lai-de-xuat-sun-phuquoc-airways-mo-duong-bay-phu-quoc-phu-cat-pleiku
 
 ## 대만
 
@@ -278,6 +295,13 @@
   - 연합뉴스: (서울=연합뉴스) 차대운 기자 = 미군이 28일(이하 현지시간) 쿠바 아바나 해안 군사 시설을 공습한 가운데 미국과 유럽 항공 당국이 여객기의 ...
     https://www.yna.co.kr/view/AKR20261228151051009
 
+### 무안공항 참사 유족, 여수서 진상규명 촉구
+- 매체 2곳 · OhmyNews · 매일경제  ← 여러 곳이 썼다
+  - OhmyNews: 
+    https://news.google.com/rss/articles/CBMid0FVX3lxTE9VaWFMYk5OdmpfSDdVSlZJb2k0bFVfSWxDLTctSzh1cHRrNEJmTVBNbWxDQkpBMk8xZTlWVnlPZUFLQUU0U0kwZEcxb0cyeTRTdDR1Q0xOVTRBQ0NsX3N6cjFvSjdPTzh0R2Ezb0NMcExFNjdKR1Rr0gF0QVVfeXFMUFA3bFU5bVdsY0hTM0JpVGxLVE8zUGdQcDAtWThwUTkzUExXdHljb2FidVozUHZpYy1Nei1wazM4dURZOTRpczdncXk3UjNYM3UxR01BTnZZZl9RZDBmdGtaVEd5dUl5eXpXVzRVbEdFU2FQSFQ?oc=5
+  - 매일경제: 무안국제공항 제주항공 여객기 참사 희생자 유가족들이 제소기간 만료를 앞두고 잇달아 손해배상 청구 소송에 나섰다. 참사 발생 2년이 지나도록 사고 원인과 책임 소재가 규명되지 않아 배상 절차도 장기화할 전망이다.
+    https://www.mk.co.kr/news/business/12244382
+
 ### 소비자분쟁해결기준 개정·시행
 - 매체 2곳 · 대한민국 정책브리핑 · 세계일보  ← 여러 곳이 썼다
   - 대한민국 정책브리핑: 소비자분쟁해결기준 개정·시행 - 숙박업, 장기 물품대여서비스업, 철도업, 요가·필라테스업 4개 품목 개정- 공정거래위원회(위원장 주병기, 이하 '공정위')는 변화한 소비 현실을 - 정책브리핑 | 브리핑룸 | 보도자료
@@ -305,13 +329,6 @@
     https://www.mt.co.kr/policy/2026/12/28/2026122810482986135
   - 연합뉴스: (강진=연합뉴스) 조근영 기자 = 전남광주통합특별시 강진군의 '누구나 반값 여행'이 강진∼광주고속도로 개통 기념 및 크리스마스 연휴와 맞물려 관. ..
     https://www.yna.co.kr/view/AKR20261228104300054
-
-### [12·29 여객기 참사] ③ 문닫은 무안공항…지역여행업계 '휘청'
-- 매체 1곳 · 연합뉴스  ← 여러 곳이 썼다
-  - 연합뉴스: [※ 편집자 주 = 2024년 12월 29일 무안국제공항에서 발생한 '12·29 제주항공 여객기 참사'가 오는 29일로 2주기를 맞습니다. 탑승.
-    https://www.yna.co.kr/view/AKR20261224081000054
-  - 연합뉴스: (전남광주=연합뉴스) 민현기 기자 = 제주항공 여객기 참사 유가족들이 항공기 제작사인 보잉을 상대로 한 미국 소송에 이어 국내에서도 제주항공을 ...
-    https://www.yna.co.kr/view/AKR20261228098600054
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 34건)
 
@@ -477,6 +494,13 @@
   - ER 이코노믹리뷰: 뮤지컬 ‘오페라의 유령 40주년 스페셜 시즌’이 공연예술통합전산망(KOPIS) 12월 28일 0시 집계 기준, 27일 공연 예매순위에서 4일 연속 장르 통합 1위를 차지했다. 공연은 지난 12월 22일부터 내년 2월 28일까지 서울 블루스퀘어 우리은행홀에서 열린다.
     https://www.econovill.com/news/articleView.html?idxno=762420
 
+### [stage] [2027 공연계] '서거 200주기' 곳곳서 울리는 베토벤…대작 뮤지컬도 기대
+- 매체 2곳 · 연합뉴스 · 이데일리
+  - 연합뉴스: (서울=연합뉴스) 권숙희 권지현 기자 = 베토벤이 세상을 떠난 지 200년이 되는 새해에는 교향곡과 협주곡, 실내악, 오페라에 이르기까지 그의 ...
+    https://www.yna.co.kr/view/AKR20261224139800005
+  - 이데일리: ‘악성’(樂聖, 음악의 성인) 베토벤(1770~1827)이 세상을 떠난 지 200년이 되는 해인 2027년. 클래식 무대의 주인공은 단연 베토벤이다.
+    https://www.edaily.co.kr/News/Read?newsId=01859766645683440&mediaCodeNo=257
+
 ### [stage] 김해분청도자박물관, 기획전시 ‘분청, 거북의 시선’ 개최
 - 매체 2곳 · Point 경남 · 김해뉴스
   - Point 경남: [point경남뉴스=강대우 대표기자] 김해시는 오는 30일부터 2027년 4월 11일까지 김해분청도자박물관에서 기획전시 ‘분청, 거북의 시선’을 개최한다고 28일
@@ -502,11 +526,6 @@
     https://www.yna.co.kr/view/AKR20261228045800005
   - 서울신문: 웹소설·웹툰 ‘세이렌’이 무대화돼 내년 3월 24일 서울 샤롯데씨어터에서 개막한다. 박은태·김준수·전동석이 저주받은 대공 로이드 역을 맡고, 이지혜·김환희·이지수 등이 출연한다.
     https://www.seoul.co.kr/news/life/performance/2026/12/28/20261228500238
-
-### [stage] [2027 공연계] '서거 200주기' 곳곳서 울리는 베토벤…대작 뮤지컬도 기대
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: (서울=연합뉴스) 권숙희 권지현 기자 = 베토벤이 세상을 떠난 지 200년이 되는 새해에는 교향곡과 협주곡, 실내악, 오페라에 이르기까지 그의 ...
-    https://www.yna.co.kr/view/AKR20261224139800005
 
 ### [stage] [2027 미술계] 칸딘스키부터 곰리 초대형 설치작까지…전시열기 잇는다
 - 매체 1곳 · 연합뉴스
@@ -597,7 +616,7 @@
     https://www.chosun.com/entertainments/broadcast/2026/12/27/HA2DGNLBGE4DMZRSGVSGINJWHA/
 
 ---
-거리 114건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 117건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -607,63 +626,63 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## oftheblue(오브더블루) "풍선인간(Aerotherapy)"_Imagined_Artwork_Final
-- 채널 JYP Entertainment · 조회수 5,606,581회 · 7일 전
+- 채널 JYP Entertainment · 조회수 5,642,134회 · 7일 전
 - `@youtube 0SIaCaf6MDQ` · https://www.youtube.com/watch?v=0SIaCaf6MDQ
 
 ## tvN 2027 드라마 라인업｜새로운 선을 넘을 #즐거움엔tvN
-- 채널 tvN DRAMA · 조회수 2,640,346회 · 5일 전
+- 채널 tvN DRAMA · 조회수 2,659,826회 · 5일 전
 - `@youtube 7ALif5f6TD4` · https://www.youtube.com/watch?v=7ALif5f6TD4
 
 ## Lee Know "KNOW" Trailer
-- 채널 JYP Entertainment · 조회수 2,305,914회 · 6일 전
+- 채널 JYP Entertainment · 조회수 2,330,710회 · 6일 전
 - `@youtube m9c_FyYgxcQ` · https://www.youtube.com/watch?v=m9c_FyYgxcQ
 
 ## 뭘 그렇게 조심히 접나~ #틈만나면 #유재석 #유연석
-- 채널 SBS Entertainment · 조회수 901,034회 · 5일 전
+- 채널 SBS Entertainment · 조회수 903,074회 · 5일 전
 - `@youtube JXvL9j9uuJ4` · https://www.youtube.com/watch?v=JXvL9j9uuJ4
 
 ## [기묘한 첫 만남 티저] 내가 보여..? 김윤석을 알아본 유일한 사람 김선호! 심상치 않은 인연의 시작 #의원님이보우하사 EP.0
-- 채널 tvN DRAMA · 조회수 808,075회 · 7일 전
+- 채널 tvN DRAMA · 조회수 809,480회 · 7일 전
 - `@youtube wsoCZC_kvz8` · https://www.youtube.com/watch?v=wsoCZC_kvz8
 
-## 가원 X 나린 X 애니 X 베일리 - 뱅뱅뱅 (BANG BANG BANG) (원곡 : BIGBANG (빅뱅)) (2015) #2026SBS가요대전
-- 채널 SBS Entertainment · 조회수 798,479회 · 3일 전
-- `@youtube rVlJhN0Gzow` · https://www.youtube.com/watch?v=rVlJhN0Gzow
-
 ## [심층분석] 아내 절친 살해 후 또 다른 여성까지? 연속 살인범 최신종 사건 l #히든아이 l #MBCevery1 l EP.115
-- 채널 MBC every1 · 조회수 662,397회 · 2일 전
+- 채널 MBC every1 · 조회수 676,536회 · 2일 전
 - `@youtube MkY932GhY98` · https://www.youtube.com/watch?v=MkY932GhY98
 
+## 영원한 남사친 여사친 증명 완. #틈만나면 #유재석 #유연석
+- 채널 SBS Entertainment · 조회수 552,222회 · 5일 전
+- `@youtube OsMJ7mqcynI` · https://www.youtube.com/watch?v=OsMJ7mqcynI
+
 ## 가원×나린×애니×베일리 - 뱅뱅뱅 (BANG BANG BANG) (원곡 : BIGBANG (빅뱅))🎵
-- 채널 SBS Entertainment · 조회수 444,625회 · 3일 전
+- 채널 SBS Entertainment · 조회수 450,231회 · 3일 전
 - `@youtube Xq5qCLqHhKk` · https://www.youtube.com/watch?v=Xq5qCLqHhKk
 
+## 민희 - 비 오는 새벽 소리(위문공연 ver.) | 천천히 강렬하게 | 넷플릭스
+- 채널 Netflix Korea 넷플릭스 코리아 · 조회수 441,157회 · 1일 전
+- `@youtube 3sGGa5j0b2s` · https://www.youtube.com/watch?v=3sGGa5j0b2s
+
 ## 난 여기서 다 밝히는 선택을 해버려 #런닝맨모음집 #유재석 #양세찬
-- 채널 SBS Entertainment · 조회수 363,136회 · 6일 전
+- 채널 SBS Entertainment · 조회수 366,927회 · 6일 전
 - `@youtube Pcl6lSIKWjI` · https://www.youtube.com/watch?v=Pcl6lSIKWjI
 
 ## [8화 예고] 찾았다! 덕천의 새로운 A카드✨ 드디어 기회를 얻게 된 '타격천재' 채환이!?🥹 #기프트 EP.8
-- 채널 tvN DRAMA · 조회수 348,852회 · 2일 전
+- 채널 tvN DRAMA · 조회수 349,687회 · 2일 전
 - `@youtube 0qsqll6qubU` · https://www.youtube.com/watch?v=0qsqll6qubU
 
-## 민희 - 비 오는 새벽 소리(위문공연 ver.) | 천천히 강렬하게 | 넷플릭스
-- 채널 Netflix Korea 넷플릭스 코리아 · 조회수 332,965회 · 0일 전
-- `@youtube 3sGGa5j0b2s` · https://www.youtube.com/watch?v=3sGGa5j0b2s
-
 ## [MV] Gwyn Dorado _ Goose's Dream (Kor ver.)(거위의 꿈)
-- 채널 1theK (원더케이) · 조회수 295,342회 · 6일 전
+- 채널 1theK (원더케이) · 조회수 304,859회 · 6일 전
 - `@youtube t3ob_lqe0-c` · https://www.youtube.com/watch?v=t3ob_lqe0-c
 
 ## [85화 예고] 고은설이, 진짜 내 딸... [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 202,011회 · 5일 전
+- 채널 KBS Drama · 조회수 202,908회 · 5일 전
 - `@youtube BBReVodLdyc` · https://www.youtube.com/watch?v=BBReVodLdyc
 
 ## ［43회 예고］내 인생에 그런 사랑은 없었다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 201,667회 · 2일 전
+- 채널 KBS Drama · 조회수 201,730회 · 2일 전
 - `@youtube fzaJyv7ndS8` · https://www.youtube.com/watch?v=fzaJyv7ndS8
 
 ## [87화 예고] 이 사람, 날 낳아준 아빠야. [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 187,829회 · 3일 전
+- 채널 KBS Drama · 조회수 189,812회 · 3일 전
 - `@youtube _mUNl2b5F9c` · https://www.youtube.com/watch?v=_mUNl2b5F9c
 
 

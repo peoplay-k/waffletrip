@@ -4,18 +4,21 @@ channel: travel
 region: vietnam
 section: flight
 kind: 보도자료
-title: "진에어, 인천~호찌민 신규 취항…매일 밤 9시 30분 출발"
+title: 진에어, 인천~호찌민 신규 취항…매일 밤 9시 30분 출발
 source_name: ''
 source_url: ''
-summary: 진에어가 24일 인천~호찌민 노선에 취항해 주 7회 매일 운항한다. 189석 규모 항공기가 매일 밤 9시 30분 인천공항을 떠난다. 위탁 수하물 15kg은 무료로 제공한다.
+summary: 진에어가 24일 인천~호찌민 노선에 취항해 주 7회 매일 운항한다. 189석 규모 항공기가 매일 밤 9시 30분 인천공항을 떠난다.
+  위탁 수하물 15kg은 무료로 제공한다.
 sources:
-  - https://www.yna.co.kr/view/AKR20261228032300003
-  - https://www.newspim.com/news/view/20261228000141
-  - http://www.ttlnews.com/news/articleView.html?idxno=3175998
-  - https://www.autodaily.co.kr/news/articleView.html?idxno=601537
-  - http://www.hansbiz.co.kr/news/articleView.html?idxno=898770
-status: approved
+- https://www.yna.co.kr/view/AKR20261228032300003
+- https://www.newspim.com/news/view/20261228000141
+- http://www.ttlnews.com/news/articleView.html?idxno=3175998
+- https://www.autodaily.co.kr/news/articleView.html?idxno=601537
+- http://www.hansbiz.co.kr/news/articleView.html?idxno=898770
+status: published
 photo: /img/ai/20261030_vietnam_jinair-incheon-hochiminh-1224.webp
+published_id: c-09482007d068acebb12be207ebe7e05825586822
+published_on: '2026-12-29'
 ---
 진에어가 인천과 베트남 호찌민을 잇는 신규 노선을 열고 매일 운항에 들어갔다. 밤에 출발하는 일정으로 겨울 휴양 수요와 출장 수요를 함께 겨냥한다.
 

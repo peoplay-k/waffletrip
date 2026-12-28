@@ -5,18 +5,21 @@ category: startrip
 region: ''
 section: news
 kind: 보도자료
-title: "빅뱅, 일본 4대 돔 투어 마무리…10회 전석 매진, 48만 5000명 동원"
+title: 빅뱅, 일본 4대 돔 투어 마무리…10회 전석 매진, 48만 5000명 동원
 source_name: ''
 source_url: ''
-summary: "빅뱅이 일본 4대 돔 투어를 10회 공연 전석 매진으로 마쳤다. 오사카·나고야·도쿄·후쿠오카 네 곳에서 48만 5000명이 객석을 채웠다. 데뷔 20주년 월드투어 'XX : COSMOS' 일본 일정이 끝났다."
+summary: '빅뱅이 일본 4대 돔 투어를 10회 공연 전석 매진으로 마쳤다. 오사카·나고야·도쿄·후쿠오카 네 곳에서 48만 5000명이 객석을
+  채웠다. 데뷔 20주년 월드투어 ''XX : COSMOS'' 일본 일정이 끝났다.'
 sources:
-  - https://ent.sbs.co.kr/news/article.do?article_id=E10010326852
-  - https://www.ytn.co.kr/_ln/0106_202612281602500030
-  - https://www.yonhapnewstv.co.kr/news/AKR20261228131340k0O
-  - https://www.mhns.co.kr/news/articleView.html?idxno=773900
-  - https://www.mhns.co.kr/news/articleView.html?idxno=772862
-status: approved
+- https://ent.sbs.co.kr/news/article.do?article_id=E10010326852
+- https://www.ytn.co.kr/_ln/0106_202612281602500030
+- https://www.yonhapnewstv.co.kr/news/AKR20261228131340k0O
+- https://www.mhns.co.kr/news/articleView.html?idxno=773900
+- https://www.mhns.co.kr/news/articleView.html?idxno=772862
+status: published
 photo: /img/ai/20261218_music_bts-singapore-arirang-4-shows-sold-out.webp
+published_id: c-798575d89994ec70ddb82162430469ad224b6ee9
+published_on: '2026-12-29'
 ---
 그룹 빅뱅이 일본 4대 돔 공연을 모두 매진시키며 일본 일정을 마쳤다. 열 차례 공연에 모인 관객은 48만 5000명이다.
 
