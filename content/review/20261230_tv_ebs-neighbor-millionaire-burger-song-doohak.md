@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-2e1ba3466783d0260c62d8692bf167c7c1db6445
 published_on: '2026-12-30'
+photo: /img/ai/20261230_tv_ebs-neighbor-millionaire-burger-song-doohak.webp
 ---
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 서장훈의 이웃집 백만장자

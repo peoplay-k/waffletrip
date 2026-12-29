@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-a32664a990a9859cbfae957dd160eac335b39597
 published_on: '2026-12-30'
+photo: /img/ai/20261230_industry_creatrip-non-capital-bookings-up-77pct-regional-tourism.webp
 ---
 외국인 관광객을 상대로 한 플랫폼 크리에이트립에서 비수도권 상품 예약이 77% 늘었다. 방한 외래 관광객이 연간 2000만 명 시대에 들어서며 서울 밖으로 향하는 수요가 커진 영향이다. 회사는 정부·지자체·공공기관과 협업을 넓히며 지역 방문을 이끌고 있다.
 

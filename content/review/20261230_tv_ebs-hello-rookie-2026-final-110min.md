@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-36e3599eba888ecfc859a3c4be0356f8c80edd6d
 published_on: '2026-12-30'
+photo: /img/ai/20261230_tv_ebs-hello-rookie-2026-final-110min.webp
 ---
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 2026 헬로루키

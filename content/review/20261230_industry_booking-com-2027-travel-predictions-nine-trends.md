@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-6a17ec16245efc84dcce6006b806029b851437e3
 published_on: '2026-12-30'
+photo: /img/ai/20261230_industry_booking-com-2027-travel-predictions-nine-trends.webp
 ---
 부킹닷컴이 내년 여행을 이끌 9가지 트렌드를 내놓았다. 여행지를 고르는 기준이 '기분'으로 옮겨 간다는 것이 핵심이다. 한국 여행객 72%는 휴가 중 AI에 업무를 맡기는 데 관심을 보였다.
 

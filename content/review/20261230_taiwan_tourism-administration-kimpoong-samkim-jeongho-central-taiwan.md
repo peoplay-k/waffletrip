@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-1f63fb46130730da66807b95f0a4f21296c1dd46
 published_on: '2026-12-30'
+photo: /img/ai/20261230_taiwan_tourism-administration-kimpoong-samkim-jeongho-central-taiwan.webp
 ---
 대만관광청이 한국 웹툰 작가 김풍, 셰프 샘 킴과 정호영을 초청해 대만 중부 여행 콘텐츠를 만들었다. 이들이 돌아본 곳은 타이중과 난터우다. 여행 모습은 tvN 예능 프로그램으로 소개된다.
 
