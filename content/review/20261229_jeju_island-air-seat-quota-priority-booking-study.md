@@ -4,19 +4,21 @@ channel: travel
 region: jeju
 section: news
 kind: 해설
-title: "제주도, 도민 긴급 항공좌석 할당제·우선 예약제 도입 검토"
+title: 제주도, 도민 긴급 항공좌석 할당제·우선 예약제 도입 검토
 source_name: ''
 source_url: ''
-summary: 제주도가 도민 긴급 항공좌석 할당제와 우선 예약제 도입을 살펴본다. 3000만 원을 들여 긴급 항공이동권 보장 연구용역을 추진한다. 국내선 항공요금 부담을 줄이는 방안도 함께 논의했다.
+summary: 제주도가 도민 긴급 항공좌석 할당제와 우선 예약제 도입을 살펴본다. 3000만 원을 들여 긴급 항공이동권 보장 연구용역을 추진한다.
+  국내선 항공요금 부담을 줄이는 방안도 함께 논의했다.
 sources:
-  - http://www.jejunews.com/news/articleView.html?idxno=2229739
-  - https://mobile.newsis.com/view_amp.html?ar_id=NISX20261229_0003927193
-  - https://www.jejusori.net/news/articleView.html?idxno=509731
-  - https://www.news1.kr/local/jeju/6401353
-status: approved
+- http://www.jejunews.com/news/articleView.html?idxno=2229739
+- https://mobile.newsis.com/view_amp.html?ar_id=NISX20261229_0003927193
+- https://www.jejusori.net/news/articleView.html?idxno=509731
+- https://www.news1.kr/local/jeju/6401353
+status: published
 photo: /img/ai/20260916_jeju_outlying_island_discount.webp
+published_id: c-daa7405e25bd4cd4acc18d5ccc4f5a36446a87e3
+published_on: '2026-12-29'
 ---
-
 제주특별자치도가 항공좌석 부족으로 겪는 도민 불편을 줄이기 위해 제도 개선에 나선다. 긴급 항공수요에 대응하는 좌석할당제와 도민 우선 예약제 도입 가능성을 살펴본다.
 
 제주도는 29일 '제주 항공좌석 공급 안정화 태스크포스(TF)' 3차 회의를 열었다고 밝혔다. 회의에서는 도민의 긴급 항공 이동권 보장 방안을 논의했다. 국내선 항공요금 부담을 덜어 줄 방법도 함께 다뤘다.

@@ -13,9 +13,9 @@
         "제주",
         "괌"
       ],
-      "count": 17,
+      "count": 16,
       "photos": [
-        "assets/photos/vietnam/n_PEO_6585_ff8ec7.webp",
+        "assets/photos/vietnam/n_PEO_6574_a57e72.webp",
         "assets/photos/jeju/DSC01484.webp"
       ]
     }
@@ -102,7 +102,7 @@
     "region": "vietnam",
     "count": 3,
     "narration": "베트남 소식입니다.",
-    "photo": "assets/photos/vietnam/n_PEO_7109_f136ec.webp"
+    "photo": "assets/photos/vietnam/PEO_3327.webp"
   },
   {
     "kind": "story",
@@ -112,7 +112,7 @@
     "summary": "진에어가 24일 인천~호찌민 노선에 취항해 주 7회 매일 운항한다. 189석 규모 항공기가 매일 밤 9시 30분 인천공항을 떠난다. 위탁 수하물 15kg은 무료로 제공한다",
     "outlet": "",
     "narration": "진에어가 24일 인천~호찌민 노선에 취항해 주 7회 매일 운항한다. 189석 규모 항공기가 매일 밤 9시 30분 인천공항을 떠난다.",
-    "photo": "assets/photos/vietnam/n_PEO_0005_0a1de2.webp"
+    "photo": "assets/photos/vietnam/n_PEO_0010_fcfbb9.webp"
   },
   {
     "kind": "story",
@@ -122,7 +122,7 @@
     "summary": "다낭시가 2027년 새해 자정 두 곳에서 동시에 불꽃놀이를 연다. 한강의 응우옌반쪼이 다리와 호아이강의 안호이 조각공원이 무대다. 호이안은 1월 1일 테마 투어 두 가지와 디지털 관광 지도를 선보인다",
     "outlet": "",
     "narration": "다낭시가 2027년 새해 자정 두 곳에서 동시에 불꽃놀이를 연다. 한강의 응우옌반쪼이 다리와 호아이강의 안호이 조각공원이 무대다.",
-    "photo": "assets/photos/vietnam/n_PEO_3425_ce9bf2.webp"
+    "photo": "assets/photos/vietnam/n_PEO_3445_9e6365.webp"
   },
   {
     "kind": "story",
@@ -132,7 +132,7 @@
     "summary": "하노이시가 새해 자정 시내 5곳에서 불꽃놀이를 연다. 호안끼엠 호수와 F1 트랙에서 카운트다운 행사가 열린다. 17곳의 유적지와 박물관은 무료로 개방한다",
     "outlet": "",
     "narration": "하노이시가 새해 자정 시내 5곳에서 불꽃놀이를 연다. 호안끼엠 호수와 F1 트랙에서 카운트다운 행사가 열린다.",
-    "photo": "assets/photos/vietnam/PEO_3318.webp"
+    "photo": "assets/photos/vietnam/n_PEO_2572_76cbff.webp"
   },
   {
     "kind": "section",
@@ -172,13 +172,13 @@
     "kind": "section",
     "name": "대만",
     "region": "taiwan",
-    "count": 3,
+    "count": 2,
     "narration": "대만 소식입니다."
   },
   {
     "kind": "story",
     "n": 1,
-    "total": 3,
+    "total": 2,
     "headline": "대만 가오슝시, 한국인 방문 40% 넘게 늘자 서울·부산 홍보…제천은 대만 시장 공략",
     "summary": "대만 가오슝시가 한국을 주요 관광시장으로 정했다. 한국인 방문이 40% 넘게 늘자 서울·부산 홍보와 교류를 넓힌다. 충북 제천시는 대만 인플루언서를 불러 겨울 관광을 알렸다",
     "outlet": "",
@@ -187,20 +187,11 @@
   {
     "kind": "story",
     "n": 2,
-    "total": 3,
+    "total": 2,
     "headline": "타오위안공항, 옛 아시아나 편 1터미널 이용…편명도 대한항공으로",
     "summary": "대만 타오위안공항에서 옛 아시아나항공 편이 1터미널을 쓴다. 편명은 통합 대한항공 번호로 바뀌었다. 공항철도로 가면 1터미널은 'A12'역이다",
     "outlet": "",
     "narration": "대만 타오위안공항에서 옛 아시아나항공 편이 1터미널을 쓴다. 편명은 통합 대한항공 번호로 바뀌었다."
-  },
-  {
-    "kind": "story",
-    "n": 3,
-    "total": 3,
-    "headline": "대만 화롄현, 공공 전기자전거 'MOOVO' 개통…연말 관광행사 연계",
-    "summary": "대만 화롄현 정부가 공유 자전거 플랫폼 'MOOVO'와 공공 전기보조 자전거를 개통했다. 지난 10월 말의 일이다. 현 정부는 이를 연말 축제와 묶어 친환경 관광으로 알린다",
-    "outlet": "",
-    "narration": "대만 화롄현 정부가 공유 자전거 플랫폼 'MOOVO'와 공공 전기보조 자전거를 개통했다. 지난 10월 말의 일이다."
   },
   {
     "kind": "section",
@@ -213,6 +204,15 @@
     "kind": "story",
     "n": 1,
     "total": 3,
+    "headline": "제주도, 도민 긴급 항공좌석 할당제·우선 예약제 도입 검토",
+    "summary": "제주도가 도민 긴급 항공좌석 할당제와 우선 예약제 도입을 살펴본다. 3000만 원을 들여 긴급 항공이동권 보장 연구용역을 추진한다. 국내선 항공요금 부담을 줄이는 방안도 함께 논의했다",
+    "outlet": "",
+    "narration": "제주도가 도민 긴급 항공좌석 할당제와 우선 예약제 도입을 살펴본다. 3000만 원을 들여 긴급 항공이동권 보장 연구용역을 추진한다."
+  },
+  {
+    "kind": "story",
+    "n": 2,
+    "total": 3,
     "headline": "제주별빛누리공원, 공영관광지 31곳 평가서 최우수…서귀포 기당미술관은 장관상",
     "summary": "제주별빛누리공원이 제주도 공영관광지 운영평가에서 최우수 관광지로 뽑혔다. 제주도는 31곳을 평가해 7곳을 우수 관광지로 골랐다. 서귀포 공립 기당미술관은 '뮤지엄 이음' 우수기관으로 문체부 장관상을 받았다",
     "outlet": "",
@@ -220,7 +220,7 @@
   },
   {
     "kind": "story",
-    "n": 2,
+    "n": 3,
     "total": 3,
     "headline": "제주 산지 대설경보에 한라산 통제…결항 잇따르다 27일 차츰 운항 재개",
     "summary": "제주 산지에 대설경보가 내려져 한라산 탐방로가 통제됐다. 26일 아침 제주공항에선 59편이 결항됐다. 27일부터 운항이 차츰 재개되고 있다",
@@ -228,21 +228,12 @@
     "narration": "제주 산지에 대설경보가 내려져 한라산 탐방로가 통제됐다. 26일 아침 제주공항에선 59편이 결항됐다."
   },
   {
-    "kind": "story",
-    "n": 3,
-    "total": 3,
-    "headline": "성탄절 제주 강풍·대설에 항공편 결항…제주도 비상 1단계 가동",
-    "summary": "25일 제주 전역에 강풍이 불어 항공편이 한때 모두 결항됐다. 대설·강풍·한파·풍랑 특보가 겹치자 제주도는 비상 1단계를 가동했다. 전라 서해안엔 최대 30cm 이상 눈이 예보됐다",
-    "outlet": "",
-    "narration": "성탄절 제주 강풍·대설에 항공편 결항…제주도 비상 1단계 가동."
-  },
-  {
     "kind": "section",
     "name": "괌",
     "region": "guam",
     "count": 2,
     "narration": "괌 소식입니다.",
-    "photo": "assets/photos/guam/n_PEO_3233_4b39ce.webp"
+    "photo": "assets/photos/guam/KakaoTalk_20250403_075644959_03.webp"
   },
   {
     "kind": "story",
@@ -252,7 +243,7 @@
     "summary": "괌은 구름 조금 낀 하늘 아래 새해를 맞을 전망이다. 다만 동쪽·서쪽 산호초 해안엔 이안류 위험이 높아졌다. 'TGI프라이데이스 괌'은 29년 영업을 마치고 1월 2일 문을 닫는다",
     "outlet": "",
     "narration": "괌은 구름 조금 낀 하늘 아래 새해를 맞을 전망이다. 다만 동쪽·서쪽 산호초 해안엔 이안류 위험이 높아졌다.",
-    "photo": "assets/photos/guam/KakaoTalk_20250421_083202906.webp"
+    "photo": "assets/photos/guam/n_PEO_8238_be82f3.webp"
   },
   {
     "kind": "story",
@@ -262,7 +253,7 @@
     "summary": "괌이 하갓냐 만과 이파오 해변 두 곳에서 무료 자정 불꽃으로 2027년을 맞는다. 호텔 행사와 한국 여행이 걸린 사진 공모전도 열린다. 유나이티드항공 괌 조종사들은 4년째 성탄 선물 525개를 나른다",
     "outlet": "",
     "narration": "괌이 하갓냐 만과 이파오 해변 두 곳에서 무료 자정 불꽃으로 2027년을 맞는다. 호텔 행사와 한국 여행이 걸린 사진 공모전도 열린다.",
-    "photo": "assets/photos/guam/n_PEO_3345_970075.webp"
+    "photo": "assets/photos/guam/guam_beach_letters.webp"
   },
   {
     "kind": "title",
