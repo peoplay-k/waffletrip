@@ -5,21 +5,23 @@ category: stage
 region: ''
 section: news
 kind: 해설
-title: "새해 클래식 문 연다…아트센터인천 1월 20일, 구로아트밸리 1월 16일 신년음악회"
+title: 새해 클래식 문 연다…아트센터인천 1월 20일, 구로아트밸리 1월 16일 신년음악회
 source_name: ''
 source_url: ''
-summary: "구로문화재단이 1월 16일 오후 5시 신년음악회를 연다. 아트센터인천은 1월 20일 오후 7시 30분 빈 요한 슈트라우스 오케스트라를 초청한다. 두 공연 모두 2027년 새해를 여는 클래식 무대다."
+summary: 구로문화재단이 1월 16일 오후 5시 신년음악회를 연다. 아트센터인천은 1월 20일 오후 7시 30분 빈 요한 슈트라우스 오케스트라를
+  초청한다. 두 공연 모두 2027년 새해를 여는 클래식 무대다.
 sources:
-  - https://www.newsis.com/view/NISX20261224_0003923135
-  - http://www.yeonsu.info/news/articleView.html?idxno=57645
-  - https://www.viva100.com/article/20261229500512
-  - https://www.ingnews.kr/news/articleView.html?idxno=20317
-  - https://www.kgnews.co.kr/news/article.html?no=925506
-  - https://www.asiae.co.kr/article/2026122909224465592
-status: approved
+- https://www.newsis.com/view/NISX20261224_0003923135
+- http://www.yeonsu.info/news/articleView.html?idxno=57645
+- https://www.viva100.com/article/20261229500512
+- https://www.ingnews.kr/news/articleView.html?idxno=20317
+- https://www.kgnews.co.kr/news/article.html?no=925506
+- https://www.asiae.co.kr/article/2026122909224465592
+status: published
 photo: /img/ai/20261217_stage_sumi-jo-vienna-johann-strauss-newyear-concert.webp
+published_id: c-a8a422917d22d56b56b4c2802bfc87e33e5697ba
+published_on: '2026-12-30'
 ---
-
 2027년 1월, 수도권 두 공연장이 신년음악회로 새해를 연다. 구로아트밸리는 16일, 인천 송도의 아트센터인천은 20일 무대를 올린다.
 
 구로문화재단은 창립 20주년을 맞아 1월 16일 오후 5시 구로아트밸리 예술극장에서 '2027 신년음악회'를 연다. 재단은 2007년 설립됐다. 스무 번째 해를 여는 이번 공연은 지역민이 가까운 곳에서 수준 높은 클래식을 접하도록 기획됐다. 대니 구와 박소영이 한 무대에 선다.

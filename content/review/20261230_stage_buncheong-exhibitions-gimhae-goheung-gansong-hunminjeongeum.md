@@ -5,21 +5,23 @@ category: stage
 region: ''
 section: news
 kind: 해설
-title: "김해·고흥서 분청 전시 잇따라 개막, 간송미술관은 내년 가을 '훈민정음 해례본' 특별전"
+title: 김해·고흥서 분청 전시 잇따라 개막, 간송미술관은 내년 가을 '훈민정음 해례본' 특별전
 source_name: ''
 source_url: ''
-summary: "고흥분청문화박물관이 29일, 김해분청도자박물관이 30일 기획전을 연다. 김해 전시는 2027년 4월 11일까지다. 간송미술관은 내년 가을 '훈민정음 해례본' 특별전을 준비한다."
+summary: 고흥분청문화박물관이 29일, 김해분청도자박물관이 30일 기획전을 연다. 김해 전시는 2027년 4월 11일까지다. 간송미술관은 내년
+  가을 '훈민정음 해례본' 특별전을 준비한다.
 sources:
-  - https://www.thepowernews.co.kr/view.php?ud=202612291306375309b3d081a4a8_7
-  - http://www.gimhaenews.co.kr/news/articleView.html?idxno=54704
-  - https://www.pointgyeongnam.kr/news/articleView.html?idxno=21628
-  - https://www.newsis.com/view/NISX20261228_0003925460
-  - https://www.womennews.co.kr/news/articleView.html?idxno=286183
-  - https://www.d-art.co.kr/news/articleView.html?idxno=6906
-status: approved
+- https://www.thepowernews.co.kr/view.php?ud=202612291306375309b3d081a4a8_7
+- http://www.gimhaenews.co.kr/news/articleView.html?idxno=54704
+- https://www.pointgyeongnam.kr/news/articleView.html?idxno=21628
+- https://www.newsis.com/view/NISX20261228_0003925460
+- https://www.womennews.co.kr/news/articleView.html?idxno=286183
+- https://www.d-art.co.kr/news/articleView.html?idxno=6906
+status: published
 photo: /img/ai/20261112_stage_okeeffe-rattle-two-exhibitions-week.webp
+published_id: c-c869965e83087e3f3bdd319cc748bfc69596b348
+published_on: '2026-12-30'
 ---
-
 연말연시 전시장에 흙과 기록이 모인다. 고흥과 김해의 분청 박물관이 기획전을 열고, 간송미술관은 내년 가을 '훈민정음 해례본' 특별전을 예고했다.
 
 고흥군 분청문화박물관은 29일 기획전을 시작했다. 올해 입주작가들의 창작 성과를 소개하는 자리다. 한국과 스페인, 미국 출신 예술가 6명이 고흥의 흙을 공통 소재로 만든 작품을 박물관 2층 기획전시실에 내놓았다. 전시는 2027년 2월 14일까지 이어진다.
