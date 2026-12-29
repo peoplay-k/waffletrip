@@ -8,13 +8,15 @@ kind: 보도자료
 title: EBS '위대한 수업' 노벨상 수상자 페렌츠 크라우스, 1초의 100경분의 1 '아토초 물리학'
 source_name: ''
 source_url: ''
-summary: EBS1 '위대한 수업, 그레이트 마인즈'가 30일부터 페렌츠 크라우스 편을 방송한다. 2023년 노벨 물리학상 수상자가 '아토초 물리학'을 강연한다. 1월 4일까지 밤 11시 45분에 이어진다.
+summary: EBS1 '위대한 수업, 그레이트 마인즈'가 30일부터 페렌츠 크라우스 편을 방송한다. 2023년 노벨 물리학상 수상자가 '아토초
+  물리학'을 강연한다. 1월 4일까지 밤 11시 45분에 이어진다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005754992
-status: approved
+status: published
 photo: /img/ai/20261230_tv_ebs-great-minds-ferenc-krausz-attosecond-physics.webp
+published_id: c-3a6e72b80ca4d80e3e154ce667b33b7ca4a7ca11
+published_on: '2026-12-30'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 위대한 수업, 그레이트 마인즈 | 편 · 페렌츠 크라우스의 '아토초 물리학'
 > 방송 · 2026년 12월 30일(수)~2027년 1월 4일(월) 밤 11시 45분

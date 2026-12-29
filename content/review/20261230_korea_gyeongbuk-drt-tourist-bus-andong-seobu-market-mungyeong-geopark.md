@@ -7,7 +7,8 @@ kind: 해설
 title: 경북, 새해 공항~안동·포항·경주 관광버스 시범 운행…안동서부시장은 '문화관광형시장'
 source_name: ''
 source_url: ''
-summary: 경북도가 새해 수요응답형 관광버스 3개 노선을 시범 운영한다. 안동서부시장은 3년간 최대 20억 원을 받는 문화관광형시장에 뽑혔다. 문경은 국내 17번째 국가지질공원이 됐다.
+summary: 경북도가 새해 수요응답형 관광버스 3개 노선을 시범 운영한다. 안동서부시장은 3년간 최대 20억 원을 받는 문화관광형시장에 뽑혔다.
+  문경은 국내 17번째 국가지질공원이 됐다.
 sources:
 - https://www.seoul.co.kr/news/society/2026/12/28/20261228500198
 - https://www.yna.co.kr/view/AKR20261228125300053
@@ -17,10 +18,11 @@ sources:
 - https://www.andonginews.com/news/articleView.html?idxno=30053
 - https://www.shinailbo.co.kr/news/articleView.html?idxno=5100036
 - https://www.reporternside.com/news/articleView.html?idxno=442736
-status: approved
+status: published
 photo: /img/ai/20261230_korea_gyeongbuk-drt-tourist-bus-andong-seobu-market-mungyeong-geopark.webp
+published_id: c-297bc1005b7f340240915046d59ff5d5e5b71803
+published_on: '2026-12-30'
 ---
-
 경북의 새해 관광 채비가 잇따른다.
 공항에서 관광지까지 가는 버스가 생기고, 시장과 지질공원이 새 관광 자원이 된다.
 

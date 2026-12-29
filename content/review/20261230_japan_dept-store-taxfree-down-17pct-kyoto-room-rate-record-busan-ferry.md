@@ -7,15 +7,17 @@ kind: 해설
 title: 일본 백화점 면세 매출 17.8% 감소…교토 11월 객실 단가는 사상 최고
 source_name: ''
 source_url: ''
-summary: 면세 '후환급' 첫 달 일본 백화점 면세 매출이 17.8% 줄었다. 교토 11월 평균 객실 단가는 3만2753엔으로 최고치다. 부산항 한일 여객선 이용객은 110만 명을 넘어설 전망이다.
+summary: 면세 '후환급' 첫 달 일본 백화점 면세 매출이 17.8% 줄었다. 교토 11월 평균 객실 단가는 3만2753엔으로 최고치다. 부산항
+  한일 여객선 이용객은 110만 명을 넘어설 전망이다.
 sources:
 - https://www.kmib.co.kr/article/20261227500046
 - https://www.vinetur.com/en/20261228114251/kyotos-average-hotel-room-rate-hit-a-record-32753-yen-in-november.html
 - https://www.newspim.com/news/view/20261229000740
-status: approved
+status: published
 photo: /img/ai/20261230_japan_dept-store-taxfree-down-17pct-kyoto-room-rate-record-busan-ferry.webp
+published_id: c-b456a2d14adfcf2dd619b9ff347c8801f380f878
+published_on: '2026-12-30'
 ---
-
 일본 여행의 지출 구조가 달라지고 있다.
 쇼핑은 줄고 숙박비는 올랐다.
 

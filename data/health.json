@@ -433,14 +433,17 @@
     },
     {
       "date": "2026-12-30",
-      "collected": 4072,
-      "published": 381,
-      "ours": 18,
+      "collected": 3986,
+      "published": 424,
+      "ours": 28,
       "failed_sources": [
-        "guam_pdn",
+        "gn_ent_festival",
+        "gn_korea_chungcheong",
+        "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
+        "saipan_tribune",
         "thailand_bangkokpost_travel"
       ]
     }

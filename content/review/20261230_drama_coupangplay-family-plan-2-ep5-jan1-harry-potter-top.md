@@ -8,15 +8,17 @@ kind: 해설
 title: 쿠팡플레이 '가족계획2' 5화 새해 첫날 공개…'해리 포터' 드라마는 해외 드라마 1위
 source_name: ''
 source_url: ''
-summary: 쿠팡플레이 '가족계획' 시즌2 5화가 1월 1일 오전 10시 공개된다. 5화 예고편은 쌍둥이 남매의 반격을 예고했다. HBO '해리 포터' 드라마는 쿠팡플레이 해외 드라마 1위에 올랐다.
+summary: 쿠팡플레이 '가족계획' 시즌2 5화가 1월 1일 오전 10시 공개된다. 5화 예고편은 쌍둥이 남매의 반격을 예고했다. HBO '해리
+  포터' 드라마는 쿠팡플레이 해외 드라마 1위에 올랐다.
 sources:
 - https://entersia.net/View.aspx?No=4378049
 - https://www.hansbiz.co.kr/news/articleView.html?idxno=899353
 - http://www.hansbiz.co.kr/news/articleView.html?idxno=899188
-status: approved
+status: published
 photo: /img/ai/20261230_drama_coupangplay-family-plan-2-ep5-jan1-harry-potter-top.webp
+published_id: c-a7a747d2680b409228c41f6239a1c54827857f90
+published_on: '2026-12-30'
 ---
-
 쿠팡플레이 시리즈 '가족계획' 시즌2의 다음 회차가 새해 첫날 공개된다.
 5화는 1월 1일 오전 10시에 나온다.
 같은 날 쿠팡플레이는 HBO 드라마 '해리 포터와 마법사의 돌'이 해외 드라마 1위에 올랐다고 밝혔다.

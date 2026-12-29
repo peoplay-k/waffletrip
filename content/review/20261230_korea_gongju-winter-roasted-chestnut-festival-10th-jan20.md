@@ -7,17 +7,19 @@ kind: 보도자료
 title: 공주 '겨울공주 군밤축제' 1월 20~24일…밤산업 박람회와 함께 연다
 source_name: ''
 source_url: ''
-summary: '''제10회 겨울공주 군밤축제''가 1월 20일부터 5일간 열린다. ''2027 대한민국 밤산업 박람회''와 같은 기간·장소다. 올해 군밤축제에는 34만여 명이 찾았다.'
+summary: '''제10회 겨울공주 군밤축제''가 1월 20일부터 5일간 열린다. ''2027 대한민국 밤산업 박람회''와 같은 기간·장소다.
+  올해 군밤축제에는 34만여 명이 찾았다.'
 sources:
 - https://www.ccnnews.co.kr/news/articleView.html?idxno=420159
 - https://www.yonhapnewstv.co.kr/news/AKR20261229114504MSz
 - https://www.dtnews24.com/news/articleView.html?idxno=819056
 - https://www.csnnews.co.kr/news/articleView.html?idxno=35550
 - https://www.m-i.kr/news/articleView.html?idxno=2036539
-status: approved
+status: published
 photo: /img/ai/20261230_korea_gongju-winter-roasted-chestnut-festival-10th-jan20.webp
+published_id: c-c5036030096bed829a7969c1d9d7782ef00da93b
+published_on: '2026-12-30'
 ---
-
 공주의 겨울 축제가 열 번째를 맞는다.
 이번에는 밤산업 박람회와 함께 열린다.
 

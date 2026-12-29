@@ -7,16 +7,18 @@ kind: 해설
 title: 호찌민시, 롱선 면을 지역사회 관광지로 지정…체험 거점 20곳 잇는다
 source_name: ''
 source_url: ''
-summary: 호찌민시 관광국이 롱선 면을 지역사회 관광지로 지정했다. 행정 개편 뒤 시가 처음 개발한 지역사회 관광 상품이다. 고대 유적과 공예 마을 등 체험 거점 20곳을 잇는다.
+summary: 호찌민시 관광국이 롱선 면을 지역사회 관광지로 지정했다. 행정 개편 뒤 시가 처음 개발한 지역사회 관광 상품이다. 고대 유적과 공예
+  마을 등 체험 거점 20곳을 잇는다.
 sources:
 - https://www.vietnam.vn/ko/thanh-pho-ho-chi-minh-cong-bo-xa-long-son-la-diem-du-lich-cong-dong
 - https://www.vietnam.vn/ko/tp-hcm-phat-trien-du-lich-cong-dong-long-son-voi-20-diem-trai-nghiem
 - https://ko.laodong.vn/video/tphcm-dua-di-san-van-hoa-ban-dia-vao-hanh-trinh-du-lich-long-son-1824752.ldo
 - https://www.vietnam.vn/ko/du-lich-duong-thuy-o-tphcm-hut-khach-dip-tet-duong-lich-2027
-status: approved
+status: published
 photo: /img/ai/20261230_vietnam_hcmc-long-son-community-tourism-20-spots-saigon-river.webp
+published_id: c-2dd88ef25bbdf07bf1db723717c1e945f1fac570
+published_on: '2026-12-30'
 ---
-
 호찌민시가 도심 밖 마을을 새 관광지로 내놨다.
 롱선 면이다.
 

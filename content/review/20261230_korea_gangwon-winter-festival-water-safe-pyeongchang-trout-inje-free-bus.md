@@ -7,16 +7,18 @@ kind: 해설
 title: 강원 겨울축제장 3곳 수질 '안전'…평창송어축제 1월 8일 개막, 인제는 버스 무료
 source_name: ''
 source_url: ''
-summary: 홍천·평창·화천 겨울축제장 3곳에서 병원성대장균이 나오지 않았다. 평창송어축제는 1월 8일 오대천에서 개막한다. 인제군은 새해부터 군민과 관광객 모두 버스요금을 받지 않는다.
+summary: 홍천·평창·화천 겨울축제장 3곳에서 병원성대장균이 나오지 않았다. 평창송어축제는 1월 8일 오대천에서 개막한다. 인제군은 새해부터
+  군민과 관광객 모두 버스요금을 받지 않는다.
 sources:
 - https://www.tournews21.com/news/articleView.html?idxno=151367
 - https://www.gangneungnews.kr/news/articleView.html?idxno=71509
 - https://www.tournews21.com/news/articleView.html?idxno=151198
 - https://www.segye.com/newsView/20261228514594
-status: approved
+status: published
 photo: /img/ai/20261230_korea_gangwon-winter-festival-water-safe-pyeongchang-trout-inje-free-bus.webp
+published_id: c-b76fa89fe516606df9bd8a85dc064cee0387d9af
+published_on: '2026-12-30'
 ---
-
 강원도 얼음 축제철이 다가왔다.
 축제장 물은 깨끗하고, 오가는 버스비는 줄어든다.
 

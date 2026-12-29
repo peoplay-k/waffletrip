@@ -7,15 +7,17 @@ kind: 해설
 title: 투어비스, 2027년 상반기 항공권 예약 분석…오사카 12.1%로 1위, 1~2월 출발 85.1%
 source_name: ''
 source_url: ''
-summary: 투어비스가 2027년 상반기 출발 항공권 예약을 분석했다. 국제선이 93.0%, 1~2월 출발이 85.1%였다. 해외 도시 1위는 오사카로 12.1%를 차지했다.
+summary: 투어비스가 2027년 상반기 출발 항공권 예약을 분석했다. 국제선이 93.0%, 1~2월 출발이 85.1%였다. 해외 도시 1위는
+  오사카로 12.1%를 차지했다.
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73164
 - http://www.ttlnews.com/news/articleView.html?idxno=3176044
 - https://www.yhtoday.co.kr/news/articleView.html?idxno=80280
-status: approved
+status: published
 photo: /img/ai/20261230_industry_tourvis-2027-h1-flight-bookings-osaka-top.webp
+published_id: c-49453e4f2e4489b9e248cc8eba77621dec405b37
+published_on: '2026-12-30'
 ---
-
 2027년 상반기 해외여행 예약이 연초 출발과 가까운 나라에 몰려 있다.
 해외 도시 가운데 1위는 오사카였다.
 인기 도시 상위 10곳 중 7곳이 일본 여행지다.

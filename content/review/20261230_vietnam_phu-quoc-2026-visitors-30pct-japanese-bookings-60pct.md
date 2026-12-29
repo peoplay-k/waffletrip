@@ -7,16 +7,18 @@ kind: 해설
 title: 푸꾸옥 올해 방문객 30.8%·관광수입 41.8% 늘어…일본인 새해 예약도 60%↑
 source_name: ''
 source_url: ''
-summary: 베트남 푸꾸옥 방문객이 올해 30.8% 늘었다. 관광 총수입은 41.8%, 해외 방문객은 51.5% 증가했다. 일본 여행사 HIS의 새해 푸꾸옥 예약은 60% 늘었다.
+summary: 베트남 푸꾸옥 방문객이 올해 30.8% 늘었다. 관광 총수입은 41.8%, 해외 방문객은 51.5% 증가했다. 일본 여행사 HIS의
+  새해 푸꾸옥 예약은 60% 늘었다.
 sources:
 - https://www.vietnam.vn/ko/khach-den-phu-quoc-tang-30-8-tong-thu-tang-41-8-dao-ngoc-hai-qua-ngot
 - https://www.vietnam.vn/ko/khach-nhat-ban-do-xo-den-phu-quoc-dip-tet
 - https://www.vietnam.vn/ko/phu-quoc-hut-khach-nhat-ban-dip-tet-2027-luong-dat-tour-tang-60
 - https://en.vietnamplus.vn/phu-quoc-set-to-shine-on-global-stage-at-apec-2027-post357662.vnp
-status: approved
+status: published
 photo: /img/ai/20261230_vietnam_phu-quoc-2026-visitors-30pct-japanese-bookings-60pct.webp
+published_id: c-0d94ae83c8f7b6e66e7384f83e227d5627fe9127
+published_on: '2026-12-30'
 ---
-
 푸꾸옥이 2026년을 큰 폭의 성장으로 마무리했다.
 방문객과 관광수입이 함께 늘었다.
 

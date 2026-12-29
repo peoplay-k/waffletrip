@@ -7,16 +7,18 @@ kind: 해설
 title: 문체부, 한중 FTA 후속 '한중 문화로 가까이' TF 출범…하나투어·모두투어 대표 참여
 source_name: ''
 source_url: ''
-summary: 한중 FTA 후속 협상 성과를 잇는 민관 협의체가 출범했다. 콘텐츠 공동제작과 중국 '23개 지역' 방한객 모집이 과제다. 하나투어·모두투어 대표가 민간위원으로 참여한다.
+summary: 한중 FTA 후속 협상 성과를 잇는 민관 협의체가 출범했다. 콘텐츠 공동제작과 중국 '23개 지역' 방한객 모집이 과제다. 하나투어·모두투어
+  대표가 민간위원으로 참여한다.
 sources:
 - https://www.etnews.com/20261229000356
 - https://mbiz.heraldcorp.com/article/10983272
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=501009
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73108
-status: approved
+status: published
 photo: /img/ai/20261230_industry_korea-china-fta-follow-up-tf-hanatour-modetour.webp
+published_id: c-7aef5b67976ec34b12044b6c9f238464ed4cf8ee
+published_on: '2026-12-30'
 ---
-
 한중 자유무역협정(FTA) 서비스·투자 후속 협상의 성과를 실제 교류로 잇는 민관 협의체가 출범했다.
 이름은 '한중 문화로 가까이' TF다.
 여행업계에서는 하나투어와 모두투어 대표가 민간위원으로 참여한다.
