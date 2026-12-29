@@ -7,15 +7,17 @@ kind: 해설
 title: 제주 택시 기본요금 최대 5300원 인상안…공항·캐리어 추가요금도 거론
 source_name: ''
 source_url: ''
-summary: 제주 택시 기본요금을 최대 5,300원으로 올리는 방안이 제시됐다. 공항 이용과 캐리어 등 짐에 추가 요금을 매기는 안도 담겼다. 한라산에선 2022년부터 올해 11월까지 탐방객 3,603명이 구조됐다.
+summary: 제주 택시 기본요금을 최대 5,300원으로 올리는 방안이 제시됐다. 공항 이용과 캐리어 등 짐에 추가 요금을 매기는 안도 담겼다.
+  한라산에선 2022년부터 올해 11월까지 탐방객 3,603명이 구조됐다.
 sources:
 - https://www.edaily.co.kr/News/Read?newsId=04815046645683440&mediaCodeNo=257
 - https://www.asiae.co.kr/article/2026122918141760400
 - https://www.mhns.co.kr/news/articleView.html?idxno=773980
-status: approved
+status: published
 photo: /img/ai/20261230_jeju_taxi-fare-plan-5300-luggage-surcharge-hallasan-rescue.webp
+published_id: c-dea9bb0b01b7eaf7d633c565ec762c6faa0a66a7
+published_on: '2026-12-30'
 ---
-
 제주 여행 경비에 택시비가 변수로 떠올랐다.
 새해 한라산 해맞이를 앞두고 안전 경고도 나왔다.
 

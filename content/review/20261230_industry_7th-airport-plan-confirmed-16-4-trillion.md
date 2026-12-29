@@ -7,7 +7,8 @@ kind: 보도자료
 title: 국토부, 제7차 공항개발 종합계획 확정…2030년까지 16조4000억 원 투입
 source_name: ''
 source_url: ''
-summary: 국토교통부가 '제7차 공항개발 종합계획'을 28일 확정했다. 2030년까지 공항에 16조4000억 원을 투입한다. 가덕도신공항은 2035년 개항이 목표다.
+summary: 국토교통부가 '제7차 공항개발 종합계획'을 28일 확정했다. 2030년까지 공항에 16조4000억 원을 투입한다. 가덕도신공항은 2035년
+  개항이 목표다.
 sources:
 - https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795734&pWise=main&pWiseMain=L4
 - https://www.mt.co.kr/estate/2026/12/29/2026122909465413192
@@ -15,10 +16,11 @@ sources:
 - https://www.kyeonggi.com/article/20261229580085
 - https://www.1gan.co.kr/news/articleView.html?idxno=438274
 - https://www.hankookilbo.com/news/article/A2026122909370004085
-status: approved
+status: published
 photo: /img/ai/20261230_industry_7th-airport-plan-confirmed-16-4-trillion.webp
+published_id: c-3681b13fd32c064a4fa175407ed3f8f2dc6d0dd2
+published_on: '2026-12-30'
 ---
-
 국토교통부가 앞으로 5년간의 공항 개발 청사진을 확정했다.
 신공항 건설과 기존 공항 개선에 모두 16조4000억 원을 투입한다.
 인천공항 제3여객터미널과 제5활주로는 신설 시기를 검토하는 단계에 머물렀다.

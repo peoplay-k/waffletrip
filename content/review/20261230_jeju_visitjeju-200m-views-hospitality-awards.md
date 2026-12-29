@@ -7,7 +7,8 @@ kind: 해설
 title: 제주 공식 관광 SNS '비짓제주' 올해 조회 2억 회…관광객 도운 병원·도민엔 감사패
 source_name: ''
 source_url: ''
-summary: 제주 공식 관광 SNS '비짓제주'의 올해 조회 수가 약 2억 회를 기록했다. 반응 수는 349만 회로 지난해의 약 3배다. 제주도와 제주관광공사는 관광객을 도운 병원과 도민에게 감사패를 줬다.
+summary: 제주 공식 관광 SNS '비짓제주'의 올해 조회 수가 약 2억 회를 기록했다. 반응 수는 349만 회로 지난해의 약 3배다. 제주도와
+  제주관광공사는 관광객을 도운 병원과 도민에게 감사패를 줬다.
 sources:
 - https://www.ggnews1.co.kr/news/article.html?no=722615
 - https://www.newsis.com/view/NISX20261229_0003927064
@@ -17,10 +18,11 @@ sources:
 - https://www.newsis.com/view/NISX20261228_0003925360
 - https://m.segye.com/daumview/20261228514074
 - https://www.climatepol.com/news/articleView.html?idxno=40192
-status: approved
+status: published
 photo: /img/ai/20261230_jeju_visitjeju-200m-views-hospitality-awards.webp
+published_id: c-9a111cb42681e168e7ea9d8780fadb6676e2336b
+published_on: '2026-12-30'
 ---
-
 제주도와 제주관광공사가 연말에 두 가지 결산을 내놨다.
 하나는 온라인 숫자, 하나는 현장의 친절이다.
 

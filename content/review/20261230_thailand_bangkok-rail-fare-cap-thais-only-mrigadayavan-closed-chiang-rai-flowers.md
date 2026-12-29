@@ -7,15 +7,17 @@ kind: 해설
 title: 방콕 전철 요금 상한제 1월 시행, 관광객은 제외…므리가다야완 궁전은 무기한 휴관
 source_name: ''
 source_url: ''
-summary: 방콕 전철 8개 노선 요금 상한제가 1월 1일 시작되지만 관광객은 대상이 아니다. 펫차부리의 102년 된 므리가다야완 궁전은 무기한 문을 닫았다. 치앙라이 꽃 축제는 1월 15일까지 열린다.
+summary: 방콕 전철 8개 노선 요금 상한제가 1월 1일 시작되지만 관광객은 대상이 아니다. 펫차부리의 102년 된 므리가다야완 궁전은 무기한
+  문을 닫았다. 치앙라이 꽃 축제는 1월 15일까지 열린다.
 sources:
 - https://thethaiger.com/news/bangkok/bangkok-rail-fare-cap-starts-january-1-thais-only
 - https://e.vnexpress.net/news/travel/places/thailand-s-102-year-old-beachfront-palace-closes-indefinitely-over-lack-of-repair-fund-5160946.html
 - https://thethaiger.com/guides/best-of/lifestyle/chiang-rai-flower-festival
-status: approved
+status: published
 photo: /img/ai/20261230_thailand_bangkok-rail-fare-cap-thais-only-mrigadayavan-closed-chiang-rai-flowers.webp
+published_id: c-0953e100ddabff4dc204110d836049937d61a75d
+published_on: '2026-12-30'
 ---
-
 태국 겨울 여행을 앞두고 알아둘 소식 세 가지다.
 교통비, 휴관, 축제 순서로 짚는다.
 

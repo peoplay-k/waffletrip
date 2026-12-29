@@ -7,17 +7,19 @@ kind: 해설
 title: 다낭공항 활주로·유도로 개보수 착공…2027년 중반 완공 목표
 source_name: ''
 source_url: ''
-summary: 다낭 국제공항 활주로와 유도로 개보수 공사가 28일 착공했다. 총투자액은 1조 4,270억 동이 넘는다. 공사는 관광 성수기와 겹쳐 수개월 이어진다.
+summary: 다낭 국제공항 활주로와 유도로 개보수 공사가 28일 착공했다. 총투자액은 1조 4,270억 동이 넘는다. 공사는 관광 성수기와 겹쳐
+  수개월 이어진다.
 sources:
 - https://www.vietnam.vn/ko/dau-tu-hon-1-400-ty-dong-nang-cap-ha-tang-san-bay-da-nang
 - https://www.vietnam.vn/ko/chi-1-427-ti-dong-cai-tao-duong-bang-san-bay-da-nang-du-kien-hoan-tat-giua-nam-2027
 - https://www.vietnam.vn/ko/hon-1-420-ty-dong-cai-tao-duong-cat-ha-canh-san-bay-da-nang
 - https://www.vietnam.vn/ko/hang-khong-dong-gop-quan-trong-vao-tang-truong-du-lich-da-nang
 - https://www.vietnam.vn/ko/loat-hang-hang-khong-lon-len-ke-hoach-mo-4-duong-bay-thang-an-do-da-nang-trong-nam-2027
-status: approved
+status: published
 photo: /img/ai/20261230_vietnam_danang-airport-runway-renovation-groundbreaking-mid-2027.webp
+published_id: c-e9eee1468862477aa22b42522109d87dd225369e
+published_on: '2026-12-30'
 ---
-
 베트남 중부의 하늘 관문 다낭 국제공항이 활주로 공사에 들어갔다.
 공사 기간이 관광 성수기와 겹친다.
 

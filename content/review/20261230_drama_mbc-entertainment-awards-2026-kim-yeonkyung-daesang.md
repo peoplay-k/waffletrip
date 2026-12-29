@@ -8,7 +8,8 @@ kind: 해설
 title: 김연경, '2026 MBC 방송연예대상' 첫 대상…'신인감독 김연경2' 프로그램상까지
 source_name: ''
 source_url: ''
-summary: 김연경이 '2026 MBC 방송연예대상'에서 첫 대상을 받았다. '신인감독 김연경2'는 프로그램상과 베스트 팀워크상을 함께 가져갔다. 하하는 '올해의 예능인상'을 받았다.
+summary: 김연경이 '2026 MBC 방송연예대상'에서 첫 대상을 받았다. '신인감독 김연경2'는 프로그램상과 베스트 팀워크상을 함께 가져갔다.
+  하하는 '올해의 예능인상'을 받았다.
 sources:
 - https://www.youtube.com/watch?v=6sR06nc73OM
 - https://enews.imbc.com/News/RetrieveNewsInfo/529887
@@ -24,10 +25,11 @@ sources:
 - https://enews.imbc.com/News/RetrieveNewsInfo/529848
 - https://enews.imbc.com/News/RetrieveNewsInfo/529852
 - https://enews.imbc.com/News/RetrieveNewsInfo/529807
-status: approved
+status: published
 photo: /img/ai/20261230_drama_mbc-entertainment-awards-2026-kim-yeonkyung-daesang.webp
+published_id: c-5463da0c339a2440f445f568adf4962a36ef0593
+published_on: '2026-12-30'
 ---
-
 김연경이 올해 MBC 예능의 주인공이 됐다.
 '2026 MBC 방송연예대상'에서 첫 대상을 받았다.
 그가 이끈 '신인감독 김연경2'는 프로그램상까지 차지했다.

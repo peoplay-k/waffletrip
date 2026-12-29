@@ -8,7 +8,8 @@ kind: 해설
 title: '''2026 SBS 연예대상'' 오늘 밤 생방송…유재석·이서진·신동엽·전현무 대상 경쟁'
 source_name: ''
 source_url: ''
-summary: '''2026 SBS 연예대상''이 30일 밤 8시 50분 생방송된다. 대상 후보인 ''올해의 예능인''은 6명이다. 리센느와 베스티가 축하 무대에 오른다.'
+summary: '''2026 SBS 연예대상''이 30일 밤 8시 50분 생방송된다. 대상 후보인 ''올해의 예능인''은 6명이다. 리센느와 베스티가
+  축하 무대에 오른다.'
 sources:
 - https://www.starnewskorea.com/broadcast-show/2026/12/28/2026122814255587832
 - https://www.ppss.kr/news/articleView.html?idxno=328893
@@ -17,10 +18,11 @@ sources:
 - https://ent.sbs.co.kr/news/article.do?article_id=E10010327019
 - https://www.youtube.com/watch?v=YSgcpwn7AWM
 - https://www.hankookilbo.com/news/article/A2026122920570005538
-status: approved
+status: published
 photo: /img/ai/20261230_drama_sbs-entertainment-awards-2026-tonight-nominees.webp
+published_id: c-9869366c5f50d2677c4a8a7d77a02f7db79aee0d
+published_on: '2026-12-30'
 ---
-
 SBS가 올해 예능을 결산하는 시상식을 오늘 밤 연다.
 '2026 SBS 연예대상'은 30일 밤 8시 50분 생방송으로 진행된다.
 대상 트로피를 두고 6명이 경쟁한다.

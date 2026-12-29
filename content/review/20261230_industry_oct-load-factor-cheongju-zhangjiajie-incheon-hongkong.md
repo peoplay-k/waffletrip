@@ -7,14 +7,16 @@ kind: 해설
 title: 청주-장자제, 항공사 3곳으로 늘어난 뒤 탑승률 89.2%…인천-홍콩도 89%
 source_name: ''
 source_url: ''
-summary: 청주-장자제 노선의 10월 평균 탑승률이 89.2%였다. 9월 70.0%에서 19.2%p 올랐다. 인천-홍콩 노선 탑승률도 89%로 상승했다.
+summary: 청주-장자제 노선의 10월 평균 탑승률이 89.2%였다. 9월 70.0%에서 19.2%p 올랐다. 인천-홍콩 노선 탑승률도 89%로
+  상승했다.
 sources:
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500995
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=500959
-status: approved
+status: published
 photo: /img/ai/20261230_industry_oct-load-factor-cheongju-zhangjiajie-incheon-hongkong.webp
+published_id: c-667cfa826201b55b388f02a665c7eaf60407a262
+published_on: '2026-12-30'
 ---
-
 청주-장자제 노선의 탑승률이 한 달 만에 크게 뛰었다.
 운항 항공사가 1곳에서 3곳으로 늘어난 직후다.
 인천-홍콩 노선도 10월 탑승률이 89%로 올라섰다.
