@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '2026 헬로루키' 결선 110분 특별 편성, 올해의 헬로루키 주인공 공개"
+title: EBS '2026 헬로루키' 결선 110분 특별 편성, 올해의 헬로루키 주인공 공개
 source_name: ''
 source_url: ''
-summary: EBS '2026 헬로루키' 결선이 30일 저녁 6시 50분 110분간 방송된다. 올해는 2,028팀이 지원했고 결선에는 6팀이 올랐다. 지소쿠리클럽, 페퍼톤스, 자우림이 축하 무대를 꾸민다.
+summary: EBS '2026 헬로루키' 결선이 30일 저녁 6시 50분 110분간 방송된다. 올해는 2,028팀이 지원했고 결선에는 6팀이 올랐다.
+  지소쿠리클럽, 페퍼톤스, 자우림이 축하 무대를 꾸민다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005765452
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005765452
+status: published
+published_id: c-36e3599eba888ecfc859a3c4be0356f8c80edd6d
+published_on: '2026-12-30'
 ---
-
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 2026 헬로루키
 > 방송 · 2026년 12월 30일(수) 저녁 6시 50분, 110분 특별 편성

@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'서장훈의 이웃집 백만장자' 5천 원 햄버거로 건물 24채, '햄만장자' 송두학 출격"
+title: '''서장훈의 이웃집 백만장자'' 5천 원 햄버거로 건물 24채, ''햄만장자'' 송두학 출격'
 source_name: ''
 source_url: ''
-summary: EBS '서장훈의 이웃집 백만장자'가 30일 밤 9시 55분 방송된다. 5천 원 햄버거를 팔아 건물 24채를 가진 송두학이 나온다. 서장훈과 장예원은 평택 가게에서 일일 알바로 나선다.
+summary: EBS '서장훈의 이웃집 백만장자'가 30일 밤 9시 55분 방송된다. 5천 원 햄버거를 팔아 건물 24채를 가진 송두학이 나온다.
+  서장훈과 장예원은 평택 가게에서 일일 알바로 나선다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005765451
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005765451
+status: published
+published_id: c-2e1ba3466783d0260c62d8692bf167c7c1db6445
+published_on: '2026-12-30'
 ---
-
 > **방송 정보**
 > 채널 · EBS | 프로그램 · 서장훈의 이웃집 백만장자
 > 방송 · 2026년 12월 30일(수) 밤 9시 55분

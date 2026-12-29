@@ -7,13 +7,15 @@ kind: 보도자료
 title: 대만관광청, 김풍·샘 킴·정호영 초청해 타이중·난터우 겨울 여행 콘텐츠 공개
 source_name: ''
 source_url: ''
-summary: 대만관광청이 김풍, 샘 킴, 정호영과 대만 중부 여행 콘텐츠를 만들었다. 세 사람은 타이중과 난터우를 돌았다. 이 여행은 tvN 예능으로 소개된다.
+summary: 대만관광청이 김풍, 샘 킴, 정호영과 대만 중부 여행 콘텐츠를 만들었다. 세 사람은 타이중과 난터우를 돌았다. 이 여행은 tvN 예능으로
+  소개된다.
 sources:
-  - http://www.sisunnews.co.kr/news/articleView.html?idxno=252504
-  - https://www.stardailynews.co.kr/news/articleView.html?idxno=605620
-status: approved
+- http://www.sisunnews.co.kr/news/articleView.html?idxno=252504
+- https://www.stardailynews.co.kr/news/articleView.html?idxno=605620
+status: published
+published_id: c-1f63fb46130730da66807b95f0a4f21296c1dd46
+published_on: '2026-12-30'
 ---
-
 대만관광청이 한국 웹툰 작가 김풍, 셰프 샘 킴과 정호영을 초청해 대만 중부 여행 콘텐츠를 만들었다. 이들이 돌아본 곳은 타이중과 난터우다. 여행 모습은 tvN 예능 프로그램으로 소개된다.
 
 대만관광청은 세 사람과 함께 대만 중부의 겨울 매력을 알린다고 밝혔다. 김풍은 미식가로 알려진 웹툰 작가다. 샘 킴과 정호영은 '흑백요리사'와 '냉장고를 부탁해'로 이름을 알린 셰프다.

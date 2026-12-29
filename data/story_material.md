@@ -43,6 +43,13 @@
 
 ## 하와이
 
+### Hawaii Tourism Authority lean on football games for tourist visit to Kauai Island and future athlete goals
+- 매체 1곳 · KITV Island News  ← 여러 곳이 썼다
+  - KITV Island News: Click here to view this image from kitv.com.
+    https://www.kitv.com/hawaii-tourism-authority-lean-on-football-games-for-tourist-visit-to-kauai-island-and-future/image_96177b8a-5af8-4ad8-a54f-488041816ad3.html
+  - KITV Island News: After hurricanes battered the islands in 2026 and drove visitor numbers down more than 14% on Kauai, state leaders are turning to sports — from NFL stadium prom
+    https://www.kitv.com/news/hawaii-tourism-authority-turns-to-football-to-boost-kauai-tourism-inspire-athletes/article_4386dfd0-b68c-4a2e-b389-0765f42adb58.html
+
 ### First Alert Forecast: High Surf Warning posted for a rising northwest swell, breezy winds expected to persist through the week
 - 매체 1곳 · Hawaii News Now  ← 여러 곳이 썼다
   - Hawaii News Now: On Monday, a band of showers is forecast to drop some rain around mid-morning for Oahu, moving towards the Big Island by the afternoon.
@@ -71,11 +78,11 @@
     https://www.vietnam.vn/ko/vietnam-airlines-tang-tan-suat-bay-chang-dien-bien-ha-noi
 
 ### 호치민시의 수로 관광은 2027년 새해 연휴 기간 동안 많은 관광객을 끌어모으고 있습니다.
-- 매체 2곳 · Vietnam.vn · vietnam.vn  ← 여러 곳이 썼다
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
   - vietnam.vn: 호치민시 - 2027년 새해 연휴 기간 동안 호치민시의 수상 관광 상품은 방문객들이 사이공 강에서 도시의 활기찬 삶을 탐험하고 경험할 수 있도록 유치할 것입니다.
     https://www.vietnam.vn/ko/du-lich-duong-thuy-o-tphcm-hut-khach-dip-tet-duong-lich-2027
-  - Vietnam.vn: 
-    https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb3BpSm9INHMwZ0l0OHFGZDBPRFp1bEhZWXh1c19NQTRqX1Zrc21rNnhOQkkyamV5UWlfZk9ZQW1xSWVxVmJTSTZlTElUQ1dHTTRucEsxakZTNVRHdkpxS1hnbTU3a1lyM0x5eU52SlE1dDRlazJnelV6NHFwbFZCY0dVN0VyN212?oc=5
+  - vietnam.vn: Booking.com의 최신 데이터에 따르면, 2027년 새해 연휴에 베트남 관광객들이 가장 많이 검색한 국내외 여행지는 달랏과 방콕입니다.
+    https://www.vietnam.vn/ko/da-lat-dan-dau-xu-huong-du-lich-dip-tet-duong-lich-2027
 
 ### 일본인 관광객들은 설 연휴 기간 동안 푸꾸옥으로 몰려듭니다.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
@@ -84,15 +91,15 @@
   - vietnam.vn: 푸꾸옥은 2027년 설 연휴 기간 동안 일본인 관광객의 여행 예약이 급증한 여행지 중 하나입니다.
     https://www.vietnam.vn/ko/phu-quoc-hut-khach-nhat-ban-dip-tet-2027-luong-dat-tour-tang-60
 
-### 뉴타운 다낭: 다양한 제품으로 리조트 스타일의 생활 수준을 구현합니다.
+### 또 다른 재벌이 푸꾸옥에 105조 VND가 넘는 규모의 프로젝트를 제안했습니다.
 - 매체 1곳 · vietnam.vn
-  - vietnam.vn: 2027년까지 달성될 경제 및 관광 성장 목표와 인프라 개선 계획은 다낭 부동산 시장에 새로운 전망을 제시하고 있습니다.
-    https://www.vietnam.vn/ko/newtown-da-nang-kien-tao-chuan-song-nghi-duong-voi-he-san-pham-da-dang
+  - vietnam.vn: 탄 아 다이 탄 - 메일랜드는 푸꾸옥에 약 700헥타르 규모의 관광, 리조트 및 엔터테인먼트 도시 지역 조성을 위한 연구를 제안했으며, 예상 총 투자액은 1,055억 VND입니다.
+    https://www.vietnam.vn/ko/them-mot-dai-gia-de-xuat-lam-du-an-hon-105-000-ty-tai-phu-quoc
 
-### “여기가 한국인지 베트남인지” 여행 갔다가 ‘깜짝’…2년 새 점포 43% 늘어난 K편의점
-- 매체 1곳 · 서울경제
-  - 서울경제: 지난달 베트남 하노이를 찾은 20대 A씨는 호텔 앞 편의점을 보고 깜짝 놀랐다. GS25 간판을 단 매장 안에는 삼각김밥과 샌드위치, 도시락은 물론 떡볶이와 어묵까지 진열돼 있었다.
-    https://www.sedaily.com/article/20132105
+### 나트랑 관광청은 자연 교육에 중점을 두고 체험형 상품을 다양화하고 있습니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: vtv8.vtv.vn - 나트랑 관광은 해안 및 섬 관광의 강점을 부각하는 것 외에도 점차 상품을 다각화하여 지역 주민과 관광객을 위한 엔터테인먼트 및 체험 공간을 확대하고 있습니다.
+    https://www.vietnam.vn/ko/du-lich-nha-trang-da-dang-hoa-san-pham-trai-nghiem-gan-voi-giao-duc-thien-nhien
 
 ## 코타키나발루
 
@@ -211,11 +218,6 @@
 
 ## 대만
 
-### 대만관광청, 김풍·샘 킴·정호영과 함께 대만 중부 겨울 여행 매력 소개
-- 매체 1곳 · 시선뉴스
-  - 시선뉴스: 대만관광청이 한국의 인기 웹툰 작가이자 미식가인 김풍과 《흑백요리사》 및 《냉장고를 부탁해》를 통해 아시아 전역에서 큰 인기를 얻고 있는 스타 셰프 셰프 샘 킴, 정호영과 함께 대만 중부의 다채로운 매력을 소개한다. 대만관광청은 해외 관광객의 재방문을 유도하고 대만의 다양한 관광 콘텐츠
-    http://www.sisunnews.co.kr/news/articleView.html?idxno=252504
-
 ### [NNA] 대만 에바항공, 보잉 787 16대 추가 구매 추진
 - 매체 1곳 · 아주경제
   - 아주경제: 대만 대형 항공사 에바항공은 미국 보잉으로부터 여객기 787-9 16대를 추가 구매하기로 이사회에서 결정했다고 23일 발표했다. 구매 금액은 최대 67억5700만.
@@ -234,7 +236,7 @@
 ## 국내
 
 ### 명동관광특구 찾은 오세훈 서울시장
-- 매체 3곳 · 뉴스핌 · 뉴시스 · 연합뉴스  ← 여러 곳이 썼다
+- 매체 4곳 · 뉴스1 · 뉴스핌 · 뉴시스 · 연합뉴스  ← 여러 곳이 썼다
   - 뉴시스: [서울=뉴시스] 김금보 기자 = 오세훈 서울시장이 29일 서울 중구 명동 아트브리즈에서 정책간담회를 마친 후 명동관광특구 거리를 살펴보고 있다. 2026.12.29.
     https://www.newsis.com/view/NISI20261229_0021581868
   - 뉴시스: [서울=뉴시스] 김금보 기자 = 오세훈 서울시장이 29일 서울 중구 명동 아트브리즈에서 정책간담회를 마친 후 명동관광특구 거리를 살펴보고 있다. 2026.12.29.
@@ -243,6 +245,15 @@
     https://mobile.newsis.com/photo/NISI20261229_0021581864
   - 뉴시스: 
     https://www.newsis.com/view/NISI20261229_0021581867
+
+### 안동 서부시장,머무르며 소비하는 시장으로 개선... ‘문화관광형시장 육성사업’선정
+- 매체 3곳 · 경북뉴스 · 안동인터넷신문 · 투어코리아  ← 여러 곳이 썼다
+  - 투어코리아: [투어코리아=유경훈 기자 ] 안동시의 대표 전통시장인 안동서부시장이 2029년까지 확 바뀐다. 중소벤처기업부가 주관하는 ‘2027년 문화관광형시장 육성사업’ 공모에 최종 선정됨에 따라 방문객들이 장을 보고 지역의 먹거리와 문화를 즐기는 시장으로 변모한다.
+    https://www.tournews21.com/news/articleView.html?idxno=151297
+  - 경북뉴스: 안동서부시장, 중기부 ‘2027년 문화관광형시장 육성사업’ 선정
+    https://www.kbnews.kr/news/230455/%EC%95%88%EB%8F%99%EC%84%9C%EB%B6%80%EC%8B%9C%EC%9E%A5-%EC%A4%91%EA%B8%B0%EB%B6%80-%EB%AC%B8%ED%99%94%EA%B4%80%EA%B4%91%ED%98%95%EC%8B%9C%EC%9E%A5-%EC%9C%A1%EC%84%B1%EC%82%AC%EC%97%85-%EC%B5%9C%EC%A2%85-%EC%84%A0%EC%A0%95
+  - 안동인터넷신문: 안동서부시장이 중소벤처기업부가 주관하는 ‘2027년 문화관광형시장 육성사업’ 공모에 최종 선정됐다. 이번 선정에 따라 2027년부터 2029년까지 3년간 국비와 지방비를 포함해 최대 20억 원의 사업비가 투입될 예정이다.
+    https://www.andonginews.com/news/articleView.html?idxno=30053
 
 ### '광주~해남 40분대'…해남군, 관광객 맞이 본격 나선다
 - 매체 3곳 · 뉴스1 · 뉴스핌 · 파이낸셜뉴스  ← 여러 곳이 썼다
@@ -269,14 +280,18 @@
   - 트래블데일리: 부산의 밤이 달라졌다. 어르신들의 쉼터였던 용두산공원에는 캐릭터 팝업스토어를 찾는 젊은이들이 모여들었고 시민들의 여가 공간이던 낙동강변과 다대포 해변에는 야간 마켓과 감성 공연을 즐기는 인파가 몰렸다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73169
 
-### 함양 관광택시 '택함', 사업 한 달 만에 첫 손님…활성화 시동
-- 매체 2곳 · 뉴시스 · 연합뉴스  ← 여러 곳이 썼다
-  - 연합뉴스: (함양=연합뉴스) 박정헌 기자 = 경남 함양군은 지역 관광택시 '함양을 택하다(택함)'가 사업 시작 한 달 만에 첫 손님을 맞이했다고 29일 밝. ..
-    https://www.yna.co.kr/view/AKR20261229109000052
-  - 뉴시스: [함양=뉴시스] 서희원 기자 = 경남 함양군 관광협의회가 운영하는 함양 관광택시 '함양을 택하다(이하 택함)'가 사업 시작 한 달 만에 첫 이용객을 맞이했다고 29일 밝혔다. 첫 이용객은 경남 밀양시에 거주하는 50대 장 모씨로 최근 3시간 자유여행 코스를 이용해 지안재와 오도재, 서암
-    https://www.newsis.com/view/NISX20261229_0003928279
-
 ## 여행업계
+
+### 국민성장펀드, 우주항공·양자산업도 지원…14개 산업으로 확대
+- 매체 4곳 · YTN · 뉴시스 · 연합뉴스 · 헬스조선  ← 여러 곳이 썼다
+  - 연합뉴스: (서울=연합뉴스) 김지연 기자 = 국민성장펀드(첨단전략산업기금) 지원 대상이 우주항공과 양자 산업까지 확대된다.
+    https://www.yna.co.kr/view/AKR20261229112600002
+  - 뉴시스: [서울=뉴시스]이지민 기자 = 국민성장펀드 지원 대상이 인공지능(AI)·반도체·로봇 등에 더해 우주항공·양자까지 14대 첨단전략산업으로 확대된다. 29일 금융위원회에 따르면 국민성장펀드의 지원 대상 산업을 우주항공 및 양자 산업까지 확대하는 내용의 한국산업은행법 시행령 개정안이 이날 국
+    https://www.newsis.com/view/NISX20261229_0003927600
+  - YTN: 국민성장펀드 지원 대상이 우주항공과 양자 산업으로도 확대됩니다. 금융위원회는 이러한 내용의 한국산업은행법 시행령 개정안이 국무회의에서 의결됐다며, 이번 개정으로 지원 대상 산업은 기존 12대 첨단전략산업에서 2개가 신설됐다고 밝혔습니다.
+    https://www.ytn.co.kr/_ln/0102_202612291545013400
+  - 헬스조선: 헬스케어N(헬스케어엔) 모바일 건강/의료 전문가 뉴스 포탈, 보건정책, 병의원, 약사, 제약, 의료IT 뉴스정보
+    https://health.chosun.com/news/dailynews_view.jsp?mn_idx=587213
 
 ### 서울관광재단·120다산콜재단, 관광·행정 안내서비스 협력 강화
 - 매체 3곳 · 뉴스로드 · 이뉴스투데이 · 트래블데일리  ← 여러 곳이 썼다
@@ -286,15 +301,6 @@
     http://www.newsroad.co.kr/news/articleView.html?idxno=70355
   - 트래블데일리: 서울관광재단과 서울특별시 120다산콜재단은 서울을 방문하는 국내·외 관광객의 이용 편의를 높이기 위해 관광과 행정 분야의 전문성을 바탕으로 대면·비대면 안내 서비스를 연계하고 지속적인 업무협력체계를 구축한다. 서울을 찾는 관광객의 정보 수요가 관광지, 축제, 행사 등 관광정보에서 교통,
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73170
-
-### 국민성장펀드, 우주항공·양자산업도 지원…14개 산업으로 확대
-- 매체 3곳 · YTN · 뉴시스 · 연합뉴스  ← 여러 곳이 썼다
-  - 연합뉴스: (서울=연합뉴스) 김지연 기자 = 국민성장펀드(첨단전략산업기금) 지원 대상이 우주항공과 양자 산업까지 확대된다.
-    https://www.yna.co.kr/view/AKR20261229112600002
-  - 뉴시스: [서울=뉴시스]이지민 기자 = 국민성장펀드 지원 대상이 인공지능(AI)·반도체·로봇 등에 더해 우주항공·양자까지 14대 첨단전략산업으로 확대된다. 29일 금융위원회에 따르면 국민성장펀드의 지원 대상 산업을 우주항공 및 양자 산업까지 확대하는 내용의 한국산업은행법 시행령 개정안이 이날 국
-    https://www.newsis.com/view/NISX20261229_0003927600
-  - YTN: 국민성장펀드 지원 대상이 우주항공과 양자 산업으로도 확대됩니다. 금융위원회는 이러한 내용의 한국산업은행법 시행령 개정안이 국무회의에서 의결됐다며, 이번 개정으로 지원 대상 산업은 기존 12대 첨단전략산업에서 2개가 신설됐다고 밝혔습니다.
-    https://www.ytn.co.kr/_ln/0102_202612291545013400
 
 ### 부킹닷컴, 2027년 여행의 새로운 흐름을 이끌 9대 트렌드 발표
 - 매체 2곳 · 트래블데일리 · 호텔앤레스토랑  ← 여러 곳이 썼다
@@ -317,6 +323,13 @@
   - 트래블데일리: 하나투어가 골프 여행과 전문 레슨을 동시에 즐길 수 있는 ‘프로 동반 골프 기획전’을 진행한다. 이번 기획전은 골프 프로를 별도로 섭외하는 번거로움 없이 여행과 전문 레슨을 함께 즐기고자 하는 고객 수요를 반영해 마련됐다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73172
 
+### 커피 대신 차에 빠진 2030… 한강선 ‘야차’, 호텔선 ‘티 오마카세’
+- 매체 1곳 · 동아일보  ← 여러 곳이 썼다
+  - 동아일보: 지난해 식음료 시장을 휩쓸었던 말차 열풍이 올 연말 다양한 차(茶) 관련 제품 출시로 확산되고 있다. 커피전문점들은 호지차와 홍차 등을 활용한 신메뉴를 잇달아 내놓고 있으며 차 전문업체들은 커피 시장에서 인기를 끈 디카페인 제품 개발에 나섰다.
+    https://www.donga.com/news/Culture/article/all/20261229/135284458/1
+  - 동아일보: 지난해 식음료 시장을 휩쓸었던 말차 열풍이 올 연말 다양한 차(茶) 관련 제품 출시로 확산되고 있다. 커피전문점들은 호지차와 홍차 등을 활용한 신메뉴를 잇달아 내놓고 있으며 차 전문업체들은 커피 시장에서 인기를 끈 디카페인 제품 개발에 나섰다.
+    https://www.donga.com/news/Economy/article/all/20261229/135286695/2
+
 ### 안방 평택에서 첫 2연승… KB손해보험, 대한항공 3-1 제압
 - 매체 2곳 · 매일경제 · 중앙일보  ← 여러 곳이 썼다
   - 중앙일보: 안방 첫 승을 거두니 두 번째 승리도 따라왔다. KB손해보험이 대한항공을 꺾고 올 시즌 첫 2연승을 거뒀다.
@@ -336,7 +349,7 @@
   - 베타뉴스: 지난해 아시아태평양경제협력체(APEC) 정상회의가 열린 이후 경북을 찾는 외국인 관광객이 늘고 있다. 경북문화관광공사는 내년 미식과 철도를 연계한 관광상품을 개발하고 체류형 관광 기반을 확대할 계획이다.
     https://www.betanews.net/article/view/beta202612290146
   - 다경뉴스: 
-    https://news.google.com/rss/articles/CBMiREFVX3lxTE5MWmdneFhvb2VsbVQzcWRTb05fakxQLXNGcW5HV3YwNVo5VjQtQ1pwV3puak9TbkZXZlp6Ry1BNmlCaVQy?oc=5
+    http://www.dkitnews.com/534138
 
 ### 이 대통령, ‘제주항공 참사’ 2주기에 “깊이 사죄…의혹 끝까지 밝혀낼 것”
 - 매체 2곳 · 경향신문 · 한겨레  ← 여러 곳이 썼다
@@ -344,13 +357,6 @@
     https://www.hani.co.kr/arti/politics/bluehouse/1294098.html
   - 경향신문: 이재명 대통령이 29일 제주항공 여객기 참사 2주기를 맞아 엑스에 올린 추모사에서 아직 진상 규명이 제대로 이뤄지지 않은 데 대해 사과하고. ..
     https://www.khan.co.kr/article/202612291815001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news
-
-### 시선AI, 인천국제공항 탑승동 AI 얼굴인식 게이트 구축 계약 맺어
-- 매체 2곳 · 디일렉(THE ELEC) · 디지털경제뉴스  ← 여러 곳이 썼다
-  - 디지털경제뉴스: [디지털경제뉴스 박시현 기자] 시선AI가 인천국제공항 탑승동 이동여객확인기기 설치사업에 비전 AI 기반 얼굴인식 게이트를 공급하며, 출국장·탑승구에 이어 탑승동
-    https://www.denews.co.kr/news/articleView.html?idxno=43547
-  - 디일렉(THE ELEC): 인공지능(AI) 기업 시선AI가 인천국제공항 탑승동 이동여객확인기기 설치 사업에 비전 AI 기반 얼굴인식 게이트를 공급한다. 시선 AI는 2023년 1차 인천공항
-    https://www.thelec.kr/news/articleView.html?idxno=67574
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 32건)
 
@@ -591,6 +597,16 @@
   - ER 이코노믹리뷰: ‘어벤져스: 둠스데이’가 12월 28일 하루 9만41명을 동원하며 개봉 이후 13일 연속 박스오피스 1위를 지켰다. 누적 관객수는 467만7808명이다.
     https://www.econovill.com/news/articleView.html?idxno=762587
 
+### 🔥 화제(매체 6곳) [startrip] '천천히 강렬하게' 김설현, 화제성 1위…'민희'로 음원 차트까지 점령
+- 매체 1곳 · 뉴스1
+  - 뉴스1: 
+    https://www.news1.kr/entertain/broadcast-tv/6401992
+
+### 🔥 화제(매체 6곳) [startrip] 김영희 대상 품은 '개그콘서트', 'KBS 연예대상' 5관왕
+- 매체 1곳 · 전자신문
+  - 전자신문: 
+    https://www.etnews.com/20261229000225
+
 ### 🔥 화제(매체 6곳) [startrip] [공식] 유재석, KBS 대상 후보 탈락했는데..SBS선 '올해의 예능인' 선정
 - 매체 1곳 · 스타뉴스
 - 사진(자유 이용, 후보): `![후보 · 사진 Steppinman · CC BY-SA 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/0/0a/Hu_Bo.jpg)`
@@ -624,18 +640,6 @@
   - iMBC 연예: '신인감독 김연경'이 시즌1의 흥행을 넘어 시즌2에서도 눈부신 성과를 거두며 대한민국 예능의 새로운 역사를 써 내려가고 있다. 시청률 조사 기관 닐슨 코리아에 따르면 MBC 예능 프로그램 '신인감독 김연경2' 최종회 시청률은 수도권 가구 기준 6.0%, 분당 최고 시청률은 무려 7.8%
     https://enews.imbc.com/News/RetrieveNewsInfo/529762
 
-### 🔥 화제(매체 3곳) [drama] 넷플릭스 ‘크로스 2’, 공개 하루 만에 1위… 일문일답 공개
-- 매체 2곳 · 재경일보 · 한스경제  ← 여러 곳이 썼다
-  - 한스경제: | 서울=한스경제 김종효 기자 | 넷플릭스 영화 ‘크로스 2’가 공개 하루 만에 ‘오늘 대한민국의 TOP 10 영화’ 1위에 올랐다. 넷플릭스는 29일 이명훈 감독과 배우 황정민, 염정아의 일문일답을 공개했다고 밝혔다.
-    http://www.hansbiz.co.kr/news/articleView.html?idxno=899366
-  - 재경일보: 
-    https://news.jkn.co.kr/post/1207425
-
-### 🔥 화제(매체 3곳) [movie] 영화 파더랜드 개봉 나흘 만에 관객 1만명 돌파
-- 매체 1곳 · 재경일보
-  - 재경일보: 
-    https://news.jkn.co.kr/post/1208307
-
 ---
 거리 121건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
@@ -647,64 +651,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## 말자 할매에게 이런 경사가!!🏆40주년 맞은 KBS연예대상 대상 김영희👏🏻👏🏻👏🏻 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 2,839,335회 · 2일 전
+- 채널 KBS 한국방송 · 조회수 2,868,059회 · 2일 전
 - `@youtube YSgcpwn7AWM` · https://www.youtube.com/watch?v=YSgcpwn7AWM
 
 ## 김영희, KBS 2026 연예대상 대상 수상🎉 [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 2,802,812회 · 2일 전
+- 채널 KBS Entertain · 조회수 2,823,538회 · 3일 전
 - `@youtube LtC7GRjJ0QY` · https://www.youtube.com/watch?v=LtC7GRjJ0QY
 
 ## tvN 2027 드라마 라인업｜새로운 선을 넘을 #즐거움엔tvN
-- 채널 tvN DRAMA · 조회수 2,748,421회 · 6일 전
+- 채널 tvN DRAMA · 조회수 2,767,927회 · 6일 전
 - `@youtube 7ALif5f6TD4` · https://www.youtube.com/watch?v=7ALif5f6TD4
 
 ## Lee Know "KNOW" Trailer
-- 채널 JYP Entertainment · 조회수 2,368,921회 · 7일 전
+- 채널 JYP Entertainment · 조회수 2,385,105회 · 7일 전
 - `@youtube m9c_FyYgxcQ` · https://www.youtube.com/watch?v=m9c_FyYgxcQ
 
 ## 흑백요리사: 요리 계급 전쟁 시즌3 | 공식 예고편 | 넷플릭스
-- 채널 Netflix Korea 넷플릭스 코리아 · 조회수 1,479,235회 · 7일 전
+- 채널 Netflix Korea 넷플릭스 코리아 · 조회수 1,481,535회 · 7일 전
 - `@youtube YiEHZf-4YI4` · https://www.youtube.com/watch?v=YiEHZf-4YI4
 
 ## "저는 아무 것도 아니었어요ㅠ" ☺️ 모두를 코끝 찡하게 만든 정범균의 수상 소감 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 1,140,327회 · 2일 전
+- 채널 KBS 한국방송 · 조회수 1,161,925회 · 2일 전
 - `@youtube Zs9wlSTqvb8` · https://www.youtube.com/watch?v=Zs9wlSTqvb8
 
-## 냉장고를 부탁해 104회 예고편 - 레전드의 등장🔥 (with 페이커&아이유)
-- 채널 JTBC Entertainment · 조회수 986,284회 · 2일 전
-- `@youtube ucq6R19J_zQ` · https://www.youtube.com/watch?v=ucq6R19J_zQ
+## [2026 MBC 방송연예대상] A2O LITE의 축하공연! ＜NEON＞♬, MBC 261229 방송
+- 채널 MBCentertainment · 조회수 765,322회 · 0일 전
+- `@youtube gL50LTKNAbw` · https://www.youtube.com/watch?v=gL50LTKNAbw
 
-## 뭘 그렇게 조심히 접나~ #틈만나면 #유재석 #유연석
-- 채널 SBS Entertainment · 조회수 908,968회 · 6일 전
-- `@youtube JXvL9j9uuJ4` · https://www.youtube.com/watch?v=JXvL9j9uuJ4
+## [2026 MBC 방송연예대상] 곽범X이선민X유영우의 축하공연! ＜LOVE ATTACK + RED RED + 체포하겠어 + BAD＞♬, MBC 261229 방송
+- 채널 MBCentertainment · 조회수 751,611회 · 0일 전
+- `@youtube 6sR06nc73OM` · https://www.youtube.com/watch?v=6sR06nc73OM
 
 ## 삼체: 시즌 2 | 공식 예고편 | 넷플릭스
-- 채널 Netflix Korea 넷플릭스 코리아 · 조회수 597,571회 · 6일 전
+- 채널 Netflix Korea 넷플릭스 코리아 · 조회수 649,070회 · 6일 전
 - `@youtube twz3MjCGD0U` · https://www.youtube.com/watch?v=twz3MjCGD0U
 
-## 박서진X성리X신승태X안성훈X손태진 🕺🪩 뜨겁다 못해 불타는 연예대상 축하 무대 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 444,135회 · 2일 전
-- `@youtube JMSRu-82ygY` · https://www.youtube.com/watch?v=JMSRu-82ygY
-
-## 난 여기서 다 밝히는 선택을 해버려 #런닝맨모음집 #유재석 #양세찬
-- 채널 SBS Entertainment · 조회수 383,617회 · 7일 전
-- `@youtube Pcl6lSIKWjI` · https://www.youtube.com/watch?v=Pcl6lSIKWjI
-
 ## [8화 예고] 찾았다! 덕천의 새로운 A카드✨ 드디어 기회를 얻게 된 '타격천재' 채환이!?🥹 #기프트 EP.8
-- 채널 tvN DRAMA · 조회수 352,869회 · 3일 전
+- 채널 tvN DRAMA · 조회수 353,752회 · 3일 전
 - `@youtube 0qsqll6qubU` · https://www.youtube.com/watch?v=0qsqll6qubU
 
-## [MV] Gwyn Dorado _ Goose's Dream (Kor ver.)(거위의 꿈)
-- 채널 1theK (원더케이) · 조회수 350,162회 · 7일 전
-- `@youtube t3ob_lqe0-c` · https://www.youtube.com/watch?v=t3ob_lqe0-c
+## [운명적 동행 티저] 정치 9단 10년차 귀신의 구애👻 김윤석x김선호 환장의 티키타카 커밍쑨! #의원님이보우하사 EP.0
+- 채널 tvN DRAMA · 조회수 235,798회 · 6일 전
+- `@youtube esaf-s-DLOk` · https://www.youtube.com/watch?v=esaf-s-DLOk
 
-## KBS 2026 연예대상 대상 후보 7인 인터뷰 [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 344,606회 · 2일 전
-- `@youtube NAFxB1xHodY` · https://www.youtube.com/watch?v=NAFxB1xHodY
+## [2026 MBC 방송연예대상] 김민 '남자 신인상' 수상, MBC 261229 방송
+- 채널 MBCentertainment · 조회수 214,495회 · 0일 전
+- `@youtube a7jrkton4yM` · https://www.youtube.com/watch?v=a7jrkton4yM
 
-## 댄싱머신 이영지 #더시즌즈 #성시경의고막남친 | KBS 261225 방송
-- 채널 KBS 한국방송 · 조회수 282,276회 · 3일 전
-- `@youtube t3RlTajmML8` · https://www.youtube.com/watch?v=t3RlTajmML8
+## [85화 예고] 고은설이, 진짜 내 딸... [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 205,880회 · 6일 전
+- `@youtube BBReVodLdyc` · https://www.youtube.com/watch?v=BBReVodLdyc
+
+## ［43회 예고］내 인생에 그런 사랑은 없었다 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 205,106회 · 3일 전
+- `@youtube fzaJyv7ndS8` · https://www.youtube.com/watch?v=fzaJyv7ndS8
+
+## [87화 예고] 이 사람, 날 낳아준 아빠야. [욕망의 덫] | KBS 방송
+- 채널 KBS Drama · 조회수 195,356회 · 4일 전
+- `@youtube _mUNl2b5F9c` · https://www.youtube.com/watch?v=_mUNl2b5F9c
 
 
 
