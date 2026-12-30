@@ -32,7 +32,28 @@
   - 이로운뉴스: 
     https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LRDBKd1l2YjV3Mld1X1R1MUVBdEFEbnZQX1pmaEQ5YkowdFNVbTRDd3k2dVpReDZtNVRheDlLT2hpc1VHdzFXWXUzekJTdG8ybXhSZ2ZEVkdvOXBGTThIX1NZS2FtQ3c?oc=5
 
+### North Kona brush fire burns estimated 1,150 acres, prompts evacuations and road closures
+- 매체 2곳 · Hawaii News Now · KHON2  ← 여러 곳이 썼다
+  - Hawaii News Now: Officials said the fire was threatening more than 2,600 homes in and around Kalaoa.
+    https://www.hawaiinewsnow.com/2026/12/29/evacuations-underway-crews-battle-north-kona-brush-fire/
+  - KHON2: Mandatory evacuations were canceled in North Kona after a brush fire that burned approximately 1,200 acres reached more than 50 percent containment.
+    https://www.khon2.com/hawaii-fires/hawaii-kona-brush-fire-evacuations/
+
 ## 베트남
+
+### 하노이시, 건강검진과 치료를 결합한 10가지 관광 패키지 상품 출시.
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 하노이는 전문 의료 서비스, 전통 의학, 그리고 수도의 문화유산이라는 강점을 활용하여 10개의 의료 관광 및 건강 관리 패키지를 출시했습니다.
+    https://www.vietnam.vn/ko/ha-noi-ra-mat-10-goi-du-lich-ket-hop-kham-chua-benh
+  - vietnam.vn: 하노이는 전문 의료 서비스와 문화 자원, 유산, 여가 활동이라는 강점을 결합하여 고품질 서비스를 요구하는 고객을 대상으로 관광 산업의 성장 가능성을 더욱 넓히고 있습니다.
+    https://www.vietnam.vn/ko/ha-noi-ra-mat-5-mo-hinh-san-pham-du-lich-y-te
+
+### 하노이가 의료 관광 상품을 출시했습니다.
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 12월 30일, 하노이 문화체육관광국은 하노이 보건국 및 관련 부서와 협력하여 "2026년 하노이 의료 관광 및 의료 상품 개발 프로그램"을 하노이에서 개최했습니다.
+    https://www.vietnam.vn/ko/ha-noi-ra-mat-san-pham-du-lich-y-te
+  - vietnam.vn: 12월 30일 오후, 하노이 문화체육관광국은 하노이 보건국 및 기타 관련 부서와 협력하여 "2026년 하노이 의료 관광 및 의료 상품 개발 프로그램"을 개최했습니다. 이는 의료 검진, 치료 및 의료 서비스를 관광 활동과 연계하여 하노이의 관광 상품을 더욱 풍성하게 만드는 첫걸음입니다.
+    https://www.vietnam.vn/ko/ha-noi-ra-mat-san-pham-du-lich-y-te-cham-soc-suc-khoe
 
 ### 20대는 시드니, 40대는 다낭…50대가 반한 여행지는?
 - 매체 2곳 · 데일리한국 · 한국경제  ← 여러 곳이 썼다
@@ -55,18 +76,6 @@
   - vietnam.vn: 2026년 연말, 안장성 푸꾸옥 경제특구는 연중 가장 활기 넘치는 관광 시즌을 맞이했습니다. 러시아, 한국, 체코, 대만(중국), 일본 등 여러 나라에서 온 수만 명의 관광객들이 새해 2027년을 맞이하기 위해 푸꾸옥을 찾으면서 해변, 리조트, 중심가에는 축제 분위기가 가득했습니다.
     https://www.vietnam.vn/ko/phu-quoc-don-song-khach-quoc-te-dip-tet-duong-lich-2027
 
-### 달랏은 2027년 새해 연휴 여행 트렌드를 선도하고 있습니다.
-- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
-  - vietnam.vn: Booking.com의 최신 데이터에 따르면, 2027년 새해 연휴에 베트남 관광객들이 가장 많이 검색한 국내외 여행지는 달랏과 방콕입니다.
-    https://www.vietnam.vn/ko/da-lat-dan-dau-xu-huong-du-lich-dip-tet-duong-lich-2027
-  - vietnam.vn: 달랏은 2027년 새해 연휴 기간 동안 베트남 관광객들이 가장 많이 검색한 국내 여행지 1위에 올랐습니다.
-    https://www.vietnam.vn/ko/da-lat-dan-dau-xu-huong-tim-kiem-du-lich-dip-tet-duong-lich-2027
-
-### 베트남 하늘길 '활짝'…국내 항공사 취항 러시
-- 매체 1곳 · 재외동포신문
-  - 재외동포신문: 한·베트남 간 인적·경제적 교류가 활발해지면서 ‘베트남 하늘길’이 빠르게 넓어지고 있다. 겨울철 따뜻한 휴양지를 찾는 관광 수요와 현지 비즈니스 출장 수요가 맞물리면서 국내 저비용항공사(LCC)들이 베트남 주요 거점과 지방공항발 노선을 앞다퉈 확대하고 나섰다.
-    https://www.dongponews.net/news/articleView.html?idxno=62646
-
 ## 코타키나발루
 
 ### Flood evacuees in Terengganu drop to 3,312
@@ -82,6 +91,11 @@
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: 12월 28일부터 29일까지, 토 부 닌 루앙프라방 성 당위원회 위원 겸 문화체육관광부 부장이 이끄는 대표단이 라오스 루앙프라방 성에서 전통 종이 제작 기술 보존 및 진흥과 지역사회 관광 개발의 연계 경험에 대한 조사 및 연구를 실시했습니다.
     https://www.vietnam.vn/ko/khao-sat-nghe-lam-giay-truyen-thong-gan-voi-phat-trien-du-lich-cong-dong-tai-tinh-luang-prabang-lao
+
+### 라오스여행 비엔티안 호텔 추천 아바니+ 라넥상 비엔티안 호텔 아침 조식 후기 (라오스 호텔/라오스가볼만한곳)
+- 매체 1곳 · 네이트뷰
+  - 네이트뷰: 
+    https://view.nate.com/travel/view/439283/
 
 ## 제주
 
@@ -104,17 +118,28 @@
   - 트래블데일리: 제주특별자치도와 제주관광공사는 제주 공식 관광 SNS ‘비짓제주(Visit Jeju)’의 올해 조회 수는 약 2억 회를 기록했다. 반응 수는 349만 회로, 지난해보다 약 3배 증가했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73167
 
+### 육지 갈 비행기표 구하기 힘든 제주도민, ‘전용 좌석’ 추진
+- 매체 1곳 · 동아일보
+  - 동아일보: 제주에서 항공기 ‘좌석 할당제’와 ‘도민 우선 예약제’ 도입이 추진된다. 30일 제주특별자치도에 따르면 제주도는 내년 도비 3000만 원을 투입해 ‘긴급 항공이동권 보장 연구용역’을 추진한다.
+    https://www.donga.com/news/Society/article/all/20261230/135293519/2
+
 ### [사설] 항공좌석 ‘도민 우선 예약제’ 성사 여부 ‘주목’
 - 매체 1곳 · 제주일보
   - 제주일보: 제주특별자치도가 항공좌석 부족에 따른 도민 불편을 해소하기 위해 ‘좌석할당제’와 ‘도민 우선 예약제’ 도입을 검토, 성사 여부에 이목이 쏠리고 있다. 제주도는 최근 ‘제주 항공좌석 공급 안정화 태스크포스(TF)’ 3차 회의를 열고 도민 긴급 항공이동권 보장 방안 등을 논의했다.
     http://www.jejunews.com/news/articleView.html?idxno=2229774
 
-### 5년째 1300만명대 갇힌 제주관광…1400만명 돌파 또 무산
-- 매체 1곳 · 제주일보
-  - 제주일보: 올해 제주를 찾는 관광객이 1400만명을 넘지 못하게 됐다. 30일 제주특별자치도에 따르면 올해 들어 지난 28일까지 제주 방문 관광객은 1368만3802명으로 잠정 집계됐다.
-    http://www.jejunews.com/news/articleView.html?idxno=2229763
-
 ## 일본
+
+### 클룩, 2027년 일본 여행 키워드 ‘A.G.A.I.N’ 발표
+- 매체 4곳 · 브레이크뉴스 · 열린뉴스통신 · 지디넷코리아 · 호텔앤레스토랑  ← 여러 곳이 썼다
+  - 호텔앤레스토랑: 전 세계 숙박·교통·액티비티 예약 플랫폼 클룩(Klook)이 2026년 일본 여행 상품 예약 데이터를 바탕으로 2027년 일본 여행 트렌드를 전망하는 키워드 ‘A.G.A.I.N’을 30일 발표했다.
+    https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22746
+  - 지디넷코리아: 클룩이 올해 일본 여행 상품 예약 데이터를 분석해 내년 일본 여행 트렌드 키워드 'A.G.A.I.N'을 발표했다. 올해 1월 1일~이달 20일 기준 일본 상품 예약 건수는 전년 동기 대비 약 31% 늘었으며, 클룩 해외여행 상품 예약 10건 중 6건을 일본 상품이 차지했다.
+    https://zdnet.co.kr/view/?no=20261230103602
+  - 열린뉴스통신: (서울=열린뉴스통신) 최선혜 기자 = 여행 예약 플랫폼 클룩(Klook)이 2027년에도 도쿄와 오사카 등 일본 주요 도시의 여행 수요가 이어지는 가운데 소도시와 섬 지역으로 여행 반경이 확대될 것으로 전망했다. 신규 테마파크 어트랙션과 국제행사도 일본 재방문을 유도하는 요인이 될 것으
+    https://www.onews.tv/news/articleView.html?idxno=294960
+  - 브레이크뉴스: 
+    http://breaknews.com/1265534
 
 ### 전 연령대 ‘일본’ 싹쓸이···트리니티항공, 올해 여행 패턴 공개
 - 매체 3곳 · 로이슈 · 이뉴스투데이 · 이코노미사이언스  ← 여러 곳이 썼다
@@ -124,15 +149,6 @@
     https://www.e-science.co.kr/news/articleView.html?idxno=143413
   - 로이슈: 올해 트리니티항공 탑승객은 전 연령대에서 일본 주요 도시를 선호한 것으로 나타났다. 동반 인원별로는 1인 여행객의 경우 일본과 장거리 노선, 가족 단위 여행객은 동남아 등 휴양지 이용 비중이 두드러졌다.
     https://www.lawissue.co.kr/view.php?ud=2026123016505660267191f6c6e_12
-
-### 클룩, 2027년 일본 여행 키워드 ‘A.G.A.I.N’ 발표
-- 매체 3곳 · 열린뉴스통신 · 지디넷코리아 · 호텔앤레스토랑  ← 여러 곳이 썼다
-  - 호텔앤레스토랑: 전 세계 숙박·교통·액티비티 예약 플랫폼 클룩(Klook)이 2026년 일본 여행 상품 예약 데이터를 바탕으로 2027년 일본 여행 트렌드를 전망하는 키워드 ‘A.G.A.I.N’을 30일 발표했다.
-    https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22746
-  - 지디넷코리아: 클룩이 올해 일본 여행 상품 예약 데이터를 분석해 내년 일본 여행 트렌드 키워드 'A.G.A.I.N'을 발표했다. 올해 1월 1일~이달 20일 기준 일본 상품 예약 건수는 전년 동기 대비 약 31% 늘었으며, 클룩 해외여행 상품 예약 10건 중 6건을 일본 상품이 차지했다.
-    https://zdnet.co.kr/view/?no=20261230103602
-  - 열린뉴스통신: (서울=열린뉴스통신) 최선혜 기자 = 여행 예약 플랫폼 클룩(Klook)이 2027년에도 도쿄와 오사카 등 일본 주요 도시의 여행 수요가 이어지는 가운데 소도시와 섬 지역으로 여행 반경이 확대될 것으로 전망했다. 신규 테마파크 어트랙션과 국제행사도 일본 재방문을 유도하는 요인이 될 것으
-    https://www.onews.tv/news/articleView.html?idxno=294960
 
 ### 파라타항공, 2026년 인천~삿포로 노선 탑승률 1위…고기비빔밥 기내식 인기
 - 매체 2곳 · 핀포인트뉴스 · 한국경제  ← 여러 곳이 썼다
@@ -196,6 +212,11 @@
   - 이로운뉴스: [서울호비 : 허승규 이사]대만관광청이 대만을 다시 찾는 여행자에게 내놓은 답은 수도 타이베이가 아니라 대만 중부 타이중과 난터우 였다. 대만관광청은 웹툰 작가
     https://www.erounews.kr/news/articleView.html?idxno=6005
 
+### 대만 국립고궁박물원, 해외 관람객 중 한국인 1위
+- 매체 1곳 · 애플경제
+  - 애플경제: 대만을 찾는 한국 관광객들이 현지 먹거리뿐 아니라 역사와 문화유산에도 높은 관심을 보이고 있다. 대만의 대표적인 문화 관광 명소인 국립고궁박물원(National Palace Museum)의 2026년 해외 관람객 가운데 한국인이 가장 높은 비중을 차지한 것으로 나타났다.
+    https://www.apple-economy.com/news/articleView.html?idxno=80931
+
 ## 국내
 
 ### 부산, 야간관광 4년의 결실
@@ -208,6 +229,15 @@
     http://breaknews.com/1265077
   - 메트로신문: 부산시와 부산관광공사가 해안가에 집중됐던 야간관광의 무대를 원도심과 서부산까지 넓히면서 연간 프로그램 참여 인원이 30만명을 넘어섰다. 부산관광공사는 2023년부터 올해까지 4년간 야간관광 특화도시 조성사업을 통해 총 23개 프로그램을 운영한 결과 누적 참여 인원이 7
     https://www.metroseoul.co.kr/article/20261229501051
+
+### 다낭은 2027년 초 국내 여행지 검색 순위에서 상위권을 차지했습니다.
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 다낭시 관광진흥센터는 Booking.com의 데이터를 인용하여, 2027년 설 연휴 기간 동안 혼자 여행하는 사람들에게는 다낭이 4위, 커플 여행객에게는 5위를 차지했다고 밝혔습니다.
+    https://www.vietnam.vn/ko/da-nang-lot-top-diem-den-noi-dia-duoc-tim-kiem-dip-dau-nam-2027
+  - vietnam.vn: 다낭시 관광진흥센터의 정보에 따르면, Booking.com이 12월 29일에 발표한 자료를 기준으로, 2027년 새해 연휴 기간 동안 베트남 관광객들이 숙박 시설을 찾을 때 가장 많이 검색한 국내 여행지 10곳 중 다낭이 5위를 차지했습니다.
+    https://www.vietnam.vn/ko/da-nang-lot-top-10-diem-den-noi-dia-duoc-khach-viet-tim-kiem-nhieu-nhat-dip-tet-duong-lich-2027
+  - vietnam.vn: (CLO) 다낭은 2027년 새해 연휴 기간 동안 베트남 관광객들에게 여전히 인기 있는 여행지이며, Booking.com의 숙박 검색량 기준으로 전국 5위를 차지했습니다.
+    https://www.vietnam.vn/ko/da-nang-vao-top-5-diem-den-noi-dia-duoc-tim-kiem-nhieu-nhat-dip-tet-duong-lich-2027
 
 ### 평창군, 외국인 관광객 유치 여행사에 인센티브
 - 매체 3곳 · 신아일보 · 연합뉴스 · 한국언론포털통신사  ← 여러 곳이 썼다
@@ -236,15 +266,6 @@
   - 매일신문: 부산도시공사 아르피나에 조성된 1인 캡슐형 베드 객실. [사.
     https://www.imaeil.com/page/view/2026123003284496068
 
-### 안동서부시장, 중기부 문화관광형시장 육성사업 최종 선정
-- 매체 3곳 · 경북뉴스 · 대경일보 · 안동인터넷신문  ← 여러 곳이 썼다
-  - 경북뉴스: 안동서부시장, 중기부 ‘2027년 문화관광형시장 육성사업’ 선정
-    https://www.kbnews.kr/news/230455/%EC%95%88%EB%8F%99%EC%84%9C%EB%B6%80%EC%8B%9C%EC%9E%A5-%EC%A4%91%EA%B8%B0%EB%B6%80-%EB%AC%B8%ED%99%94%EA%B4%80%EA%B4%91%ED%98%95%EC%8B%9C%EC%9E%A5-%EC%9C%A1%EC%84%B1%EC%82%AC%EC%97%85-%EC%B5%9C%EC%A2%85-%EC%84%A0%EC%A0%95
-  - 안동인터넷신문: 안동서부시장이 중소벤처기업부가 주관하는 ‘2027년 문화관광형시장 육성사업’ 공모에 최종 선정됐다. 이번 선정에 따라 2027년부터 2029년까지 3년간 국비와 지방비를 포함해 최대 20억 원의 사업비가 투입될 예정이다.
-    https://www.andonginews.com/news/articleView.html?idxno=30053
-  - 대경일보: 안동시 대표 전통시장인 안동서부시장이 중소벤처기업부가 주관하는 ‘2027년 문화관광형시장 육성사업’ 공모에 최종 선정됐다. 이번 선정에 따라 2027년부터 2029년까지 3년간 국비와 지방비를 포함해 최대 20억 원의 사업비가 투입된다.
-    https://www.dkilbo.com/news/articleView.html?idxno=566349
-
 ## 여행업계
 
 ### 법무부 출입국 홈피도 뚫렸다
@@ -262,6 +283,20 @@
     https://www.pinpointnews.co.kr/news/articleView.html?idxno=519049
   - 트래블데일리: 노랑풍선은 2027년 ‘붉은 양의 해’를 맞아 한 해 연휴 일정을 미리 확인하고 최적의 여행 상품을 선점할 수 있는 ‘2027 빨간 날엔 떠나요! ’ 기획전을 오픈했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73180
+
+### 울주군, 대한민국 '최고의 여행지' 대상…2년 연속 10대 여행지
+- 매체 2곳 · 연합뉴스 · 투어코리아  ← 여러 곳이 썼다
+  - 연합뉴스: (울산=연합뉴스) 장영은 기자 = 울산 울주군은 '2026 레일로드+ 어워드'에서 대한민국 '최고의 여행지' 대상을 받으며 2년 연속 대한민국 ...
+    https://www.yna.co.kr/view/AKR20261230060900057
+  - 투어코리아: [투어코리아=김교환 기자] 울산 울주군이 '2026 레일로드+ 어워드'에서 대상을 받아 2년 연속 대한민국 10대 여행지에 선정됐다. 레일로드+ 어워드는 철도·여행 전문 매거진 '레일로드+'가 주최하고 한경트래블이 주관한다.
+    https://www.tournews21.com/news/articleView.html?idxno=151441
+
+### 구찌 CEO “우리가 고객들에게 바가지” “소비자들 소처럼 착취해야” 발언에 논란
+- 매체 1곳 · 경향신문  ← 여러 곳이 썼다
+  - 경향신문: 이탈리아 패션 브랜드 구찌와 모회사 케링 그룹 최고경영자들의 발언이 유출돼 논란이 벌어지고 있다. 이탈리아 일간 코리에레 델라 세라는 30일 프란체스카 벨레티니 구찌 CEO가 "우리 브랜드가 고객들에게 바가지를 씌웠다"고 말한 것에 대해 사과했다고 전했다.
+    https://www.khan.co.kr/article/202612302231001
+  - 경향신문: 이탈리아 패션 브랜드 구찌와 모회사 케링 그룹 최고경영자들의 발언이 유출돼 논란이 벌어지고 있다. 이탈리아 일간 코리에레 델라 세라는 30일 프란체스카 벨레티니 구찌 CEO가 "우리 브랜드가 고객들에게 바가지를 씌웠다"고 말한 것에 대해 사과했다고 전했다.
+    https://www.khan.co.kr/article/202612302231001
 
 ### 네타냐후, 총리 관저 퇴거 거부…신임 총리는 호텔 생활
 - 매체 2곳 · 아시아경제 · 연합뉴스  ← 여러 곳이 썼다
@@ -305,21 +340,7 @@
   - 미주중앙일보: 30일 인천국제공항 제1여객터미널이 여행객들로 붐비고 있다. 방한 관광객 증가와 환승 수요 확대로 올해 인천공항 이용객은 7900만명을 넘어섰다.
     https://www.koreadaily.com/article/20261230070240101
 
-### 웅진프리드라이프 웅진프리드웨딩, 2026 소비자만족 브랜드 대상 3년 연속 1위
-- 매체 2곳 · TTL뉴스 · 동아일보  ← 여러 곳이 썼다
-  - TTL뉴스: 웅진프리드라이프의 웨딩 전문 브랜드 웅진프리드웨딩이 웨딩서비스 부문에서 3년 연속 1위에 오르며 브랜드 경쟁력을 다시 한 번 입증했다. 예비부부를 위한 맞춤형 결혼 준비 지원에 그치지 않고 프리미엄 웨딩홀 사업까지 발을 넓히며 서비스 외연을 키우고 있다.
-    http://www.ttlnews.com/news/articleView.html?idxno=3176764
-  - 동아일보: 웰니스 온천 호텔·리조트 브랜드 ‘문강유황온천호텔’이 JY네트워크에서 주최하고 동아일보가 후원하는 ‘2026 소비자만족 브랜드 대상’ 온천호텔리조트 부문에서 1위를 수상했다. 문강유황온천호텔은 ‘달빛도 쉬어가는 치유의 터’라는 브랜드 철학을 바탕으로 입욕과 숙박, 미식…
-    https://www.donga.com/news/Economy/article/all/20261230/135290878/1
-
-### 새해부터 100Wh 초과 보조배터리 기내 반입 불가…"연말 출국객 귀국 때도 주의해야"
-- 매체 1곳 · 뉴시스  ← 여러 곳이 썼다
-  - 뉴시스: [서울=뉴시스]김민성 기자 = 내년부터 국내 항공사들이 기내 화재 예방을 위해 보조배터리 반입 허용 용량을 기존 160Wh(와트시)에서 100Wh로 낮춘다. 30일 항공업계에 따르면 대한항공과 제주항공, 트리니티항공(옛 티웨이항공) 등 국내 항공사들은 최근 홈페이지를 통해 내년 1월 1
-    https://www.newsis.com/view/NISX20261229_0003928130
-  - 뉴시스: 내년부터 국내 항공사들이 기내 화재 예방을 위해 보조배터리 반입 허용 용량을 기존 160Wh(와트시)에서 100Wh로 낮춘다.
-    https://mobile.newsis.com/photo/NISI20261230_0021582097
-
-## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 35건)
+## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 36건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
@@ -327,6 +348,9 @@
 - [2026-12-31·일본] 일본 여행의 끝없는 인기…2027년에도 이 정도라고?
   2027년에도 일본 여행의 인기가 이어질 전망이다. 오사카와 도쿄 등 주요 도시를 중심으로 견고한 수요가 뒷받침되는 가운데 소도시와 섬 지역의 여행상품 예약도 늘
   https://www.traveltimes.co.kr/news/articleView.html?idxno=501021
+- [2026-12-31·여행업계] 중국 무비자 연장…2027년 재모객 시동 건 여행사? [주간 여행산업 동향]
+  여행사 부문골프 여행에 1대3 프로 레슨 결합하나투어가 골프 여행과 전문 레슨을 결합한 ‘프로 동반 골프 기획전’을 진행한다. 김소이·박래성 프로 등 참가 프로
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=501018
 - [2026-12-30·여행업계] AI 에이전트가 항공권을 무한 조회하는 시대...골머리 앓는 GDS
   “인천-LA 왕복 항공권 실시간 가격 좀 계속 체크해 줘. 날짜는 3월 14일 출발~17일 귀국이고, 앞뒤로 하루 이틀 정도는 변동되어도 괜찮아.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=501014
@@ -470,9 +494,6 @@
 - ✅ [2026-12-17·여행업계] MICE 인력양성 교육 4,000명 돌파…인기 비결은?
   한국MICE협회의 인력양성 교육에 올해까지 누적 4,000명 이상이 참여했다. 특히 청년 대상 교육에서는 지원자가 지난해보다 두 배 이상 늘어난 과정도 있었다.
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500949
-- ✅ [2026-12-16·일본] “역사상 처음” 일본 관광 새 역사 쓴 한국인 1,000만 명
-  일본을 찾은 한국인 여행객 수가 사상 처음으로 연간 1,000만 명을 돌파했다. 일본 인바운드 시장에서 단일 국가·지역의 방문객 수가 1,000만 명을 넘어선 것도 이번이 처음이다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500951
 
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
@@ -531,10 +552,10 @@
   - 머니투데이: 오케스트라의 풍성한 울림과 극적인 에너지를 두 대의 피아노로 만나는 무대가 마련된다. 영음예술기획이 주최하는 '장혜원 & 제이슨 배 피아노 듀오 연주회'가 오는 2027년 1월 10일 오후 2시 예술의전당 인춘아트홀서 열린다.
     https://www.mt.co.kr/living/2026/12/30/2026123022141047602
 
-### [stage] 서울 오는 RCO, 정명훈·정경화 한 무대에
-- 매체 1곳 · 한국경제
-  - 한국경제: 서울 오는 RCO, 정명훈·정경화 한 무대에, 2027년 볼만한 공연 '노트르담 드 파리' 국내 초연 연극 무대 오르는 하루키 소설
-    https://www.hankyung.com/article/2026123019551
+### [stage] KBS 중계석 최근 방송은 클래식 공연 중심
+- 매체 1곳 · 재경일보
+  - 재경일보: 
+    https://news.jkn.co.kr/post/1213475
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 39개 확인, 사진 줄 0개)
@@ -604,7 +625,7 @@
     https://enews.imbc.com/News/RetrieveNewsInfo/529911
 
 ---
-거리 114건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 117건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -614,64 +635,64 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## 김영희, KBS 2026 연예대상 대상 수상🎉 [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 2,859,669회 · 3일 전
+- 채널 KBS Entertain · 조회수 2,871,472회 · 4일 전
 - `@youtube LtC7GRjJ0QY` · https://www.youtube.com/watch?v=LtC7GRjJ0QY
 
 ## tvN 2027 드라마 라인업｜새로운 선을 넘을 #즐거움엔tvN
-- 채널 tvN DRAMA · 조회수 2,786,805회 · 7일 전
+- 채널 tvN DRAMA · 조회수 2,801,797회 · 7일 전
 - `@youtube 7ALif5f6TD4` · https://www.youtube.com/watch?v=7ALif5f6TD4
 
 ## [2026 MBC 방송연예대상] A2O LITE의 축하공연! ＜NEON＞♬, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 2,016,027회 · 1일 전
+- 채널 MBCentertainment · 조회수 2,314,069회 · 1일 전
 - `@youtube gL50LTKNAbw` · https://www.youtube.com/watch?v=gL50LTKNAbw
 
 ## [2026 MBC 방송연예대상] 소연(SOYEON) X 기안84의 축하공연! ＜퇴사할게여＞♬, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 1,412,056회 · 1일 전
+- 채널 MBCentertainment · 조회수 1,672,388회 · 1일 전
 - `@youtube 4mcaQquALkA` · https://www.youtube.com/watch?v=4mcaQquALkA
 
 ## [2026 MBC 방송연예대상] 곽범X이선민X유영우의 축하공연! ＜LOVE ATTACK + RED RED + 체포하겠어 + BAD＞♬, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 1,355,516회 · 1일 전
+- 채널 MBCentertainment · 조회수 1,447,619회 · 1일 전
 - `@youtube 6sR06nc73OM` · https://www.youtube.com/watch?v=6sR06nc73OM
 
 ## [1월 5일 예고] ‘현실판 이익준’ 유영명, 외면받는 소아의료 최전선 지키는 백의의 히어로🩺
-- 채널 SBS Entertainment · 조회수 681,249회 · 1일 전
+- 채널 SBS Entertainment · 조회수 763,361회 · 1일 전
 - `@youtube 7JDrmAT9I98` · https://www.youtube.com/watch?v=7JDrmAT9I98
 
-## [2026 MBC 방송연예대상] 허경환의 축하공연! ＜있는데＞♬, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 549,110회 · 1일 전
-- `@youtube 6tE46wJTd-o` · https://www.youtube.com/watch?v=6tE46wJTd-o
+## [2026 MBC 방송연예대상] 원이, 이선민, 유영우 '베스트 커플상' 수상, MBC 261229 방송
+- 채널 MBCentertainment · 조회수 592,073회 · 1일 전
+- `@youtube 1010HAk19QY` · https://www.youtube.com/watch?v=1010HAk19QY
 
 ## [2026 MBC 방송연예대상] 김연경 '대상' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 502,740회 · 1일 전
+- 채널 MBCentertainment · 조회수 523,816회 · 1일 전
 - `@youtube A9ZhhjpD8tA` · https://www.youtube.com/watch?v=A9ZhhjpD8tA
 
+## 40주년 특별판 ＜봉숭아 학당＞ [2026 KBS연예대상] | KBS 261226 방송
+- 채널 KBS Entertain · 조회수 514,392회 · 4일 전
+- `@youtube YmJ2ZB5zZq0` · https://www.youtube.com/watch?v=YmJ2ZB5zZq0
+
+## 베스티, 사랑스러운 매력이 돋보이는 축하무대 ＜연애의 조건＞🎵
+- 채널 SBS Entertainment · 조회수 464,621회 · 0일 전
+- `@youtube FFYEXthwB94` · https://www.youtube.com/watch?v=FFYEXthwB94
+
 ## [2026 MBC 방송연예대상] 김민 '남자 신인상' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 431,730회 · 1일 전
+- 채널 MBCentertainment · 조회수 454,879회 · 1일 전
 - `@youtube a7jrkton4yM` · https://www.youtube.com/watch?v=a7jrkton4yM
 
-## “급격한 신분상승에 적응이 안 돼…” 😆 장항준이 밝히는 2027 신년 계획 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 419,023회 · 3일 전
-- `@youtube 8AuhubFrExI` · https://www.youtube.com/watch?v=8AuhubFrExI
-
-## KBS 2026 연예대상 대상 후보 7인 인터뷰 [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 362,145회 · 3일 전
-- `@youtube NAFxB1xHodY` · https://www.youtube.com/watch?v=NAFxB1xHodY
-
 ## [8화 예고] 찾았다! 덕천의 새로운 A카드✨ 드디어 기회를 얻게 된 '타격천재' 채환이!?🥹 #기프트 EP.8
-- 채널 tvN DRAMA · 조회수 356,702회 · 4일 전
+- 채널 tvN DRAMA · 조회수 357,332회 · 4일 전
 - `@youtube 0qsqll6qubU` · https://www.youtube.com/watch?v=0qsqll6qubU
 
 ## [2026 MBC 방송연예대상] 허경환 '남자 최우수상 - 쇼·버라이어티 부문' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 322,758회 · 1일 전
+- 채널 MBCentertainment · 조회수 351,107회 · 1일 전
 - `@youtube b7eRc_6T1aI` · https://www.youtube.com/watch?v=b7eRc_6T1aI
 
-## [신인감독 김연경2] 지민경의 천둥 백어택!👍 하늘을 가르는 한 방에 터지는 짜릿함, MBC 261227 방송
-- 채널 MBCentertainment · 조회수 276,637회 · 3일 전
-- `@youtube eGjPsOv5-0o` · https://www.youtube.com/watch?v=eGjPsOv5-0o
+## [영예의 대상] “모든 순간이 감사합니다” 유재석, 대상 수상🎉
+- 채널 SBS Entertainment · 조회수 334,135회 · 0일 전
+- `@youtube OFT-S-uCdLM` · https://www.youtube.com/watch?v=OFT-S-uCdLM
 
-## [운명적 동행 티저] 정치 9단 10년차 귀신의 구애👻 김윤석x김선호 환장의 티키타카 커밍쑨! #의원님이보우하사 EP.0
-- 채널 tvN DRAMA · 조회수 238,893회 · 7일 전
-- `@youtube esaf-s-DLOk` · https://www.youtube.com/watch?v=esaf-s-DLOk
+## [신인감독 김연경2] 지민경의 천둥 백어택!👍 하늘을 가르는 한 방에 터지는 짜릿함, MBC 261227 방송
+- 채널 MBCentertainment · 조회수 278,643회 · 3일 전
+- `@youtube eGjPsOv5-0o` · https://www.youtube.com/watch?v=eGjPsOv5-0o
 
 
 

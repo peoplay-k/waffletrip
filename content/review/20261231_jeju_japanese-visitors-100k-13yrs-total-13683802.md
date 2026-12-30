@@ -7,17 +7,19 @@ kind: 해설
 title: 제주 찾은 일본인 관광객 13년 만에 10만 명 돌파…전체 방문객은 1400만 명 또 못 넘어
 source_name: ''
 source_url: ''
-summary: 올해 제주를 찾은 일본인 관광객이 10만58명으로 13년 만에 10만 명을 넘었다. 지난해 같은 기간보다 22.7% 늘었다. 전체 방문객은 1368만3802명으로 5년째 1300만 명대에 머문다.
+summary: 올해 제주를 찾은 일본인 관광객이 10만58명으로 13년 만에 10만 명을 넘었다. 지난해 같은 기간보다 22.7% 늘었다. 전체
+  방문객은 1368만3802명으로 5년째 1300만 명대에 머문다.
 sources:
-  - https://www.newsis.com/view/NISX20261230_0003929031
-  - https://www.yna.co.kr/view/AKR20261230053400056
-  - https://www.jemin.com/news/articleView.html?idxno=856257
-  - https://www.headlinejeju.co.kr/news/articleView.html?idxno=604628
-  - https://www.jejunews.com/news/articleView.html?idxno=2229763
-status: approved
+- https://www.newsis.com/view/NISX20261230_0003929031
+- https://www.yna.co.kr/view/AKR20261230053400056
+- https://www.jemin.com/news/articleView.html?idxno=856257
+- https://www.headlinejeju.co.kr/news/articleView.html?idxno=604628
+- https://www.jejunews.com/news/articleView.html?idxno=2229763
+status: published
 photo: /img/ai/20261217_jeju_japanese-visitors-100k-domestic-recovery.webp
+published_id: c-1d8da4220df4dd318d12be9a305eb072a8fb3d60
+published_on: '2026-12-31'
 ---
-
 올해 제주를 찾은 일본인 관광객이 13년 만에 연간 10만 명을 넘어섰다. 같은 기간 전체 방문객은 1368만 명으로 5년째 1300만 명대에 머물렀다.
 
 제주도는 30일 올해 들어 28일까지 제주를 찾은 일본인 관광객이 10만58명으로 집계됐다고 밝혔다. 지난해 같은 기간 8만1515명보다 1만8543명, 22.7% 늘었다.

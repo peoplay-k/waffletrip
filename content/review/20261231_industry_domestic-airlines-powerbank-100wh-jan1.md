@@ -7,14 +7,16 @@ kind: 해설
 title: 국내 항공사도 1월 1일부터 보조배터리 기내 반입 100Wh로 낮춘다
 source_name: ''
 source_url: ''
-summary: 대한항공·제주항공·트리니티항공이 내년 1월 1일부터 보조배터리 반입 기준을 100Wh로 낮춘다. 지금까지는 160Wh까지 가져갈 수 있었다. 일본항공과 전일본공수도 같은 날부터 같은 기준을 적용한다.
+summary: 대한항공·제주항공·트리니티항공이 내년 1월 1일부터 보조배터리 반입 기준을 100Wh로 낮춘다. 지금까지는 160Wh까지 가져갈 수
+  있었다. 일본항공과 전일본공수도 같은 날부터 같은 기준을 적용한다.
 sources:
-  - https://www.newsis.com/view/NISX20261229_0003928130
-  - https://www.yna.co.kr/view/AKR20261229047000009
-status: approved
+- https://www.newsis.com/view/NISX20261229_0003928130
+- https://www.yna.co.kr/view/AKR20261229047000009
+status: published
 photo: /img/ai/20261230_japan_powerbank-100wh-arrival-card-law-matsuyama.webp
+published_id: c-b8fe2e0fda3462879f11a9b6e7736cbee8b8de99
+published_on: '2026-12-31'
 ---
-
 국내 항공사들이 내년 1월 1일부터 기내에 들고 탈 수 있는 보조배터리 용량을 100Wh 이하로 낮춘다. 기내 화재를 막기 위한 조치다.
 
 30일 항공업계에 따르면 대한항공, 제주항공, 트리니티항공(옛 티웨이항공)은 최근 홈페이지에 강화된 반입 기준을 공지했다. 기존 상한은 160Wh였다.

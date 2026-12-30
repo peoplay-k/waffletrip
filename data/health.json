@@ -433,9 +433,9 @@
     },
     {
       "date": "2026-12-31",
-      "collected": 4152,
-      "published": 185,
-      "ours": 2,
+      "collected": 4138,
+      "published": 297,
+      "ours": 5,
       "failed_sources": [
         "guam_pdn",
         "kr_hotelavia",
