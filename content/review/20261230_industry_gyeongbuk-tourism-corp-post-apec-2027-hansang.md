@@ -7,12 +7,15 @@ kind: 해설
 title: 경북문화관광공사, APEC 이후 외국인 관광 확대…2027년 미식·철도 연계 상품 개발
 source_name: ''
 source_url: ''
-summary: 경북문화관광공사는 경주 APEC 정상회의 이후 경북을 찾는 외국인이 늘고 있다고 밝혔다. 내년에는 미식과 철도를 연계한 관광상품을 만든다. 체류형 관광 기반도 넓히고, '경북 한상'을 추진한다.
+summary: 경북문화관광공사는 경주 APEC 정상회의 이후 경북을 찾는 외국인이 늘고 있다고 밝혔다. 내년에는 미식과 철도를 연계한 관광상품을
+  만든다. 체류형 관광 기반도 넓히고, '경북 한상'을 추진한다.
 sources:
 - https://www.betanews.net/article/view/beta202612290146
 - https://biz.heraldcorp.com/article/10983568
 - https://www.gmilbo.net/news/article.html?no=81961
-status: approved
+status: published
+published_id: c-3c0ba88cee47e4c3c667915e9b8e9ece4ccad515
+published_on: '2026-12-30'
 ---
 경북문화관광공사가 경주 APEC 정상회의 이후 높아진 관심을 체류형 관광으로 잇는다. 내년에는 미식과 철도를 연계한 상품을 개발하고, '경북 한상'을 추진한다.
 

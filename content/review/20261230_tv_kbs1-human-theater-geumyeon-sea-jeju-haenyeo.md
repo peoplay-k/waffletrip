@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'인간극장' 연말 마지막 회, 여든둘 상군 해녀 송금연 씨의 '금연의 바당'"
+title: '''인간극장'' 연말 마지막 회, 여든둘 상군 해녀 송금연 씨의 ''금연의 바당'''
 source_name: ''
 source_url: ''
-summary: KBS1 '인간극장' '금연의 바당'이 31일 오전 7시 50분 이어진다. 제주 서귀포 삼달리의 상군 해녀 송금연 씨 부부 이야기다. 12월 28일부터 1월 1일까지 닷새간 방송된다.
+summary: KBS1 '인간극장' '금연의 바당'이 31일 오전 7시 50분 이어진다. 제주 서귀포 삼달리의 상군 해녀 송금연 씨 부부 이야기다.
+  12월 28일부터 1월 1일까지 닷새간 방송된다.
 sources:
 - https://program.kbs.co.kr/1tv/culture/human
-status: approved
+status: published
+published_id: c-2b9df13635a3ac7238a66239fb42a999547b1792
+published_on: '2026-12-30'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 연작 · 금연의 바당

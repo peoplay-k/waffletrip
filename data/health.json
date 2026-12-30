@@ -433,11 +433,12 @@
     },
     {
       "date": "2026-12-30",
-      "collected": 4114,
-      "published": 857,
-      "ours": 35,
+      "collected": 4110,
+      "published": 918,
+      "ours": 38,
       "failed_sources": [
         "guam_pdn",
+        "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",

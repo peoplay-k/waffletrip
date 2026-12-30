@@ -43,6 +43,11 @@
 
 ## 하와이
 
+### 허니문리조트, 호텔이 곧 여행지가 되는 와이키키 신혼 호텔 4곳 소개
+- 매체 1곳 · 이로운뉴스
+  - 이로운뉴스: 
+    https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LRDBKd1l2YjV3Mld1X1R1MUVBdEFEbnZQX1pmaEQ5YkowdFNVbTRDd3k2dVpReDZtNVRheDlLT2hpc1VHdzFXWXUzekJTdG8ybXhSZ2ZEVkdvOXBGTThIX1NZS2FtQ3c?oc=5
+
 ### Evacuation underway as crews battle North Kona brush fire
 - 매체 1곳 · Hawaii News Now  ← 여러 곳이 썼다
   - Hawaii News Now: A North Kona fire has prompted the evacuation of Kaloko Heights. A shelter has opened at the West Hawaii Civic Center.
@@ -116,6 +121,13 @@
 
 ## 코타키나발루
 
+### Flood evacuees in Terengganu drop to 3,312
+- 매체 1곳 · New Straits Times  ← 여러 곳이 썼다
+  - New Straits Times: KUALA TERENGGANU: The number of flood evacuees at temporary relief centres in Terengganu dropped to 3,312 people from 883 families as at 10pm today.
+    https://www.nst.com.my/news/regional/2026/12/1608728/flood-evacuees-terengganu-drop-3312
+  - New Straits Times: KUALA TERENGGANU: The number of flood evacuees in three districts in Terengganu dropped to 2,615 people from 697 families as of 4pm today.
+    https://www.nst.com.my/news/nation/2026/12/1609183/terengganu-flood-evacuees-drop-2615-3330-across-3-districts
+
 ### Malaysians stranded in Kashmir struggle to secure new flights home
 - 매체 1곳 · New Straits Times  ← 여러 곳이 썼다
   - New Straits Times: KUALA LUMPUR: A group of Malaysian tourists still stranded in Kashmir, India, are struggling to secure new flights home due to limited seat availability in conj
@@ -175,6 +187,15 @@
 
 ## 일본
 
+### 대한항공, 인천~기타큐슈 신규 취항…규슈 6개 도시 연결
+- 매체 3곳 · 교통뉴스 · 리뷰타임스 · 머니스톰  ← 여러 곳이 썼다
+  - 머니스톰: 대한항공이 내년 2월 일본 기타큐슈에 신규 취항하며 규슈 지역 취항 도시를 6곳으로 늘린다. 대한항공은 내년 2월 1일부터 3월 27일까지 인천~기타큐슈 노선에 정
+    https://www.moneystorm.kr/news/articleView.html?idxno=9944
+  - 교통뉴스: 대한항공, 인천~히로시마 신규 취항에 에어버스 A321neo 투입, 주 7회 매일 운항해대한항공이 인천국제공항 제2여객터미널에서 히로시마 신규 취항 기념행사를 가
+    https://www.cartvnews.com/news/articleView.html?idxno=703133
+  - 리뷰타임스: 대한항공은 내년 2월 1일부터 3월 27일까지 인천발 일본 기타큐슈 노선에 정기성 전세기를 매일 운항한다고 24일 밝혔다. 기타큐슈는 대한항공이 새로 연결하는 규
+    https://www.reviewtimes.co.kr/news/articleView.html?idxno=13823
+
 ### 파라타항공, 2026년 인천~삿포로 노선 탑승률 1위…고기비빔밥 기내식 인기
 - 매체 2곳 · 핀포인트뉴스 · 한국경제  ← 여러 곳이 썼다
   - 핀포인트뉴스: 파라타항공이 30일 2026년 주요 노선별 탑승률과 기내식 선호도를 공개했다. 올해 인천~삿포로 노선의 평균 탑승률이 97.16%로 가장 높았다.
@@ -202,13 +223,6 @@
     https://www.newspim.com/news/view/20261230000293
   - 브릿지경제: 올해 트리니티항공 이용객의 여행 수요가 연령대와 동반 인원에 따라 뚜렷한 차이를 보인 것으로 나타났다. 트리니티항공은 올해 탑승객 데이터를 기반으로 분석한 여행 트렌드를 30일 공개했다.
     https://www.viva100.com/article/20261230500218
-
-### [항공 레이더] 트리니티항공·에어서울, 일본 수요 공략…여행 트렌드 분석·요나고 증편
-- 매체 2곳 · 뉴스1 · 더밸류뉴스  ← 여러 곳이 썼다
-  - 더밸류뉴스: 항공업계가 일본 노선을 중심으로 한 여행 수요 대응에 속도를 내고 있다. 트리니티항공은 2026년 탑승객 데이터를 분석해 연령대·동반 인원별 인기 여행지와 기내식 순위를 소개했고, 에어서울은 인천~요나고 노선을 주 7회로 증편해 첫날 탑승률 99.1%를 기록했다.
-    https://www.thevaluenews.co.kr/news/204910
-  - 뉴스1: 
-    https://www.news1.kr/industry/general-industry/6403131
 
 ## 태국
 
@@ -554,7 +568,7 @@
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
 ### [stage] 아트센터인천, ‘2027 신년음악회’ 개최
-- 매체 10곳 · 경인매일 · 기호일보 · 내외경제TV · 녹색경제신문 · 브릿지경제 · 서남투데이 · 인천게릴라뉴스 · 인천자치신문 (연수신문) · 재외동포신문 · 한국공공정책신문
+- 매체 11곳 · 경인매일 · 기호일보 · 내외경제TV · 녹색경제신문 · 브릿지경제 · 서남투데이 · 시사뉴스 · 인천게릴라뉴스 · 인천자치신문 (연수신문) · 재외동포신문 · 한국공공정책신문
   - 인천자치신문 (연수신문): 오스트리아 빈의 정통 왈츠와 경쾌한 폴카 선율이 2027년 새해의 문을 활짝 연다. 인천광역시(시장 박찬대) 인천경제자유구역청(청장 김종철) 아트센터인천은 오는 2027년 1월 20일 오후 7시 30분 콘서트홀에서 ‘2027 ACI 신년음악회: 빈 요한 슈트라우스 오케스트라’ 공연을 개
     http://www.yeonsu.info/news/articleView.html?idxno=57645
   - 경인매일: 오스트리아 빈의 음악적 전통을 계승해 온 빈 요한 슈트라우스 오케스트라가 인천을 찾아 왈츠의 우아한 선율과 폴카의 경쾌한 리듬으로 2027년 새해를 장식한다. 인천
@@ -620,7 +634,7 @@
     http://www.gimhaenews.co.kr/news/articleView.html?idxno=54704
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 37개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 37개 확인, 사진 줄 2개)
 
 ### 🔥 화제(매체 27곳) [startrip] [속보] MBC 연예대상 대상 김연경
 - 매체 8곳 · bnt뉴스 · iMBC 연예 · 경향신문 · 스타뉴스 · 아주경제 · 연합뉴스 · 톱스타뉴스 · 한국경제  ← 여러 곳이 썼다
@@ -675,6 +689,7 @@
 
 ### 🔥 화제(매체 6곳) [startrip] [공식] 유재석, KBS 대상 후보 탈락했는데..SBS선 '올해의 예능인' 선정
 - 매체 1곳 · 스타뉴스
+- 사진(자유 이용, 후보): `![후보 · 사진 Steppinman · CC BY-SA 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/0/0a/Hu_Bo.jpg)`
   - 스타뉴스: '국민 MC' 방송인 유재석이 KBS에서 연예대상 후보에조차 이름을 올리지 못했지만 SBS에선 대상 트로피를 놓고 경쟁한다. SBS는 28일 올해 SBS 예능을 총결산하는 '2026 SBS 연예대상'의 '올해의 예능인' 6인을 공개했다.
     https://www.starnewskorea.com/broadcast-show/2026/12/28/2026122814255587832
 
@@ -686,7 +701,7 @@
     https://enews.imbc.com/News/RetrieveNewsInfo/529911
 
 ---
-거리 123건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 125건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -695,65 +710,65 @@
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
 (검색어 34개 · 고른 영상 15개)
 
-## 말자 할매에게 이런 경사가!!🏆40주년 맞은 KBS연예대상 대상 김영희👏🏻👏🏻👏🏻 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 2,899,899회 · 3일 전
-- `@youtube YSgcpwn7AWM` · https://www.youtube.com/watch?v=YSgcpwn7AWM
-
 ## 김영희, KBS 2026 연예대상 대상 수상🎉 [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 2,841,933회 · 3일 전
+- 채널 KBS Entertain · 조회수 2,843,991회 · 3일 전
 - `@youtube LtC7GRjJ0QY` · https://www.youtube.com/watch?v=LtC7GRjJ0QY
 
 ## tvN 2027 드라마 라인업｜새로운 선을 넘을 #즐거움엔tvN
-- 채널 tvN DRAMA · 조회수 2,776,817회 · 7일 전
+- 채널 tvN DRAMA · 조회수 2,777,702회 · 7일 전
 - `@youtube 7ALif5f6TD4` · https://www.youtube.com/watch?v=7ALif5f6TD4
 
 ## Lee Know "KNOW" Trailer
-- 채널 JYP Entertainment · 조회수 2,403,953회 · 7일 전
+- 채널 JYP Entertainment · 조회수 2,405,330회 · 7일 전
 - `@youtube m9c_FyYgxcQ` · https://www.youtube.com/watch?v=m9c_FyYgxcQ
 
 ## [2026 MBC 방송연예대상] A2O LITE의 축하공연! ＜NEON＞♬, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 1,402,200회 · 1일 전
+- 채널 MBCentertainment · 조회수 1,469,375회 · 1일 전
 - `@youtube gL50LTKNAbw` · https://www.youtube.com/watch?v=gL50LTKNAbw
 
 ## 💌슈돌 최초 공개💌 하루에게 쌍둥이 동생이 생겼습니다💙 세 아이의 아빠가 된 심형탁 그리고 하루와 함께 한 힙량리에서의 하루까지! | 슈퍼맨이 돌아왔다 KBS 261223 방송
-- 채널 KBS 슈퍼맨이 돌아왔다 · 조회수 1,199,521회 · 6일 전
+- 채널 KBS 슈퍼맨이 돌아왔다 · 조회수 1,200,270회 · 6일 전
 - `@youtube idy-swOSer4` · https://www.youtube.com/watch?v=idy-swOSer4
 
 ## "저는 아무 것도 아니었어요ㅠ" ☺️ 모두를 코끝 찡하게 만든 정범균의 수상 소감 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 1,197,047회 · 3일 전
+- 채널 KBS 한국방송 · 조회수 1,199,412회 · 3일 전
 - `@youtube Zs9wlSTqvb8` · https://www.youtube.com/watch?v=Zs9wlSTqvb8
 
 ## [2026 MBC 방송연예대상] 곽범X이선민X유영우의 축하공연! ＜LOVE ATTACK + RED RED + 체포하겠어 + BAD＞♬, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 1,109,037회 · 1일 전
+- 채널 MBCentertainment · 조회수 1,139,280회 · 1일 전
 - `@youtube 6sR06nc73OM` · https://www.youtube.com/watch?v=6sR06nc73OM
 
-## 예능인들 고막 다 녹아버려…☺️ 연예대상도 단숨에 콘서트로 만들어버리는 성시경 #태양계 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 1,057,696회 · 3일 전
-- `@youtube AAYQpg3XxIM` · https://www.youtube.com/watch?v=AAYQpg3XxIM
-
 ## [2026 MBC 방송연예대상] 소연(SOYEON) X 기안84의 축하공연! ＜퇴사할게여＞♬, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 870,363회 · 1일 전
+- 채널 MBCentertainment · 조회수 935,761회 · 1일 전
 - `@youtube 4mcaQquALkA` · https://www.youtube.com/watch?v=4mcaQquALkA
 
 ## 40주년 특별판 ＜봉숭아 학당＞ [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 487,289회 · 3일 전
+- 채널 KBS Entertain · 조회수 488,653회 · 3일 전
 - `@youtube YmJ2ZB5zZq0` · https://www.youtube.com/watch?v=YmJ2ZB5zZq0
 
-## [2026 MBC 방송연예대상] 원이, 이선민, 유영우 '베스트 커플상' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 478,994회 · 1일 전
-- `@youtube 1010HAk19QY` · https://www.youtube.com/watch?v=1010HAk19QY
-
 ## [2026 MBC 방송연예대상] 김연경 '대상' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 444,810회 · 1일 전
+- 채널 MBCentertainment · 조회수 454,441회 · 1일 전
 - `@youtube A9ZhhjpD8tA` · https://www.youtube.com/watch?v=A9ZhhjpD8tA
 
 ## [2026 MBC 방송연예대상] 포토월 라이브 MBC Entertainment Awards PHOTO WALL Live
-- 채널 MBCentertainment · 조회수 416,086회 · 1일 전
+- 채널 MBCentertainment · 조회수 416,991회 · 1일 전
 - `@youtube 6HrUvIbSMQU` · https://www.youtube.com/watch?v=6HrUvIbSMQU
 
-## “급격한 신분상승에 적응이 안 돼…” 😆 장항준이 밝히는 2027 신년 계획 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 411,920회 · 3일 전
-- `@youtube 8AuhubFrExI` · https://www.youtube.com/watch?v=8AuhubFrExI
+## [2026 MBC 방송연예대상] 허경환의 축하공연! ＜있는데＞♬, MBC 261229 방송
+- 채널 MBCentertainment · 조회수 396,284회 · 1일 전
+- `@youtube 6tE46wJTd-o` · https://www.youtube.com/watch?v=6tE46wJTd-o
+
+## [2026 MBC 방송연예대상] 김민 '남자 신인상' 수상, MBC 261229 방송
+- 채널 MBCentertainment · 조회수 373,029회 · 1일 전
+- `@youtube a7jrkton4yM` · https://www.youtube.com/watch?v=a7jrkton4yM
+
+## [8화 예고] 찾았다! 덕천의 새로운 A카드✨ 드디어 기회를 얻게 된 '타격천재' 채환이!?🥹 #기프트 EP.8
+- 채널 tvN DRAMA · 조회수 355,533회 · 3일 전
+- `@youtube 0qsqll6qubU` · https://www.youtube.com/watch?v=0qsqll6qubU
+
+## [신인감독 김연경2] 지민경의 천둥 백어택!👍 하늘을 가르는 한 방에 터지는 짜릿함, MBC 261227 방송
+- 채널 MBCentertainment · 조회수 274,975회 · 2일 전
+- `@youtube eGjPsOv5-0o` · https://www.youtube.com/watch?v=eGjPsOv5-0o
 
 
 
@@ -912,6 +927,27 @@ EBS 결선 진출 6팀의 환희와 다짐! 본선 마지막 현장 공개
 [261226] 지식채널e 스틸컷.zip
 [261226] 지식채널e 스틸모음 (월요일은 
 
+## SBS 2026 SBS 예능 결산 — 12/30 방송
+- 출처: SBS 보도자료(예능) · https://programs.sbs.co.kr/special/sbspr/board/65175?cmd=view&board_no=9603
+- 보도자료 제목: [2026 SBS 예능 결산] 미우새 ‘10주년’·런닝맨’ 800회‘→‘비서진’ 1억 6천만 뷰! '예능 명가' 저력 보여준 SBS 예능
+
+미우새 ‘10주년’·런닝맨’ 800회‘→‘비서진’ 1억 6천만 뷰
+레귤러부터 시즌제 예능까지! 시청률+화제성 다 잡은 2026 SBS 예능
+‘2026 SBS 연예대상’, 오늘(30일) 밤 8시 50분
+2026년 SBS 예능은 시즌제 예능의 흥행과 장수 예능의 저력, 신규 예능의 과감한 도전이 어우러지며 단연 돋보이는 한 해를 보냈다. 끊임없이 변화하는 콘텐츠 시장 속에서도 시청률과 화제성을 동시에 잡으며 ‘예능 명가’의 명맥을 이어온 SBS 예능의 한 해를 돌아봤다.
+▶ 올해도 흥행한 시즌제 예능의 압도적 화제성 – ‘우발2’, ‘틈만나면,’, ‘비서진’
+지난해 대한민국에 발라드 열풍을 일으킨 ‘우리들의 발라드’는 올해 시즌 2로 돌아왔다.첫 방송 전부터 티저 및 선공개 영상 누적 조회수 1,000만 뷰를 돌파하며 시즌2에서도 흥행 공식을 이어갔다. ‘철학소녀’ 김소연이 최종 우승을 차지한 파이널 방송은 분당 최고 시청률 6.8%까지 치솟았으며, 첫 방송부터 종영까지 11주 연속 월요 예능 2049 시청률 1위를 놓치지 않았다.
+유재석과 유연석의 ‘틈만나면,’은 어느덧 다섯 번째 시즌을 맞았다. 꾸준한 인기를 이어갔다. 장나라와 김혜윤이 출연한 지난 22일 방송은 수도권 가구 시청률 5.0%, 분당 최고 시청률 6.7%, 2049 시청률 1.7%로 시즌5 자체 최고 기록을 다시 한번 갈아치웠으며, 시즌5 첫 방송 이후 19주 연속 동시간대 예능·교양 전체 1위 자리를 굳건히 지켰다.
+디지털과 OTT에서의 활약도 두드러졌다. 이서진과 김광규의 ‘무엇이든 해줄지니 – 비서진’은 넷플리스 ‘오늘 대한민국의 TOP 10 시리즈’ 예능 1위에 이어 공식 주간 차트 TOP 10에도 이름을 올렸다. 특히 시즌2 관련 디지털 클립 누적 조회수만 1억 6천만뷰를 넘어섰으며, 두 시즌 합산 조회수는 3억 5천만 뷰를 돌파했다.
+▶ 굳건한 레귤러 예능의 저력 – ‘미우새’, ‘런닝맨’, ‘골때녀’, ‘동상이몽2’
+올해도 SBS의 일요일은 굳건했다. 2016년 첫 방송을 시작해 올해 8월 10주년을 맞은 ‘미운 우리 새끼’는 배우 윤미라, 이범수, 강예원, 가수 김장훈, 린, 남규리 등 새로운 ‘미우새’를 꾸준히 발굴해 화제를 모으며 여전히 일요 예능 강자의 입지를 지키고 있다. 또한, ‘합숙맞선’ 패러디로 색다른 재미를 선사하는가 하면, 10주년 기념 브랜드관을 오픈하는 등 끊임없는 변화와 도전으로 시청자들의 사랑을 이어가고 있다.
+국내 최장수 버라이어티 ‘런닝맨’ 역시 지난 4월 방송 800회를 돌파한 데 이어 지난 27일 방송은 6년 만에 돌아온 ‘불꽃 튀는 스토브리그’ 레이스가 펼쳐져 류현진, 이대호가 출연해 눈길을 끌었다. 이날 방송은 2049 시청률 2.2%로 동시간대 예능 1위를 차지하며 여전한 일요 간판 예능임을 입증했다.
+여자 축구 열풍을 일으킨 ‘골 때리는 그녀들’은 올해도 끊임없는 도전과 변화를 이어갔다. 팀 재편과 대대적인 선수 이적, 경기 룰 개정으로 한층 높아진 경기력을 선보인 리부트 시즌은 첫 방송 직후 넷플릭스 국내 시리즈 종합 2위에 오른 데 이어 2049 시청률 동시간대 전체 1위를 기록하며 ‘국민 스포츠 예능’의 저력을 입증했다. 여기에 한국 예능 최초로 핸드볼에 도전하며 스포츠 예능의 영역을 한층 넓혔다. 새로운 도약을 위해 재정비에 나선 ‘골 때리는 그녀들’은 오는 1월 13일 수요일 밤 9시, 역대급 스케일의 새 리그로 돌아온다. 3년여 만에 창단되는 신생팀 ‘FC히트트롯’과 새로운 감독진의 합류 등 대대적인 변화를 예고한 ‘골 때리는 그녀들’이 2027년 또 어떤 돌풍을 일으킬지 기대를 모은다.
+8년간 월요일 밤을 지켜온 대표 부부 예능 ‘동상이몽2 – 너는 내 운명’은 화요일로의 시간대 이동에도 굳건한 ‘2049 시청률’ 동시간대 1위를 기록 중이다. 홍경민·김유나 부부가 출연한 8월 11일 방송은 분당 최고 시청률 5.8%를 기록했다.
+▶ 도전은 계속된다! 장르 불문한 신규 예능 론칭도 이어져
+지난해 ‘섬총각 영웅’으로 화제를 모았던 임영웅은 올해 ‘산골총각 영웅’으로 돌아와 소탈한 산골 생활과 귀 호강 라이브를 선보이며 또 한 번 임영웅표 힐링 예능을 완성했다. 분당 최고 시청률 6.5%와 넷플릭스 국내 일간 예능 1위를 기록함과 동시에 출연자 임영웅은 방송 첫 주 굿데이터코퍼레이션이 발표한 6월 4주 차 TV·OTT 비드라마 출연자 화제성 TOP 10에 안착했다.
+기존의 틀을 깬 신규 예능들의 도전도 이어졌다. 법륜스님과 다섯 손님의 인도 여행기를 담은 ‘법륜로드 : 스님과 손님’은 첫 방송 직후 넷플릭스 국내 시리즈 종합 4위, 예능 부문 1위에 안착했다. 법륜스님과 노홍철, 이상윤, 이주빈, 이기택, 우찬의 특별한 인도 여행을 통해 시청자들에게 따듯한 위로를 남긴 5월 26일 방송에서는 분당 최고 시청률 3.9%와 화요 예능 2049 시청률 1위를 기록하며 SBS 힐링 예능의 경쟁력을 
+
 ## KBS1 인간극장 — 12/31 07:50 방송
 - 출처: KBS 미리보기 · https://program.kbs.co.kr/1tv/culture/human
 - 보도자료 제목: [인간극장] 12월 31일 예고편 / 07:50 방송
@@ -928,8 +964,6 @@ EBS 결선 진출 6팀의 환희와 다짐! 본선 마지막 현장 공개
 - 출처: SBS 보도자료(드라마) · https://programs.sbs.co.kr/special/sbspr/board/65174?cmd=view&board_no=343374
 - 보도자료 제목: [2026 SBS 연기대상] 2차 티저 공개! 임지연·소지섭·김지원·장나라, 베일 벗은 대상 후보 4인!
 - 유튜브 예고(공식 SBS 스브스 Drama): `@youtube 0r7UTn8cMxg` — [2차 티저] 임지연×소지섭×김지원×장나라, 대상은 누구인가?_‘2026 SBS 연기대상’ 12/31[목] 방송
-- 사진(자유 이용, 출연자 소지섭): `![소지섭 · 사진 Marie Claire Korea · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/7/71/So_Ji-sub_in_May_2025.png)`
-- 사진(자유 이용, 출연자 김지원): `![김지원 · 사진 K-POPIT 케이팝잇 TV10 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/e/ed/Kim_Jiwon_%EA%B9%80%EC%A7%80%EC%9B%90_Airport_Departure_May_2025.png)`
 
 ‘2026 SBS 연기대상’ 2차 티저 공개!
 임지연·소지섭·김지원·장나라, 베일 벗은 대상 후보 4인!
@@ -979,3 +1013,5 @@ K-할매의 아이다호 극한 효도 여행
 EBS <왔다! 내 손주> ‘천하의 K-할매도 이별은 어려워! 세반아, 세필아! 우리 또 만나자’ 편는 오는 12월 31일(목) 밤 9시 55분에 EBS 1TV에서 방송되며, EBS 홈페이지에서 다시 볼 수 있다.
 *관련 사진은 EBS 기관 홈페이지(about.ebs.co.kr)-사이버홍보실-하이라이트, 해당 방
 
+---
+수집 실패: MBC 목록: timed out

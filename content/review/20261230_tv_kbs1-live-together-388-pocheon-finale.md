@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'황신혜의 같이 삽시다' 388회, 포천 살이 마지막 송년 만찬과 '싱글즈 Awards'"
+title: '''황신혜의 같이 삽시다'' 388회, 포천 살이 마지막 송년 만찬과 ''싱글즈 Awards'''
 source_name: ''
 source_url: ''
-summary: KBS1 '황신혜의 같이 삽시다' 388회가 30일 저녁 7시 40분 방송된다. 싱글즈가 포천 살이를 마치며 이웃을 초대해 송년 만찬을 연다. 올해 1월 시작한 동거의 마지막 이야기다.
+summary: KBS1 '황신혜의 같이 삽시다' 388회가 30일 저녁 7시 40분 방송된다. 싱글즈가 포천 살이를 마치며 이웃을 초대해 송년 만찬을
+  연다. 올해 1월 시작한 동거의 마지막 이야기다.
 sources:
 - https://program.kbs.co.kr/1tv/enter/livetogether
-status: approved
+status: published
+published_id: c-52a8a72d7fbf6533b7fb37018911c47730d09c5e
+published_on: '2026-12-30'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 황신혜의 같이 삽시다 | 회차 · 388회
