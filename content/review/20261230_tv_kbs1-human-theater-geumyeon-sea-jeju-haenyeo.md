@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-2b9df13635a3ac7238a66239fb42a999547b1792
 published_on: '2026-12-30'
+photo: /img/ai/20261224_jeju_haenyeo-village-stay-2700-visitors.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 연작 · 금연의 바당

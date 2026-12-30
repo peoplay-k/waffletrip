@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-52a8a72d7fbf6533b7fb37018911c47730d09c5e
 published_on: '2026-12-30'
+photo: /img/ai/20261202_tv_kbs1-living-together-384-myeongseongsan.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 황신혜의 같이 삽시다 | 회차 · 388회

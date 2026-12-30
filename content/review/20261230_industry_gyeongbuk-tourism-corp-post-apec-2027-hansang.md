@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-3c0ba88cee47e4c3c667915e9b8e9ece4ccad515
 published_on: '2026-12-30'
+photo: /img/ai/20261114_industry_daegu-gyeongbuk-medical-tourism-xian.webp
 ---
 경북문화관광공사가 경주 APEC 정상회의 이후 높아진 관심을 체류형 관광으로 잇는다. 내년에는 미식과 철도를 연계한 상품을 개발하고, '경북 한상'을 추진한다.
 
