@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-a6ab7e4628c028f31e95141e39d1dc6eef562553
 published_on: '2026-12-31'
+photo: /img/ai/20261217_tv_ebs-wassda-grandson-us-idaho-grandma.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 왔다! 내 손주

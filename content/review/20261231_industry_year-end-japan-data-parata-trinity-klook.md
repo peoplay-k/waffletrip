@@ -20,6 +20,7 @@ sources:
 status: published
 published_id: c-64830de8b29afbeb6580b96a11bf2e7af75f0e9a
 published_on: '2026-12-31'
+photo: /img/ai/20261126_japan_klook-year-end-onsen-snow-hotels.webp
 ---
 저비용항공사 두 곳과 여행 예약 플랫폼 한 곳이 30일 올해 이용 데이터를 나란히 내놓았다. 세 곳이 가리킨 행선지는 모두 일본이었다.
 
