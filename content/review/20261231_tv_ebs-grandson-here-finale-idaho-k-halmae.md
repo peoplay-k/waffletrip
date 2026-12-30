@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'왔다! 내 손주' 아이다호 다섯 식구의 마지막 페이지, K-할매의 눈물 이별"
+title: '''왔다! 내 손주'' 아이다호 다섯 식구의 마지막 페이지, K-할매의 눈물 이별'
 source_name: ''
 source_url: ''
-summary: EBS1 '왔다! 내 손주'가 31일 밤 9시 55분 아이다호 가족의 마지막 이야기를 방송한다. 할머니는 며느리의 만찬과 아들의 효도 여행을 거쳐 두 손주와 이별한다. 영상 두 편으로 한 달 3,300만 원을 번 75만 구독자 유튜버 부부의 집이다.
+summary: EBS1 '왔다! 내 손주'가 31일 밤 9시 55분 아이다호 가족의 마지막 이야기를 방송한다. 할머니는 며느리의 만찬과 아들의 효도
+  여행을 거쳐 두 손주와 이별한다. 영상 두 편으로 한 달 3,300만 원을 번 75만 구독자 유튜버 부부의 집이다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005765472
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005765472
+status: published
+published_id: c-a6ab7e4628c028f31e95141e39d1dc6eef562553
+published_on: '2026-12-31'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 왔다! 내 손주

@@ -4,19 +4,22 @@ channel: travel
 region: industry
 section: data
 kind: 해설
-title: "연말 여행 데이터 공개 잇따라…파라타·트리니티항공·클룩 모두 '일본' 가리켰다"
+title: 연말 여행 데이터 공개 잇따라…파라타·트리니티항공·클룩 모두 '일본' 가리켰다
 source_name: ''
 source_url: ''
-summary: 파라타항공, 트리니티항공, 클룩이 30일 같은 날 올해 이용 데이터를 공개했다. 세 곳 모두 일본이 중심이었다. 삿포로 노선 탑승률은 97.16%, 클룩의 일본 상품 예약은 31% 늘었다.
+summary: 파라타항공, 트리니티항공, 클룩이 30일 같은 날 올해 이용 데이터를 공개했다. 세 곳 모두 일본이 중심이었다. 삿포로 노선 탑승률은
+  97.16%, 클룩의 일본 상품 예약은 31% 늘었다.
 sources:
-  - https://www.pinpointnews.co.kr/news/articleView.html?idxno=519115
-  - https://www.hankyung.com/article/202612300632g
-  - http://www.enewstoday.co.kr/news/articleView.html?idxno=2510038
-  - https://www.newspim.com/news/view/20261230000293
-  - https://www.e-science.co.kr/news/articleView.html?idxno=143413
-  - https://zdnet.co.kr/view/?no=20261230103602
-  - https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22746
-status: approved
+- https://www.pinpointnews.co.kr/news/articleView.html?idxno=519115
+- https://www.hankyung.com/article/202612300632g
+- http://www.enewstoday.co.kr/news/articleView.html?idxno=2510038
+- https://www.newspim.com/news/view/20261230000293
+- https://www.e-science.co.kr/news/articleView.html?idxno=143413
+- https://zdnet.co.kr/view/?no=20261230103602
+- https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22746
+status: published
+published_id: c-64830de8b29afbeb6580b96a11bf2e7af75f0e9a
+published_on: '2026-12-31'
 ---
 저비용항공사 두 곳과 여행 예약 플랫폼 한 곳이 30일 올해 이용 데이터를 나란히 내놓았다. 세 곳이 가리킨 행선지는 모두 일본이었다.
 
