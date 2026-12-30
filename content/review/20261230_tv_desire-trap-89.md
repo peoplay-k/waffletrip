@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'욕망의 덫' 89회, 미란의 가짜 폰 들통 속 은설은 끔찍한 비밀과 맞닥뜨려"
+title: '''욕망의 덫'' 89회, 미란의 가짜 폰 들통 속 은설은 끔찍한 비밀과 맞닥뜨려'
 source_name: ''
 source_url: ''
-summary: KBS2 일일드라마 '욕망의 덫' 89회가 12월 30일 저녁 7시 50분 방송된다. 미란이 금고 속 핸드폰이 가짜라는 걸 알아채는 사이 석진과 준환은 태섭을 찾아간다. 은설은 미란의 수상한 동선을 쫓다 끔찍한 비밀과 맞닥뜨린다.
+summary: KBS2 일일드라마 '욕망의 덫' 89회가 12월 30일 저녁 7시 50분 방송된다. 미란이 금고 속 핸드폰이 가짜라는 걸 알아채는
+  사이 석진과 준환은 태섭을 찾아간다. 은설은 미란의 수상한 동선을 쫓다 끔찍한 비밀과 맞닥뜨린다.
 sources:
 - https://program.kbs.co.kr/2tv/drama/yokmang
-status: approved
+status: published
+published_id: c-df89e875aef009a09831358ae1affd9fc7327036
+published_on: '2026-12-30'
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 일일드라마 욕망의 덫 | 회차 · 89회

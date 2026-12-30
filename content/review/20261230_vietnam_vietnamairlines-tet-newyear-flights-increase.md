@@ -7,13 +7,16 @@ kind: 해설
 title: 베트남항공, 새해 연휴 맞아 노선 늘린다…국내선 4개 신설도
 source_name: ''
 source_url: ''
-summary: 베트남항공이 2027년 1월 1일부터 호치민시~디엔비엔, 하노이~디엔비엔 노선의 운항 횟수를 늘린다. 설 연휴 성수기에 맞춰 빈·하이퐁을 남중부 지역·중부 고원·메콩 델타와 잇는 국내선 4개 노선도 새로 열어 약 200편을 추가 투입한다.
+summary: 베트남항공이 2027년 1월 1일부터 호치민시~디엔비엔, 하노이~디엔비엔 노선의 운항 횟수를 늘린다. 설 연휴 성수기에 맞춰 빈·하이퐁을
+  남중부 지역·중부 고원·메콩 델타와 잇는 국내선 4개 노선도 새로 열어 약 200편을 추가 투입한다.
 sources:
 - https://www.vietnam.vn/ko/vietnam-airlines-tang-chuyen-bay-chang-tp-ho-chi-minh-dien-bien-dip-tet-duong-lich
 - https://www.vietnam.vn/ko/vietnam-airlines-tiep-tuc-tang-gan-200-chuyen-bay-dip-tet
 - https://www.vietnam.vn/ko/vietnam-airlines-tang-tan-suat-bay-chang-dien-bien-ha-noi
-status: approved
+status: published
 photo: /img/ai/20261114_vietnam_nha-trang-hon-tre-christmas-newyear.webp
+published_id: c-357bd8e80b8e08bb0c6b7c806e1d14a8bf3321d0
+published_on: '2026-12-30'
 ---
 베트남항공이 새해 연휴 수요에 맞춰 노선을 늘린다.
 국내선 신규 개설과 기존 노선 증편이 함께 이뤄진다.
