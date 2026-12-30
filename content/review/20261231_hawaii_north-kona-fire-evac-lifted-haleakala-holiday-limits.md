@@ -7,7 +7,8 @@ kind: 해설
 title: 빅아일랜드 노스 코나 산불 대피령 해제…마우이 할레아칼라는 연휴 혼잡 예고
 source_name: ''
 source_url: ''
-summary: 빅아일랜드 노스 코나 산불의 대피령이 풀렸다. 불탄 면적은 약 1,200에이커, 진화율은 50%를 넘었다. 마우이 할레아칼라 국립공원은 연휴 기간 지연과 입장 제한이 예고됐다.
+summary: 빅아일랜드 노스 코나 산불의 대피령이 풀렸다. 불탄 면적은 약 1,200에이커, 진화율은 50%를 넘었다. 마우이 할레아칼라 국립공원은
+  연휴 기간 지연과 입장 제한이 예고됐다.
 sources:
 - https://www.hawaiinewsnow.com/2026/12/30/north-kona-evacuation-orders-lifted-crews-contain-over-50-brush-fire/
 - https://www.hawaiinewsnow.com/2026/12/29/evacuations-underway-crews-battle-north-kona-brush-fire/
@@ -15,10 +16,11 @@ sources:
 - https://www.khon2.com/hawaii-fires/hawaii-fema-approves-kona-fire-grant/
 - https://mauinow.com/2026/12/30/advisory-expect-delays-and-capacity-limits-at-haleakala-this-holiday-season/
 - https://www.hawaiinewsnow.com/2026/12/30/first-alert-forecast-stronger-winds-with-mostly-dry-conditions-expected-new-years-eve/
-status: approved
+status: published
 photo: /img/ai/20261127_hawaii_prince-waikiki-holiday-2026.webp
+published_id: c-ee52d3b43c598bb78b7a8e19137800da45c08408
+published_on: '2026-12-31'
 ---
-
 하와이 빅아일랜드 노스 코나 산불의 대피령이 해제됐다.
 불길은 약 1,200에이커를 태웠다.
 진화율이 50%를 넘기면서 주민들은 집으로 돌아갔다.

@@ -8,12 +8,14 @@ kind: 보도자료
 title: '''한국인의 밥상'' 785회 송년 기획, 가락시장 배추전부터 119구조대 컵라면까지'
 source_name: ''
 source_url: ''
-summary: KBS1 '한국인의 밥상'이 31일 저녁 7시 40분 785회 송년 기획을 방송한다. 가락시장 중도매인, 첫차 버스 기사, 119구조대원의 밥상을 찾는다. 한 해 동안 수고한 사람들에게 감사를 전하는 한 끼다.
+summary: KBS1 '한국인의 밥상'이 31일 저녁 7시 40분 785회 송년 기획을 방송한다. 가락시장 중도매인, 첫차 버스 기사, 119구조대원의
+  밥상을 찾는다. 한 해 동안 수고한 사람들에게 감사를 전하는 한 끼다.
 sources:
 - https://program.kbs.co.kr/1tv/culture/table
-status: approved
+status: published
+published_id: c-6c667bf61ba0dc2050b6be624e8d3e20732d6bca
+published_on: '2026-12-31'
 ---
-
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 한국인의 밥상 | 회차 · 785회
 > 방송 · 2026년 12월 31일(목) 저녁 7시 40분

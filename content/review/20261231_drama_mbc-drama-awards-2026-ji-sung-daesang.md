@@ -8,7 +8,8 @@ kind: 해설
 title: 지성, '판사 이한영'으로 11년 만에 MBC 연기대상…'21세기 대군부인' 올해의 드라마
 source_name: ''
 source_url: ''
-summary: 지성이 '2026 MBC 연기대상'에서 '판사 이한영'으로 대상을 받았다. 2015년 '킬미, 힐미' 이후 11년 만이자 통산 세 번째 지상파 대상이다. 올해의 드라마는 '21세기 대군부인'이 차지했다.
+summary: 지성이 '2026 MBC 연기대상'에서 '판사 이한영'으로 대상을 받았다. 2015년 '킬미, 힐미' 이후 11년 만이자 통산 세
+  번째 지상파 대상이다. 올해의 드라마는 '21세기 대군부인'이 차지했다.
 sources:
 - https://www.joynews24.com/view/9993791
 - https://www.joynews24.com/view/9993832
@@ -21,10 +22,11 @@ sources:
 - https://enews.imbc.com/News/RetrieveNewsInfo/530025
 - https://news.jkn.co.kr/post/1213037
 - https://www.starnewskorea.com/star/2026/12/30/2026123022504780170
-status: approved
+status: published
 photo: /img/ai/20261230_drama_mbc-entertainment-awards-2026-kim-yeonkyung-daesang.webp
+published_id: c-92ff5367963b20aeef6898dbd101d5e3438f6594
+published_on: '2026-12-31'
 ---
-
 배우 지성이 '2026 MBC 연기대상'에서 대상을 받았다. 30일 서울 마포구 상암 MBC 미디어센터 공개홀에서 열린 시상식이다. 수상작은 '판사 이한영'이다.
 
 ## 11년 만의 MBC 대상

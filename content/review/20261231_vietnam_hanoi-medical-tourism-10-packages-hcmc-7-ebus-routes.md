@@ -7,7 +7,8 @@ kind: 해설
 title: 하노이, 의료관광 패키지 10개 공개…호찌민은 1월 1일 전기버스 7개 노선 추가
 source_name: ''
 source_url: ''
-summary: 하노이 문화체육관광국이 30일 의료관광 상품 개발 프로그램을 열었다. 건강검진·치료와 관광을 묶은 패키지 10개가 공개됐다. 호찌민시는 1월 1일부터 전기버스 7개 노선을 새로 운행한다.
+summary: 하노이 문화체육관광국이 30일 의료관광 상품 개발 프로그램을 열었다. 건강검진·치료와 관광을 묶은 패키지 10개가 공개됐다. 호찌민시는
+  1월 1일부터 전기버스 7개 노선을 새로 운행한다.
 sources:
 - https://www.vietnam.vn/ko/ha-noi-ra-mat-san-pham-du-lich-y-te
 - https://www.vietnam.vn/ko/ha-noi-ra-mat-san-pham-du-lich-y-te-cham-soc-suc-khoe
@@ -16,10 +17,11 @@ sources:
 - https://www.vietnam.vn/ko/tp-hcm-them-7-tuyen-xe-buyt-dien-tu-dau-nam-2027
 - https://www.vietnam.vn/ko/chao-nam-moi-tp-hcm-ra-mat-them-7-tuyen-xe-buyt-dien-moi
 - https://www.vietnam.vn/ko/y-duoc-co-truyen-loi-the-moi-cua-du-lich-y-te-tphcm
-status: approved
+status: published
 photo: /img/ai/20261112_vietnam_hcmc-100year-masterplan-tourism.webp
+published_id: c-334dd58fd6c7820daf8a8721860eb3f09454237e
+published_on: '2026-12-31'
 ---
-
 하노이가 의료와 관광을 묶은 상품을 내놨다.
 건강검진과 치료에 관광 일정을 더한 패키지다.
 호찌민시는 새해 첫날부터 전기버스 노선을 늘린다.

@@ -433,15 +433,19 @@
     },
     {
       "date": "2026-12-31",
-      "collected": 4138,
-      "published": 297,
-      "ours": 5,
+      "collected": 4025,
+      "published": 337,
+      "ours": 16,
       "failed_sources": [
+        "gn_korea_gyeongbuk",
+        "gn_saipan",
         "guam_pdn",
+        "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
-        "thailand_bangkokpost_travel"
+        "thailand_bangkokpost_travel",
+        "thailand_tatnews"
       ]
     }
   ]

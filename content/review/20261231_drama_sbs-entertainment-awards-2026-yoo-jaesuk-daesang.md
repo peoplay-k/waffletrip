@@ -8,7 +8,8 @@ kind: 해설
 title: 유재석, '2026 SBS 연예대상' 대상…'런닝맨' 2년 연속 최고 인기 프로그램상
 source_name: ''
 source_url: ''
-summary: 유재석이 '2026 SBS 연예대상'에서 대상을 받았다. 통산 22번째 대상으로 '런닝맨'과 '틈만나면,' 활약을 인정받았다. '런닝맨'은 2년 연속 최고 인기 프로그램상을 받았다.
+summary: 유재석이 '2026 SBS 연예대상'에서 대상을 받았다. 통산 22번째 대상으로 '런닝맨'과 '틈만나면,' 활약을 인정받았다. '런닝맨'은
+  2년 연속 최고 인기 프로그램상을 받았다.
 sources:
 - https://www.youtube.com/watch?v=OFT-S-uCdLM
 - https://www.mt.co.kr/entertainment/2026/12/31/2026123105353550958
@@ -22,10 +23,11 @@ sources:
 - https://enews.imbc.com/News/RetrieveNewsInfo/530022
 - https://ent.sbs.co.kr/news/article.do?article_id=E10010327147
 - https://www.joynews24.com/view/9993829
-status: approved
+status: published
 photo: /img/ai/20261230_drama_sbs-entertainment-awards-2026-tonight-nominees.webp
+published_id: c-6aec8004cdbb26b9cf0f378ae2d05f85dc736335
+published_on: '2026-12-31'
 ---
-
 유재석이 '2026 SBS 연예대상'의 주인공이 됐다. 30일 밤 서울 마포구 상암동 SBS 프리즘타워에서 생방송으로 열린 시상식에서 대상을 받았다. 개인 통산 22번째 대상이다.
 
 @youtube OFT-S-uCdLM

@@ -7,7 +7,8 @@ kind: 해설
 title: 군산시간여행축제 전북 최우수 축제…고창모양성제 4년·무주반딧불축제 5년 연속
 source_name: ''
 source_url: ''
-summary: 군산시간여행축제가 전북특별자치도 대표축제 평가에서 최우수 축제로 뽑혔다. 고창모양성제는 4년 연속 최우수다. 무주반딧불축제는 5년 연속 전북 대표 축제에 올랐다.
+summary: 군산시간여행축제가 전북특별자치도 대표축제 평가에서 최우수 축제로 뽑혔다. 고창모양성제는 4년 연속 최우수다. 무주반딧불축제는 5년
+  연속 전북 대표 축제에 올랐다.
 sources:
 - https://www.yna.co.kr/view/AKR20261230038600055
 - https://www.domin.co.kr/news/articleView.html?idxno=1580331
@@ -15,10 +16,11 @@ sources:
 - https://www.naewoeilbo.com/news/articleView.html?idxno=2487171
 - https://www.mhns.co.kr/news/articleView.html?idxno=773976
 - https://www.yna.co.kr/view/AKR20261229068700055?section=local/all
-status: approved
+status: published
 photo: /img/ai/20261120_korea_gunsan-time-travel-festival-pinnacle-5.webp
+published_id: c-12fb29500bcc7ffd204c9010d30af80d6737e0df
+published_on: '2026-12-31'
 ---
-
 전북특별자치도의 대표 축제 평가 결과가 나왔다.
 군산·고창·무주의 축제가 나란히 상위에 올랐다.
 세 축제 모두 내년에도 도비 지원을 받는다.

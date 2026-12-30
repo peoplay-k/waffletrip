@@ -7,16 +7,18 @@ kind: 해설
 title: 에어서울 인천~요나고 매일 운항…나라호텔 본관은 중요문화재 지정
 source_name: ''
 source_url: ''
-summary: 에어서울이 26일부터 인천~요나고 노선을 주 7회로 늘렸다. 증편 첫날 탑승률은 99.1%였다. 나라호텔 본관은 개관 117년 만에 일본 중요문화재가 됐다.
+summary: 에어서울이 26일부터 인천~요나고 노선을 주 7회로 늘렸다. 증편 첫날 탑승률은 99.1%였다. 나라호텔 본관은 개관 117년 만에
+  일본 중요문화재가 됐다.
 sources:
 - https://www.biztribune.co.kr/news/articleView.html?idxno=365365
 - https://www.thevaluenews.co.kr/news/204910
 - https://www.korearetro.com/news/articleView.html?idxno=7132
 - https://www.creditnews.kr/news/articleView.html?idxno=34352
-status: approved
+status: published
 photo: /img/ai/20261106_japan_kyoto-seiryu-ace-hotel-michelin-key.webp
+published_id: c-81dd667d9d3a8d9bc65ca4f54f0bb2e8b8566b25
+published_on: '2026-12-31'
 ---
-
 일본 소도시와 옛 도시로 가는 선택지가 넓어진다.
 에어서울은 요나고 노선을 매일 띄우기 시작했다.
 나라와 교토에서는 호텔 소식이 나왔다.

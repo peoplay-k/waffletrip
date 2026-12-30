@@ -7,17 +7,19 @@ kind: 해설
 title: 태국관광청, 1월 행사 달력 공개…노동부는 새해 나흘 연휴 권고
 source_name: ''
 source_url: ''
-summary: 태국관광청이 2027년 1월 행사 일정을 내놨다. 치앙라이 겨울꽃, 치앙마이 우산 공예, 푸껫 국제 요트 행사가 담겼다. 태국 노동부는 31일부터 1월 3일까지 나흘 연휴를 권고했다.
+summary: 태국관광청이 2027년 1월 행사 일정을 내놨다. 치앙라이 겨울꽃, 치앙마이 우산 공예, 푸껫 국제 요트 행사가 담겼다. 태국 노동부는
+  31일부터 1월 3일까지 나흘 연휴를 권고했다.
 sources:
 - https://www.tatnews.org/2026/12/thailands-january-2027-calendar-blooms-with-culture-and-adventure/
 - https://thethaiger.com/news/national/thai-employers-four-day-new-year-holiday-2027
 - https://www.nationthailand.com/news/policy/40075206
 - https://www.nationthailand.com/news/tourism/40075168
 - https://www.khaosodenglish.com/tourism/2026/12/29/thailands-foreign-tourist-arrivals-down-almost-4-in-2026/
-status: approved
+status: published
 photo: /img/ai/20260924_thailand_kpop_subculture_tat.webp
+published_id: c-cb57ccbc97d20709d6262cd0fc32b1180f9943f9
+published_on: '2026-12-31'
 ---
-
 태국관광청이 새해 1월 행사 달력을 공개했다.
 북부의 겨울꽃과 공예, 남부 바다의 요트가 중심이다.
 태국 정부는 새해 나흘 연휴를 권고했다.

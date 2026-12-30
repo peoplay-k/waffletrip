@@ -7,15 +7,17 @@ kind: 해설
 title: 서울국제트래블마트, 2027년 6월 15~16일 코엑스 마곡서…국내 업체 사전등록 31일 마감
 source_name: ''
 source_url: ''
-summary: 서울관광재단이 '서울국제트래블마트'를 2027년 6월 15~16일 연다. 장소는 코엑스 마곡이다. 국내 관광업체 사전등록은 12월 31일까지 받는다.
+summary: 서울관광재단이 '서울국제트래블마트'를 2027년 6월 15~16일 연다. 장소는 코엑스 마곡이다. 국내 관광업체 사전등록은 12월
+  31일까지 받는다.
 sources:
 - https://www.traveldaily.co.kr/news/articleView.html?idxno=73173
 - https://newsmeter.co.kr/article/1009808
 - https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22751
-status: approved
+status: published
 photo: /img/ai/20261125_korea_busan-international-travel-mart-6th.webp
+published_id: c-367e1a83cc2fc7d3cca50d9f601899deba6a0435
+published_on: '2026-12-31'
 ---
-
 서울관광재단이 내년 '서울국제트래블마트(SITM)' 일정을 확정했다. 2027년 6월 15일(화)부터 16일(수)까지 이틀간 코엑스 마곡에서 열린다.
 
 ## 서울 상품을 사고파는 자리
