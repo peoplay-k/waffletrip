@@ -433,12 +433,11 @@
     },
     {
       "date": "2026-12-30",
-      "collected": 3986,
-      "published": 424,
+      "collected": 4105,
+      "published": 632,
       "ours": 28,
       "failed_sources": [
-        "gn_ent_festival",
-        "gn_korea_chungcheong",
+        "guam_pdn",
         "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
