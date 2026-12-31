@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-56566790361b4f605ce18764c3df353586d7ff9e
 published_on: '2026-12-31'
+photo: /img/ai/20260920_jeju_haenyeo_10th.webp
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 편 · 금연의 바당

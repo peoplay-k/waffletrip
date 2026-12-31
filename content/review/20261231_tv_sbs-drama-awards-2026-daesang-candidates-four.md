@@ -14,6 +14,7 @@ sources:
 - https://programs.sbs.co.kr/special/sbspr/board/65174?cmd=view&board_no=343374
 status: duplicate
 duplicate_of: 20261230_tv_sbs-drama-awards-2026-daesang-nominees-four.md
+photo: /img/ai/20261230_drama_mbc-entertainment-awards-2026-kim-yeonkyung-daesang.webp
 ---
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 2026 SBS 연기대상

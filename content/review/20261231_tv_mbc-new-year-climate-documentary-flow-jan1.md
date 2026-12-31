@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-61e8e3acafe3de1fb8537b05a9c746969987004e
 published_on: '2026-12-31'
+photo: /img/ai/20261222_korea_buan-julpo-bay-national-eco-tourism-area.webp
 ---
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 신년특집 기후다큐멘터리 '플로우'

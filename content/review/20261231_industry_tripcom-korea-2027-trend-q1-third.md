@@ -16,6 +16,7 @@ sources:
 status: published
 published_id: c-4f02433069c308ba06fcd0eef2195c4a4c8efa78
 published_on: '2026-12-31'
+photo: /img/ai/20261107_industry_hilton-2027-trend-report-korea.webp
 ---
 글로벌 온라인 여행 플랫폼 트립닷컴이 2027년 한국 여행 트렌드를 다섯 키워드로 정리했다. 내년 1분기 한국은 전 세계 여행객이 가장 많이 예약한 해외여행 목적지 3위에 올랐다.
 

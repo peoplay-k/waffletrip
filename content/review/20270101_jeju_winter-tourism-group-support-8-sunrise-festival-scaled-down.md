@@ -9,7 +9,7 @@ source_name: ''
 source_url: ''
 summary: "제주도가 제주관광공사·관광협회와 내년 3월까지 겨울 관광 활성화 대책을 추진한다. 단체여행 지원 기준이 15인에서 8인으로 낮아졌다. 새해 첫날은 기상 악화로 성산일출축제가 축소 운영된다."
 sources:
-  - https://www.kmib.co.kr/article/20261231500875
+- https://www.kmib.co.kr/article/20261231500875
 - http://www.jejunews.com/news/articleView.html?idxno=2229795
 - http://www.kdfnews.com/news/articleView.html?idxno=192987
 status: approved
