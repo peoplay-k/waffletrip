@@ -4,16 +4,19 @@ channel: travel
 region: jeju
 section: news
 kind: 해설
-title: "제주도, 3월까지 겨울 관광 대책…단체여행 지원 기준 15인에서 8인으로"
+title: 제주도, 3월까지 겨울 관광 대책…단체여행 지원 기준 15인에서 8인으로
 source_name: ''
 source_url: ''
-summary: "제주도가 제주관광공사·관광협회와 내년 3월까지 겨울 관광 활성화 대책을 추진한다. 단체여행 지원 기준이 15인에서 8인으로 낮아졌다. 새해 첫날은 기상 악화로 성산일출축제가 축소 운영된다."
+summary: 제주도가 제주관광공사·관광협회와 내년 3월까지 겨울 관광 활성화 대책을 추진한다. 단체여행 지원 기준이 15인에서 8인으로 낮아졌다.
+  새해 첫날은 기상 악화로 성산일출축제가 축소 운영된다.
 sources:
 - https://www.kmib.co.kr/article/20261231500875
 - http://www.jejunews.com/news/articleView.html?idxno=2229795
 - http://www.kdfnews.com/news/articleView.html?idxno=192987
-status: approved
+status: published
 photo: /img/ai/20260930_jeju_olive_festival.webp
+published_id: c-4cc1cd1de640b437ea435cda72aea9167cae8c06
+published_on: '2027-01-01'
 ---
 제주도가 겨울 관광객을 붙잡기 위해 단체여행 지원 문턱을 낮췄다.
 지원 기준이 15인에서 8인으로 내려갔다.

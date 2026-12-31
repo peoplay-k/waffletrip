@@ -7,7 +7,8 @@ kind: 해설
 title: 괌, 일본 크루즈선 2척 1830명 입항…전력공사는 순환 정전 막을 비상 허가
 source_name: ''
 source_url: ''
-summary: 연말 일본발 크루즈선 2척이 관광객 1830명을 태우고 괌에 들어왔다. 괌전력공사는 순환 정전을 막으려고 90일간 발전소 배출 기준 완화를 허가받았다. 3월 '말레소 게 축제'와 4월 '괌 재팬 페스티벌' 일정도 나왔다.
+summary: 연말 일본발 크루즈선 2척이 관광객 1830명을 태우고 괌에 들어왔다. 괌전력공사는 순환 정전을 막으려고 90일간 발전소 배출 기준
+  완화를 허가받았다. 3월 '말레소 게 축제'와 4월 '괌 재팬 페스티벌' 일정도 나왔다.
 sources:
 - https://www.kuam.com/story/370539776/two-japanese-cruise-vessels-brings-1830-visitors-to-guam-ahead-of-new-year
 - https://www.guampdn.com/news/port-welcomes-mitsui-ocean-fuji-for-new-year-s-cruise/article_ce87f22b-b316-4946-b728-b8abde537bcc.html
@@ -15,10 +16,11 @@ sources:
 - https://www.guampdn.com/news/feds-grant-gpa-emergency-request-to-avoid-widespread-rotating-power-outages/article_49a332ea-640a-4482-a667-2134f0eb44ec.html
 - https://www.guampdn.com/lifestyle/malesso-gupot-chamoru-crab-festival-set-for-march-19-21-2027-at-new-location/article_329c28f2-24db-4450-80f6-171c14006fc3.html
 - https://www.guampdn.com/lifestyle/japan-club-of-guam-to-host-guam-japan-festival-on-april-10-2027/article_729514a6-543c-43f1-8317-e972a4f73a10.html
-status: approved
+status: published
 photo: /img/ai/20261111_guam_japan-china-shift-guam-saipan-half.webp
+published_id: c-2d13f4392908aacee47cd6c0e27b6d3f4d4e14b0
+published_on: '2027-01-01'
 ---
-
 괌이 일본 크루즈 관광객과 함께 새해를 맞았다.
 섬의 전력 사정과 봄 축제 일정도 함께 나왔다.
 

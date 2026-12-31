@@ -7,16 +7,18 @@ kind: 해설
 title: 이스타항공, 올해 736만 명 태워 30% 증가…평균 탑승률 92%
 source_name: ''
 source_url: ''
-summary: 이스타항공의 올해 탑승객이 약 736만 명으로 집계됐다. 지난해보다 30% 늘었고 평균 탑승률은 92%다. 항공기 24대로 중국 중심 국제선을 넓힌 결과다.
+summary: 이스타항공의 올해 탑승객이 약 736만 명으로 집계됐다. 지난해보다 30% 늘었고 평균 탑승률은 92%다. 항공기 24대로 중국 중심
+  국제선을 넓힌 결과다.
 sources:
 - https://www.yna.co.kr/view/AKR20261231032500003
 - https://news.tf.co.kr/read/economy/2407430.htm
 - https://www.daehanilbo.co.kr/news/articleView.html?idxno=67825
 - https://www.hankyung.com/article/202612312629g
-status: approved
+status: published
 photo: /img/ai/20261109_industry_incheon-qingdao-load-factor-sept.webp
+published_id: c-cdc76e3edcd895c4db8234e349b1023310b7bb56
+published_on: '2027-01-01'
 ---
-
 이스타항공이 올해 승객 약 736만 명을 실어 날랐다.
 지난해보다 30% 늘어난 숫자다.
 

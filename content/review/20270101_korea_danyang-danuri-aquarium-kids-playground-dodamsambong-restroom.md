@@ -7,16 +7,18 @@ kind: 해설
 title: 단양, 다누리아쿠아리움에 어린이 실내놀이터 '도담뜰 팡'…도담삼봉 화장실도 손봐
 source_name: ''
 source_url: ''
-summary: 충북 단양군이 다누리아쿠아리움에 어린이 실내놀이터 '도담뜰 팡'을 열었다. 도심 관광지 주변에는 153억 원 규모 공영주차장을 만든다. 단양관광공사는 도담삼봉 화장실 변기를 바꾸고 불법촬영 점검을 마쳤다.
+summary: 충북 단양군이 다누리아쿠아리움에 어린이 실내놀이터 '도담뜰 팡'을 열었다. 도심 관광지 주변에는 153억 원 규모 공영주차장을 만든다.
+  단양관광공사는 도담삼봉 화장실 변기를 바꾸고 불법촬영 점검을 마쳤다.
 sources:
 - https://wowtoday.co.kr/View.aspx?No=4379148
 - https://m.joongdo.co.kr/view.php?key=20261230010010058
 - https://www.gukjenews.com/news/articleView.html?idxno=3796037
 - http://www.cctimes.kr/news/articleView.html?idxno=944769
-status: approved
+status: published
 photo: /img/ai/20261116_korea_danyang-autumn-visitors-up-11-7.webp
+published_id: c-c8ab0a0413ad654d837fdd43d87c655fd87d22e1
+published_on: '2027-01-01'
 ---
-
 충북 단양이 겨울 가족 여행객 맞이 채비를 했다.
 실내 놀이 공간을 늘리고 주차와 화장실을 손봤다.
 

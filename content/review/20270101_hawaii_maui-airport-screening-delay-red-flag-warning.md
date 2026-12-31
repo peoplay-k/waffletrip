@@ -7,16 +7,18 @@ kind: 해설
 title: 마우이 공항 보안검색 지연…주내선 2시간·태평양 노선 2시간 반 전 도착 권고
 source_name: ''
 source_url: ''
-summary: 마우이 공항 보안검색이 늦어져 당국이 일찍 도착할 것을 권했다. 주내선은 출발 2시간 전, 태평양 횡단 노선은 2시간 30분 전이다. 마우이와 빅아일랜드 일부에는 적색 깃발 경보가 내려졌다.
+summary: 마우이 공항 보안검색이 늦어져 당국이 일찍 도착할 것을 권했다. 주내선은 출발 2시간 전, 태평양 횡단 노선은 2시간 30분 전이다.
+  마우이와 빅아일랜드 일부에는 적색 깃발 경보가 내려졌다.
 sources:
 - https://www.hawaiinewsnow.com/2026/12/31/maui-travelers-told-arrive-early-due-airport-screening-delays/
 - https://www.hawaiinewsnow.com/2026/12/31/first-alert-forecast-red-flag-warning-posted-parts-maui-big-island/
 - https://www.hawaiinewsnow.com/2026/12/31/first-alert-forecast-red-flag-warning-parts-state-new-years-eve/
 - https://www.civilbeat.org/2026/12/crews-battle-kona-brushfire-that-forced-evacuation-of-950-kona-homes/
-status: approved
+status: published
 photo: /img/ai/20261030_hawaii_maui-flood-hana-highway-closed.webp
+published_id: c-1c2f6c90dc86f2055d8ab0af8ef44c3acb7cee66
+published_on: '2027-01-01'
 ---
-
 연초 마우이를 떠나는 여행자는 공항에 서둘러 가야 한다.
 보안검색이 늦어지고 있어서다.
 

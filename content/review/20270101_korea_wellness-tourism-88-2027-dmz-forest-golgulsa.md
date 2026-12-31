@@ -7,17 +7,19 @@ kind: 해설
 title: 문체부, '2027년 우수 웰니스 관광지 88선' 발표…DMZ숲·골굴사 등 24곳 새로 뽑혀
 source_name: ''
 source_url: ''
-summary: 문화체육관광부와 한국관광공사가 31일 '2027년 우수 웰니스 관광지 88선'을 발표했다. 새로 이름을 올린 24곳 가운데 17곳이 힐링·명상 테마다. 외국인 관광객 유치에 특화한 관광지도 따로 골랐다.
+summary: 문화체육관광부와 한국관광공사가 31일 '2027년 우수 웰니스 관광지 88선'을 발표했다. 새로 이름을 올린 24곳 가운데 17곳이
+  힐링·명상 테마다. 외국인 관광객 유치에 특화한 관광지도 따로 골랐다.
 sources:
 - http://knpp.co.kr/news/642345
 - https://www.edaily.co.kr/News/Read?newsId=01922086645684096&mediaCodeNo=257
 - https://www.fnnews.com/news/202612310453224362
 - https://www.newsis.com/view/NISX20261231_0003930938
 - https://www.dongponews.net/news/articleView.html?idxno=62666
-status: approved
+status: published
 photo: /img/ai/20261107_korea_forest-100-best-travel-info.webp
+published_id: c-21a67601fb04abdf403734a6bc8fee32e7e6ceb9
+published_on: '2027-01-01'
 ---
-
 몸과 마음을 쉬어 가는 국내 여행지 목록이 새해에도 나왔다.
 문화체육관광부와 한국관광공사는 31일 '2027년 우수 웰니스 관광지 88선'을 발표했다.
 

@@ -8,7 +8,8 @@ kind: 해설
 title: '''실조찬'' 개봉 첫날 5만여 명 한국영화 1위…''어벤져스: 둠스데이'' 16일 연속 정상'
 source_name: ''
 source_url: ''
-summary: '수지·이진욱의 ''실조찬''이 개봉 첫날 관객 5만여 명으로 한국영화 1위에 올랐다. 전체 순위는 3위다. ''어벤져스: 둠스데이''는 16일 연속 1위로 2026년을 마쳤다.'
+summary: '수지·이진욱의 ''실조찬''이 개봉 첫날 관객 5만여 명으로 한국영화 1위에 올랐다. 전체 순위는 3위다. ''어벤져스: 둠스데이''는
+  16일 연속 1위로 2026년을 마쳤다.'
 sources:
 - https://news.jtbc.co.kr/article/NB12335627
 - https://www.maxmovie.com/news/articleView.html?idxno=503723
@@ -17,10 +18,11 @@ sources:
 - https://www.maxmovie.com/news/articleView.html?idxno=503720
 - https://www.edaily.co.kr/News/Read?newsId=02141846645684096&mediaCodeNo=257
 - https://www.hansbiz.co.kr/news/articleView.html?idxno=899711
-status: approved
+status: published
 photo: /img/ai/20260925_ent_chuseok_boxoffice.webp
+published_id: c-4384223fe167a4ce6bf8b3170348e764645c0752
+published_on: '2027-01-01'
 ---
-
 수지·이진욱 주연의 '실연당한 사람들을 위한 일곱 시 조찬모임'(실조찬)이 개봉 첫날 한국영화 가운데 가장 많은 관객을 모았다. 할리우드 대작 두 편이 버틴 연말 극장가에서 거둔 성적이다.
 
 영화진흥위원회 영화관입장권통합전산망에 따르면 '실조찬'은 개봉 첫날 관객 5만여 명을 모았다. 한국영화 1위, 전체 3위다.

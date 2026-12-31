@@ -7,7 +7,8 @@ kind: 해설
 title: 푸꾸옥공항, 12월 31일 하루 190편 사상 최다…올해 이용객 809만 명 전망
 source_name: ''
 source_url: ''
-summary: 푸꾸옥 국제공항이 12월 31일 하루 190편을 운항할 것으로 예상됐다. 2026년 2월 22일의 종전 최고 기록 188편을 넘는다. 올해 공항 이용객은 809만 명을 넘어 지난해보다 37% 이상 늘 전망이다.
+summary: 푸꾸옥 국제공항이 12월 31일 하루 190편을 운항할 것으로 예상됐다. 2026년 2월 22일의 종전 최고 기록 188편을 넘는다.
+  올해 공항 이용객은 809만 명을 넘어 지난해보다 37% 이상 늘 전망이다.
 sources:
 - https://www.vietnam.vn/ko/cuoc-chuyen-minh-cua-cang-hkqt-phu-quoc-sau-mot-nam-sun-group-tiep-quan
 - https://www.vietnam.vn/ko/ngay-31-12-san-bay-phu-quoc-du-kien-don-190-chuyen-bay
@@ -15,10 +16,11 @@ sources:
 - https://www.vietnam.vn/ko/cang-hang-khong-quoc-te-phu-quoc-don-hon-8-trieu-luot-khach-trong-nam-2026
 - https://www.vietnam.vn/ko/san-bay-phu-quoc-lap-ky-luc-khach-bay-tang-toc-ha-tang-don-apec-2027
 - https://www.vietnam.vn/ko/kiem-tra-an-toan-phong-chay-chua-chay-tai-kho-nhien-lieu-hang-khong-o-phu-quoc
-status: approved
+status: published
 photo: /img/ai/20261210_vietnam_park-hyatt-phu-quoc-opens.webp
+published_id: c-377f43c2e6690ae419299e75d9e2e7370907a309
+published_on: '2027-01-01'
 ---
-
 베트남 푸꾸옥 하늘길이 한 해의 마지막 날 가장 붐볐다.
 공항이 문을 연 뒤 하루 운항 편수로는 최다 기록이다.
 

@@ -7,16 +7,18 @@ kind: 해설
 title: 인천공항, 2026년 이용객 7900만 명 넘어 역대 최대…공식 맛집 '스카이 스푼' 도입
 source_name: ''
 source_url: ''
-summary: 인천공항의 2026년 이용객이 7900만 명을 넘어 역대 최대를 기록했다. 방한 관광객과 환승 수요가 함께 늘었다. 공항 공식 맛집 인증 '스카이 스푼'에는 73개 브랜드 가운데 5곳이 뽑혔다.
+summary: 인천공항의 2026년 이용객이 7900만 명을 넘어 역대 최대를 기록했다. 방한 관광객과 환승 수요가 함께 늘었다. 공항 공식 맛집
+  인증 '스카이 스푼'에는 73개 브랜드 가운데 5곳이 뽑혔다.
 sources:
 - https://www.segye.com/newsView/20261231510539
 - https://www.koreadaily.com/article/20261230070240101
 - https://www.asiatoday.co.kr/kn/view.php?key=20261231010012208
 - https://www.jachiuijeong.co.kr/ko-kr/articles/10401
-status: approved
+status: published
 photo: /img/ai/20261111_industry_incheon-airport-songgu-yeongsin-decor.webp
+published_id: c-ce6fbd78cb98d25d88561b0609600df717be0fa3
+published_on: '2027-01-01'
 ---
-
 인천국제공항의 2026년 이용객이 7900만 명을 넘어섰다.
 개항 이후 가장 많은 숫자다.
 공항은 연말에 맞춰 식당 인증제도 새로 내놨다.

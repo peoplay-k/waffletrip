@@ -8,13 +8,15 @@ kind: 보도자료
 title: EBS 다큐 '선생님, 부모님' 1부, 연락 한 통이 어려워진 교사와 학부모
 source_name: ''
 source_url: ''
-summary: EBS1 다큐멘터리 '선생님, 부모님' 1부가 1월 2일 오후 3시 방송된다. 같은 아이를 돌보는 교사와 학부모가 왜 서로를 어려워하게 됐는지 따라간다. 배우 박하선이 내레이션과 진행을 맡았다.
+summary: EBS1 다큐멘터리 '선생님, 부모님' 1부가 1월 2일 오후 3시 방송된다. 같은 아이를 돌보는 교사와 학부모가 왜 서로를 어려워하게
+  됐는지 따라간다. 배우 박하선이 내레이션과 진행을 맡았다.
 sources:
 - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005765508
-status: approved
+status: published
 photo: /img/ai/20261123_tv_mbc-yeopjari-francesca-premiere.webp
+published_id: c-887044f5fc2e1ec1695166cd2aa0f29e762cd367
+published_on: '2027-01-01'
 ---
-
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 선생님, 부모님 | 편 · 1부 '우리는 왜 멀어졌을까'
 > 방송 · 2027년 1월 2일(토) 오후 3시
