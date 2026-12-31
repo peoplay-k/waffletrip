@@ -5,19 +5,21 @@ category: stage
 region: ''
 section: news
 kind: 해설
-title: "경기필하모닉 홍석원 예술감독 새해 취임, 부산메세나는 1월 13일 신년음악회"
+title: 경기필하모닉 홍석원 예술감독 새해 취임, 부산메세나는 1월 13일 신년음악회
 source_name: ''
 source_url: ''
-summary: 경기필하모닉이 1월 1일 지휘자 홍석원 체제로 새해를 연다. 임기는 2028년 12월 31일까지 2년이다. 부산메세나협회는 1월 13일 오후 7시 30분 부산콘서트홀에서 신년음악회를 연다.
+summary: 경기필하모닉이 1월 1일 지휘자 홍석원 체제로 새해를 연다. 임기는 2028년 12월 31일까지 2년이다. 부산메세나협회는 1월 13일
+  오후 7시 30분 부산콘서트홀에서 신년음악회를 연다.
 sources:
-  - https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045531
-  - https://www.sankyungilbo.com/news/articleView.html?idxno=545762
-  - https://www.kgnews.co.kr/news/article.html?no=925506
-  - https://www.asiae.co.kr/article/2026122909224465592
-  - https://www.m-i.kr/news/articleView.html?idxno=2037137
-  - http://knpp.co.kr/news/641092
-  - https://www.dongponews.net/news/articleView.html?idxno=62621
-status: approved
+- https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045531
+- https://www.sankyungilbo.com/news/articleView.html?idxno=545762
+- https://www.kgnews.co.kr/news/article.html?no=925506
+- https://www.asiae.co.kr/article/2026122909224465592
+- https://www.m-i.kr/news/articleView.html?idxno=2037137
+- http://knpp.co.kr/news/641092
+- https://www.dongponews.net/news/articleView.html?idxno=62621
+status: duplicate
+duplicate_of: 20261230_stage_new-year-concerts-aci-vienna-guro-20th.md
 ---
 클래식 무대가 새해를 맞아 두 갈래로 움직인다. 경기필하모닉오케스트라는 새 예술감독과 첫해를 시작하고, 부산에서는 1월 13일 신년음악회가 열린다.
 

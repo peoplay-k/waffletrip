@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '명의' 신년특집, 나보다 먼저 늙는 장기를 찾아라…혈관·심장·콩팥 나이"
+title: EBS '명의' 신년특집, 나보다 먼저 늙는 장기를 찾아라…혈관·심장·콩팥 나이
 source_name: ''
 source_url: ''
-summary: EBS1 '명의'가 1월 1일 밤 9시 55분 신년특집 '가속노화의 원인'을 방송한다. 분당서울대병원 노인병내과 김광일 교수가 장기 나이의 개념을 설명한다. 혈관·심장·콩팥의 노화를 확인하는 검사를 소개한다.
+summary: EBS1 '명의'가 1월 1일 밤 9시 55분 신년특집 '가속노화의 원인'을 방송한다. 분당서울대병원 노인병내과 김광일 교수가 장기
+  나이의 개념을 설명한다. 혈관·심장·콩팥의 노화를 확인하는 검사를 소개한다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005765474
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005765474
+status: published
+published_id: c-d31dc1ff3ac00188bd82bca520f7b9f015a91b74
+published_on: '2027-01-01'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 명의 | 편 · 신년특집 '가속노화의 원인! 나보다 나이든 장기를 찾아라!'

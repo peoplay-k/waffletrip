@@ -5,13 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '취미는 과학' 신년 특집 '우주 탄생' 1부, 그림 한 장에 담긴 138억 년"
+title: EBS '취미는 과학' 신년 특집 '우주 탄생' 1부, 그림 한 장에 담긴 138억 년
 source_name: ''
 source_url: ''
-summary: EBS1 '취미는 과학'이 1월 1일 밤 10시 50분 신년 특집 '우주 탄생' 1부를 방송한다. 첫 편의 주제는 '우주는 어떤 모양일까?'다. 3부작으로 우주의 모양과 기원, 탄생의 순간을 차례로 짚는다.
+summary: EBS1 '취미는 과학'이 1월 1일 밤 10시 50분 신년 특집 '우주 탄생' 1부를 방송한다. 첫 편의 주제는 '우주는 어떤 모양일까?'다.
+  3부작으로 우주의 모양과 기원, 탄생의 순간을 차례로 짚는다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005769510
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005769510
+status: published
+published_id: c-dd435e62ed9ccf0c78c18bcf577679fb1bbd99b7
+published_on: '2027-01-01'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학 | 편 · 신년 특집 '우주 탄생' 1부 '우주는 어떤 모양일까?'
