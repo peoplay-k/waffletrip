@@ -17,6 +17,7 @@ sources:
 status: published
 published_id: c-3a2c55054b2383d78a4d6a0fdc78685c3f9f5632
 published_on: '2027-01-01'
+photo: /img/ai/20261125_industry_yellowballoon-honeymoon-online-fair.webp
 ---
 노랑풍선이 2027년 공휴일과 주말, 연차 사용 일정을 반영한 해외여행 기획전을 열었다. 연휴마다 떠날 수 있는 기간과 여행 상품을 월별로 묶어 연간 여행 계획을 세울 수 있게 했다.
 

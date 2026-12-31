@@ -20,6 +20,7 @@ sources:
 - https://www.dongponews.net/news/articleView.html?idxno=62621
 status: duplicate
 duplicate_of: 20261230_stage_new-year-concerts-aci-vienna-guro-20th.md
+photo: /img/ai/20261118_stage_busan-concert-hall-nutcracker.webp
 ---
 클래식 무대가 새해를 맞아 두 갈래로 움직인다. 경기필하모닉오케스트라는 새 예술감독과 첫해를 시작하고, 부산에서는 1월 13일 신년음악회가 열린다.
 

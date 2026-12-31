@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-d31dc1ff3ac00188bd82bca520f7b9f015a91b74
 published_on: '2027-01-01'
+photo: /img/ai/20261022_tv_ebs-great-minds-parijs.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 명의 | 편 · 신년특집 '가속노화의 원인! 나보다 나이든 장기를 찾아라!'

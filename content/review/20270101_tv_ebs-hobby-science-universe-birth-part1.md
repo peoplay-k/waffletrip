@@ -15,6 +15,7 @@ sources:
 status: published
 published_id: c-dd435e62ed9ccf0c78c18bcf577679fb1bbd99b7
 published_on: '2027-01-01'
+photo: /img/ai/20261022_tv_ebs-hobby-science-bci.webp
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 취미는 과학 | 편 · 신년 특집 '우주 탄생' 1부 '우주는 어떤 모양일까?'
