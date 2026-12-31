@@ -4,18 +4,21 @@ channel: travel
 region: industry
 section: news
 kind: 해설
-title: "문체부, 지자체 '무장애 관광 표준조례안' 첫 마련…한국소비자원과 공동"
+title: 문체부, 지자체 '무장애 관광 표준조례안' 첫 마련…한국소비자원과 공동
 source_name: ''
 source_url: ''
-summary: "문화체육관광부가 한국소비자원과 '무장애 관광 표준조례안'을 처음 만들었다. 지방자치단체 열 곳 가운데 네 곳만 관련 조례를 두고 있다. 공공·지자체·민간·당사자가 참여하는 협력 네트워크도 꾸린다."
+summary: 문화체육관광부가 한국소비자원과 '무장애 관광 표준조례안'을 처음 만들었다. 지방자치단체 열 곳 가운데 네 곳만 관련 조례를 두고 있다.
+  공공·지자체·민간·당사자가 참여하는 협력 네트워크도 꾸린다.
 sources:
-  - https://www.tournews21.com/news/articleView.html?idxno=151450
-  - https://www.yna.co.kr/view/AKR20261231028200030
-  - https://www.newsis.com/view/NISX20261231_0003931883
-  - https://www.fnnews.com/news/202612310444597383
-  - https://www.mk.co.kr/news/culture/12246960
-status: approved
+- https://www.tournews21.com/news/articleView.html?idxno=151450
+- https://www.yna.co.kr/view/AKR20261231028200030
+- https://www.newsis.com/view/NISX20261231_0003931883
+- https://www.fnnews.com/news/202612310444597383
+- https://www.mk.co.kr/news/culture/12246960
+status: published
 photo: /img/ai/20261031_industry_tourism-souvenir-duty-free-pharmacy.webp
+published_id: c-ed346fd0f8f3159e6e54b09e6a3daea4a48bcfbb
+published_on: '2027-01-01'
 ---
 문화체육관광부가 지방자치단체가 따를 '무장애 관광 표준조례안'을 처음 만들었다.
 장애인과 고령자도 어디서나 차별 없이 여행하도록 제도부터 손보겠다는 것이다.

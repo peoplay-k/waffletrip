@@ -15,7 +15,7 @@
       ],
       "count": 16,
       "photos": [
-        "assets/photos/vietnam/PEO_3319.webp",
+        "assets/photos/vietnam/n_PEO_0203_26fc42.webp",
         "assets/photos/jeju/DSC01484.webp"
       ]
     }
@@ -73,6 +73,15 @@
     "kind": "story",
     "n": 1,
     "total": 3,
+    "headline": "홋카이도 새해 첫날 순간풍속 시속 126㎞ 눈보라 예보…신치토세공항 결항 우려",
+    "summary": "홋카이도에 새해 첫날부터 최대순간풍속 시속 126㎞의 눈보라가 예보됐다. 일주일 전에는 폭설로 신치토세공항에 약 3900명이 고립됐다. 항공편 결항과 열차 감편이 다시 예고돼 여행객은 운항 정보를 먼저 확인해야 한다",
+    "outlet": "",
+    "narration": "홋카이도에 새해 첫날부터 최대순간풍속 시속 126㎞의 눈보라가 예보됐다. 일주일 전에는 폭설로 신치토세공항에 약 3900명이 고립됐다."
+  },
+  {
+    "kind": "story",
+    "n": 2,
+    "total": 3,
     "headline": "에어서울 인천~요나고 매일 운항…나라호텔 본관은 중요문화재 지정",
     "summary": "에어서울이 26일부터 인천~요나고 노선을 주 7회로 늘렸다. 증편 첫날 탑승률은 99.1%였다. 나라호텔 본관은 개관 117년 만에 일본 중요문화재가 됐다",
     "outlet": "",
@@ -80,7 +89,7 @@
   },
   {
     "kind": "story",
-    "n": 2,
+    "n": 3,
     "total": 3,
     "headline": "대한항공, 규슈 6개 도시로 넓힌다…기타큐슈·히로시마 새로 띄운다",
     "summary": "대한항공이 일본 규슈 지역 취항 도시를 6곳으로 늘린다. 인천~히로시마 노선에 에어버스 A321neo를 투입해 주 7회 매일 운항하며 신규 취항 기념행사를 열었다. 인천~기타큐슈 노선은 내년 2월 1일부터 3월 27일까지 새로 운항한다",
@@ -88,21 +97,12 @@
     "narration": "대한항공이 일본 규슈 지역 취항 도시를 6곳으로 늘린다. 인천~히로시마 노선에 에어버스 A321neo를 투입해 주 7회 매일 운항하며 신규 취항 기념행사를 열었다."
   },
   {
-    "kind": "story",
-    "n": 3,
-    "total": 3,
-    "headline": "일본 백화점 면세 매출 17.8% 감소…교토 11월 객실 단가는 사상 최고",
-    "summary": "면세 '후환급' 첫 달 일본 백화점 면세 매출이 17.8% 줄었다. 교토 11월 평균 객실 단가는 3만2753엔으로 최고치다. 부산항 한일 여객선 이용객은 110만 명을 넘어설 전망이다",
-    "outlet": "",
-    "narration": "면세 '후환급' 첫 달 일본 백화점 면세 매출이 17.8% 줄었다. 교토 11월 평균 객실 단가는 3만2753엔으로 최고치다."
-  },
-  {
     "kind": "section",
     "name": "베트남",
     "region": "vietnam",
     "count": 3,
     "narration": "베트남 소식입니다.",
-    "photo": "assets/photos/vietnam/PEO_3330.webp"
+    "photo": "assets/photos/vietnam/n_PEO_6570_3563b8.webp"
   },
   {
     "kind": "story",
@@ -112,7 +112,7 @@
     "summary": "하노이 문화체육관광국이 30일 의료관광 상품 개발 프로그램을 열었다. 건강검진·치료와 관광을 묶은 패키지 10개가 공개됐다. 호찌민시는 1월 1일부터 전기버스 7개 노선을 새로 운행한다",
     "outlet": "",
     "narration": "하노이 문화체육관광국이 30일 의료관광 상품 개발 프로그램을 열었다. 건강검진·치료와 관광을 묶은 패키지 10개가 공개됐다.",
-    "photo": "assets/photos/vietnam/n_PEO_0018_260e6c.webp"
+    "photo": "assets/photos/vietnam/n_PEO_0010_fcfbb9.webp"
   },
   {
     "kind": "story",
@@ -132,7 +132,7 @@
     "summary": "호찌민시 관광국이 롱선 면을 지역사회 관광지로 지정했다. 행정 개편 뒤 시가 처음 개발한 지역사회 관광 상품이다. 고대 유적과 공예 마을 등 체험 거점 20곳을 잇는다",
     "outlet": "",
     "narration": "호찌민시 관광국이 롱선 면을 지역사회 관광지로 지정했다. 행정 개편 뒤 시가 처음 개발한 지역사회 관광 상품이다.",
-    "photo": "assets/photos/vietnam/n_PEO_2572_76cbff.webp"
+    "photo": "assets/photos/vietnam/n_PEO_2833_171db2.webp"
   },
   {
     "kind": "section",
@@ -233,7 +233,7 @@
     "region": "guam",
     "count": 2,
     "narration": "괌 소식입니다.",
-    "photo": "assets/photos/guam/KakaoTalk_20250421_083202906.webp"
+    "photo": "assets/photos/guam/KakaoTalk_20250403_075644959_03.webp"
   },
   {
     "kind": "story",
@@ -243,7 +243,7 @@
     "summary": "호시노리조트 리조나레 괌이 지난 11월 1일 괌에서 처음으로 비치클럽을 열었다. 신규 레스토랑 '초초'의 식사와 비치하우스 음료 서비스, 해양 레저를 함께 즐길 수 있는 패키지로 운영된다",
     "outlet": "",
     "narration": "호시노리조트 리조나레 괌이 지난 11월 1일 괌에서 처음으로 비치클럽을 열었다. 신규 레스토랑 '초초'의 식사와 비치하우스 음료 서비스, 해양 레저를 함께 즐길 수 있는 패키지로 운영된다.",
-    "photo": "assets/photos/guam/n_PEO_1224_568592.webp"
+    "photo": "assets/photos/guam/n_PEO_0351_61e294.webp"
   },
   {
     "kind": "story",
@@ -253,7 +253,7 @@
     "summary": "괌은 구름 조금 낀 하늘 아래 새해를 맞을 전망이다. 다만 동쪽·서쪽 산호초 해안엔 이안류 위험이 높아졌다. 'TGI프라이데이스 괌'은 29년 영업을 마치고 1월 2일 문을 닫는다",
     "outlet": "",
     "narration": "괌은 구름 조금 낀 하늘 아래 새해를 맞을 전망이다. 다만 동쪽·서쪽 산호초 해안엔 이안류 위험이 높아졌다.",
-    "photo": "assets/photos/guam/n_PEO_3437_8da181.webp"
+    "photo": "assets/photos/guam/guam_beach_letters.webp"
   },
   {
     "kind": "title",

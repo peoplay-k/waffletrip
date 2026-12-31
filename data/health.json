@@ -433,10 +433,11 @@
     },
     {
       "date": "2027-01-01",
-      "collected": 4116,
-      "published": 170,
-      "ours": 3,
+      "collected": 4071,
+      "published": 256,
+      "ours": 8,
       "failed_sources": [
+        "guam_pdn",
         "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",

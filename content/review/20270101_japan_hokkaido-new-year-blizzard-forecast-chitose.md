@@ -4,15 +4,18 @@ channel: travel
 region: japan
 section: news
 kind: 해설
-title: "홋카이도 새해 첫날 순간풍속 시속 126㎞ 눈보라 예보…신치토세공항 결항 우려"
+title: 홋카이도 새해 첫날 순간풍속 시속 126㎞ 눈보라 예보…신치토세공항 결항 우려
 source_name: ''
 source_url: ''
-summary: "홋카이도에 새해 첫날부터 최대순간풍속 시속 126㎞의 눈보라가 예보됐다. 일주일 전에는 폭설로 신치토세공항에 약 3900명이 고립됐다. 항공편 결항과 열차 감편이 다시 예고돼 여행객은 운항 정보를 먼저 확인해야 한다."
+summary: 홋카이도에 새해 첫날부터 최대순간풍속 시속 126㎞의 눈보라가 예보됐다. 일주일 전에는 폭설로 신치토세공항에 약 3900명이 고립됐다.
+  항공편 결항과 열차 감편이 다시 예고돼 여행객은 운항 정보를 먼저 확인해야 한다.
 sources:
-  - https://marketin.edaily.co.kr/News/ReadE?newsId=03309526645684096
-  - https://www.imaeil.com/page/view/2026123123203917010
-status: approved
+- https://marketin.edaily.co.kr/News/ReadE?newsId=03309526645684096
+- https://www.imaeil.com/page/view/2026123123203917010
+status: published
 photo: /img/ai/20261220_japan_hokkaido-quake-advisory-kanto-snow.webp
+published_id: c-0325fe9933fe5bd0b1f0a027f0326163b04b3eab
+published_on: '2027-01-01'
 ---
 일본 홋카이도에 새해 첫날부터 강한 눈보라가 몰아칠 전망이다.
 최대순간풍속은 시속 126㎞로 예보됐다.

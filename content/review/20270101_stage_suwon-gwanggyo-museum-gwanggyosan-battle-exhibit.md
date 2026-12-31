@@ -5,14 +5,17 @@ category: stage
 region: ''
 section: news
 kind: 보도자료
-title: "수원광교박물관, 틈새전시 '무비의 승리 광교산 전투' 1월 1일 개막"
+title: 수원광교박물관, 틈새전시 '무비의 승리 광교산 전투' 1월 1일 개막
 source_name: ''
 source_url: ''
-summary: "수원광교박물관이 1월 1일부터 12월 12일까지 틈새전시 '무비의 승리 광교산 전투'를 연다. 장소는 박물관 2층 복도다. 1637년 병자호란 때 조선군이 거둔 드문 승리를 다룬다."
+summary: 수원광교박물관이 1월 1일부터 12월 12일까지 틈새전시 '무비의 승리 광교산 전투'를 연다. 장소는 박물관 2층 복도다. 1637년
+  병자호란 때 조선군이 거둔 드문 승리를 다룬다.
 sources:
-  - https://www.kgnews.net/news/articleView.html?idxno=437852
-status: approved
+- https://www.kgnews.net/news/articleView.html?idxno=437852
+status: published
 photo: /img/ai/20261125_stage_daegu-museum-dalgubeol-special-exhibit.webp
+published_id: c-2ff7fd500d52874a5387ecb4ed0ccd8a0d25c587
+published_on: '2027-01-01'
 ---
 수원광교박물관이 새해 첫날부터 병자호란 때의 승전을 다룬 전시를 연다.
 제목은 '무비의 승리 광교산 전투'다.

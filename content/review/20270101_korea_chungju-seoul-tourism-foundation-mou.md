@@ -4,16 +4,19 @@ channel: travel
 region: korea
 section: news
 kind: 보도자료
-title: "충주시·서울관광재단, '2027 충주 방문의 해' 앞두고 관광 교류 업무협약"
+title: 충주시·서울관광재단, '2027 충주 방문의 해' 앞두고 관광 교류 업무협약
 source_name: ''
 source_url: ''
-summary: "충주시와 서울관광재단이 31일 지역관광 상생을 위한 업무협약을 맺었다. 협약은 '2027 충주 방문의 해'를 앞두고 협력 네트워크를 만드는 데 목적이 있다. 두 기관은 서울과 충주의 관광 교류를 넓히고 방문의 해를 함께 알린다."
+summary: 충주시와 서울관광재단이 31일 지역관광 상생을 위한 업무협약을 맺었다. 협약은 '2027 충주 방문의 해'를 앞두고 협력 네트워크를
+  만드는 데 목적이 있다. 두 기관은 서울과 충주의 관광 교류를 넓히고 방문의 해를 함께 알린다.
 sources:
-  - https://www.timess.co.kr/news/article.html?no=639164
-  - https://www.yna.co.kr/view/AKR20261231037200064
-  - https://www.news1.kr/local/sejong-chungbuk/6404151
-status: approved
+- https://www.timess.co.kr/news/article.html?no=639164
+- https://www.yna.co.kr/view/AKR20261231037200064
+- https://www.news1.kr/local/sejong-chungbuk/6404151
+status: published
 photo: /img/ai/20261229_industry_seoul-tourism-foundation-120-dasan-call-partnership.webp
+published_id: c-ce9586e492e1662ebdb73b0aa1f16acf45cdafb2
+published_on: '2027-01-01'
 ---
 충북 충주시와 서울관광재단이 지역관광 상생발전을 위해 손을 잡았다.
 2027년 충주 방문의 해를 서울에서 함께 알리는 것이 핵심이다.

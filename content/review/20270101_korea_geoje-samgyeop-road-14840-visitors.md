@@ -4,16 +4,19 @@ channel: travel
 region: korea
 section: news
 kind: 해설
-title: "거제 '삶겹로드' 올해 행사 마무리…방문객 1만4840명, 콘텐츠 230만 뷰"
+title: 거제 '삶겹로드' 올해 행사 마무리…방문객 1만4840명, 콘텐츠 230만 뷰
 source_name: ''
 source_url: ''
-summary: "거제시관광협의회가 '삶겹로드' 올해 행사를 지난 28일 마무리했다. 누적 방문객은 1만4840명이고 관련 콘텐츠 조회수는 230만 뷰를 넘었다. 2028년까지 거제만의 문화관광거리를 만들 계획이다."
+summary: 거제시관광협의회가 '삶겹로드' 올해 행사를 지난 28일 마무리했다. 누적 방문객은 1만4840명이고 관련 콘텐츠 조회수는 230만
+  뷰를 넘었다. 2028년까지 거제만의 문화관광거리를 만들 계획이다.
 sources:
-  - https://www.gjnewsplaza.com/news/articleView.html?idxno=33725
-  - https://www.gjmaeil.com/news/articleView.html?idxno=31350
-  - https://www.busan.com/view/busan/view.php?code=2026123018183780009
-status: approved
+- https://www.gjnewsplaza.com/news/articleView.html?idxno=33725
+- https://www.gjmaeil.com/news/articleView.html?idxno=31350
+- https://www.busan.com/view/busan/view.php?code=2026123018183780009
+status: published
 photo: /img/ai/20261224_korea_busan-nampo-welcome-center-geoje-samgyeop-road-miryang.webp
+published_id: c-5489984bf62cb8ca3ddd78b065daf2713b053e06
+published_on: '2027-01-01'
 ---
 조선소 노동자의 퇴근길을 관광 코스로 만든 거제 '삶겹로드'가 올해 일정을 마쳤다.
 누적 방문객은 1만4840명이다.
