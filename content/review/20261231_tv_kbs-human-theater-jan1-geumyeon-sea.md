@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'인간극장' '금연의 바당', 여든둘 상군 해녀의 겨울 바다…1일 마지막 회"
+title: '''인간극장'' ''금연의 바당'', 여든둘 상군 해녀의 겨울 바다…1일 마지막 회'
 source_name: ''
 source_url: ''
-summary: "KBS1 '인간극장'이 1월 1일 오전 7시 50분 '금연의 바당' 마지막 회를 방송한다. 제주 서귀포 삼달리의 여든둘 상군 해녀 송금연 씨 부부가 주인공이다. 12월 28일부터 닷새 동안 이어진 연속 방송이다."
+summary: KBS1 '인간극장'이 1월 1일 오전 7시 50분 '금연의 바당' 마지막 회를 방송한다. 제주 서귀포 삼달리의 여든둘 상군 해녀
+  송금연 씨 부부가 주인공이다. 12월 28일부터 닷새 동안 이어진 연속 방송이다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/human
-status: approved
+- https://program.kbs.co.kr/1tv/culture/human
+status: published
+published_id: c-56566790361b4f605ce18764c3df353586d7ff9e
+published_on: '2026-12-31'
 ---
-
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 인간극장 | 편 · 금연의 바당
 > 방송 · 2027년 1월 1일(금) 오전 7시 50분

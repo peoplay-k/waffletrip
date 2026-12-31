@@ -5,15 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "MBC 신년특집 기후다큐 '플로우', 1일 오전 8시 45분…7개국 14곳 '흐름의 회복'"
+title: MBC 신년특집 기후다큐 '플로우', 1일 오전 8시 45분…7개국 14곳 '흐름의 회복'
 source_name: ''
 source_url: ''
-summary: "MBC가 1월 1일 오전 8시 45분 신년특집 기후다큐멘터리 '플로우'를 방송한다. 7개국 14곳에서 흐름을 되살린 사례를 강·도시·교통·자원 네 갈래로 담았다. 내레이션은 김수지 앵커가 맡았다."
+summary: MBC가 1월 1일 오전 8시 45분 신년특집 기후다큐멘터리 '플로우'를 방송한다. 7개국 14곳에서 흐름을 되살린 사례를 강·도시·교통·자원
+  네 갈래로 담았다. 내레이션은 김수지 앵커가 맡았다.
 sources:
-  - https://with.mbc.co.kr/pr/press/view.html?idx=37078
-status: approved
+- https://with.mbc.co.kr/pr/press/view.html?idx=37078
+status: published
+published_id: c-61e8e3acafe3de1fb8537b05a9c746969987004e
+published_on: '2026-12-31'
 ---
-
 > **방송 정보**
 > 채널 · MBC | 프로그램 · 신년특집 기후다큐멘터리 '플로우'
 > 방송 · 2027년 1월 1일(금) 오전 8시 45분

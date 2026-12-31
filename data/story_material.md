@@ -37,6 +37,13 @@
   - 이로운뉴스: 
     https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LRDBKd1l2YjV3Mld1X1R1MUVBdEFEbnZQX1pmaEQ5YkowdFNVbTRDd3k2dVpReDZtNVRheDlLT2hpc1VHdzFXWXUzekJTdG8ybXhSZ2ZEVkdvOXBGTThIX1NZS2FtQ3c?oc=5
 
+### First Alert Forecast: Stronger winds with mostly dry conditions expected in for New Year’s Eve
+- 매체 1곳 · Hawaii News Now  ← 여러 곳이 썼다
+  - Hawaii News Now: Moderate to breezy trade winds continue through Wednesday, becoming stronger (locally windy) from Wednesday night through Thursday night.
+    https://www.hawaiinewsnow.com/2026/12/30/first-alert-forecast-stronger-winds-with-mostly-dry-conditions-expected-new-years-eve/
+  - Hawaii News Now: Hawaii’s weather will stay mostly dry and relatively cool through the next week as drier air moves in.
+    https://www.hawaiinewsnow.com/2026/12/31/first-alert-forecast-red-flag-warning-parts-state-new-years-eve/
+
 ### Man arrested for attempting to steal rental Mercedes at Honolulu airport
 - 매체 2곳 · Hawaii News Now · KHON2  ← 여러 곳이 썼다
   - KHON2: A 42-year-old man was arrested at Honolulu's Daniel K. Inouye International Airport after allegedly attempting to drive off with a 2024 Mercedes from an Avis re
@@ -44,14 +51,14 @@
   - Hawaii News Now: Department of Law Enforcement sheriffs arrested a man suspected of trying to steal a rental car Sunday at Daniel K. Inouye International Airport.
     https://www.hawaiinewsnow.com/2026/12/30/man-arrested-after-allegedly-trying-steal-rental-car-honolulu-airport/
 
-### North Kona brush fire burns estimated 1,150 acres, prompts evacuations and road closures
-- 매체 2곳 · Hawaii News Now · KHON2  ← 여러 곳이 썼다
-  - Hawaii News Now: Officials said the fire was threatening more than 2,600 homes in and around Kalaoa.
-    https://www.hawaiinewsnow.com/2026/12/29/evacuations-underway-crews-battle-north-kona-brush-fire/
-  - KHON2: Mandatory evacuations were canceled in North Kona after a brush fire that burned approximately 1,200 acres reached more than 50 percent containment.
-    https://www.khon2.com/hawaii-fires/hawaii-kona-brush-fire-evacuations/
-
 ## 베트남
+
+### 호치민시 관광 담당자들은 설 연휴 기간 동안 관광객들을 돕기 위해 15개의 검문소를 운영하고 있습니다.
+- 매체 2곳 · Vietnam.vn · vietnam.vn  ← 여러 곳이 썼다
+  - Vietnam.vn: 
+    https://www.vietnam.vn/ko/trat-tu-vien-du-lich-tp-hcm-duy-tri-15-chot-truc-san-sang-ho-tro-du-khach-dip-tet
+  - vietnam.vn: 나트랑은 2027년 새해 연휴를 맞아 새해 초 관광객들을 맞이하기 위해 다양하고 매력적인 행사들을 준비했습니다.
+    https://www.vietnam.vn/ko/loat-hoat-dong-soi-noi-o-nha-trang-khanh-hoa-chao-don-du-khach-dip-tet-duong-lich
 
 ### 하노이시, 건강검진과 치료를 결합한 10가지 관광 패키지 상품 출시.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
@@ -81,13 +88,6 @@
   - vietnam.vn: 다낭은 2027년 새해 연휴 기간 동안 베트남 관광객들이 가장 많이 검색한 국내 여행지 순위에서 5위를 차지했습니다. 특히 혼자 여행하는 사람들과 커플 여행객들에게 인기가 많습니다.
     https://www.vietnam.vn/ko/da-nang-co-gi-ma-vao-top-5-tim-kiem-chuyen-di-cho-dip-tet-duong-lich-2027-dac-biet-la-cac-cap-doi
 
-### 푸꾸옥은 2027년 설 연휴 기간 동안 일본인 관광객을 유치하며, 여행 예약이 60% 증가할 것으로 예상됩니다.
-- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
-  - vietnam.vn: 푸꾸옥은 2027년 설 연휴 기간 동안 일본인 관광객의 여행 예약이 급증한 여행지 중 하나입니다.
-    https://www.vietnam.vn/ko/phu-quoc-hut-khach-nhat-ban-dip-tet-2027-luong-dat-tour-tang-60
-  - vietnam.vn: 2026년 연말, 안장성 푸꾸옥 경제특구는 연중 가장 활기 넘치는 관광 시즌을 맞이했습니다. 러시아, 한국, 체코, 대만(중국), 일본 등 여러 나라에서 온 수만 명의 관광객들이 새해 2027년을 맞이하기 위해 푸꾸옥을 찾으면서 해변, 리조트, 중심가에는 축제 분위기가 가득했습니다.
-    https://www.vietnam.vn/ko/phu-quoc-don-song-khach-quoc-te-dip-tet-duong-lich-2027
-
 ## 코타키나발루
 
 ### Flood evacuees in Terengganu drop to 3,312
@@ -98,6 +98,11 @@
     https://www.nst.com.my/news/nation/2026/12/1609183/terengganu-flood-evacuees-drop-2615-3330-across-3-districts
 
 ## 라오스
+
+### 케이위더스, 라오스국립대와 MOA 체결…항공·IT 전문인력 유치
+- 매체 1곳 · 연합뉴스
+  - 연합뉴스: (서울=연합뉴스) 강성철 기자 = 외국인 인재 플랫폼 기업 케이위더스(대표 민아윤)가 라오스 대표 국립대학과 손잡고 항공·기계·IT 분야 전문인. ..
+    https://www.yna.co.kr/view/AKR20261231089700371
 
 ### 라오스 루앙프라방 지역의 전통 제지 기술과 지역 관광 개발과의 관계에 대한 조사 연구.
 - 매체 1곳 · vietnam.vn
@@ -125,20 +130,20 @@
   - 제주의소리: 제주에서 택시 기본요금 인상과 함께 여행용 캐리어와 탑승 인원에 따른 추가 요금 부과 방안을 검토한다는 중앙 보도가 잇따르자 제주도가 즉각 대응에 나섰다. 제주도는 29일 입장문을 내고 “택시요금 조정 연구용역에서 제시된 인원·화물 할증제 도입과 관련해 검토할 계획이 없다”며 서둘러 진
     https://www.jejusori.net/news/articleView.html?idxno=509759
 
+### 제주 유일 이전기관인데…문화관광연구원 노조는 ‘철회’ 요구
+- 매체 1곳 · 여행신문
+  - 여행신문: 정부의 2차 공공기관 지방이전 계획에 따라 제주로 이전하게 된 한국문화관광연구원에서 반발이 일고 있다. 제주도는 이전기관이 단 1곳에 그쳤다며 추가 배치를 요구하는 반면, 정작 해당 기관 노동조합은 제주 이전이 연구 기능을 약화시킬 수 있다며 결정 철회를 촉구하고 나섰다.
+    https://www.traveltimes.co.kr/news/articleView.html?idxno=501027
+
 ### 세계가 ‘저장’한 제주
 - 매체 1곳 · 트래블데일리
   - 트래블데일리: 제주특별자치도와 제주관광공사는 제주 공식 관광 SNS ‘비짓제주(Visit Jeju)’의 올해 조회 수는 약 2억 회를 기록했다. 반응 수는 349만 회로, 지난해보다 약 3배 증가했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73167
 
-### 육지 갈 비행기표 구하기 힘든 제주도민, ‘전용 좌석’ 추진
-- 매체 1곳 · 동아일보
-  - 동아일보: 제주에서 항공기 ‘좌석 할당제’와 ‘도민 우선 예약제’ 도입이 추진된다. 30일 제주특별자치도에 따르면 제주도는 내년 도비 3000만 원을 투입해 ‘긴급 항공이동권 보장 연구용역’을 추진한다.
-    https://www.donga.com/news/Society/article/all/20261230/135293519/2
-
-### 사업자 부담 대폭 낮춘 추자해상풍력, 이번에는 입질 올까
-- 매체 1곳 · 제주의소리
-  - 제주의소리: 제주지역 최대 규모로 추진되는 재생에너지 발전 사업, 일명 ‘추자해상풍력 발전단지’ 사업이 좀처럼 사업자를 찾지 못하는 가운데, 제주도가 사업 조건을 파격적으로 낮췄다. 사업자가 제주도에 지급해야 하는 ‘도민이익공유금’의 마지노선 1300억원에서 과감하게 삭제했고, 전력을 반드시 제주도
-    https://www.jejusori.net/news/articleView.html?idxno=509792
+### 새해 해돋이 못 볼듯...기상악화 성산일출축제 '축소'
+- 매체 1곳 · 제주일보
+  - 제주일보: 새해 첫날 궂은 날씨로 해돋이는 보기 어려울 전망이다. 기상 악화로 성산일출축제는 축소 운영된다.
+    http://www.jejunews.com/news/articleView.html?idxno=2229795
 
 ## 일본
 
@@ -185,6 +190,21 @@
 
 ## 태국
 
+### 美 제재에 귀국길 막혀‥태국서 발 묶인 이란인 294명
+- 매체 1곳 · MBC 뉴스
+  - MBC 뉴스: 태국에서 연말 휴가를 보내던 이란 여행객 294명이 미국의 제재 여파로 귀국하지 못하고 있습니다. AFP통신 등에 따르면 지난 24일 태국 푸껫에서 이란 테헤란으로 향할 예정이던 ...
+    https://imnews.imbc.com/news/2026/world/article/10004450_36925.html
+
+### 리츠칼튼 코사무이 신혼여행 출발 시기, 객실 선택법, 평점, 후기, 특전 등
+- 매체 1곳 · 이로운뉴스
+  - 이로운뉴스: [이로운뉴스 : 허승규 기자]신혼여행 전문 여행사 허니문리조트(HoneymoonResort)와 함께 살펴볼 코사무이 신혼여행 숙소는 리츠칼튼 코사무이(The Ri
+    https://www.erounews.kr/news/articleView.html?idxno=5999
+
+### 태국 관광객들은 새해를 맞이하기 위해 다낭-호이안을 선택합니다.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: VHO - 12월 31일 아침, 방콕발 전세기가 태국 관광객 213명을 다낭 국제공항으로 실어 날랐습니다. 이로써 그들은 다낭과 호이안에서 새해 분위기를 만끽하며 휴식을 취하고 여행을 시작했습니다.
+    https://www.vietnam.vn/ko/khach-thai-lan-chon-da-nang-hoi-an-don-thoi-khac-nam-moi
+
 ### 시행 한달간 中에 무비자입국 12만명…中·태국 상호 비자면제(종합)
 - 매체 1곳 · 매일경제 마켓
   - 매일경제 마켓: (선양=연합뉴스) 박종국 특파. ..
@@ -194,21 +214,6 @@
 - 매체 1곳 · vietnam.vn
   - vietnam.vn: (단찌신문) - 러시아 관광객들이 베트남으로 예약한 여행 건수가 처음으로 태국을 넘어섰다. 러시아 언론은 베트남이 러시아 관광객들에게 가장 인기 있는 아시아 여행지로 부상할 가능성이 있다고 분석했다.
     https://www.vietnam.vn/ko/gia-tot-nhieu-khach-san-moi-viet-nam-lan-dau-vuot-thai-lan-tour-khach-nga
-
-### 베트남을 방문하는 러시아 관광객 수가 곧 태국을 방문하는 관광객 수를 넘어설 것으로 예상됩니다.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 러시아 여행사들은 강력한 관광 홍보 활동과 합리적인 비용의 매력 증가에 힘입어 베트남을 방문하는 러시아 관광객 수가 곧 태국을 넘어설 것으로 예측하고 있습니다.
-    https://www.vietnam.vn/ko/khah-nga-den-vie-nm-se-som-vuot-qua-thai-lan
-
-### 롱탄 공항에서 방콕으로 출발하는 승객이 되어 보세요.
-- 매체 1곳 · vietnam.vn
-  - vietnam.vn: 탄니엔 신문 기자 한 명을 포함해 승객으로 위장한 99명이 롱탄 공항에서 방콕(태국)행 항공편의 출입국 심사를 받으며, 각 부서의 운영 상황과 담당 인력 간의 협조 상태를 점검했다.
-    https://www.vietnam.vn/ko/trai-nghiem-lam-hanh-khach-khoi-hanh-tu-san-bay-long-thanh-sang-bangkok
-
-### 리츠칼튼 코사무이 신혼여행 출발 시기, 객실 선택법, 평점, 후기, 특전 등
-- 매체 1곳 · 이로운뉴스
-  - 이로운뉴스: 
-    https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FVzFZOHFkaGhJWTlLWk16MmR4YVVWZ3ItanNyX2s1eEMwUVZTWFhYRGJsRll1MW9Vcm9CMUxBUlcxdUNIZDVDRTMzYTVWdm41UlZ0ampSOXZ4cHJ6TDd1dlMzTUxkRDQ?oc=5
 
 ## 대만
 
@@ -230,11 +235,11 @@
     https://www.apple-economy.com/news/articleView.html?idxno=80931
 
 ### Economy to grow 13.62%, Academia Sinica forecasts
-- 매체 2곳 · Focus Taiwan · Taipei Times  ← 여러 곳이 썼다
+- 매체 2곳 · Focus Taiwan - CNA English News · Taipei Times  ← 여러 곳이 썼다
   - Taipei Times: 
     https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870314
-  - Focus Taiwan: 
-    https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iczNYWUZRS0FKTU5pYzQ2bnZkdHIzOGFqU0dLaE5WNzdnWnAxZ3RKUG1vbzlxMkxaNlpIQmJHN1d6YmF4WEpSY0FwV29JbVo3UmhSWWZxRQ?oc=5
+  - Focus Taiwan - CNA English News: Academia Sinica's Institute of Economics has raised its forecast for Taiwan's 2026 GDP growth to 13.62 percent, citing strong demand for artificial intelligence
+    https://focustaiwan.tw/business/202612290010
 
 ## 국내
 
@@ -248,6 +253,26 @@
     http://breaknews.com/1265077
   - 메트로신문: 부산시와 부산관광공사가 해안가에 집중됐던 야간관광의 무대를 원도심과 서부산까지 넓히면서 연간 프로그램 참여 인원이 30만명을 넘어섰다. 부산관광공사는 2023년부터 올해까지 4년간 야간관광 특화도시 조성사업을 통해 총 23개 프로그램을 운영한 결과 누적 참여 인원이 7
     https://www.metroseoul.co.kr/article/20261229501051
+
+### 군산시간여행축제, 전북 최우수 축제 선정…경제효과 119억원
+- 매체 4곳 · 연합뉴스 · 우리일보 · 이트레블뉴스 · 전북도민일보  ← 여러 곳이 썼다
+  - 연합뉴스: (군산=연합뉴스) 김진방 기자 = 전북 군산시는 지역 대표축제인 '군산시간여행축제'가 전북특별자치도 '대표축제 선정 및 지원사업' 평가에서 최우. ..
+    https://www.yna.co.kr/view/AKR20261230038600055
+  - 전북도민일보: ‘군산시간여행축제’가 전북특별자치도 ‘대표축제 선정 및 지원사업’평가에서 최우수 축제로 선정돼 도비 7천만 원을 확보했다. 다채로운 체험프로그램 기획과 활발한 시민참여는 물론, 의전 없는 축제 운영과 민간 협찬을 통한 지속가능성 확보 등 기존 축제의 틀을 깬 참신함이 높게 평가돼 이같은
+    https://www.domin.co.kr/news/articleView.html?idxno=1580331
+  - 우리일보: 전북 군산시의 ‘군산시간여행축제’가 전북도 ‘대표축제 선정 및 지원사업’ 평가에서 최우수 축제로 뽑혔다. 시는 도비 7000만 원을 확보했다.
+    https://www.wooriilbo.com/news/article.html?no=104112
+  - 이트레블뉴스: [이트레블뉴스=강성현 기자] 군산시의 지역 대표축제인 군산시간여행축제가 전북특별자치도의 대표축제 선정 및 지원사업 평가에서 최우수 축제로 선
+    https://www.momonews.com/82529
+
+### 충주시·서울관광재단, 관광 활성화 위한 업무협약
+- 매체 3곳 · https://www.timess.co.kr/ · 뉴스1 · 연합뉴스  ← 여러 곳이 썼다
+  - 연합뉴스: (충주=연합뉴스) 천경환 기자 = 충북 충주시는 31일 서울관광재단과 '2027 충주 방문의 해' 성공 추진을 위해 업무협약을 했다.
+    https://www.yna.co.kr/view/AKR20261231037200064
+  - 뉴스1: 
+    https://www.news1.kr/local/sejong-chungbuk/6404151
+  - https://www.timess.co.kr/: 
+    https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PRGltOEg4dW5GMzZuWXpoX18yMlhQNWV6dlFTSGEwWXdEMEhob1huaGFMRXhhYzVobzhDbEg2dkdfbW9qcFUzXzVrbVEzcURqVnhHSERNTUJvM1NpLXZYNjhB?oc=5
 
 ### 춘해보건대, 국내여행안내사 국가자격시험 응시생 전원 합격 쾌거
 - 매체 3곳 · CNB뉴스 · 부산일보 · 투어코리아  ← 여러 곳이 썼다
@@ -267,25 +292,25 @@
   - vietnam.vn: (CLO) 다낭은 2027년 새해 연휴 기간 동안 베트남 관광객들에게 여전히 인기 있는 여행지이며, Booking.com의 숙박 검색량 기준으로 전국 5위를 차지했습니다.
     https://www.vietnam.vn/ko/da-nang-vao-top-5-diem-den-noi-dia-duoc-tim-kiem-nhieu-nhat-dip-tet-duong-lich-2027
 
-### 군산시간여행축제, 전북 최우수 축제 선정…경제효과 119억원
-- 매체 3곳 · 연합뉴스 · 우리일보 · 전북도민일보  ← 여러 곳이 썼다
-  - 연합뉴스: (군산=연합뉴스) 김진방 기자 = 전북 군산시는 지역 대표축제인 '군산시간여행축제'가 전북특별자치도 '대표축제 선정 및 지원사업' 평가에서 최우. ..
-    https://www.yna.co.kr/view/AKR20261230038600055
-  - 전북도민일보: ‘군산시간여행축제’가 전북특별자치도 ‘대표축제 선정 및 지원사업’평가에서 최우수 축제로 선정돼 도비 7천만 원을 확보했다. 다채로운 체험프로그램 기획과 활발한 시민참여는 물론, 의전 없는 축제 운영과 민간 협찬을 통한 지속가능성 확보 등 기존 축제의 틀을 깬 참신함이 높게 평가돼 이같은
-    https://www.domin.co.kr/news/articleView.html?idxno=1580331
-  - 우리일보: 전북 군산시의 ‘군산시간여행축제’가 전북도 ‘대표축제 선정 및 지원사업’ 평가에서 최우수 축제로 뽑혔다. 시는 도비 7000만 원을 확보했다.
-    https://www.wooriilbo.com/news/article.html?no=104112
-
-### 평창군, 외국인 관광객 유치 여행사에 인센티브
-- 매체 3곳 · 신아일보 · 연합뉴스 · 한국언론포털통신사  ← 여러 곳이 썼다
-  - 연합뉴스: (평창=연합뉴스) 임보연 기자 = 평창관광문화재단은 지역축제와 연계해 외국인 관광객을 유치하는 여행사에 인센티브를 지원한다고 30일 밝혔다.
-    https://www.yna.co.kr/view/AKR20261230047800062
-  - 한국언론포털통신사: [한국언론포털통신사] (재)평창관광문화재단은 평창군 지역축제와 연계한 관광상품 개발을 촉진하고 외국인 관광객 유치를 확대하기 위해 ‘2027년 지역축제 연계 외국인 관광객 유치 인센티브 지원사업’을 추진한다.
-    https://www.kbps.kr/news/articleView.html?idxno=389205
-  - 신아일보: 강원 평창관광문화재단이 지역축제를 활용한 관광상품 개발과 외국인 관광객의 체류형 관광 활성화에 나선다. 재단은 내년 1월1일부터 예산 소진 시까지 ‘2027년 지역
-    https://www.shinailbo.co.kr/news/articleView.html?idxno=5100919
-
 ## 여행업계
+
+### 2027년 한국 여행 트렌드 키워드는 'K.O.R.E.A.'
+- 매체 3곳 · 매일일보 · 파이낸셜뉴스 · 헤럴드경제  ← 여러 곳이 썼다
+  - 파이낸셜뉴스: 글로벌 온라인 여행 플랫폼 트립닷컴이 2027년 한국 여행 트렌드를 관통하는 5대 키워드로 'K.O.R.E.A.'를 제시했다. 연령별로는 60세 이상 여행객의 예약 증가율이 72%로 가장 높았다.
+    https://www.fnnews.com/news/202612310914390910
+  - 매일일보: 매일일보 = 강소슬 기자 | 2027년 글로벌 여행시장에서 한국의 인기가 이어지는 가운데 지역 관광과 체험형 여행, 가족 단위 여행 수요가 확대될 전망이다. 트립닷
+    https://www.m-i.kr/news/articleView.html?idxno=2037249
+  - 헤럴드경제: [헤럴드경제=김명상 기자] 2027년 1분기 전 세계 여행객이 가장 많이 예약한 해외여행 목적지에서 한국이 3위, 서울이 2위에 올랐다. 방한 외국인들은 스키장, 테마파크,
+    https://biz.heraldcorp.com/article/10985291
+
+### 사천시, 사천문화관광재단 추진 박차…2028년 출범 목표
+- 매체 3곳 · 경남매일 · 뉴스핌 · 이뉴스투데이  ← 여러 곳이 썼다
+  - 뉴스핌: 
+    https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xUXNHY3lWdktMS1RLRnpHSzNlSjVfNFNOdExycGh2azdyRUxEVi03TTRtX1lodklkSnhPMlFKMnZydFE0Y2tXMWh0WG1qeDlJQVEtQkpKY2szb09Q?oc=5
+  - 경남매일: 사천시가 문화예술과 관광산업을 아우르는 전문조직 구축을 통해 지역 관광의 새로운 성장 기반 마련에 나선다. 기존 사천문화재단에 관광 기능을 통합해 오는 2028년 1월 사천문화관광재단을 출범시키고 관광객의 방문이 체류와 소비로 이어지는 관광산업 구조를 구축하겠다는 구상이다.
+    https://www.gnmaeil.com/news/articleView.html?idxno=602036
+  - 이뉴스투데이: [이뉴스투데이 경남취재본부 박영준 기자]사천시가 2028년 1월 출범을 목표로 문화관광재단 운영을 추진한다. 시는 기존 사천문화재단에 관광 기능을 통합해 전문성을 높이고, 문화예술과 해양관광자원을 활용한 관광 경쟁력 강화를 위해 사천문화관광재단 전환을 본격 추진한다.
+    http://www.enewstoday.co.kr/news/articleView.html?idxno=2510405
 
 ### 법무부 출입국 홈피도 뚫렸다
 - 매체 3곳 · 대한민국 정책브리핑 · 세계일보 · 헤럴드경제  ← 여러 곳이 썼다
@@ -303,12 +328,33 @@
   - 트래블데일리: 노랑풍선은 2027년 ‘붉은 양의 해’를 맞아 한 해 연휴 일정을 미리 확인하고 최적의 여행 상품을 선점할 수 있는 ‘2027 빨간 날엔 떠나요! ’ 기획전을 오픈했다.
     https://www.traveldaily.co.kr/news/articleView.html?idxno=73180
 
-### 2027년 한국 여행 트렌드 키워드는 'K.O.R.E.A.'
-- 매체 2곳 · 매일일보 · 파이낸셜뉴스  ← 여러 곳이 썼다
-  - 파이낸셜뉴스: 글로벌 온라인 여행 플랫폼 트립닷컴이 2027년 한국 여행 트렌드를 관통하는 5대 키워드로 'K.O.R.E.A.'를 제시했다. 연령별로는 60세 이상 여행객의 예약 증가율이 72%로 가장 높았다.
-    https://www.fnnews.com/news/202612310914390910
-  - 매일일보: 매일일보 = 강소슬 기자 | 2027년 글로벌 여행시장에서 한국의 인기가 이어지는 가운데 지역 관광과 체험형 여행, 가족 단위 여행 수요가 확대될 전망이다. 트립닷
-    https://www.m-i.kr/news/articleView.html?idxno=2037249
+### 한국관광공사, 전보 및 보직변경 인사
+- 매체 2곳 · TTL뉴스 · 바끄로뉴스  ← 여러 곳이 썼다
+  - 바끄로뉴스: 한국관광공사는 31일 다음과 같이 전보 및 보직변경 인사를 발표했다.
+    https://www.baccro.com/news/articleView.html?idxno=68539
+  - TTL뉴스: 한국관광공사가 실장급과 팀장급 전보 및 보직변경 인사를 단행했다. 지역콘텐츠실장과 국내관광실장 등 주요 부서장과 국내외 지사장, 팀장급 보직자를 새로 배치했다.
+    http://www.ttlnews.com/news/articleView.html?idxno=3177056
+
+### 수원시국제교류센터·수원문화재단 통합…문화·관광과 해외교류 연계
+- 매체 2곳 · 뉴스1 · 뉴시스  ← 여러 곳이 썼다
+  - 뉴스1: 
+    https://www.news1.kr/local/gyeonggi/6404201
+  - 뉴시스: [수원=뉴시스] 박종대 기자 = 경기 수원시는 내년 1월1일부터 수원시국제교류센터를 수원문화재단에 통합해 운영한다고 31일 밝혔다. 이번 조직 개편은 2022년 행정안전부가 발표한 지방공공기관 혁신 가이드라인과 2024년 실시한 수원시 공공기관 조직진단 결과를 토대로 추진됐다.
+    https://www.newsis.com/view/NISX20261231_0003930876
+
+### 개항 이래 최다 여객 전망… 붐비는 인천공항
+- 매체 2곳 · 뉴스1 · 뉴시스  ← 여러 곳이 썼다
+  - 뉴스1: 
+    https://www.news1.kr/photos/8287827
+  - 뉴시스: [인천공항=뉴시스] 김선웅 기자 = 신년 연휴를 앞둔 31일 인천국제공항 면세구역에서 출국을 앞둔 여행객들이 오가고 있다
+    https://mobile.newsis.com/view_amp.html?ar_id=NISI20261231_0002338007
+
+### '여행의 추억'
+- 매체 2곳 · AP신문 · 노컷뉴스  ← 여러 곳이 썼다
+  - 노컷뉴스: 31일 개장한 서울 뚝섬 한강공원 눈썰매장을 찾은 시민들과 관광객들이 즐거운 시간을 보내고 있다.
+    https://m.nocutnews.co.kr/news/amp/6629743
+  - AP신문: 
+    https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JVC15c1Eyb1RNSXgxTUNsSjNSeEhGQkxLWjg5c29HS2JWSHpGZGg2Q2lqQk9QclYwRTlMNUtHcmpMeTY0Z04xczdGS3VhZHFmWEVveGxkUnN2UHhXdGZwdVh5bzlDWF9K0gFsQVVfeXFMTWgzU0d2ZDhHWHdVUENxa1FjUjJ4UE1VdlF3d2gwN2J4MWdiVEw0TE14eHdBbHNCOU42UVRwa0Ntc1JnblJJLXpmSThLV2VCMGpEblV6Q3d1ZE1DNkMzem1mejFSMFIweG9wOGJU?oc=5
 
 ### 울주군, 대한민국 '최고의 여행지' 대상…2년 연속 10대 여행지
 - 매체 2곳 · 연합뉴스 · 투어코리아  ← 여러 곳이 썼다
@@ -317,53 +363,24 @@
   - 투어코리아: [투어코리아=김교환 기자] 울산 울주군이 '2026 레일로드+ 어워드'에서 대상을 받아 2년 연속 대한민국 10대 여행지에 선정됐다. 레일로드+ 어워드는 철도·여행 전문 매거진 '레일로드+'가 주최하고 한경트래블이 주관한다.
     https://www.tournews21.com/news/articleView.html?idxno=151441
 
-### 국민성장펀드, 우주항공·양자산업까지 지원…내년 40조원 조성
-- 매체 2곳 · 마켓인 · 헬스조선  ← 여러 곳이 썼다
-  - 헬스조선: 헬스케어N(헬스케어엔) 모바일 건강/의료 전문가 뉴스 포탈, 보건정책, 병의원, 약사, 제약, 의료IT 뉴스정보
-    https://health.chosun.com/news/dailynews_view.jsp?mn_idx=587213
-  - 마켓인: 새해부터 첨단전략산업 육성을 위한 국민성장펀드 운용규모가 5년간 150조원에서 200조원으로 확대된다. 자금 지원 대상에 우주항공과 양자산업이 추가되고, 고금리 대출로 경영난을 겪는 기업에 대한 특례보증도 신설된다.
-    https://marketin.edaily.co.kr/News/ReadE?newsId=02273046645684096
+### 민경석 인천관광공사 사장 후보자, "경영평가 '가' 등급 목표"
+- 매체 2곳 · 인천뉴스 · 인천투데이  ← 여러 곳이 썼다
+  - 인천투데이: 인천투데이=신혜리 기자│민경석 인천관광공사 사장 후보자가 자체 수익사업 발굴과 주요 시설의 수익구조 개선으로 임기 내 경영평가 '가' 등급을 달성하겠다는 목표를
+    https://www.incheontoday.com/news/articleView.html?idxno=328539
+  - 인천뉴스: 
+    https://news.google.com/rss/articles/CBMib0FVX3lxTFB3d3RXei01bjBtek1CMjY2enV2UllVUzlWbVpxZ0otSUVOdTJTbzVhSWVsdEJHc3c2T0ZvMmxqTGY3LWE3NEFCYjNOa2lPNy1FYmh4SUpvMmFEX3NmSjE5Wk1VU2hHSFJUc3RUZnI4SQ?oc=5
 
-### 구찌 CEO “우리가 고객들에게 바가지” “소비자들 소처럼 착취해야” 발언에 논란
-- 매체 1곳 · 경향신문  ← 여러 곳이 썼다
-  - 경향신문: 이탈리아 패션 브랜드 구찌와 모회사 케링 그룹 최고경영자들의 발언이 유출돼 논란이 벌어지고 있다. 이탈리아 일간 코리에레 델라 세라는 30일 프란체스카 벨레티니 구찌 CEO가 "우리 브랜드가 고객들에게 바가지를 씌웠다"고 말한 것에 대해 사과했다고 전했다.
-    https://www.khan.co.kr/article/202612302231001
-  - 경향신문: 이탈리아 패션 브랜드 구찌와 모회사 케링 그룹 최고경영자들의 발언이 유출돼 논란이 벌어지고 있다. 이탈리아 일간 코리에레 델라 세라는 30일 프란체스카 벨레티니 구찌 CEO가 "우리 브랜드가 고객들에게 바가지를 씌웠다"고 말한 것에 대해 사과했다고 전했다.
-    https://www.khan.co.kr/article/202612302231001
-
-### 네타냐후, 총리 관저 퇴거 거부…신임 총리는 호텔 생활
-- 매체 2곳 · 아시아경제 · 연합뉴스  ← 여러 곳이 썼다
-  - 연합뉴스: (서울=연합뉴스) 고일환 기자 = 베냐민 네타냐후 전 이스라엘 총리가 실각 이후에도 관저 퇴거를 거부해 신임 총리가 호텔에서 생활하고 있다고 미. ..
-    https://www.yna.co.kr/view/AKR20261230119400009
-  - 아시아경제: 정권 교체 뒤에도 베냐민 네타냐후 전 이스라엘 총리가 관저를 비워주지 않아 신임 총리가 호텔에서 지내는 촌극.
-    https://www.asiae.co.kr/article/2026123020351497009
-
-### “영암에 다시 오고 싶어요” 외국인 관광객 사로잡은 영암 관광두레
-- 매체 2곳 · 전남인뉴스 · 한국미디어뉴스  ← 여러 곳이 썼다
-  - 한국미디어뉴스: [ 한국미디어뉴스 이종철 기자 ] 전남광주통합특별시 영암군 관광두레가 지역 고유의 미식과 예술, 전통문화를 담은 관광상품으로 외국인 관광객의 마음을 사로잡았다. 영암군 관광두레는 한국관광공사의 ‘2026 대표두레’에 선정된 관광상품의 외국인 팸투어를 총 5회에 걸쳐 운영했으며, 외국인 
-    https://www.kitvnews.co.kr/news/article.html?no=1712135
-  - 전남인뉴스: 전남광주통합특별시 영암군 관광두레가 지역 고유의 미식과 예술, 전통문화를 담은 관광상품으로 외국인 관광객의 마음을 사로잡았다. 영암군 관광두레는 한국관광공사의 ‘2
-    https://www.jninnews.com/news/articleView.html?idxno=50601
-
-### 코바코·한국관광공사, 광고·마케팅 인재 육성 나선다…관광산업 활성화
-- 매체 2곳 · Brand Brief - 브랜드브리프 · 신아일보  ← 여러 곳이 썼다
-  - 신아일보: 한국방송광고진흥공사(코바코)가 관광 마케팅 인재 육성을 통해 관광산업 활성화에 나선다. 코바코는 30일 한국관광공사와 광고·마케팅 인력 양성 및 지역 관광산업 활성
-    https://www.shinailbo.co.kr/news/articleView.html?idxno=5100807
-  - Brand Brief - 브랜드브리프: 한국방송광고진흥공사(이하 코바코)는 30일 한국관광공사와 광고·마케팅 인력 양성 및 지역 관광산업 활성화 지원을 위한 업무협약(MOU)을 체결했다고 밝혔다.
-    https://www.brandbrief.co.kr/site/data/html/2026/12/30/2026123050391.html
-
-### "방 안 뺀다" 버티는 네타냐후…신임은 호텔 신세
-- 매체 2곳 · 한국경제 · 한국일보  ← 여러 곳이 썼다
-  - 한국경제: 
-    https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PUlg5eE93RU40blJfZUR1UEhUNkhIdjFEQTB2b3QtS25IOUN4QkdlMEo0OHQxNVVWdDBtRXZYNWdxTjdJM3RTdDNkWnhFd1NPbF8tb2FuUVh2Zw?oc=5
-  - 한국일보: ① 네타냐후 전 총리는 자택 보안 공사를 이유로 총리 관저에서 계속 머물겠다고 했습니다. ② 아이젠코트 총리는 취임 뒤에도 관저에 들어가지 못해 예루살렘의 한 호텔에서 지내고 있습니다.
-    https://www.hankookilbo.com/news/article/A2026123018400005245
-
-## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 36건)
+## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 38건)
 
 매일 이 목록을 끝까지 본다. ✅ 는 이미 근거로 쓴 기사다. 여행신문 기자가 직접 취재한
 분석·인터뷰·현장기는 쓰지 않는다 — 기관·기업 발표, 공개 통계, 신상품·취항 소식을 고른다.
 
+- [2026-12-31·제주] 제주 유일 이전기관인데…문화관광연구원 노조는 ‘철회’ 요구
+  정부의 2차 공공기관 지방이전 계획에 따라 제주로 이전하게 된 한국문화관광연구원에서 반발이 일고 있다. 제주도는 이전기관이 단 1곳에 그쳤다며 추가 배치를 요구하는 반면, 정작 해당 기관 노동조합은 제주 이전이 연구 기능을 약화시킬 수 있다며 결정 철회를 촉구하고 나섰다.
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=501027
+- [2026-12-31·여행업계] [인사] 한국관광공사·에이뷰코리아
+  [인사] 한국관광공사·에이뷰코리아■ 한국관광공사◇전보 및 보직변경〈실장급〉▲지역콘텐츠실장 김석 ▲국내관광실장 정선희 ▲AI인프라실장 김도현 ▲부산울산경남지사장 이가영 ▲기업지원실장 호수영 ▲관광브랜드실장 한여옥 ▲글로벌콘텐츠실장 이현진 ▲산업육성실장 홍성기〈팀장급〉▲적극행정지원팀장 김대원 ▲관광권입국유치팀장 반호철 ▲알마티지사장 이경진 ▲경인지사장…
+  https://www.traveltimes.co.kr/news/articleView.html?idxno=501026
 - [2026-12-31·일본] 일본 여행의 끝없는 인기…2027년에도 이 정도라고?
   2027년에도 일본 여행의 인기가 이어질 전망이다. 오사카와 도쿄 등 주요 도시를 중심으로 견고한 수요가 뒷받침되는 가운데 소도시와 섬 지역의 여행상품 예약도 늘
   https://www.traveltimes.co.kr/news/articleView.html?idxno=501021
@@ -507,12 +524,6 @@
 - ✅ [2026-12-17·여행업계] 지방공항 입국 첫 20% 돌파, 외래객 지역으로 퍼질까
   지방공항으로 입국하는 외래객이 빠르게 늘고 있지만 지원과 제도는 따라오지 못하고 있다. 12월 14일 국회에서 열린 ‘지방공항 연계 지역관광 활성화 협력 토론회’
   https://www.traveltimes.co.kr/news/articleView.html?idxno=500945
-- ✅ [2026-12-17·여행업계] 선택지 넓어지는 오스트리아 여행…내년 5월 신규 취항
-  루프트한자그룹 산하 오스트리아항공(OS)이 2027년 5월 한국 시장에 진출한다. 루프트한자그룹은 현지 시각 12월 15일 오스트리아항공이 2027년 5월 3일부터 빈-인천 노선에 취항할 예정이라고 밝혔다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500950
-- ✅ [2026-12-17·여행업계] MICE 인력양성 교육 4,000명 돌파…인기 비결은?
-  한국MICE협회의 인력양성 교육에 올해까지 누적 4,000명 이상이 참여했다. 특히 청년 대상 교육에서는 지원자가 지난해보다 두 배 이상 늘어난 과정도 있었다.
-  https://www.traveltimes.co.kr/news/articleView.html?idxno=500949
 
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
@@ -520,6 +531,17 @@
 - 매체 1곳 · 재외동포신문
   - 재외동포신문: 아트센터인천이 오스트리아 빈의 정통 왈츠와 폴카 선율로 2027년 새해 문을 연다. 인천경제자유구역청이 운영하는 아트센터인천은 2027년 1월 20일 오후 7시30분 콘서트홀에서 ‘2027 ACI 신년음악회: 빈 요한 슈트라우스 오케스트라’를 개최한다고 밝혔다.
     https://www.dongponews.net/news/articleView.html?idxno=62621
+
+### [stage] 김천시립박물관 특별전 개최
+- 매체 4곳 · 경북도민일보 · 김천내일신문 · 연합뉴스 · 타임뉴스
+  - 김천내일신문: 김천시시설관리공단(이사장 김재광)은 오는 12월 29일부터 2027년 5월 30일까지 김천시립박물관 3층 기획전시실에서 특별전 「원계서원, 그 시작」을 개최한다고 밝혔다.
+    http://www.gcnaeil.com/default/index_view_page.php?part_idx=274&idx=87069
+  - 타임뉴스: 
+    https://www.timenews.co.kr/article/1810215
+  - 연합뉴스: (서울=연합뉴스) 김준태 기자 = 서울시는 전날 서울대교구청 세계청년대회(WYD) 회의실에서 천주교 서울대교구와 2027 서울 WYD 기념 특별. ..
+    https://www.yna.co.kr/view/AKR20261229144000004
+  - 경북도민일보: 김천시시설관리공단이 지난 29일 김천시립박물관에서 특별전 ‘원계서원, 그 시작’을 개막하며 전시 개최에 기여한 기탁자를 초청해 감사행사를 개최했다. 이번 특별전은
+    https://www.hidomin.com/news/articleView.html?idxno=736179
 
 ### [stage] 2027 ‘붉은 양의 해’ 밝히는 희망의 선율, ‘2027 부산메세나 신년음악회’ 개최
 - 매체 2곳 · 매일일보 · 한국공공정책신문
@@ -540,19 +562,15 @@
   - 기호일보: 경기아트센터는 경기필하모닉오케스트라 제8대 예술감독에 지휘자 홍석원을 임명했다고 29일 밝혔다. 홍 신임 예술감독은 경기필의 주요 공연을 지휘하고 공연 프로그램
     https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045531
 
-### [stage] 김천시립박물관 특별전 개최
-- 매체 3곳 · 김천내일신문 · 연합뉴스 · 타임뉴스
-  - 김천내일신문: 김천시시설관리공단(이사장 김재광)은 오는 12월 29일부터 2027년 5월 30일까지 김천시립박물관 3층 기획전시실에서 특별전 「원계서원, 그 시작」을 개최한다고 밝혔다.
-    http://www.gcnaeil.com/default/index_view_page.php?part_idx=274&idx=87069
-  - 타임뉴스: 
-    https://www.timenews.co.kr/article/1810215
-  - 연합뉴스: (서울=연합뉴스) 김준태 기자 = 서울시는 전날 서울대교구청 세계청년대회(WYD) 회의실에서 천주교 서울대교구와 2027 서울 WYD 기념 특별. ..
-    https://www.yna.co.kr/view/AKR20261229144000004
-
 ### [stage] 낙동아트센터, 개관 첫해 236회 공연·관객 6만 3천여 명 기록
 - 매체 1곳 · 연합뉴스
   - 연합뉴스: 
     https://www.yna.co.kr/view/RPR20261231003600353
+
+### [stage] 뮤지컬 〈오페라의 유령〉 40주년 시즌 서울 공연 시작
+- 매체 1곳 · 재경일보
+  - 재경일보: 
+    https://news.jkn.co.kr/post/1216352
 
 ### [stage] 작가 육준서, 두 번째 개인전 개최.."파괴와 회복도 결국 생존 본능"
 - 매체 2곳 · 도민연합뉴스 · 스타뉴스
@@ -566,25 +584,16 @@
   - 아시아투데이: LG전자가 국민대 AI디자인학과 학생 20여명과 함께 만든 AI 아트 전시 ‘우리를 위한 시간’을 서울 동대문구 경동시장에 위치한 금성전파사 캠퍼스아트센터에서 선보인다. 30일 LG유플러스에 따르면 이번 전시는 ‘AI 가전이 만들어주는 여유로운 삶’을 주제로, 가사노동.
     https://www.asiatoday.co.kr/kn/view.php?key=20261230010011689
 
-### [stage] 강릉시립교향악단, 제155회 정기연주회 개최
-- 매체 2곳 · 강릉넷TV · 미디어투데이
-  - 미디어투데이: 강릉시립교향악단, 제155회 정기연주회 [미디어투데이=지원배기자] 강릉시립교향악단은 오는 31일 오후 7시 30분 강릉아트센터 사임당홀에서 '제155회 정
-    http://www.mediatoday.asia/1931097
-  - 강릉넷TV: 
-    https://news.google.com/rss/articles/CBMiakFVX3lxTE1Qc1lBRk5XcUpKd0xjZENBUHRpUWstQWZDVHg1VllXT3FpbzRiOVRZQjVqZWtxT2t6SXhqajlUNHBSVl9qNVpiTnlWbHRhTnFuRUp1V3pKSWJ3R2RWX1BOanZ5SWg2QVNNd2c?oc=5
-
-### [stage] 국립한글박물관, 첫 기증자료 특별전 '이어진 보람' 개막
-- 매체 2곳 · 뉴스1 · 연합뉴스
-  - 연합뉴스: (서울=연합뉴스) 국립한글박물관이 오는 30일 서울 서초구 국립중앙도서관 1층 전시실에서 '이어진 보람 - 우리에게 온 한글 이야기' 특별전을 ...
-    https://www.yna.co.kr/view/PYH20261229109500005
-  - 뉴스1: 
-    https://www.news1.kr/photos/8287556
+### [stage] 강릉시립교향악단, 베토벤 교향곡 제9번 ‘합창’으로 2026년 마지막 장식
+- 매체 1곳 · 강원일보
+  - 강원일보: 【강릉】강릉시립교향악단은 31일 오후 7시 30분 강릉아트센터 사임당홀에서 ‘제155회 정기연주회’를 개최한다. 이번 공연에서는 베토벤의 대표작인 교향곡 제9번 d단조 작품 125 ‘합창’을 선보인다.
+    https://www.kwnews.co.kr/article/20261230500112
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 38개 확인, 사진 줄 1개)
+(자유 이용 사진: 이름 후보 38개 확인, 사진 줄 0개)
 
-### 🔥 화제(매체 27곳) [startrip] [속보] MBC 연예대상 대상 김연경
-- 매체 8곳 · bnt뉴스 · iMBC 연예 · 경향신문 · 스타뉴스 · 아주경제 · 연합뉴스 · 톱스타뉴스 · 한국경제  ← 여러 곳이 썼다
+### 🔥 화제(매체 39곳) [startrip] [속보] MBC 연예대상 대상 김연경
+- 매체 9곳 · bnt뉴스 · iMBC 연예 · 경향신문 · 스타뉴스 · 아주경제 · 연합뉴스 · 연합뉴스TV · 톱스타뉴스 · 한국경제  ← 여러 곳이 썼다
   - bnt뉴스: 
     https://www.bntnews.co.kr/article/view/bnt202612290230
   - iMBC 연예: 김연경이 '2026 MBC 방송연예대상' 대상의 영예를 안았다. 29일 방송된 '2026 MBC 방송연예대상'에서는 올해 시청자들에게 사랑받은 MBC 예능 프로그램과 예능인들을 한자리에서 만날 수 있는 축제의 장이 펼쳐졌다.
@@ -615,13 +624,14 @@
   - 머니투데이: 배우 김민이 '2026 MBC 방송연예대상'에서 파격적인 묵언 수상 소감으로 또 다시 화제의 중심에 섰다. 수상을 위해 무대에 오른 김민은 아무런 말 없이 트로피를 들어 보인 뒤 그대로 자리를 떠났다.
     https://www.mt.co.kr/entertainment/2026/12/30/2026123007537284055
 
-### 🔥 화제(매체 11곳) [startrip] 송일국, 故 최불암 특별 감사패 대리 수상.."선생님의 봉사 정신 이어갈 것" [2026 MBC 연기대상]
-- 매체 2곳 · 스타뉴스 · 한국경제  ← 여러 곳이 썼다
-- 사진(자유 이용, 최불암): `![최불암 · 사진 acrofan.com · CC BY-SA 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/5/5d/Choi_Bool-am_from_acrofan.jpg)`
+### 🔥 화제(매체 12곳) [startrip] 송일국, 故 최불암 특별 감사패 대리 수상.."선생님의 봉사 정신 이어갈 것" [2026 MBC 연기대상]
+- 매체 3곳 · iMBC 연예 · 스타뉴스 · 한국경제  ← 여러 곳이 썼다
   - 스타뉴스: 고(故) 최불암에게 특별 감사패가 헌정된 가운데 배우 송일국이 대리 수상에 나섰다. 30일 서울 마포구 상암 MBC 미디어센터 공개홀에서 '2026 MBC 연기대상'이 개최됐다.
     https://www.starnewskorea.com/star/2026/12/30/2026123022504780170
   - 한국경제: 故 최불암, 'MBC 연기대상' 특별 감사패…송일국 대리 수상 나선 사연, 이보배 기자, 생활/문화
     https://www.hankyung.com/article/2026123023137
+  - iMBC 연예: 배우 지성이 30일 오후 서울 상암 MBC 미디어센터 공개홀에서 열린 2026 MBC 연기대상 시상식에 참석해 대상을 수상한 뒤 수상소감과 포토타임을 갖고 있다. ...
+    https://enews.imbc.com/News/RetrieveNewsInfo/530100
 
 ### 🔥 화제(매체 10곳) [movie] '어벤져스: 둠스데이' 벽 높았다… '실조찬' 한국 영화 1위·전체 3위
 - 매체 1곳 · 한국일보
@@ -635,6 +645,13 @@
   - iMBC 연예: '우리들의 발라드2' 문근영, 주우재가 신인상을 수상했다. 30일 상암 SBS 프리즘타워에서 '2026 SBS 연예대상'이 진행됐다.
     https://enews.imbc.com/News/RetrieveNewsInfo/530022
 
+### 🔥 화제(매체 7곳) [startrip] '천천히 강렬하게' 김설현, 화제성 1위…'민희'로 음원 차트까지 점령
+- 매체 2곳 · SBS연예뉴스 · 뉴스1  ← 여러 곳이 썼다
+  - 뉴스1: 
+    https://www.news1.kr/entertain/broadcast-tv/6401992
+  - SBS연예뉴스: 배우 김설현이 드라마 출연자 화제성 정상을 차지한 데 이어 음원 차트에서도 존재감을 키우며 연말을 뜨겁게 달구고 있다. 29일 굿데이터코퍼레이션 펀덱스(FUNdex)에 따르면 김설현은 12월 4주 차 TV-OTT 드라마 출연자 화제성 조사에서 전주 대비 세 계단 오른 1위(점유율 7.
+    https://ent.sbs.co.kr/news/article.do?article_id=E10010327035
+
 ### 🔥 화제(매체 6곳) [drama] 쿠팡플레이, ‘가족계획’ 시즌2 현장 스틸 공개…5화 1월 1일
 - 매체 1곳 · 한스경제
   - 한스경제: | 서울=한스경제 김종효 기자 | 쿠팡플레이가 시리즈 ‘가족계획’ 시즌2의 촬영 현장 스틸을 공개했다고 31일 밝혔다. 쿠팡플레이는 이 작품이 인기작 1위에 올랐다고 설명했다.
@@ -645,13 +662,8 @@
   - 매일경제: ‘2026 MBC 방송연예대상’에서 남자 신인상을 받은 김민이 소감 없이 퇴장한 배경으로 배우 최민수를 언급했다. 지난 29일 서울 마포구 상암동 MBC 미디어센터에서 열린 ‘2026 MBC 방송연예대상’에서 김민은 신인상 호명 직후 무대에 올라 트로피만 들어 보인 채 내려갔다.
     https://www.mk.co.kr/news/culture/12245671
 
-### 🔥 화제(매체 6곳) [startrip] '천천히 강렬하게' 김설현, 화제성 1위…'민희'로 음원 차트까지 점령
-- 매체 1곳 · 뉴스1
-  - 뉴스1: 
-    https://www.news1.kr/entertain/broadcast-tv/6401992
-
 ---
-거리 120건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 121건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -661,64 +673,64 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## 김영희, KBS 2026 연예대상 대상 수상🎉 [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 2,877,559회 · 4일 전
+- 채널 KBS Entertain · 조회수 2,885,203회 · 4일 전
 - `@youtube LtC7GRjJ0QY` · https://www.youtube.com/watch?v=LtC7GRjJ0QY
 
-## tvN 2027 드라마 라인업｜새로운 선을 넘을 #즐거움엔tvN
-- 채널 tvN DRAMA · 조회수 2,804,534회 · 7일 전
-- `@youtube 7ALif5f6TD4` · https://www.youtube.com/watch?v=7ALif5f6TD4
-
 ## [2026 MBC 방송연예대상] A2O LITE의 축하공연! ＜NEON＞♬, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 2,415,352회 · 1일 전
+- 채널 MBCentertainment · 조회수 2,550,816회 · 1일 전
 - `@youtube gL50LTKNAbw` · https://www.youtube.com/watch?v=gL50LTKNAbw
 
 ## [2026 MBC 방송연예대상] 소연(SOYEON) X 기안84의 축하공연! ＜퇴사할게여＞♬, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 1,808,638회 · 1일 전
+- 채널 MBCentertainment · 조회수 1,958,012회 · 1일 전
 - `@youtube 4mcaQquALkA` · https://www.youtube.com/watch?v=4mcaQquALkA
 
 ## [2026 MBC 방송연예대상] 곽범X이선민X유영우의 축하공연! ＜LOVE ATTACK + RED RED + 체포하겠어 + BAD＞♬, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 1,477,354회 · 1일 전
+- 채널 MBCentertainment · 조회수 1,522,968회 · 1일 전
 - `@youtube 6sR06nc73OM` · https://www.youtube.com/watch?v=6sR06nc73OM
 
-## [1월 5일 예고] ‘현실판 이익준’ 유영명, 외면받는 소아의료 최전선 지키는 백의의 히어로🩺
-- 채널 SBS Entertainment · 조회수 821,454회 · 1일 전
-- `@youtube 7JDrmAT9I98` · https://www.youtube.com/watch?v=7JDrmAT9I98
+## 💌슈돌 최초 공개💌 하루에게 쌍둥이 동생이 생겼습니다💙 세 아이의 아빠가 된 심형탁 그리고 하루와 함께 한 힙량리에서의 하루까지! | 슈퍼맨이 돌아왔다 KBS 261223 방송
+- 채널 KBS 슈퍼맨이 돌아왔다 · 조회수 1,211,547회 · 7일 전
+- `@youtube idy-swOSer4` · https://www.youtube.com/watch?v=idy-swOSer4
 
 ## [영예의 대상] “모든 순간이 감사합니다” 유재석, 대상 수상🎉
-- 채널 SBS Entertainment · 조회수 810,881회 · 0일 전
+- 채널 SBS Entertainment · 조회수 1,031,733회 · 1일 전
 - `@youtube OFT-S-uCdLM` · https://www.youtube.com/watch?v=OFT-S-uCdLM
 
 ## 베스티, 사랑스러운 매력이 돋보이는 축하무대 ＜연애의 조건＞🎵
-- 채널 SBS Entertainment · 조회수 709,265회 · 0일 전
+- 채널 SBS Entertainment · 조회수 905,154회 · 1일 전
 - `@youtube FFYEXthwB94` · https://www.youtube.com/watch?v=FFYEXthwB94
 
-## [2026 MBC 방송연예대상] 허경환의 축하공연! ＜있는데＞♬, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 653,046회 · 1일 전
-- `@youtube 6tE46wJTd-o` · https://www.youtube.com/watch?v=6tE46wJTd-o
-
-## [2026 MBC 방송연예대상] 원이, 이선민, 유영우 '베스트 커플상' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 601,743회 · 1일 전
-- `@youtube 1010HAk19QY` · https://www.youtube.com/watch?v=1010HAk19QY
+## [1월 5일 예고] ‘현실판 이익준’ 유영명, 외면받는 소아의료 최전선 지키는 백의의 히어로🩺
+- 채널 SBS Entertainment · 조회수 882,087회 · 1일 전
+- `@youtube 7JDrmAT9I98` · https://www.youtube.com/watch?v=7JDrmAT9I98
 
 ## [2026 MBC 방송연예대상] 김연경 '대상' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 535,984회 · 1일 전
+- 채널 MBCentertainment · 조회수 546,174회 · 1일 전
 - `@youtube A9ZhhjpD8tA` · https://www.youtube.com/watch?v=A9ZhhjpD8tA
 
 ## [2026 MBC 방송연예대상] 김민 '남자 신인상' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 463,601회 · 1일 전
+- 채널 MBCentertainment · 조회수 476,253회 · 1일 전
 - `@youtube a7jrkton4yM` · https://www.youtube.com/watch?v=a7jrkton4yM
 
 ## [2026 MBC 방송연예대상] 허경환 '남자 최우수상 - 쇼·버라이어티 부문' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 368,016회 · 1일 전
+- 채널 MBCentertainment · 조회수 385,776회 · 1일 전
 - `@youtube b7eRc_6T1aI` · https://www.youtube.com/watch?v=b7eRc_6T1aI
 
 ## KBS 2026 연예대상 대상 후보 7인 인터뷰 [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 367,628회 · 4일 전
+- 채널 KBS Entertain · 조회수 370,194회 · 4일 전
 - `@youtube NAFxB1xHodY` · https://www.youtube.com/watch?v=NAFxB1xHodY
 
 ## [8화 예고] 찾았다! 덕천의 새로운 A카드✨ 드디어 기회를 얻게 된 '타격천재' 채환이!?🥹 #기프트 EP.8
-- 채널 tvN DRAMA · 조회수 357,755회 · 4일 전
+- 채널 tvN DRAMA · 조회수 358,386회 · 4일 전
 - `@youtube 0qsqll6qubU` · https://www.youtube.com/watch?v=0qsqll6qubU
+
+## ⭐슈돌 Q&A❗ 무엇이든 물어보세요 - 심형탁 & 심하루 ⭐
+- 채널 KBS 슈퍼맨이 돌아왔다 · 조회수 286,406회 · 1일 전
+- `@youtube 5B5Ng1Uljo4` · https://www.youtube.com/watch?v=5B5Ng1Uljo4
+
+## [신인감독 김연경2] 지민경의 천둥 백어택!👍 하늘을 가르는 한 방에 터지는 짜릿함, MBC 261227 방송
+- 채널 MBCentertainment · 조회수 281,757회 · 3일 전
+- `@youtube eGjPsOv5-0o` · https://www.youtube.com/watch?v=eGjPsOv5-0o
 
 
 

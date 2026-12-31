@@ -5,15 +5,16 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "'2026 SBS 연기대상' 오늘 밤 8시 50분, 대상 후보는 임지연·소지섭·김지원·장나라"
+title: '''2026 SBS 연기대상'' 오늘 밤 8시 50분, 대상 후보는 임지연·소지섭·김지원·장나라'
 source_name: ''
 source_url: ''
-summary: "'2026 SBS 연기대상'이 12월 31일 밤 8시 50분에 방송된다. 대상 후보는 임지연·소지섭·김지원·장나라 네 명이다. 후보작 시청률은 '김부장'의 최고 27.1%가 가장 높다."
+summary: '''2026 SBS 연기대상''이 12월 31일 밤 8시 50분에 방송된다. 대상 후보는 임지연·소지섭·김지원·장나라 네 명이다.
+  후보작 시청률은 ''김부장''의 최고 27.1%가 가장 높다.'
 sources:
-  - https://programs.sbs.co.kr/special/sbspr/board/65174?cmd=view&board_no=343374
-status: approved
+- https://programs.sbs.co.kr/special/sbspr/board/65174?cmd=view&board_no=343374
+status: duplicate
+duplicate_of: 20261230_tv_sbs-drama-awards-2026-daesang-nominees-four.md
 ---
-
 > **방송 정보**
 > 채널 · SBS | 프로그램 · 2026 SBS 연기대상
 > 방송 · 2026년 12월 31일(목) 밤 8시 50분
