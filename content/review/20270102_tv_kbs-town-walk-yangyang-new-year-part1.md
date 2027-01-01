@@ -5,14 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS '동네 한 바퀴' 양양 편, 낙산사 새해 소망부터 36년 도치잡이까지"
+title: KBS '동네 한 바퀴' 양양 편, 낙산사 새해 소망부터 36년 도치잡이까지
 source_name: ''
 source_url: ''
-summary: "KBS1 '동네 한 바퀴'가 1월 2일 저녁 7시 10분 신년 해맞이 2부작의 첫 편 양양을 찾는다. 낙산사와 남애해변, 한계령을 거쳐 양양 사람들을 만난다. 2부는 남해 통영으로 이어진다."
+summary: KBS1 '동네 한 바퀴'가 1월 2일 저녁 7시 10분 신년 해맞이 2부작의 첫 편 양양을 찾는다. 낙산사와 남애해변, 한계령을
+  거쳐 양양 사람들을 만난다. 2부는 남해 통영으로 이어진다.
 sources:
-  - https://program.kbs.co.kr/1tv/culture/town2
-status: approved
+- https://program.kbs.co.kr/1tv/culture/town2
+status: published
 photo: /img/ai/20261023_tv_kbs-ingan-hyewon.webp
+published_id: c-1921d1d984cd556bbd2b24a35daf5fac006d33f8
+published_on: '2027-01-02'
 ---
 > **방송 정보**
 > 채널 · KBS1 | 프로그램 · 동네 한 바퀴 | 회차 · 401회

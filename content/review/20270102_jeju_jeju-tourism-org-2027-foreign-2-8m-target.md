@@ -4,15 +4,18 @@ channel: travel
 region: jeju
 section: news
 kind: 해설
-title: "제주관광공사, 올해 외국인 관광객 280만 명 유치 목표"
+title: 제주관광공사, 올해 외국인 관광객 280만 명 유치 목표
 source_name: ''
 source_url: ''
-summary: "제주관광공사가 2027년 외국인 관광객 280만 명 유치를 목표로 내걸었다. 관광객 평균 체류 기간은 4.3일 이상으로 늘린다. 제주 관광객은 5년 연속 1300만 명을 넘었다."
+summary: 제주관광공사가 2027년 외국인 관광객 280만 명 유치를 목표로 내걸었다. 관광객 평균 체류 기간은 4.3일 이상으로 늘린다. 제주
+  관광객은 5년 연속 1300만 명을 넘었다.
 sources:
-  - http://www.onews.tv/news/articleView.html?idxno=295063
-  - https://www.jejusori.net/news/articleView.html?idxno=509833
-status: approved
+- http://www.onews.tv/news/articleView.html?idxno=295063
+- https://www.jejusori.net/news/articleView.html?idxno=509833
+status: published
 photo: /img/ai/20261110_jeju_moon-sungjong-jeju-tourism-org-ceo.webp
+published_id: c-18a9202e8eadfdc27f62f75f5a8f2764796f6d54
+published_on: '2027-01-02'
 ---
 제주관광공사가 올해 외국인 관광객 280만 명을 유치하겠다는 목표를 세웠다. 전체 관광객의 평균 체류 기간은 4.3일 이상으로 늘린다.
 

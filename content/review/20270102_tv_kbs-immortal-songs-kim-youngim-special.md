@@ -5,14 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS '불후의 명곡' 신년 기획, 명창 김영임 편에 양지은·최수호·김준수"
+title: KBS '불후의 명곡' 신년 기획, 명창 김영임 편에 양지은·최수호·김준수
 source_name: ''
 source_url: ''
-summary: "KBS2 '불후의 명곡'이 1월 2일 오후 6시 5분 신년 기획으로 명창 김영임 편을 방송한다. 양지은, 최수호, 신승태, 구수경, 김준수, 김태연이 경연에 나선다. 김영임은 오프닝 무대를 꾸민다."
+summary: KBS2 '불후의 명곡'이 1월 2일 오후 6시 5분 신년 기획으로 명창 김영임 편을 방송한다. 양지은, 최수호, 신승태, 구수경,
+  김준수, 김태연이 경연에 나선다. 김영임은 오프닝 무대를 꾸민다.
 sources:
-  - https://program.kbs.co.kr/2tv/enter/satfreedom
-status: approved
+- https://program.kbs.co.kr/2tv/enter/satfreedom
+status: published
 photo: /img/ai/20261107_tv_kbs-immortal-songs-jeonyuseong-special.webp
+published_id: c-6da5e28cad095d4d2550064f5900492b9af51ba2
+published_on: '2027-01-02'
 ---
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 불후의 명곡

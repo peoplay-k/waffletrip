@@ -4,15 +4,18 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "한국면세점협회, 제12대 회장에 이석구 신세계디에프 대표 선임"
+title: 한국면세점협회, 제12대 회장에 이석구 신세계디에프 대표 선임
 source_name: ''
 source_url: ''
-summary: "한국면세점협회가 제12대 회장에 이석구 신세계디에프 대표이사를 선임했다. 지난 28일 임시총회에서 만장일치로 결정했다. 이 회장은 2027년 한 해 동안 국내 면세업계를 이끈다."
+summary: 한국면세점협회가 제12대 회장에 이석구 신세계디에프 대표이사를 선임했다. 지난 28일 임시총회에서 만장일치로 결정했다. 이 회장은
+  2027년 한 해 동안 국내 면세업계를 이끈다.
 sources:
-  - https://www.sedaily.com/article/20133149
-  - https://www.edaily.co.kr/News/Read?newsId=03480086645684096&mediaCodeNo=257
-status: approved
+- https://www.sedaily.com/article/20133149
+- https://www.edaily.co.kr/News/Read?newsId=03480086645684096&mediaCodeNo=257
+status: published
 photo: /img/ai/20261223_industry_shilla-duty-free-changi-cosmetics-2030.webp
+published_id: c-ff251a6fc3829102701bae18d424423a03f35e47
+published_on: '2027-01-02'
 ---
 한국면세점협회가 제12대 회장에 이석구 신세계디에프 대표이사를 선임했다. 이 회장은 2027년 한 해 동안 국내 면세업계를 대표한다.
 

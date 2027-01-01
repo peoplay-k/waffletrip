@@ -4,14 +4,17 @@ channel: travel
 region: industry
 section: news
 kind: 보도자료
-title: "제주항공, 김포공항에 격납고 확보…정비 인프라 통합"
+title: 제주항공, 김포공항에 격납고 확보…정비 인프라 통합
 source_name: ''
 source_url: ''
-summary: "제주항공이 김포국제공항에 격납고를 운영한다. 흩어진 정비 인프라를 한곳으로 모으고 자체 정비 역량을 키운다. 정비 품질을 높이고 원가 경쟁력도 강화할 계획이다."
+summary: 제주항공이 김포국제공항에 격납고를 운영한다. 흩어진 정비 인프라를 한곳으로 모으고 자체 정비 역량을 키운다. 정비 품질을 높이고 원가
+  경쟁력도 강화할 계획이다.
 sources:
-  - https://www.segye.com/newsView/20261230515988
-status: approved
+- https://www.segye.com/newsView/20261230515988
+status: published
 photo: /img/ai/20261102_industry_jejuair-b737-8-14th.webp
+published_id: c-e1d73f7b7c30c5794a33717a03449c58ca40abb5
+published_on: '2027-01-02'
 ---
 제주항공이 김포국제공항에 격납고를 확보해 운영에 들어간다. 정비 인프라를 한곳으로 통합하고 자체 정비 역량을 키우겠다는 취지다.
 

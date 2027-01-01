@@ -20,7 +20,7 @@
 ## 베트남
 
 ### 달랏 꽃 축제 폐막식 및 2027년 새해 맞이
-- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+- 매체 2곳 · Laodong.vn · vietnam.vn  ← 여러 곳이 썼다
   - vietnam.vn: 수만 명의 지역 주민과 관광객들이 람비엔 광장에 모여 제11회 달랏 꽃 축제의 폐막일 밤, 예술 공연, 수상 스포츠, 불꽃놀이를 즐기며 2027년 새해를 맞이했습니다.
     https://www.vietnam.vn/ko/be-mac-festival-hoa-da-lat-chao-don-nam-moi-2027
   - vietnam.vn: (점검) - 13개의 주요 프로그램과 29개의 부대 프로그램, 그리고 124개 모든 면, 동, 특별구의 참여로 진행되는 제11회 달랏 꽃 축제(2026)는 달랏-람동 관광 브랜드의 매력을 더욱 강화할 뿐만 아니라, 성 통합 이후 세 개의 생태 구역의 문화적 공간을 연결하고 잠재력과 정체
@@ -81,6 +81,8 @@
     https://flyteam.jp/en/airline_route/bki_pkx/flight_schedule/2027/07
   - FlyTeam: 
     https://flyteam.jp/en/airline_route/bki_szx/flight_schedule/2028/01
+  - FlyTeam: 
+    https://flyteam.jp/en/airline_route/bki_pen/flight_schedule/2028/01
 
 ## 라오스
 
@@ -91,22 +93,19 @@
 
 ## 제주
 
+### [신년설계] 문성종 제주관광공사 사장
+- 매체 2곳 · 시사의창 · 제주의소리  ← 여러 곳이 썼다
+  - 제주의소리: 희망찬 2027년 정미년 새해가 밝았습니다. 붉은 양의 따뜻한 기운으로 도민 여러분 가정마다 건강과 행복이 가득하시기를 진심으로 기원합니다.
+    https://www.jejusori.net/news/articleView.html?idxno=509831
+  - 시사의창: [시사의창=송상교기자] 제주관광공사 문성종 사장이 2027년 관광정책의 핵심 방향으로 관광객 수 중심의 양적 성장에서 벗어나 지역경제와 도민 소득에 실질적으로 기여하는 질적 성장을 제시했다.
+    https://sisaissue.com/View.aspx?No=4383176
+
 ### 새해 첫날 제주공항 최소 93편 결항… 한라산 입산 전면 통제
 - 매체 2곳 · 제주일보 · 파이낸셜뉴스  ← 여러 곳이 썼다
   - 파이낸셜뉴스: 새해 첫날 제주에 강풍과 폭설이 몰아치면서 제주국제공항 항공편 최소 93편이 결항했다.
     https://www.fnnews.com/news/202701010907376297
   - 제주일보: 새해 첫날 오전 제주지역에 강풍이 불고 눈이 내리면서 항공기가 결항했다. 1일 한국공항공사 제주공항에 따르면 이날 오후 1시 기준 제주공항 국내선 51편(출발 25·도착 26)과 국제선 도착편 1편 등 총 52편이 결항했다.
     http://www.jejunews.com/news/articleView.html?idxno=2229801
-
-### 새해 첫 제주 방문객을 위해 환영행사 개최
-- 매체 1곳 · 제주일보
-  - 제주일보: 제주특별자치도는 1일 제주국제공항에서 새해 첫 입도 관광객을 맞이하는 환영행사를 열었다. 이번 행사는 제주도관광협회(회장 강동훈)와 제주관광공사(사장 문성종), 한국공항공사 제주공항(공항장 최석호)이 새해 첫날 제주를 찾은 관광객에게 감사의 마음을 전하기 위해 마련했다.
-    http://www.jejunews.com/news/articleView.html?idxno=2229799
-
-### 제주관광공사, 올해 외국인 280만 명 유치 목표…체류·소비 확대 주력
-- 매체 1곳 · 열린뉴스통신
-  - 열린뉴스통신: (제주=열린뉴스통신) 최지혜 기자 = 제주관광공사가 올해 외국인 관광객 280만 명 유치와 전체 관광객 평균 체류 기간 4.3일 이상을 목표로 관광객의 체류 기간과 지역 내 소비 확대에 주력한다.
-    http://www.onews.tv/news/articleView.html?idxno=295063
 
 ### 눈·강풍으로 새해 시작한 제주, 파손 사고에 결항까지
 - 매체 1곳 · 제주의소리
@@ -117,6 +116,11 @@
 - 매체 1곳 · 제주의소리
   - 제주의소리: 제주를 찾은 관광객이 5년 연속 1300만명을 넘어섰다. 새해에는 내국인 유치와 함께 외국인 방문객 국적 다변화를 위한 다양한 정책이 펼쳐질 전망이다.
     https://www.jejusori.net/news/articleView.html?idxno=509833
+
+### [신년사] 강동훈 제주특별자치도관광협회장
+- 매체 1곳 · 제주의소리
+  - 제주의소리: 존경하는 제주도민 여러분, 그리고 관광인 여러분! 2027년 정미년(丁未年) 희망찬 새해가 밝았습니다.
+    https://www.jejusori.net/news/articleView.html?idxno=509832
 
 ## 일본
 
@@ -225,15 +229,17 @@
   - 한국방송뉴스: [부산/문종덕기자] 부산시(시장 전재수)는 오늘(31일) 문화체육관광부(이하 문체부)가 추진한 '스포츠·공연 복합형 돔구장 건립 후보지 선정 공모'에서 부산 북항이 대규모 돔구장 최종 건립 후보지로 선정됐다고 밝혔다. 이번 선정은 세계적 수준의 돔구장 건립을 바라는 부산시민의 오랜 염원
     https://www.ikbn.news/news/article.html?no=219489
 
+### [포토] 명동관광특구 현장 간담회 나선 오세훈 서울시장
+- 매체 2곳 · 뉴스핌 · 아시아경제  ← 여러 곳이 썼다
+  - 아시아경제: 오세훈 서울시장이 29일 서울 중구 명동아트브리즈에서 열린 &#039;2026년 명동관광특구 현장 간담회&#039;에 참석해 모두발.
+    https://www.asiae.co.kr/article/2026122917131603635
+  - 뉴스핌: 
+    https://www.newspim.com/news/view/20261229001071
+
 ### [군산기획] 걷는 즐거움에 안전을 더하다… 고군산군도 섬잇길, 군산 대표 해양관광 명소로 도약
 - 매체 1곳 · 전민일보
   - 전민일보: 푸른 바다 위로 이어진 다리를 따라 섬과 섬을 걷는 특별한 경험. 고군산군도의 아름다운 풍광을 온몸으로 느낄 수 있는 '섬잇길'이 군산의 새로운 해양관광 명소로 자리매김하고 있다.
     https://www.jeonmin.co.kr/news/articleView.html?idxno=453186
-
-### 전주시, 2026 전주제야축제 성황리 개최
-- 매체 1곳 · 핀포인트뉴스
-  - 핀포인트뉴스: 전주시는 지난달 31일 시청 노송광장 일원에서 시민과 관광객이 함께한 가운데 '2026 전주제야축제'를 성황리에 개최했다고 1일 밝혔다. '특별한 우리, 별처럼 빛나는 전주'를 주제로 열린 축제는 시민 한 사람 한 사람이 주인공이 돼 한 해를 마무리하고 새해를 맞이하는 화합의 장으로 꾸
-    https://www.pinpointnews.co.kr/news/articleView.html?idxno=519873
 
 ## 여행업계
 
@@ -282,20 +288,20 @@
   - 트래비: 여행의 기준이 달라졌다. 유명 관광지를 얼마나 많이 둘러봤는지, 어떤 숙소에서 머물렀는지 보다 여행을 통해 무엇을 느끼고 어떤 시간을 보내고 싶은지에 대한 물음에 관심을 기울인다.
     https://www.travie.com/news/articleView.html?idxno=56387
 
-### 청주시, 새해 첫 하늘길 열며 국제관광 활성화 본격 시동
-- 매체 1곳 · 메가충청뉴스
-  - 메가충청뉴스: [메가충청뉴스] 청주시가 새해부터 청주국제공항을 기반으로 해외 관광시장 개척과 국제관광교류 활성화에 본격적으로 나선다. 이장섭 청주시장은 1일부터 3일까지 2박 3
-    https://www.megaccnews.com/news/articleView.html?idxno=29019
-
-### 반중 정서 강한 MZ, 중 여행·중드·음식엔 반색
-- 매체 1곳 · 국민일보
-  - 국민일보: 지난달 3박4일 일정으로 중국 상하이를 다녀온 직장인 서모(33)씨는 “평소 중국에 대한 감정이 좋지는 않지만 이색적인 즐길거리가 많아 여행을 갔다 왔다”고 말했다. 서씨는 현지에서 청나라 전통 복식을 본뜬 아디다스 재킷인 ‘중티다스’를 사고 배달 앱 ‘메이투안’으로
-    https://www.kmib.co.kr/article/20270101500328
-
-### 중국 여행 무비자인데 한국인 사전 신고 의무화된다, 1월 4일부터 적용
+### “쿠바 자유 얻으면 첫 호텔은 내꺼?”…트럼프의 27년 집착
 - 매체 1곳 · 중앙일보
-  - 중앙일보: 2027년 1월 4일부터 무비자로 중국에 입국하는 한국인 등 4개국 외국인을 대상으로 ‘중국 무사증 입국 사전신고제(C-ETA)’가 시행된다. 기존 무비자 정책은 유지하되 새로운 사전신고 절차가 추가되는 방식이다.
-    https://www.joongang.co.kr/article/25492711
+  - 중앙일보: 도널드 트럼프 미국 대통령이 2026년 12월 27일(현지시간) 쿠바 공습을 하루 앞두고 한 말이다. 그런데 이와 비슷한 말을 27년 전에도 한 적이 있다.
+    https://www.joongang.co.kr/article/25492786
+
+### 버거부터 여행상품까지, 신년 할인 행사 풍성[주말e커머스]
+- 매체 1곳 · 뉴시스
+  - 뉴시스: [서울=뉴시스]오제일 기자 = 새해를 맞아 이커머스들이 할인 행사를 진행한다. 먹거리부터 여행상품까지 다양한 상품을 할인된 가격에 선보여 연초 소비 수요를 흡수하겠다는 계획이다.
+    https://www.newsis.com/view/NISX20261231_0003931354
+
+### 깊고 멀리 흐르는 메콩강… 잔잔한 에메랄드빛 코롱 앞바다[여행스케치]
+- 매체 1곳 · 동아일보
+  - 동아일보: 캄보디아 테조 국제공항. 여객기와 터미널을 연결하는 3m 높이 탑승교를 걷는다.
+    https://www.donga.com/news/Culture/article/all/20270101/135303731/2
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 38건)
 
@@ -454,15 +460,17 @@
 
 ## 공연·전시 — category: stage, 하루 두 편 이상
 
+### [stage] 부산기업과 예술이 시민에게 선물하는 새해 음악…‘2027 부산메세나 신년음악회’ 1월 13일 개최
+- 매체 2곳 · 웰페어뉴스 · 재경일보
+  - 웰페어뉴스: 장애인신문·웰페어뉴스=김쌍주 |2027년 새해를 여는 부산의 문화예술 무대가 시민들을 찾아온다. 지역 기업들의 문화예술 후원으로 마련되는 「2027 부산메세나 신
+    https://www.welfarenews.net/news/articleView.html?idxno=213843
+  - 재경일보: 
+    https://news.jkn.co.kr/post/1220484
+
 ### [stage] 빈 요한 슈트라우스 오케스트라 인천 온다
 - 매체 1곳 · Korearetro
   - Korearetro: 오스트리아 빈 요한 슈트라우스 오케스트라가 인천에 온다. 인천광역시는 아트센터인천이 오는 1월 20일 오후 7시 30분 콘서트홀에서 '2027 ACI 신년음악회:
     https://www.korearetro.com/news/articleView.html?idxno=7171
-
-### [stage] 부산기업과 예술이 시민에게 선물하는 새해 음악…‘2027 부산메세나 신년음악회’ 1월 13일 개최
-- 매체 1곳 · 웰페어뉴스
-  - 웰페어뉴스: 장애인신문·웰페어뉴스=김쌍주 |2027년 새해를 여는 부산의 문화예술 무대가 시민들을 찾아온다. 지역 기업들의 문화예술 후원으로 마련되는 「2027 부산메세나 신
-    https://www.welfarenews.net/news/articleView.html?idxno=213843
 
 ### [stage] [문화&공연] ACI, 빈 요한 슈트라우스 오케스트라와 신년음악회
 - 매체 1곳 · OBS경인TV
@@ -520,6 +528,14 @@
   - ER 이코노믹리뷰: ‘어벤져스: 둠스데이’가 2027년 첫날 500만 관객을 돌파하며 17일 연속 박스오피스 1위를 지켰다. ‘듄: 파트 3’는 150만 관객을 돌파했다.
     https://www.econovill.com/news/articleView.html?idxno=763155
 
+### 🔥 화제(매체 24곳) [startrip] 'SBS 연기대상' 소지섭, 신인상 받은 SBS서 대상 영예… '김부장'으로 거둔 결실 [종합]
+- 매체 2곳 · SBS 뉴스 · 한국일보  ← 여러 곳이 썼다
+- 사진(자유 이용, 소지섭): `![소지섭 · 사진 Marie Claire Korea · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/7/71/So_Ji-sub_in_May_2025.png)`
+  - 한국일보: ① 2026년 12월 31일 서울 상암동에서 2026 SBS 연기대상이 열렸습니다. ② 드라마 김부장으로 소지섭이 SBS에서 처음 대상을 받았으며 올해의 드라마상도 김부장이 받았습니다.
+    https://www.hankookilbo.com/news/article/A2027010101020004085
+  - SBS 뉴스: 배우 소지섭이 '2026 SBS 연기대상'에서 '김부장'으로 영예의 대상을 거머쥐었다. 시상식은 순간 최고 시청률 9%를 기록하며 연말 시상식 압도적 1위와 함께 최근 6년간 가장 높은 시청률을 달성했다.
+    https://news.sbs.co.kr/news/endPage.do?news_id=N1008919321
+
 ### 🔥 화제(매체 15곳) [startrip] '재벌X형사2' 안보현, '김부장' 소지섭 제치고 최우수연기상 [2026 SBS 연기대상]
 - 매체 2곳 · 스타뉴스 · 연합뉴스  ← 여러 곳이 썼다
 - 사진(자유 이용, 소지섭): `![소지섭 · 사진 Marie Claire Korea · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/7/71/So_Ji-sub_in_May_2025.png)`
@@ -530,11 +546,10 @@
   - 연합뉴스: (서울=연합뉴스) 고가혜 기자 = 배우 소지섭이 드라마 '김부장'으로 첫 SBS 연기대상 트로피를 품었다.
     https://www.yna.co.kr/view/AKR20270101003400005
 
-### 🔥 화제(매체 10곳) [startrip] 'SBS 연기대상' 소지섭, 신인상 받은 SBS서 대상 영예… '김부장'으로 거둔 결실 [종합]
-- 매체 1곳 · 한국일보
-- 사진(자유 이용, 소지섭): `![소지섭 · 사진 Marie Claire Korea · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/7/71/So_Ji-sub_in_May_2025.png)`
-  - 한국일보: ① 2026년 12월 31일 서울 상암동에서 2026 SBS 연기대상이 열렸습니다. ② 드라마 김부장으로 소지섭이 SBS에서 처음 대상을 받았으며 올해의 드라마상도 김부장이 받았습니다.
-    https://www.hankookilbo.com/news/article/A2027010101020004085
+### 🔥 화제(매체 8곳) [startrip] '대상+올해 예능상' 김연경과 원더독스, '제8구단' 창단 꿈으로 이어질까
+- 매체 1곳 · 머니투데이
+  - 머니투데이: '배구 여제' 김연경(38)이 배구 판을 넘어 예능계마저 평정했다. 김연경은 29일 열린 '2026 MBC 방송연예대상'에서 생애 첫 대상을 거머쥐었고 그가 이끈 MBC 예능 '신인감독 김연경2'는 2년 연속 '올해의 예능 프로그램상'을 수상하는 등 5관왕을 달성하며 시청률과 화제성을 
+    https://www.mt.co.kr/sports/2027/01/02/2026123011131750580
 
 ### 🔥 화제(매체 8곳) [startrip] 유재석, 'SBS 연예대상' 대상 수상…통산 22번째 "언젠가 조용히 사라질 것"
 - 매체 2곳 · iMBC 연예 · 한겨레  ← 여러 곳이 썼다
@@ -567,17 +582,12 @@
   - 톱스타뉴스: 배우 남지현이 2026 KBS 연기대상 수상 후 인스타그램을 통해 드라마 ‘은애하는 도적님아’와 팬클럽 ‘하늘나리’에게 진심 어린 감사 인사를 전했다. 제34회 대한민국 문화연예대상에 이어 차기작 ENA 드라마 ‘찐한 고백: 183hz’로 활약을 이어갈 예정이다.
     https://www.topstarnews.net/news/articleView.html?idxno=16316033
 
-### 🔥 화제(매체 3곳) [startrip] 김유정의 필름엔 뭐가 담겼을까? 'AAA 2026' 대상 받은 날의 기록 [영상]
-- 매체 1곳 · 스타뉴스
-  - 스타뉴스: 배우 김유정(KimYooJung)이 '2026 아시아 아티스트 어워즈(AAA 2026)' 현장에서 필름카메라로 직접 찍은 사진을 '스냅 스냅(snap snap)'을 통해 공개했다. 김유정은 이번 시상식에서 대상 부문인 'AAA 올해의 여우주연상(TV)'을 받았다.
-    https://www.starnewskorea.com/star/2027/01/01/2027010111043371002
-
-### 🔥 화제(매체 3곳) [startrip] [SBS연기대상] 장나라·임지연, 최우수상 수상 "지승현 큰 희생 감수, 감사하는 마음"
-- 매체 2곳 · OBC 더원방송 · 조이뉴스24  ← 여러 곳이 썼다
-  - 조이뉴스24: 배우 장나라와 임지연이 2026 SBS 연기대상에서 최우수상을 받았다. 장나라는 '굿파트너2'에서 최우수연기상도 수상했으며, 대상 후보에는 임지연과 장나라를 포함한 4인이 올랐다.
-    https://www.joynews24.com/view/9994324
-  - OBC 더원방송: [OBC뉴스=서울] 배우 장나라가 '2026 SBS 연기대상'에서 '굿파트너2'로 최우수 연기상을 거머쥐며 시즌1에 이은 흥행 저력을 입증했습니다. 지난달 31일 서울 마포구 상암동 SBS 프리즘타워에서 열린 시상식에서 장나라는 미니시리즈 휴먼·판타지 부문 여자 최우수 연기상 수상자로
-    https://www.theonetv.kr/news/articleView.html?idxno=258814
+### 🔥 화제(매체 4곳) [startrip] ’KBS 연기대상’ 남궁민, 지상파 3사 석권…장혁은 16년 만
+- 매체 2곳 · 연합뉴스TV · 한겨레  ← 여러 곳이 썼다
+  - 연합뉴스TV: 배우 남궁민과 장혁이 KBS 연기대상에서 공동으로 대상의 영예를 안았습니다. 남궁민은 이번 수상으로 지상파 3사 연기대상을 모두 석권하게 됐습니다.
+    https://www.yonhapnewstv.co.kr/news/AKR20270101095106Hwo
+  - 한겨레: 배우 남궁민이 2026 한국방송(KBS) 연기대상을 수상하며 남성 배우 최초로 지상파 방송 3사의 연기대상을 석권했다. 배우 전체로는 고두심에 이어 역대 두번째다.
+    https://www.hani.co.kr/arti/culture/culture_general/1294647.html
 
 ---
 거리 114건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
@@ -587,67 +597,67 @@
 
 관광청·방송사·소속사·배급사 공식 유튜브만 모았다. 영상 제목·설명의 사실로 기사를 쓰고,
 본문 첫 문단 아래에 `@youtube <id>` 줄을 그대로 둔다. 설명에 없는 내용은 쓰지 않는다.
-(검색어 32개 · 고른 영상 15개)
+(검색어 33개 · 고른 영상 15개)
+
+## 김영희, KBS 2026 연예대상 대상 수상🎉 [2026 KBS연예대상] | KBS 261226 방송
+- 채널 KBS Entertain · 조회수 2,939,700회 · 6일 전
+- `@youtube LtC7GRjJ0QY` · https://www.youtube.com/watch?v=LtC7GRjJ0QY
 
 ## [영예의 대상] “모든 순간이 감사합니다” 유재석, 대상 수상🎉
-- 채널 SBS Entertainment · 조회수 1,451,642회 · 1일 전
+- 채널 SBS Entertainment · 조회수 1,468,816회 · 2일 전
 - `@youtube OFT-S-uCdLM` · https://www.youtube.com/watch?v=OFT-S-uCdLM
 
-## "저는 아무 것도 아니었어요ㅠ" ☺️ 모두를 코끝 찡하게 만든 정범균의 수상 소감 #2026KBS연예대상 ㅣ KBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 1,278,474회 · 5일 전
-- `@youtube Zs9wlSTqvb8` · https://www.youtube.com/watch?v=Zs9wlSTqvb8
-
-## [1월 5일 예고] ‘현실판 이익준’ 유영명, 외면받는 소아의료 최전선 지키는 백의의 히어로🩺
-- 채널 SBS Entertainment · 조회수 1,145,147회 · 2일 전
-- `@youtube 7JDrmAT9I98` · https://www.youtube.com/watch?v=7JDrmAT9I98
-
-## ‘사랑이 온다’ 윤하빈, 청소년 연기상 수상! [2026 KBS연기대상] | KBS 261231 방송
-- 채널 KBS Drama · 조회수 774,760회 · 1일 전
-- `@youtube cqghnH_6SqA` · https://www.youtube.com/watch?v=cqghnH_6SqA
-
 ## [2026 MBC 방송연예대상] 김연경 '대상' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 577,755회 · 2일 전
+- 채널 MBCentertainment · 조회수 581,335회 · 3일 전
 - `@youtube A9ZhhjpD8tA` · https://www.youtube.com/watch?v=A9ZhhjpD8tA
 
 ## [2026 MBC 방송연예대상] 김민 '남자 신인상' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 513,808회 · 3일 전
+- 채널 MBCentertainment · 조회수 516,744회 · 3일 전
 - `@youtube a7jrkton4yM` · https://www.youtube.com/watch?v=a7jrkton4yM
 
 ## [영예의 대상] ‘김부장’ 소지섭, 대상 수상🎉
-- 채널 SBS 스브스 Drama · 조회수 483,510회 · 1일 전
+- 채널 SBS 스브스 Drama · 조회수 508,553회 · 1일 전
 - `@youtube _5M1apVWzyE` · https://www.youtube.com/watch?v=_5M1apVWzyE
 
+## [2026 MBC 방송연예대상] 허경환 '남자 최우수상 - 쇼·버라이어티 부문' 수상, MBC 261229 방송
+- 채널 MBCentertainment · 조회수 443,433회 · 3일 전
+- `@youtube b7eRc_6T1aI` · https://www.youtube.com/watch?v=b7eRc_6T1aI
+
 ## ‘문무’ 장혁 대상 수상! [2026 KBS연기대상] | KBS 261231 방송
-- 채널 KBS Drama · 조회수 404,731회 · 1일 전
+- 채널 KBS Drama · 조회수 437,632회 · 1일 전
 - `@youtube W-r8BiWkKl0` · https://www.youtube.com/watch?v=W-r8BiWkKl0
 
-## 이서진, 올해의 예능인상 수상🎉
-- 채널 SBS Entertainment · 조회수 400,819회 · 2일 전
-- `@youtube kCQX5DDGu8U` · https://www.youtube.com/watch?v=kCQX5DDGu8U
-
 ## [8화 예고] 찾았다! 덕천의 새로운 A카드✨ 드디어 기회를 얻게 된 '타격천재' 채환이!?🥹 #기프트 EP.8
-- 채널 tvN DRAMA · 조회수 361,581회 · 6일 전
+- 채널 tvN DRAMA · 조회수 362,337회 · 6일 전
 - `@youtube 0qsqll6qubU` · https://www.youtube.com/watch?v=0qsqll6qubU
 
-## 장혁♥고구려 베스트 커플상 수상! [2026 KBS연기대상] | KBS 261231 방송
-- 채널 KBS Drama · 조회수 326,958회 · 1일 전
-- `@youtube 7wgujCzJ5lU` · https://www.youtube.com/watch?v=7wgujCzJ5lU
+## [스페셜 티저] 우도환×채수빈, 나를 죽이려던 남자와의 동거?! 달콤하고도 치명적인 고자극 블랙 로맨스_‘꽃은 미끼야’ 2027년 SBS 첫방송
+- 채널 SBS 스브스 Drama · 조회수 288,073회 · 1일 전
+- `@youtube jL0eQUqFT5A` · https://www.youtube.com/watch?v=jL0eQUqFT5A
 
 ## [2026 MBC 방송연예대상] RESCENE(리센느) '여자 신인상' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 247,175회 · 3일 전
+- 채널 MBCentertainment · 조회수 248,209회 · 3일 전
 - `@youtube FzB6CVAF_-M` · https://www.youtube.com/watch?v=FzB6CVAF_-M
 
-## ‘굿파트너2’ 장나라, 미니시리즈 휴먼/판타지 여자부문 최우수연기상 수상🎉
-- 채널 SBS 스브스 Drama · 조회수 231,741회 · 1일 전
-- `@youtube Fcgn1l2-v1w` · https://www.youtube.com/watch?v=Fcgn1l2-v1w
+## [2026 MBC 방송연예대상] 신인감독 김연경 2 '올해의 예능 프로그램상' 수상, MBC 261229 방송
+- 채널 MBCentertainment · 조회수 246,368회 · 3일 전
+- `@youtube g8l24xJnieA` · https://www.youtube.com/watch?v=g8l24xJnieA
+
+## ［43회 예고］내 인생에 그런 사랑은 없었다 [사랑이 온다] | KBS 방송
+- 채널 KBS Drama · 조회수 230,536회 · 6일 전
+- `@youtube fzaJyv7ndS8` · https://www.youtube.com/watch?v=fzaJyv7ndS8
 
 ## 야노 시호·이세돌, 리얼리티 부문 신인상 수상! [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 215,780회 · 6일 전
+- 채널 KBS Entertain · 조회수 216,474회 · 6일 전
 - `@youtube jAlArL8t9nE` · https://www.youtube.com/watch?v=jAlArL8t9nE
 
-## [스페셜 티저] 우도환×채수빈, 나를 죽이려던 남자와의 동거?! 달콤하고도 치명적인 고자극 블랙 로맨스_‘꽃은 미끼야’ 2027년 SBS 첫방송
-- 채널 SBS 스브스 Drama · 조회수 213,438회 · 1일 전
-- `@youtube jL0eQUqFT5A` · https://www.youtube.com/watch?v=jL0eQUqFT5A
+## [마인드닥터 스페셜 티저] 천재 외과의, 정신과 1년 차로 리셋?! 강하늘X김혜준, 진정한 마인드 닥터가 되는 이야기＜마인드 닥터＞ 2027년 5월 첫 방송, MBC 202705
+- 채널 MBCdrama · 조회수 209,437회 · 2일 전
+- `@youtube LJjwG11MY1c` · https://www.youtube.com/watch?v=LJjwG11MY1c
+
+## [9화 예고] 평화로운 덕천고에 전임 감독의 등장이라...🤨 흔들리는 덕천고즈와 김우빈💧 #기프트 EP.9
+- 채널 tvN DRAMA · 조회수 185,586회 · 5일 전
+- `@youtube 282OxipvNts` · https://www.youtube.com/watch?v=282OxipvNts
 
 
 
