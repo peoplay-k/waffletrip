@@ -432,8 +432,8 @@
     },
     {
       "date": "2027-01-02",
-      "collected": 4022,
-      "published": 194,
+      "collected": 3990,
+      "published": 196,
       "ours": 12,
       "failed_sources": [
         "guam_post",

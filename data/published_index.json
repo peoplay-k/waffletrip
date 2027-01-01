@@ -630,7 +630,6 @@
     "02d6e2ec83d5b474638172c865f78d38219151d5",
     "02d8f9872eda25a3f9d7f6746276f50dd76f4c97",
     "02dacac8ba27a2c5c7877a33da902ef7a9fb6d87",
-    "02dd6101dd26161644a730e2424a44bcf16e0186",
     "02de2a2246993e96d0f39984bc106521e461635b",
     "02e1333d5cebc59d567e270f63624279215d7204",
     "02e1f638cf9dcc01c6df417f3a914ed5e1902ab4",
@@ -8775,7 +8774,6 @@
     "26ff293d662c64f50155a8ab08aeeeab11cb0dcd",
     "2700fdad44f1efb2fc731ee791ceec527a145cb5",
     "27015d1de93dfcbf12fc70eae0caf82e413f74a4",
-    "2702f70fb4c75e8ef151491d6d9d6b64628bfa04",
     "27036afd660dd4f62c064b8ba9faa57034fa7a4b",
     "270384060fb059f46ef622ce615c870395355257",
     "270440887d0c3766de259f7830f09ec39f566a5c",
@@ -11153,6 +11151,7 @@
     "315a81806da4b1118cace986d0daa0b026befb98",
     "315c7c9cdacc42998d3da9832ddf8007489c74f8",
     "315cd3b8a8e994d07be7c9609b9db06794d5fc3d",
+    "315d05559d09481235a81a790653a5acecb349b1",
     "315ec6f252619ce36ff88b04147379e58b6be7e6",
     "315eca0b57183d32513f412501c51632197a1f88",
     "315f611aa047bb049901d8f35b97499478ae9375",
@@ -12702,7 +12701,6 @@
     "3893bc24dd428c235362e80216115a2ef20c4519",
     "38957dab5b652b76399d9ff076a74ae47ea2bbdc",
     "3896e2991bb70584555757a488052275015ef83b",
-    "38976cb9ffa5cfe9ea710c38b0cd74936423003c",
     "3898240f87d08284375484ed35c6db4b02213902",
     "3899ef67f9c08a0ab9c8c4aae110f0b5c288bd62",
     "389c42f3487ecd3e7f572139bdbb231ab1011308",
@@ -15868,6 +15866,7 @@
     "4694e3c2acbc50a6b2f7c699de43e8e72ccb9ab9",
     "469726ca38531e3dabb2eb7a3637c4c868a35d98",
     "469ac775826e0ccfcad54fdeb39595d8fbac11b1",
+    "469ba8357035ea43e4743625c540ec839bcea323",
     "469c3ae70521228bb904e5f2bb11cdb71156ae06",
     "469c56280cc78e896c8e861fa89b8abcff9d030b",
     "469caff75a981244cfbb087f8b5085ebe4cb49ac",
@@ -30538,6 +30537,7 @@
     "887f1ba75e6c5d4e87afe9566e01246e0d12dae3",
     "887f26e56a5ac3bcc9d1e07e66e4e032ded280f6",
     "887f5d2e5a1d01f1d70aa64c718f7bfbb064ea48",
+    "8881deceb8f63e8e046afdcc1459c0292dd8b780",
     "8885f087f96dd758beb53e60371ea80c531a7916",
     "888693619ec33f73c11896a2e9806c2c4b3780e0",
     "8889c3a06973d2dbf1817bb02bd2aa23d462e1a5",
@@ -36615,7 +36615,6 @@
     "a44ec89f9fe7af2cace534884e6be3142c12c05d",
     "a451c1990d73a83144e1e2797428c1c5fee9e5e4",
     "a45202c1be729baefbe5f74bc34ebff3c652b7c5",
-    "a4523c10ee795b73e8be823f6753b1b2c0b09040",
     "a453af12dbf01fd046c60a3210c6ab5e2c08b005",
     "a4552d63c2761df6ebf810ff315b31981a19e5cf",
     "a4560f102e0a237b0652910c1f61d716a509323f",
@@ -40533,6 +40532,7 @@
     "b5e8dd16d2b07f9c5dd8c48c55dafc215d6e2e49",
     "b5ea6fd03a3376360c1043fff609e004a7e921b7",
     "b5ed8dbe23de46243e92f8ee49dd379fe9919bb9",
+    "b5ef580e83dc3bd5c67699cea30b983b8b2717af",
     "b5f054de309f464d3ee0e3f6ef49ee9b74563e3d",
     "b5f1e29841316b9338a9295c288697e7a0c522e1",
     "b5f1fc2f626378c0e83d91acf953d9ece1e4cd30",
@@ -50100,6 +50100,7 @@
     "d80e9536576a05fa1007a5eb56e09a10b43bb24b",
     "d80efeb854b862426738fd6f494ab042c5b4011f",
     "d80f0d49f8069a5bf90a21640af1610451eea10a",
+    "d80f6f385516f8330b9a38ba425f580f44846795",
     "d81116f45801e2f2db9aabb02022e751e24ad6a1",
     "d8113c7f33f71e80ccbde52f20cb24dd97fd8a31",
     "d81147126f8bae99469351cb89fd753f604dde5d",
@@ -52642,7 +52643,6 @@
     "e339b571f592bc3212ae16c7876ff5c70451f690",
     "e33a51ee8c54cbad3993697ca427a340bc401e0a",
     "e33bdb094c1e2d3a93e08242a6a353900dfc1a7c",
-    "e3410656a06594a98e5d74ac96192795d118727d",
     "e342172b4084c64469b512fab1328825f2653666",
     "e342485caa2f1788951a9444697cdedac7c97fdb",
     "e342f389206ab4387fa921563310da28672142c3",
@@ -53530,6 +53530,7 @@
     "e73d2bb829a9633c4b39ba6b072153e6ac8355d2",
     "e73f6459548e127e6fba0d23cf7a842c2564aebd",
     "e74039ddbdc7f19f681675d5088ac53025c5f896",
+    "e7407b048fcaeba3d368fba8a7dfcc73e19a954e",
     "e740ece34f7d280191e55a998ca72d089bc8f1a3",
     "e7444372eafef268e49fa7e88b9ce552c9aa41d6",
     "e74459fff856b0cf32de469f13ecab045e07f69c",
@@ -56050,6 +56051,7 @@
     "f2f3b58173311b0a99b51fd62ca26f746f1992cd",
     "f2f3ec50d33a15a76f028969af49bd4d8d6d9f0d",
     "f2f4b79ae82063e5e43b4a78bcbe5a24b6032f6d",
+    "f2f5c73c13a5d55f8c9e7526cde61739c3b40260",
     "f2f65486bda4d0068bb060add2d17d59e9525de9",
     "f2f6cd112cbc585853f9fb92906a99e44046818f",
     "f2fbc991dbde0dd7293974d108307d7851c5d214",
@@ -216650,6 +216652,13 @@
       "grade": "C"
     },
     {
+      "id": "f2f5c73c13a5d55f8c9e7526cde61739c3b40260",
+      "title": "서울시향, 베토벤 교향곡 7번으로 새해 연다",
+      "date": "2027-01-02",
+      "region": "",
+      "grade": "B"
+    },
+    {
       "id": "c72d3fb16ba94d08bc63282bb272a810e141dcff",
       "title": "“쿠바 자유 얻으면 첫 호텔은 내꺼?”…트럼프의 27년 집착",
       "date": "2027-01-02",
@@ -216752,6 +216761,13 @@
       "title": "The 5 Best Airport Lounges in Honolulu (HNL)",
       "date": "2027-01-02",
       "region": "hawaii",
+      "grade": "B"
+    },
+    {
+      "id": "b5ef580e83dc3bd5c67699cea30b983b8b2717af",
+      "title": "안동 여행 처음이라면 여기부터! 고택 와인 시음부터 서원 하룻밤 체험까지",
+      "date": "2027-01-02",
+      "region": "korea",
       "grade": "B"
     },
     {
@@ -216860,13 +216876,6 @@
       "grade": "B"
     },
     {
-      "id": "2702f70fb4c75e8ef151491d6d9d6b64628bfa04",
-      "title": "K팝스타4 4페이지",
-      "date": "2027-01-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
       "id": "d324e8cdfce27e682cd28ca56cf0481028ec2c21",
       "title": "대전시립교향악단, 1월 7일 신년음악회 개최",
       "date": "2027-01-02",
@@ -216902,17 +216911,17 @@
       "grade": "B"
     },
     {
-      "id": "a4523c10ee795b73e8be823f6753b1b2c0b09040",
-      "title": "Kota Kinabalu (BKI) to Penang (PEN) January 2028 Flight Schedule",
-      "date": "2027-01-02",
-      "region": "kota",
-      "grade": "B"
-    },
-    {
       "id": "bf43f4da311a3159d5927d753219584246b5d7a7",
       "title": "[2027 코리아] 외국인 관광객 2000만 시대 연 K-관광…‘3000만 고지’ 해법은",
       "date": "2027-01-02",
       "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "469ba8357035ea43e4743625c540ec839bcea323",
+      "title": "Kota Kinabalu (BKI) to XiaMen (XMN) January 2028 Flight Schedule",
+      "date": "2027-01-02",
+      "region": "kota",
       "grade": "B"
     },
     {
@@ -216930,8 +216939,8 @@
       "grade": "B"
     },
     {
-      "id": "e3410656a06594a98e5d74ac96192795d118727d",
-      "title": "관광객들은 새해 첫날 후에와 다낭에서 특별한 환영을 받습니다.",
+      "id": "e7407b048fcaeba3d368fba8a7dfcc73e19a954e",
+      "title": "2027년 푸꾸옥을 방문하는 첫 번째 외국인 관광객.",
       "date": "2027-01-02",
       "region": "vietnam",
       "grade": "B"
@@ -216946,13 +216955,6 @@
     {
       "id": "e0185073e06bff91e93b158cefcccadc5d7fbbb8",
       "title": "발레와 불꽃의 앙상블…파리의 새해 첫 공연",
-      "date": "2027-01-02",
-      "region": "",
-      "grade": "B"
-    },
-    {
-      "id": "38976cb9ffa5cfe9ea710c38b0cd74936423003c",
-      "title": "‘SBS 연기대상’ 최우수상 장나라 “故 김현이 잊지 않을 것”",
       "date": "2027-01-02",
       "region": "",
       "grade": "B"
@@ -217021,6 +217023,13 @@
       "grade": "B"
     },
     {
+      "id": "d80f6f385516f8330b9a38ba425f580f44846795",
+      "title": "숙박료 10배 올리는데 배상은 기껏 2배… 바가지 막을 수 있을까 [이귀전의 왜]",
+      "date": "2027-01-02",
+      "region": "industry",
+      "grade": "B"
+    },
+    {
       "id": "5e3f572548da27442ec6cde7bdb64d6c1885040f",
       "title": "[쏙쏙뉴스] \"일본 법령 준수할 의사 있습니까?\" 입국 외국인에게 묻겠다는 일본 정부",
       "date": "2027-01-02",
@@ -217049,8 +217058,8 @@
       "grade": "B"
     },
     {
-      "id": "02dd6101dd26161644a730e2424a44bcf16e0186",
-      "title": "제주항공 참사 희생자 묵념 한성숙 국무총리",
+      "id": "315d05559d09481235a81a790653a5acecb349b1",
+      "title": "정부, 쿠바 전역에 여행경보 3단계 발령...교민 출국 권고",
       "date": "2027-01-02",
       "region": "industry",
       "grade": "B"
@@ -217060,6 +217069,13 @@
       "title": "인천공항, 프리미엄 비즈니스 항공단지 개발 본격화",
       "date": "2027-01-02",
       "region": "industry",
+      "grade": "B"
+    },
+    {
+      "id": "8881deceb8f63e8e046afdcc1459c0292dd8b780",
+      "title": "푸꾸옥은 2027년 APEC 이후 국제적인 MICE(회의, 인센티브 여행, 컨벤션, 전시회) 개최지로 발돋움하는 것을 목표로 하고 있습니다.",
+      "date": "2027-01-02",
+      "region": "vietnam",
       "grade": "B"
     },
     {
