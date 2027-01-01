@@ -7,13 +7,16 @@ kind: 해설
 title: 새해 첫날 제주 눈·강풍, 공항 항공편 최소 93편 결항
 source_name: ''
 source_url: ''
-summary: 새해 첫날 제주에 눈과 강풍이 몰아쳐 제주공항 항공편이 최소 93편 결항했다. 오후 4시 30분 기준 제주 전역에 강풍주의보가 내려졌다. 한라산 입산도 전면 통제됐다.
+summary: 새해 첫날 제주에 눈과 강풍이 몰아쳐 제주공항 항공편이 최소 93편 결항했다. 오후 4시 30분 기준 제주 전역에 강풍주의보가 내려졌다.
+  한라산 입산도 전면 통제됐다.
 sources:
-  - https://www.fnnews.com/news/202701010907376297
-  - http://www.jejunews.com/news/articleView.html?idxno=2229801
-  - https://www.jejusori.net/news/articleView.html?idxno=509842
-status: approved
+- https://www.fnnews.com/news/202701010907376297
+- http://www.jejunews.com/news/articleView.html?idxno=2229801
+- https://www.jejusori.net/news/articleView.html?idxno=509842
+status: published
 photo: /img/ai/20261129_jeju_gale-64-flights-cancelled.webp
+published_id: c-59ce4b87761bf4353b26b3854b6a1668b2feeb7d
+published_on: '2027-01-02'
 ---
 새해 첫날 제주가 눈과 강풍에 막혔다.
 제주공항 항공편은 최소 93편이 결항했다.

@@ -7,14 +7,17 @@ kind: 해설
 title: 호치민시, 탄손낫·꼰다오 공항서 2027년 첫 관광객 환영…선물 2,027개
 source_name: ''
 source_url: ''
-summary: 호치민시가 1일 탄손낫 국제공항과 꼰다오 공항에서 2027년 첫 관광객 환영 행사를 열었다. 선물 2,027개와 체험 프로그램이 준비됐다. 하노이와 다낭도 같은 날 첫 방문객을 맞았다.
+summary: 호치민시가 1일 탄손낫 국제공항과 꼰다오 공항에서 2027년 첫 관광객 환영 행사를 열었다. 선물 2,027개와 체험 프로그램이 준비됐다.
+  하노이와 다낭도 같은 날 첫 방문객을 맞았다.
 sources:
-  - https://www.vietnam.vn/ko/tp-ho-chi-minh-chao-don-nhung-vi-khach-du-lich-dau-tien-nam-2027
-  - https://www.vietnam.vn/ko/tp-hcm-don-khach-dau-nam-2027-tai-tan-son-nhat-va-con-dao
-  - https://www.vietnam.vn/ko/ha-noi-don-nhung-vi-khach-quoc-te-dau-tien-trong-nam-moi-2027
-  - https://www.vietnam.vn/ko/da-nang-chao-don-nhung-du-khach-dau-tien-tham-thanh-pho-nam-2027
-status: approved
+- https://www.vietnam.vn/ko/tp-ho-chi-minh-chao-don-nhung-vi-khach-du-lich-dau-tien-nam-2027
+- https://www.vietnam.vn/ko/tp-hcm-don-khach-dau-nam-2027-tai-tan-son-nhat-va-con-dao
+- https://www.vietnam.vn/ko/ha-noi-don-nhung-vi-khach-quoc-te-dau-tien-trong-nam-moi-2027
+- https://www.vietnam.vn/ko/da-nang-chao-don-nhung-du-khach-dau-tien-tham-thanh-pho-nam-2027
+status: published
 photo: /img/ai/20261230_vietnam_hcmc-long-son-community-tourism-20-spots-saigon-river.webp
+published_id: c-40b1bd564783d86bd1aacfd2ac4a252016c62214
+published_on: '2027-01-02'
 ---
 호치민시가 새해 첫날 두 공항에서 2027년 첫 관광객을 맞았다.
 선물은 연도에 맞춰 2,027개를 준비했다.

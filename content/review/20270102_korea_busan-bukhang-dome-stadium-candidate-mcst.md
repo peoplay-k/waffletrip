@@ -7,13 +7,16 @@ kind: 해설
 title: 문체부 돔구장 건립 후보지에 부산 북항·인천 선정
 source_name: ''
 source_url: ''
-summary: 문화체육관광부가 스포츠·공연 복합형 돔구장 건립 후보지로 부산 북항과 인천을 선정했다. 부산시는 31일 북항이 최종 후보지가 됐다고 밝혔다. 롯데 자이언츠 홈구장과 대규모 공연시설을 잇는 복합문화공간이 추진된다.
+summary: 문화체육관광부가 스포츠·공연 복합형 돔구장 건립 후보지로 부산 북항과 인천을 선정했다. 부산시는 31일 북항이 최종 후보지가 됐다고
+  밝혔다. 롯데 자이언츠 홈구장과 대규모 공연시설을 잇는 복합문화공간이 추진된다.
 sources:
-  - https://www.koreaeaglenews.com/news/articleView.html?idxno=109984
-  - https://www.m-economynews.com/news/article.html?no=75012
-  - https://www.ikbn.news/news/article.html?no=219489
-status: approved
+- https://www.koreaeaglenews.com/news/articleView.html?idxno=109984
+- https://www.m-economynews.com/news/article.html?no=75012
+- https://www.ikbn.news/news/article.html?no=219489
+status: published
 photo: /img/ai/20261101_korea_busan-bukhang-bukangi-ecotour.webp
+published_id: c-6c1c9d38f82ce246d35fe2d26326b478d0358b76
+published_on: '2027-01-02'
 ---
 문화체육관광부가 스포츠·공연 복합형 돔구장 건립 후보지로 부산 북항과 인천을 선정했다.
 부산에서는 프로야구 롯데 자이언츠의 홈구장과 대규모 공연시설을 잇는 복합문화공간이 추진된다.

@@ -7,12 +7,15 @@ kind: 보도자료
 title: 통합 대한항공, 새해 첫 입국편 승객 환영 행사…오사카발 KE740편
 source_name: ''
 source_url: ''
-summary: 대한항공이 1일 인천공항에서 새해 첫 입국 항공편 승객을 환영하는 행사를 열었다. 대상은 오사카에서 출발해 새벽에 도착한 KE740편이다. 아시아나항공과 통합한 뒤 처음 맞는 새해 행사다.
+summary: 대한항공이 1일 인천공항에서 새해 첫 입국 항공편 승객을 환영하는 행사를 열었다. 대상은 오사카에서 출발해 새벽에 도착한 KE740편이다.
+  아시아나항공과 통합한 뒤 처음 맞는 새해 행사다.
 sources:
-  - https://www.seoultimes.news/news/article.html?no=2000104264
-  - https://www.hankookilbo.com/news/article/A2027010111340004353
-status: approved
+- https://www.seoultimes.news/news/article.html?no=2000104264
+- https://www.hankookilbo.com/news/article/A2027010111340004353
+status: published
 photo: /img/ai/20261218_industry_korean-air-integrated-launch-230-aircraft.webp
+published_id: c-1beabcd4a460ba2899e5ba894046bacc3d05d30f
+published_on: '2027-01-02'
 ---
 대한항공이 새해 첫날 인천국제공항에서 첫 입국 항공편 승객을 맞는 환영 행사를 열었다.
 아시아나항공과 통합한 뒤 처음 치른 새해 행사다.

@@ -5,14 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '극한직업' 시장 대박 간식, 콩나물 어묵에 꽈배기·모둠전까지"
+title: EBS '극한직업' 시장 대박 간식, 콩나물 어묵에 꽈배기·모둠전까지
 source_name: ''
 source_url: ''
-summary: EBS1 '극한직업'이 1월 2일 밤 9시 5분 시장 간식 가게 세 곳을 찾아간다. 오일장 콩나물 어묵, 하루 600개 꽈배기, 18가지 전이 나온다. 겨울 장터의 새벽 작업 현장을 따라간다.
+summary: EBS1 '극한직업'이 1월 2일 밤 9시 5분 시장 간식 가게 세 곳을 찾아간다. 오일장 콩나물 어묵, 하루 600개 꽈배기, 18가지
+  전이 나온다. 겨울 장터의 새벽 작업 현장을 따라간다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005772383
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005772383
+status: published
 photo: /img/ai/20261219_tv_ebs-extreme-job-huangshan-jinhua-ham.webp
+published_id: c-6001441a4c7f609a26c5b3f2353d32328037051d
+published_on: '2027-01-02'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 극한직업 | 편 · 시장 대박 간식 콩나물 어묵, 꽈배기, 전

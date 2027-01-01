@@ -5,14 +5,17 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "EBS '세상에 나쁜 개는 없다' 여수 송도 섬마을의 강아지 '송도리'"
+title: EBS '세상에 나쁜 개는 없다' 여수 송도 섬마을의 강아지 '송도리'
 source_name: ''
 source_url: ''
-summary: EBS1 '세상에 나쁜 개는 없다'가 1월 2일 밤 10시 여수 송도의 공동육아견 '송도리' 편을 방송한다. 섬 50여 가구가 함께 키우는 강아지다. 바다를 헤엄쳐 오는 개 '대박이'가 변수로 등장한다.
+summary: EBS1 '세상에 나쁜 개는 없다'가 1월 2일 밤 10시 여수 송도의 공동육아견 '송도리' 편을 방송한다. 섬 50여 가구가 함께
+  키우는 강아지다. 바다를 헤엄쳐 오는 개 '대박이'가 변수로 등장한다.
 sources:
-  - https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005768496
-status: approved
+- https://about.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&cmd=view&postId=30005768496
+status: published
 photo: /img/ai/20261218_tv_ebs-no-bad-dogs-island-dog.webp
+published_id: c-30aa3db662001d9dafd78c6d70aa02ae45099e1e
+published_on: '2027-01-02'
 ---
 > **방송 정보**
 > 채널 · EBS1 | 프로그램 · 세상에 나쁜 개는 없다 | 편 · 섬마을 공동육아! 우리 손주 '송도리'
