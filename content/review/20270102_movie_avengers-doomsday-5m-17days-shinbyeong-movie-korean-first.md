@@ -8,17 +8,19 @@ kind: 해설
 title: '''어벤져스: 둠스데이'' 새해 첫날 500만 돌파…''신병 더 무비'' 한국영화 1위'
 source_name: ''
 source_url: ''
-summary: '''어벤져스: 둠스데이''가 1일 누적 관객 500만 명을 넘었다. 17일 연속 박스오피스 1위다. ''신병 더 무비''는 개봉 이틀째 한국영화 1위에 올랐다.'
+summary: '''어벤져스: 둠스데이''가 1일 누적 관객 500만 명을 넘었다. 17일 연속 박스오피스 1위다. ''신병 더 무비''는 개봉
+  이틀째 한국영화 1위에 올랐다.'
 sources:
 - https://www.econovill.com/news/articleView.html?idxno=763155
 - https://www.maxmovie.com/news/articleView.html?idxno=503738
 - https://www.specialtimes.co.kr/news/articleView.html?idxno=504633
 - https://www.sportsworldi.com/newsView/20270101505201
 - https://www.econovill.com/news/articleView.html?idxno=763156
-status: approved
+status: published
 photo: /img/ai/20261215_movie_avengers-doomsday-presale-1260k.webp
+published_id: c-45699ee94e66a338c9cb7509690ffe1358583445
+published_on: '2027-01-02'
 ---
-
 '어벤져스: 둠스데이'가 새해 첫날 누적 관객 500만 명을 넘었다.
 개봉 뒤 17일 연속 박스오피스 1위다.
 한국영화 가운데서는 '신병 더 무비: 군병원에 귀신이 산다'가 개봉 이틀째 정상에 섰다.

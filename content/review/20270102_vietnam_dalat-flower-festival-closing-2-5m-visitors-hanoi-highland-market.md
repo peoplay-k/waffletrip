@@ -7,17 +7,19 @@ kind: 해설
 title: 달랏 꽃 축제 11회 폐막, 람비엔 광장서 새해맞이…방문객 약 250만 명 예상
 source_name: ''
 source_url: ''
-summary: 제11회 '달랏 꽃 축제'가 12월 31일 람비엔 광장에서 막을 내렸다. 람동성은 축제 기간 약 250만 명이 찾을 것으로 내다봤다. 하노이는 새해 첫날 '고원 시장' 행사를 열었다.
+summary: 제11회 '달랏 꽃 축제'가 12월 31일 람비엔 광장에서 막을 내렸다. 람동성은 축제 기간 약 250만 명이 찾을 것으로 내다봤다.
+  하노이는 새해 첫날 '고원 시장' 행사를 열었다.
 sources:
 - https://www.vietnam.vn/ko/be-mac-festival-hoa-da-lat-chao-don-nam-moi-2027
 - https://www.vietnam.vn/ko/lam-dong-be-mac-festival-hoa-da-lat-lan-thu-xi-nam-2026
 - https://www.vietnam.vn/ko/be-mac-festival-hoa-da-lat-2026-lan-toa-sac-hoa-ket-noi-ba-vung-sinh-thai
 - https://www.vietnam.vn/ko/gan-2-5-trieu-luot-khach-du-festival-hoa-da-lat-2026
 - https://www.vietnam.vn/ko/ron-rang-cho-phien-vung-cao-chao-nam-moi-2027-tai-ha-noi
-status: approved
+status: published
 photo: /img/ai/20261119_vietnam_dalat-flower-festival-dec12.webp
+published_id: c-7df25bb3765bb73a4f5c9d7693c9fa3a1fe6615d
+published_on: '2027-01-02'
 ---
-
 베트남 고원 도시 달랏의 꽃 축제가 막을 내렸다.
 폐막 무대는 그대로 2027년 새해맞이로 이어졌다.
 

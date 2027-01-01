@@ -8,7 +8,8 @@ kind: 해설
 title: 남궁민·장혁, '2026 KBS 연기대상' 공동 대상…남궁민 지상파 3사 석권
 source_name: ''
 source_url: ''
-summary: 남궁민과 장혁이 '2026 KBS 연기대상' 대상을 함께 받았다. 남궁민은 남자 배우 처음으로 지상파 3사 연기대상을 모두 품었다. 장혁은 '문무'로 16년 만에 대상을 안았다.
+summary: 남궁민과 장혁이 '2026 KBS 연기대상' 대상을 함께 받았다. 남궁민은 남자 배우 처음으로 지상파 3사 연기대상을 모두 품었다.
+  장혁은 '문무'로 16년 만에 대상을 안았다.
 sources:
 - https://www.yonhapnewstv.co.kr/news/AKR20270101095106Hwo
 - https://www.hani.co.kr/arti/culture/culture_general/1294647.html
@@ -19,9 +20,10 @@ sources:
 - https://enews.imbc.com/News/RetrieveNewsInfo/530231
 - https://enews.imbc.com/News/RetrieveNewsInfo/530160
 - https://mhnse.com/news/articleView.html?idxno=1761655
-status: approved
+status: published
+published_id: c-2e6dfe6906d7db4e7aef012369d28df60764257d
+published_on: '2027-01-02'
 ---
-
 배우 남궁민과 장혁이 '2026 KBS 연기대상'에서 나란히 대상을 받았다.
 남궁민은 이번 수상으로 지상파 3사 연기대상을 모두 손에 쥐었다.
 

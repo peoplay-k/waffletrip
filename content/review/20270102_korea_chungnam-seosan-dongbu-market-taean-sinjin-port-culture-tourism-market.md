@@ -7,17 +7,19 @@ kind: 해설
 title: 서산동부시장·태안 신진항, 문화관광형시장 선정…태안해변힐링페스티벌은 시군 대표축제로
 source_name: ''
 source_url: ''
-summary: 서산동부전통시장과 태안 신진항 골목형상점가가 '문화관광형시장'에 뽑혔다. 2029년까지 지원을 받는다. '태안해변힐링페스티벌'은 충남 시군 대표축제가 됐다.
+summary: 서산동부전통시장과 태안 신진항 골목형상점가가 '문화관광형시장'에 뽑혔다. 2029년까지 지원을 받는다. '태안해변힐링페스티벌'은 충남
+  시군 대표축제가 됐다.
 sources:
 - https://www.newsfreezone.co.kr/news/articleView.html?idxno=726527
 - https://news.tf.co.kr/read/releasecopy/2406895.htm
 - https://www.news-home.co.kr/news/articleView.html?idxno=83471
 - https://www.taeannews.co.kr/news/articleView.html?idxno=69851
 - https://www.hdnews.co.kr/news/articleView.html?idxno=367090
-status: approved
+status: published
 photo: /img/ai/20261210_korea_chungnam-stay-tourism-support-call.webp
+published_id: c-7a5c61fad6ffd56d340d0b4dfb5f320b03b01d4b
+published_on: '2027-01-02'
 ---
-
 충남 서산과 태안의 장터가 관광 상권으로 바뀐다.
 서산동부전통시장과 태안 신진항 골목형상점가가 문화관광형시장 육성사업에 뽑혔다.
 

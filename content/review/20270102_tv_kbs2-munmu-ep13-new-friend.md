@@ -8,7 +8,8 @@ kind: 보도자료
 title: KBS2 '문무' 13회 '새로운 벗'…암살 위기 넘긴 춘추, 권력 쥔 의자왕
 source_name: ''
 source_url: ''
-summary: KBS2 대하드라마 '문무'가 2일 밤 9시 20분 13회 '새로운 벗'을 방송한다. 춘추는 백성들의 보호로 암살 위기를 넘긴다. 백제에서는 의자왕이 사택지적에 맞서 권력을 잡는다.
+summary: KBS2 대하드라마 '문무'가 2일 밤 9시 20분 13회 '새로운 벗'을 방송한다. 춘추는 백성들의 보호로 암살 위기를 넘긴다.
+  백제에서는 의자왕이 사택지적에 맞서 권력을 잡는다.
 sources:
 - https://program.kbs.co.kr/2tv/drama/munmu
 - https://www.topstarnews.net/news/articleView.html?idxno=16271013
@@ -16,10 +17,11 @@ sources:
 - https://enews.imbc.com/News/RetrieveNewsInfo/524561
 - https://www.edaily.co.kr/News/Read?newsId=02820806645647688&mediaCodeNo=257
 - https://www.yna.co.kr/view/AKR20261231169000005
-status: approved
+status: published
 photo: /img/ai/20261108_tv_kbs-munmu-special-two-parts.webp
+published_id: c-254703950997b0d6f24a01bd496b182cf9c451a7
+published_on: '2027-01-02'
 ---
-
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 대하드라마 문무 | 회차 · 13회
 > 방송 · 2027년 1월 2일(토) 밤 9시 20분

@@ -7,17 +7,19 @@ kind: 해설
 title: 청주공항 지난해 이용객 536만 명, 개항 이래 최다…5년 연속 신기록
 source_name: ''
 source_url: ''
-summary: 청주국제공항 연간 이용객이 지난해 536만 명을 넘었다. 5년 연속 역대 최다 기록이다. 3200m 민간 전용 활주로 건설도 국가계획으로 확정됐다.
+summary: 청주국제공항 연간 이용객이 지난해 536만 명을 넘었다. 5년 연속 역대 최다 기록이다. 3200m 민간 전용 활주로 건설도 국가계획으로
+  확정됐다.
 sources:
 - https://www.jbnews.com/news/articleView.html?idxno=1519203
 - https://www.mk.co.kr/news/society/12246313
 - https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298753
 - https://biz.heraldcorp.com/article/10984330
 - https://www.bzeronews.com/news/articleView.html?idxno=827382
-status: approved
+status: published
 photo: /img/ai/20261202_industry_chungbuk-express-bus-cheongju-airport.webp
+published_id: c-17aa71352fd92100c6f71db2662d947dc7f2df66
+published_on: '2027-01-02'
 ---
-
 청주국제공항 연간 이용객이 지난해 536만 명을 넘었다.
 개항 이래 가장 많은 숫자다.
 5년 연속으로 역대 최다 기록을 새로 썼다.

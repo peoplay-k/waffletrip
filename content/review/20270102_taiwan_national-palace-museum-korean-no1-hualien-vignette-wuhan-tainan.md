@@ -7,15 +7,17 @@ kind: 해설
 title: 대만 고궁박물원 해외 관람객 한국인 1위…화롄 호텔은 IHG '비네트 컬렉션' 합류
 source_name: ''
 source_url: ''
-summary: 대만 국립고궁박물원의 2026년 해외 관람객 가운데 한국인 비중이 가장 높았다. 화롄의 한 호텔은 1일부터 IHG '비네트 컬렉션'에 합류했다. 타이난과 중국 우한을 잇는 직항은 10년 만에 다시 뜬다.
+summary: 대만 국립고궁박물원의 2026년 해외 관람객 가운데 한국인 비중이 가장 높았다. 화롄의 한 호텔은 1일부터 IHG '비네트 컬렉션'에
+  합류했다. 타이난과 중국 우한을 잇는 직항은 10년 만에 다시 뜬다.
 sources:
 - https://www.apple-economy.com/news/articleView.html?idxno=80931
 - https://finance.biggo.com/news/23395ed1-8cff-4787-9431-cec74f426295
 - https://www.chinadaily.com.cn/a/202612/31/WS6b35a9c0e4b03ebf851a5544.html
-status: approved
+status: published
 photo: /img/ai/20261222_taiwan_hualien-moovo-ebike-yearend-tourism.webp
+published_id: c-399d2ea1149f8cc4cc189730151b44a26ff30340
+published_on: '2027-01-02'
 ---
-
 대만 국립고궁박물원을 찾은 해외 관람객 가운데 한국인이 가장 많았다.
 새해 들어 동부 화롄과 남부 타이난에서도 여행 관련 변화가 이어졌다.
 

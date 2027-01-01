@@ -14,10 +14,11 @@ sources:
 - https://www.munhwa.com/article/11642676
 - https://www.dailysecu.com/news/articleView.html?idxno=210489
 - https://www.munhwa.com/article/11641511
-status: approved
+status: published
 photo: /img/ai/20261120_industry_booking-holdings-partner-division.webp
+published_id: c-7b3082b78648ade2831668a539e747d3fadd80a3
+published_on: '2027-01-02'
 ---
-
 호텔·리조트 운영사 소노인터내셔널에서 고객 개인정보가 유출됐다.
 외부 공격이 아니라 내부 시스템 설정 오류가 원인이다.
 

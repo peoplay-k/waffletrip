@@ -7,16 +7,18 @@ kind: 해설
 title: 문경새재 방문객 440만 명 육박, 8.5% 늘어…'왕과 사는 남자' 오픈세트장도 북적
 source_name: ''
 source_url: ''
-summary: 문경새재도립공원의 2026년 방문객이 440만 명에 다가섰다. 전년보다 8.5% 늘었다. 영화 '왕과 사는 남자' 흥행으로 오픈세트장에도 발길이 이어진다.
+summary: 문경새재도립공원의 2026년 방문객이 440만 명에 다가섰다. 전년보다 8.5% 늘었다. 영화 '왕과 사는 남자' 흥행으로 오픈세트장에도
+  발길이 이어진다.
 sources:
 - https://www.newsis.com/view/NISX20261231_0003930800
 - https://www.hidomin.com/news/articleView.html?idxno=735348
 - https://www.ggilbo.com/news/articleView.html?idxno=1202718
 - https://dailyan.com/news/article.html?no=788866
-status: approved
+status: published
 photo: /img/ai/20261230_korea_gyeongbuk-drt-tourist-bus-andong-seobu-market-mungyeong-geopark.webp
+published_id: c-35ad32f12a4dabca88d917d80b951aac54b05872
+published_on: '2027-01-02'
 ---
-
 경북 문경새재도립공원의 2026년 방문객이 440만 명에 다가섰다.
 전년보다 8.5% 늘었다.
 영화 흥행에 힘입어 오픈세트장을 찾는 사람도 늘고 있다.

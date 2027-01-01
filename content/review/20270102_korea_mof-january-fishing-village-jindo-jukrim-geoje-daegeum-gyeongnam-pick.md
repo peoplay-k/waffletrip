@@ -7,16 +7,18 @@ kind: 해설
 title: 해수부 1월 어촌 여행지에 진도 죽림·거제 대금…경남도는 '1월 경남픽' 5곳
 source_name: ''
 source_url: ''
-summary: 해양수산부가 1월 어촌 여행지로 진도 죽림·거제 대금 마을을 골랐다. 1월의 수산물은 홍합과 뱀장어다. 경남도는 '1월 경남픽' 5곳을 내놨다.
+summary: 해양수산부가 1월 어촌 여행지로 진도 죽림·거제 대금 마을을 골랐다. 1월의 수산물은 홍합과 뱀장어다. 경남도는 '1월 경남픽' 5곳을
+  내놨다.
 sources:
 - https://www.gangneungnews.kr/news/articleView.html?idxno=71648
 - https://www.donongnews.com/news/articleView.html?idxno=51738
 - https://biz.heraldcorp.com/article/10985849
 - https://thegnnews.com/View.aspx?No=4381710
-status: approved
+status: published
 photo: /img/ai/20261108_korea_gimpo-daemyeong-port-fishing-village-newdeal.webp
+published_id: c-a831b7c39ef6cecaf7779c4965afa30dd43e0fd4
+published_on: '2027-01-02'
 ---
-
 해양수산부가 1월에 가 볼 어촌 여행지로 전남 진도와 경남 거제의 두 마을을 골랐다.
 경남도도 겨울 즐길 거리와 제철 먹거리를 묶은 '1월 경남픽'을 내놨다.
 

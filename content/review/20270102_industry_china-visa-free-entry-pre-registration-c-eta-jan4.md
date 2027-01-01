@@ -7,15 +7,17 @@ kind: 해설
 title: 중국 무비자 입국에 사전신고 추가…4일부터 'C-ETA' 시행
 source_name: ''
 source_url: ''
-summary: 4일부터 무비자로 중국에 가는 한국인은 사전신고를 해야 한다. '중국 무사증 입국 사전신고제(C-ETA)'다. 무비자 정책 자체는 그대로 유지된다.
+summary: 4일부터 무비자로 중국에 가는 한국인은 사전신고를 해야 한다. '중국 무사증 입국 사전신고제(C-ETA)'다. 무비자 정책 자체는
+  그대로 유지된다.
 sources:
 - https://www.joongang.co.kr/article/25492711
 - https://www.traveltimes.co.kr/news/articleView.html?idxno=501018
 - https://theguru.co.kr/news/article.html?no=111680
-status: approved
+status: published
 photo: /img/ai/20261211_industry_china-visa-free-yellowballoon-yeogi-beijing.webp
+published_id: c-dea0019ce7d296b7255d393aca62beb100533d41
+published_on: '2027-01-02'
 ---
-
 중국이 무비자로 들어오는 외국인에게 사전신고 절차를 새로 적용한다.
 한국인도 대상이다.
 비자 없이 입국하는 방식은 그대로 유지된다.
