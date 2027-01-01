@@ -5,18 +5,20 @@ category: drama
 region: ''
 section: news
 kind: 해설
-title: "김연경, 여성 운동선수 첫 'MBC 방송연예대상' 대상…'신인감독 김연경2' 프로그램상"
+title: 김연경, 여성 운동선수 첫 'MBC 방송연예대상' 대상…'신인감독 김연경2' 프로그램상
 source_name: ''
 source_url: ''
-summary: 김연경이 '2026 MBC 방송연예대상'에서 대상을 받았다. 여성 운동선수로는 처음이고, 운동선수 출신으로는 2008년 강호동 이후 18년 만이다. '신인감독 김연경2'는 프로그램상과 베스트 팀워크상도 가져갔다.
+summary: 김연경이 '2026 MBC 방송연예대상'에서 대상을 받았다. 여성 운동선수로는 처음이고, 운동선수 출신으로는 2008년 강호동 이후
+  18년 만이다. '신인감독 김연경2'는 프로그램상과 베스트 팀워크상도 가져갔다.
 sources:
-  - https://www.yna.co.kr/view/AKR20261230003800005
-  - https://www.yonhapnewstv.co.kr/news/AKR20261230085159kUA
-  - https://www.khan.co.kr/article/202612300952001
-  - https://enews.imbc.com/News/RetrieveNewsInfo/529888
-  - https://www.joynews24.com/view/9993287
-status: approved
+- https://www.yna.co.kr/view/AKR20261230003800005
+- https://www.yonhapnewstv.co.kr/news/AKR20261230085159kUA
+- https://www.khan.co.kr/article/202612300952001
+- https://enews.imbc.com/News/RetrieveNewsInfo/529888
+- https://www.joynews24.com/view/9993287
+status: duplicate
 photo: /img/ai/20261230_drama_mbc-entertainment-awards-2026-kim-yeonkyung-daesang.webp
+duplicate_of: 20261230_drama_mbc-entertainment-awards-2026-kim-yeonkyung-daesang.md
 ---
 배구선수 출신 김연경이 '2026 MBC 방송연예대상'의 대상을 받았다.
 여성 운동선수가 이 상을 받은 것은 처음이다.

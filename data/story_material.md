@@ -20,6 +20,13 @@
   - 아세안익스프레스: 최근 방송인 노홍철의 여행기를 통해 소개된 모리셔스는 아프리카 대륙 동쪽 인도양에 자리한 섬나라다. 몰디브의 여유로운 휴식과 하와이의 역동적인 해양 액티비티를 한 번에 경험할 수 있는 여행지로, 야생 돌고래와 향유고래를 만나는 해양 탐험부터 스노클링, 골프, 미식, 웰니스까지 다채로운 
     https://www.aseanexpress.co.kr/news/article.html?no=13422
 
+### First Alert Forecast: Red Flag Warning posted for parts of Maui and the Big Island
+- 매체 1곳 · Hawaii News Now  ← 여러 곳이 썼다
+  - Hawaii News Now: Wind Advisory posted for parts of the Big Island through Friday morning.
+    https://www.hawaiinewsnow.com/2026/12/31/first-alert-forecast-red-flag-warning-posted-parts-maui-big-island/
+  - Hawaii News Now: Happy New Year! Hawaii is in for a dry, breezy and cooler end to 2026!
+    https://www.hawaiinewsnow.com/2027/01/01/first-alert-forecast-wind-advisory-continues-into-night-hawaii-island-no-longer-under-red-flag-warning/
+
 ### First Alert Forecast: Stronger winds with mostly dry conditions expected in for New Year’s Eve
 - 매체 1곳 · Hawaii News Now  ← 여러 곳이 썼다
   - Hawaii News Now: Moderate to breezy trade winds continue through Wednesday, becoming stronger (locally windy) from Wednesday night through Thursday night.
@@ -27,32 +34,18 @@
   - Hawaii News Now: Hawaii’s weather will stay mostly dry and relatively cool through the next week as drier air moves in.
     https://www.hawaiinewsnow.com/2026/12/31/first-alert-forecast-red-flag-warning-parts-state-new-years-eve/
 
-### Man arrested for attempting to steal rental Mercedes at Honolulu airport
-- 매체 2곳 · Hawaii News Now · KHON2  ← 여러 곳이 썼다
-  - KHON2: A 42-year-old man was arrested at Honolulu's Daniel K. Inouye International Airport after allegedly attempting to drive off with a 2024 Mercedes from an Avis re
-    https://www.khon2.com/hawaii-crime/man-arrested-honolulu-hawaii-airport-theft/
-  - Hawaii News Now: Department of Law Enforcement sheriffs arrested a man suspected of trying to steal a rental car Sunday at Daniel K. Inouye International Airport.
-    https://www.hawaiinewsnow.com/2026/12/30/man-arrested-after-allegedly-trying-steal-rental-car-honolulu-airport/
-
 ## 베트남
 
-### 호치민시 관광 담당자들은 설 연휴 기간 동안 관광객들을 돕기 위해 15개의 검문소를 운영하고 있습니다.
-- 매체 2곳 · Vietnam.vn · vietnam.vn  ← 여러 곳이 썼다
-  - Vietnam.vn: 
-    https://www.vietnam.vn/ko/trat-tu-vien-du-lich-tp-hcm-duy-tri-15-chot-truc-san-sang-ho-tro-du-khach-dip-tet
-  - vietnam.vn: 나트랑은 2027년 새해 연휴를 맞아 새해 초 관광객들을 맞이하기 위해 다양하고 매력적인 행사들을 준비했습니다.
-    https://www.vietnam.vn/ko/loat-hoat-dong-soi-noi-o-nha-trang-khanh-hoa-chao-don-du-khach-dip-tet-duong-lich
-  - vietnam.vn: 2027년 설 연휴에는 3일 연속 휴일이 주어집니다. 많은 사람들이 이 기간을 여행에 활용할 것으로 예상됩니다.
-    https://www.vietnam.vn/ko/ha-noi-chuan-bi-nhieu-dac-san-don-khach-du-lich-dip-tet-duong-lich-2027
-
-### 푸꾸옥 공항이 연말 마지막 날에 190편의 항공편을 운항하며 기록을 세웠습니다.
+### 호치민시는 2027년에 첫 관광객을 맞이할 예정입니다.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
-  - vietnam.vn: 2026년 마지막 날, 푸꾸옥 국제공항은 역대 최다인 190편의 항공편을 운항할 것으로 예상됩니다. 이로써 한 해 동안 800만 명이 넘는 관광객이 푸꾸옥을 찾았으며, 이는 전년 대비 37% 이상 증가한 수치입니다.
-    https://www.vietnam.vn/ko/san-bay-phu-quoc-lap-ky-luc-190-luot-chuyen-bay-trong-ngay-cuoi-nam
-  - vietnam.vn: 썬 그룹이 경영 및 운영을 맡게 되는 첫 해인 2026년 말까지 푸꾸옥 국제공항은 809만 명 이상의 승객을 맞이할 것으로 예상되며, 이는 2025년 대비 37% 이상 증가한 수치입니다.
-    https://www.vietnam.vn/ko/cang-hang-khong-quoc-te-phu-quoc-lap-ky-luc-voi-190-luot-chuyen-bay-trong-ngay-31-12-2026
-  - vietnam.vn: 2026년 마지막 날인 12월 31일, 푸꾸옥 국제공항은 역대 최고 기록인 190편의 항공편을 운항할 것으로 예상되며, 이로써 한 해 동안 800만 명이 넘는 방문객을 맞이하여 전년 대비 37% 이상 증가를 기록할 것으로 보입니다.
-    https://www.vietnam.vn/ko/san-bay-phu-quoc-thuc-hien-190-luot-chuyen-bay-ngay-cuoi-nam
+  - vietnam.vn: 1월 1일 오전, 호치민시는 탄손낫 국제공항과 꼰다오 공항에서 2027년 첫 관광객 환영 행사를 동시에 개최했습니다. 2,027개의 선물과 다양한 문화 체험 프로그램을 통해 호치민시는 친절한 여행지로서의 면모를 보여주었습니다.
+    https://www.vietnam.vn/ko/tp-ho-chi-minh-chao-don-nhung-vi-khach-du-lich-dau-tien-nam-2027
+  - vietnam.vn: 1월 1일 오전, 다낭시 문화체육관광국은 다낭 국제공항의 관련 기관 및 항공사들과 협력하여 국내선 및 국제선 도착 터미널에서 "2027년 다낭시 첫 관광객 환영" 행사를 개최했습니다.
+    https://www.vietnam.vn/ko/da-nang-chao-don-nhung-du-khach-dau-tien-tham-thanh-pho-nam-2027
+  - vietnam.vn: (CLO) 2027년 1월 1일, 호치민시는 2,027개의 선물과 5가지 특별 체험 패키지를 증정하며 새로운 환경에서 일련의 관광 진흥 활동을 시작했습니다.
+    https://www.vietnam.vn/ko/tp-hcm-don-khach-dau-nam-2027-tai-tan-son-nhat-va-con-dao
+  - vietnam.vn: DNO - 1월 1일 오전, 호이안 구청사에서 호이안 세계문화유산보존센터는 2027년 호이안 고대도시를 방문하는 첫 관광객들을 위한 환영 행사를 개최하고 새로운 관광 상품을 출시하며, 유산 관광 발전에 대한 높은 기대감을 안고 새해를 시작했습니다.
+    https://www.vietnam.vn/ko/pho-co-hoi-an-don-doan-khach-quoc-te-dau-tien-nam-2027
 
 ### 달랏 꽃 축제 폐막식 및 2027년 새해 맞이
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
@@ -60,13 +53,8 @@
     https://www.vietnam.vn/ko/be-mac-festival-hoa-da-lat-chao-don-nam-moi-2027
   - vietnam.vn: (점검) - 13개의 주요 프로그램과 29개의 부대 프로그램, 그리고 124개 모든 면, 동, 특별구의 참여로 진행되는 제11회 달랏 꽃 축제(2026)는 달랏-람동 관광 브랜드의 매력을 더욱 강화할 뿐만 아니라, 성 통합 이후 세 개의 생태 구역의 문화적 공간을 연결하고 잠재력과 정체
     https://www.vietnam.vn/ko/be-mac-festival-hoa-da-lat-2026-lan-toa-sac-hoa-ket-noi-ba-vung-sinh-thai
-
-### 2027년 다낭 신년 축제 개막식
-- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
-  - vietnam.vn: DNO - 12월 31일 저녁, 다낭시 인민위원회는 백당 보행자 거리에서 2027년 다낭 신년 축제 개막식을 개최했습니다.
-    https://www.vietnam.vn/ko/khai-mac-le-hoi-chao-nam-moi-da-nang-2027
-  - vietnam.vn: 2027년 다낭 새해 축제는 활기차고 생동감 넘치는 분위기를 조성하는 동시에 지역 주민과 관광객에게 다양한 독특한 문화 및 예술 체험을 제공합니다.
-    https://www.vietnam.vn/ko/da-nang-khai-mac-le-hoi-chao-nam-moi-2027
+  - vietnam.vn: VHO - 2027년 새해 첫날, 수많은 현지 주민과 관광객들이 하노이 도아이푸엉 면에 위치한 베트남 소수민족 문화관광마을에 모여 "고원 시장 - 2027년 새해 맞이" 행사를 즐겼습니다.
+    https://www.vietnam.vn/ko/ron-rang-cho-phien-vung-cao-chao-nam-moi-2027-tai-ha-noi
 
 ### 200명이 넘는 태국 관광객들이 2027년 새해를 축하하기 위해 다낭에 도착했습니다.
 - 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
@@ -74,8 +62,42 @@
     https://www.vietnam.vn/ko/hon-200-du-khach-thai-lan-den-da-nang-don-nam-moi-2027
   - vietnam.vn: DNO - 12월 31일, 탄홍 무역회사 다낭 지점이 운영하는 시본 앙코르 크루즈선이 영국, 프랑스, ​​미국 등지에서 온 500명이 넘는 외국인 관광객을 태우고 다낭 티엔사 항에 입항했습니다.
     https://www.vietnam.vn/ko/hon-500-khach-tau-bien-den-da-nang
+  - vietnam.vn: 수많은 국내외 관광객들이 새해를 맞아 호치민시의 탄손낫 공항과 꼰다오 섬으로 몰려들었다.
+    https://www.vietnam.vn/ko/du-khach-nhon-nhip-xong-dat-tphcm-dau-nam-2027
+
+### 하노이는 2027년 새해 첫 해외 방문객을 맞이합니다.
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 1월 1일 아침, 하노이는 노이바이 국제공항 제2터미널에서 새해 첫 해외 관광객들을 맞이했습니다.
+    https://www.vietnam.vn/ko/ha-noi-don-nhung-vi-khach-quoc-te-dau-tien-trong-nam-moi-2027
+  - vietnam.vn: (Chinhphu.vn) - 1월 1일 오전, 호치민시 관광업계는 탄손낫 국제공항과 꼰다오 공항에서 2027년 첫 관광객 단체를 환영하는 행사를 개최하고, 2,027개의 선물과 다양한 문화 체험 활동을 제공했다.
+    https://www.vietnam.vn/ko/tphcm-don-nhung-du-khach-dau-tien-trong-nam-moi-2027
+  - vietnam.vn: 1월 1일 오전, 호치민시 문화체육관광국은 관련 부서와 협력하여 탄손낫 국제공항과 꼰다오 공항 등 두 주요 공항에서 2027년 첫 관광객 환영 행사를 개최했습니다.
+    https://www.vietnam.vn/ko/thanh-pho-ho-chi-minh-don-nhung-vi-khach-dau-tien-trong-nam-moi
+
+### 다낭은 2027년 새해를 맞이하는 축제 분위기로 활기가 넘칩니다.
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: DNO - 2026년의 마지막 날들, 다낭은 다양한 문화, 예술, 엔터테인먼트 행사로 활기가 넘쳤고, 많은 현지인과 관광객들이 모여들었습니다. 축제 공간은 화려하게 장식되어 새해를 맞이하기 전 도시에 새롭고 신선한 모습을 선사했습니다.
+    https://www.vietnam.vn/ko/da-nang-ron-rang-khong-khi-le-hoi-chao-don-nam-moi-2027
+  - vietnam.vn: 화려한 카운트다운 무대와 새해 전야 불꽃놀이부터 호안끼엠 호수 주변의 창의적인 문화 공간, 베트남 민족문화관광마을의 고원 시장까지, 하노이는 2027년 새해 연휴 동안 시민과 관광객을 위한 다채로운 엔터테인먼트와 체험을 제공합니다.
+    https://www.vietnam.vn/ko/ha-noi-ron-rang-nhieu-hoat-dong-vui-choi-trai-nghiem-dip-nam-moi-2027
+  - vietnam.vn: 2027년 새해를 맞아 호치민시의 관광 지역, 명소, 호텔 및 여행사들은 다양한 엔터테인먼트 프로그램, 문화 체험 및 서비스 프로모션을 동시에 진행하고 있습니다. 이러한 활동들은 관광 수요를 자극하고 새해 성장 동력을 창출하는 데 기여할 것입니다.
+    https://www.vietnam.vn/ko/tp-ho-chi-minh-nhieu-hoat-dong-du-lich-chao-don-nam-moi-2027
+
+## 코타키나발루
+
+### Kota Kinabalu (BKI) to Beijing/Daxing (PKX) July 2027 Flight Schedule
+- 매체 1곳 · FlyTeam  ← 여러 곳이 썼다
+  - FlyTeam: 
+    https://flyteam.jp/en/airline_route/bki_pkx/flight_schedule/2027/07
+  - FlyTeam: 
+    https://flyteam.jp/en/airline_route/bki_szx/flight_schedule/2028/01
 
 ## 라오스
+
+### 베트남, 중국, 라오스 간 관광 교류 프로그램 출범식.
+- 매체 1곳 · vietnam.vn
+  - vietnam.vn: 1월 1일 오전, 중국 윈난성 장청현 삼국문화광장에서 베트남, 중국, 라오스 간 관광 교류 출범식이 열렸습니다. 이 행사는 제10회 삼국 공 던지기 축제의 일환으로 개최되었습니다.
+    https://www.vietnam.vn/ko/le-khoi-dong-giao-luu-du-lich-3-nuoc-viet-nam-trung-quoc-lao
 
 ### 케이위더스, 라오스국립대와 MOA 체결…항공·IT 전문인력 유치
 - 매체 1곳 · 연합뉴스
@@ -89,30 +111,32 @@
 
 ## 제주
 
+### 새해 첫날 제주공항 최소 93편 결항… 한라산 입산 전면 통제
+- 매체 2곳 · 제주일보 · 파이낸셜뉴스  ← 여러 곳이 썼다
+  - 파이낸셜뉴스: 새해 첫날 제주에 강풍과 폭설이 몰아치면서 제주국제공항 항공편 최소 93편이 결항했다.
+    https://www.fnnews.com/news/202701010907376297
+  - 제주일보: 새해 첫날 오전 제주지역에 강풍이 불고 눈이 내리면서 항공기가 결항했다. 1일 한국공항공사 제주공항에 따르면 이날 오후 1시 기준 제주공항 국내선 51편(출발 25·도착 26)과 국제선 도착편 1편 등 총 52편이 결항했다.
+    http://www.jejunews.com/news/articleView.html?idxno=2229801
+
 ### 제주 유일 이전기관인데…문화관광연구원 노조는 ‘철회’ 요구
 - 매체 1곳 · 여행신문
   - 여행신문: 정부의 2차 공공기관 지방이전 계획에 따라 제주로 이전하게 된 한국문화관광연구원에서 반발이 일고 있다. 제주도는 이전기관이 단 1곳에 그쳤다며 추가 배치를 요구하는 반면, 정작 해당 기관 노동조합은 제주 이전이 연구 기능을 약화시킬 수 있다며 결정 철회를 촉구하고 나섰다.
     https://www.traveltimes.co.kr/news/articleView.html?idxno=501027
+
+### 새해 첫 제주 방문객을 위해 환영행사 개최
+- 매체 1곳 · 제주일보
+  - 제주일보: 제주특별자치도는 1일 제주국제공항에서 새해 첫 입도 관광객을 맞이하는 환영행사를 열었다. 이번 행사는 제주도관광협회(회장 강동훈)와 제주관광공사(사장 문성종), 한국공항공사 제주공항(공항장 최석호)이 새해 첫날 제주를 찾은 관광객에게 감사의 마음을 전하기 위해 마련했다.
+    http://www.jejunews.com/news/articleView.html?idxno=2229799
 
 ### 제주관광공사, 올해 외국인 280만 명 유치 목표…체류·소비 확대 주력
 - 매체 1곳 · 열린뉴스통신
   - 열린뉴스통신: (제주=열린뉴스통신) 최지혜 기자 = 제주관광공사가 올해 외국인 관광객 280만 명 유치와 전체 관광객 평균 체류 기간 4.3일 이상을 목표로 관광객의 체류 기간과 지역 내 소비 확대에 주력한다.
     http://www.onews.tv/news/articleView.html?idxno=295063
 
-### [신년사] 강동훈 제주특별자치도관광협회장
+### 눈·강풍으로 새해 시작한 제주, 파손 사고에 결항까지
 - 매체 1곳 · 제주의소리
-  - 제주의소리: 존경하는 제주도민 여러분, 그리고 관광인 여러분! 2027년 정미년(丁未年) 희망찬 새해가 밝았습니다.
-    https://www.jejusori.net/news/articleView.html?idxno=509832
-
-### [신년설계] 문성종 제주관광공사 사장
-- 매체 1곳 · 제주의소리
-  - 제주의소리: 희망찬 2027년 정미년 새해가 밝았습니다. 붉은 양의 따뜻한 기운으로 도민 여러분 가정마다 건강과 행복이 가득하시기를 진심으로 기원합니다.
-    https://www.jejusori.net/news/articleView.html?idxno=509831
-
-### 새해 해돋이 못 볼듯...기상악화 성산일출축제 '축소'
-- 매체 1곳 · 제주일보
-  - 제주일보: 새해 첫날 궂은 날씨로 해돋이는 보기 어려울 전망이다. 기상 악화로 성산일출축제는 축소 운영된다.
-    http://www.jejunews.com/news/articleView.html?idxno=2229795
+  - 제주의소리: 제주지역은 2027년 정미년(丁未年) 새해를 눈과 강풍으로 시작했다. 1일 기상청에 따르면, 오후 4시 30분 기준 제주 전역에 강풍주의보가 내려진 상태다.
+    https://www.jejusori.net/news/articleView.html?idxno=509842
 
 ## 일본
 
@@ -140,10 +164,10 @@
   - 여행신문: 2027년에도 일본 여행의 인기가 이어질 전망이다. 오사카와 도쿄 등 주요 도시를 중심으로 견고한 수요가 뒷받침되는 가운데 소도시와 섬 지역의 여행상품 예약도 늘
     https://www.traveltimes.co.kr/news/articleView.html?idxno=501021
 
-### “호객女 따라가 맥주 한 잔…884만원 결제” 일본여행 주의보
-- 매체 1곳 · 문화일보
-  - 문화일보: 일본의 한 술집에서 맥주 한 잔을 마신 외국인 관광객이 의식을 잃은 사이 신용카드로 880만 원이 넘는 금액이 결제되는 사건이 발생했다. 현지 경찰은 관광객이 마신 맥주에 약물이 섞였을 가능성도 배제하지 않고 있다고 한다.
-    https://www.munhwa.com/article/11642672
+### [최지연 항공칼럼] 하늘에서 맺은 10년 인연...에어서울과 다카마쓰의 우동
+- 매체 1곳 · ABC뉴스
+  - ABC뉴스: 인연은 어디에서 시작될까. 에어서울에서 그 시작은 일본 시코쿠의 작은 도시 다카마쓰였다.
+    https://www.abcn.kr/news/articleView.html?idxno=96134
 
 ## 태국
 
@@ -228,19 +252,19 @@
   - vietnam.vn: (CLO) 다낭은 2027년 새해 연휴 기간 동안 베트남 관광객들에게 여전히 인기 있는 여행지이며, Booking.com의 숙박 검색량 기준으로 전국 5위를 차지했습니다.
     https://www.vietnam.vn/ko/da-nang-vao-top-5-diem-den-noi-dia-duoc-tim-kiem-nhieu-nhat-dip-tet-duong-lich-2027
 
+### 시민과 함께 빛난 ‘2026 전주제야축제’ 성료
+- 매체 2곳 · 도민연합뉴스 · 투데이안  ← 여러 곳이 썼다
+  - 도민연합뉴스: [도민연합뉴스] 전주시가 시민들과 함께 다사다난했던 2026년을 마무리하고 희망찬 2027년 새해를 맞이했다. 시는 31일 전주시청 노송광장 일원에서 시민과 관광객 등이 참여한 가운데 ‘2026 전주제야축제’를 성황리에 개최했다.
+    https://www.krcom.co.kr/news/articleView.html?idxno=312833
+  - 투데이안: - 31일 전주시청 노송광장서 시민·관광객과 함께 2027년 새해맞이- 시민 참여형 미디어파사드·문화예술 공연으로 화합의 장 마련- 조지훈 시장 “전주를 빛나게 하는 것은 바로 시민 여러분”[투데이안] 전주시청 노송광장이 시민들의 힘찬 함성과 화려한 불꽃으로 물들었다.
+    http://www.todayan.com/news/articleView.html?idxno=641977
+
 ### 이병선 시장 "민생경제 회복에 총력…속초형 콤팩트시티·글로벌 관광도시 도약"
 - 매체 2곳 · 강원신문 · 뉴스핌  ← 여러 곳이 썼다
   - 뉴스핌: [속초=뉴스핌] 이형섭 기자 = 이병선 속초시장은 2027 정미년 신년사에서 "그동안 쌓아온 노력과 성과가 시민의 일상에 온전히 스며들어 삶의 질을 획기적으로 높이는 한 해로 만들겠다"고 1일 밝혔다. 이 시장은 올해 시정의 최우선 과제로 민생경제 회복을 꼽았다.
     https://www.newspim.com/news/view/20261231000789
   - 강원신문: 이병선 속초시장이 2027년을 시민이 체감하는 민생경제 회복과 글로벌 관광도시 도약의 원년으로 삼고, 지역경제 활성화와 미래 성장동력 확충에 시정 역량을 집중하겠다고 밝혔다.
     https://www.gwnews.org/news/articleView.html?idxno=274177
-
-### 공주문화관광재단 김지광 대표이사, 충남도지사 표창 수상
-- 매체 2곳 · 로컬투데이 · 일간투데이  ← 여러 곳이 썼다
-  - 일간투데이: [일간투데이 한기촌 기자] 공주문화관광재단 김지광 대표이사가 충청남도에서 실시한「2026년 지역균형발전사업 추진실적 평가」에서 우수 수상자로 선정돼 충청남도지사 표창을 받았다. 이번 표창은 충청남도가 추진한 지역균형발전사업의 성과를 평가하고 지역 발전에 기여한 유공자를
-    https://www.dtoday.co.kr/news/articleView.html?idxno=814071
-  - 로컬투데이: [로컬투데이=박길수 기자] 공주문화관광재단 김지광 대표이사가 충남도가 실시한 ‘2026년 지역균형발전사업 추진실적 평가’에서 우수 수상자로 선정돼 충남도지사 표창
-    https://www.localtoday.co.kr/news/articleView.html?idxno=419567
 
 ## 여행업계
 
@@ -254,6 +278,15 @@
     https://biz.heraldcorp.com/article/10985291
   - 트래비: 여행의 기준이 달라졌다. 유명 관광지를 얼마나 많이 둘러봤는지, 어떤 숙소에서 머물렀는지 보다 여행을 통해 무엇을 느끼고 어떤 시간을 보내고 싶은지에 대한 물음에 관심을 기울인다.
     https://www.travie.com/news/articleView.html?idxno=56387
+
+### 설렘 안고 공항으로..."새해 첫 해외여행 떠나요!"
+- 매체 1곳 · YTN  ← 여러 곳이 썼다
+  - YTN: 내일이면 정미년 새해가 시작되죠. 신정 연휴를 앞두고 해외로 떠나는 여행객도 적지 않은데요.
+    https://m.ytn.co.kr/news_view.amp.php?param=0103_202612311655559141
+  - YTN: 사흘간의 연휴를 맞아 해외로 여행 떠나는 분들도 많을 텐데요. 새해 첫 여행에 나서는 시민들 표정을 이슈 리포터 연결해 살펴봅니다.
+    https://www.ytn.co.kr/_ln/0103_202701011648343162
+  - YTN: 사흘간의 연휴를 맞아 해외로 여행 떠나는 분들도 많을 텐데요. 새해 첫 여행에 나서는 시민들 표정을 이슈 리포터 연결해 살펴봅니다.
+    https://m.ytn.co.kr/news_view.amp.php?param=0103_202701011258258487
 
 ### 문체부, ‘무장애 관광 표준조례안’ 최초 마련
 - 매체 3곳 · 뉴시스 · 연합뉴스 · 투어코리아  ← 여러 곳이 썼다
@@ -273,6 +306,13 @@
   - 트래블아이: AI·K-콘텐츠에 힘 싣는 관광 지형도 실장급 8명·팀장 및 파트장급 25명 전보 및 보직변경
     https://traveli.net/traveli/article-1798722151258-f08e3f56
 
+### '통합 대한항공' 새해 첫 하늘길 열었다…고객 환영 행사 개최
+- 매체 2곳 · 서울타임즈뉴스 · 한국일보  ← 여러 곳이 썼다
+  - 한국일보: ① 대한항공이 2027년 1월 1일 오사카발 KE740편 입국 승객을 환영하는 행사를 열었습니다. ② 이번 행사는 아시아나항공과 통합 이후 처음 열려 새 출발 의미를 강조했습니다.
+    https://www.hankookilbo.com/news/article/A2027010111340004353
+  - 서울타임즈뉴스: [서울타임즈뉴스 = 허성미 기자] 대한항공은 정미년(丁未年) 새해를 맞아 인천국제공항에서 자사 첫 입국 항공편의 탑승객 전체를 환영하는 행사를 개최했다고 1일 밝혔다. 대상 항공편은 일본 오사카에서 출발해 이날 새벽 인천공항에 도착한 KE740편이다.
+    https://www.seoultimes.news/news/article.html?no=2000104264
+
 ### 캐리어 걸터앉아 전자담배 ’뻑뻑’…인천공항 흡연 목격담 잇따라
 - 매체 2곳 · 아시아경제 · 연합뉴스TV  ← 여러 곳이 썼다
   - 연합뉴스TV: 금연 구역인 인천국제공항 여객터미널에서 흡연하는 사람이 있다는 목격담이 잇따르자, 공항 당국이 대응책을 강구하고 나섰습니다. 오늘(31일) 인천국제공항공사 등에 따르면 최근 인천공항 제1여객터미널 탑승동에서 한 여성이 전자담배를 피우는 것으로 보이는 영상이 사회관계망서
@@ -287,6 +327,13 @@
   - 한국면세뉴스: 윤철민 파라타항공 대표가 올해 미국 로스앤젤레스(LA) 노선 취항을 앞두고 항공사로서의 경쟁력 입증과 안전운항, 고객 서비스 강화에 대한 의지를 드러냈다. 윤 대표는 1일 신년사를 통해 "비행기 한 대 없던 우리가 이제 태평양을 건넌다"며 "미주 노선 취항을 앞둔 2027년은 파라타항공
     http://www.kdfnews.com/news/articleView.html?idxno=193011
 
+### 2027년 초, 빈롱에 약 70명의 해외 관광객을 맞이할 예정입니다.
+- 매체 1곳 · vietnam.vn  ← 여러 곳이 썼다
+  - vietnam.vn: 1월 1일, 해당 지방의 문화체육관광부는 지방 내 기업 및 관광 서비스 업체들과 협력하여 해외 관광객들이 해당 지방을 방문하고 경험할 수 있도록 환영 프로그램을 마련했습니다.
+    https://www.vietnam.vn/ko/chao-don-gan-70-du-khach-quoc-te-tham-vinh-long-dau-nam-2027
+  - vietnam.vn: 지아라이는 베트남항공 VN1392편을 통해 첫 방문객을 맞이했으며, 이를 시작으로 새해 관광 활동이 활발히 진행될 예정입니다. 또한, 2026년 국가 관광의 해를 맞아 관광 산업 성장을 위한 동력을 마련하고자 합니다.
+    https://www.vietnam.vn/ko/gia-lai-don-200-du-khach-tren-chuyen-bay-dau-tien-cua-nam-2027
+
 ### 신세계면세점, 캐세이와 맞손…항공 마일리지 2배 적립
 - 매체 2곳 · 뉴스1 · 한국면세뉴스  ← 여러 곳이 썼다
   - 뉴스1: 
@@ -300,27 +347,6 @@
     https://www.jachiuijeong.co.kr/ko-kr/articles/10401
   - 세계일보: 인천공항을 찾은 여객들의 출국 전 식당과 메뉴 선택의 고민이 줄어들게 됐다. 인천국제공항공사는 공항 식음 서비스 품질을 높이기 위해 인천공항 공식 맛집 인증 브랜드인 ‘스카이 스푼(SKY SPOON)’을 새롭게 도입했다고 31일 밝혔다.
     https://www.segye.com/newsView/20261231510567
-
-### [사진] 인천공항 여객 7900만명 돌파…역대 최대
-- 매체 2곳 · 미주중앙일보 · 세계일보  ← 여러 곳이 썼다
-  - 미주중앙일보: 30일 인천국제공항 제1여객터미널이 여행객들로 붐비고 있다. 방한 관광객 증가와 환승 수요 확대로 올해 인천공항 이용객은 7900만명을 넘어섰다.
-    https://www.koreadaily.com/article/20261230070240101
-  - 세계일보: 31일 인천국제공항 제1여객터미널 출국장이 새해 연휴를 즐기려는 여행객들로 붐비고 있다. 2026년 한 해 인천공항 이용객은 방한 관광객 증가와 환승 수요 확대에 힘입어 7900만명을 넘어섰다.
-    https://www.segye.com/newsView/20261231510539
-
-### 박완수 경남지사 “미래 50년 준비…우주항공·AI·SMR 새 동력으로”
-- 매체 2곳 · 뉴스1 · 헤럴드경제  ← 여러 곳이 썼다
-  - 헤럴드경제: [헤럴드경제(창원)=황상욱 기자] 박완수 경남도지사는 2027년 정미년 새해를 맞아 “50년 전 선배들이 뿌린 산업의 씨앗이 오늘날 대한민국 산업의 중심을 키워냈듯, 이제
-    https://biz.heraldcorp.com/article/10985276
-  - 뉴스1: 
-    https://www.news1.kr/local/busan-gyeongnam/6404657
-
-### 박동식 사천시장 "사천공항 공항개발 종합계획 반영…현대화와 CIQ 도입"
-- 매체 2곳 · 뉴스핌 · 아시아경제  ← 여러 곳이 썼다
-  - 뉴스핌: [사천=뉴스핌] 최민두 기자 = 경남 사천시가 오랜 숙업사업인 사천공항 현대화와 국제선 운항 기반을 마련했다. 사천시는 국토교통부가 사천공항 노후시설 현대화와 CIQ(세관·출입국심사·검역) 시설 도입 필요성 검토를 '제7차 공항개발 종합계획(20
-    https://www.newspim.com/news/view/20261231000805
-  - 아시아경제: 경남 사천공항의 노후시설 개선과 국제선 운항에 필요한 CIQ(세관·출입국심사·검역) 시설 도입 검토가 국토교통.
-    https://www.asiae.co.kr/article/2026123115223303122
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 38건)
 
@@ -486,6 +512,18 @@
   - 웰페어뉴스: 장애인신문·웰페어뉴스=김쌍주 |2027년 새해를 여는 부산의 문화예술 무대가 시민들을 찾아온다. 지역 기업들의 문화예술 후원으로 마련되는 「2027 부산메세나 신
     https://www.welfarenews.net/news/articleView.html?idxno=213843
 
+### [stage] 빈 요한 슈트라우스 오케스트라 인천 온다
+- 매체 1곳 · Korearetro
+  - Korearetro: 오스트리아 빈 요한 슈트라우스 오케스트라가 인천에 온다. 인천광역시는 아트센터인천이 오는 1월 20일 오후 7시 30분 콘서트홀에서 '2027 ACI 신년음악회:
+    https://www.korearetro.com/news/articleView.html?idxno=7171
+
+### [stage] 뮤지컬 〈오페라의 유령〉 40주년 시즌 서울 공연 시작
+- 매체 1곳 · 재경일보
+  - 재경일보: 
+    https://news.jkn.co.kr/post/1216352
+  - 재경일보: 
+    https://news.jkn.co.kr/post/1220027
+
 ### [stage] 김천시립박물관 특별전 ‘원계서원, 그 시작’ 개막 및 기탁자 초청 감사행사 개최
 - 매체 1곳 · 경북도민일보
   - 경북도민일보: 김천시시설관리공단이 지난 29일 김천시립박물관에서 특별전 ‘원계서원, 그 시작’을 개막하며 전시 개최에 기여한 기탁자를 초청해 감사행사를 개최했다. 이번 특별전은
@@ -526,16 +564,6 @@
     https://www.krcom.co.kr/news/articleView.html?idxno=311597
   - 의학신문: [의학신문·일간보사=정광성 기자] 고대구로병원이 일상 속 빛과 풍경을 담은 회화 작품을 통해 환자와 보호자, 교직원들에게 위로와 희망을 전한다. 고대구로병원(원장
     https://www.bosa.co.kr/news/articleView.html?idxno=3020200
-
-### [stage] 낙동아트센터, 개관 첫해 236회 공연·관객 6만 3천여 명 기록
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: 
-    https://www.yna.co.kr/view/RPR20261231003600353
-
-### [stage] 뮤지컬 〈오페라의 유령〉 40주년 시즌 서울 공연 시작
-- 매체 1곳 · 재경일보
-  - 재경일보: 
-    https://news.jkn.co.kr/post/1216352
 
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
 (자유 이용 사진: 이름 후보 31개 확인, 사진 줄 3개)
@@ -612,13 +640,13 @@
   - 제민일보: 쿠팡플레이 오리지널 '가족계획' 시즌2의 다섯 번째 회차가 새해 첫날인 1일 오전 10시 베일을 벗는다. 정규 편성은 매주 금요일 오후 8시지만, 지난달 25일 3·4화를 크리스마스 오전 10시에 먼저 공개한 데 이어 5화도 10시간 앞당겨 새해 아침에 시청자를 찾는다.
     https://www.jemin.com/news/articleView.html?idxno=856639
 
-### 🔥 화제(매체 6곳) [drama] 쿠팡플레이, ‘가족계획’ 시즌2 현장 스틸 공개…5화 1월 1일
-- 매체 1곳 · 한스경제
-  - 한스경제: | 서울=한스경제 김종효 기자 | 쿠팡플레이가 시리즈 ‘가족계획’ 시즌2의 촬영 현장 스틸을 공개했다고 31일 밝혔다. 쿠팡플레이는 이 작품이 인기작 1위에 올랐다고 설명했다.
-    http://www.hansbiz.co.kr/news/articleView.html?idxno=900206
+### 🔥 화제(매체 6곳) [startrip] 이주안, 2026 KBS 연기대상 신인상 수상… "누군가 꿈 키울 수 있는 배우 되도록"
+- 매체 1곳 · MHN스포츠
+  - MHN스포츠: 
+    https://mhnse.com/news/articleView.html?idxno=1761655
 
 ---
-거리 117건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 119건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -628,63 +656,63 @@
 (검색어 34개 · 고른 영상 15개)
 
 ## 김영희, KBS 2026 연예대상 대상 수상🎉 [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 2,917,837회 · 5일 전
+- 채널 KBS Entertain · 조회수 2,927,003회 · 5일 전
 - `@youtube LtC7GRjJ0QY` · https://www.youtube.com/watch?v=LtC7GRjJ0QY
 
 ## [영예의 대상] “모든 순간이 감사합니다” 유재석, 대상 수상🎉
-- 채널 SBS Entertainment · 조회수 1,353,443회 · 1일 전
+- 채널 SBS Entertainment · 조회수 1,412,674회 · 1일 전
 - `@youtube OFT-S-uCdLM` · https://www.youtube.com/watch?v=OFT-S-uCdLM
 
+## [1월 5일 예고] ‘현실판 이익준’ 유영명, 외면받는 소아의료 최전선 지키는 백의의 히어로🩺
+- 채널 SBS Entertainment · 조회수 1,089,719회 · 2일 전
+- `@youtube 7JDrmAT9I98` · https://www.youtube.com/watch?v=7JDrmAT9I98
+
+## [🔴ON AIR] 🎊특별 생방송 2027 카운트다운 쇼 [LIGHT NOW]🌅  | 12월 31일 밤 11시 함께 해요🙌  KBS1 방송🌟
+- 채널 KBS Kpop · 조회수 848,986회 · 1일 전
+- `@youtube 7Sly_RPEJHU` · https://www.youtube.com/watch?v=7Sly_RPEJHU
+
 ## 한국 해군을 만난 해적들의 실제 반응ㄷㄷ
-- 채널 esports KBS · 조회수 828,429회 · 2일 전
+- 채널 esports KBS · 조회수 845,968회 · 3일 전
 - `@youtube 8UNmqvNWIo0` · https://www.youtube.com/watch?v=8UNmqvNWIo0
 
 ## [2026 MBC 방송연예대상] 김연경 '대상' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 564,857회 · 2일 전
+- 채널 MBCentertainment · 조회수 569,680회 · 2일 전
 - `@youtube A9ZhhjpD8tA` · https://www.youtube.com/watch?v=A9ZhhjpD8tA
 
 ## [2026 MBC 방송연예대상] 김민 '남자 신인상' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 500,840회 · 2일 전
+- 채널 MBCentertainment · 조회수 507,497회 · 2일 전
 - `@youtube a7jrkton4yM` · https://www.youtube.com/watch?v=a7jrkton4yM
 
+## [영예의 대상] ‘김부장’ 소지섭, 대상 수상🎉
+- 채널 SBS 스브스 Drama · 조회수 433,234회 · 1일 전
+- `@youtube _5M1apVWzyE` · https://www.youtube.com/watch?v=_5M1apVWzyE
+
 ## [2026 MBC 방송연예대상] 허경환 '남자 최우수상 - 쇼·버라이어티 부문' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 420,821회 · 2일 전
+- 채널 MBCentertainment · 조회수 430,287회 · 2일 전
 - `@youtube b7eRc_6T1aI` · https://www.youtube.com/watch?v=b7eRc_6T1aI
 
 ## [8화 예고] 찾았다! 덕천의 새로운 A카드✨ 드디어 기회를 얻게 된 '타격천재' 채환이!?🥹 #기프트 EP.8
-- 채널 tvN DRAMA · 조회수 359,950회 · 5일 전
+- 채널 tvN DRAMA · 조회수 360,809회 · 5일 전
 - `@youtube 0qsqll6qubU` · https://www.youtube.com/watch?v=0qsqll6qubU
 
-## [영예의 대상] ‘김부장’ 소지섭, 대상 수상🎉
-- 채널 SBS 스브스 Drama · 조회수 340,351회 · 0일 전
-- `@youtube _5M1apVWzyE` · https://www.youtube.com/watch?v=_5M1apVWzyE
-
 ## ‘문무’ 장혁 대상 수상! [2026 KBS연기대상] | KBS 261231 방송
-- 채널 KBS Drama · 조회수 251,039회 · 1일 전
+- 채널 KBS Drama · 조회수 350,480회 · 1일 전
 - `@youtube W-r8BiWkKl0` · https://www.youtube.com/watch?v=W-r8BiWkKl0
 
 ## ［43회 예고］내 인생에 그런 사랑은 없었다 [사랑이 온다] | KBS 방송
-- 채널 KBS Drama · 조회수 218,103회 · 5일 전
+- 채널 KBS Drama · 조회수 222,426회 · 5일 전
 - `@youtube fzaJyv7ndS8` · https://www.youtube.com/watch?v=fzaJyv7ndS8
 
 ## [87화 예고] 이 사람, 날 낳아준 아빠야. [욕망의 덫] | KBS 방송
-- 채널 KBS Drama · 조회수 200,782회 · 6일 전
+- 채널 KBS Drama · 조회수 201,175회 · 6일 전
 - `@youtube _mUNl2b5F9c` · https://www.youtube.com/watch?v=_mUNl2b5F9c
 
-## 장혁♥고구려 베스트 커플상 수상! [2026 KBS연기대상] | KBS 261231 방송
-- 채널 KBS Drama · 조회수 188,834회 · 1일 전
-- `@youtube 7wgujCzJ5lU` · https://www.youtube.com/watch?v=7wgujCzJ5lU
-
-## [9화 예고] 평화로운 덕천고에 전임 감독의 등장이라...🤨 흔들리는 덕천고즈와 김우빈💧 #기프트 EP.9
-- 채널 tvN DRAMA · 조회수 178,578회 · 4일 전
-- `@youtube 282OxipvNts` · https://www.youtube.com/watch?v=282OxipvNts
-
-## [가족관계증명서 110회 예고] ＂나랑 만나는 거 괜찮아요?＂, MBC 261228 방송
-- 채널 MBCdrama · 조회수 171,362회 · 6일 전
-- `@youtube 9AHTWRdGt2w` · https://www.youtube.com/watch?v=9AHTWRdGt2w
+## ‘굿파트너2’ 장나라, 미니시리즈 휴먼/판타지 여자부문 최우수연기상 수상🎉
+- 채널 SBS 스브스 Drama · 조회수 199,098회 · 1일 전
+- `@youtube Fcgn1l2-v1w` · https://www.youtube.com/watch?v=Fcgn1l2-v1w
 
 ## [마인드닥터 스페셜 티저] 천재 외과의, 정신과 1년 차로 리셋?! 강하늘X김혜준, 진정한 마인드 닥터가 되는 이야기＜마인드 닥터＞ 2027년 5월 첫 방송, MBC 202705
-- 채널 MBCdrama · 조회수 160,803회 · 1일 전
+- 채널 MBCdrama · 조회수 183,278회 · 1일 전
 - `@youtube LJjwG11MY1c` · https://www.youtube.com/watch?v=LJjwG11MY1c
 
 
@@ -693,6 +721,22 @@
 
 방송사 보도자료다. **문장을 옮기지 말고** 사실만 가져다 우리 문장으로 쓴다.
 사진은 쓰지 않는다 — 빌드가 프로그램 카드를 그린다.
+
+## MBC 신년특집 기후다큐멘터리 — 01/01 08:45 방송
+- 출처: MBC 보도자료 · https://with.mbc.co.kr/pr/press/view.html?idx=37078
+- 보도자료 제목: [신년특집 기후다큐멘터리] ‘플로우’ 1월 1일(금) 오전 8시 45분 방송
+
+* 방송 : 2027년 1월 1일(금) 오전 8시 45분
+[플로우] 멈춰 선 것을 다시 흐르게 하라… 가장 오래된, 가장 확실한 기후 해법
+MBC가 2027년 1월 1일(금) 오전 8시 45분 신년특집 기후다큐멘터리 <플로우>를 방송한다. 2024년부터 새해 첫날 아침 기후위기를 다뤄 온 MBC 통합뉴스룸의 네 번째 신년특집 다큐멘터리다.
+<플로우>가 주목한 것은 기후위기의 '해법'이다. 전기차와 재생에너지, ESS, 탄소 포집·저장까지 수많은 신기술이 대안으로 제시되지만, 기술이 자리 잡기까지는 시간이 걸리고 그 과정에서도 자원이 투입되고 탄소가 배출된다. 제작진은 기후위기의 해법 상당수가 거창한 전환과 불확실한 기술로 포장돼 있다는 문제의식에서 출발해, 신기술 없이도 지금 당장 할 수 있는 해법으로 '플로우(FLOW)', 즉 흐름의 회복을 제시한다. 멈추지 않고 흐르는 강, 물과 공기가 흐르는 도시, 차 대신 사람이 흐르는 도로, 원을 그리며 도는 자원이다. 다큐멘터리는 7개국 14곳에서 흐름을 되살린 이야기를 강과 도시, 교통, 자원의 네 가지 흐름으로 나눠 담았다.
+첫 번째 이야기는 강의 흐름이다. 한국 정부가 몇 해 전 기후위기 대응을 내세워 새 댐 건설 계획을 내놓던 때, 미국과 유럽에서는 해마다 수백 개의 댐이 철거되고 있었다. 댐을 허물고 강의 회복력을 높이는 것이 기후재난 대응과 생물다양성에 더 효과적이라는 판단에서다. 제작진은 댐을 허문 지 열흘 만에 연어가 돌아온 미국 클래머스강과 하구에 모래톱이 되살아난 엘와강, 일본 구마모토현의 아라세댐 철거 현장을 찾았다.
+두 번째 이야기는 도시의 흐름이다. 폭염에 맞서는 데 물길을 내고 나무를 심는 것만큼 확실한 방법은 드물다. 다큐멘터리는 콘크리트 제방을 걷어 내고 강을 되살린 독일 뮌헨과 도로에 덮였던 운하를 복원한 네덜란드 위트레흐트를 소개한다. 녹색 회랑으로 '마약왕의 도시'에서 세계 원격 근무자들이 찾는 도시로 바뀐 콜롬비아 메데진, 가로수를 도시의 필수 인프라로 여기는 미국 뉴욕, 녹지와 바람길을 설계한 싱가포르도 찾아 물과 바람, 나무가 만드는 도시의 순환을 조명한다.
+세 번째 이야기는 교통의 흐름이다. 전기차와 수소차도 생산과 공급 과정에서 탄소를 배출하는 만큼, 대중교통과 보행 중심 정책으로 자동차 주행 자체를 줄이는 것이 더 확실한 감축 방법이라는 것이다. 다큐멘터리는 혼잡통행료와 촘촘한 지하철망을 갖춘 싱가포르, 세계 최초로 대중교통을 전면 무료화한 룩셈부르크, 전국 대중교통 정기권 '도이칠란트티켓'을 도입한 독일을 차례로 찾았다. 도심 주차 공간을 줄여 거리를 사람에게 돌려준 네덜란드 암스테르담의 사례로는 자동차를 불편하게 만드는 정책의 효과도 짚는다.
+마지막 네 번째 이야기는 자원의 흐름이다. 쓰고 버린 자원은 결국 태워지거나 묻힌다. 제작진은 고장 난 물건을 함께 고치는 리페어카페 운동이 시작된 암스테르담, 그리고 소각장 없이 27개 품목 분리배출로 재활용률 84%를 이룬 일본 가고시마현 오사키초를 찾았다. 고쳐서 오래 쓰고 최대한 다시 쓰는, 원을 그리는 자원의 순환이 가장 근본적인 기후 해법이라는 메시지를 전한다.
+내레이션은 MBC 뉴스데스크 앵커인 김수지 아나운서가 맡았다. 김수지 앵커는 "기후위기, 기후재난이 해결할 방법이 없어 보일 정도로 심각해서 작은 노력조차 손을 놓고 싶어질 때가 있다"며 "그런데 노력으로 달라진 도시가 있다는 걸 알게 된 것만으로도 큰 희망이 생긴 기분이었다"고 전했다.
+제작을 맡은 김민욱 환경전문기자는 "기후위기를 말할 때 우리는 에너지 전환과 신기술에 더 주목하는 경향이 있는데, 원시로 돌아가자는 것이 아니라 보다 근본적인 해법, 흐름의 회복에 대해 더 고민해 보자는 것"이라며 "기후위기 대응에는 허황된 약속보다 우리 모두 알고 있는 이 오래되고 확실한 해법들이 더 적극적으로 추진돼야 하는데, 이를 위한 사회적 고민도, 정책으로 구현하려는 의지도 아직 부족해 보인다"고 말했다. 그는 이번 방송이 "우리 사회가 우리와 미래세대를 위해 어디에 우선순위를 둬야 할지 함께 곱씹어 보는 계기가 됐으면 좋겠다"고 밝혔다.
+MBC는 앞서 전 세계 기후위기 현장을 담은 <물이 밀려온다>(2024), 아시아 5개국 미래세대의 시선으로 기본권 침해와 생존의 위협을 조명한 <0교시 기후위기>(2025), 페루와 남태평양, 한국의 기후소송을 국내에서 처음 집중 조명한 <사건번호 2026지구>(2026)를 새해 첫날 방송했다. 앞선 작품들은 지속가능발전기업협의회 언론상 TV 우수상(물이 밀려온다), 아시안 텔레비전 어워즈 최우수 사회인식제고 프로그램상과 세이브더칠드런 글로벌 미디어 어워드 입선(0교시 기후위기), 방송기자연합회 기후에너지취재 우수상(사건번호 2026지구) 등을 받았다.
 
 ## KBS2 일일드라마 욕망의 덫 · 90회 — 01/01 19:50 방송
 - 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/yokmang
@@ -852,4 +896,4 @@ EBS는 다큐멘터리 <선생님, 부모님> 1부 ‘우리는 왜 멀어졌을
 목록
 
 ---
-수집 실패: SBS 편성표: Expecting value: line 1 column 1 (char 0) / SBS 편성표: Expecting value: line 1 column 1 (char 0) / MBC 목록: timed out
+수집 실패: SBS 편성표: Expecting value: line 1 column 1 (char 0) / SBS 편성표: Expecting value: line 1 column 1 (char 0)

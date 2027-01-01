@@ -4,18 +4,20 @@ channel: travel
 region: industry
 section: data
 kind: 보도자료
-title: "트립닷컴, 2027 한국 여행 트렌드 'K.O.R.E.A.' 발표…1분기 예약 목적지 3위"
+title: 트립닷컴, 2027 한국 여행 트렌드 'K.O.R.E.A.' 발표…1분기 예약 목적지 3위
 source_name: ''
 source_url: ''
-summary: 트립닷컴 그룹이 2027년 한국 여행 트렌드를 'K.O.R.E.A.' 다섯 키워드로 정리했다. 2027년 1분기 세계 여행객이 가장 많이 예약한 목적지에서 한국이 3위, 서울이 2위에 올랐다. 60세 이상 예약은 72%, 가족 예약은 61% 늘었다.
+summary: 트립닷컴 그룹이 2027년 한국 여행 트렌드를 'K.O.R.E.A.' 다섯 키워드로 정리했다. 2027년 1분기 세계 여행객이 가장
+  많이 예약한 목적지에서 한국이 3위, 서울이 2위에 올랐다. 60세 이상 예약은 72%, 가족 예약은 61% 늘었다.
 sources:
-  - https://www.fnnews.com/news/202612310914390910
-  - https://biz.heraldcorp.com/article/10985291
-  - https://www.m-i.kr/news/articleView.html?idxno=2037249
-  - https://tnnews.co.kr/archives/304263
-  - https://www.hankyung.com/article/202612312718g
-status: approved
+- https://www.fnnews.com/news/202612310914390910
+- https://biz.heraldcorp.com/article/10985291
+- https://www.m-i.kr/news/articleView.html?idxno=2037249
+- https://tnnews.co.kr/archives/304263
+- https://www.hankyung.com/article/202612312718g
+status: duplicate
 photo: /img/ai/20261230_industry_booking-com-2027-travel-predictions-nine-trends.webp
+duplicate_of: 20261231_industry_tripcom-korea-2027-trend-q1-third.md
 ---
 글로벌 온라인 여행 플랫폼 트립닷컴 그룹이 2027년 한국 여행 흐름을 다섯 개 키워드로 묶어 내놨다.
 키워드는 'K.O.R.E.A.'다. 2027년 1분기 예약 순위에서 한국은 세계 3위에 올랐다.

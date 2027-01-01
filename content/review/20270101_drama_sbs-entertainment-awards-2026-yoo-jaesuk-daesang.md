@@ -5,18 +5,20 @@ category: drama
 region: ''
 section: news
 kind: 해설
-title: "유재석, '2026 SBS 연예대상' 대상…'런닝맨' 2년 연속 최고 인기 프로그램상"
+title: 유재석, '2026 SBS 연예대상' 대상…'런닝맨' 2년 연속 최고 인기 프로그램상
 source_name: ''
 source_url: ''
-summary: 유재석이 '2026 SBS 연예대상'에서 대상을 받았다. '런닝맨'과 '틈만나면,'에서의 활약을 인정받았고 통산 22번째 대상이다. '런닝맨'은 2년 연속 최고 인기 프로그램상을 받았다.
+summary: 유재석이 '2026 SBS 연예대상'에서 대상을 받았다. '런닝맨'과 '틈만나면,'에서의 활약을 인정받았고 통산 22번째 대상이다.
+  '런닝맨'은 2년 연속 최고 인기 프로그램상을 받았다.
 sources:
-  - https://www.mt.co.kr/entertainment/2026/12/31/2026123105353550958
-  - https://www.khan.co.kr/article/202612311007001
-  - https://enews.imbc.com/News/RetrieveNewsInfo/530036
-  - https://www.starnewskorea.com/broadcast-show/2026/12/31/2026123100521369273
-  - https://ent.sbs.co.kr/news/article.do?article_id=E10010327155
-status: approved
+- https://www.mt.co.kr/entertainment/2026/12/31/2026123105353550958
+- https://www.khan.co.kr/article/202612311007001
+- https://enews.imbc.com/News/RetrieveNewsInfo/530036
+- https://www.starnewskorea.com/broadcast-show/2026/12/31/2026123100521369273
+- https://ent.sbs.co.kr/news/article.do?article_id=E10010327155
+status: duplicate
 photo: /img/ai/20261230_drama_sbs-entertainment-awards-2026-tonight-nominees.webp
+duplicate_of: 20261231_drama_sbs-entertainment-awards-2026-yoo-jaesuk-daesang.md
 ---
 유재석이 '2026 SBS 연예대상'의 대상을 받았다.
 통산 22번째 대상이다.

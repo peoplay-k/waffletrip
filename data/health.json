@@ -433,12 +433,10 @@
     },
     {
       "date": "2027-01-01",
-      "collected": 4017,
-      "published": 406,
+      "collected": 4027,
+      "published": 537,
       "ours": 21,
       "failed_sources": [
-        "gn_korea_gyeongbuk",
-        "guam_pdn",
         "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
