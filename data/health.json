@@ -432,12 +432,11 @@
     },
     {
       "date": "2027-01-02",
-      "collected": 4006,
-      "published": 237,
+      "collected": 3990,
+      "published": 312,
       "ours": 23,
       "failed_sources": [
         "guam_pdn",
-        "guam_post",
         "kr_hotelavia",
         "kr_ktnbm",
         "kr_travelpress",
