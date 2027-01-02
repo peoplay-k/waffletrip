@@ -432,10 +432,11 @@
     },
     {
       "date": "2027-01-02",
-      "collected": 3990,
-      "published": 312,
-      "ours": 23,
+      "collected": 4002,
+      "published": 419,
+      "ours": 25,
       "failed_sources": [
+        "gn_ent_osen",
         "guam_pdn",
         "kr_hotelavia",
         "kr_ktnbm",

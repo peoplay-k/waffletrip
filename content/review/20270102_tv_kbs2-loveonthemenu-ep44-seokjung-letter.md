@@ -5,16 +5,18 @@ category: tv
 region: ''
 section: news
 kind: 보도자료
-title: "KBS2 '사랑이 온다' 44회, 편지 한 통 남기고 사라진 석중"
+title: KBS2 '사랑이 온다' 44회, 편지 한 통 남기고 사라진 석중
 source_name: ''
 source_url: ''
-summary: KBS2 주말드라마 '사랑이 온다'가 2일 밤 8시 44회를 방송한다. 석중이 편지만 남기고 자취를 감춘다. 규영은 뜻밖의 사실을 알게 된다.
+summary: KBS2 주말드라마 '사랑이 온다'가 2일 밤 8시 44회를 방송한다. 석중이 편지만 남기고 자취를 감춘다. 규영은 뜻밖의 사실을
+  알게 된다.
 sources:
-  - https://program.kbs.co.kr/2tv/drama/loveonthemenu
-status: approved
+- https://program.kbs.co.kr/2tv/drama/loveonthemenu
+status: published
 photo: /img/ai/20261017_tv_loveonthemenu_22.webp
+published_id: c-547bd8756f2ed0eb2b84ecd1b3eef968a591aa44
+published_on: '2027-01-02'
 ---
-
 > **방송 정보**
 > 채널 · KBS2 | 프로그램 · 사랑이 온다 | 회차 · 44회
 > 방송 · 2027년 1월 2일(토) 오후 8시

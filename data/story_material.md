@@ -5,6 +5,11 @@
 
 ## 하와이
 
+### 허니문리조트가 쇼핑 빼고 짠 2027년 하와이 신혼여행 예산.. 1인 300만·500만·800만 원대 호텔 조합
+- 매체 1곳 · 이로운뉴스
+  - 이로운뉴스: [이로운뉴스 : 허승규 기자] 닭다리 하나, 햄버거 하나, 포케(Poke) 하나. 와이키키의 한 호텔 앞 푸드코트에서 세 식구가 고른 한 끼가 10만 원 가까이
+    https://www.erounews.kr/news/articleView.html?idxno=6027
+
 ### 몰디브처럼 쉬고, 하와이처럼 즐기다… 콘스탄스가 제안하는 모리셔스 여행법
 - 매체 1곳 · 아세안익스프레스
   - 아세안익스프레스: 최근 방송인 노홍철의 여행기를 통해 소개된 모리셔스는 아프리카 대륙 동쪽 인도양에 자리한 섬나라다. 몰디브의 여유로운 휴식과 하와이의 역동적인 해양 액티비티를 한 번에 경험할 수 있는 여행지로, 야생 돌고래와 향유고래를 만나는 해양 탐험부터 스노클링, 골프, 미식, 웰니스까지 다채로운 
@@ -16,6 +21,8 @@
     https://www.hawaiinewsnow.com/2026/12/31/first-alert-forecast-red-flag-warning-posted-parts-maui-big-island/
   - Hawaii News Now: Happy New Year! Hawaii is in for a dry, breezy and cooler end to 2026!
     https://www.hawaiinewsnow.com/2027/01/01/first-alert-forecast-wind-advisory-continues-into-night-hawaii-island-no-longer-under-red-flag-warning/
+  - Hawaii News Now: Happy New Year! Hawaii is in for a dry, breezy and cooler end to 2026!
+    https://www.hawaiinewsnow.com/2027/01/02/first-alert-forecast-beautiful-first-weekend-new-year/
 
 ## 베트남
 
@@ -116,6 +123,11 @@
   - 제주일보: 새해 첫날 오전 제주지역에 강풍이 불고 눈이 내리면서 항공기가 결항했다. 1일 한국공항공사 제주공항에 따르면 이날 오후 1시 기준 제주공항 국내선 51편(출발 25·도착 26)과 국제선 도착편 1편 등 총 52편이 결항했다.
     http://www.jejunews.com/news/articleView.html?idxno=2229801
 
+### 호그와트 출입 금지 구역이 제주에 열렸다, 해리 포터 '금지된 숲' 체험기
+- 매체 1곳 · 트래비
+  - 트래비: 영화 속 마법 세계가 제주에 찾아왔다. 제주 서귀포시 안덕면 루나폴*에서 국내 최초로 선보이는 '해리 포터™: 금지된 숲 체험(Harry Potter™: A Forbidden Forest Experience)'이다.
+    https://www.travie.com/news/articleView.html?idxno=56393
+
 ### 한라산 다녀와도 오후 5시 체크아웃…겨울 호텔, 잠만 자긴 아깝네
 - 매체 1곳 · 세계일보
   - 세계일보: 아침 일찍 한라산에 올라 백록담을 보고 내려와도 객실에서 씻고 쉴 시간이 있다. 체크아웃은 오후 5시다.
@@ -126,11 +138,6 @@
   - 뉴시스: [서울=뉴시스]김상윤 기자 = 겨울 추위가 이어지는 가운데 호텔·리조트업계가 제철 딸기와 뷰티를 결합한 도심 호캉스부터 한라산 트레킹, 포근한 캐시미어를 더한 객실 패키지까지 취향에 따라 즐길 수 있는 다양한 겨울 여행 상품을 선보이고 있다.
     https://www.newsis.com/view/NISX20261231_0003931631
 
-### 눈·강풍으로 새해 시작한 제주, 파손 사고에 결항까지
-- 매체 1곳 · 제주의소리
-  - 제주의소리: 제주지역은 2027년 정미년(丁未年) 새해를 눈과 강풍으로 시작했다. 1일 기상청에 따르면, 오후 4시 30분 기준 제주 전역에 강풍주의보가 내려진 상태다.
-    https://www.jejusori.net/news/articleView.html?idxno=509842
-
 ## 일본
 
 ### 대한항공, 통합 후 첫 새해 고객맞이…오사카발 승객 환영
@@ -140,25 +147,27 @@
   - 디스커버리뉴스(DISCOVERYNEWS): [디스커버리뉴스=정기환 기자] 새해 첫날 새벽 인천국제공항을 통해 들어오는 첫 국제선 항공편은 항공업계가 한 해의 운항 시작을 알리는 상징적인 장면이다. 대한항공이 2027년 정미년(丁未年) 1월 1일, 인천국제공항 제2여객터미널에서 올해 첫 입국 항공편 탑승객을 대상으로 연례 고객맞이
     https://www.discoverynews.kr/news/articleView.html?idxno=1111476
 
+### 에어로케이, 청주~마쓰야마 신규 취항…일본 노선 확대
+- 매체 2곳 · 메가경제 · 여행픽  ← 여러 곳이 썼다
+  - 메가경제: 
+    https://m.megaeconomy.co.kr/news/amp.html?ncode=1065591760504576
+  - 여행픽: 에어로케이가 2027년 1월 2일 청주국제공항에서 일본 마쓰야마로 가는 첫 정기편을 띄운다. 동계 스케줄 기준 청주에서 14시50분에 출발해 마쓰야마에 16시25분
+    https://www.thetrippick.com/news/articleView.html?idxno=4960
+
+### 사가를 여행하는 색다른 방법, 캠핑 [일본 사가현 문화 기행 ④]
+- 매체 1곳 · 트래비
+  - 트래비: 둘이서 사가의 하루를 보내는 법,스노우피크 그라운드 요시노가리사가를 좀 더 특별하게 여행하는 방법이 생겼다. 아웃도어 브랜드 스노우피크가 2026년 3월 요시노가리 역사공원에 새로운 복합문화공간을 선보였다.
+    https://www.travie.com/news/articleView.html?idxno=56342
+
 ### 가라쓰 도자기 체험부터 우레시노 온천까지 연인을 위한 사가 여행 [일본 사가현 문화 기행 ③]
 - 매체 1곳 · 트래비
   - 트래비: 시간이 흐를수록 멋이 깊어지는 그릇겐타로 가마“만드는 사람이 8할, 사용하는 사람이 2할이라는 말이 가라쓰에 있습니다. 작가의 손을 떠났다고 해서 완성된 것이 아니라 사용하는 사람에 의해 비로소 멋이 더해지는 것이죠.
     https://www.travie.com/news/articleView.html?idxno=56344
 
-### 청주시, 마쓰야마 새 하늘길로 '관광길' 넓힌다
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: (청주=연합뉴스) 김형우 기자 = 청주시는 청주국제공항과 일본 에히메현 마쓰야마시를 연결하는 정기노선 취항을 계기로 일본인 관광객 유치에 나선다. ..
-    https://www.yna.co.kr/view/AKR20261231141000064
-
-### 일본 산촌 마을 ‘미나미아소무라’ 여행...아소산과 평화로운 들녘 사이에서[Overseas Trip]
-- 매체 1곳 · 매일경제
-  - 매일경제: 구마모토에 ‘불의 나라’라는 별칭이 붙은 건 아소산의 영향 때문이다. 일본의 수많은 활화산 가운데 아소산은 거대한 분화구의 압도적인 규모뿐 아니라, 수십만 년에 걸친 화산 활동이 빚어낸 광활한 초원 생태계로도 유명하다.
-    https://www.mk.co.kr/news/culture/12247898
-
-### [최지연 항공칼럼] 하늘에서 맺은 10년 인연...에어서울과 다카마쓰의 우동
-- 매체 1곳 · ABC뉴스
-  - ABC뉴스: 인연은 어디에서 시작될까. 에어서울에서 그 시작은 일본 시코쿠의 작은 도시 다카마쓰였다.
-    https://www.abcn.kr/news/articleView.html?idxno=96134
+### 청주~마쓰야마 하늘길 열렸다…국제관광 시동
+- 매체 1곳 · 굿모닝충청
+  - 굿모닝충청: [굿모닝충청 김태린 기자] 충북 청주시가 청주국제공항을 기반으로 일본 신규 관광시장 개척과 외국인 관광객 유치에 본격 나섰다. 이장섭 시장은 1일부터 3일까지 2박3일 일정으로 일본을 방문해 청주~마쓰야마 정기노선 신규 취항 기념식에 참석하고, 일본 지방정부·관광 유관기관과의 협력체계
+    https://www.goodmorningcc.com/news/articleView.html?idxno=458762
 
 ## 태국
 
@@ -246,12 +255,19 @@
   - 뉴스핌: 
     https://www.newspim.com/news/view/20261229001071
 
-### 순천푸드앤아트페스티벌, ‘대한민국축제콘텐츠대상’ 3년 연속 수상 영예
-- 매체 1곳 · 순천독립신문
-  - 순천독립신문: 순천푸드앤아트페스티벌이 2027년 제15회 대한민국축제콘텐츠대상 문화·예술 부문에 선정돼 2025년 축제경제 부문, 2026년 문화·예술 부문에 이어 3년 연속 수상의 영예를 안았다. 시상식은 2월 24일 서울 용산 전쟁기념관 피스앤파크 컨벤션에서 열린다.
-    https://www.sunchon123.com/news.php?slug=%EC%88%9C%EC%B2%9C%ED%91%B8%EB%93%9C%EC%95%A4%EC%95%84%ED%8A%B8%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%B6%95%EC%A0%9C%EC%BD%98%ED%85%90%EC%B8%A0%EB%8C%80%EC%83%81-3%EB%85%84-%EC%97%B0%EC%86%8D-%EC%88%98%EC%83%81-%EC%98%81%EC%98%88-90cd5
+### [주말여행가이드] 새해 첫 주말 기차여행 어디로 갈까…춘천·천안·익산 3선
+- 매체 1곳 · 강릉뉴스
+  - 강릉뉴스: 새해 첫 주말인 1월 2~3일, 자동차 대신 기차를 타고 일상을 벗어나 보는 것은 어떨까. 차창 밖 겨울 풍경을 감상하며 도착한 도시에서 호수와 문학, 독립운동의
+    https://www.gangneungnews.kr/news/articleView.html?idxno=71678
 
 ## 여행업계
+
+### 비수도권 8곳·가족 예약 61%↑…2027 한국 여행 트렌드 ‘K.O.R.E.A.’
+- 매체 2곳 · 다이어리포인트 · 테넌트뉴스  ← 여러 곳이 썼다
+  - 테넌트뉴스: 트립닷컴 그룹이 2027년 1분기 글로벌 예약으로 2027 한국 여행 트렌드 ‘K.O.R.E.A.’를 발표했습니다. 한국 3위·서울 2위, 방한 인기 10곳 중 8곳 비수도권, 한국 가족 예약 61%·60세 이상 72% 증가 등 핵심 수치를 정리했습니다.
+    https://tnnews.co.kr/archives/304263
+  - 다이어리포인트: 글로벌 여행 플랫폼 트립닷컴 그룹이 2026년 12월 31일, 2027년 1분기 글로벌 예약 데이터를 분석한 한국 여행 트렌드 키워드 ‘K.O.R.E.A.’를 발표했다.
+    https://www.diarypoint.com/news/articleView.html?idxno=9205
 
 ### '통합 대한항공' 새해 첫 하늘길 열었다…고객 환영 행사 개최
 - 매체 2곳 · 서울타임즈뉴스 · 한국일보  ← 여러 곳이 썼다
@@ -288,6 +304,11 @@
   - 경향신문: 12·29 제주항공 여객기 참사 2주기를 하루 앞둔 28일 전남광주 무안국제공항 합동분향소에서 유가족들이 희생자들의 넋을 기리는 추모행사를. ..
     https://www.khan.co.kr/article/202612282108025
 
+### [TALK BACK] 뱀띠의 서글픈 하루
+- 매체 1곳 · 트래비
+  - 트래비: 뱀띠의 서글픈 하루완벽한 방향 감각, 괜찮은 기억력과 체력, 얼굴을 잊지 않는 능력 등 여행 기자로서 기본기는 갖췄다고 생각했다. 그런데 최근 그 믿음이 무너졌다.
+    https://www.travie.com/news/articleView.html?idxno=56412
+
 ### 2027 새해 소망 여기서 이루리, 전국 이색 소원 명당 7
 - 매체 1곳 · 트래비
   - 트래비: 새해 앞에서 바라는 건 누구나 비슷하다. 조금 더 나은 삶, 그리고 현실이 될 소망.
@@ -298,20 +319,10 @@
   - 트래비: 여행의 기준이 달라졌다. 유명 관광지를 얼마나 많이 둘러봤는지, 어떤 숙소에서 머물렀는지 보다 여행을 통해 무엇을 느끼고 어떤 시간을 보내고 싶은지에 대한 물음에 관심을 기울인다.
     https://www.travie.com/news/articleView.html?idxno=56387
 
-### 폐유 방제와 관광
-- 매체 1곳 · 뉴시스
-  - 뉴시스: [제주=뉴시스] 오영재 기자 = 2일 오전 제주시 구좌읍 월정해수욕장에서 경찰, 소방당국의 방제 활동을 하고 있다. 앞서 지난해 12월25일 전남 진도 해상 유조선 충돌 사고 여파로 제주 동부 해역에 대규모 폐유가 유입돼 해경, 소방, 지자체, 자원봉사자 등이 방제 작업을 벌이고 있다.
-    https://www.newsis.com/view/NISI20270102_0002340717
-
-### 美 국무부, 사우디·UAE 등 걸프 7개국 여행경보 최고 단계로 상향
-- 매체 1곳 · 뉴스핌
-  - 뉴스핌: [뉴욕=뉴스핌] 김민정 특파원 = 미국 국무부가 사우디아라비아와 아랍에미리트(UAE) 등 중동 7개국에 대한 여행경보를 최고 단계인 4단계 '여행 금지'로 올렸다. 미국과 이스라엘의 이란 공습 재개에 이란이 보복에 나설 것으로 예상되면서다.
-    https://www.newspim.com/news/view/20270102000039
-
-### 충북도, '농식품·관광 연계' K-미식 체험벨트 조성 추진
-- 매체 1곳 · 연합뉴스
-  - 연합뉴스: (청주=연합뉴스) 전창해 기자 = 충북도는 지역의 우수 농식품과 관광을 연계해 체험상품을 발굴하는 'K-미식 체험벨트 조성사업'을 추진한다고 2...
-    https://www.yna.co.kr/view/AKR20261231138500064
+### "한국 여행 땐 조심하세요"…블로거 부부 '온돌'에 깜짝
+- 매체 1곳 · 한국경제
+  - 한국경제: "한국 여행에서 조심해라"…외국인 부부 강력 경고한 사연, 김대영 기자, 국제
+    https://www.hankyung.com/article/2027010260367
 
 ## 여행신문 최근 50건 — 하나씩 훑는다 (안 쓴 것 37건)
 
@@ -501,6 +512,11 @@
   - OBS경인TV: 아트센터인천은 다음 달 20일 콘서트홀에서 신년음악회 '빈 요한 슈트라우스 오케스트라 공연'을 개최합니다. 지휘자 요하네스 빌트너가 함께하는 이번 공연은 왈츠의 우아한 선율과 폴카의 경쾌한 리듬으로 새해의 시작을 장식합니다.
     https://www.obsnews.co.kr/news/articleView.html?idxno=1548973
 
+### [stage] [전시] 손은경 작가, 미앤갤러리서 개인전 ‘기대어 흐르는’ 개최 등
+- 매체 1곳 · 서울파이낸스
+  - 서울파이낸스: [서울파이낸스 김무종 기자] 서울 종로구 서촌에 위치한 미앤갤러리가 오는 5일부터 19일까지 손은경 작가 초대전 '기대어 흐르는'을 개최한다. 손 작가는 주변에서
+    https://www.seoulfn.com/news/articleView.html?idxno=647489
+
 ### [stage] [이주의 공연]뮤지컬 '오페라의 유령'·'샤이닝'·'식스' 外
 - 매체 1곳 · 뉴시스
   - 뉴시스: [서울=뉴시스]이현주 기자 = 품격 있는 문화 생활에 대한 수요는 점차 늘어나고 있지만 정작 무엇을 해야 할지 고민하는 현대인이 많습니다. 뉴시스 문화부가 삶의 질을 높일 수 있는, 즐길 수 있는 공연을 추천해 드립니다.
@@ -521,13 +537,8 @@
   - 뉴시스: [서울=뉴시스]조기용 기자 = 2027년 정미년(丁未年)에도 클래식 음악의 향연이 이어진다. 새해를 맞아 국내 주요 예술단체가 신년음악회를 잇달아 선보인다.
     https://www.newsis.com/view/NISX20261231_0003931773
 
-### [stage] 수원광교박물관, 틈새전시 ‘무비의 승리 광교산 전투’ 개최
-- 매체 1곳 · 광교신문
-  - 광교신문: [수원=광교신문] 수원광교박물관이 2027년 1월 1일부터 12월 12일까지 박물관 2층 복도에서 틈새전시 ‘무비의 승리 광교산 전투’를 개최한다. 1637년 병자호란에서 조선군이 드물게 거둔 승리인 광교산 전투를 중심으로 당시 동아시아의 국제 정세와 전투의 전개 과정, 역사적 의의와
-    https://www.kgnews.net/news/articleView.html?idxno=437852
-
 ## 연예 — 매체 수가 많은 순, 🔥 화제부터
-(자유 이용 사진: 이름 후보 37개 확인, 사진 줄 2개)
+(자유 이용 사진: 이름 후보 36개 확인, 사진 줄 3개)
 
 ### 🔥 화제(매체 51곳) [movie] 2026년 마지막 1위 ‘어벤져스: 둠스데이’…2027년 첫날 500만 돌파 [12월 31일 영화 박스오피스]
 - 매체 4곳 · ER 이코노믹리뷰 · bnt뉴스 · 맥스무비닷컴 · 조이뉴스24  ← 여러 곳이 썼다
@@ -575,6 +586,12 @@
   - 머니투데이: '배구 여제' 김연경(38)이 배구 판을 넘어 예능계마저 평정했다. 김연경은 29일 열린 '2026 MBC 방송연예대상'에서 생애 첫 대상을 거머쥐었고 그가 이끈 MBC 예능 '신인감독 김연경2'는 2년 연속 '올해의 예능 프로그램상'을 수상하는 등 5관왕을 달성하며 시청률과 화제성을 
     https://www.mt.co.kr/sports/2027/01/02/2026123011131750580
 
+### 🔥 화제(매체 8곳) [startrip] ‘김부장’ 소지섭, 첫 SBS 대상···“마지막 기회일 거란 생각에, 오늘만큼은 받고 싶었다”
+- 매체 1곳 · 경향신문
+- 사진(자유 이용, 소지섭): `![소지섭 · 사진 Marie Claire Korea · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/7/71/So_Ji-sub_in_May_2025.png)`
+  - 경향신문: 배우 소지섭이 드라마 <김부장>으로 첫 SBS 연기대상을 받았다. 회당 최고 시청률 23.1%.
+    https://www.khan.co.kr/article/202701011039001
+
 ### 🔥 화제(매체 8곳) [startrip] 유재석, 'SBS 연예대상' 대상 수상…통산 22번째 "언젠가 조용히 사라질 것"
 - 매체 2곳 · iMBC 연예 · 한겨레  ← 여러 곳이 썼다
   - iMBC 연예: 유재석이 'SBS 연예대상' 대상을 품에 안았다. 30일 상암 SBS 프리즘타워에서 '2026 SBS 연예대상'이 진행됐다.
@@ -587,18 +604,15 @@
   - 제민일보: 쿠팡플레이 오리지널 '가족계획' 시즌2의 다섯 번째 회차가 새해 첫날인 1일 오전 10시 베일을 벗는다. 정규 편성은 매주 금요일 오후 8시지만, 지난달 25일 3·4화를 크리스마스 오전 10시에 먼저 공개한 데 이어 5화도 10시간 앞당겨 새해 아침에 시청자를 찾는다.
     https://www.jemin.com/news/articleView.html?idxno=856639
 
-### 🔥 화제(매체 5곳) [movie] [AI박스오피스] '어벤져스: 둠스데이' '듄3' 흥행 지속…새해에도 특수관 열풍
-- 매체 1곳 · 뉴스핌
-  - 뉴스핌: *AI를 활용해 정리한 박스오피스 순위입니다. 상단의 'AI MY 뉴스' 로그인을 통해 뉴스핌의 차세대 AI 콘텐츠 서비스를 활용해보기 바랍니다.
-    https://www.newspim.com/news/view/20261231000759
-
-### 🔥 화제(매체 5곳) [startrip] 'SBS 연기대상' 김지원 "발 동동 구르며 연기, 그럼에도 기뻤다"… 디렉터즈 어워드 수상
-- 매체 1곳 · 한국일보
-  - 한국일보: ① 배우 김지원이 SBS 드라마 ‘닥터X’를 바탕으로 2026 SBS 연기대상에서 디렉터즈 어워드를 수상했습니다. ② 디렉터즈 어워드는 SBS 감독들이 직접 선정한 배우에게 주는 상이며 김지원은 수상 소감에서 제작진과 시청자에게 감사를 전했습니다.
-    https://www.hankookilbo.com/news/article/A2026123123180003031
+### 🔥 화제(매체 5곳) [movie] god, 오는 13일 다섯 멤버 모두 무대인사…공연 다큐 영화 20일 개봉
+- 매체 2곳 · JTBC 뉴스 · 뉴스인스타  ← 여러 곳이 썼다
+  - 뉴스인스타: god 다섯 멤버가 공연 다큐멘터리 영화로 팬들과 만난다. 제작사 젬스톤이앤엠은 2일 박준형, 윤계상, 데니안, 손호영, 김태우가 오는 13일 서울 CGV 용산아이파크몰에서 무대인사를 한다고 밝혔다.
+    https://www.newsinstar.com/news/article.html?no=84980
+  - JTBC 뉴스: 그룹 god가 공연 다큐멘터리 영화 프리미어 상영을 기념해 무대인사 행사에 참여한다. 2일 제작사 젬스톤이앤엠에 따르면, god 멤버 박준형,...
+    https://news.jtbc.co.kr/article/NB12335937
 
 ---
-거리 116건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
+거리 117건. 쓸 만한 것만 고른다 — 억지로 채우지 않는다.
 
 
 # 공식 채널 인기 영상 — 조회수 1만 이상, 최근 일주일
@@ -608,64 +622,65 @@
 (검색어 33개 · 고른 영상 15개)
 
 ## 한 명만 고른다고? ㅋㅋ #KBS연예대상ㅣKBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 4,540,476회 · 4일 전
+- 채널 KBS 한국방송 · 조회수 4,555,426회 · 5일 전
 - `@youtube jJImxL3sXnQ` · https://www.youtube.com/watch?v=jJImxL3sXnQ
+  #2025KBS연예대상 #kbs예능 #kbs #kbs2 #연예대상 #시상식 ➕ Subscribe MyLoveKBS Official Pages Youtube Subscribe : https://www.youtube.com/@1004KBS Facebook : https://facebook.com/KBSPR X (Twitter) : https://x.com/mylovekbs Instagram : https://www.instagram.com/mylovekbs Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI학습 포함) 금지
 
 ## 김영희, KBS 2026 연예대상 대상 수상🎉 [2026 KBS연예대상] | KBS 261226 방송
-- 채널 KBS Entertain · 조회수 2,941,998회 · 6일 전
+- 채널 KBS Entertain · 조회수 2,946,650회 · 6일 전
 - `@youtube LtC7GRjJ0QY` · https://www.youtube.com/watch?v=LtC7GRjJ0QY
 
-## [2026 MBC 방송연예대상] 소연(SOYEON) X 기안84의 축하공연! ＜퇴사할게여＞♬, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 2,833,913회 · 3일 전
-- `@youtube 4mcaQquALkA` · https://www.youtube.com/watch?v=4mcaQquALkA
+## “이게 된다고?” 🫨 성시경 할말 잃게 만든 감성 보컬 현봉식(과 임영웅) #성시경의고막남친 l KBS 270101 방송
+- 채널 KBS 한국방송 · 조회수 2,226,596회 · 0일 전
+- `@youtube iFJLXHidooU` · https://www.youtube.com/watch?v=iFJLXHidooU
 
 ## A2O LITE, 완벽한 퍼포먼스 보여주는 축하무대 ＜NEON＞🎵
-- 채널 SBS 스브스 Drama · 조회수 1,555,617회 · 1일 전
+- 채널 SBS 스브스 Drama · 조회수 1,704,064회 · 1일 전
 - `@youtube 4mwB_L6ibo8` · https://www.youtube.com/watch?v=4mwB_L6ibo8
 
 ## XIA(김준수) 축하무대 [2026 KBS연기대상] | KBS 261231 방송
-- 채널 KBS Drama · 조회수 1,543,601회 · 1일 전
+- 채널 KBS Drama · 조회수 1,646,063회 · 1일 전
 - `@youtube 5-ilA3sMboA` · https://www.youtube.com/watch?v=5-ilA3sMboA
 
 ## [영예의 대상] “모든 순간이 감사합니다” 유재석, 대상 수상🎉
-- 채널 SBS Entertainment · 조회수 1,477,084회 · 2일 전
+- 채널 SBS Entertainment · 조회수 1,491,212회 · 2일 전
 - `@youtube OFT-S-uCdLM` · https://www.youtube.com/watch?v=OFT-S-uCdLM
 
+## [1월 5일 예고] ‘현실판 이익준’ 유영명, 외면받는 소아의료 최전선 지키는 백의의 히어로🩺
+- 채널 SBS Entertainment · 조회수 1,255,996회 · 3일 전
+- `@youtube 7JDrmAT9I98` · https://www.youtube.com/watch?v=7JDrmAT9I98
+
 ## ‘사랑이 온다’ 윤하빈, 청소년 연기상 수상! [2026 KBS연기대상] | KBS 261231 방송
-- 채널 KBS Drama · 조회수 873,061회 · 1일 전
+- 채널 KBS Drama · 조회수 979,731회 · 1일 전
 - `@youtube cqghnH_6SqA` · https://www.youtube.com/watch?v=cqghnH_6SqA
 
 ## [🔴LIVE] 🏆2026 KBS 연기대상🏆 레드카펫  | KBS 261231
-- 채널 KBS 한국방송 · 조회수 614,966회 · 1일 전
+- 채널 KBS 한국방송 · 조회수 616,853회 · 2일 전
 - `@youtube y28Kk1xWSno` · https://www.youtube.com/watch?v=y28Kk1xWSno
 
 ## [2026 MBC 방송연예대상] 김연경 '대상' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 582,897회 · 3일 전
+- 채널 MBCentertainment · 조회수 585,713회 · 3일 전
 - `@youtube A9ZhhjpD8tA` · https://www.youtube.com/watch?v=A9ZhhjpD8tA
 
 ## [영예의 대상] ‘김부장’ 소지섭, 대상 수상🎉
-- 채널 SBS 스브스 Drama · 조회수 520,518회 · 1일 전
+- 채널 SBS 스브스 Drama · 조회수 537,748회 · 1일 전
 - `@youtube _5M1apVWzyE` · https://www.youtube.com/watch?v=_5M1apVWzyE
 
 ## [2026 MBC 방송연예대상] 김민 '남자 신인상' 수상, MBC 261229 방송
-- 채널 MBCentertainment · 조회수 518,561회 · 3일 전
+- 채널 MBCentertainment · 조회수 521,784회 · 3일 전
 - `@youtube a7jrkton4yM` · https://www.youtube.com/watch?v=a7jrkton4yM
 
 ## ‘문무’ 장혁 대상 수상! [2026 KBS연기대상] | KBS 261231 방송
-- 채널 KBS Drama · 조회수 449,077회 · 1일 전
+- 채널 KBS Drama · 조회수 465,296회 · 1일 전
 - `@youtube W-r8BiWkKl0` · https://www.youtube.com/watch?v=W-r8BiWkKl0
 
-## [8화 예고] 찾았다! 덕천의 새로운 A카드✨ 드디어 기회를 얻게 된 '타격천재' 채환이!?🥹 #기프트 EP.8
-- 채널 tvN DRAMA · 조회수 362,596회 · 6일 전
-- `@youtube 0qsqll6qubU` · https://www.youtube.com/watch?v=0qsqll6qubU
+## 발라드까지 이렇게 잘 소화하면 어떡해…😊 최고의 하모니 임영웅X성시경 '슬픈 인연' #성시경의고막남친 l KBS 270101 방송
+- 채널 KBS 한국방송 · 조회수 451,496회 · 0일 전
+- `@youtube oD8iVkFHCy0` · https://www.youtube.com/watch?v=oD8iVkFHCy0
 
-## 귀가 너무 빨개요 #KBS연예대상ㅣKBS 261226 방송
-- 채널 KBS 한국방송 · 조회수 323,374회 · 5일 전
-- `@youtube sXWajKwHQcQ` · https://www.youtube.com/watch?v=sXWajKwHQcQ
-
-## [스페셜 티저] 우도환×채수빈, 나를 죽이려던 남자와의 동거?! 달콤하고도 치명적인 고자극 블랙 로맨스_‘꽃은 미끼야’ 2027년 SBS 첫방송
-- 채널 SBS 스브스 Drama · 조회수 321,850회 · 1일 전
-- `@youtube jL0eQUqFT5A` · https://www.youtube.com/watch?v=jL0eQUqFT5A
+## [2026 MBC 방송연예대상] 허경환 '남자 최우수상 - 쇼·버라이어티 부문' 수상, MBC 261229 방송
+- 채널 MBCentertainment · 조회수 449,368회 · 3일 전
+- `@youtube b7eRc_6T1aI` · https://www.youtube.com/watch?v=b7eRc_6T1aI
 
 
 
@@ -698,7 +713,7 @@
 ## KBS2 주말드라마 사랑이 온다 · 44회 — 01/02 20:00 방송
 - 출처: KBS 미리보기 · https://program.kbs.co.kr/2tv/drama/loveonthemenu
 - 보도자료 제목: [주말드라마 사랑이 온다] 1월 2일 예고편 / 20:00 방송
-- 유튜브 예고(공식 KBS Drama): `@youtube JPi7DbsVhAk` — [44화 선공개] 아줌마, 이금주야? [사랑이 온다] | KBS 방송
+- 유튜브 예고(공식 KBS Drama): `@youtube 04fcM_y4I70` — ［44회 예고］아버지 여친 이름 생각났어, 홍옥선! [사랑이 온다] | KBS 방송
 - 사진(자유 이용, 출연자 하석진): `![하석진 · 사진 디스패치 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/0/0b/190604_%ED%95%98%EC%84%9D%EC%A7%84.jpg)`
 - 사진(자유 이용, 출연자 안희연): `![안희연 · 사진 Cheer on LE · CC BY 4.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/d/db/180802_2018_%EC%BD%94%EB%A6%AC%EC%95%84_%EB%AE%A4%EC%A7%81_%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C%28KMF%29_%EA%B3%A0%EC%B2%99%EB%8F%94_EXID_%ED%95%98%EB%8B%88_%EC%A7%81%EC%B0%8D_%281%29.jpg)`
 - 사진(자유 이용, 출연자 박유나): `![박유나 · 사진 WIP엔터테인먼트 · CC BY 3.0 · 위키미디어 공용](https://upload.wikimedia.org/wikipedia/commons/7/73/Parkyoona2019.png)`
